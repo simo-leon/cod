@@ -1,0 +1,1513 @@
+{
+ "chunk": 50,
+ "source_batches": [
+  "bulk-246",
+  "bulk-247",
+  "bulk-248",
+  "bulk-249",
+  "bulk-250"
+ ],
+ "count": 50,
+ "products": [
+  {
+   "bricolya_id": 150579,
+   "locales": {
+    "ar": {
+     "description": "مثقاب صدمي لاسلكي مدمج بدون فحمات COSLI241199، يعمل ببطارية 16 فولط ويجمع بين الحفر والثقب الصدمي في أداة واحدة خفيفة وعملية. محركه بدون فحمات يمنح قوة وعمرا أطول، مع سرعة تصل إلى 2000 دورة في الدقيقة ومعدل صدم يصل إلى 30000 صدمة في الدقيقة وعزم أقصى 60 نيوتن متر. ظرف معدني 13 مم بإعدادات عزم 22+1+1، وعلبة تروس ميكانيكية بسرعتين، وقفل للمغزل، وظرف بدون مفتاح بقفل تلقائي، وضوء عمل مدمج يضيء منطقة العمل. يأتي مع مجموعة 16 قطعة معدنية، ومثاقب متعددة الاستعمالات ومثاقب للخشب، وبطارية 16 فولط (FBLI 1620) وشاحن (FCLI 1613)، في علبة بلاستيكية. مثالي لأعمال الحفر في الخشب والمعدن والبناء داخل المنزل والورشة.",
+     "meta_description": "مثقاب صدمي لاسلكي بدون فحمات 16 فولط، عزم 60 نيوتن متر، سرعة حتى 2000 دورة في الدقيقة، مع بطارية وشاحن ومجموعة مثاقب 16 قطعة.",
+     "meta_keywords": "مثقاب لاسلكي, مثقاب صدمي, بدون فحمات, 16 فولط, COSLI241199, عزم 60 نيوتن متر",
+     "meta_title": "مثقاب صدمي لاسلكي بدون فحمات 16 فولط COSLI241199",
+     "name": "مثقاب صدمي لاسلكي مدمج بدون فحمات 16 فولط COSLI241199",
+     "short_description": "مثقاب صدمي لاسلكي بدون فحمات، 16 فولط، سرعة حتى 2000 دورة في الدقيقة وعزم أقصى 60 نيوتن متر، مع بطارية وشاحن."
+    },
+    "en": {
+     "description": "Compact cordless brushless impact drill COSLI241199, powered by a 16 V battery and combining drilling and impact drilling in one light, practical tool. Its brushless motor delivers more power and a longer life, with a speed of up to 2000 rpm, a maximum impact rate of 30000 bpm and a maximum torque of 60 Nm. It has a 13 mm metal chuck, 22+1+1 torque settings, a mechanical 2-speed gearbox, a spindle lock, an auto-lock keyless chuck and a built-in work light. Supplied with a 16-piece metal set, multi-purpose and wood drill bits, one 16 V battery (FBLI 1620) and one charger (FCLI 1613), packed in a plastic box. Ideal for drilling wood, metal and masonry at home and in the workshop.",
+     "meta_description": "Cordless brushless impact drill 16 V, 60 Nm torque, up to 2000 rpm, supplied with battery, charger and a 16-piece drill set.",
+     "meta_keywords": "cordless drill, impact drill, brushless, 16 V, COSLI241199, 60 Nm torque",
+     "meta_title": "Cordless Brushless Impact Drill 16 V COSLI241199",
+     "name": "Compact Cordless Brushless Impact Drill 16 V COSLI241199",
+     "short_description": "Cordless brushless impact drill, 16 V, up to 2000 rpm and 60 Nm maximum torque, with battery and charger."
+    },
+    "fr": {
+     "description": "Perceuse à percussion sans fil compacte sans balais COSLI241199, alimentée par une batterie 16 V et réunissant perçage et percussion dans un seul outil léger et pratique. Son moteur sans balais offre plus de puissance et une durée de vie prolongée, avec une vitesse allant jusqu’à 2000 tr/min, un taux de frappe maximal de 30000 coups par minute et un couple maximal de 60 Nm. Mandrin métal de 13 mm, réglages de couple 22+1+1, boîte de vitesses mécanique à 2 vitesses, verrouillage de la broche, mandrin sans clé à verrouillage automatique et lampe de travail intégrée. Livrée avec un ensemble de 16 pièces en métal, des forets multifonctions et des forets à bois, une batterie 16 V (FBLI 1620) et un chargeur (FCLI 1613), emballée dans une boîte en plastique. Idéale pour percer le bois, le métal et la maçonnerie à la maison comme à l’atelier.",
+     "meta_description": "Perceuse à percussion sans fil sans balais 16 V, couple 60 Nm, jusqu’à 2000 tr/min, livrée avec batterie, chargeur et ensemble de forets de 16 pièces.",
+     "meta_keywords": "perceuse sans fil, perceuse à percussion, sans balais, 16 V, COSLI241199, couple 60 Nm",
+     "meta_title": "Perceuse à percussion sans fil sans balais 16 V COSLI241199",
+     "name": "Perceuse à percussion sans fil compacte sans balais 16 V COSLI241199",
+     "short_description": "Perceuse à percussion sans fil sans balais, 16 V, jusqu’à 2000 tr/min et couple maximal de 60 Nm, avec batterie et chargeur."
+    }
+   },
+   "sku": "bricolya-150579"
+  },
+  {
+   "bricolya_id": 150581,
+   "locales": {
+    "ar": {
+     "description": "طقم لاسلكي من 3 قطع COSLI241291، يعمل ببطارية 20 فولط ويجمع ثلاث أدوات أساسية في حقيبة واحدة: جلاخة زاوية لاسلكية (CAGLI 27153)، ومثقاب صدمي مدمج بدون فحمات (CIDLI 206681)، ومفتاح صدم لاسلكي (CIWLI 20401). الجلاخة بمحرك بدون فحمات وقوة دخول قصوى 1000 واط وسرعات 3000 و6000 و9000 دورة في الدقيقة وقرص 115 مم. المثقاب بعزم أقصى 66 نيوتن متر وسرعة حتى 2000 دورة في الدقيقة ومعدل صدم حتى 30000 صدمة في الدقيقة. مفتاح الصدم بعزم تثبيت 400 نيوتن متر وعزم فك 550 نيوتن متر. يأتي مع أقراص قطع معدنية، و47 قطعة إكسسوارات، ومثاقب بناء، ومقابس 17 و19 و21 مم، وبطاريتين 4.0 أمبير ساعة (FBLI 20021) وشاحن (FCLI 2001)، في حقيبة. طقم متكامل للقطع والحفر والفك في الورشة والمواقع.",
+     "meta_description": "طقم لاسلكي 20 فولط من 3 قطع: جلاخة زاوية، مثقاب صدمي، مفتاح صدم، مع بطاريتين 4.0 أمبير ساعة وشاحن وحقيبة.",
+     "meta_keywords": "طقم لاسلكي, جلاخة زاوية, مثقاب صدمي, مفتاح صدم, 20 فولط, COSLI241291",
+     "meta_title": "طقم لاسلكي 20 فولط من 3 قطع COSLI241291",
+     "name": "طقم لاسلكي من 3 قطع 20 فولط COSLI241291",
+     "short_description": "طقم لاسلكي 20 فولط من 3 قطع: جلاخة زاوية، مثقاب صدمي بدون فحمات، مفتاح صدم، مع بطاريتين وشاحن."
+    },
+    "en": {
+     "description": "Cordless 3-piece combo kit COSLI241291, powered by 20 V batteries and combining three essential tools in one case: a cordless angle grinder (CAGLI 27153), a compact brushless impact drill (CIDLI 206681) and a cordless impact wrench (CIWLI 20401). The grinder has a brushless motor, a maximum input power of 1000 W, speeds of 3000, 6000 and 9000 rpm and a 115 mm disc. The drill delivers up to 66 Nm of torque, up to 2000 rpm and up to 30000 bpm. The impact wrench offers 400 Nm fastening torque and 550 Nm nut-busting torque. Supplied with metal cutting discs, 47 accessory pieces, masonry drill bits, sockets (17, 19 and 21 mm), two 4.0 Ah batteries (FBLI 20021) and a charger (FCLI 2001), packed in a case. A complete kit for cutting, drilling and fastening in the workshop and on site.",
+     "meta_description": "Cordless 20 V 3-piece combo kit: angle grinder, impact drill and impact wrench, with two 4.0 Ah batteries, charger and case.",
+     "meta_keywords": "cordless combo kit, angle grinder, impact drill, impact wrench, 20 V, COSLI241291",
+     "meta_title": "Cordless 3-Piece Combo Kit 20 V COSLI241291",
+     "name": "Cordless 3-Piece Combo Kit 20 V COSLI241291",
+     "short_description": "Cordless 20 V 3-piece combo kit: angle grinder, brushless impact drill and impact wrench, with two batteries and charger."
+    },
+    "fr": {
+     "description": "Kit combiné sans fil 3 pièces COSLI241291, alimenté par des batteries 20 V et réunissant trois outils essentiels dans un seul coffret : une meuleuse d’angle sans fil (CAGLI 27153), une perceuse à percussion compacte sans balais (CIDLI 206681) et une clé à chocs sans fil (CIWLI 20401). La meuleuse dispose d’un moteur sans balais, d’une puissance d’entrée maximale de 1000 W, de vitesses de 3000, 6000 et 9000 tr/min et d’un disque de 115 mm. La perceuse offre un couple maximal de 66 Nm, jusqu’à 2000 tr/min et jusqu’à 30000 coups par minute. La clé à chocs délivre 400 Nm de couple de serrage et 550 Nm de couple de desserrage. Livré avec des disques de coupe métal, 47 accessoires, des forets à maçonnerie, des douilles de 17, 19 et 21 mm, deux batteries 4,0 Ah (FBLI 20021) et un chargeur (FCLI 2001), emballé dans un étui. Un kit complet pour couper, percer et visser à l’atelier comme sur chantier.",
+     "meta_description": "Kit combiné sans fil 20 V 3 pièces : meuleuse d’angle, perceuse à percussion et clé à chocs, avec deux batteries 4,0 Ah, chargeur et étui.",
+     "meta_keywords": "kit combiné sans fil, meuleuse d’angle, perceuse à percussion, clé à chocs, 20 V, COSLI241291",
+     "meta_title": "Kit combiné sans fil 3 pièces 20 V COSLI241291",
+     "name": "Kit combiné sans fil 3 pièces 20 V COSLI241291",
+     "short_description": "Kit combiné sans fil 20 V 3 pièces : meuleuse d’angle, perceuse à percussion sans balais et clé à chocs, avec deux batteries et chargeur."
+    }
+   },
+   "sku": "bricolya-150581"
+  },
+  {
+   "bricolya_id": 150583,
+   "locales": {
+    "ar": {
+     "description": "طقم لاسلكي من 4 قطع COSLI241292، يعمل ببطارية 20 فولط ويضم مثقابا صدميا مدمجا بدون فحمات (CIDLI 209681) بعزم أقصى 96 نيوتن متر، ومفتاح صدم لاسلكي (CIWLI 20501) بعزم تثبيت 500 نيوتن متر وعزم فك 650 نيوتن متر، وجلاخة زاوية لاسلكية (CAGLI 27153) بقوة 1000 واط وقرص 115 مم، ومصباح عمل لاسلكي (CWLI 2088) بقوة 22.5 واط وإضاءة حتى 2000 لومن تقريبا ورأس قابل للدوران 130 درجة. يأتي مع مثاقب للخشب والبناء وفولاذ، ومقابس 21 و22 و24 مم، وأقراص قطع، وبطاريتين 4.0 أمبير ساعة (FBLI 20021) وشاحن (FCLI 20411)، في علبة ملونة. طقم شامل للحفر والقطع والفك والإضاءة في مكان العمل.",
+     "meta_description": "طقم لاسلكي 20 فولط من 4 قطع: مثقاب صدمي 96 نيوتن متر، مفتاح صدم، جلاخة زاوية، مصباح عمل، مع بطاريتين وشاحن.",
+     "meta_keywords": "طقم لاسلكي, مثقاب صدمي, مفتاح صدم, جلاخة زاوية, مصباح عمل, 20 فولط, COSLI241292",
+     "meta_title": "طقم لاسلكي 20 فولط من 4 قطع COSLI241292",
+     "name": "طقم لاسلكي من 4 قطع 20 فولط COSLI241292",
+     "short_description": "طقم لاسلكي 20 فولط من 4 قطع: مثقاب صدمي، مفتاح صدم، جلاخة زاوية ومصباح عمل، مع بطاريتين وشاحن."
+    },
+    "en": {
+     "description": "Cordless 4-piece combo kit COSLI241292, powered by 20 V batteries and including a compact brushless impact drill (CIDLI 209681) with 96 Nm maximum torque, a cordless impact wrench (CIWLI 20501) with 500 Nm fastening torque and 650 Nm nut-busting torque, a cordless angle grinder (CAGLI 27153) with 1000 W input power and a 115 mm disc, and a cordless work light (CWLI 2088) with 22.5 W power, up to around 2000 lumens and a lamp head that pivots through 130 degrees. Supplied with wood, masonry and HSS drill bits, sockets (21, 22 and 24 mm), cutting discs, two 4.0 Ah batteries (FBLI 20021) and a charger (FCLI 20411), packed in a colour box. A complete kit for drilling, cutting, fastening and lighting the work area.",
+     "meta_description": "Cordless 20 V 4-piece combo kit: 96 Nm impact drill, impact wrench, angle grinder and work light, with two batteries and charger.",
+     "meta_keywords": "cordless combo kit, impact drill, impact wrench, angle grinder, work light, 20 V, COSLI241292",
+     "meta_title": "Cordless 4-Piece Combo Kit 20 V COSLI241292",
+     "name": "Cordless 4-Piece Combo Kit 20 V COSLI241292",
+     "short_description": "Cordless 20 V 4-piece combo kit: impact drill, impact wrench, angle grinder and work light, with two batteries and charger."
+    },
+    "fr": {
+     "description": "Kit combiné sans fil 4 pièces COSLI241292, alimenté par des batteries 20 V et comprenant une perceuse à percussion compacte sans balais (CIDLI 209681) au couple maximal de 96 Nm, une clé à chocs sans fil (CIWLI 20501) avec 500 Nm de couple de serrage et 650 Nm de couple de desserrage, une meuleuse d’angle sans fil (CAGLI 27153) de 1000 W avec disque de 115 mm, et une lampe de travail sans fil (CWLI 2088) de 22,5 W, jusqu’à environ 2000 lumens, avec une tête pivotante à 130 degrés. Livré avec des forets à bois, à maçonnerie et HSS, des douilles de 21, 22 et 24 mm, des disques de coupe, deux batteries 4,0 Ah (FBLI 20021) et un chargeur (FCLI 20411), emballé dans une boîte de couleur. Un kit complet pour percer, couper, visser et éclairer le poste de travail.",
+     "meta_description": "Kit combiné sans fil 20 V 4 pièces : perceuse à percussion 96 Nm, clé à chocs, meuleuse d’angle et lampe de travail, avec deux batteries et chargeur.",
+     "meta_keywords": "kit combiné sans fil, perceuse à percussion, clé à chocs, meuleuse d’angle, lampe de travail, 20 V, COSLI241292",
+     "meta_title": "Kit combiné sans fil 4 pièces 20 V COSLI241292",
+     "name": "Kit combiné sans fil 4 pièces 20 V COSLI241292",
+     "short_description": "Kit combiné sans fil 20 V 4 pièces : perceuse à percussion, clé à chocs, meuleuse d’angle et lampe de travail, avec deux batteries et chargeur."
+    }
+   },
+   "sku": "bricolya-150583"
+  },
+  {
+   "bricolya_id": 150585,
+   "locales": {
+    "ar": {
+     "description": "طقم لاسلكي من 4 قطع COSLI241297، يعمل ببطارية 20 فولط ويضم مثقابا صدميا مدمجا بدون فحمات (CIDLI 209681) بعزم أقصى 96 نيوتن متر وسرعة حتى 2000 دورة في الدقيقة، ومفك صدم لاسلكي (CIRLI 20281) بمقبض سداسي 6.35 مم وعزم أقصى 285 نيوتن متر، ومنشارا دائريا لاسلكيا (CSLI 1851) بشفرة 185 مم وسرعة 4800 دورة في الدقيقة وعمق قطع حتى 65 مم بزاوية 90 درجة و45 مم بزاوية 45 درجة، ومصباح عمل لاسلكي (CWLI 2088) بإضاءة حتى 2000 لومن تقريبا ورأس قابل للدوران 130 درجة. يأتي مع مثاقب للخشب والبناء وفولاذ، ورؤوس مفك، وشفرة منشار 185 مم، وبطاريتين 4.0 أمبير ساعة (FBLI 20021) وشاحن (FCLI 20411)، في علبة ملونة. طقم متعدد الاستعمالات للحفر والقص والفك في الورشة.",
+     "meta_description": "طقم لاسلكي 20 فولط من 4 قطع: مثقاب صدمي 96 نيوتن متر، مفك صدم، منشار دائري 185 مم، مصباح عمل، مع بطاريتين وشاحن.",
+     "meta_keywords": "طقم لاسلكي, مثقاب صدمي, مفك صدم, منشار دائري, مصباح عمل, 20 فولط, COSLI241297",
+     "meta_title": "طقم لاسلكي 20 فولط من 4 قطع COSLI241297",
+     "name": "طقم لاسلكي من 4 قطع 20 فولط COSLI241297",
+     "short_description": "طقم لاسلكي 20 فولط من 4 قطع: مثقاب صدمي، مفك صدم، منشار دائري ومصباح عمل، مع بطاريتين وشاحن."
+    },
+    "en": {
+     "description": "Cordless 4-piece combo kit COSLI241297, powered by 20 V batteries and including a compact brushless impact drill (CIDLI 209681) with 96 Nm maximum torque and up to 2000 rpm, a cordless impact driver (CIRLI 20281) with a 6.35 mm hex shank and 285 Nm maximum torque, a cordless circular saw (CSLI 1851) with a 185 mm blade, 4800 rpm and a cutting depth of up to 65 mm at 90 degrees and 45 mm at 45 degrees, and a cordless work light (CWLI 2088) with up to around 2000 lumens and a lamp head that pivots through 130 degrees. Supplied with wood, masonry and HSS drill bits, screwdriver bits, a 185 mm saw blade, two 4.0 Ah batteries (FBLI 20021) and a charger (FCLI 20411), packed in a colour box. A versatile kit for drilling, sawing and fastening in the workshop.",
+     "meta_description": "Cordless 20 V 4-piece combo kit: 96 Nm impact drill, impact driver, 185 mm circular saw and work light, with two batteries and charger.",
+     "meta_keywords": "cordless combo kit, impact drill, impact driver, circular saw, work light, 20 V, COSLI241297",
+     "meta_title": "Cordless 4-Piece Combo Kit 20 V COSLI241297",
+     "name": "Cordless 4-Piece Combo Kit 20 V COSLI241297",
+     "short_description": "Cordless 20 V 4-piece combo kit: impact drill, impact driver, circular saw and work light, with two batteries and charger."
+    },
+    "fr": {
+     "description": "Kit combiné sans fil 4 pièces COSLI241297, alimenté par des batteries 20 V et comprenant une perceuse à percussion compacte sans balais (CIDLI 209681) au couple maximal de 96 Nm et jusqu’à 2000 tr/min, un visseur à chocs sans fil (CIRLI 20281) à tige hexagonale de 6,35 mm et couple maximal de 285 Nm, une scie circulaire sans fil (CSLI 1851) avec lame de 185 mm, 4800 tr/min et une profondeur de coupe allant jusqu’à 65 mm à 90 degrés et 45 mm à 45 degrés, et une lampe de travail sans fil (CWLI 2088) jusqu’à environ 2000 lumens avec tête pivotante à 130 degrés. Livré avec des forets à bois, à maçonnerie et HSS, des embouts de vissage, une lame de scie de 185 mm, deux batteries 4,0 Ah (FBLI 20021) et un chargeur (FCLI 20411), emballé dans une boîte de couleur. Un kit polyvalent pour percer, scier et visser à l’atelier.",
+     "meta_description": "Kit combiné sans fil 20 V 4 pièces : perceuse à percussion 96 Nm, visseur à chocs, scie circulaire 185 mm et lampe de travail, avec deux batteries et chargeur.",
+     "meta_keywords": "kit combiné sans fil, perceuse à percussion, visseur à chocs, scie circulaire, lampe de travail, 20 V, COSLI241297",
+     "meta_title": "Kit combiné sans fil 4 pièces 20 V COSLI241297",
+     "name": "Kit combiné sans fil 4 pièces 20 V COSLI241297",
+     "short_description": "Kit combiné sans fil 20 V 4 pièces : perceuse à percussion, visseur à chocs, scie circulaire et lampe de travail, avec deux batteries et chargeur."
+    }
+   },
+   "sku": "bricolya-150585"
+  },
+  {
+   "bricolya_id": 150587,
+   "locales": {
+    "ar": {
+     "description": "طقم صناعي لاسلكي من 9 قطع COSLI250381، يعمل ببطارية 20 فولط ويضم تسع أدوات في حقيبة قماشية واحدة: مثقاب صدمي مدمج بدون فحمات (CIDLI 206681) بعزم 66 نيوتن متر، ومفتاح صدم (CIWLI 20401) بعزم تثبيت 400 نيوتن متر، وجلاخة زاوية (CAGLI 27153) بقوة 1000 واط وقرص 115 مم، ومطرقة دوارة (CRHLI 20268) بطاقة صدم 2.5 جول وحفر حتى 26 مم في الخرسانة، ومنشار دائري (CSLI 1402) بشفرة 140 مم، ومروحة لاسلكية (CABLI 20028) بتدفق هواء حتى 2.7 متر مكعب في الدقيقة، وآلة صنفرة (CSHSLI 2014) بسرعة 12000 دورة في الدقيقة، ومسدس حراري (HGLI 2006) بدرجة حرارة 300 أو 550 مئوية، ومصباح عمل (CWLI 2088) بإضاءة حتى 2000 لومن تقريبا. يأتي مع 47 قطعة إكسسوارات ومثاقب ومقابس وأقراص قطع وورق صنفرة، وبطاريتين 4.0 أمبير ساعة وشاحن، في حقيبة قماش. الطقم الكامل للمحترفين في كل أعمال الورشة والموقع.",
+     "meta_description": "طقم صناعي لاسلكي 20 فولط من 9 قطع: مثقاب، مفتاح صدم، جلاخة، مطرقة دوارة، منشار، مروحة، صنفرة، مسدس حراري، مصباح عمل.",
+     "meta_keywords": "طقم صناعي لاسلكي, 9 قطع, مثقاب صدمي, جلاخة زاوية, مطرقة دوارة, منشار دائري, 20 فولط, COSLI250381",
+     "meta_title": "طقم صناعي لاسلكي 20 فولط من 9 قطع COSLI250381",
+     "name": "طقم صناعي لاسلكي من 9 قطع 20 فولط COSLI250381",
+     "short_description": "طقم صناعي لاسلكي 20 فولط من 9 قطع: مثقاب صدمي، مفتاح صدم، جلاخة، مطرقة دوارة، منشار، مروحة، صنفرة، مسدس حراري ومصباح عمل."
+    },
+    "en": {
+     "description": "Cordless 9-piece industrial combo kit COSLI250381, powered by 20 V batteries and packing nine tools in one canvas bag: a compact brushless impact drill (CIDLI 206681) with 66 Nm torque, an impact wrench (CIWLI 20401) with 400 Nm fastening torque, an angle grinder (CAGLI 27153) with 1000 W and a 115 mm disc, a rotary hammer (CRHLI 20268) with 2.5 J impact energy and drilling up to 26 mm in concrete, a circular saw (CSLI 1402) with a 140 mm blade, a cordless blower (CABLI 20028) with air flow up to 2.7 cubic metres per minute, a sheet sander (CSHSLI 2014) at 12000 rpm, a heat gun (HGLI 2006) at 300 or 550 degrees Celsius, and a work light (CWLI 2088) with up to around 2000 lumens. Supplied with 47 accessory pieces, drill bits, sockets, cutting discs and sandpaper, two 4.0 Ah batteries and a charger, packed in a canvas bag. The complete kit for professionals on every workshop and site job.",
+     "meta_description": "Cordless 20 V 9-piece industrial combo kit: drill, impact wrench, grinder, rotary hammer, saw, blower, sander, heat gun and work light.",
+     "meta_keywords": "cordless industrial combo kit, 9 piece, impact drill, angle grinder, rotary hammer, circular saw, 20 V, COSLI250381",
+     "meta_title": "Cordless 9-Piece Industrial Combo Kit 20 V COSLI250381",
+     "name": "Cordless 9-Piece Industrial Combo Kit 20 V COSLI250381",
+     "short_description": "Cordless 20 V 9-piece industrial combo kit: impact drill, impact wrench, grinder, rotary hammer, saw, blower, sander, heat gun and work light."
+    },
+    "fr": {
+     "description": "Kit combiné industriel sans fil 9 pièces COSLI250381, alimenté par des batteries 20 V et réunissant neuf outils dans un seul sac en toile : une perceuse à percussion compacte sans balais (CIDLI 206681) au couple de 66 Nm, une clé à chocs (CIWLI 20401) avec 400 Nm de couple de serrage, une meuleuse d’angle (CAGLI 27153) de 1000 W avec disque de 115 mm, un marteau perforateur (CRHLI 20268) avec une énergie de frappe de 2,5 J et un perçage jusqu’à 26 mm dans le béton, une scie circulaire (CSLI 1402) avec lame de 140 mm, une soufflante sans fil (CABLI 20028) avec un débit d’air jusqu’à 2,7 mètres cubes par minute, une ponceuse (CSHSLI 2014) à 12000 tr/min, un pistolet thermique (HGLI 2006) à 300 ou 550 degrés Celsius, et une lampe de travail (CWLI 2088) jusqu’à environ 2000 lumens. Livré avec 47 accessoires, des forets, des douilles, des disques de coupe et du papier de verre, deux batteries 4,0 Ah et un chargeur, emballé dans un sac en toile. Le kit complet pour les professionnels, pour tous les travaux d’atelier et de chantier.",
+     "meta_description": "Kit combiné industriel sans fil 20 V 9 pièces : perceuse, clé à chocs, meuleuse, perforateur, scie, soufflante, ponceuse, pistolet thermique et lampe de travail.",
+     "meta_keywords": "kit combiné industriel sans fil, 9 pièces, perceuse à percussion, meuleuse d’angle, marteau perforateur, scie circulaire, 20 V, COSLI250381",
+     "meta_title": "Kit combiné industriel sans fil 9 pièces 20 V COSLI250381",
+     "name": "Kit combiné industriel sans fil 9 pièces 20 V COSLI250381",
+     "short_description": "Kit combiné industriel sans fil 20 V 9 pièces : perceuse à percussion, clé à chocs, meuleuse, perforateur, scie, soufflante, ponceuse, pistolet thermique et lampe de travail."
+    }
+   },
+   "sku": "bricolya-150587"
+  },
+  {
+   "bricolya_id": 150589,
+   "locales": {
+    "ar": {
+     "description": "طقم لاسلكي من 4 قطع COSLI250208، يعمل ببطارية 20 فولط ويجمع أدوات التنظيف والصيانة: مسدس حراري لاسلكي (HGLI 2006) بدرجة حرارة من 30 إلى 550 مئوية وتدفق هواء 100 أو 200 لتر في الدقيقة، ومكنسة لاسلكية (CVLI 201261) بسعة غبار 0.5 لتر وضغط شفط 9 كيلو باسكال أو أكثر، وغسالة ضغط لاسلكية (CPWLI 2036) بضغط أقصى 24.8 بار وتدفق 2.8 لتر في الدقيقة مع نظام إيقاف تلقائي، ومفتاح صدم لاسلكي (CIWLI 20501) بعزم تثبيت 500 نيوتن متر وعزم فك 650 نيوتن متر. يأتي مع بطاريتين 4.0 أمبير ساعة (FBLI 20021) وشاحن 20 فولط (FCLI 2001)، في علبة ملونة. طقم عملي للتنظيف والغسيل وأعمال الفك في المنزل والورشة.",
+     "meta_description": "طقم لاسلكي 20 فولط من 4 قطع: مسدس حراري، مكنسة، غسالة ضغط 24.8 بار، مفتاح صدم 500 نيوتن متر، مع بطاريتين وشاحن.",
+     "meta_keywords": "طقم لاسلكي, مسدس حراري, مكنسة لاسلكية, غسالة ضغط, مفتاح صدم, 20 فولط, COSLI250208",
+     "meta_title": "طقم لاسلكي 20 فولط من 4 قطع COSLI250208",
+     "name": "طقم لاسلكي من 4 قطع 20 فولط COSLI250208",
+     "short_description": "طقم لاسلكي 20 فولط من 4 قطع: مسدس حراري، مكنسة، غسالة ضغط ومفتاح صدم، مع بطاريتين وشاحن."
+    },
+    "en": {
+     "description": "Cordless 4-piece combo kit COSLI250208, powered by 20 V batteries and combining cleaning and maintenance tools: a cordless heat gun (HGLI 2006) with a temperature from 30 to 550 degrees Celsius and air flow of 100 or 200 litres per minute, a cordless vacuum (CVLI 201261) with a 0.5 litre dust capacity and suction pressure of 9 kPa or more, a cordless pressure washer (CPWLI 2036) with a maximum pressure of 24.8 bar, a flow of 2.8 litres per minute and an automatic stop system, and a cordless impact wrench (CIWLI 20501) with 500 Nm fastening torque and 650 Nm nut-busting torque. Supplied with two 4.0 Ah batteries (FBLI 20021) and a 20 V charger (FCLI 2001), packed in a colour box. A practical kit for cleaning, washing and fastening work at home and in the workshop.",
+     "meta_description": "Cordless 20 V 4-piece combo kit: heat gun, vacuum, 24.8 bar pressure washer and 500 Nm impact wrench, with two batteries and charger.",
+     "meta_keywords": "cordless combo kit, heat gun, cordless vacuum, pressure washer, impact wrench, 20 V, COSLI250208",
+     "meta_title": "Cordless 4-Piece Combo Kit 20 V COSLI250208",
+     "name": "Cordless 4-Piece Combo Kit 20 V COSLI250208",
+     "short_description": "Cordless 20 V 4-piece combo kit: heat gun, vacuum, pressure washer and impact wrench, with two batteries and charger."
+    },
+    "fr": {
+     "description": "Kit combiné sans fil 4 pièces COSLI250208, alimenté par des batteries 20 V et réunissant des outils de nettoyage et d’entretien : un pistolet thermique sans fil (HGLI 2006) avec une température de 30 à 550 degrés Celsius et un débit d’air de 100 ou 200 litres par minute, un aspirateur sans fil (CVLI 201261) avec une capacité de poussière de 0,5 litre et une pression d’aspiration de 9 kPa ou plus, un nettoyeur haute pression sans fil (CPWLI 2036) avec une pression maximale de 24,8 bar, un débit de 2,8 litres par minute et un système d’arrêt automatique, et une clé à chocs sans fil (CIWLI 20501) avec 500 Nm de couple de serrage et 650 Nm de couple de desserrage. Livré avec deux batteries 4,0 Ah (FBLI 20021) et un chargeur 20 V (FCLI 2001), emballé dans une boîte de couleur. Un kit pratique pour le nettoyage, le lavage et les travaux de vissage à la maison comme à l’atelier.",
+     "meta_description": "Kit combiné sans fil 20 V 4 pièces : pistolet thermique, aspirateur, nettoyeur haute pression 24,8 bar et clé à chocs 500 Nm, avec deux batteries et chargeur.",
+     "meta_keywords": "kit combiné sans fil, pistolet thermique, aspirateur sans fil, nettoyeur haute pression, clé à chocs, 20 V, COSLI250208",
+     "meta_title": "Kit combiné sans fil 4 pièces 20 V COSLI250208",
+     "name": "Kit combiné sans fil 4 pièces 20 V COSLI250208",
+     "short_description": "Kit combiné sans fil 20 V 4 pièces : pistolet thermique, aspirateur, nettoyeur haute pression et clé à chocs, avec deux batteries et chargeur."
+    }
+   },
+   "sku": "bricolya-150589"
+  },
+  {
+   "bricolya_id": 150591,
+   "locales": {
+    "ar": {
+     "description": "شاحن بطارية ليثيوم أيون P20S مزدوج COSLI250388، يضم شاحنين (FCLI 20411) لشحن بطاريات نظام P20S. يعمل بتيار دخول 220-240 فولط بتردد 50 أو 60 هرتز، ويخرج 21 فولط بتيار 4 أمبير لشحن سريع وموثوق. الحل العملي لشحن بطاريتين معا أو الاحتفاظ بشاحن احتياطي في الورشة والمنزل، في تغليف بلاستيكي مزدوج.",
+     "meta_description": "شاحن بطارية ليثيوم أيون P20S مزدوج، دخول 220-240 فولط، خروج 21 فولط و4 أمبير، يضم شاحنين FCLI 20411.",
+     "meta_keywords": "شاحن بطارية, ليثيوم أيون, P20S, 21 فولط, 4 أمبير, COSLI250388",
+     "meta_title": "شاحن بطارية ليثيوم أيون P20S مزدوج COSLI250388",
+     "name": "شاحن بطارية ليثيوم أيون P20S مزدوج COSLI250388",
+     "short_description": "شاحن بطارية ليثيوم أيون P20S مزدوج، دخول 220-240 فولط، خروج 21 فولط و4 أمبير."
+    },
+    "en": {
+     "description": "P20S lithium-ion battery charger twin pack COSLI250388, including two chargers (FCLI 20411) for charging P20S system batteries. It runs on 220-240 V input at 50 or 60 Hz and delivers 21 V output at 4 A for fast, reliable charging. The practical solution for charging two batteries or keeping a spare charger in the workshop and at home, packed in a double blister.",
+     "meta_description": "P20S lithium-ion battery charger twin pack, 220-240 V input, 21 V and 4 A output, with two FCLI 20411 chargers.",
+     "meta_keywords": "battery charger, lithium-ion, P20S, 21 V, 4 A, COSLI250388",
+     "meta_title": "P20S Lithium-Ion Battery Charger Twin Pack COSLI250388",
+     "name": "P20S Lithium-Ion Battery Charger Twin Pack COSLI250388",
+     "short_description": "P20S lithium-ion battery charger twin pack, 220-240 V input, 21 V and 4 A output."
+    },
+    "fr": {
+     "description": "Chargeur de batterie lithium-ion P20S double COSLI250388, comprenant deux chargeurs (FCLI 20411) pour recharger les batteries du système P20S. Il fonctionne sur une entrée 220-240 V à 50 ou 60 Hz et délivre une sortie de 21 V à 4 A pour une charge rapide et fiable. La solution pratique pour recharger deux batteries ou garder un chargeur de rechange à l’atelier comme à la maison, emballé en double blister.",
+     "meta_description": "Chargeur de batterie lithium-ion P20S double, entrée 220-240 V, sortie 21 V et 4 A, avec deux chargeurs FCLI 20411.",
+     "meta_keywords": "chargeur de batterie, lithium-ion, P20S, 21 V, 4 A, COSLI250388",
+     "meta_title": "Chargeur de batterie lithium-ion P20S double COSLI250388",
+     "name": "Chargeur de batterie lithium-ion P20S double COSLI250388",
+     "short_description": "Chargeur de batterie lithium-ion P20S double, entrée 220-240 V, sortie 21 V et 4 A."
+    }
+   },
+   "sku": "bricolya-150591"
+  },
+  {
+   "bricolya_id": 150593,
+   "locales": {
+    "ar": {
+     "description": "طقم لاسلكي من قطعتين COSLI250586، يعمل ببطارية 20 فولط ويضم مثقابا صدميا لاسلكيا بدون فحمات (CIDLI 209681) بعزم أقصى 96 نيوتن متر وسرعة حتى 2000 دورة في الدقيقة ومعدل صدم حتى 30000 صدمة في الدقيقة، ومفتاح صدم لاسلكي (CIWLI 20851) بعزم تثبيت 850 نيوتن متر وعزم فك 1000 نيوتن متر. المثقاب بظرف معدني 13 مم وإعدادات عزم 22+1+1 وعلبة تروس بسرعتين وقفل للمغزل وضوء عمل مدمج. يأتي مع مثاقب للخشب والبناء وفولاذ، ورؤوس صدم، ومقابس عميقة 22 و24 و27 مم، وبطاريتين 4.0 أمبير ساعة (FBLI 20021) وشاحن (FCLI 20411)، في علبة بلاستيكية. ثنائي قوي للحفر وأعمال الفك الثقيلة.",
+     "meta_description": "طقم لاسلكي 20 فولط من قطعتين: مثقاب صدمي 96 نيوتن متر ومفتاح صدم 850 نيوتن متر، مع بطاريتين 4.0 أمبير ساعة وشاحن.",
+     "meta_keywords": "طقم لاسلكي, مثقاب صدمي, مفتاح صدم, 20 فولط, 96 نيوتن متر, COSLI250586",
+     "meta_title": "طقم لاسلكي 20 فولط من قطعتين COSLI250586",
+     "name": "طقم لاسلكي من قطعتين 20 فولط COSLI250586",
+     "short_description": "طقم لاسلكي 20 فولط من قطعتين: مثقاب صدمي بدون فحمات ومفتاح صدم قوي، مع بطاريتين وشاحن."
+    },
+    "en": {
+     "description": "Cordless 2-piece combo kit COSLI250586, powered by 20 V batteries and including a brushless cordless impact drill (CIDLI 209681) with 96 Nm maximum torque, up to 2000 rpm and up to 30000 bpm, and a cordless impact wrench (CIWLI 20851) with 850 Nm fastening torque and 1000 Nm nut-busting torque. The drill has a 13 mm metal chuck, 22+1+1 torque settings, a 2-speed gearbox, a spindle lock and a built-in work light. Supplied with wood, masonry and HSS drill bits, impact bits, deep sockets (22, 24 and 27 mm), two 4.0 Ah batteries (FBLI 20021) and a charger (FCLI 20411), packed in a plastic box. A powerful pair for drilling and heavy fastening work.",
+     "meta_description": "Cordless 20 V 2-piece combo kit: 96 Nm impact drill and 850 Nm impact wrench, with two 4.0 Ah batteries and charger.",
+     "meta_keywords": "cordless combo kit, impact drill, impact wrench, 20 V, 96 Nm, COSLI250586",
+     "meta_title": "Cordless 2-Piece Combo Kit 20 V COSLI250586",
+     "name": "Cordless 2-Piece Combo Kit 20 V COSLI250586",
+     "short_description": "Cordless 20 V 2-piece combo kit: brushless impact drill and powerful impact wrench, with two batteries and charger."
+    },
+    "fr": {
+     "description": "Kit combiné sans fil 2 pièces COSLI250586, alimenté par des batteries 20 V et comprenant une perceuse à percussion sans fil sans balais (CIDLI 209681) au couple maximal de 96 Nm, jusqu’à 2000 tr/min et jusqu’à 30000 coups par minute, et une clé à chocs sans fil (CIWLI 20851) avec 850 Nm de couple de serrage et 1000 Nm de couple de desserrage. La perceuse dispose d’un mandrin métal de 13 mm, de réglages de couple 22+1+1, d’une boîte de vitesses à 2 vitesses, d’un verrouillage de la broche et d’une lampe de travail intégrée. Livrée avec des forets à bois, à maçonnerie et HSS, des embouts à chocs, des douilles profondes de 22, 24 et 27 mm, deux batteries 4,0 Ah (FBLI 20021) et un chargeur (FCLI 20411), emballée dans une boîte en plastique. Un duo puissant pour le perçage et les travaux de vissage exigeants.",
+     "meta_description": "Kit combiné sans fil 20 V 2 pièces : perceuse à percussion 96 Nm et clé à chocs 850 Nm, avec deux batteries 4,0 Ah et chargeur.",
+     "meta_keywords": "kit combiné sans fil, perceuse à percussion, clé à chocs, 20 V, 96 Nm, COSLI250586",
+     "meta_title": "Kit combiné sans fil 2 pièces 20 V COSLI250586",
+     "name": "Kit combiné sans fil 2 pièces 20 V COSLI250586",
+     "short_description": "Kit combiné sans fil 20 V 2 pièces : perceuse à percussion sans balais et clé à chocs puissante, avec deux batteries et chargeur."
+    }
+   },
+   "sku": "bricolya-150593"
+  },
+  {
+   "bricolya_id": 150595,
+   "locales": {
+    "ar": {
+     "description": "طقم لاسلكي من 3 قطع COSLI250591، يعمل ببطارية 20 فولط ويضم مثقابا صدميا مدمجا بدون فحمات (CIDLI 206681) بعزم 66 نيوتن متر وسرعة حتى 2000 دورة في الدقيقة، ومفك جدران جافة لاسلكي (CDSLI 20428) بسرعة حتى 4200 دورة في الدقيقة ومقبض سداسي 6.35 مم لأكبر برغي بقطر 4.2 مم، ومطرقة دوارة لاسلكية (CRHLI 20268) بطاقة صدم 2.5 جول وحفر حتى 26 مم في الخرسانة و13 مم في الفولاذ و30 مم في الخشب مع نظام SDS. يأتي مع 47 قطعة إكسسوارات ومثاقب بناء ورؤوس مفك ومجموعة 51 قطعة من رؤوس الصدم، وبطاريتين 4.0 أمبير ساعة (FBLI 20021) وشاحن (FCLI 20411)، في حقيبة. طقم متكامل لأعمال الحفر والجدران الجافة والخرسانة.",
+     "meta_description": "طقم لاسلكي 20 فولط من 3 قطع: مثقاب صدمي، مفك جدران جافة، مطرقة دوارة 2.5 جول، مع بطاريتين وشاحن وحقيبة.",
+     "meta_keywords": "طقم لاسلكي, مثقاب صدمي, مفك جدران جافة, مطرقة دوارة, 20 فولط, COSLI250591",
+     "meta_title": "طقم لاسلكي 20 فولط من 3 قطع COSLI250591",
+     "name": "طقم لاسلكي من 3 قطع 20 فولط COSLI250591",
+     "short_description": "طقم لاسلكي 20 فولط من 3 قطع: مثقاب صدمي، مفك جدران جافة ومطرقة دوارة، مع بطاريتين وشاحن."
+    },
+    "en": {
+     "description": "Cordless 3-piece combo kit COSLI250591, powered by 20 V batteries and including a compact brushless impact drill (CIDLI 206681) with 66 Nm torque and up to 2000 rpm, a cordless drywall screwdriver (CDSLI 20428) with up to 4200 rpm, a 6.35 mm hex bit and a maximum screw diameter of 4.2 mm, and a cordless rotary hammer (CRHLI 20268) with 2.5 J impact energy and drilling up to 26 mm in concrete, 13 mm in steel and 30 mm in wood, with an SDS chuck system. Supplied with 47 accessory pieces, masonry drill bits, screwdriver bits and a 51-piece impact bit set, two 4.0 Ah batteries (FBLI 20021) and a charger (FCLI 20411), packed in a case. A complete kit for drilling, drywall and concrete work.",
+     "meta_description": "Cordless 20 V 3-piece combo kit: impact drill, drywall screwdriver and 2.5 J rotary hammer, with two batteries, charger and case.",
+     "meta_keywords": "cordless combo kit, impact drill, drywall screwdriver, rotary hammer, 20 V, COSLI250591",
+     "meta_title": "Cordless 3-Piece Combo Kit 20 V COSLI250591",
+     "name": "Cordless 3-Piece Combo Kit 20 V COSLI250591",
+     "short_description": "Cordless 20 V 3-piece combo kit: impact drill, drywall screwdriver and rotary hammer, with two batteries and charger."
+    },
+    "fr": {
+     "description": "Kit combiné sans fil 3 pièces COSLI250591, alimenté par des batteries 20 V et comprenant une perceuse à percussion compacte sans balais (CIDLI 206681) au couple de 66 Nm et jusqu’à 2000 tr/min, un visseur pour cloisons sèches sans fil (CDSLI 20428) jusqu’à 4200 tr/min, avec embout hexagonal de 6,35 mm pour des vis jusqu’à 4,2 mm de diamètre, et un marteau perforateur sans fil (CRHLI 20268) avec une énergie de frappe de 2,5 J et un perçage jusqu’à 26 mm dans le béton, 13 mm dans l’acier et 30 mm dans le bois, avec système de mandrin SDS. Livré avec 47 accessoires, des forets à maçonnerie, des embouts de vissage et un ensemble de 51 embouts à chocs, deux batteries 4,0 Ah (FBLI 20021) et un chargeur (FCLI 20411), emballé dans un étui. Un kit complet pour le perçage, les cloisons sèches et le béton.",
+     "meta_description": "Kit combiné sans fil 20 V 3 pièces : perceuse à percussion, visseur pour cloisons sèches et perforateur 2,5 J, avec deux batteries, chargeur et étui.",
+     "meta_keywords": "kit combiné sans fil, perceuse à percussion, visseur cloisons sèches, marteau perforateur, 20 V, COSLI250591",
+     "meta_title": "Kit combiné sans fil 3 pièces 20 V COSLI250591",
+     "name": "Kit combiné sans fil 3 pièces 20 V COSLI250591",
+     "short_description": "Kit combiné sans fil 20 V 3 pièces : perceuse à percussion, visseur pour cloisons sèches et marteau perforateur, avec deux batteries et chargeur."
+    }
+   },
+   "sku": "bricolya-150595"
+  },
+  {
+   "bricolya_id": 150597,
+   "locales": {
+    "ar": {
+     "description": "طقم لاسلكي من 5 قطع COSLI250592، يعمل ببطارية 20 فولط ويجمع أدوات التلميع والصيانة: آلة تلميع لاسلكية (COPLI 202548) بسرعة 2500 دورة في الدقيقة وقرص تلميع 254 مم، وآلة تلميع لاسلكية (APLI 2018) بسرعة من 400 إلى 2500 دورة في الدقيقة وقرص 180 مم مع تحكم في السرعة، ومفتاح صدم لاسلكي (CIWLI 20401) بعزم تثبيت 400 نيوتن متر وعزم فك 550 نيوتن متر، ومصباح عمل لاسلكي (CWLI 2088) بثلاثة مستويات إضاءة حتى 2000 لومن تقريبا ورأس قابل للدوران 130 درجة، ومسدس حراري لاسلكي (HGLI 2003) بدرجة حرارة من 30 إلى 550 مئوية قابلة للضبط مع شاشة LCD. يأتي مع أغطية تلميع ومقابس وفوهات، وبطاريتين 4.0 أمبير ساعة (FBLI 20021) وشاحن (FCLI 20411)، في علبة ملونة. طقم متكامل لتلميع السيارات والعناية بها وأعمال الصيانة.",
+     "meta_description": "طقم لاسلكي 20 فولط من 5 قطع: آلتا تلميع، مفتاح صدم، مصباح عمل، مسدس حراري بشاشة LCD، مع بطاريتين وشاحن.",
+     "meta_keywords": "طقم لاسلكي, آلة تلميع, مفتاح صدم, مصباح عمل, مسدس حراري, 20 فولط, COSLI250592",
+     "meta_title": "طقم لاسلكي 20 فولط من 5 قطع COSLI250592",
+     "name": "طقم لاسلكي من 5 قطع 20 فولط COSLI250592",
+     "short_description": "طقم لاسلكي 20 فولط من 5 قطع: آلتا تلميع، مفتاح صدم، مصباح عمل ومسدس حراري، مع بطاريتين وشاحن."
+    },
+    "en": {
+     "description": "Cordless 5-piece combo kit COSLI250592, powered by 20 V batteries and combining polishing and maintenance tools: a cordless polisher (COPLI 202548) at 2500 rpm with a 254 mm polishing disc, a cordless polisher (APLI 2018) from 400 to 2500 rpm with a 180 mm pad and variable speed control, an impact wrench (CIWLI 20401) with 400 Nm fastening torque and 550 Nm nut-busting torque, a cordless work light (CWLI 2088) with three brightness levels up to around 2000 lumens and a lamp head that pivots through 130 degrees, and a cordless heat gun (HGLI 2003) with an adjustable temperature from 30 to 550 degrees Celsius and an LCD display for precise control. Supplied with polishing bonnets, sockets and nozzles, two 4.0 Ah batteries (FBLI 20021) and a charger (FCLI 20411), packed in a colour box. A complete kit for car polishing and care and for maintenance work.",
+     "meta_description": "Cordless 20 V 5-piece combo kit: two polishers, impact wrench, work light and LCD heat gun, with two batteries and charger.",
+     "meta_keywords": "cordless combo kit, polisher, impact wrench, work light, heat gun, 20 V, COSLI250592",
+     "meta_title": "Cordless 5-Piece Combo Kit 20 V COSLI250592",
+     "name": "Cordless 5-Piece Combo Kit 20 V COSLI250592",
+     "short_description": "Cordless 20 V 5-piece combo kit: two polishers, impact wrench, work light and heat gun, with two batteries and charger."
+    },
+    "fr": {
+     "description": "Kit combiné sans fil 5 pièces COSLI250592, alimenté par des batteries 20 V et réunissant des outils de polissage et d’entretien : une polisseuse sans fil (COPLI 202548) à 2500 tr/min avec disque de polissage de 254 mm, une polisseuse sans fil (APLI 2018) de 400 à 2500 tr/min avec tampon de 180 mm et variateur de vitesse, une clé à chocs (CIWLI 20401) avec 400 Nm de couple de serrage et 550 Nm de couple de desserrage, une lampe de travail sans fil (CWLI 2088) avec trois niveaux de luminosité jusqu’à environ 2000 lumens et une tête pivotante à 130 degrés, et un pistolet thermique sans fil (HGLI 2003) à température réglable de 30 à 550 degrés Celsius avec écran LCD pour un contrôle précis. Livré avec des bonnets de polissage, des douilles et des buses, deux batteries 4,0 Ah (FBLI 20021) et un chargeur (FCLI 20411), emballé dans une boîte de couleur. Un kit complet pour le polissage et l’entretien automobile et pour les travaux de maintenance.",
+     "meta_description": "Kit combiné sans fil 20 V 5 pièces : deux polisseuses, clé à chocs, lampe de travail et pistolet thermique LCD, avec deux batteries et chargeur.",
+     "meta_keywords": "kit combiné sans fil, polisseuse, clé à chocs, lampe de travail, pistolet thermique, 20 V, COSLI250592",
+     "meta_title": "Kit combiné sans fil 5 pièces 20 V COSLI250592",
+     "name": "Kit combiné sans fil 5 pièces 20 V COSLI250592",
+     "short_description": "Kit combiné sans fil 20 V 5 pièces : deux polisseuses, clé à chocs, lampe de travail et pistolet thermique, avec deux batteries et chargeur."
+    }
+   },
+   "sku": "bricolya-150597"
+  },
+  {
+   "bricolya_id": 150599,
+   "locales": {
+    "ar": {
+     "description": "غسالة ضغط لاسلكية CPWLI20362 تعمل ببطارية 20 فولط، بضغط أقصى 24.8 بار وتدفق 2.8 لتر في الدقيقة مع نظام إيقاف تلقائي. عملية وسهلة الحمل لغسل السيارات والدراجات والشرفات والأثاث الخارجي بدون سلك وبدون مصدر ماء مضغوط. تأتي مع مسدس رش، وخرطوم دخول ماء 6 أمتار بموصل سريع، ومنتج رغوة 300 مل، وموصل شفط ذاتي، وحقيبة حمل، وبطارية 2.0 أمبير ساعة (FBLI 20011) وشاحن (FCLI 2001)، في علبة ملونة.",
+     "meta_description": "غسالة ضغط لاسلكية 20 فولط، ضغط 24.8 بار، تدفق 2.8 لتر في الدقيقة، مع خرطوم 6 أمتار وبطارية 2.0 أمبير ساعة وشاحن.",
+     "meta_keywords": "غسالة ضغط لاسلكية, 20 فولط, 24.8 بار, غسل سيارات, CPWLI20362",
+     "meta_title": "غسالة ضغط لاسلكية 20 فولط CPWLI20362",
+     "name": "غسالة ضغط لاسلكية 20 فولط CPWLI20362",
+     "short_description": "غسالة ضغط لاسلكية 20 فولط، ضغط أقصى 24.8 بار وتدفق 2.8 لتر في الدقيقة، مع بطارية وشاحن."
+    },
+    "en": {
+     "description": "Cordless pressure washer CPWLI20362, powered by a 20 V battery, with a maximum pressure of 24.8 bar, a flow of 2.8 litres per minute and an automatic stop system. Practical and easy to carry for washing cars, bikes, terraces and outdoor furniture without a cord and without a pressurised water supply. Supplied with a spray gun, a 6 m water inlet hose with quick connector, a 300 ml foam producer, a self-priming connector, a carry bag, a 2.0 Ah battery (FBLI 20011) and a charger (FCLI 2001), packed in a colour box.",
+     "meta_description": "Cordless pressure washer 20 V, 24.8 bar pressure, 2.8 litres per minute flow, with 6 m hose, 2.0 Ah battery and charger.",
+     "meta_keywords": "cordless pressure washer, 20 V, 24.8 bar, car wash, CPWLI20362",
+     "meta_title": "Cordless Pressure Washer 20 V CPWLI20362",
+     "name": "Cordless Pressure Washer 20 V CPWLI20362",
+     "short_description": "Cordless pressure washer 20 V, maximum pressure 24.8 bar and flow 2.8 litres per minute, with battery and charger."
+    },
+    "fr": {
+     "description": "Nettoyeur haute pression sans fil CPWLI20362, alimenté par une batterie 20 V, avec une pression maximale de 24,8 bar, un débit de 2,8 litres par minute et un système d’arrêt automatique. Pratique et facile à transporter pour laver voitures, vélos, terrasses et mobilier d’extérieur sans câble et sans arrivée d’eau sous pression. Livré avec un pistolet de pulvérisation, un tuyau d’entrée d’eau de 6 m avec connecteur rapide, un producteur de mousse de 300 ml, un connecteur d’auto-aspiration, un sac de transport, une batterie 2,0 Ah (FBLI 20011) et un chargeur (FCLI 2001), emballé dans une boîte de couleur.",
+     "meta_description": "Nettoyeur haute pression sans fil 20 V, pression 24,8 bar, débit 2,8 litres par minute, avec tuyau de 6 m, batterie 2,0 Ah et chargeur.",
+     "meta_keywords": "nettoyeur haute pression sans fil, 20 V, 24,8 bar, lavage auto, CPWLI20362",
+     "meta_title": "Nettoyeur haute pression sans fil 20 V CPWLI20362",
+     "name": "Nettoyeur haute pression sans fil 20 V CPWLI20362",
+     "short_description": "Nettoyeur haute pression sans fil 20 V, pression maximale 24,8 bar et débit 2,8 litres par minute, avec batterie et chargeur."
+    }
+   },
+   "sku": "bricolya-150599"
+  },
+  {
+   "bricolya_id": 150603,
+   "locales": {
+    "ar": {
+     "description": "آلة صنفرة مدارية عشوائية لاسلكية CROSLI20021 بمحرك بدون فحمات وبطارية 20 فولط، بسرعة من 8000 إلى 13000 دورة في الدقيقة وقاعدة 125 مم (5 بوصات). تمنح صنفرة ناعمة ومتساوية على الخشب والطلاء والأسطح المعدنية، مع تحكم مريح في اليد. تأتي مع 5 أوراق صنفرة، وبطارية 2.0 أمبير ساعة (FBLI 20011) وشاحن (FCLI 2001)، في علبة ملونة. مثالية لتشطيب الأثاث وتجهيز الأسطح قبل الطلاء.",
+     "meta_description": "آلة صنفرة مدارية لاسلكية بدون فحمات 20 فولط، سرعة 8000 إلى 13000 دورة في الدقيقة، قاعدة 125 مم، مع بطارية وشاحن.",
+     "meta_keywords": "آلة صنفرة, صنفرة مدارية, لاسلكية, بدون فحمات, 20 فولط, CROSLI20021",
+     "meta_title": "آلة صنفرة مدارية لاسلكية 20 فولط CROSLI20021",
+     "name": "آلة صنفرة مدارية عشوائية لاسلكية 20 فولط CROSLI20021",
+     "short_description": "آلة صنفرة مدارية لاسلكية بدون فحمات، 20 فولط، سرعة 8000 إلى 13000 دورة في الدقيقة وقاعدة 125 مم."
+    },
+    "en": {
+     "description": "Cordless random orbital sander CROSLI20021 with a brushless motor and a 20 V battery, running at 8000 to 13000 rpm with a 125 mm (5 inch) base. It gives a smooth, even sanding finish on wood, paint and metal surfaces, with comfortable handling. Supplied with 5 sandpaper sheets, a 2.0 Ah battery (FBLI 20011) and a charger (FCLI 2001), packed in a colour box. Ideal for finishing furniture and preparing surfaces before painting.",
+     "meta_description": "Cordless brushless random orbital sander 20 V, 8000 to 13000 rpm, 125 mm base, with battery and charger.",
+     "meta_keywords": "orbital sander, random orbital sander, cordless, brushless, 20 V, CROSLI20021",
+     "meta_title": "Cordless Random Orbital Sander 20 V CROSLI20021",
+     "name": "Cordless Random Orbital Sander 20 V CROSLI20021",
+     "short_description": "Cordless brushless random orbital sander, 20 V, 8000 to 13000 rpm and 125 mm base."
+    },
+    "fr": {
+     "description": "Ponceuse orbitale aléatoire sans fil CROSLI20021 avec moteur sans balais et batterie 20 V, fonctionnant de 8000 à 13000 tr/min avec un plateau de 125 mm (5 pouces). Elle offre un ponçage lisse et régulier sur le bois, la peinture et les surfaces métalliques, avec une prise en main confortable. Livrée avec 5 feuilles de papier de verre, une batterie 2,0 Ah (FBLI 20011) et un chargeur (FCLI 2001), emballée dans une boîte de couleur. Idéale pour la finition des meubles et la préparation des surfaces avant peinture.",
+     "meta_description": "Ponceuse orbitale aléatoire sans fil sans balais 20 V, 8000 à 13000 tr/min, plateau 125 mm, avec batterie et chargeur.",
+     "meta_keywords": "ponceuse orbitale, ponceuse aléatoire, sans fil, sans balais, 20 V, CROSLI20021",
+     "meta_title": "Ponceuse orbitale aléatoire sans fil 20 V CROSLI20021",
+     "name": "Ponceuse orbitale aléatoire sans fil 20 V CROSLI20021",
+     "short_description": "Ponceuse orbitale aléatoire sans fil sans balais, 20 V, 8000 à 13000 tr/min et plateau de 125 mm."
+    }
+   },
+   "sku": "bricolya-150603"
+  },
+  {
+   "bricolya_id": 150605,
+   "locales": {
+    "ar": {
+     "description": "مفك لاسلكي CSDLI04062 يعمل ببطارية 4 فولط، بمقبض سداسي 1/4 بوصة وسرعة 240 دورة في الدقيقة وعزم أقصى 5 نيوتن متر. صغير وخفيف ومريح لأعمال الفك والتثبيت الدقيقة في المنزل، مع ضوء عمل مدمج ومؤشر مستوى الشحن. يشحن عبر كابل USB من نوع C (الكابل يباع بشكل منفصل). يأتي مع 40 رأس مفك CrV بطول 25 مم مع حامل، ورأس 50 مم ورأس 74 مم وموصل، في علبة بلاستيكية.",
+     "meta_description": "مفك لاسلكي 4 فولط، عزم 5 نيوتن متر، سرعة 240 دورة في الدقيقة، شحن USB نوع C، مع 40 رأس مفك.",
+     "meta_keywords": "مفك لاسلكي, 4 فولط, USB نوع C, رؤوس مفك, CSDLI04062",
+     "meta_title": "مفك لاسلكي 4 فولط CSDLI04062",
+     "name": "مفك لاسلكي 4 فولط CSDLI04062",
+     "short_description": "مفك لاسلكي 4 فولط، مقبض سداسي 1/4 بوصة وعزم أقصى 5 نيوتن متر، مع ضوء عمل وشحن USB نوع C."
+    },
+    "en": {
+     "description": "Cordless screwdriver CSDLI04062, powered by a 4 V battery, with a 1/4 inch hex shank, 240 rpm speed and 5 Nm maximum torque. Small, light and handy for precise screwing and unscrewing jobs around the home, with a built-in work light and a charge level indicator. It charges via a USB type-C cable (cable sold separately). Supplied with 40 CrV 25 mm bits plus a holder, one 50 mm bit, one 74 mm bit and a connector, packed in a plastic box.",
+     "meta_description": "Cordless screwdriver 4 V, 5 Nm torque, 240 rpm, USB type-C charging, with 40 screwdriver bits.",
+     "meta_keywords": "cordless screwdriver, 4 V, USB type-C, screwdriver bits, CSDLI04062",
+     "meta_title": "Cordless Screwdriver 4 V CSDLI04062",
+     "name": "Cordless Screwdriver 4 V CSDLI04062",
+     "short_description": "Cordless screwdriver 4 V, 1/4 inch hex shank and 5 Nm maximum torque, with work light and USB type-C charging."
+    },
+    "fr": {
+     "description": "Tournevis sans fil CSDLI04062, alimenté par une batterie 4 V, avec une tige hexagonale de 1/4 de pouce, une vitesse de 240 tr/min et un couple maximal de 5 Nm. Petit, léger et pratique pour les travaux de vissage et de dévissage précis à la maison, avec une lampe de travail intégrée et un indicateur de niveau de charge. Il se recharge via un câble USB type C (câble vendu séparément). Livré avec 40 embouts CrV de 25 mm et un support, un embout de 50 mm, un embout de 74 mm et un connecteur, emballé dans une boîte en plastique.",
+     "meta_description": "Tournevis sans fil 4 V, couple 5 Nm, 240 tr/min, charge USB type C, avec 40 embouts de vissage.",
+     "meta_keywords": "tournevis sans fil, 4 V, USB type C, embouts de vissage, CSDLI04062",
+     "meta_title": "Tournevis sans fil 4 V CSDLI04062",
+     "name": "Tournevis sans fil 4 V CSDLI04062",
+     "short_description": "Tournevis sans fil 4 V, tige hexagonale 1/4 de pouce et couple maximal de 5 Nm, avec lampe de travail et charge USB type C."
+    }
+   },
+   "sku": "bricolya-150605"
+  },
+  {
+   "bricolya_id": 150607,
+   "locales": {
+    "ar": {
+     "description": "مفك لاسلكي CSDLI08025 يعمل ببطارية 8 فولط، بمقبض سداسي 6.35 مم (1/4 بوصة) وسرعة 220 دورة في الدقيقة وعزم أقصى 6 نيوتن متر وإعدادات عزم 15+1. مقبضه قابل للضبط في وضعيتين ليناسب العمل في الأماكن الضيقة، مع ضوء LED مدمج. يشحن عبر كابل USB من نوع C (الكابل يباع بشكل منفصل). يأتي مع 10 رؤوس CrV بطول 25 مم مع حامل، وموصل 60 مم، و4 مثاقب HSS بمقبض سداسي، ورأس PH2 ورأس 6 مم، في علبة بلاستيكية. أداة عملية لأعمال التجميع والإصلاح اليومية.",
+     "meta_description": "مفك لاسلكي 8 فولط، عزم 6 نيوتن متر، سرعة 220 دورة في الدقيقة، مقبض قابل للضبط، شحن USB نوع C، مع رؤوس ومثاقب.",
+     "meta_keywords": "مفك لاسلكي, 8 فولط, USB نوع C, مقبض قابل للضبط, CSDLI08025",
+     "meta_title": "مفك لاسلكي 8 فولط CSDLI08025",
+     "name": "مفك لاسلكي 8 فولط CSDLI08025",
+     "short_description": "مفك لاسلكي 8 فولط، مقبض سداسي 6.35 مم وعزم أقصى 6 نيوتن متر، مع مقبض قابل للضبط وشحن USB نوع C."
+    },
+    "en": {
+     "description": "Cordless screwdriver CSDLI08025, powered by an 8 V battery, with a 6.35 mm (1/4 inch) hex shank, 220 rpm speed, 6 Nm maximum torque and 15+1 torque settings. Its handle adjusts to two positions to suit work in tight spaces, with a built-in LED light. It charges via a USB type-C cable (cable sold separately). Supplied with 10 CrV 25 mm bits plus a holder, a 60 mm connector, 4 HSS drill bits with hex shanks, one CRV PH2 bit and one CRV 6 bit, packed in a plastic box. A practical tool for everyday assembly and repair jobs.",
+     "meta_description": "Cordless screwdriver 8 V, 6 Nm torque, 220 rpm, adjustable handle, USB type-C charging, with bits and drill bits.",
+     "meta_keywords": "cordless screwdriver, 8 V, USB type-C, adjustable handle, CSDLI08025",
+     "meta_title": "Cordless Screwdriver 8 V CSDLI08025",
+     "name": "Cordless Screwdriver 8 V CSDLI08025",
+     "short_description": "Cordless screwdriver 8 V, 6.35 mm hex shank and 6 Nm maximum torque, with adjustable handle and USB type-C charging."
+    },
+    "fr": {
+     "description": "Tournevis sans fil CSDLI08025, alimenté par une batterie 8 V, avec une tige hexagonale de 6,35 mm (1/4 de pouce), une vitesse de 220 tr/min, un couple maximal de 6 Nm et des réglages de couple 15+1. Sa poignée se règle sur deux positions pour s’adapter au travail dans les espaces étroits, avec une lampe LED intégrée. Il se recharge via un câble USB type C (câble vendu séparément). Livré avec 10 embouts CrV de 25 mm et un support, un connecteur de 60 mm, 4 forets HSS à tige hexagonale, un embout CRV PH 2 et un embout CRV 6, emballé dans une boîte en plastique. Un outil pratique pour les travaux d’assemblage et de réparation du quotidien.",
+     "meta_description": "Tournevis sans fil 8 V, couple 6 Nm, 220 tr/min, poignée réglable, charge USB type C, avec embouts et forets.",
+     "meta_keywords": "tournevis sans fil, 8 V, USB type C, poignée réglable, CSDLI08025",
+     "meta_title": "Tournevis sans fil 8 V CSDLI08025",
+     "name": "Tournevis sans fil 8 V CSDLI08025",
+     "short_description": "Tournevis sans fil 8 V, tige hexagonale 6,35 mm et couple maximal de 6 Nm, avec poignée réglable et charge USB type C."
+    }
+   },
+   "sku": "bricolya-150607"
+  },
+  {
+   "bricolya_id": 150613,
+   "locales": {
+    "ar": {
+     "description": "أداة حديقة لاسلكية متعددة الوظائف CSTLI2040386 بمحرك بدون فحمات وبطارية 40 فولط (20 فولط + 20 فولط)، تجمع 4 وظائف في أداة واحدة: مقص عشب، وقاطع شجيرات، ومقص سياج على عمود، ومنشار على عمود. قاطع الشجيرات بشفرة قطر قطع 255 مم وخط قطع 380 مم، ومقص السياج بشفرة 38 سم، والمنشار بسلسلة 8 بوصات وسرعة 15 مترا في الثانية وتزييت تلقائي للسلسلة وخزان زيت 120 مل. تأتي مع رأس قطع وشفرة وسلسلة وغطاء وحزام كتف، وبطاريتين 4.0 أمبير ساعة (FBLI 20021) وشاحن (FCLI 2034)، في علبة ملونة. الحل الكامل للعناية بالحديقة بدون أسلاك.",
+     "meta_description": "أداة حديقة لاسلكية 40 فولط متعددة الوظائف 4 في 1: مقص عشب، قاطع شجيرات، مقص سياج، منشار عمود، مع بطاريتين وشاحن.",
+     "meta_keywords": "أداة حديقة لاسلكية, متعددة الوظائف, 40 فولط, مقص عشب, منشار عمود, CSTLI2040386",
+     "meta_title": "أداة حديقة لاسلكية متعددة الوظائف 40 فولط CSTLI2040386",
+     "name": "أداة حديقة لاسلكية متعددة الوظائف 40 فولط CSTLI2040386",
+     "short_description": "أداة حديقة لاسلكية بدون فحمات 40 فولط، 4 وظائف في 1: مقص عشب، قاطع شجيرات، مقص سياج ومنشار عمود."
+    },
+    "en": {
+     "description": "Cordless multi-function garden tool CSTLI2040386 with a brushless motor and a 40 V battery (20 V + 20 V), combining 4 functions in one tool: grass trimmer, brush cutter, pole hedge trimmer and pole saw. The brush cutter has a 255 mm blade cutting diameter and a 380 mm trimming diameter, the hedge trimmer has a 38 cm blade, and the pole saw has an 8 inch bar, a chain speed of 15 metres per second, automatic chain lubrication and a 120 ml oil tank. Supplied with a cutting head, blade, chain, bar cover, shoulder strap, two 4.0 Ah batteries (FBLI 20021) and a charger (FCLI 2034), packed in a colour box. The complete cordless solution for garden care.",
+     "meta_description": "Cordless 40 V multi-function garden tool 4 in 1: grass trimmer, brush cutter, hedge trimmer and pole saw, with two batteries and charger.",
+     "meta_keywords": "cordless garden tool, multi-function, 40 V, grass trimmer, pole saw, CSTLI2040386",
+     "meta_title": "Cordless Multi-Function Garden Tool 40 V CSTLI2040386",
+     "name": "Cordless Multi-Function Garden Tool 40 V CSTLI2040386",
+     "short_description": "Cordless brushless multi-function garden tool 40 V, 4 functions in 1: grass trimmer, brush cutter, hedge trimmer and pole saw."
+    },
+    "fr": {
+     "description": "Outil de jardinage multifonctions sans fil CSTLI2040386 avec moteur sans balais et batterie 40 V (20 V + 20 V), réunissant 4 fonctions dans un seul outil : coupe-bordures, débroussailleuse, taille-haies sur perche et scie sur perche. La débroussailleuse a un diamètre de coupe de lame de 255 mm et un diamètre de coupe au fil de 380 mm, le taille-haies a une lame de 38 cm, et la scie sur perche a une barre de 8 pouces, une vitesse de chaîne de 15 mètres par seconde, une lubrification automatique de la chaîne et un réservoir d’huile de 120 ml. Livré avec une tête de coupe, une lame, une chaîne, un couvre-barre, une bandoulière, deux batteries 4,0 Ah (FBLI 20021) et un chargeur (FCLI 2034), emballé dans une boîte de couleur. La solution complète sans fil pour l’entretien du jardin.",
+     "meta_description": "Outil de jardinage multifonctions sans fil 40 V 4 en 1 : coupe-bordures, débroussailleuse, taille-haies et scie sur perche, avec deux batteries et chargeur.",
+     "meta_keywords": "outil de jardinage sans fil, multifonctions, 40 V, coupe-bordures, scie sur perche, CSTLI2040386",
+     "meta_title": "Outil de jardinage multifonctions sans fil 40 V CSTLI2040386",
+     "name": "Outil de jardinage multifonctions sans fil 40 V CSTLI2040386",
+     "short_description": "Outil de jardinage multifonctions sans fil sans balais 40 V, 4 fonctions en 1 : coupe-bordures, débroussailleuse, taille-haies sur perche et scie sur perche."
+    }
+   },
+   "sku": "bricolya-150613"
+  },
+  {
+   "bricolya_id": 150615,
+   "locales": {
+    "ar": {
+     "description": "مكنسة لاسلكية CVLI2026 تعمل ببطارية 12 فولط، بسعة غبار 0.5 لتر وضغط شفط أكثر من 7 كيلو باسكال. صغيرة وخفيفة لتنظيف السيارة والأثاث والزوايا الضيقة، وتشحن عبر USB من نوع C بنظام شحن 5 فولط و2 أمبير. تأتي مع شاحن وفوهة للشقوق وفرشاة غبار بشعيرات ناعمة، في علبة ملونة.",
+     "meta_description": "مكنسة لاسلكية 12 فولط، سعة غبار 0.5 لتر، ضغط شفط أكثر من 7 كيلو باسكال، شحن USB نوع C، مع فوهة وفرشاة.",
+     "meta_keywords": "مكنسة لاسلكية, مكنسة سيارة, 12 فولط, USB نوع C, CVLI2026",
+     "meta_title": "مكنسة لاسلكية 12 فولط CVLI2026",
+     "name": "مكنسة لاسلكية 12 فولط CVLI2026",
+     "short_description": "مكنسة لاسلكية 12 فولط، سعة غبار 0.5 لتر وضغط شفط أكثر من 7 كيلو باسكال، مع شحن USB نوع C."
+    },
+    "en": {
+     "description": "Cordless vacuum CVLI2026, powered by a 12 V battery, with a 0.5 litre dust capacity and suction pressure above 7 kPa. Small and light for cleaning the car, furniture and tight corners, charging via USB type-C with a 5 V 2 A charging system. Supplied with a charger, a crevice nozzle and a dust brush with soft bristles, packed in a colour box.",
+     "meta_description": "Cordless vacuum 12 V, 0.5 litre dust capacity, suction pressure above 7 kPa, USB type-C charging, with nozzle and brush.",
+     "meta_keywords": "cordless vacuum, car vacuum, 12 V, USB type-C, CVLI2026",
+     "meta_title": "Cordless Vacuum 12 V CVLI2026",
+     "name": "Cordless Vacuum 12 V CVLI2026",
+     "short_description": "Cordless vacuum 12 V, 0.5 litre dust capacity and suction pressure above 7 kPa, with USB type-C charging."
+    },
+    "fr": {
+     "description": "Aspirateur sans fil CVLI2026, alimenté par une batterie 12 V, avec une capacité de poussière de 0,5 litre et une pression d’aspiration supérieure à 7 kPa. Petit et léger pour nettoyer la voiture, les meubles et les coins étroits, il se recharge via USB type C avec un système de charge 5 V 2 A. Livré avec un chargeur, une buse pour fentes et une brosse à poussière à poils doux, emballé dans une boîte de couleur.",
+     "meta_description": "Aspirateur sans fil 12 V, capacité de poussière 0,5 litre, pression d’aspiration supérieure à 7 kPa, charge USB type C, avec buse et brosse.",
+     "meta_keywords": "aspirateur sans fil, aspirateur voiture, 12 V, USB type C, CVLI2026",
+     "meta_title": "Aspirateur sans fil 12 V CVLI2026",
+     "name": "Aspirateur sans fil 12 V CVLI2026",
+     "short_description": "Aspirateur sans fil 12 V, capacité de poussière 0,5 litre et pression d’aspiration supérieure à 7 kPa, avec charge USB type C."
+    }
+   },
+   "sku": "bricolya-150615"
+  },
+  {
+   "bricolya_id": 150617,
+   "locales": {
+    "ar": {
+     "description": "مصباح عمل لاسلكي CWLI2088 يعمل ببطارية 20 فولط، بقوة LED تبلغ 22.5 واط وإضاءة بثلاثة مستويات: عال حتى 2000 لومن تقريبا، ومتوسط 1400 لومن تقريبا، ومنخفض 800 لومن تقريبا. رأسه قابل للدوران حتى 130 درجة لتوجيه الضوء حيث تحتاجه، مع مقبض مريح بقبضة ناعمة وخطاف معدني للتعليق. يأتي مع بطارية 2.0 أمبير ساعة (FBLI 20011) وشاحن (FCLI 2001)، في علبة ملونة. إضاءة قوية ومتنقلة للورشة والمواقع وأعمال الإصلاح الليلية.",
+     "meta_description": "مصباح عمل لاسلكي 20 فولط، LED بقوة 22.5 واط، حتى 2000 لومن تقريبا، 3 مستويات إضاءة، رأس قابل للدوران 130 درجة، مع بطارية وشاحن.",
+     "meta_keywords": "مصباح عمل لاسلكي, LED, 20 فولط, 2000 لومن, CWLI2088",
+     "meta_title": "مصباح عمل لاسلكي 20 فولط CWLI2088",
+     "name": "مصباح عمل لاسلكي 20 فولط CWLI2088",
+     "short_description": "مصباح عمل لاسلكي 20 فولط، LED بقوة 22.5 واط وإضاءة حتى 2000 لومن تقريبا، مع بطارية وشاحن."
+    },
+    "en": {
+     "description": "Cordless work light CWLI2088, powered by a 20 V battery, with a 22.5 W LED and three brightness levels: high up to around 2000 lumens, medium around 1400 lumens and low around 800 lumens. Its lamp head pivots through 130 degrees to direct the light where it is needed, with an ergonomic soft-grip handle and a metal hanging hook. Supplied with a 2.0 Ah battery (FBLI 20011) and a charger (FCLI 2001), packed in a colour box. Strong, portable lighting for the workshop, the site and night repair work.",
+     "meta_description": "Cordless work light 20 V, 22.5 W LED, up to around 2000 lumens, 3 brightness levels, 130 degree pivoting head, with battery and charger.",
+     "meta_keywords": "cordless work light, LED, 20 V, 2000 lumens, CWLI2088",
+     "meta_title": "Cordless Work Light 20 V CWLI2088",
+     "name": "Cordless Work Light 20 V CWLI2088",
+     "short_description": "Cordless work light 20 V, 22.5 W LED and up to around 2000 lumens, with battery and charger."
+    },
+    "fr": {
+     "description": "Lampe de travail sans fil CWLI2088, alimentée par une batterie 20 V, avec une LED de 22,5 W et trois niveaux de luminosité : haut jusqu’à environ 2000 lumens, moyen environ 1400 lumens et faible environ 800 lumens. Sa tête de lampe pivote à 130 degrés pour diriger la lumière là où il faut, avec une poignée ergonomique à revêtement souple et un crochet métallique pour la suspendre. Livrée avec une batterie 2,0 Ah (FBLI 20011) et un chargeur (FCLI 2001), emballée dans une boîte de couleur. Un éclairage puissant et portable pour l’atelier, le chantier et les réparations nocturnes.",
+     "meta_description": "Lampe de travail sans fil 20 V, LED 22,5 W, jusqu’à environ 2000 lumens, 3 niveaux de luminosité, tête pivotante à 130 degrés, avec batterie et chargeur.",
+     "meta_keywords": "lampe de travail sans fil, LED, 20 V, 2000 lumens, CWLI2088",
+     "meta_title": "Lampe de travail sans fil 20 V CWLI2088",
+     "name": "Lampe de travail sans fil 20 V CWLI2088",
+     "short_description": "Lampe de travail sans fil 20 V, LED de 22,5 W et jusqu’à environ 2000 lumens, avec batterie et chargeur."
+    }
+   },
+   "sku": "bricolya-150617"
+  },
+  {
+   "bricolya_id": 150618,
+   "locales": {
+    "ar": {
+     "description": "مصباح عمل لاسلكي CWLI20881 يعمل ببطارية 20 فولط، بقوة LED تبلغ 22.5 واط وإضاءة بثلاثة مستويات: عال حتى 2000 لومن تقريبا، ومتوسط 1400 لومن تقريبا، ومنخفض 800 لومن تقريبا. رأسه قابل للدوران حتى 130 درجة لتوجيه الضوء حيث تحتاجه، مع مقبض مريح بقبضة ناعمة وخطاف معدني للتعليق. يأتي مع بطارية 2.0 أمبير ساعة (FBLI 20011) وشاحن (FCLI 2001)، في علبة ملونة. إضاءة قوية ومتنقلة للورشة والمواقع وأعمال الإصلاح الليلية.",
+     "meta_description": "مصباح عمل لاسلكي 20 فولط، LED بقوة 22.5 واط، حتى 2000 لومن تقريبا، 3 مستويات إضاءة، رأس قابل للدوران 130 درجة، مع بطارية وشاحن.",
+     "meta_keywords": "مصباح عمل لاسلكي, LED, 20 فولط, 2000 لومن, CWLI20881",
+     "meta_title": "مصباح عمل لاسلكي 20 فولط CWLI20881",
+     "name": "مصباح عمل لاسلكي 20 فولط CWLI20881",
+     "short_description": "مصباح عمل لاسلكي 20 فولط، LED بقوة 22.5 واط وإضاءة حتى 2000 لومن تقريبا، مع بطارية وشاحن."
+    },
+    "en": {
+     "description": "Cordless work light CWLI20881, powered by a 20 V battery, with a 22.5 W LED and three brightness levels: high up to around 2000 lumens, medium around 1400 lumens and low around 800 lumens. Its lamp head pivots through 130 degrees to direct the light where it is needed, with an ergonomic soft-grip handle and a metal hanging hook. Supplied with a 2.0 Ah battery (FBLI 20011) and a charger (FCLI 2001), packed in a colour box. Strong, portable lighting for the workshop, the site and night repair work.",
+     "meta_description": "Cordless work light 20 V, 22.5 W LED, up to around 2000 lumens, 3 brightness levels, 130 degree pivoting head, with battery and charger.",
+     "meta_keywords": "cordless work light, LED, 20 V, 2000 lumens, CWLI20881",
+     "meta_title": "Cordless Work Light 20 V CWLI20881",
+     "name": "Cordless Work Light 20 V CWLI20881",
+     "short_description": "Cordless work light 20 V, 22.5 W LED and up to around 2000 lumens, with battery and charger."
+    },
+    "fr": {
+     "description": "Lampe de travail sans fil CWLI20881, alimentée par une batterie 20 V, avec une LED de 22,5 W et trois niveaux de luminosité : haut jusqu’à environ 2000 lumens, moyen environ 1400 lumens et faible environ 800 lumens. Sa tête de lampe pivote à 130 degrés pour diriger la lumière là où il faut, avec une poignée ergonomique à revêtement souple et un crochet métallique pour la suspendre. Livrée avec une batterie 2,0 Ah (FBLI 20011) et un chargeur (FCLI 2001), emballée dans une boîte de couleur. Un éclairage puissant et portable pour l’atelier, le chantier et les réparations nocturnes.",
+     "meta_description": "Lampe de travail sans fil 20 V, LED 22,5 W, jusqu’à environ 2000 lumens, 3 niveaux de luminosité, tête pivotante à 130 degrés, avec batterie et chargeur.",
+     "meta_keywords": "lampe de travail sans fil, LED, 20 V, 2000 lumens, CWLI20881",
+     "meta_title": "Lampe de travail sans fil 20 V CWLI20881",
+     "name": "Lampe de travail sans fil 20 V CWLI20881",
+     "short_description": "Lampe de travail sans fil 20 V, LED de 22,5 W et jusqu’à environ 2000 lumens, avec batterie et chargeur."
+    }
+   },
+   "sku": "bricolya-150618"
+  },
+  {
+   "bricolya_id": 150626,
+   "locales": {
+    "ar": {
+     "description": "طقم اختبار كهربائي DM3068 من 3 قطع: مقياس كماشة رقمي للتيار المتردد، ومقياس متعدد رقمي، وكاشف جهد التيار المتردد. طقم عملي للكهربائيين والفنيين لقياس التيار والجهد والكشف عن وجود الجهد قبل العمل، مع أسلاك اختبار و6 بطاريات AAA، في تغليف بلاستيكي مزدوج.",
+     "meta_description": "طقم اختبار كهربائي من 3 قطع: مقياس كماشة رقمي، مقياس متعدد رقمي، كاشف جهد تيار متردد، مع أسلاك اختبار وبطاريات AAA.",
+     "meta_keywords": "طقم اختبار كهربائي, مقياس كماشة, مقياس متعدد, كاشف جهد, DM3068",
+     "meta_title": "طقم اختبار كهربائي من 3 قطع DM3068",
+     "name": "طقم اختبار كهربائي من 3 قطع DM3068",
+     "short_description": "طقم اختبار كهربائي من 3 قطع: مقياس كماشة رقمي، مقياس متعدد رقمي وكاشف جهد تيار متردد."
+    },
+    "en": {
+     "description": "Electrical test kit DM3068, 3 pieces: a digital AC clamp meter, a digital multimeter and an AC voltage detector. A practical kit for electricians and technicians to measure current and voltage and to detect the presence of voltage before working, with test leads and 6 AAA batteries, packed in a double blister.",
+     "meta_description": "3-piece electrical test kit: digital clamp meter, digital multimeter and AC voltage detector, with test leads and AAA batteries.",
+     "meta_keywords": "electrical test kit, clamp meter, multimeter, voltage detector, DM3068",
+     "meta_title": "3-Piece Electrical Test Kit DM3068",
+     "name": "3-Piece Electrical Test Kit DM3068",
+     "short_description": "3-piece electrical test kit: digital AC clamp meter, digital multimeter and AC voltage detector."
+    },
+    "fr": {
+     "description": "Kit de test électrique DM3068, 3 pièces : un compteur à pince numérique AC, un multimètre numérique et un détecteur de tension AC. Un kit pratique pour les électriciens et les techniciens pour mesurer le courant et la tension et détecter la présence de tension avant de travailler, avec des cordons de test et 6 piles AAA, emballé en double blister.",
+     "meta_description": "Kit de test électrique 3 pièces : compteur à pince numérique, multimètre numérique et détecteur de tension AC, avec cordons de test et piles AAA.",
+     "meta_keywords": "kit de test électrique, compteur à pince, multimètre, détecteur de tension, DM3068",
+     "meta_title": "Kit de test électrique 3 pièces DM3068",
+     "name": "Kit de test électrique 3 pièces DM3068",
+     "short_description": "Kit de test électrique 3 pièces : compteur à pince numérique AC, multimètre numérique et détecteur de tension AC."
+    }
+   },
+   "sku": "bricolya-150626"
+  },
+  {
+   "bricolya_id": 150636,
+   "locales": {
+    "ar": {
+     "description": "قرص ماسي رطب DMD021152 بقطر 115 مم (4-1/2 بوصة) وثقب 22.2 مم وارتفاع شفرة 8 مم. مصمم للقطع الرطب النظيف والدقيق، في علبة ملونة. قرص عملي لأعمال القطع في الورشة والموقع.",
+     "meta_description": "قرص ماسي رطب 115 مم × 22.2 مم، ارتفاع شفرة 8 مم، للقطع الرطب.",
+     "meta_keywords": "قرص ماسي, قرص قطع, 115 مم, قطع رطب, DMD021152",
+     "meta_title": "قرص ماسي رطب 115 مم DMD021152",
+     "name": "قرص ماسي رطب 115 مم DMD021152",
+     "short_description": "قرص ماسي رطب 115 مم × 22.2 مم، ارتفاع شفرة 8 مم."
+    },
+    "en": {
+     "description": "Wet diamond disc DMD021152, 115 mm (4-1/2 inch) diameter, 22.2 mm bore and 8 mm blade height. Designed for clean, precise wet cutting, packed in a colour box. A practical disc for cutting jobs in the workshop and on site.",
+     "meta_description": "Wet diamond disc 115 mm x 22.2 mm, 8 mm blade height, for wet cutting.",
+     "meta_keywords": "diamond disc, cutting disc, 115 mm, wet cutting, DMD021152",
+     "meta_title": "Wet Diamond Disc 115 mm DMD021152",
+     "name": "Wet Diamond Disc 115 mm DMD021152",
+     "short_description": "Wet diamond disc 115 mm x 22.2 mm, 8 mm blade height."
+    },
+    "fr": {
+     "description": "Disque diamant humide DMD021152, de 115 mm (4-1/2 pouces) de diamètre, alésage de 22,2 mm et hauteur de lame de 8 mm. Conçu pour une coupe humide propre et précise, emballé dans une boîte de couleur. Un disque pratique pour les travaux de coupe à l’atelier comme sur chantier.",
+     "meta_description": "Disque diamant humide 115 mm x 22,2 mm, hauteur de lame 8 mm, pour la coupe humide.",
+     "meta_keywords": "disque diamant, disque de coupe, 115 mm, coupe humide, DMD021152",
+     "meta_title": "Disque diamant humide 115 mm DMD021152",
+     "name": "Disque diamant humide 115 mm DMD021152",
+     "short_description": "Disque diamant humide 115 mm x 22,2 mm, hauteur de lame 8 mm."
+    }
+   },
+   "sku": "bricolya-150636"
+  },
+  {
+   "bricolya_id": 150638,
+   "locales": {
+    "ar": {
+     "description": "قرص ماسي توربو DMD032302 بقطر 230 مم (9 بوصات) وثقب 22.2 مم وارتفاع شفرة 10 مم. مصمم للقطع القوي والسريع في مواد البناء، في تغليف بطاقة ملونة. قرص متين لأعمال القطع في الورشة والموقع.",
+     "meta_description": "قرص ماسي توربو 230 مم × 22.2 مم، ارتفاع شفرة 10 مم، للقطع القوي في مواد البناء.",
+     "meta_keywords": "قرص ماسي توربو, قرص قطع, 230 مم, DMD032302",
+     "meta_title": "قرص ماسي توربو 230 مم DMD032302",
+     "name": "قرص ماسي توربو 230 مم DMD032302",
+     "short_description": "قرص ماسي توربو 230 مم × 22.2 مم، ارتفاع شفرة 10 مم."
+    },
+    "en": {
+     "description": "Turbo diamond disc DMD032302, 230 mm (9 inch) diameter, 22.2 mm bore and 10 mm blade height. Designed for strong, fast cutting in building materials, packed on a colour card. A durable disc for cutting jobs in the workshop and on site.",
+     "meta_description": "Turbo diamond disc 230 mm x 22.2 mm, 10 mm blade height, for strong cutting in building materials.",
+     "meta_keywords": "turbo diamond disc, cutting disc, 230 mm, DMD032302",
+     "meta_title": "Turbo Diamond Disc 230 mm DMD032302",
+     "name": "Turbo Diamond Disc 230 mm DMD032302",
+     "short_description": "Turbo diamond disc 230 mm x 22.2 mm, 10 mm blade height."
+    },
+    "fr": {
+     "description": "Disque diamant turbo DMD032302, de 230 mm (9 pouces) de diamètre, alésage de 22,2 mm et hauteur de lame de 10 mm. Conçu pour une coupe puissante et rapide dans les matériaux de construction, emballé sur carte de couleur. Un disque robuste pour les travaux de coupe à l’atelier comme sur chantier.",
+     "meta_description": "Disque diamant turbo 230 mm x 22,2 mm, hauteur de lame 10 mm, pour une coupe puissante dans les matériaux de construction.",
+     "meta_keywords": "disque diamant turbo, disque de coupe, 230 mm, DMD032302",
+     "meta_title": "Disque diamant turbo 230 mm DMD032302",
+     "name": "Disque diamant turbo 230 mm DMD032302",
+     "short_description": "Disque diamant turbo 230 mm x 22,2 mm, hauteur de lame 10 mm."
+    }
+   },
+   "sku": "bricolya-150638"
+  },
+  {
+   "bricolya_id": 150640,
+   "locales": {
+    "ar": {
+     "description": "قرص ماسي فائق النحافة DMD082301HT بقطر 230 مم (9 بوصات) وثقب 22.2 مم، وارتفاع شفرة 10 مم وسماكة شفرة 2 مم وسماكة مصفوفة 1.4 مم، من مادة 75Cr1 مع لوحة تثبيت. نحافته الفائقة تمنح قطعا نظيفا ودقيقا مع إزالة أقل للمادة، في تغليف بلاستيكي مزدوج.",
+     "meta_description": "قرص ماسي فائق النحافة 230 مم × 22.2 مم، سماكة شفرة 2 مم، مادة 75Cr1، للقطع النظيف والدقيق.",
+     "meta_keywords": "قرص ماسي, فائق النحافة, 230 مم, DMD082301HT",
+     "meta_title": "قرص ماسي فائق النحافة 230 مم DMD082301HT",
+     "name": "قرص ماسي فائق النحافة 230 مم DMD082301HT",
+     "short_description": "قرص ماسي فائق النحافة 230 مم × 22.2 مم، ارتفاع شفرة 10 مم وسماكة 2 مم."
+    },
+    "en": {
+     "description": "Ultra-thin diamond disc DMD082301HT, 230 mm (9 inch) diameter, 22.2 mm bore, 10 mm blade height, 2 mm blade thickness and 1.4 mm matrix thickness, made of 75Cr1 steel with a mounting plate. Its ultra-thin profile gives a clean, precise cut with less material removal, packed in a double blister.",
+     "meta_description": "Ultra-thin diamond disc 230 mm x 22.2 mm, 2 mm blade thickness, 75Cr1 steel, for clean precise cutting.",
+     "meta_keywords": "diamond disc, ultra-thin, 230 mm, DMD082301HT",
+     "meta_title": "Ultra-Thin Diamond Disc 230 mm DMD082301HT",
+     "name": "Ultra-Thin Diamond Disc 230 mm DMD082301HT",
+     "short_description": "Ultra-thin diamond disc 230 mm x 22.2 mm, 10 mm blade height and 2 mm thickness."
+    },
+    "fr": {
+     "description": "Disque diamant ultra fin DMD082301HT, de 230 mm (9 pouces) de diamètre, alésage de 22,2 mm, hauteur de lame de 10 mm, épaisseur de lame de 2 mm et épaisseur de matrice de 1,4 mm, en acier 75Cr1 avec plaque de montage. Son profil ultra fin offre une coupe propre et précise avec moins d’enlèvement de matière, emballé en double blister.",
+     "meta_description": "Disque diamant ultra fin 230 mm x 22,2 mm, épaisseur de lame 2 mm, acier 75Cr1, pour une coupe propre et précise.",
+     "meta_keywords": "disque diamant, ultra fin, 230 mm, DMD082301HT",
+     "meta_title": "Disque diamant ultra fin 230 mm DMD082301HT",
+     "name": "Disque diamant ultra fin 230 mm DMD082301HT",
+     "short_description": "Disque diamant ultra fin 230 mm x 22,2 mm, hauteur de lame 10 mm et épaisseur 2 mm."
+    }
+   },
+   "sku": "bricolya-150640"
+  },
+  {
+   "bricolya_id": 150642,
+   "locales": {
+    "ar": {
+     "description": "مثقاب كهربائي ED55038 يعمل بتيار 220-240 فولط بتردد 50 أو 60 هرتز، بقوة دخول 550 واط وسرعة من 0 إلى 3300 دورة في الدقيقة وسعة حفر قصوى 10 مم. مع تحكم متغير في السرعة ومفتاح أمامي وخلفي، يمنح تحكما جيدا في الحفر في الخشب والمعدن والبلاستيك. يأتي مع فرش كربون إضافية، في علبة ملونة. أداة موثوقة لأعمال الحفر اليومية في المنزل والورشة.",
+     "meta_description": "مثقاب كهربائي 550 واط، سرعة حتى 3300 دورة في الدقيقة، سعة حفر 10 مم، تحكم متغير في السرعة، مع فرش كربون إضافية.",
+     "meta_keywords": "مثقاب كهربائي, 550 واط, 3300 دورة في الدقيقة, ED55038",
+     "meta_title": "مثقاب كهربائي 550 واط ED55038",
+     "name": "مثقاب كهربائي 550 واط ED55038",
+     "short_description": "مثقاب كهربائي 550 واط، سرعة حتى 3300 دورة في الدقيقة وسعة حفر قصوى 10 مم."
+    },
+    "en": {
+     "description": "Electric drill ED55038, running on 220-240 V at 50 or 60 Hz, with 550 W input power, a speed of 0 to 3300 rpm and a maximum drilling capacity of 10 mm. With variable speed control and a forward and reverse switch, it gives good control when drilling wood, metal and plastic. Supplied with spare carbon brushes, packed in a colour box. A reliable tool for everyday drilling at home and in the workshop.",
+     "meta_description": "Electric drill 550 W, up to 3300 rpm, 10 mm drilling capacity, variable speed control, with spare carbon brushes.",
+     "meta_keywords": "electric drill, 550 W, 3300 rpm, ED55038",
+     "meta_title": "Electric Drill 550 W ED55038",
+     "name": "Electric Drill 550 W ED55038",
+     "short_description": "Electric drill 550 W, up to 3300 rpm and 10 mm maximum drilling capacity."
+    },
+    "fr": {
+     "description": "Perceuse électrique ED55038, fonctionnant sur 220-240 V à 50 ou 60 Hz, avec une puissance d’entrée de 550 W, une vitesse de 0 à 3300 tr/min et une capacité de perçage maximale de 10 mm. Avec commande de vitesse variable et interrupteur avant et arrière, elle offre un bon contrôle pour percer le bois, le métal et le plastique. Livrée avec des balais de carbone supplémentaires, emballée dans une boîte de couleur. Un outil fiable pour les perçages du quotidien à la maison comme à l’atelier.",
+     "meta_description": "Perceuse électrique 550 W, jusqu’à 3300 tr/min, capacité de perçage 10 mm, vitesse variable, avec balais de carbone supplémentaires.",
+     "meta_keywords": "perceuse électrique, 550 W, 3300 tr/min, ED55038",
+     "meta_title": "Perceuse électrique 550 W ED55038",
+     "name": "Perceuse électrique 550 W ED55038",
+     "short_description": "Perceuse électrique 550 W, jusqu’à 3300 tr/min et capacité de perçage maximale de 10 mm."
+    }
+   },
+   "sku": "bricolya-150642"
+  },
+  {
+   "bricolya_id": 150644,
+   "locales": {
+    "ar": {
+     "description": "بطارية ليثيوم أيون FBLI1620 بجهد 16 فولط وسعة 2.0 أمبير ساعة. بطارية واحدة تناسب كل أدوات نظام M16 المتعددة، فتغنيك عن بطاريات مختلفة لكل أداة. عملية وموثوقة لتشغيل مثاقبك وأدواتك اللاسلكية 16 فولط، في علبة ملونة.",
+     "meta_description": "بطارية ليثيوم أيون 16 فولط 2.0 أمبير ساعة، تناسب كل أدوات نظام M16.",
+     "meta_keywords": "بطارية ليثيوم أيون, 16 فولط, 2.0 أمبير ساعة, M16, FBLI1620",
+     "meta_title": "بطارية ليثيوم أيون 16 فولط 2.0 أمبير ساعة FBLI1620",
+     "name": "بطارية ليثيوم أيون 16 فولط 2.0 أمبير ساعة FBLI1620",
+     "short_description": "بطارية ليثيوم أيون 16 فولط 2.0 أمبير ساعة، تناسب كل أدوات نظام M16."
+    },
+    "en": {
+     "description": "Lithium-ion battery FBLI1620, 16 V and 2.0 Ah. One battery fits all the tools in the M16 multi-tool system, so there is no need for a different battery for each tool. Practical and reliable for powering your 16 V cordless drills and tools, packed in a colour box.",
+     "meta_description": "Lithium-ion battery 16 V 2.0 Ah, fits all M16 system tools.",
+     "meta_keywords": "lithium-ion battery, 16 V, 2.0 Ah, M16, FBLI1620",
+     "meta_title": "Lithium-Ion Battery 16 V 2.0 Ah FBLI1620",
+     "name": "Lithium-Ion Battery 16 V 2.0 Ah FBLI1620",
+     "short_description": "Lithium-ion battery 16 V 2.0 Ah, fits all M16 system tools."
+    },
+    "fr": {
+     "description": "Batterie lithium-ion FBLI1620, 16 V et 2,0 Ah. Une seule batterie convient à tous les outils du système multi-outils M16, sans besoin d’une batterie différente pour chaque outil. Pratique et fiable pour alimenter vos perceuses et outils sans fil 16 V, emballée dans une boîte de couleur.",
+     "meta_description": "Batterie lithium-ion 16 V 2,0 Ah, convient à tous les outils du système M16.",
+     "meta_keywords": "batterie lithium-ion, 16 V, 2,0 Ah, M16, FBLI1620",
+     "meta_title": "Batterie lithium-ion 16 V 2,0 Ah FBLI1620",
+     "name": "Batterie lithium-ion 16 V 2,0 Ah FBLI1620",
+     "short_description": "Batterie lithium-ion 16 V 2,0 Ah, convient à tous les outils du système M16."
+    }
+   },
+   "sku": "bricolya-150644"
+  },
+  {
+   "bricolya_id": 150648,
+   "locales": {
+    "ar": {
+     "description": "شاحن بطارية P20S مزدوج المنافذ FCLI2034، يعمل بتيار دخول 220-240 فولط بتردد 50 أو 60 هرتز، ويخرج 21 فولط بتيار 4 أمبير. يقبل بطاريتي P20S معا ويشحنهما في نفس الوقت عبر منفذين نشطين، فيوفر الوقت في الورشة. الحل العملي لإبقاء بطارياتك جاهزة دائما، في علبة ملونة.",
+     "meta_description": "شاحن بطارية P20S مزدوج المنافذ، دخول 220-240 فولط، خروج 21 فولط و4 أمبير، يشحن بطاريتين في نفس الوقت.",
+     "meta_keywords": "شاحن بطارية, P20S, منفذان, 21 فولط, 4 أمبير, FCLI2034",
+     "meta_title": "شاحن بطارية P20S مزدوج المنافذ FCLI2034",
+     "name": "شاحن بطارية P20S مزدوج المنافذ FCLI2034",
+     "short_description": "شاحن بطارية P20S مزدوج المنافذ، دخول 220-240 فولط، خروج 21 فولط و4 أمبير."
+    },
+    "en": {
+     "description": "P20S battery charger FCLI2034 with dual ports, running on 220-240 V input at 50 or 60 Hz and delivering 21 V output at 4 A. It accepts two P20S battery packs and charges them at the same time through two active battery ports, saving time in the workshop. The practical solution for keeping your batteries always ready, packed in a colour box.",
+     "meta_description": "P20S dual-port battery charger, 220-240 V input, 21 V and 4 A output, charges two batteries at the same time.",
+     "meta_keywords": "battery charger, P20S, dual port, 21 V, 4 A, FCLI2034",
+     "meta_title": "P20S Dual-Port Battery Charger FCLI2034",
+     "name": "P20S Dual-Port Battery Charger FCLI2034",
+     "short_description": "P20S dual-port battery charger, 220-240 V input, 21 V and 4 A output."
+    },
+    "fr": {
+     "description": "Chargeur de batterie P20S FCLI2034 à double port, fonctionnant sur une entrée 220-240 V à 50 ou 60 Hz et délivrant une sortie de 21 V à 4 A. Il accepte deux batteries P20S et les recharge simultanément grâce à deux ports actifs, ce qui fait gagner du temps à l’atelier. La solution pratique pour garder vos batteries toujours prêtes, emballé dans une boîte de couleur.",
+     "meta_description": "Chargeur de batterie P20S à double port, entrée 220-240 V, sortie 21 V et 4 A, recharge deux batteries en même temps.",
+     "meta_keywords": "chargeur de batterie, P20S, double port, 21 V, 4 A, FCLI2034",
+     "meta_title": "Chargeur de batterie P20S à double port FCLI2034",
+     "name": "Chargeur de batterie P20S à double port FCLI2034",
+     "short_description": "Chargeur de batterie P20S à double port, entrée 220-240 V, sortie 21 V et 4 A."
+    }
+   },
+   "sku": "bricolya-150648"
+  },
+  {
+   "bricolya_id": 150654,
+   "locales": {
+    "ar": {
+     "description": "مضخة ماء بالبنزين GWP412 بمنفذي شفط وتفريغ بقطر 100 مم (4 بوصات)، وتدفق أقصى 1500 لتر في الدقيقة، وارتفاع رفع أقصى 29 مترا، وارتفاع شفط أقصى 8 أمتار. تعمل بمحرك بنزين 7.5 حصان بسعة 223 سم مكعب وخزان وقود 3.6 لتر ونظام تشغيل بالسحب. قوية وموثوقة لنقل المياه في المزارع والمواقع وأعمال الري، في علبة كرتونية.",
+     "meta_description": "مضخة ماء بالبنزين، منفذ 100 مم، تدفق أقصى 1500 لتر في الدقيقة، رفع 29 مترا، محرك 7.5 حصان.",
+     "meta_keywords": "مضخة ماء, بنزين, 7.5 حصان, 1500 لتر في الدقيقة, GWP412",
+     "meta_title": "مضخة ماء بالبنزين GWP412",
+     "name": "مضخة ماء بالبنزين GWP412",
+     "short_description": "مضخة ماء بالبنزين، منفذ 100 مم، تدفق أقصى 1500 لتر في الدقيقة ورفع أقصى 29 مترا."
+    },
+    "en": {
+     "description": "Petrol water pump GWP412, with suction and discharge ports of 100 mm (4 inches), a maximum flow of 1500 litres per minute, a maximum head lift of 29 m and a maximum suction head of 8 m. It runs on a 7.5 HP petrol engine with 223 cc displacement, a 3.6 litre fuel tank and a recoil starting system. Strong and reliable for moving water on farms, sites and irrigation work, packed in a carton box.",
+     "meta_description": "Petrol water pump, 100 mm port, maximum flow 1500 litres per minute, 29 m lift, 7.5 HP engine.",
+     "meta_keywords": "water pump, petrol, 7.5 HP, 1500 litres per minute, GWP412",
+     "meta_title": "Petrol Water Pump GWP412",
+     "name": "Petrol Water Pump GWP412",
+     "short_description": "Petrol water pump, 100 mm port, maximum flow 1500 litres per minute and 29 m maximum lift."
+    },
+    "fr": {
+     "description": "Pompe à eau à essence GWP412, avec des ports d’aspiration et de refoulement de 100 mm (4 pouces), un débit maximal de 1500 litres par minute, une hauteur de refoulement maximale de 29 m et une hauteur d’aspiration maximale de 8 m. Elle fonctionne avec un moteur à essence de 7,5 CV, une cylindrée de 223 cm3, un réservoir de carburant de 3,6 litres et un système de démarrage à lanceur. Puissante et fiable pour le transfert d’eau dans les fermes, sur les chantiers et pour l’irrigation, emballée dans une boîte en carton.",
+     "meta_description": "Pompe à eau à essence, port 100 mm, débit maximal 1500 litres par minute, refoulement 29 m, moteur 7,5 CV.",
+     "meta_keywords": "pompe à eau, essence, 7,5 CV, 1500 litres par minute, GWP412",
+     "meta_title": "Pompe à eau à essence GWP412",
+     "name": "Pompe à eau à essence GWP412",
+     "short_description": "Pompe à eau à essence, port 100 mm, débit maximal 1500 litres par minute et refoulement maximal 29 m."
+    }
+   },
+   "sku": "bricolya-150654"
+  },
+  {
+   "bricolya_id": 150666,
+   "locales": {
+    "ar": {
+     "description": "واقي وجه HFSPC32 بشاشة مقاومة للصدمات مطابقة لمعياري CE EN 1731 وANSI/ISEA Z87.1، مع حافة تحمي الجبهة من الإصابات الخارجية، ورأس بأزرار قابلة للضبط مع شريط عرق مضاد للبكتيريا. حماية مريحة وموثوقة للوجه أثناء الطحن والقطع وأعمال الورشة، في تغليف بملصق.",
+     "meta_description": "واقي وجه مقاوم للصدمات، مطابق لمعياري EN 1731 وANSI Z87.1، مع رأس قابل للضبط وشريط عرق مضاد للبكتيريا.",
+     "meta_keywords": "واقي وجه, حماية وجه, مقاوم للصدمات, EN 1731, HFSPC32",
+     "meta_title": "واقي وجه للحماية HFSPC32",
+     "name": "واقي وجه للحماية HFSPC32",
+     "short_description": "واقي وجه مقاوم للصدمات، مع رأس بأزرار قابلة للضبط وشريط عرق مضاد للبكتيريا."
+    },
+    "en": {
+     "description": "Face protection visor HFSPC32 with an impact-resistant screen meeting CE EN 1731 and ANSI/ISEA Z87.1 standards, a brim that protects the forehead from outside injuries, and an adjustable button headgear with an antibacterial sweat band. Comfortable, reliable face protection for grinding, cutting and workshop work, packed with a label.",
+     "meta_description": "Impact-resistant face visor, meeting EN 1731 and ANSI Z87.1 standards, with adjustable headgear and antibacterial sweat band.",
+     "meta_keywords": "face visor, face protection, impact resistant, EN 1731, HFSPC32",
+     "meta_title": "Face Protection Visor HFSPC32",
+     "name": "Face Protection Visor HFSPC32",
+     "short_description": "Impact-resistant face visor, with adjustable button headgear and antibacterial sweat band."
+    },
+    "fr": {
+     "description": "Visière de protection faciale HFSPC32 avec écran anti-impact conforme aux normes CE EN 1731 et ANSI/ISEA Z87.1, un rebord qui protège le front contre les blessures extérieures, et un serre-tête à boutons réglables avec bande de sueur antibactérienne. Une protection faciale confortable et fiable pour le meulage, la coupe et les travaux d’atelier, emballée avec étiquette.",
+     "meta_description": "Visière de protection faciale anti-impact, conforme aux normes EN 1731 et ANSI Z87.1, avec serre-tête réglable et bande de sueur antibactérienne.",
+     "meta_keywords": "visière de protection, protection faciale, anti-impact, EN 1731, HFSPC32",
+     "meta_title": "Visière de protection faciale HFSPC32",
+     "name": "Visière de protection faciale HFSPC32",
+     "short_description": "Visière de protection faciale anti-impact, avec serre-tête à boutons réglables et bande de sueur antibactérienne."
+    }
+   },
+   "sku": "bricolya-150666"
+  },
+  {
+   "bricolya_id": 150668,
+   "locales": {
+    "ar": {
+     "description": "مسدس حراري لاسلكي HGLI2006 يعمل ببطارية 20 فولط، بدرجة حرارة 300 أو 550 مئوية وتدفق هواء 100 أو 200 لتر في الدقيقة. عملي لإزالة الطلاء وتقليص الأغلفة الحرارية وثني البلاستيك وأعمال الصيانة. يأتي مع فوهة تصغير وفوهة عاكسة ولوح ومكشط، في علبة ملونة. ملاحظة: البطارية والشاحن يباعان بشكل منفصل.",
+     "meta_description": "مسدس حراري لاسلكي 20 فولط، درجة حرارة 300 أو 550 مئوية، تدفق هواء 100 أو 200 لتر في الدقيقة، مع فوهات ومكشط.",
+     "meta_keywords": "مسدس حراري لاسلكي, 20 فولط, 550 مئوية, HGLI2006",
+     "meta_title": "مسدس حراري لاسلكي 20 فولط HGLI2006",
+     "name": "مسدس حراري لاسلكي 20 فولط HGLI2006",
+     "short_description": "مسدس حراري لاسلكي 20 فولط، درجة حرارة 300 أو 550 مئوية وتدفق هواء 100 أو 200 لتر في الدقيقة."
+    },
+    "en": {
+     "description": "Cordless heat gun HGLI2006, powered by a 20 V battery, with a temperature of 300 or 550 degrees Celsius and air flow of 100 or 200 litres per minute. Practical for stripping paint, shrinking heat sleeves, bending plastic and maintenance work. Supplied with a reduction nozzle, a reflector nozzle, a flat nozzle and a scraper, packed in a colour box. Note: battery and charger are sold separately.",
+     "meta_description": "Cordless heat gun 20 V, 300 or 550 degrees Celsius, air flow 100 or 200 litres per minute, with nozzles and scraper.",
+     "meta_keywords": "cordless heat gun, 20 V, 550 degrees Celsius, HGLI2006",
+     "meta_title": "Cordless Heat Gun 20 V HGLI2006",
+     "name": "Cordless Heat Gun 20 V HGLI2006",
+     "short_description": "Cordless heat gun 20 V, temperature 300 or 550 degrees Celsius and air flow 100 or 200 litres per minute."
+    },
+    "fr": {
+     "description": "Pistolet thermique sans fil HGLI2006, alimenté par une batterie 20 V, avec une température de 300 ou 550 degrés Celsius et un débit d’air de 100 ou 200 litres par minute. Pratique pour décaper la peinture, rétreindre les gaines thermiques, cintrer le plastique et les travaux d’entretien. Livré avec une buse de réduction, une buse réflectrice, une buse plate et un grattoir, emballé dans une boîte de couleur. Remarque : batterie et chargeur vendus séparément.",
+     "meta_description": "Pistolet thermique sans fil 20 V, température 300 ou 550 degrés Celsius, débit d’air 100 ou 200 litres par minute, avec buses et grattoir.",
+     "meta_keywords": "pistolet thermique sans fil, 20 V, 550 degrés Celsius, HGLI2006",
+     "meta_title": "Pistolet thermique sans fil 20 V HGLI2006",
+     "name": "Pistolet thermique sans fil 20 V HGLI2006",
+     "short_description": "Pistolet thermique sans fil 20 V, température 300 ou 550 degrés Celsius et débit d’air 100 ou 200 litres par minute."
+    }
+   },
+   "sku": "bricolya-150668"
+  },
+  {
+   "bricolya_id": 150680,
+   "locales": {
+    "ar": {
+     "description": "طقم كماشات من قطعتين HKPS28216 من فولاذ CrV، يضم كماشة مركبة 8 بوصات وكماشة قطع قطرية 7 بوصات. بسطح أسود ومصقول ومقابض TPR بثلاثة ألوان لقبضة مريحة وثابتة. ثنائي أساسي لأعمال الإمساك والقطع والثني في المنزل والورشة، في تغليف بطاقة منزلقة.",
+     "meta_description": "طقم كماشات من قطعتين CrV: كماشة مركبة 8 بوصات وكماشة قطع قطرية 7 بوصات، مقابض TPR بثلاثة ألوان.",
+     "meta_keywords": "طقم كماشات, كماشة مركبة, كماشة قطع, CrV, HKPS28216",
+     "meta_title": "طقم كماشات من قطعتين HKPS28216",
+     "name": "طقم كماشات من قطعتين HKPS28216",
+     "short_description": "طقم كماشات من قطعتين CrV: كماشة مركبة 8 بوصات وكماشة قطع قطرية 7 بوصات."
+    },
+    "en": {
+     "description": "2-piece pliers set HKPS28216, made of CrV steel, including an 8 inch combination pliers and a 7 inch diagonal cutting pliers. With a black and polished surface finish and three-colour TPR handles for a comfortable, firm grip. An essential pair for gripping, cutting and bending at home and in the workshop, packed on a sliding card.",
+     "meta_description": "2-piece CrV pliers set: 8 inch combination pliers and 7 inch diagonal cutting pliers, three-colour TPR handles.",
+     "meta_keywords": "pliers set, combination pliers, diagonal cutting pliers, CrV, HKPS28216",
+     "meta_title": "2-Piece Pliers Set HKPS28216",
+     "name": "2-Piece Pliers Set HKPS28216",
+     "short_description": "2-piece CrV pliers set: 8 inch combination pliers and 7 inch diagonal cutting pliers."
+    },
+    "fr": {
+     "description": "Ensemble de pinces 2 pièces HKPS28216, en acier CrV, comprenant une pince combinée de 8 pouces et une pince coupante diagonale de 7 pouces. Avec une finition de surface noire et polie et des poignées TPR trois couleurs pour une prise confortable et ferme. Un duo essentiel pour saisir, couper et plier à la maison comme à l’atelier, emballé sur carte coulissante.",
+     "meta_description": "Ensemble de pinces 2 pièces CrV : pince combinée 8 pouces et pince coupante diagonale 7 pouces, poignées TPR trois couleurs.",
+     "meta_keywords": "ensemble de pinces, pince combinée, pince coupante, CrV, HKPS28216",
+     "meta_title": "Ensemble de pinces 2 pièces HKPS28216",
+     "name": "Ensemble de pinces 2 pièces HKPS28216",
+     "short_description": "Ensemble de pinces 2 pièces CrV : pince combinée 8 pouces et pince coupante diagonale 7 pouces."
+    }
+   },
+   "sku": "bricolya-150680"
+  },
+  {
+   "bricolya_id": 150682,
+   "locales": {
+    "ar": {
+     "description": "طقم مفكات ورؤوس من 24 قطعة HKSDB02482 من فولاذ CrV، يضم مفك مسطح SL6.5 بطول 150 مم ومفك فيليبس PH2 بطول 150 مم، ومفك مغناطيسي 1/4 بوصة بطول 100 مم، و10 رؤوس 1/4 بوصة بطول 25 مم، ومفك دقة مغناطيسي مع 10 رؤوس دقة بطول 28 مم. تغطية واسعة لأعمال الفك والتثبيت العادية والدقيقة في المنزل والإلكترونيات، في تغليف بلاستيكي مزدوج.",
+     "meta_description": "طقم مفكات ورؤوس من 24 قطعة CrV: مفكان، مفك مغناطيسي، رؤوس عادية ورؤوس دقة، لأعمال الفك العادية والدقيقة.",
+     "meta_keywords": "طقم مفكات, رؤوس مفك, مفك دقة, CrV, HKSDB02482",
+     "meta_title": "طقم مفكات ورؤوس من 24 قطعة HKSDB02482",
+     "name": "طقم مفكات ورؤوس من 24 قطعة HKSDB02482",
+     "short_description": "طقم مفكات ورؤوس من 24 قطعة CrV، مع مفكين ومفك مغناطيسي ورؤوس دقة."
+    },
+    "en": {
+     "description": "24-piece screwdriver and bit set HKSDB02482, made of CrV steel, including an SL6.5 x 150 mm slotted screwdriver, a PH2 x 150 mm Phillips screwdriver, a 1/4 inch x 100 mm magnetic screwdriver, 10 pieces of 1/4 inch x 25 mm bits, and a magnetic precision screwdriver with 10 precision bits of 4 x 28 mm. Wide coverage for ordinary and precision screwing jobs at home and on electronics, packed in a double blister.",
+     "meta_description": "24-piece CrV screwdriver and bit set: two screwdrivers, magnetic screwdriver, standard and precision bits, for standard and precision work.",
+     "meta_keywords": "screwdriver set, bits, precision screwdriver, CrV, HKSDB02482",
+     "meta_title": "24-Piece Screwdriver and Bit Set HKSDB02482",
+     "name": "24-Piece Screwdriver and Bit Set HKSDB02482",
+     "short_description": "24-piece CrV screwdriver and bit set, with two screwdrivers, magnetic screwdriver and precision bits."
+    },
+    "fr": {
+     "description": "Jeu de tournevis et embouts 24 pièces HKSDB02482, en acier CrV, comprenant un tournevis plat SL 6,5 x 150 mm, un tournevis cruciforme PH 2 x 150 mm, un tournevis magnétique 1/4 de pouce x 100 mm, 10 embouts 1/4 de pouce x 25 mm, et un tournevis de précision magnétique avec 10 embouts de précision de 4 x 28 mm. Une large couverture pour les travaux de vissage ordinaires et de précision à la maison et sur l’électronique, emballé en double blister.",
+     "meta_description": "Jeu de tournevis et embouts 24 pièces CrV : deux tournevis, tournevis magnétique, embouts standard et de précision, pour le vissage ordinaire et de précision.",
+     "meta_keywords": "jeu de tournevis, embouts, tournevis de précision, CrV, HKSDB02482",
+     "meta_title": "Jeu de tournevis et embouts 24 pièces HKSDB02482",
+     "name": "Jeu de tournevis et embouts 24 pièces HKSDB02482",
+     "short_description": "Jeu de tournevis et embouts 24 pièces CrV, avec deux tournevis, tournevis magnétique et embouts de précision."
+    }
+   },
+   "sku": "bricolya-150682"
+  },
+  {
+   "bricolya_id": 150684,
+   "locales": {
+    "ar": {
+     "description": "طقم مفكات ورؤوس دقة من 45 قطعة HKSDB0458، يضم مجموعة مفكات دقة من 8 قطع (HKSD 0818) من فولاذ CrV، ومجموعة دقة من 37 قطعة (HKSDB 0378) من فولاذ S2 مع مقبض وحامل رؤوس ومخرز ومثلث وأدوات فتح بلاستيكية ودبوس بطاقة و30 رأسا بطول 28 مم. تغطية واسعة لرؤوس مسطحة وفيليبس ونجمية وسداسية، مناسبة لإصلاحات الدقة والأجهزة الإلكترونية الصغيرة، في علبة بلاستيكية جديدة التصميم.",
+     "meta_description": "طقم مفكات ورؤوس دقة من 45 قطعة: مفكات CrV ورؤوس S2، مع أدوات فتح، لإصلاحات الدقة والإلكترونيات.",
+     "meta_keywords": "طقم مفكات دقة, رؤوس دقة, CrV, S2, HKSDB0458",
+     "meta_title": "طقم مفكات ورؤوس دقة من 45 قطعة HKSDB0458",
+     "name": "طقم مفكات ورؤوس دقة من 45 قطعة HKSDB0458",
+     "short_description": "طقم مفكات ورؤوس دقة من 45 قطعة، من فولاذ CrV وS2، لإصلاحات الدقة."
+    },
+    "en": {
+     "description": "45-piece precision screwdriver and bit set HKSDB0458, including an 8-piece precision screwdriver set (HKSD 0818) in CrV steel and a 37-piece precision set (HKSDB 0378) in S2 steel with a handle, a bit holder, a pick, a triangle tool, plastic pry bars, a SIM pin and 30 bits of 4 x 28 mm. Wide coverage of slotted, Phillips, Torx and hex bits, suitable for precision repairs and small electronic devices, in a newly designed plastic box.",
+     "meta_description": "45-piece precision screwdriver and bit set: CrV screwdrivers and S2 bits, with pry tools, for precision and electronics repairs.",
+     "meta_keywords": "precision screwdriver set, precision bits, CrV, S2, HKSDB0458",
+     "meta_title": "45-Piece Precision Screwdriver and Bit Set HKSDB0458",
+     "name": "45-Piece Precision Screwdriver and Bit Set HKSDB0458",
+     "short_description": "45-piece precision screwdriver and bit set, in CrV and S2 steel, for precision repairs."
+    },
+    "fr": {
+     "description": "Ensemble de tournevis et d’embouts de précision de 45 pièces HKSDB0458, comprenant un ensemble de tournevis de précision de 8 pièces (HKSD 0818) en acier CrV et un ensemble de précision de 37 pièces (HKSDB 0378) en acier S2 avec une poignée, un porte-embouts, un pic, un triangle, des leviers en plastique, une aiguille pour carte SIM et 30 embouts de 4 x 28 mm. Une large couverture d’embouts plats, cruciformes, Torx et hexagonaux, adaptée aux réparations de précision et aux petits appareils électroniques, dans une boîte en plastique au nouveau design.",
+     "meta_description": "Ensemble de tournevis et embouts de précision 45 pièces : tournevis CrV et embouts S2, avec outils d’ouverture, pour réparations de précision et électronique.",
+     "meta_keywords": "ensemble tournevis de précision, embouts de précision, CrV, S2, HKSDB0458",
+     "meta_title": "Ensemble de tournevis et embouts de précision 45 pièces HKSDB0458",
+     "name": "Ensemble de tournevis et embouts de précision 45 pièces HKSDB0458",
+     "short_description": "Ensemble de tournevis et embouts de précision 45 pièces, en acier CrV et S2, pour réparations de précision."
+    }
+   },
+   "sku": "bricolya-150684"
+  },
+  {
+   "bricolya_id": 150688,
+   "locales": {
+    "ar": {
+     "description": "طقم أدوات مركبة من 135 قطعة HKTHP21351 في حقيبة نقل، يضم 3 مفاتيح سقاطة 1/4 و3/8 و1/2 بوصة، ومقابس سداسية ونجمية وعميقة، ومقابس شمعات إشعال، وقضبان تمديد ومحولات ووصلات عامة، و26 رأس مفك، و16 حامل رأس، و9 مفاتيح مركبة، ومفكين، و9 مفاتيح سداسية، وكماشات، ومفتاح فلتر زيت. تغطية شاملة لأعمال الميكانيكا والصيانة في الورشة والمرآب، في حقيبة نقل متينة.",
+     "meta_description": "طقم أدوات مركبة من 135 قطعة: مفاتيح سقاطة، مقابس، رؤوس، مفاتيح مركبة وكماشات، في حقيبة نقل.",
+     "meta_keywords": "طقم أدوات, 135 قطعة, مفاتيح سقاطة, مقابس, HKTHP21351",
+     "meta_title": "طقم أدوات مركبة من 135 قطعة HKTHP21351",
+     "name": "طقم أدوات مركبة من 135 قطعة HKTHP21351",
+     "short_description": "طقم أدوات مركبة من 135 قطعة، مع مفاتيح سقاطة ومقابس ورؤوس، في حقيبة نقل."
+    },
+    "en": {
+     "description": "135-piece combination tool set HKTHP21351 in a carry case, including 3 ratchet wrenches (1/4, 3/8 and 1/2 inch), hex, star and deep sockets, spark plug sockets, extension bars, adapters and universal joints, 26 screwdriver bits, 16 bit sockets, 9 combination wrenches, 2 screwdrivers, 9 hex keys, pliers and an oil filter wrench. Complete coverage for mechanics and maintenance work in the workshop and garage, in a sturdy carry case.",
+     "meta_description": "135-piece combination tool set: ratchet wrenches, sockets, bits, combination wrenches and pliers, in a carry case.",
+     "meta_keywords": "tool set, 135 piece, ratchet wrenches, sockets, HKTHP21351",
+     "meta_title": "135-Piece Combination Tool Set HKTHP21351",
+     "name": "135-Piece Combination Tool Set HKTHP21351",
+     "short_description": "135-piece combination tool set, with ratchet wrenches, sockets and bits, in a carry case."
+    },
+    "fr": {
+     "description": "Ensemble d’outils combinés de 135 pièces HKTHP21351 dans un étui de transport, comprenant 3 clés à cliquet de 1/4, 3/8 et 1/2 pouce, des douilles hexagonales, étoile et profondes, des douilles pour bougies d’allumage, des barres d’extension, des adaptateurs et des joints universels, 26 embouts de tournevis, 16 douilles porte-embouts, 9 clés mixtes, 2 tournevis, 9 clés hexagonales, des pinces et une clé à filtre à huile. Une couverture complète pour les travaux de mécanique et d’entretien à l’atelier et au garage, dans un étui de transport robuste.",
+     "meta_description": "Ensemble d’outils combinés 135 pièces : clés à cliquet, douilles, embouts, clés mixtes et pinces, dans un étui de transport.",
+     "meta_keywords": "ensemble d’outils, 135 pièces, clés à cliquet, douilles, HKTHP21351",
+     "meta_title": "Ensemble d’outils combinés 135 pièces HKTHP21351",
+     "name": "Ensemble d’outils combinés 135 pièces HKTHP21351",
+     "short_description": "Ensemble d’outils combinés 135 pièces, avec clés à cliquet, douilles et embouts, dans un étui de transport."
+    }
+   },
+   "sku": "bricolya-150688"
+  },
+  {
+   "bricolya_id": 150692,
+   "locales": {
+    "ar": {
+     "description": "ليزر خطي أخضر ذو تسوية تلقائية HLL305205، بنطاق عمل من 0 إلى 30 مترا، وخط أفقي واحد و4 خطوط عمودية. دقة تسوية 1.0 مم على 5 أمتار ودقة خط 1.5 مم على 5 أمتار، وزمن تسوية أقل من 3 ثوان، وزاوية تسوية ذاتية حتى 3 درجات. ليزر أخضر من الفئة 3R بقوة أقل من 5 ميلي واط، مع وظيفة قفل الخطوط ووظيفة تقوية الليزر. يعمل في درجة حرارة من 0 إلى 40 مئوية، ويستخدم 4 بطاريات AA، ووزنه بدون بطاريات 980 غراما. متوافق مع حوامل ثلاثية (الحامل يباع بشكل منفصل)، في علبة بلاستيكية. أداة دقيقة لأعمال التسوية والتركيب والديكور.",
+     "meta_description": "ليزر خطي أخضر ذو تسوية تلقائية، نطاق حتى 30 مترا، خط أفقي و4 خطوط عمودية، دقة 1.0 مم على 5 أمتار.",
+     "meta_keywords": "ليزر خطي, ليزر أخضر, تسوية تلقائية, HLL305205",
+     "meta_title": "ليزر خطي أخضر ذو تسوية تلقائية HLL305205",
+     "name": "ليزر خطي أخضر ذو تسوية تلقائية HLL305205",
+     "short_description": "ليزر خطي أخضر ذو تسوية تلقائية، نطاق عمل حتى 30 مترا، خط أفقي و4 خطوط عمودية."
+    },
+    "en": {
+     "description": "Green self-levelling line laser HLL305205, with a working range of 0 to 30 m, one horizontal line and 4 vertical lines. Levelling accuracy of 1.0 mm at 5 m and line accuracy of 1.5 mm at 5 m, levelling time under 3 seconds and a self-levelling angle up to 3 degrees. Green class 3R laser under 5 mW, with a cross-lock function and a laser boost function. It works from 0 to 40 degrees Celsius, uses 4 AA batteries and weighs 980 g without batteries. Compatible with tripods (tripod sold separately), packed in a plastic box. A precise tool for levelling, installation and decoration work.",
+     "meta_description": "Green self-levelling line laser, range up to 30 m, one horizontal and 4 vertical lines, 1.0 mm accuracy at 5 m.",
+     "meta_keywords": "line laser, green laser, self-levelling, HLL305205",
+     "meta_title": "Green Self-Levelling Line Laser HLL305205",
+     "name": "Green Self-Levelling Line Laser HLL305205",
+     "short_description": "Green self-levelling line laser, working range up to 30 m, one horizontal and 4 vertical lines."
+    },
+    "fr": {
+     "description": "Laser linéaire vert à mise à niveau automatique HLL305205, avec une plage de travail de 0 à 30 m, une ligne horizontale et 4 lignes verticales. Précision de nivellement de 1,0 mm à 5 m et précision de ligne de 1,5 mm à 5 m, temps de nivellement de moins de 3 secondes et angle d’auto-nivellement jusqu’à 3 degrés. Laser vert de classe 3R, moins de 5 mW, avec fonction de verrouillage croisé et fonction de renforcement du laser. Il fonctionne de 0 à 40 degrés Celsius, utilise 4 piles AA et pèse 980 g sans piles. Compatible avec les trépieds (trépied vendu séparément), emballé dans une boîte en plastique. Un outil précis pour les travaux de nivellement, d’installation et de décoration.",
+     "meta_description": "Laser linéaire vert à mise à niveau automatique, portée jusqu’à 30 m, une ligne horizontale et 4 lignes verticales, précision 1,0 mm à 5 m.",
+     "meta_keywords": "laser linéaire, laser vert, mise à niveau automatique, HLL305205",
+     "meta_title": "Laser linéaire vert à mise à niveau automatique HLL305205",
+     "name": "Laser linéaire vert à mise à niveau automatique HLL305205",
+     "short_description": "Laser linéaire vert à mise à niveau automatique, plage de travail jusqu’à 30 m, une ligne horizontale et 4 lignes verticales."
+    }
+   },
+   "sku": "bricolya-150692"
+  },
+  {
+   "bricolya_id": 150696,
+   "locales": {
+    "ar": {
+     "description": "طقم كماشات مضخة من 3 قطع HPPS28318 من فولاذ CrV، يضم كماشة مضخة 8 بوصات و10 بوصات و12 بوصة. بسطح أسود ومصقول ومقابض TPR بثلاثة ألوان لقبضة قوية ومريحة. للسباكة والإمساك بالأجزاء المستديرة وأعمال الصيانة، في تغليف بلاستيكي مزدوج.",
+     "meta_description": "طقم كماشات مضخة من 3 قطع CrV: 8 و10 و12 بوصة، مقابض TPR بثلاثة ألوان لقبضة قوية ومريحة.",
+     "meta_keywords": "طقم كماشات مضخة, كماشة مضخة, CrV, HPPS28318",
+     "meta_title": "طقم كماشات مضخة من 3 قطع HPPS28318",
+     "name": "طقم كماشات مضخة من 3 قطع HPPS28318",
+     "short_description": "طقم كماشات مضخة من 3 قطع CrV: 8 و10 و12 بوصة."
+    },
+    "en": {
+     "description": "3-piece pump pliers set HPPS28318, made of CrV steel, including 8 inch, 10 inch and 12 inch pump pliers. With a black and polished surface finish and three-colour TPR handles for a strong, comfortable grip. For plumbing, gripping round parts and maintenance work, packed in a double blister.",
+     "meta_description": "3-piece CrV pump pliers set: 8, 10 and 12 inch, three-colour TPR handles for a strong comfortable grip.",
+     "meta_keywords": "pump pliers set, pump pliers, CrV, HPPS28318",
+     "meta_title": "3-Piece Pump Pliers Set HPPS28318",
+     "name": "3-Piece Pump Pliers Set HPPS28318",
+     "short_description": "3-piece CrV pump pliers set: 8, 10 and 12 inch."
+    },
+    "fr": {
+     "description": "Ensemble de 3 pinces à pompe HPPS28318, en acier CrV, comprenant des pinces à pompe de 8, 10 et 12 pouces. Avec une finition de surface noire et polie et des poignées TPR trois couleurs pour une prise forte et confortable. Pour la plomberie, la saisie des pièces rondes et les travaux d’entretien, emballé en double blister.",
+     "meta_description": "Ensemble de 3 pinces à pompe CrV : 8, 10 et 12 pouces, poignées TPR trois couleurs pour une prise forte et confortable.",
+     "meta_keywords": "ensemble pinces à pompe, pince à pompe, CrV, HPPS28318",
+     "meta_title": "Ensemble de 3 pinces à pompe HPPS28318",
+     "name": "Ensemble de 3 pinces à pompe HPPS28318",
+     "short_description": "Ensemble de 3 pinces à pompe CrV : 8, 10 et 12 pouces."
+    }
+   },
+   "sku": "bricolya-150696"
+  },
+  {
+   "bricolya_id": 150727,
+   "locales": {
+    "ar": {
+     "description": "شفرة منشار أركيت للخشب JBT144D، بطول إجمالي 100 مم (4 بوصات) وطول عمل 74 مم (3 بوصات)، و6 أسنان في البوصة، من فولاذ HCS بأسنان مصقولة ومائلة للجانبين. مصممة للقطع السريع في الخشب اللين بسماكة من 5 إلى 50 مم، وألواح الجسيمات والخشب الرقائقي وألواح الألياف. تباع في طقم من 5 قطع.",
+     "meta_description": "شفرة منشار أركيت للخشب، طول 100 مم، 6 أسنان في البوصة، فولاذ HCS، طقم من 5 قطع.",
+     "meta_keywords": "شفرة منشار أركيت, شفرة خشب, HCS, 6 أسنان, JBT144D",
+     "meta_title": "شفرة منشار أركيت للخشب JBT144D",
+     "name": "شفرة منشار أركيت للخشب JBT144D",
+     "short_description": "شفرة منشار أركيت للخشب، طول 100 مم و6 أسنان في البوصة، طقم من 5 قطع."
+    },
+    "en": {
+     "description": "Jigsaw blade for wood JBT144D, with a total length of 100 mm (4 inches), a working length of 74 mm (3 inches), 6 teeth per inch, made of HCS steel with ground and side-set teeth. Designed for fast cutting in softwood from 5 to 50 mm thick, chipboard, plywood and fibreboard. Sold in a set of 5 pieces.",
+     "meta_description": "Jigsaw blade for wood, 100 mm long, 6 teeth per inch, HCS steel, set of 5 pieces.",
+     "meta_keywords": "jigsaw blade, wood blade, HCS, 6 TPI, JBT144D",
+     "meta_title": "Jigsaw Blade for Wood JBT144D",
+     "name": "Jigsaw Blade for Wood JBT144D",
+     "short_description": "Jigsaw blade for wood, 100 mm long and 6 teeth per inch, set of 5 pieces."
+    },
+    "fr": {
+     "description": "Lame de scie sauteuse pour le bois JBT144D, d’une longueur totale de 100 mm (4 pouces), d’une longueur de travail de 74 mm (3 pouces), avec 6 dents par pouce, en acier HCS à dents meulées et à voie latérale. Conçue pour la coupe rapide du bois tendre de 5 à 50 mm d’épaisseur, des panneaux de particules, du contreplaqué et des panneaux de fibres. Vendue par ensemble de 5 pièces.",
+     "meta_description": "Lame de scie sauteuse pour le bois, longueur 100 mm, 6 dents par pouce, acier HCS, ensemble de 5 pièces.",
+     "meta_keywords": "lame de scie sauteuse, lame pour bois, HCS, 6 dents, JBT144D",
+     "meta_title": "Lame de scie sauteuse pour le bois JBT144D",
+     "name": "Lame de scie sauteuse pour le bois JBT144D",
+     "short_description": "Lame de scie sauteuse pour le bois, longueur 100 mm et 6 dents par pouce, ensemble de 5 pièces."
+    }
+   },
+   "sku": "bricolya-150727"
+  },
+  {
+   "bricolya_id": 150729,
+   "locales": {
+    "ar": {
+     "description": "طقم أقراص قطع وطحن من 30 قطعة MCD07630 بقطر 76 مم (3 بوصات)، يضم 20 قرص قطع معدني كاشط بسماكة 1.2 مم، و4 أقراص طحن معدني بسماكة 4.0 مم، و4 أقراص ماسية رطبة، وقرصين من أقراص الصنفرة ذات الشرائح بحبيبات 80. مناسب لأدوات القطع الصغيرة CAGLI 7601 وCAGLI 76011 وCAGLI 76012 وCAGLI 76017، في علبة ملونة. طقم كامل للقطع والطحن والتلميع الدقيق.",
+     "meta_description": "طقم أقراص قطع وطحن من 30 قطعة 76 مم: أقراص قطع وطحن وأقراص ماسية وأقراص صنفرة، مناسب لأدوات CAGLI 7601.",
+     "meta_keywords": "طقم أقراص قطع, قرص قطع, قرص طحن, 76 مم, MCD07630",
+     "meta_title": "طقم أقراص قطع وطحن من 30 قطعة 76 مم MCD07630",
+     "name": "طقم أقراص قطع وطحن من 30 قطعة 76 مم MCD07630",
+     "short_description": "طقم أقراص قطع وطحن من 30 قطعة 76 مم، مع أقراص قطع وطحن وأقراص ماسية."
+    },
+    "en": {
+     "description": "30-piece cutting and grinding disc set MCD07630, 76 mm (3 inch) diameter, including 20 abrasive metal cutting discs of 1.2 mm thickness, 4 abrasive metal grinding discs of 4.0 mm thickness, 4 wet diamond discs and 2 flap discs with 80 grit. Suitable for CAGLI 7601, CAGLI 76011, CAGLI 76012 and CAGLI 76017 mini cutters, packed in a colour box. A complete set for precise cutting, grinding and finishing.",
+     "meta_description": "30-piece 76 mm cutting and grinding disc set: cutting, grinding, diamond and flap discs, fits CAGLI 7601 tools.",
+     "meta_keywords": "cutting disc set, grinding disc, 76 mm, MCD07630",
+     "meta_title": "30-Piece Cutting and Grinding Disc Set 76 mm MCD07630",
+     "name": "30-Piece Cutting and Grinding Disc Set 76 mm MCD07630",
+     "short_description": "30-piece 76 mm cutting and grinding disc set, with cutting, grinding and diamond discs."
+    },
+    "fr": {
+     "description": "Ensemble de disques de coupe et de meulage de 30 pièces MCD07630, de 76 mm (3 pouces) de diamètre, comprenant 20 disques de coupe en métal abrasif de 1,2 mm d’épaisseur, 4 disques de meulage en métal abrasif de 4,0 mm d’épaisseur, 4 disques diamantés humides et 2 disques à lamelles de grain 80. Convient aux mini-outils de coupe CAGLI 7601, CAGLI 76011, CAGLI 76012 et CAGLI 76017, emballé dans une boîte de couleur. Un ensemble complet pour la coupe, le meulage et la finition de précision.",
+     "meta_description": "Ensemble de disques de coupe et de meulage 30 pièces 76 mm : disques de coupe, de meulage, diamantés et à lamelles, convient aux outils CAGLI 7601.",
+     "meta_keywords": "ensemble disques de coupe, disque de meulage, 76 mm, MCD07630",
+     "meta_title": "Ensemble de disques de coupe et de meulage 30 pièces 76 mm MCD07630",
+     "name": "Ensemble de disques de coupe et de meulage 30 pièces 76 mm MCD07630",
+     "short_description": "Ensemble de disques de coupe et de meulage 30 pièces 76 mm, avec disques de coupe, de meulage et diamantés."
+    }
+   },
+   "sku": "bricolya-150729"
+  },
+  {
+   "bricolya_id": 150737,
+   "locales": {
+    "ar": {
+     "description": "مسدس لحام SI016732 مع مغذي سلك لحام، يعمل بتيار 220-240 فولط بتردد 50 أو 60 هرتز وقوة دخول 90 واط. يسخن مسبقا في نحو 20 ثانية مع مغذي سلك اللحام، برأس مستقيم ورأس مع تغذية سلك، ودرجة حرارة قابلة للضبط بالدوران ومع منظم حرارة. عنصر تسخين سيراميكي مدمج لتسخين سريع ومستقر وسهل الاستبدال، مع رأس قابل للاستبدال وطويل العمر. عملي للحام الإلكترونيات والأعمال الدقيقة، في تغليف بطاقة منزلقة.",
+     "meta_description": "مسدس لحام 90 واط مع مغذي سلك لحام، تسخين مسبق في نحو 20 ثانية، درجة حرارة قابلة للضبط، عنصر سيراميكي.",
+     "meta_keywords": "مسدس لحام, لحام, 90 واط, مغذي سلك, SI016732",
+     "meta_title": "مسدس لحام مع مغذي سلك لحام 90 واط SI016732",
+     "name": "مسدس لحام مع مغذي سلك لحام 90 واط SI016732",
+     "short_description": "مسدس لحام 90 واط مع مغذي سلك لحام، تسخين مسبق في نحو 20 ثانية ودرجة حرارة قابلة للضبط."
+    },
+    "en": {
+     "description": "Soldering gun SI016732 with a solder wire feeder, running on 220-240 V at 50 or 60 Hz with 90 W input power. It preheats in about 20 seconds with the solder wire feeder, with a straight head and a head with solder wire feed, and a temperature adjustable by rotation with a thermostat. A built-in ceramic heating element gives fast, stable heating and is easy to replace, with a long-life replaceable tip. Practical for electronics soldering and fine work, packed on a sliding card.",
+     "meta_description": "90 W soldering gun with solder wire feeder, preheat in about 20 seconds, adjustable temperature, ceramic element.",
+     "meta_keywords": "soldering gun, soldering, 90 W, wire feeder, SI016732",
+     "meta_title": "Soldering Gun with Solder Wire Feeder 90 W SI016732",
+     "name": "Soldering Gun with Solder Wire Feeder 90 W SI016732",
+     "short_description": "90 W soldering gun with solder wire feeder, preheat in about 20 seconds and adjustable temperature."
+    },
+    "fr": {
+     "description": "Pistolet à souder SI016732 avec chargeur de fil de soudure, fonctionnant sur 220-240 V à 50 ou 60 Hz avec une puissance d’entrée de 90 W. Il préchauffe en environ 20 secondes avec le chargeur de fil de soudure, avec une tête droite et une tête à alimentation en fil soudé, et une température réglable par rotation avec thermostat. Un élément chauffant en céramique intégré assure un chauffage rapide et stable, facile à remplacer, avec une pointe remplaçable de longue durée. Pratique pour la soudure électronique et les travaux fins, emballé sur carte coulissante.",
+     "meta_description": "Pistolet à souder 90 W avec chargeur de fil de soudure, préchauffage en environ 20 secondes, température réglable, élément céramique.",
+     "meta_keywords": "pistolet à souder, soudure, 90 W, chargeur de fil, SI016732",
+     "meta_title": "Pistolet à souder avec chargeur de fil de soudure 90 W SI016732",
+     "name": "Pistolet à souder avec chargeur de fil de soudure 90 W SI016732",
+     "short_description": "Pistolet à souder 90 W avec chargeur de fil de soudure, préchauffage en environ 20 secondes et température réglable."
+    }
+   },
+   "sku": "bricolya-150737"
+  },
+  {
+   "bricolya_id": 150751,
+   "locales": {
+    "ar": {
+     "description": "شفرة منشار TCT للخشب TSB125423 بقطر 254 مم (10 بوصات) و60 سنا، وثقب 30 مم مع حلقات 16 مم و25.4 مم. مناسبة لمنشار الزوايا لقطع الخشب، في علبة ملونة. شفرة متينة بأسنان كربيد التنغستن لقطع نظيف ودقيق.",
+     "meta_description": "شفرة منشار TCT للخشب 254 مم، 60 سنا، ثقب 30 مم، مناسبة لمنشار الزوايا.",
+     "meta_keywords": "شفرة منشار TCT, شفرة خشب, 254 مم, 60 سن, TSB125423",
+     "meta_title": "شفرة منشار TCT للخشب 254 مم TSB125423",
+     "name": "شفرة منشار TCT للخشب 254 مم TSB125423",
+     "short_description": "شفرة منشار TCT للخشب 254 مم، 60 سنا وثقب 30 مم، لمنشار الزوايا."
+    },
+    "en": {
+     "description": "TCT saw blade for wood TSB125423, 254 mm (10 inch) diameter, 60 teeth, 30 mm bore with 16 mm and 25.4 mm rings. Suitable for mitre saws for cutting wood, packed in a colour box. A durable tungsten carbide tipped blade for clean, precise cutting.",
+     "meta_description": "TCT saw blade for wood 254 mm, 60 teeth, 30 mm bore, suitable for mitre saws.",
+     "meta_keywords": "TCT saw blade, wood blade, 254 mm, 60 teeth, TSB125423",
+     "meta_title": "TCT Saw Blade for Wood 254 mm TSB125423",
+     "name": "TCT Saw Blade for Wood 254 mm TSB125423",
+     "short_description": "TCT saw blade for wood 254 mm, 60 teeth and 30 mm bore, for mitre saws."
+    },
+    "fr": {
+     "description": "Lame de scie TCT pour le bois TSB125423, de 254 mm (10 pouces) de diamètre, 60 dents, alésage de 30 mm avec bagues de 16 mm et 25,4 mm. Convient aux scies à onglets pour la coupe du bois, emballée dans une boîte de couleur. Une lame robuste à dents en carbure de tungstène pour une coupe propre et précise.",
+     "meta_description": "Lame de scie TCT pour le bois 254 mm, 60 dents, alésage 30 mm, convient aux scies à onglets.",
+     "meta_keywords": "lame de scie TCT, lame pour bois, 254 mm, 60 dents, TSB125423",
+     "meta_title": "Lame de scie TCT pour le bois 254 mm TSB125423",
+     "name": "Lame de scie TCT pour le bois 254 mm TSB125423",
+     "short_description": "Lame de scie TCT pour le bois 254 mm, 60 dents et alésage 30 mm, pour scie à onglets."
+    }
+   },
+   "sku": "bricolya-150751"
+  },
+  {
+   "bricolya_id": 150753,
+   "locales": {
+    "ar": {
+     "description": "شفرة منشار TCT للخشب TSB125425 بقطر 254 مم (10 بوصات) و40 سنا، وثقب 30 مم مع حلقات 16 مم و25.4 مم. مناسبة لمنشار الطاولة لقطع الخشب، في علبة ملونة. شفرة متينة بأسنان كربيد التنغستن لقطع نظيف ودقيق.",
+     "meta_description": "شفرة منشار TCT للخشب 254 مم، 40 سنا، ثقب 30 مم، مناسبة لمنشار الطاولة.",
+     "meta_keywords": "شفرة منشار TCT, شفرة خشب, 254 مم, 40 سن, TSB125425",
+     "meta_title": "شفرة منشار TCT للخشب 254 مم TSB125425",
+     "name": "شفرة منشار TCT للخشب 254 مم TSB125425",
+     "short_description": "شفرة منشار TCT للخشب 254 مم، 40 سنا وثقب 30 مم، لمنشار الطاولة."
+    },
+    "en": {
+     "description": "TCT saw blade for wood TSB125425, 254 mm (10 inch) diameter, 40 teeth, 30 mm bore with 16 mm and 25.4 mm rings. Suitable for table saws for cutting wood, packed in a colour box. A durable tungsten carbide tipped blade for clean, precise cutting.",
+     "meta_description": "TCT saw blade for wood 254 mm, 40 teeth, 30 mm bore, suitable for table saws.",
+     "meta_keywords": "TCT saw blade, wood blade, 254 mm, 40 teeth, TSB125425",
+     "meta_title": "TCT Saw Blade for Wood 254 mm TSB125425",
+     "name": "TCT Saw Blade for Wood 254 mm TSB125425",
+     "short_description": "TCT saw blade for wood 254 mm, 40 teeth and 30 mm bore, for table saws."
+    },
+    "fr": {
+     "description": "Lame de scie TCT pour le bois TSB125425, de 254 mm (10 pouces) de diamètre, 40 dents, alésage de 30 mm avec bagues de 16 mm et 25,4 mm. Convient aux scies à table pour la coupe du bois, emballée dans une boîte de couleur. Une lame robuste à dents en carbure de tungstène pour une coupe propre et précise.",
+     "meta_description": "Lame de scie TCT pour le bois 254 mm, 40 dents, alésage 30 mm, convient aux scies à table.",
+     "meta_keywords": "lame de scie TCT, lame pour bois, 254 mm, 40 dents, TSB125425",
+     "meta_title": "Lame de scie TCT pour le bois 254 mm TSB125425",
+     "name": "Lame de scie TCT pour le bois 254 mm TSB125425",
+     "short_description": "Lame de scie TCT pour le bois 254 mm, 40 dents et alésage 30 mm, pour scie à table."
+    }
+   },
+   "sku": "bricolya-150753"
+  },
+  {
+   "bricolya_id": 150755,
+   "locales": {
+    "ar": {
+     "description": "طقم شفرات منشار TCT فائقة النحافة من 3 قطع TSB18503 بقطر 185 مم (7-1/4 بوصة)، بعدد أسنان 24 و30 و40 سنا، وثقب 20 مم وحلقة تخفيض 16 مم وسماكة مصفوفة 1.0 مم. ثلاث شفرات لقطع الخشب بمستويات مختلفة من النعومة، من القطع السريع إلى التشطيب النظيف، في تغليف بلاستيكي مزدوج.",
+     "meta_description": "طقم شفرات منشار TCT فائقة النحافة من 3 قطع 185 مم، 24 و30 و40 سنا، ثقب 20 مم، لقطع الخشب.",
+     "meta_keywords": "طقم شفرات منشار, TCT, فائق النحافة, 185 مم, TSB18503",
+     "meta_title": "طقم شفرات منشار TCT فائقة النحافة من 3 قطع 185 مم TSB18503",
+     "name": "طقم شفرات منشار TCT فائقة النحافة من 3 قطع 185 مم TSB18503",
+     "short_description": "طقم شفرات منشار TCT فائقة النحافة من 3 قطع 185 مم، 24 و30 و40 سنا."
+    },
+    "en": {
+     "description": "3-piece ultra-thin TCT saw blade set TSB18503, 185 mm (7-1/4 inch) diameter, with 24, 30 and 40 teeth, a 20 mm bore, a 16 mm reduction ring and a 1.0 mm matrix thickness. Three blades for cutting wood at different levels of smoothness, from fast cutting to clean finishing, packed in a double blister.",
+     "meta_description": "3-piece ultra-thin TCT saw blade set 185 mm, 24, 30 and 40 teeth, 20 mm bore, for cutting wood.",
+     "meta_keywords": "saw blade set, TCT, ultra-thin, 185 mm, TSB18503",
+     "meta_title": "3-Piece Ultra-Thin TCT Saw Blade Set 185 mm TSB18503",
+     "name": "3-Piece Ultra-Thin TCT Saw Blade Set 185 mm TSB18503",
+     "short_description": "3-piece ultra-thin TCT saw blade set 185 mm, 24, 30 and 40 teeth."
+    },
+    "fr": {
+     "description": "Ensemble de lames de scie TCT ultra-minces de 3 pièces TSB18503, de 185 mm (7-1/4 pouces) de diamètre, avec 24, 30 et 40 dents, un alésage de 20 mm, une bague de réduction de 16 mm et une épaisseur de matrice de 1,0 mm. Trois lames pour couper le bois avec différents niveaux de finition, de la coupe rapide à la finition propre, emballées en double blister.",
+     "meta_description": "Ensemble de lames de scie TCT ultra-minces 3 pièces 185 mm, 24, 30 et 40 dents, alésage 20 mm, pour couper le bois.",
+     "meta_keywords": "ensemble lames de scie, TCT, ultra-mince, 185 mm, TSB18503",
+     "meta_title": "Ensemble de lames de scie TCT ultra-minces 3 pièces 185 mm TSB18503",
+     "name": "Ensemble de lames de scie TCT ultra-minces 3 pièces 185 mm TSB18503",
+     "short_description": "Ensemble de lames de scie TCT ultra-minces 3 pièces 185 mm, 24, 30 et 40 dents."
+    }
+   },
+   "sku": "bricolya-150755"
+  },
+  {
+   "bricolya_id": 150757,
+   "locales": {
+    "ar": {
+     "description": "مضخة ماء محيطية VPM75068 تعمل بتيار 220-240 فولط بتردد 50 هرتز، بقوة اسمية 750 واط (1.0 حصان)، وارتفاع رفع أقصى 52 مترا، وتدفق أقصى 50 لترا في الدقيقة، وارتفاع شفط أقصى 8 أمتار، وقطر أنبوب 1 بوصة. بمحرك نحاسي وعمود من الفولاذ المقاوم للصدأ وجسم من النحاس الأصفر بالرحلان الكهربائي، مع كابل بطول 3 أمتار. قوية ومتينة لضخ المياه في المنزل والمزرعة والري، في علبة كرتونية.",
+     "meta_description": "مضخة ماء محيطية 750 واط، رفع أقصى 52 مترا، تدفق أقصى 50 لترا في الدقيقة، محرك نحاسي، كابل 3 أمتار.",
+     "meta_keywords": "مضخة ماء, مضخة محيطية, 750 واط, 52 مترا, VPM75068",
+     "meta_title": "مضخة ماء محيطية 750 واط VPM75068",
+     "name": "مضخة ماء محيطية 750 واط VPM75068",
+     "short_description": "مضخة ماء محيطية 750 واط (1.0 حصان)، رفع أقصى 52 مترا وتدفق أقصى 50 لترا في الدقيقة."
+    },
+    "en": {
+     "description": "Peripheral water pump VPM75068, running on 220-240 V at 50 Hz, with a rated power of 750 W (1.0 HP), a maximum head of 52 m, a maximum flow of 50 litres per minute, a maximum suction of 8 m and a 1 inch pipe diameter. With a copper motor, a stainless steel shaft and an electrophoresis brass pump body, plus a 3 m cable. Strong and durable for pumping water at home, on the farm and for irrigation, packed in a carton box.",
+     "meta_description": "Peripheral water pump 750 W, 52 m maximum head, 50 litres per minute maximum flow, copper motor, 3 m cable.",
+     "meta_keywords": "water pump, peripheral pump, 750 W, 52 m, VPM75068",
+     "meta_title": "Peripheral Water Pump 750 W VPM75068",
+     "name": "Peripheral Water Pump 750 W VPM75068",
+     "short_description": "Peripheral water pump 750 W (1.0 HP), 52 m maximum head and 50 litres per minute maximum flow."
+    },
+    "fr": {
+     "description": "Pompe à eau périphérique VPM75068, fonctionnant sur 220-240 V à 50 Hz, avec une puissance nominale de 750 W (1,0 CV), une hauteur maximale de 52 m, un débit maximal de 50 litres par minute, une aspiration maximale de 8 m et un diamètre de tuyau de 1 pouce. Avec un moteur en cuivre, un arbre en acier inoxydable et un corps de pompe en laiton par électrophorèse, plus un câble de 3 m. Puissante et durable pour le pompage d’eau à la maison, à la ferme et pour l’irrigation, emballée dans une boîte en carton.",
+     "meta_description": "Pompe à eau périphérique 750 W, hauteur maximale 52 m, débit maximal 50 litres par minute, moteur en cuivre, câble 3 m.",
+     "meta_keywords": "pompe à eau, pompe périphérique, 750 W, 52 m, VPM75068",
+     "meta_title": "Pompe à eau périphérique 750 W VPM75068",
+     "name": "Pompe à eau périphérique 750 W VPM75068",
+     "short_description": "Pompe à eau périphérique 750 W (1,0 CV), hauteur maximale 52 m et débit maximal 50 litres par minute."
+    }
+   },
+   "sku": "bricolya-150757"
+  },
+  {
+   "bricolya_id": 150759,
+   "locales": {
+    "ar": {
+     "description": "مضخة ماء محيطية VPM37068 تعمل بتيار 220-240 فولط بتردد 50 هرتز، بقوة اسمية 370 واط (0.5 حصان)، وارتفاع رفع أقصى 38 مترا، وتدفق أقصى 36 لترا في الدقيقة، وارتفاع شفط أقصى 8 أمتار، وقطر أنبوب 1 بوصة. بمحرك نحاسي وعمود من الفولاذ المقاوم للصدأ وجسم من النحاس الأصفر بالرحلان الكهربائي، مع كابل بطول 3 أمتار. عملية ومتينة لضخ المياه في المنزل والمزرعة والري، في علبة ملونة.",
+     "meta_description": "مضخة ماء محيطية 370 واط، رفع أقصى 38 مترا، تدفق أقصى 36 لترا في الدقيقة، محرك نحاسي، كابل 3 أمتار.",
+     "meta_keywords": "مضخة ماء, مضخة محيطية, 370 واط, 38 مترا, VPM37068",
+     "meta_title": "مضخة ماء محيطية 370 واط VPM37068",
+     "name": "مضخة ماء محيطية 370 واط VPM37068",
+     "short_description": "مضخة ماء محيطية 370 واط (0.5 حصان)، رفع أقصى 38 مترا وتدفق أقصى 36 لترا في الدقيقة."
+    },
+    "en": {
+     "description": "Peripheral water pump VPM37068, running on 220-240 V at 50 Hz, with a rated power of 370 W (0.5 HP), a maximum head of 38 m, a maximum flow of 36 litres per minute, a maximum suction of 8 m and a 1 inch pipe diameter. With a copper motor, a stainless steel shaft and an electrophoresis brass pump body, plus a 3 m cable. Practical and durable for pumping water at home, on the farm and for irrigation, packed in a colour box.",
+     "meta_description": "Peripheral water pump 370 W, 38 m maximum head, 36 litres per minute maximum flow, copper motor, 3 m cable.",
+     "meta_keywords": "water pump, peripheral pump, 370 W, 38 m, VPM37068",
+     "meta_title": "Peripheral Water Pump 370 W VPM37068",
+     "name": "Peripheral Water Pump 370 W VPM37068",
+     "short_description": "Peripheral water pump 370 W (0.5 HP), 38 m maximum head and 36 litres per minute maximum flow."
+    },
+    "fr": {
+     "description": "Pompe à eau périphérique VPM37068, fonctionnant sur 220-240 V à 50 Hz, avec une puissance nominale de 370 W (0,5 CV), une hauteur maximale de 38 m, un débit maximal de 36 litres par minute, une aspiration maximale de 8 m et un diamètre de tuyau de 1 pouce. Avec un moteur en cuivre, un arbre en acier inoxydable et un corps de pompe en laiton par électrophorèse, plus un câble de 3 m. Pratique et durable pour le pompage d’eau à la maison, à la ferme et pour l’irrigation, emballée dans une boîte de couleur.",
+     "meta_description": "Pompe à eau périphérique 370 W, hauteur maximale 38 m, débit maximal 36 litres par minute, moteur en cuivre, câble 3 m.",
+     "meta_keywords": "pompe à eau, pompe périphérique, 370 W, 38 m, VPM37068",
+     "meta_title": "Pompe à eau périphérique 370 W VPM37068",
+     "name": "Pompe à eau périphérique 370 W VPM37068",
+     "short_description": "Pompe à eau périphérique 370 W (0,5 CV), hauteur maximale 38 m et débit maximal 36 litres par minute."
+    }
+   },
+   "sku": "bricolya-150759"
+  },
+  {
+   "bricolya_id": 150761,
+   "locales": {
+    "ar": {
+     "description": "ضاغط هواء صامت وبدون زيت ACS175246 يعمل بتيار 220-240 فولط بتردد 50 هرتز، بقوة دخول 600 واط (0.8 حصان) وخزان 24 لترا (6.3 غالون). نظام بدون زيت بمستوى ضجيج 60 ديسيبل، بمحرك بسلك نحاسي وسرعة 1440 دورة في الدقيقة وضغط تشغيل أقصى 8 بار. هادئ ونظيف لنفخ الإطارات وتشغيل الأدوات الهوائية والرش في الورشة والمنزل، في علبة كرتونية.",
+     "meta_description": "ضاغط هواء صامت بدون زيت، 600 واط، خزان 24 لترا، ضجيج 60 ديسيبل، ضغط أقصى 8 بار.",
+     "meta_keywords": "ضاغط هواء, صامت, بدون زيت, 24 لترا, 600 واط, ACS175246",
+     "meta_title": "ضاغط هواء صامت بدون زيت 24 لترا ACS175246",
+     "name": "ضاغط هواء صامت وبدون زيت 24 لترا ACS175246",
+     "short_description": "ضاغط هواء صامت وبدون زيت، 600 واط، خزان 24 لترا وضغط أقصى 8 بار."
+    },
+    "en": {
+     "description": "Silent oil-free air compressor ACS175246, running on 220-240 V at 50 Hz, with 600 W (0.8 HP) input power and a 24 litre (6.3 gallon) tank. An oil-free system with a 60 dB noise level, a copper wire motor, 1440 rpm speed and a maximum working pressure of 8 bar. Quiet and clean for inflating tyres, running pneumatic tools and spraying in the workshop and at home, packed in a carton box.",
+     "meta_description": "Silent oil-free air compressor, 600 W, 24 litre tank, 60 dB noise, 8 bar maximum pressure.",
+     "meta_keywords": "air compressor, silent, oil-free, 24 litre, 600 W, ACS175246",
+     "meta_title": "Silent Oil-Free Air Compressor 24 L ACS175246",
+     "name": "Silent Oil-Free Air Compressor 24 L ACS175246",
+     "short_description": "Silent oil-free air compressor, 600 W, 24 litre tank and 8 bar maximum pressure."
+    },
+    "fr": {
+     "description": "Compresseur d’air silencieux et sans huile ACS175246, fonctionnant sur 220-240 V à 50 Hz, avec une puissance d’entrée de 600 W (0,8 CV) et un réservoir de 24 litres (6,3 gallons). Un système sans huile avec un niveau de bruit de 60 dB, un moteur à fil de cuivre, une vitesse de 1440 tr/min et une pression de fonctionnement maximale de 8 bar. Silencieux et propre pour gonfler les pneus, alimenter les outils pneumatiques et pulvériser à l’atelier comme à la maison, emballé dans une boîte en carton.",
+     "meta_description": "Compresseur d’air silencieux sans huile, 600 W, réservoir 24 litres, bruit 60 dB, pression maximale 8 bar.",
+     "meta_keywords": "compresseur d’air, silencieux, sans huile, 24 litres, 600 W, ACS175246",
+     "meta_title": "Compresseur d’air silencieux sans huile 24 L ACS175246",
+     "name": "Compresseur d’air silencieux et sans huile 24 L ACS175246",
+     "short_description": "Compresseur d’air silencieux et sans huile, 600 W, réservoir 24 litres et pression maximale 8 bar."
+    }
+   },
+   "sku": "bricolya-150761"
+  },
+  {
+   "bricolya_id": 150784,
+   "locales": {
+    "ar": {
+     "description": "بطارية ليثيوم أيون BATLI228120 بجهد 12 فولط، متوافقة مع أدوات CDLI 228120 وUCDLI 228120 وCIDLI 228120 وUCIDLI 228120 وCIDLI 228121 وUCIDLI 228121. بطارية احتياطية عملية تبقي أدواتك اللاسلكية 12 فولط جاهزة للعمل، في علبة ملونة.",
+     "meta_description": "بطارية ليثيوم أيون 12 فولط، متوافقة مع أدوات CDLI وCIDLI سلسلة 228120 و228121.",
+     "meta_keywords": "بطارية ليثيوم أيون, 12 فولط, BATLI228120",
+     "meta_title": "بطارية ليثيوم أيون 12 فولط BATLI228120",
+     "name": "بطارية ليثيوم أيون 12 فولط BATLI228120",
+     "short_description": "بطارية ليثيوم أيون 12 فولط، متوافقة مع أدوات سلسلة 228120 و228121."
+    },
+    "en": {
+     "description": "Li-ion battery BATLI228120, 12 V, compatible with CDLI 228120, UCDLI 228120, CIDLI 228120, UCIDLI 228120, CIDLI 228121 and UCIDLI 228121 tools. A practical spare battery that keeps your 12 V cordless tools ready to work, packed in a colour box.",
+     "meta_description": "Li-ion battery 12 V, compatible with CDLI and CIDLI 228120 and 228121 series tools.",
+     "meta_keywords": "li-ion battery, 12 V, BATLI228120",
+     "meta_title": "Li-Ion Battery 12 V BATLI228120",
+     "name": "Li-Ion Battery 12 V BATLI228120",
+     "short_description": "Li-ion battery 12 V, compatible with 228120 and 228121 series tools."
+    },
+    "fr": {
+     "description": "Batterie Li-ion BATLI228120, 12 V, compatible avec les outils CDLI 228120, UCDLI 228120, CIDLI 228120, UCIDLI 228120, CIDLI 228121 et UCIDLI 228121. Une batterie de rechange pratique qui garde vos outils sans fil 12 V prêts à travailler, emballée dans une boîte de couleur.",
+     "meta_description": "Batterie Li-ion 12 V, compatible avec les outils des séries CDLI et CIDLI 228120 et 228121.",
+     "meta_keywords": "batterie Li-ion, 12 V, BATLI228120",
+     "meta_title": "Batterie Li-ion 12 V BATLI228120",
+     "name": "Batterie Li-ion 12 V BATLI228120",
+     "short_description": "Batterie Li-ion 12 V, compatible avec les outils des séries 228120 et 228121."
+    }
+   },
+   "sku": "bricolya-150784"
+  },
+  {
+   "bricolya_id": 150796,
+   "locales": {
+    "ar": {
+     "description": "مسدس تثبيت خرسانة لاسلكي CCNLI9008 يعمل ببطارية 20 فولط، بمحرك بدون فحمات وطول تثبيت من 19 إلى 40 مم. لتثبيت الكابلات والقنوات في الخرسانة C60 والفولاذ 6 مم، مع أقصى طول مسمار 27 مم. يأتي مع 1000 مسمار (27 مم) وفوهة هواء وبطاريتين 20 فولط 4.0 أمبير ساعة (FBLI 20021) وشاحن (FCLI 20411)، في حقيبة. أداة سريعة ونظيفة لأعمال التثبيت في الخرسانة بدون غاز وبدون أسلاك.",
+     "meta_description": "مسدس تثبيت خرسانة لاسلكي 20 فولط، بدون فحمات، تثبيت 19 إلى 40 مم، مع 1000 مسمار وبطاريتين وشاحن.",
+     "meta_keywords": "مسدس تثبيت, تثبيت خرسانة, لاسلكي, 20 فولط, CCNLI9008",
+     "meta_title": "مسدس تثبيت خرسانة لاسلكي 20 فولط CCNLI9008",
+     "name": "مسدس تثبيت خرسانة لاسلكي 20 فولط CCNLI9008",
+     "short_description": "مسدس تثبيت خرسانة لاسلكي 20 فولط، بدون فحمات، طول تثبيت 19 إلى 40 مم."
+    },
+    "en": {
+     "description": "Cordless concrete nailer CCNLI9008, powered by a 20 V battery, with a brushless motor and a fastening length of 19 to 40 mm. For fastening cables and conduits to C60 concrete and 6 mm steel, with a maximum nail length of 27 mm. Supplied with 1000 nails (27 mm), an air nozzle, two 20 V 4.0 Ah batteries (FBLI 20021) and a charger (FCLI 20411), packed in a case. A fast, clean tool for concrete fastening work without gas and without cords.",
+     "meta_description": "Cordless concrete nailer 20 V, brushless, 19 to 40 mm fastening, with 1000 nails, two batteries and charger.",
+     "meta_keywords": "concrete nailer, cordless, 20 V, brushless, CCNLI9008",
+     "meta_title": "Cordless Concrete Nailer 20 V CCNLI9008",
+     "name": "Cordless Concrete Nailer 20 V CCNLI9008",
+     "short_description": "Cordless concrete nailer 20 V, brushless, fastening length 19 to 40 mm."
+    },
+    "fr": {
+     "description": "Cloueur à béton sans fil CCNLI9008, alimenté par une batterie 20 V, avec moteur sans balais et une longueur de fixation de 19 à 40 mm. Pour fixer les câbles et les conduits sur du béton C60 et de l’acier de 6 mm, avec une longueur maximale de clou de 27 mm. Livré avec 1000 clous (27 mm), une buse d’air, deux batteries 20 V 4,0 Ah (FBLI 20021) et un chargeur (FCLI 20411), emballé dans un étui. Un outil rapide et propre pour les travaux de fixation dans le béton, sans gaz et sans câble.",
+     "meta_description": "Cloueur à béton sans fil 20 V, sans balais, fixation 19 à 40 mm, avec 1000 clous, deux batteries et chargeur.",
+     "meta_keywords": "cloueur à béton, sans fil, 20 V, sans balais, CCNLI9008",
+     "meta_title": "Cloueur à béton sans fil 20 V CCNLI9008",
+     "name": "Cloueur à béton sans fil 20 V CCNLI9008",
+     "short_description": "Cloueur à béton sans fil 20 V, sans balais, longueur de fixation 19 à 40 mm."
+    }
+   },
+   "sku": "bricolya-150796"
+  },
+  {
+   "bricolya_id": 150798,
+   "locales": {
+    "ar": {
+     "description": "مسدس تثبيت خرسانة لاسلكي CCNLI420602 يعمل ببطارية 42 فولط، بمحرك بدون فحمات وطول تثبيت من 19 إلى 40 مم. لتثبيت الكابلات والقنوات في الخرسانة C60 والفولاذ 6 مم، مع أقصى طول مسمار 27 مم. يأتي مع 1000 مسمار (27 مم) وفوهة هواء وبطاريتين 42 فولط 2.5 أمبير ساعة (FBLI 42251) وشاحن (FCLI 42021)، في حقيبة. أداة سريعة ونظيفة لأعمال التثبيت في الخرسانة بدون غاز وبدون أسلاك.",
+     "meta_description": "مسدس تثبيت خرسانة لاسلكي 42 فولط، بدون فحمات، تثبيت 19 إلى 40 مم، مع 1000 مسمار وبطاريتين وشاحن.",
+     "meta_keywords": "مسدس تثبيت, تثبيت خرسانة, لاسلكي, 42 فولط, CCNLI420602",
+     "meta_title": "مسدس تثبيت خرسانة لاسلكي 42 فولط CCNLI420602",
+     "name": "مسدس تثبيت خرسانة لاسلكي 42 فولط CCNLI420602",
+     "short_description": "مسدس تثبيت خرسانة لاسلكي 42 فولط، بدون فحمات، طول تثبيت 19 إلى 40 مم."
+    },
+    "en": {
+     "description": "Cordless concrete nailer CCNLI420602, powered by a 42 V battery, with a brushless motor and a fastening length of 19 to 40 mm. For fastening cables and conduits to C60 concrete and 6 mm steel, with a maximum nail length of 27 mm. Supplied with 1000 nails (27 mm), an air nozzle, two 42 V 2.5 Ah batteries (FBLI 42251) and a charger (FCLI 42021), packed in a case. A fast, clean tool for concrete fastening work without gas and without cords.",
+     "meta_description": "Cordless concrete nailer 42 V, brushless, 19 to 40 mm fastening, with 1000 nails, two batteries and charger.",
+     "meta_keywords": "concrete nailer, cordless, 42 V, brushless, CCNLI420602",
+     "meta_title": "Cordless Concrete Nailer 42 V CCNLI420602",
+     "name": "Cordless Concrete Nailer 42 V CCNLI420602",
+     "short_description": "Cordless concrete nailer 42 V, brushless, fastening length 19 to 40 mm."
+    },
+    "fr": {
+     "description": "Cloueur à béton sans fil CCNLI420602, alimenté par une batterie 42 V, avec moteur sans balais et une longueur de fixation de 19 à 40 mm. Pour fixer les câbles et les conduits sur du béton C60 et de l’acier de 6 mm, avec une longueur maximale de clou de 27 mm. Livré avec 1000 clous (27 mm), une buse d’air, deux batteries 42 V 2,5 Ah (FBLI 42251) et un chargeur (FCLI 42021), emballé dans un étui. Un outil rapide et propre pour les travaux de fixation dans le béton, sans gaz et sans câble.",
+     "meta_description": "Cloueur à béton sans fil 42 V, sans balais, fixation 19 à 40 mm, avec 1000 clous, deux batteries et chargeur.",
+     "meta_keywords": "cloueur à béton, sans fil, 42 V, sans balais, CCNLI420602",
+     "meta_title": "Cloueur à béton sans fil 42 V CCNLI420602",
+     "name": "Cloueur à béton sans fil 42 V CCNLI420602",
+     "short_description": "Cloueur à béton sans fil 42 V, sans balais, longueur de fixation 19 à 40 mm."
+    }
+   },
+   "sku": "bricolya-150798"
+  },
+  {
+   "bricolya_id": 150804,
+   "locales": {
+    "ar": {
+     "description": "منشار سلسلة صغير لاسلكي CGSLI2068 بمحرك بدون فحمات وبطارية 20 فولط، بطول سكة 6 بوصات (15 سم) وسرعة سلسلة 11 مترا في الثانية وتزييت تلقائي. خفيف وسهل التحكم لتقليم الأغصان وقطع الأخشاب الصغيرة في الحديقة. يأتي مع سلسلة 6 بوصات وسكة 6 بوصات ومفتاح، في علبة ملونة. ملاحظة: البطارية والشاحن يباعان بشكل منفصل.",
+     "meta_description": "منشار سلسلة صغير لاسلكي 20 فولط، بدون فحمات، سكة 6 بوصات، سرعة سلسلة 11 مترا في الثانية، تزييت تلقائي.",
+     "meta_keywords": "منشار سلسلة صغير, لاسلكي, 20 فولط, 6 بوصات, CGSLI2068",
+     "meta_title": "منشار سلسلة صغير لاسلكي 20 فولط CGSLI2068",
+     "name": "منشار سلسلة صغير لاسلكي 20 فولط CGSLI2068",
+     "short_description": "منشار سلسلة صغير لاسلكي بدون فحمات، 20 فولط، سكة 6 بوصات وسرعة سلسلة 11 مترا في الثانية."
+    },
+    "en": {
+     "description": "Mini cordless chainsaw CGSLI2068 with a brushless motor and a 20 V battery, a 6 inch (15 cm) bar length, an 11 metres per second chain speed and automatic lubrication. Light and easy to handle for pruning branches and cutting small wood in the garden. Supplied with a 6 inch saw chain, a 6 inch saw bar and a wrench, packed in a colour box. Note: battery and charger are sold separately.",
+     "meta_description": "Mini cordless chainsaw 20 V, brushless, 6 inch bar, 11 metres per second chain speed, automatic lubrication.",
+     "meta_keywords": "mini chainsaw, cordless, 20 V, 6 inch, CGSLI2068",
+     "meta_title": "Mini Cordless Chainsaw 20 V CGSLI2068",
+     "name": "Mini Cordless Chainsaw 20 V CGSLI2068",
+     "short_description": "Mini cordless chainsaw, brushless, 20 V, 6 inch bar and 11 metres per second chain speed."
+    },
+    "fr": {
+     "description": "Mini tronçonneuse sans fil CGSLI2068 avec moteur sans balais et batterie 20 V, une longueur de barre de 6 pouces (15 cm), une vitesse de chaîne de 11 mètres par seconde et une lubrification automatique. Légère et facile à manier pour élaguer les branches et couper les petits bois au jardin. Livrée avec une chaîne de 6 pouces, une barre de 6 pouces et une clé, emballée dans une boîte de couleur. Remarque : batterie et chargeur vendus séparément.",
+     "meta_description": "Mini tronçonneuse sans fil 20 V, sans balais, barre 6 pouces, vitesse de chaîne 11 mètres par seconde, lubrification automatique.",
+     "meta_keywords": "mini tronçonneuse, sans fil, 20 V, 6 pouces, CGSLI2068",
+     "meta_title": "Mini tronçonneuse sans fil 20 V CGSLI2068",
+     "name": "Mini tronçonneuse sans fil 20 V CGSLI2068",
+     "short_description": "Mini tronçonneuse sans fil sans balais, 20 V, barre 6 pouces et vitesse de chaîne 11 mètres par seconde."
+    }
+   },
+   "sku": "bricolya-150804"
+  },
+  {
+   "bricolya_id": 150812,
+   "locales": {
+    "ar": {
+     "description": "مثقاب مدمج لاسلكي بدون فحمات CIDLI206681 يعمل ببطارية 20 فولط، بسرعة من 0 إلى 500 أو من 0 إلى 2000 دورة في الدقيقة، ومعدل صدم أقصى 30000 صدمة في الدقيقة، وعزم أقصى 66 نيوتن متر. ظرف معدني 13 مم بإعدادات عزم 22+1+1، وعلبة تروس ميكانيكية بسرعتين، وقفل للمغزل، وضوء عمل LED مدمج. يأتي مع رأس مفك CrV بطول 65 مم و3 مثاقب بناء، في علبة ملونة. ملاحظة: البطارية والشاحن يباعان بشكل منفصل. مثقاب مدمج وقوي للحفر اليومي في الخشب والمعدن والبناء.",
+     "meta_description": "مثقاب مدمج لاسلكي بدون فحمات 20 فولط، عزم 66 نيوتن متر، سرعة حتى 2000 دورة في الدقيقة، ظرف 13 مم.",
+     "meta_keywords": "مثقاب مدمج لاسلكي, بدون فحمات, 20 فولط, 66 نيوتن متر, CIDLI206681",
+     "meta_title": "مثقاب مدمج لاسلكي بدون فحمات 20 فولط CIDLI206681",
+     "name": "مثقاب مدمج لاسلكي بدون فحمات 20 فولط CIDLI206681",
+     "short_description": "مثقاب مدمج لاسلكي بدون فحمات، 20 فولط، عزم أقصى 66 نيوتن متر وسرعة حتى 2000 دورة في الدقيقة."
+    },
+    "en": {
+     "description": "Compact cordless brushless drill CIDLI206681, powered by a 20 V battery, with a speed of 0 to 500 or 0 to 2000 rpm, a maximum impact rate of 30000 bpm and a maximum torque of 66 Nm. A 13 mm metal chuck with 22+1+1 torque settings, a mechanical 2-speed gearbox, a spindle lock and a built-in LED work light. Supplied with one CrV 65 mm bit and 3 masonry drill bits, packed in a colour box. Note: battery and charger are sold separately. A compact, powerful drill for everyday drilling in wood, metal and masonry.",
+     "meta_description": "Compact cordless brushless drill 20 V, 66 Nm torque, up to 2000 rpm, 13 mm chuck.",
+     "meta_keywords": "compact cordless drill, brushless, 20 V, 66 Nm, CIDLI206681",
+     "meta_title": "Compact Cordless Brushless Drill 20 V CIDLI206681",
+     "name": "Compact Cordless Brushless Drill 20 V CIDLI206681",
+     "short_description": "Compact cordless brushless drill, 20 V, 66 Nm maximum torque and up to 2000 rpm."
+    },
+    "fr": {
+     "description": "Perceuse compacte sans fil sans balais CIDLI206681, alimentée par une batterie 20 V, avec une vitesse de 0 à 500 ou de 0 à 2000 tr/min, un taux de frappe maximal de 30000 coups par minute et un couple maximal de 66 Nm. Mandrin métal de 13 mm avec réglages de couple 22+1+1, boîte de vitesses mécanique à 2 vitesses, verrouillage de la broche et lampe de travail LED intégrée. Livrée avec un embout CrV de 65 mm et 3 forets à maçonnerie, emballée dans une boîte de couleur. Remarque : batterie et chargeur vendus séparément. Une perceuse compacte et puissante pour le perçage quotidien du bois, du métal et de la maçonnerie.",
+     "meta_description": "Perceuse compacte sans fil sans balais 20 V, couple 66 Nm, jusqu’à 2000 tr/min, mandrin 13 mm.",
+     "meta_keywords": "perceuse compacte sans fil, sans balais, 20 V, 66 Nm, CIDLI206681",
+     "meta_title": "Perceuse compacte sans fil sans balais 20 V CIDLI206681",
+     "name": "Perceuse compacte sans fil sans balais 20 V CIDLI206681",
+     "short_description": "Perceuse compacte sans fil sans balais, 20 V, couple maximal 66 Nm et jusqu’à 2000 tr/min."
+    }
+   },
+   "sku": "bricolya-150812"
+  },
+  {
+   "bricolya_id": 150814,
+   "locales": {
+    "ar": {
+     "description": "مثقاب صدمي لاسلكي بدون فحمات CIDLI20868 يعمل ببطارية 20 فولط، بسرعة من 0 إلى 500 أو من 0 إلى 2000 دورة في الدقيقة، ومعدل صدم أقصى 30000 صدمة في الدقيقة، وعزم أقصى 86 نيوتن متر. ظرف معدني 13 مم بإعدادات عزم 22+1+1، وعلبة تروس ميكانيكية بسرعتين، وقفل للمغزل، وضوء عمل LED مدمج ومؤشر طاقة البطارية LED. يأتي مع بطاريتين 2.0 و4.0 أمبير ساعة (FBLI 20011 وFBLI 20021) وشاحن (FCLI 20411)، ومثاقب للخشب والبناء وفولاذ ورؤوس صدم، في حقيبة. مثقاب قوي ومتكامل للحفر في الخشب والمعدن والبناء.",
+     "meta_description": "مثقاب صدمي لاسلكي بدون فحمات 20 فولط، عزم 86 نيوتن متر، سرعة حتى 2000 دورة في الدقيقة، مع بطاريتين وشاحن وحقيبة.",
+     "meta_keywords": "مثقاب صدمي لاسلكي, بدون فحمات, 20 فولط, 86 نيوتن متر, CIDLI20868",
+     "meta_title": "مثقاب صدمي لاسلكي بدون فحمات 20 فولط CIDLI20868",
+     "name": "مثقاب صدمي لاسلكي بدون فحمات 20 فولط CIDLI20868",
+     "short_description": "مثقاب صدمي لاسلكي بدون فحمات، 20 فولط، عزم أقصى 86 نيوتن متر وسرعة حتى 2000 دورة في الدقيقة."
+    },
+    "en": {
+     "description": "Cordless brushless impact drill CIDLI20868, powered by a 20 V battery, with a speed of 0 to 500 or 0 to 2000 rpm, a maximum impact rate of 30000 bpm and a maximum torque of 86 Nm. A 13 mm metal chuck with 22+1+1 torque settings, a mechanical 2-speed gearbox, a spindle lock, a built-in LED work light and an LED battery power indicator. Supplied with 2.0 Ah and 4.0 Ah batteries (FBLI 20011 and FBLI 20021), a charger (FCLI 20411), wood, masonry and HSS drill bits and impact bits, packed in a case. A strong, complete drill for wood, metal and masonry.",
+     "meta_description": "Cordless brushless impact drill 20 V, 86 Nm torque, up to 2000 rpm, with two batteries, charger and case.",
+     "meta_keywords": "cordless impact drill, brushless, 20 V, 86 Nm, CIDLI20868",
+     "meta_title": "Cordless Brushless Impact Drill 20 V CIDLI20868",
+     "name": "Cordless Brushless Impact Drill 20 V CIDLI20868",
+     "short_description": "Cordless brushless impact drill, 20 V, 86 Nm maximum torque and up to 2000 rpm."
+    },
+    "fr": {
+     "description": "Perceuse à percussion sans fil sans balais CIDLI20868, alimentée par une batterie 20 V, avec une vitesse de 0 à 500 ou de 0 à 2000 tr/min, un taux de frappe maximal de 30000 coups par minute et un couple maximal de 86 Nm. Mandrin métal de 13 mm avec réglages de couple 22+1+1, boîte de vitesses mécanique à 2 vitesses, verrouillage de la broche, lampe de travail LED intégrée et indicateur LED de puissance de la batterie. Livrée avec des batteries 2,0 Ah et 4,0 Ah (FBLI 20011 et FBLI 20021), un chargeur (FCLI 20411), des forets à bois, à maçonnerie et HSS et des embouts à chocs, emballée dans un étui. Une perceuse puissante et complète pour le bois, le métal et la maçonnerie.",
+     "meta_description": "Perceuse à percussion sans fil sans balais 20 V, couple 86 Nm, jusqu’à 2000 tr/min, avec deux batteries, chargeur et étui.",
+     "meta_keywords": "perceuse à percussion sans fil, sans balais, 20 V, 86 Nm, CIDLI20868",
+     "meta_title": "Perceuse à percussion sans fil sans balais 20 V CIDLI20868",
+     "name": "Perceuse à percussion sans fil sans balais 20 V CIDLI20868",
+     "short_description": "Perceuse à percussion sans fil sans balais, 20 V, couple maximal 86 Nm et jusqu’à 2000 tr/min."
+    }
+   },
+   "sku": "bricolya-150814"
+  },
+  {
+   "bricolya_id": 150816,
+   "locales": {
+    "ar": {
+     "description": "مثقاب صدمي لاسلكي بدون فحمات CIDLI209686 يعمل ببطارية 20 فولط، بسرعة من 0 إلى 500 أو من 0 إلى 2000 دورة في الدقيقة، ومعدل صدم أقصى 30000 صدمة في الدقيقة، وعزم أقصى 96 نيوتن متر. ظرف معدني 13 مم بإعدادات عزم 22+1+1، وعلبة تروس ميكانيكية بسرعتين، وقفل للمغزل، وضوء عمل LED مدمج ومؤشر طاقة البطارية LED. يأتي مع بطاريتين 4.0 أمبير ساعة (FBLI 20021) وشاحن (FCLI 20411)، ومثاقب للخشب والبناء وفولاذ ورؤوس صدم ومقبض مساعد، في حقيبة. أقوى مثقاب صدمي في السلسلة للحفر الصعب في الخشب والمعدن والبناء.",
+     "meta_description": "مثقاب صدمي لاسلكي بدون فحمات 20 فولط، عزم 96 نيوتن متر، سرعة حتى 2000 دورة في الدقيقة، مع بطاريتين وشاحن وحقيبة.",
+     "meta_keywords": "مثقاب صدمي لاسلكي, بدون فحمات, 20 فولط, 96 نيوتن متر, CIDLI209686",
+     "meta_title": "مثقاب صدمي لاسلكي بدون فحمات 20 فولط CIDLI209686",
+     "name": "مثقاب صدمي لاسلكي بدون فحمات 20 فولط CIDLI209686",
+     "short_description": "مثقاب صدمي لاسلكي بدون فحمات، 20 فولط، عزم أقصى 96 نيوتن متر وسرعة حتى 2000 دورة في الدقيقة."
+    },
+    "en": {
+     "description": "Cordless brushless impact drill CIDLI209686, powered by a 20 V battery, with a speed of 0 to 500 or 0 to 2000 rpm, a maximum impact rate of 30000 bpm and a maximum torque of 96 Nm. A 13 mm metal chuck with 22+1+1 torque settings, a mechanical 2-speed gearbox, a spindle lock, a built-in LED work light and an LED battery power indicator. Supplied with two 4.0 Ah batteries (FBLI 20021), a charger (FCLI 20411), wood, masonry and HSS drill bits, impact bits and an auxiliary handle, packed in a case. The strongest impact drill in the range for demanding drilling in wood, metal and masonry.",
+     "meta_description": "Cordless brushless impact drill 20 V, 96 Nm torque, up to 2000 rpm, with two batteries, charger and case.",
+     "meta_keywords": "cordless impact drill, brushless, 20 V, 96 Nm, CIDLI209686",
+     "meta_title": "Cordless Brushless Impact Drill 20 V CIDLI209686",
+     "name": "Cordless Brushless Impact Drill 20 V CIDLI209686",
+     "short_description": "Cordless brushless impact drill, 20 V, 96 Nm maximum torque and up to 2000 rpm."
+    },
+    "fr": {
+     "description": "Perceuse à percussion sans fil sans balais CIDLI209686, alimentée par une batterie 20 V, avec une vitesse de 0 à 500 ou de 0 à 2000 tr/min, un taux de frappe maximal de 30000 coups par minute et un couple maximal de 96 Nm. Mandrin métal de 13 mm avec réglages de couple 22+1+1, boîte de vitesses mécanique à 2 vitesses, verrouillage de la broche, lampe de travail LED intégrée et indicateur LED de puissance de la batterie. Livrée avec deux batteries 4,0 Ah (FBLI 20021), un chargeur (FCLI 20411), des forets à bois, à maçonnerie et HSS, des embouts à chocs et une poignée auxiliaire, emballée dans un étui. La perceuse à percussion la plus puissante de la gamme pour les perçages exigeants dans le bois, le métal et la maçonnerie.",
+     "meta_description": "Perceuse à percussion sans fil sans balais 20 V, couple 96 Nm, jusqu’à 2000 tr/min, avec deux batteries, chargeur et étui.",
+     "meta_keywords": "perceuse à percussion sans fil, sans balais, 20 V, 96 Nm, CIDLI209686",
+     "meta_title": "Perceuse à percussion sans fil sans balais 20 V CIDLI209686",
+     "name": "Perceuse à percussion sans fil sans balais 20 V CIDLI209686",
+     "short_description": "Perceuse à percussion sans fil sans balais, 20 V, couple maximal 96 Nm et jusqu’à 2000 tr/min."
+    }
+   },
+   "sku": "bricolya-150816"
+  }
+ ]
+}

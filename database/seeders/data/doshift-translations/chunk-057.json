@@ -1,0 +1,1513 @@
+{
+ "chunk": 57,
+ "source_batches": [
+  "bulk-281.json",
+  "bulk-282.json",
+  "bulk-283.json",
+  "bulk-284.json",
+  "bulk-285.json"
+ ],
+ "count": 50,
+ "products": [
+  {
+   "sku": "doshift-46989",
+   "doshift_id": 46989,
+   "locales": {
+    "ar": {
+     "name": "مكبر صوت محمول كونفولون F20 أسود مع ميكروفون",
+     "short_description": "مكبر صوت محمول لاسلكي كونفولون F20 يمنحك تجربة صوتية عالية الجودة، مع اتصال بلوتوث 5.0 مستقر وتصميم صغير خفيف سهل الحمل في الداخل والخارج.",
+     "description": "اكتشف تجربة صوتية عالية الجودة مع مكبر الصوت المحمول اللاسلكي كونفولون F20 الأسود مع ميكروفون. يعمل بتقنية بلوتوث 5.0 لاتصال لاسلكي مستقر وجودة صوت مميزة، ويضم مكبري صوت بقدرة 5 واط لكل واحد، مع استجابة تردد من 120 هرتز إلى 20 كيلوهرتز. بطارية بسعة 2000 مللي أمبير وجهد 3.7 فولط تضمن مدة تشغيل طويلة، ويشحن عبر منفذ Type-C بتيار DC 5V/1A. يدعم تشغيل ملفات MP3 وWMA وWAV، كما يتيح مدخل صوت خارجي 3.5 مم توصيل مصادر صوتية أخرى بسهولة. أبعاد المنتج 95 × 95 × 106.5 مم ووزنه 410 غرام، بتصميم صغير وخفيف يسهل حمله أينما ذهبت.",
+     "meta_title": "مكبر صوت كونفولون F20 أسود مع ميكروفون | بلوتوث 5.0",
+     "meta_description": "مكبر صوت محمول لاسلكي كونفولون F20 أسود مع ميكروفون: بلوتوث 5.0، مكبرا صوت بقدرة 5 واط، وبطارية 2000 مللي أمبير.",
+     "meta_keywords": "كونفولون F20, مكبر صوت محمول, مكبر صوت بلوتوث, سماعة لاسلكية, ميكروفون"
+    },
+    "en": {
+     "name": "Konfulon F20 Portable Speaker in Black with Microphone",
+     "short_description": "The Konfulon F20 wireless portable speaker delivers quality audio with a stable Bluetooth 5.0 connection and a compact, lightweight design you can carry anywhere.",
+     "description": "Enjoy quality audio with the Konfulon F20 wireless portable speaker in black, supplied with a microphone. Bluetooth 5.0 gives you a stable wireless connection and impressive sound quality, with two 5W speakers and a frequency response of 120 Hz to 20 kHz. The 2000 mAh, 3.7V battery provides long playback time and charges via a Type-C DC 5V/1A input. It supports MP3, WMA and WAV files, and the 3.5 mm auxiliary input lets you easily connect other audio sources. Measuring 95 x 95 x 106.5 mm and weighing 410 g, its compact and lightweight design makes it easy to carry, for use indoors and outdoors.",
+     "meta_title": "Konfulon F20 Speaker in Black with Microphone | Bluetooth 5.0",
+     "meta_description": "Konfulon F20 wireless portable speaker in black with microphone: Bluetooth 5.0, two 5W speakers and a 2000 mAh battery.",
+     "meta_keywords": "Konfulon F20, portable speaker, Bluetooth speaker, wireless speaker, microphone"
+    },
+    "fr": {
+     "name": "Haut-parleur portable Konfulon F20 noir avec microphone",
+     "short_description": "Haut-parleur portable sans fil Konfulon F20 : une expérience audio de qualité, une connexion Bluetooth 5.0 stable et un format compact à emporter partout.",
+     "description": "Découvrez une expérience audio de qualité avec le haut-parleur portable sans fil Konfulon F20 noir, livré avec un microphone. Grâce à sa technologie Bluetooth 5.0, il offre une connexion sans fil stable et une qualité sonore impressionnante, avec deux haut-parleurs de 5 W et une réponse en fréquence de 120 Hz à 20 kHz. Sa batterie de 2000 mAh sous 3,7 V assure une longue durée de lecture et se recharge par une entrée Type-C DC 5 V/1 A. Il prend en charge les fichiers MP3, WMA et WAV, et l’entrée auxiliaire de 3,5 mm permet de connecter facilement d’autres sources audio. Avec ses dimensions de 95 x 95 x 106,5 mm et son poids de 410 g, son design compact et léger le rend facile à transporter, idéal pour une utilisation en intérieur comme en extérieur.",
+     "meta_title": "Haut-parleur Konfulon F20 noir avec microphone | Bluetooth 5.0",
+     "meta_description": "Haut-parleur portable sans fil Konfulon F20 noir avec microphone : Bluetooth 5.0, deux haut-parleurs de 5 W et batterie de 2000 mAh.",
+     "meta_keywords": "Konfulon F20, haut-parleur portable, haut-parleur Bluetooth, enceinte sans fil, microphone"
+    }
+   }
+  },
+  {
+   "sku": "doshift-46947",
+   "doshift_id": 46947,
+   "locales": {
+    "ar": {
+     "name": "مكواة شعر احترافية كيمي KM-2218 بالبخار والتورمالين",
+     "short_description": "مكواة شعر احترافية جديدة كيمي KM-2218: انبعاث تلقائي لبخار الماء وعناصر تسخين من التورمالين لتمليس سلس وشعر أكثر لمعانا.",
+     "description": "مع مكواة الشعر الجديدة كيمي KM-2218، ستحصلين على تمليس مثالي بفضل الانبعاث التلقائي لبخار الماء وعناصر التسخين المصنوعة من التورمالين. التورمالين حجر شبه كريم معروف بإصدار أيونات سالبة، وعند تعرضه لدرجات حرارة مرتفعة يزيد إصدار هذه الأيونات بشكل ملحوظ، مما يساعد على ترطيب الشعر وتنعيم الطبقة الخارجية وإغلاق القشور للحفاظ على الرطوبة الطبيعية داخل الشعر. النتيجة شعر أكثر لمعانا، وتسريحة تدوم لفترة أطول، ولون شعر أكثر إشراقا، سواء كان طبيعيا أو مصبوغا.",
+     "meta_title": "مكواة شعر كيمي KM-2218 بالبخار والتورمالين",
+     "meta_description": "مكواة شعر احترافية كيمي KM-2218 مع بخار تلقائي وعناصر تسخين من التورمالين لتمليس سلس ولامع.",
+     "meta_keywords": "كيمي KM-2218, مكواة شعر, مكواة بخار, مكواة تورمالين, مكواة شعر احترافية"
+    },
+    "en": {
+     "name": "Kemei KM-2218 Professional Hair Straightener with Steam and Tourmaline",
+     "short_description": "The new Kemei KM-2218 professional hair iron uses automatic steam and tourmaline heating elements for perfectly smooth, shiny hair.",
+     "description": "With this new Kemei KM-2218 hair iron, automatic steam emission and tourmaline heating elements give you perfectly smooth styling. Tourmaline is a semi-precious stone known for emitting negative ions, and at high temperatures it significantly increases that emission, which helps to moisturise the hair, smooth the cuticle and close the scales, locking natural moisture inside. The result is greater shine, a hairstyle that lasts longer, and better-looking hair colour, whether natural or coloured.",
+     "meta_title": "Kemei KM-2218 Hair Straightener with Steam and Tourmaline",
+     "meta_description": "Kemei KM-2218 professional hair straightener with automatic steam and tourmaline heating elements for smooth, shiny styling.",
+     "meta_keywords": "Kemei KM-2218, hair straightener, steam straightener, tourmaline straightener, professional hair iron"
+    },
+    "fr": {
+     "name": "Lisseur à cheveux professionnel Kemei KM-2218 à vapeur et tourmaline",
+     "short_description": "Avec ce nouveau lisseur professionnel Kemei KM-2218, l’émission automatique de vapeur d’eau et les éléments chauffants en tourmaline offrent un lissage parfaitement fluide.",
+     "description": "Avec cette nouvelle plaque Kemei KM-2218, grâce à l’émission automatique de vapeur d’eau et aux éléments chauffants en tourmaline, vous obtiendrez une parfaite fluidité. La tourmaline est une pierre semi-précieuse qui émet des ions négatifs dans la nature et, lorsqu’elle est soumise à des températures élevées, multiplie de manière significative l’émission d’ions négatifs qui, dans le cas des plaques de cheveux, permettent une excellente hydratation des cheveux : la cuticule est lissée et les écailles sont fermées, enfermant l’humidité naturelle à l’intérieur. Cela se traduit par une plus grande brillance, une coiffure qui dure plus longtemps et une plus belle couleur des cheveux, naturels et artificiels.",
+     "meta_title": "Lisseur Kemei KM-2218 à vapeur et tourmaline",
+     "meta_description": "Lisseur professionnel Kemei KM-2218 avec vapeur automatique et plaques en tourmaline pour un lissage fluide et brillant.",
+     "meta_keywords": "Kemei KM-2218, lisseur cheveux, lisseur vapeur, lisseur tourmaline, lisseur professionnel"
+    }
+   }
+  },
+  {
+   "sku": "doshift-46917",
+   "doshift_id": 46917,
+   "locales": {
+    "ar": {
+     "name": "مكبر صوت صغير محمول كيسونلي L-1060 2.0 بإضاءة RGB وتوصيل AUX وUSB",
+     "short_description": "مكبر صوت صغير محمول كيسونلي L-1060 2.0 مع إضاءة RGB، مثالي للاعبين، يتصل بسهولة عبر AUX أو USB ويقدم جودة صوت ممتازة لجهاز الكمبيوتر.",
+     "description": "اكتشف مكبر الصوت الصغير المحمول كيسونلي L-1060 2.0 مع إضاءة RGB. إنه مثالي للاعبين، ويتصل بسهولة عبر منفذ AUX أو USB، ويقدم جودة صوت ممتازة لجهاز الكمبيوتر الخاص بك. تصميمه الصغير والمحمول يجعله رفيقا عمليا للاستخدام اليومي على المكتب أو أثناء اللعب.",
+     "meta_title": "مكبر صوت صغير كيسونلي L-1060 بإضاءة RGB | AUX وUSB",
+     "meta_description": "مكبر صوت صغير محمول كيسونلي L-1060 2.0 مع إضاءة RGB، يتصل عبر AUX أو USB ويقدم جودة صوت ممتازة للكمبيوتر.",
+     "meta_keywords": "كيسونلي L-1060, مكبر صوت صغير, مكبر صوت RGB, مكبر صوت محمول, مكبر صوت كمبيوتر"
+    },
+    "en": {
+     "name": "Kisonli L-1060 Portable Mini Speaker 2.0 with RGB Lighting, AUX and USB",
+     "short_description": "The Kisonli L-1060 is a portable 2.0 mini speaker with RGB lighting. Ideal for gamers, it connects easily via AUX or USB and delivers great sound quality for your PC.",
+     "description": "Discover the Kisonli L-1060, a portable 2.0 mini speaker with RGB lighting. Ideal for gamers, it connects easily via AUX or USB and offers great sound quality for your PC. Its small, portable design makes it a practical companion for everyday use at your desk or while gaming.",
+     "meta_title": "Kisonli L-1060 Mini Speaker with RGB Lighting | AUX and USB",
+     "meta_description": "Kisonli L-1060 portable 2.0 mini speaker with RGB lighting, easy AUX or USB connection and great sound quality for your PC.",
+     "meta_keywords": "Kisonli L-1060, mini speaker, RGB speaker, portable speaker, PC speaker"
+    },
+    "fr": {
+     "name": "Mini haut-parleur portable Kisonli L-1060 2.0 avec éclairage RGB, AUX et USB",
+     "short_description": "Découvrez le Kisonli L-1060, un mini haut-parleur 2.0 portable avec éclairage RGB. Idéal pour les gamers, il se connecte facilement via AUX ou USB et offre une qualité sonore optimale pour votre PC.",
+     "description": "Découvrez le Kisonli L-1060, un mini haut-parleur 2.0 portable avec éclairage RGB. Idéal pour les gamers, il se connecte facilement via AUX ou USB et offre une qualité sonore optimale pour votre PC. Son format compact et portable en fait un compagnon pratique pour une utilisation quotidienne sur le bureau ou pendant vos sessions de jeu.",
+     "meta_title": "Mini haut-parleur Kisonli L-1060 RGB portable | AUX et USB",
+     "meta_description": "Mini haut-parleur portable Kisonli L-1060 2.0 avec éclairage RGB, connexion facile par AUX ou USB et qualité sonore optimale pour votre PC.",
+     "meta_keywords": "Kisonli L-1060, mini haut-parleur, haut-parleur RGB, haut-parleur portable, haut-parleur PC"
+    }
+   }
+  },
+  {
+   "sku": "doshift-46876",
+   "doshift_id": 46876,
+   "locales": {
+    "ar": {
+     "name": "سماعات لاسلكية مفتوحة الأذن أورايمو OpenSnap OPN-373",
+     "short_description": "استمتع بسماع مريح طوال اليوم مع سماعات أورايمو اللاسلكية مفتوحة الأذن، بتصميم مشبك ثابت لا يدخل داخل الأذن.",
+     "description": "استمتع بسماع مريح طوال اليوم مع سماعات أورايمو OpenSnap OPN-373 اللاسلكية مفتوحة الأذن. يضمن تصميمها المشبك ثباتا مستقرا دون الدخول داخل الأذن، مما يجعلها مثالية للمكالمات والموسيقى والرياضة الخفيفة والاستخدام اليومي. بفضل تقنية الجهير المعزز، تقدم صوتا قويا وممتعا، مع البقاء واعيا بالأصوات المحيطة بك لاستخدام عملي ومريح وآمن. تأتي مع علبة شحن صغيرة عملية، وتوفر ثباتا وراحة يدومان طوال اليوم.",
+     "meta_title": "سماعات أورايمو OpenSnap OPN-373 مفتوحة الأذن",
+     "meta_description": "سماعات لاسلكية مفتوحة الأذن أورايمو OpenSnap OPN-373 بتصميم مشبك ثابت، جهير معزز، وعلبة شحن صغيرة.",
+     "meta_keywords": "أورايمو OpenSnap OPN-373, سماعات مفتوحة الأذن, سماعات لاسلكية, سماعات أورايمو, سماعات رياضية"
+    },
+    "en": {
+     "name": "Oraimo OpenSnap OPN-373 Wireless Open-Ear Earphones",
+     "short_description": "Enjoy comfortable listening all day with these Oraimo wireless open-ear earphones, with a stable clip-on design that does not go inside your ear.",
+     "description": "Enjoy comfortable listening all day with the Oraimo OpenSnap OPN-373 wireless open-ear earphones. Their clip-on design gives a stable fit without entering the ear, making them ideal for calls, music, light sport and everyday use. With enhanced bass technology, they deliver rich and enjoyable sound, while keeping you aware of ambient sounds around you for a practical, comfortable and safe experience. They come with a compact charging case and offer stable, comfortable wear all day long.",
+     "meta_title": "Oraimo OpenSnap OPN-373 Wireless Open-Ear Earphones",
+     "meta_description": "Oraimo OpenSnap OPN-373 wireless open-ear earphones with a stable clip-on fit, enhanced bass and a compact charging case.",
+     "meta_keywords": "Oraimo OpenSnap OPN-373, open-ear earphones, wireless earphones, Oraimo earphones, sport earphones"
+    },
+    "fr": {
+     "name": "Écouteurs sans fil open-ear Oraimo OpenSnap OPN-373",
+     "short_description": "Profitez d’une écoute confortable toute la journée avec ces écouteurs sans fil open-ear Oraimo, au design clip-on stable qui n’entre pas dans l’oreille.",
+     "description": "Profitez d’une écoute confortable toute la journée avec ces écouteurs sans fil open-ear Oraimo OpenSnap OPN-373. Leur design clip-on assure un maintien stable sans entrer dans l’oreille, idéal pour les appels, la musique, le sport léger et l’utilisation quotidienne. Grâce à la technologie de basses renforcées, ils offrent un son riche et agréable, tout en vous permettant de rester conscient des sons ambiants pour une expérience pratique, confortable et sécurisée. Ils sont livrés avec un étui de charge compact et offrent un maintien stable et confortable tout au long de la journée.",
+     "meta_title": "Écouteurs open-ear Oraimo OpenSnap OPN-373 sans fil",
+     "meta_description": "Écouteurs sans fil open-ear Oraimo OpenSnap OPN-373 au design clip-on stable, basses renforcées et étui de charge compact.",
+     "meta_keywords": "Oraimo OpenSnap OPN-373, écouteurs open-ear, écouteurs sans fil, écouteurs Oraimo, écouteurs sport"
+    }
+   }
+  },
+  {
+   "sku": "doshift-46796",
+   "doshift_id": 46796,
+   "locales": {
+    "ar": {
+     "name": "فأرة لاسلكية جيدل W400 بتردد 2.4 غيغاهرتز، سوداء، 6 أزرار",
+     "short_description": "اعمل بحرية تامة مع الفأرة اللاسلكية جيدل W400، باتصال مستقر 2.4 غيغاهرتز ومستقبل USB صغير، ودقة تصل إلى 2400 DPI ومدى 10 أمتار.",
+     "description": "اعمل بحرية تامة مع الفأرة اللاسلكية جيدل W400. بفضل اتصالها المستقر بتردد 2.4 غيغاهرتز عبر مستقبل USB صغير، توفر دقة تصل إلى 2400 DPI ومدى تشغيل يصل إلى 10 أمتار. تصميمها المريح وأزرارها الستة يضمنان راحة وفعالية للاستخدام اليومي على الكمبيوتر المحمول أو الكمبيوتر المكتبي. فأرة لاسلكية 6D بدقة 1600 / 2400 DPI، وأزرار بعمر افتراضي يصل إلى 3 ملايين نقرة، متوافقة مع أجهزة الكمبيوتر وأجهزة الكمبيوتر المحمولة.",
+     "meta_title": "فأرة لاسلكية جيدل W400 بتردد 2.4 غيغاهرتز | 2400 DPI",
+     "meta_description": "فأرة لاسلكية جيدل W400 بتردد 2.4 غيغاهرتز ومستقبل USB صغير، دقة تصل إلى 2400 DPI ومدى 10 أمتار و6 أزرار.",
+     "meta_keywords": "جيدل W400, فأرة لاسلكية, فأرة كمبيوتر, فأرة 2.4 غيغاهرتز, فأرة 2400 DPI"
+    },
+    "en": {
+     "name": "JEDEL W400 Wireless Mouse 2.4 GHz in Black, 6 Buttons",
+     "short_description": "Work in complete freedom with the JEDEL W400 wireless mouse, with a stable 2.4 GHz connection and nano USB receiver, precision up to 2400 DPI and a range of 10 metres.",
+     "description": "Work in complete freedom with the JEDEL W400 wireless mouse. With its stable 2.4 GHz connection via a nano USB receiver, it offers precision up to 2400 DPI and an operating range of up to 10 m. Its ergonomic design and 6 buttons ensure comfort and efficiency for everyday use on a laptop or PC. This 6D wireless mouse works at 1600 / 2400 DPI, its buttons are rated for up to 3 million clicks, and it is compatible with PCs and laptops.",
+     "meta_title": "JEDEL W400 Wireless Mouse 2.4 GHz | Up to 2400 DPI",
+     "meta_description": "JEDEL W400 wireless mouse with stable 2.4 GHz connection and nano USB receiver, precision up to 2400 DPI and 10 m range.",
+     "meta_keywords": "JEDEL W400, wireless mouse, computer mouse, 2.4 GHz mouse, 2400 DPI mouse"
+    },
+    "fr": {
+     "name": "Souris sans fil JEDEL W400 2,4 GHz noire, 6 boutons",
+     "short_description": "Travaillez en toute liberté avec la souris sans fil JEDEL W400. Dotée d’une connexion stable 2,4 GHz avec nano récepteur USB, elle offre une précision jusqu’à 2400 DPI et une portée de 10 mètres.",
+     "description": "Travaillez en toute liberté avec la souris sans fil JEDEL W400. Dotée d’une connexion stable 2,4 GHz avec nano récepteur USB, elle offre une précision jusqu’à 2400 DPI et une portée de 10 mètres. Son design ergonomique et ses 6 boutons assurent confort et efficacité pour une utilisation quotidienne sur ordinateur portable ou PC. Cette souris sans fil 6D fonctionne en 1600 / 2400 DPI, ses boutons sont conçus pour durer jusqu’à 3 millions de clics, et elle est compatible avec les PC et les ordinateurs portables.",
+     "meta_title": "Souris sans fil JEDEL W400 2,4 GHz | Jusqu’à 2400 DPI",
+     "meta_description": "Souris sans fil JEDEL W400 avec connexion stable 2,4 GHz et nano récepteur USB, précision jusqu’à 2400 DPI et portée de 10 m.",
+     "meta_keywords": "JEDEL W400, souris sans fil, souris ordinateur, souris 2,4 GHz, souris 2400 DPI"
+    }
+   }
+  },
+  {
+   "sku": "doshift-46786",
+   "doshift_id": 46786,
+   "locales": {
+    "ar": {
+     "name": "حصيرة فأرة ألعاب رويال كلادج RGB RS-07 Luminous XL مقاس 40 × 90 × 3 مم",
+     "short_description": "حصيرة فأرة ألعاب رويال كلادج RS-07 Luminous XL بسطح من الألياف الدقيقة الناعمة، مصممة للسرعة والتحكم، مع إضاءة RGB بألوان 14.",
+     "description": "حصيرة فأرة الألعاب رويال كلادج RS-07 Luminous XL بإضاءة RGB، بسطح من الألياف الدقيقة الناعمة مصمم للسرعة والتحكم معا. تتميز بإضاءة من 14 لونا مع خمسة تأثيرات RGB، وإضاءة خلفية RGB بتصميم 360 درجة يعزز تناسق الحصيرة مع أي ملحقات ألعاب مضيئة. يتيح التحكم باللمس اختيار الإضاءة الخلفية بسرعة أثناء الاستخدام، وتوفر القاعدة المطاطية الثابتة ثباتا ممتازا. تعمل عبر USB بالتوصيل والتشغيل المباشر، مع كابل مضفر بطول 1.8 متر. أبعاد الحصيرة 40 × 90 × 3 مم حسب المصدر.",
+     "meta_title": "حصيرة فأرة ألعاب رويال كلادج RS-07 Luminous XL بإضاءة RGB",
+     "meta_description": "حصيرة فأرة ألعاب رويال كلادج RS-07 Luminous XL بإضاءة RGB من 14 لونا وخمسة تأثيرات، سطح ألياف دقيقة وقاعدة مطاطية ثابتة.",
+     "meta_keywords": "رويال كلادج RS-07, حصيرة فأرة ألعاب, حصيرة فأرة RGB, حصيرة فأرة XL, حصيرة Luminous"
+    },
+    "en": {
+     "name": "Royal Kludge RS-07 Luminous XL RGB Gaming Mousepad, 40 x 90 x 3 mm",
+     "short_description": "Royal Kludge RS-07 Luminous XL RGB gaming mousepad with a soft microfiber surface, optimised for both speed and control, with 14-colour lighting.",
+     "description": "The Royal Kludge RS-07 Luminous XL RGB gaming mousepad has a soft microfiber surface optimised for both speed and control. It features 14-colour lighting with five RGB effects and an RGB backlight with a 360° lighting design that enhances the mousepad’s integration with any backlit gaming peripherals. Touch control lets you select the backlight on the fly, and the steady rubber base keeps it firmly in place. It is USB powered and plug and play, with a 1.8 m braided cable. Mousepad size 40 x 90 x 3 mm as stated in the source.",
+     "meta_title": "Royal Kludge RS-07 Luminous XL RGB Gaming Mousepad",
+     "meta_description": "Royal Kludge RS-07 Luminous XL RGB gaming mousepad with 14-colour lighting, five RGB effects, microfiber surface and steady rubber base.",
+     "meta_keywords": "Royal Kludge RS-07, gaming mousepad, RGB mousepad, XL mousepad, Luminous mousepad"
+    },
+    "fr": {
+     "name": "Tapis de souris gaming Royal Kludge RGB RS-07 Luminous XL, 40 x 90 x 3 mm",
+     "short_description": "Tapis de souris gaming Royal Kludge RS-07 Luminous XL avec une surface douce en microfibre, optimisée pour la vitesse et le contrôle, et un éclairage à 14 couleurs.",
+     "description": "Tapis de souris gaming Royal Kludge RS-07 Luminous XL avec éclairage RGB. Sa surface douce en microfibre est optimisée pour la vitesse et le contrôle. Il offre un éclairage à 14 couleurs avec cinq effets RGB, et un rétroéclairage RGB avec un design d’éclairage à 360° qui renforce l’intégration du tapis avec tous les périphériques gaming rétroéclairés. La commande tactile permet de choisir le rétroéclairage à la volée, et sa base en caoutchouc stable le maintient bien en place. Il est alimenté par USB, plug and play, avec un câble tressé de 1,8 m. Dimensions du tapis : 40 x 90 x 3 mm, telles qu’indiquées dans la source.",
+     "meta_title": "Tapis de souris gaming Royal Kludge RS-07 Luminous XL RGB",
+     "meta_description": "Tapis de souris gaming Royal Kludge RS-07 Luminous XL RGB : éclairage 14 couleurs, cinq effets RGB, surface microfibre et base en caoutchouc stable.",
+     "meta_keywords": "Royal Kludge RS-07, tapis de souris gaming, tapis de souris RGB, tapis de souris XL, tapis Luminous"
+    }
+   }
+  },
+  {
+   "sku": "doshift-46747",
+   "doshift_id": 46747,
+   "locales": {
+    "ar": {
+     "name": "كابل شحن بيسوس Pudding Series بمنفذ Lightning، 2.4 أمبير، 1.2 متر، متوافق مع آيفون وآيباد",
+     "short_description": "كابل Lightning من بيسوس Pudding Series بطول 1.2 متر، يوفر شحنا سريعا حتى 2.4 أمبير ونقل بيانات بسرعة 480 ميغابت في الثانية.",
+     "description": "كابل Lightning من بيسوس Pudding Series بطول 1.2 متر، يوفر شحنا سريعا حتى 2.4 أمبير ونقل بيانات بسرعة 480 ميغابت في الثانية. مصنوع من مادة TPE المتينة، ويتحمل أكثر من 20000 ثنية. متوافق مع جميع أجهزة آبل ذات منفذ Lightning، ويجمع هذا الكابل بين الأداء وطول العمر.",
+     "meta_title": "كابل شحن بيسوس Pudding Series Lightning 2.4 أمبير 1.2 متر",
+     "meta_description": "كابل Lightning بيسوس Pudding Series بطول 1.2 متر، شحن سريع حتى 2.4 أمبير ونقل بيانات 480 ميغابت في الثانية، متوافق مع آيفون وآيباد.",
+     "meta_keywords": "بيسوس Pudding Series, كابل Lightning, كابل شحن آيفون, كابل بيسوس, كابل 2.4 أمبير"
+    },
+    "en": {
+     "name": "Baseus Pudding Series Charging Cable 2.4A, 1.2 m, for iPhone and iPad",
+     "short_description": "Baseus Pudding Series Lightning cable, 1.2 m long, offering fast charging up to 2.4A and data transfer at 480 Mbps.",
+     "description": "The Baseus Pudding Series Lightning cable is 1.2 m long, offering fast charging up to 2.4A and data transfer at 480 Mbps. Made from durable TPE, it withstands more than 20,000 bends. Compatible with all Apple devices with a Lightning connector, this cable combines performance and long life.",
+     "meta_title": "Baseus Pudding Series Lightning Charging Cable 2.4A, 1.2 m",
+     "meta_description": "Baseus Pudding Series Lightning cable, 1.2 m, fast charging up to 2.4A and 480 Mbps data transfer, for iPhone and iPad.",
+     "meta_keywords": "Baseus Pudding Series, Lightning cable, iPhone charging cable, Baseus cable, 2.4A cable"
+    },
+    "fr": {
+     "name": "Câble de charge Baseus Pudding Series Lightning 2,4 A, 1,2 m, pour iPhone et iPad",
+     "short_description": "Câble Lightning Baseus Pudding Series de 1,2 m, offrant une charge rapide jusqu’à 2,4 A et un transfert de données à 480 Mbps.",
+     "description": "Câble Lightning Baseus Pudding Series de 1,2 m, offrant une charge rapide jusqu’à 2,4 A et un transfert de données à 480 Mbps. Fabriqué en TPE durable, il résiste à plus de 20 000 pliages. Compatible avec tous les appareils Apple à connecteur Lightning, ce câble allie performance et longévité.",
+     "meta_title": "Câble de charge Baseus Pudding Series Lightning 2,4 A, 1,2 m",
+     "meta_description": "Câble Lightning Baseus Pudding Series de 1,2 m, charge rapide jusqu’à 2,4 A et transfert de données à 480 Mbps, pour iPhone et iPad.",
+     "meta_keywords": "Baseus Pudding Series, câble Lightning, câble charge iPhone, câble Baseus, câble 2,4 A"
+    }
+   }
+  },
+  {
+   "sku": "doshift-46717",
+   "doshift_id": 46717,
+   "locales": {
+    "ar": {
+     "name": "كابل بيسوس USB-C بقدرة 66 واط، 1 متر، شحن سريع، متوافق مع هواوي Mate40 Pro",
+     "short_description": "كابل بيسوس 66 واط مصمم ليوفر شحنا سريعا ومستقرا وآمنا لأجهزتك ذات منفذ USB-C.",
+     "description": "كابل بيسوس 66 واط مصمم ليوفر شحنا سريعا ومستقرا وآمنا لأجهزتك ذات منفذ USB-C. متوافق مع تقنية الشحن الفائق SuperCharge من هواوي، ويتيح شحن طرازات مثل هواوي Mate40 Pro بكفاءة، مع الحفاظ على البطارية بفضل إدارة ذكية للطاقة. بطول 1 متر، يوفر توازنا مثاليا بين سهولة الحركة وراحة الاستخدام، سواء في المنزل أو المكتب أو أثناء التنقل. بنيته المتينة ومواده المقاومة تضمن متانة عالية حتى مع الاستخدام اليومي المكثف. وبقدرة شحن تصل إلى 66 واط، يتوافق أيضا مع العديد من الهواتف الذكية والأجهزة اللوحية وملحقات USB-C، ويوفر سرعة مثالية للشحن ونقل البيانات. المادة: ABS + TPE. التيار: 11 فولط / 6 أمبير (بحد أقصى 66 واط). معدل النقل: 480 ميغابت في الثانية. واجهة الإدخال: USB.",
+     "meta_title": "كابل بيسوس USB-C 66 واط 1 متر | شحن سريع هواوي",
+     "meta_description": "كابل بيسوس USB-C بقدرة 66 واط وطول 1 متر، شحن سريع متوافق مع تقنية SuperCharge من هواوي وMate40 Pro.",
+     "meta_keywords": "بيسوس 66 واط, كابل USB-C, كابل شحن سريع, كابل هواوي, كابل Mate40 Pro"
+    },
+    "en": {
+     "name": "Baseus 66W USB-C Cable, 1 m, Fast Charging, for Huawei Mate40 Pro",
+     "short_description": "The Baseus 66W cable is designed to give your USB-C devices fast, stable and safe charging.",
+     "description": "The Baseus 66W cable is designed to give your USB-C devices fast, stable and safe charging. Compatible with Huawei SuperCharge technology, it efficiently powers models such as the Huawei Mate40 Pro, while protecting the battery with intelligent power management. At 1 metre long, it offers the perfect balance between mobility and comfort of use, at home, at the office or on the go. Its sturdy build and resistant materials guarantee high durability, even with intensive daily use. With charging capacity up to 66W, it is also compatible with many USB-C smartphones, tablets and accessories, giving optimal speed for charging and data transfer. Material: ABS + TPE. Current: 11 V / 6 A (max. 66W). Transfer rate: 480 Mbit/s. Input interface: USB.",
+     "meta_title": "Baseus 66W USB-C Cable, 1 m | Fast Charging for Huawei",
+     "meta_description": "Baseus 66W USB-C cable, 1 m, fast charging compatible with Huawei SuperCharge and Mate40 Pro.",
+     "meta_keywords": "Baseus 66W, USB-C cable, fast charging cable, Huawei cable, Mate40 Pro cable"
+    },
+    "fr": {
+     "name": "Câble Baseus 66 W USB-C, 1 m, charge rapide, compatible Huawei Mate40 Pro",
+     "short_description": "Le câble Baseus 66 W est conçu pour offrir une charge rapide, stable et sécurisée à vos appareils USB-C.",
+     "description": "Le câble Baseus 66 W est conçu pour offrir une charge rapide, stable et sécurisée à vos appareils USB-C. Compatible avec la technologie SuperCharge de Huawei, il permet d’alimenter efficacement des modèles tels que le Huawei Mate40 Pro, tout en préservant la batterie grâce à une gestion intelligente de la puissance. Avec sa longueur de 1 mètre, il offre un parfait équilibre entre mobilité et confort d’utilisation, que ce soit à la maison, au bureau ou en déplacement. Sa construction robuste et ses matériaux résistants garantissent une durabilité élevée, même en usage quotidien intensif. Grâce à sa capacité de charge jusqu’à 66 W, ce câble assure également une compatibilité avec de nombreux smartphones, tablettes et accessoires USB-C, offrant une vitesse optimale pour la charge comme pour la transmission de données. Matériel : ABS + TPE. Courant : 11 V / 6 A (max. 66 W). Taux de transfert : 480 Mbit/s. Interface d’entrée : USB.",
+     "meta_title": "Câble Baseus 66 W USB-C, 1 m | Charge rapide Huawei",
+     "meta_description": "Câble Baseus USB-C 66 W de 1 m, charge rapide compatible avec la technologie SuperCharge de Huawei et le Mate40 Pro.",
+     "meta_keywords": "Baseus 66 W, câble USB-C, câble charge rapide, câble Huawei, câble Mate40 Pro"
+    }
+   }
+  },
+  {
+   "sku": "doshift-46712",
+   "doshift_id": 46712,
+   "locales": {
+    "ar": {
+     "name": "كابل سامسونغ USB Type-C إلى USB Type-C، شحن سريع 25 واط، 1 متر، أسود",
+     "short_description": "حسّن تجربة الشحن مع كابل سامسونغ الرسمي USB Type-C إلى USB Type-C بطول 1 متر، بلون أسود أنيق.",
+     "description": "حسّن تجربة الشحن مع كابل سامسونغ الرسمي USB Type-C إلى USB Type-C بطول 1 متر، بلون أسود أنيق. صُمم خصيصا للأداء والموثوقية، وهو الملحق الأساسي لجميع أجهزتك المتوافقة مع USB-C. يدعم الشحن السريع حتى 25 واط لشحن هواتفك الذكية وأجهزتك اللوحية وأجهزة سامسونغ المتوافقة الأخرى بأقصى سرعة. بموصلي USB Type-C في الطرفين، يعد مثاليا لتوصيل جهازك بشاحن جداري USB-C أو بطارية خارجية أو كمبيوتر محمول. كما يتيح نقل البيانات ومزامنتها بسرعة وثبات بين أجهزتك. طوله البالغ 1 متر يوفر المرونة اللازمة للاستخدام المريح في المنزل أو المكتب أو أثناء التنقل دون أن يكون مرهقا. صُنع من طرف سامسونغ ليضمن توافقا مثاليا وأمانا أقصى عند شحن أجهزتك.",
+     "meta_title": "كابل سامسونغ USB-C إلى USB-C شحن سريع 25 واط 1 متر أسود",
+     "meta_description": "كابل سامسونغ الرسمي USB Type-C إلى USB Type-C بطول 1 متر أسود، شحن سريع حتى 25 واط ونقل بيانات سريع.",
+     "meta_keywords": "سامسونغ, كابل USB-C, كابل شحن سريع 25 واط, كابل سامسونغ, كابل 1 متر"
+    },
+    "en": {
+     "name": "Samsung USB Type-C to USB Type-C Cable, 25W Fast Charging, 1 m, Black",
+     "short_description": "Upgrade your charging experience with this official Samsung USB Type-C to USB Type-C cable, 1 metre long, in an elegant black colour.",
+     "description": "Upgrade your charging experience with this official Samsung USB Type-C to USB Type-C cable, 1 metre long, in an elegant black colour. Designed specifically for performance and reliability, it is the essential accessory for all your USB-C compatible devices. It supports fast charging up to 25W to recharge your Samsung smartphones, tablets and other compatible devices at maximum speed. With USB Type-C connectors on both ends, it is ideal for connecting your device to a USB-C wall charger, a power bank or a laptop. It also allows fast and stable data transfer and synchronisation between your devices. Its 1 m length gives you the flexibility you need for comfortable use at home, at the office or on the go, without being cumbersome. Designed by Samsung, it ensures perfect compatibility and maximum safety when charging your devices.",
+     "meta_title": "Samsung USB-C to USB-C Cable, 25W Fast Charging, 1 m, Black",
+     "meta_description": "Official Samsung USB Type-C to USB Type-C cable, 1 m, black, with 25W fast charging and fast data transfer.",
+     "meta_keywords": "Samsung, USB-C cable, 25W fast charging cable, Samsung cable, 1 m cable"
+    },
+    "fr": {
+     "name": "Câble Samsung USB Type-C vers USB Type-C, charge rapide 25 W, 1 m, noir",
+     "short_description": "Optimisez votre expérience de charge avec ce câble officiel Samsung USB Type-C vers USB Type-C de 1 mètre de long, dans un élégant coloris noir.",
+     "description": "Optimisez votre expérience de charge avec ce câble officiel Samsung USB Type-C vers USB Type-C de 1 mètre de long, dans un élégant coloris noir. Conçu spécifiquement pour la performance et la fiabilité, ce câble est l’accessoire indispensable pour tous vos appareils compatibles USB-C. Il prend en charge la charge rapide jusqu’à 25 W pour recharger vos smartphones, tablettes et autres appareils Samsung compatibles à la vitesse maximale. Équipé de connecteurs USB Type-C aux deux extrémités, il est idéal pour connecter votre appareil à un chargeur mural USB-C, une batterie externe ou un ordinateur portable. En plus de la charge, ce câble permet une synchronisation et un transfert de données rapides et stables entre vos appareils. Sa longueur d’un mètre offre la flexibilité nécessaire pour une utilisation confortable à la maison, au bureau ou en déplacement, sans être encombrant. Conçu par Samsung, il assure une compatibilité parfaite et une sécurité maximale pour la charge de vos appareils.",
+     "meta_title": "Câble Samsung USB-C vers USB-C, charge rapide 25 W, 1 m, noir",
+     "meta_description": "Câble officiel Samsung USB Type-C vers USB Type-C de 1 m, noir, charge rapide jusqu’à 25 W et transfert de données rapide.",
+     "meta_keywords": "Samsung, câble USB-C, câble charge rapide 25 W, câble Samsung, câble 1 m"
+    }
+   }
+  },
+  {
+   "sku": "doshift-46687",
+   "doshift_id": 46687,
+   "locales": {
+    "ar": {
+     "name": "هاتف محمول نوكيا 105",
+     "short_description": "هاتف محمول نوكيا 105: هاتف بسيط ومتين ومريح، مثالي للمكالمات والرسائل النصية.",
+     "description": "تحدث مع الجميع مع هاتف نوكيا 105 الجديد. تصميمه المريح والعصري يضمن لك راحة لا مثيل لها مهما طالت مدة مكالماتك. هيكله يجمع بين الأناقة وجودة المواد، ولونه الموحد يقلل من ظهور الخدوش. يجمع نوكيا 105 بين الحداثة والمتانة في هاتف متين بخطوط مريحة يثبت تماما في يدك، ويبقى قويا مهما كانت الظروف. أزرار لوحة المفاتيح المنفصلة تسهل كتابة الأرقام والرسائل بسرعة. المواصفات التقنية: شاشة TFT بألوان 65K، مقاس الشاشة 1.77 بوصة، شريحتا SIM، الدقة 120 × 160 بكسل، ذاكرة RAM بسعة 4 ميغابايت، ذاكرة ROM بسعة 4 ميغابايت، مكبر صوت، منفذ سماعة 3.5 مم، راديو FM، منفذ microUSB 1.1 للشحن فقط، رسائل SMS، ألعاب، وبطارية قابلة للإزالة Li-Ion بسعة 800 مللي أمبير.",
+     "meta_title": "هاتف محمول نوكيا 105 | شريحتا SIM وراديو FM",
+     "meta_description": "هاتف محمول نوكيا 105 بشاشة 1.77 بوصة وشريحتي SIM وراديو FM وبطارية 800 مللي أمبير قابلة للإزالة.",
+     "meta_keywords": "نوكيا 105, هاتف محمول, هاتف نوكيا, هاتف شريحتين, هاتف راديو FM"
+    },
+    "en": {
+     "name": "Nokia 105 Mobile Phone",
+     "short_description": "The Nokia 105 mobile phone: a simple, sturdy and ergonomic handset for calls and text messages.",
+     "description": "Talk to everyone with the latest Nokia 105. Its ergonomic and ultra-modern design guarantees you unfailing comfort, however long your conversation lasts. Its shell offers style and quality materials, while its solid colour helps hide scratches. Modernity meets durability in a tough mobile with ergonomic contours that fits perfectly in your hand. The Nokia 105 is robust straight out of the box and stays solid whatever the circumstances. The separate keypad keys make it easy to dial numbers and write messages in a flash. Technical specifications: TFT display with 65K colours, 1.77 inch screen, dual SIM, 120 x 160 pixel resolution, 4 MB RAM, 4 MB ROM, loudspeaker, 3.5 mm jack, FM radio, microUSB 1.1 for charging only, SMS messaging, games, and a removable 800 mAh Li-Ion battery.",
+     "meta_title": "Nokia 105 Mobile Phone | Dual SIM and FM Radio",
+     "meta_description": "Nokia 105 mobile phone with a 1.77 inch screen, dual SIM, FM radio and a removable 800 mAh battery.",
+     "meta_keywords": "Nokia 105, mobile phone, Nokia phone, dual SIM phone, FM radio phone"
+    },
+    "fr": {
+     "name": "Téléphone portable Nokia 105",
+     "short_description": "Téléphone portable Nokia 105 : un mobile simple, robuste et ergonomique, pour appeler et envoyer des SMS.",
+     "description": "Parlez à tout le monde avec le dernier Nokia 105. Son design ergonomique et ultramoderne vous garantit un confort sans failles, quelle que soit la durée de votre conversation. Sa coque vous offre style et qualité des matériaux, tandis que sa couleur unie permet de réduire la visibilité des éraflures. La modernité s’allie à la durabilité pour vous offrir un mobile endurant aux contours ergonomiques qui tient parfaitement dans votre main. Le Nokia 105 est robuste dès sa sortie de la boîte et reste solide quelles que soient les circonstances. Les touches séparées du clavier facilitent la composition des numéros et la rédaction des messages en un clin d’œil. Fiche technique : écran TFT, 65K couleurs, écran de 1,77 pouce, double SIM, résolution de 120 x 160 pixels, RAM de 4 Mo, ROM de 4 Mo, haut-parleur, jack 3,5 mm, radio FM, microUSB 1.1 pour le chargement uniquement, messagerie SMS, jeux, et batterie amovible Li-Ion de 800 mAh.",
+     "meta_title": "Téléphone portable Nokia 105 | Double SIM et radio FM",
+     "meta_description": "Téléphone portable Nokia 105 avec écran de 1,77 pouce, double SIM, radio FM et batterie amovible de 800 mAh.",
+     "meta_keywords": "Nokia 105, téléphone portable, téléphone Nokia, téléphone double SIM, téléphone radio FM"
+    }
+   }
+  },
+  {
+   "doshift_id": 46663,
+   "locales": {
+    "ar": {
+     "description": "احمِ سيارتك من السرقة بفعالية مع هذا القفل القوي والرادع، المصمم لقفل عجلة القيادة والدواسات في نفس الوقت. هيكله القابل للتمديد يتيح التكيف بسهولة مع أغلب السيارات، بينما يوفر نظام القفل بالمفتاح أماناً موثوقاً وواضحاً. سهل التركيب والإزالة دون أدوات، وهو حل عملي لتعزيز حماية سيارتك يومياً، في المنزل كما أثناء التنقل.\n\nالمزايا الرئيسية:\n- قفل عجلة القيادة والدواسات في نفس الوقت\n- طول قابل للتعديل ليناسب مختلف السيارات\n- قفل بالمفتاح قوي وموثوق\n- تركيب سريع دون أدوات\n- ردع واضح ومرئي ضد السرقة\n\nالمرجع: AA15BB099",
+     "meta_description": "قفل سيارة قابل للتمديد لقفل عجلة القيادة والدواسات في نفس الوقت. تركيب سريع دون أدوات وردع واضح ضد السرقة.",
+     "meta_keywords": "قفل سيارة، قفل عجلة القيادة، قفل دواسات، حماية السيارة، مضاد للسرقة",
+     "meta_title": "قفل سيارة قابل للتمديد – قفل عجلة القيادة والدواسات | جملة أونلاين",
+     "name": "قفل سيارة قابل للتمديد – قفل عجلة القيادة والدواسات بأمان عالٍ",
+     "short_description": "احمِ سيارتك من السرقة بفعالية مع هذا القفل القوي والرادع، المصمم لقفل عجلة القيادة والدواسات في نفس الوقت."
+    },
+    "en": {
+     "description": "Protect your vehicle effectively against theft with this sturdy, deterrent lock, designed to lock the steering wheel and the pedals at the same time. Its extendable structure adapts easily to most vehicles, while its solid key locking mechanism provides reliable, visible security. Easy to install and remove without tools, it is a practical solution to strengthen your car's protection every day, at home and on the road.\n\nKey features:\n- Locks the steering wheel and the pedals at the same time\n- Adjustable length to fit different vehicles\n- Strong, reliable key lock\n- Quick installation without tools\n- Visible deterrent and reinforced protection\n\nReference: AA15BB099",
+     "meta_description": "Extendable car steering wheel lock that locks the steering wheel and pedals at the same time. Quick tool-free installation and a visible theft deterrent.",
+     "meta_keywords": "car steering wheel lock, pedal lock, car anti-theft, vehicle security, car lock",
+     "meta_title": "Extendable Car Steering Wheel Lock – Steering Wheel & Pedal Lock | Jemla En Ligne",
+     "name": "Extendable Car Steering Wheel Lock – High-Security Steering Wheel & Pedal Lock",
+     "short_description": "Protect your vehicle effectively against theft with this sturdy, deterrent lock, designed to lock the steering wheel and the pedals at the same time."
+    },
+    "fr": {
+     "description": "Protégez efficacement votre véhicule contre le vol grâce à cet antivol robuste et dissuasif, conçu pour bloquer simultanément le volant et les pédales. Sa structure extensible s’adapte simplement à la majorité des véhicules, tandis que son mécanisme de verrouillage à clé solide offre une sécurité fiable et bien visible. Facile à installer et à retirer sans outils, il constitue une solution pratique pour renforcer la protection de votre voiture au quotidien, à domicile comme en déplacement.\n\nCaractéristiques principales :\n- Blocage du volant et des pédales en même temps\n- Longueur ajustable pour s’adapter à différents véhicules\n- Serrure à clé solide et fiable\n- Installation rapide et sans outils\n- Dissuasion visible et protection renforcée\n\nRéférence : AA15BB099",
+     "meta_description": "Antivol de voiture extensible qui bloque le volant et les pédales en même temps. Installation rapide sans outils et dissuasion visible contre le vol.",
+     "meta_keywords": "antivol voiture, blocage volant, antivol pédales, sécurité voiture, antivol",
+     "meta_title": "Antivol de voiture extensible – Blocage volant et pédales | Jemla En Ligne",
+     "name": "Antivol de voiture extensible – Blocage du volant et des pédales, haute sécurité",
+     "short_description": "Protégez efficacement votre véhicule contre le vol grâce à cet antivol robuste et dissuasif, conçu pour bloquer simultanément le volant et les pédales."
+    }
+   },
+   "sku": "doshift-46663"
+  },
+  {
+   "doshift_id": 46599,
+   "locales": {
+    "ar": {
+     "description": "كن مستعداً دائماً لأي طارئ على الطريق مع حزمة سلامة السيارة هذه. تتضمن الحزمة الأساسيات التالية:\n\nمثلث التحذير: ضروري للإشارة إلى سيارتك المتوقفة وضمان سلامتك وسلامة مستخدمي الطريق الآخرين.\n\nالسترة العاكسة: ارتدي هذه السترة عالية الوضوح لتكون مرئياً بسهولة، خاصة في ظروف الإضاءة الضعيفة.\n\nطفاية الحريق: أداة مهمة لإطفاء الحرائق الصغيرة والحد من الأضرار الكبيرة.\n\nحزمة عملية تجمع كل ما تحتاجه في حالات الطوارئ على الطريق.",
+     "meta_description": "حزمة سلامة سيارة كاملة: مثلث تحذير وسترة عاكسة وطفاية حريق، لتكون مستعداً لأي طارئ على الطريق.",
+     "meta_keywords": "حزمة سلامة السيارة، مثلث تحذير، سترة عاكسة، طفاية حريق، سلامة الطريق",
+     "meta_title": "حزمة سلامة السيارة – مثلث تحذير + سترة عاكسة + طفاية حريق | جملة أونلاين",
+     "name": "حزمة سلامة السيارة – مثلث تحذير + سترة عاكسة + طفاية حريق",
+     "short_description": "كن مستعداً دائماً لأي طارئ على الطريق مع حزمة سلامة السيارة هذه: مثلث تحذير وسترة عاكسة وطفاية حريق."
+    },
+    "en": {
+     "description": "Always be ready for any emergency on the road with this car safety pack. This essential pack includes:\n\nWarning triangle: essential for signalling your broken-down vehicle and keeping you and other road users safe.\n\nHigh-visibility vest: wear this fluorescent vest to be easily seen, especially in low-light conditions.\n\nFire extinguisher: a crucial tool for putting out small fires and preventing major damage.\n\nA practical pack that brings together everything you need for roadside emergencies.",
+     "meta_description": "Complete car safety pack: warning triangle, high-visibility vest and fire extinguisher, so you are ready for any roadside emergency.",
+     "meta_keywords": "car safety pack, warning triangle, high-visibility vest, fire extinguisher, road safety",
+     "meta_title": "Car Safety Pack – Warning Triangle + Vest + Fire Extinguisher | Jemla En Ligne",
+     "name": "Car Safety Pack – Warning Triangle + High-Visibility Vest + Fire Extinguisher",
+     "short_description": "Always be ready for any emergency on the road with this car safety pack: a warning triangle, a high-visibility vest and a fire extinguisher."
+    },
+    "fr": {
+     "description": "Soyez toujours prêt en cas d’urgence sur la route avec ce pack de sécurité voiture. Ce pack essentiel comprend :\n\nTriangle de signalisation : indispensable pour signaler votre véhicule en panne et garantir votre sécurité ainsi que celle des autres usagers de la route.\n\nGilet fluorescent : portez ce gilet haute visibilité pour être facilement repérable, surtout en conditions de faible luminosité.\n\nExtincteur : un outil crucial pour éteindre les petits incendies et prévenir les dégâts majeurs.\n\nUn pack pratique qui réunit tout ce qu’il faut pour faire face aux imprévus sur la route.",
+     "meta_description": "Pack de sécurité voiture complet : triangle de signalisation, gilet fluorescent et extincteur, pour être prêt en cas d’urgence sur la route.",
+     "meta_keywords": "pack sécurité voiture, triangle de signalisation, gilet fluorescent, extincteur, sécurité routière",
+     "meta_title": "Pack de sécurité voiture – Triangle + gilet fluorescent + extincteur | Jemla En Ligne",
+     "name": "Pack de sécurité voiture – Triangle de signalisation + gilet fluorescent + extincteur",
+     "short_description": "Soyez toujours prêt en cas d’urgence sur la route avec ce pack de sécurité voiture : triangle de signalisation, gilet fluorescent et extincteur."
+    }
+   },
+   "sku": "doshift-46599"
+  },
+  {
+   "doshift_id": 46573,
+   "locales": {
+    "ar": {
+     "description": "مسند رأس مريح للسيارة، إكسسوار أساسي لراحتك على الطريق. صُمم ليمنح رقبتك دعماً مثالياً أثناء رحلاتك.\n\nالمزايا:\n- إسفنج ذاكرة عالي الجودة لدعم مريح للرقبة\n- مناسب للرحلات الطويلة، والسفر للعمل، والمكتب أو المنزل\n- غطاء قماشي ناعم يسمح بمرور الهواء وإحساس لطيف على البشرة\n- تصميم مريح يتبع منحنيات الرقبة للحفاظ على وضعية جيدة\n- رفيع جداً، لا يعيق الرؤية ويناسب جميع المقاعد\n- غطاء قابل للإزالة والغسل لصيانة سهلة\n\nمع تصميمه المريح وإسفنج الذاكرة، يمنحك هذا المسند راحة مثالية أثناء القيادة. مثالي للسائقين المحترفين والمسافرين المتكررين وكل من يبحث عن مزيد من الراحة في السيارة.",
+     "meta_description": "مسند رأس مريح للسيارة من إسفنج الذاكرة مع غطاء قابل للغسل. دعم مريح للرقبة أثناء الرحلات الطويلة.",
+     "meta_keywords": "مسند رأس سيارة، وسادة رقبة، دعم الرقبة، راحة السيارة، إسفنج الذاكرة",
+     "meta_title": "مسند رأس للسيارة – وسادة رقبة مريحة من إسفنج الذاكرة | جملة أونلاين",
+     "name": "مسند رأس للسيارة – وسادة مقعد مريحة لدعم الرقبة، قطعة واحدة",
+     "short_description": "مسند رأس مريح للسيارة من إسفنج الذاكرة، يدعم الرقبة ويمنحك راحة مثالية أثناء رحلاتك."
+    },
+    "en": {
+     "description": "A comfortable car headrest, an essential accessory for your comfort on the road. It is designed to give your neck ideal support during your journeys.\n\nFeatures:\n- High-quality viscoelastic memory foam for comfortable neck support\n- Suitable for long-distance travel, business trips, the office or home\n- Soft, breathable fabric cover for a pleasant feel on the skin\n- Ergonomic design that follows the curves of your neck for good posture\n- Ultra-slim: does not block your view and fits all seats\n- Removable, washable cover for easy care\n\nWith its ergonomic design and memory foam, this headrest gives you ideal comfort while driving. Perfect for professional drivers, frequent travellers and anyone looking for more comfort in the car.",
+     "meta_description": "Comfortable car headrest in memory foam with a washable cover. Comfortable neck support for long journeys.",
+     "meta_keywords": "car headrest, neck support cushion, car seat cushion, memory foam, driving comfort",
+     "meta_title": "Car Headrest Cushion – Comfortable Memory Foam Neck Support | Jemla En Ligne",
+     "name": "Car Headrest Cushion – Comfortable Neck Support Seat Cushion, 1 Piece",
+     "short_description": "A comfortable car headrest made of memory foam that supports your neck and gives you ideal comfort on the road."
+    },
+    "fr": {
+     "description": "L’appui-tête de voiture est un accessoire indispensable pour votre confort sur la route. Il est conçu pour offrir un soutien agréable à votre nuque pendant vos trajets.\n\nCaractéristiques :\n- Mousse à mémoire de forme de haute qualité pour un soutien confortable de la nuque\n- Adapté aux longs voyages, aux déplacements professionnels, au bureau ou à la maison\n- Revêtement en tissu respirant et doux pour une sensation agréable sur la peau\n- Design ergonomique qui épouse les courbes de votre nuque pour une meilleure posture\n- Ultra-fin : il ne gêne pas la visibilité et s’adapte à tous les sièges\n- Housse amovible et lavable, facile d’entretien\n\nAvec son design ergonomique et sa mousse à mémoire de forme, cet appui-tête vous assure un confort optimal sur la route. Il est parfait pour les conducteurs professionnels, les voyageurs fréquents et toute personne qui cherche plus de confort en voiture.",
+     "meta_description": "Appui-tête de voiture confortable en mousse à mémoire de forme, housse lavable. Un soutien agréable pour la nuque pendant les longs trajets.",
+     "meta_keywords": "appui-tête voiture, coussin nuque, soutien nuque, confort voiture, mousse à mémoire de forme",
+     "meta_title": "Appui-tête de voiture – Coussin confortable pour la nuque | Jemla En Ligne",
+     "name": "Appui-tête de voiture – Coussin de siège confortable pour la nuque, 1 pièce",
+     "short_description": "L’appui-tête de voiture, en mousse à mémoire de forme, pour un soutien agréable de la nuque pendant vos trajets."
+    }
+   },
+   "sku": "doshift-46573"
+  },
+  {
+   "doshift_id": 46565,
+   "locales": {
+    "ar": {
+     "description": "كن مستعداً لمواجهة المواقف غير المتوقعة على الطريق مع حزمة سلامة السيارة الكاملة هذه. تتضمن كل الأساسيات، من مثلث السلامة إلى السترة العاكسة، لحمايتك وضمان سلامتك في حالة تعطل السيارة.\n\nحزمة عملية تجمع معدات السلامة الأساسية في مكان واحد، لتكون جاهزاً دائماً لأي طارئ على الطريق.",
+     "meta_description": "حزمة سلامة سيارة كاملة مع مثلث السلامة والسترة العاكسة، لتكون مستعداً لأي موقف غير متوقع على الطريق.",
+     "meta_keywords": "حزمة سلامة السيارة، مثلث السلامة، سترة عاكسة، سلامة الطريق، معدات طوارئ",
+     "meta_title": "حزمة سلامة السيارة – معدات الطوارئ الأساسية | جملة أونلاين",
+     "name": "حزمة سلامة السيارة",
+     "short_description": "كن مستعداً لمواجهة المواقف غير المتوقعة على الطريق مع حزمة سلامة السيارة الكاملة هذه."
+    },
+    "en": {
+     "description": "Be ready for unexpected situations on the road with this complete car safety pack. It includes all the essentials, from the safety triangle to the reflective vest, to protect you and keep you safe in case of a breakdown.\n\nA practical pack that brings together the essential safety equipment in one place, so you are always ready for any emergency on the road.",
+     "meta_description": "Complete car safety pack with a safety triangle and reflective vest, so you are ready for any unexpected situation on the road.",
+     "meta_keywords": "car safety pack, safety triangle, reflective vest, road safety, emergency equipment",
+     "meta_title": "Car Safety Pack – Essential Emergency Equipment | Jemla En Ligne",
+     "name": "Car Safety Pack",
+     "short_description": "Be ready for unexpected situations on the road with this complete car safety pack."
+    },
+    "fr": {
+     "description": "Soyez prêt à affronter les situations imprévues sur la route avec ce pack de sécurité auto complet. Il comprend tous les essentiels, du triangle de sécurité au gilet réfléchissant, pour vous protéger et assurer votre sécurité en cas de panne.\n\nUn pack pratique qui réunit l’équipement de sécurité essentiel en un seul endroit, pour être toujours prêt en cas d’urgence sur la route.",
+     "meta_description": "Pack de sécurité auto complet avec triangle de sécurité et gilet réfléchissant, pour être prêt face à toute situation imprévue sur la route.",
+     "meta_keywords": "pack sécurité auto, triangle de sécurité, gilet réfléchissant, sécurité routière, équipement d’urgence",
+     "meta_title": "Pack de sécurité auto – Équipement d’urgence essentiel | Jemla En Ligne",
+     "name": "Pack de sécurité auto",
+     "short_description": "Soyez prêt à affronter les situations imprévues sur la route avec ce pack de sécurité auto complet."
+    }
+   },
+   "sku": "doshift-46565"
+  },
+  {
+   "doshift_id": 46912,
+   "locales": {
+    "ar": {
+     "description": "كاميرا صغيرة SQ11 بدقة 1080P مع رؤية ليلية، مصممة لالتقاط صور وفيديو عالي الدقة حتى في الليل أو في الأماكن المظلمة.\n\nالمزايا الرئيسية:\n- زاوية رؤية واسعة 120 درجة\n- رؤية ليلية لالتقاط صور عالية الدقة في الظلام\n- ضغط الفيديو H.264 للحفاظ على جودة عالية مع توفير مساحة التخزين\n- ختم التاريخ والوقت على التسجيلات\n- زر واحد لقفل الفيديو في حالات الطوارئ\n- تسجيل دوري مستمر يستخدم مساحة التخزين بكفاءة\n- تدعم بطاقة ذاكرة TF حتى 32 جيجابايت (غير مرفقة)\n- تدعم كشف الحركة على مسافة 5 إلى 10 أمتار\n- بطارية ليثيوم أيون مدمجة بسعة 200 مللي أمبير\n\nكاميرا صغيرة وعملية للاستخدام اليومي والمراقبة البسيطة.",
+     "meta_description": "كاميرا صغيرة SQ11 بدقة 1080P مع رؤية ليلية وكشف الحركة ودعم بطاقة TF حتى 32 جيجابايت.",
+     "meta_keywords": "كاميرا صغيرة SQ11، كاميرا 1080P، رؤية ليلية، كاميرا مراقبة صغيرة، كاميرا HD",
+     "meta_title": "كاميرا صغيرة SQ11 بدقة 1080P مع رؤية ليلية | جملة أونلاين",
+     "name": "كاميرا صغيرة SQ11 بدقة 1080P – كاميرا فيديو HD مع رؤية ليلية",
+     "short_description": "كاميرا صغيرة SQ11 بدقة 1080P مع رؤية ليلية وتسجيل بالحركة، صغيرة الحجم وسهلة الاستخدام."
+    },
+    "en": {
+     "description": "Mini SQ11 camera in 1080P with night vision, designed to capture high-definition images even at night or in a dark environment.\n\nKey features:\n- Wide 120° field of view\n- Night vision for high-definition capture at night or in the dark\n- Advanced H.264 photo compression technology that keeps videos in high quality while saving storage space\n- Timestamp on recordings, easy to review\n- One key to lock a video in an emergency\n- Loop cycle recording that uses storage space efficiently\n- Supports TF memory cards up to 32 GB (not included)\n- Motion detection range of 5 to 10 m\n- Built-in 200 mAh Li-ion battery\n\nA compact, practical mini camera for everyday use and simple monitoring.",
+     "meta_description": "Mini SQ11 camera in 1080P with night vision, motion detection and TF card support up to 32 GB.",
+     "meta_keywords": "mini camera SQ11, 1080P camera, night vision camera, mini DV camera, HD camcorder",
+     "meta_title": "Mini DV Camera SQ11 1080P with Night Vision | Jemla En Ligne",
+     "name": "Mini DV Camera SQ11 1080P – HD Camcorder with Night Vision",
+     "short_description": "Mini SQ11 camera in 1080P with night vision and motion detection, compact and easy to use."
+    },
+    "fr": {
+     "description": "Mini caméra DV SQ11 en 1080P avec vision nocturne, conçue pour capturer des images haute définition même la nuit ou dans un environnement sombre.\n\nCaractéristiques principales :\n- Grand angle de vue de 120°\n- Vision nocturne pour des images haute définition la nuit ou dans le noir\n- Technologie avancée de compression H.264 qui conserve des vidéos de haute qualité tout en économisant l’espace de stockage\n- Horodatage des enregistrements, facile à consulter\n- Une touche pour verrouiller la vidéo en cas d’urgence\n- Enregistrement en boucle qui utilise l’espace de stockage efficacement\n- Prise en charge des cartes mémoire TF jusqu’à 32 Go (non incluse)\n- Détection de mouvement sur une distance de 5 à 10 m\n- Batterie Li-ion intégrée de 200 mAh\n\nUne mini caméra compacte et pratique pour un usage quotidien et une surveillance simple.",
+     "meta_description": "Mini caméra SQ11 en 1080P avec vision nocturne, détection de mouvement et carte TF jusqu’à 32 Go.",
+     "meta_keywords": "mini caméra SQ11, caméra 1080P, vision nocturne, mini caméra DV, caméscope HD",
+     "meta_title": "Mini caméra DV SQ11 1080P avec vision nocturne | Jemla En Ligne",
+     "name": "Mini caméra DV SQ11 1080P – Caméscope HD avec vision nocturne",
+     "short_description": "Mini caméra SQ11 en 1080P avec vision nocturne et détection de mouvement, compacte et facile à utiliser."
+    }
+   },
+   "sku": "doshift-46912"
+  },
+  {
+   "doshift_id": 46890,
+   "locales": {
+    "ar": {
+     "description": "لعبة بارتشيسي لـ 4 لاعبين على طاولة من الزجاج والخشب المزخرف. البارتشيسي (بالإسبانية: parchís) لعبة لوحية تعود إلى القرن الخامس عشر في الهند، وهي لعبة شعبية في إسبانيا وشمال المغرب حيث تُعرف باسم البارتشي. تُلعب بالنرد وأربعة أقراص لكل لاعب (ويمكن أن يكون عدد اللاعبين 2 أو 4 أو حتى 6 أو 8 في بعض الطاولات الحديثة). هدف كل لاعب هو إيصال أقراصه من نقطة البداية (المنزل) إلى الهدف النهائي، مع محاولة عرقلة تقدم المنافسين خلال اللعب. أول لاعب يوصل جميع أقراصه إلى الخانة الأخيرة يُعتبر الفائز.\n\nلعبة كلاسيكية ممتعة تجمع العائلة والأصدقاء حول الطاولة.",
+     "meta_description": "لعبة بارتشيسي لـ 4 لاعبين على طاولة من الزجاج والخشب المزخرف. لعبة لوحية كلاسيكية ممتعة للعائلة والأصدقاء.",
+     "meta_keywords": "لعبة بارتشيسي، لعبة لوحية، لعبة 4 لاعبين، بارتشي، ألعاب عائلية",
+     "meta_title": "لعبة بارتشيسي – طاولة 4 لاعبين من الزجاج والخشب | جملة أونلاين",
+     "name": "لعبة بارتشيسي – طاولة بارتشيسي لـ 4 لاعبين من الزجاج والخشب المزخرف",
+     "short_description": "لعبة بارتشيسي لـ 4 لاعبين على طاولة من الزجاج والخشب المزخرف، لعبة لوحية كلاسيكية ممتعة للعائلة والأصدقاء."
+    },
+    "en": {
+     "description": "Parchisi board game for 4 players, in decorated glass and wood. Parchís (in Spanish: parchís) is a board game from 15th-century India, and it is a popular game in Spain and in northern Morocco (where it is known as Parchí). It is played with dice and four discs per player (the number of players can be 2, 4 or even 6 or 8 on some modern boards). The aim is for each player to bring their discs from the starting point (home) to the final goal, trying along the way to hinder their opponents. The first player to bring all their discs to the last square is the winner.\n\nA classic, fun game that brings family and friends together around the board.",
+     "meta_description": "Parchisi game for 4 players on a decorated glass and wood board. A classic board game for family and friends.",
+     "meta_keywords": "parchisi game, board game, 4 player game, parchís, family games",
+     "meta_title": "Parchisi Game – Board for 4 Players in Glass and Wood | Jemla En Ligne",
+     "name": "Parchisi Game – Parchisi Board for 4 Players in Decorated Glass and Wood",
+     "short_description": "Parchisi game for 4 players on a decorated glass and wood board, a classic board game for family and friends."
+    },
+    "fr": {
+     "description": "Jeu de parchisi pour 4 joueurs, en verre et bois décoré. Le parchís (en espagnol : parchís) est un jeu de société du XVe siècle en Inde, et c’est un jeu populaire en Espagne et au nord du Maroc (où il est connu sous le nom de parchí). On y joue avec des dés et quatre disques par joueur (le nombre de joueurs peut être de 2, 4 ou même 6 ou 8 sur certains plateaux modernes). Le but du jeu est que chaque joueur essaie d’amener ses disques du point de départ (le domicile) jusqu’au but final, en essayant au cours de la partie d’entraver le parcours de ses concurrents. Le premier joueur qui amène tous ses disques sur la dernière case est considéré comme le gagnant.\n\nUn jeu classique et convivial qui réunit la famille et les amis autour de la table.",
+     "meta_description": "Jeu de parchisi pour 4 joueurs en verre et bois décoré. Un jeu de société classique et convivial pour la famille et les amis.",
+     "meta_keywords": "jeu de parchisi, jeu de société, jeu 4 joueurs, parchís, jeux de famille",
+     "meta_title": "Jeu de parchisi – Table 4 joueurs en verre et bois décoré | Jemla En Ligne",
+     "name": "Jeu de parchisi – Table de parchisi 4 joueurs en verre et bois décoré",
+     "short_description": "Jeu de parchisi pour 4 joueurs sur une table en verre et bois décoré, un jeu de société classique et convivial."
+    }
+   },
+   "sku": "doshift-46890"
+  },
+  {
+   "doshift_id": 46841,
+   "locales": {
+    "ar": {
+     "description": "هذه الملعقة المسطحة من الفولاذ المقاوم للصدأ مع مقبض خشبي مثالية لتحضيراتك في المطبخ. تصميمها قوي ومتين ومقاوم للصدأ، مما يجعلها مثالية لقلب الكريب والبان كيك، وللشواء والبيتزا وأكثر من ذلك. المقبض الخشبي يضمن قبضة مريحة وأنيقة. أداة لا غنى عنها لمطبخ عملي وفعال.",
+     "meta_description": "ملعقة مسطحة من الفولاذ المقاوم للصدأ بمقبض خشبي لقلب الكريب والبان كيك والبيتزا. قوية ومتينة ومقاومة للصدأ.",
+     "meta_keywords": "ملعقة مسطحة، ملعقة كريب، فولاذ مقاوم للصدأ، أدوات مطبخ، مقبض خشبي",
+     "meta_title": "ملعقة مسطحة من الفولاذ المقاوم للصدأ بمقبض خشبي | جملة أونلاين",
+     "name": "ملعقة مسطحة من الفولاذ المقاوم للصدأ بمقبض خشبي – لقلب الكريب والبان كيك",
+     "short_description": "ملعقة مسطحة من الفولاذ المقاوم للصدأ بمقبض خشبي، مثالية لتحضيراتك في المطبخ."
+    },
+    "en": {
+     "description": "This stainless steel spatula scraper with a wooden handle is ideal for your cooking preparations. Its sturdy, durable, rust-resistant design makes it perfect for flipping crepes, pancakes, barbecue food, pizza and much more. The wooden handle ensures a comfortable and elegant grip. An essential tool for a practical, efficient kitchen.",
+     "meta_description": "Stainless steel spatula scraper with a wooden handle for flipping crepes, pancakes and pizza. Sturdy, durable and rust-resistant.",
+     "meta_keywords": "stainless steel spatula, crepe turner, pancake spatula, kitchen tools, wooden handle",
+     "meta_title": "Stainless Steel Spatula Scraper with Wooden Handle | Jemla En Ligne",
+     "name": "Stainless Steel Spatula Scraper with Wooden Handle – Crepe & Pancake Turner",
+     "short_description": "Stainless steel spatula scraper with a wooden handle, ideal for your cooking preparations."
+    },
+    "fr": {
+     "description": "Cette spatule grattoir en acier inoxydable avec manche en bois est idéale pour vos préparations culinaires. Son design robuste et durable, résistant à la rouille, la rend parfaite pour retourner les crêpes, les pancakes, le barbecue, la pizza et bien plus encore. Le manche en bois assure une prise en main confortable et élégante. Un outil indispensable pour une cuisine pratique et efficace.",
+     "meta_description": "Spatule grattoir en acier inoxydable à manche en bois pour retourner crêpes, pancakes et pizza. Robuste, durable et résistante à la rouille.",
+     "meta_keywords": "spatule grattoir, spatule crêpes, acier inoxydable, ustensiles de cuisine, manche en bois",
+     "meta_title": "Spatule grattoir en acier inoxydable à manche en bois | Jemla En Ligne",
+     "name": "Spatule grattoir en acier inoxydable à manche en bois – Tourneur de crêpes et pancakes",
+     "short_description": "Spatule grattoir en acier inoxydable avec manche en bois, idéale pour vos préparations culinaires."
+    }
+   },
+   "sku": "doshift-46841"
+  },
+  {
+   "doshift_id": 46831,
+   "locales": {
+    "ar": {
+     "description": "هذه المبشرة من الفولاذ المقاوم للصدأ مثالية لبشر الثوم والزنجبيل والمكسرات وغيرها بسهولة.\n\nشفرة البشر الناعمة والمتينة تتيح تقطيع شرائح رفيعة ومتساوية بأقل جهد ممكن.\n\nسهلة الاستخدام والتنظيف والتخزين بفضل حلقة التعليق العملية.\n\nأداة لا غنى عنها للطهاة الذين يحبون تحضير أطباق لذيذة وعطرة.",
+     "meta_description": "مبشرة من الفولاذ المقاوم للصدأ لبشر الثوم والزنجبيل والمكسرات بسهولة. سهلة التنظيف مع حلقة تعليق عملية.",
+     "meta_keywords": "مبشرة ثوم، مبشرة زنجبيل، مبشرة فواكه، فولاذ مقاوم للصدأ، أدوات مطبخ",
+     "meta_title": "مبشرة للثوم والزنجبيل والفواكه – فولاذ مقاوم للصدأ | جملة أونلاين",
+     "name": "مبشرة للثوم والزنجبيل والفواكه – مبشرة من الفولاذ المقاوم للصدأ باللون الفضي",
+     "short_description": "مبشرة من الفولاذ المقاوم للصدأ مثالية لبشر الثوم والزنجبيل والمكسرات وغيرها بسهولة."
+    },
+    "en": {
+     "description": "This stainless steel grater is ideal for grating garlic, ginger, nuts and more with ease.\n\nIts smooth, sturdy grater blade cuts fine, evenly sized shavings with minimal effort.\n\nIt is easy to use, clean and store thanks to its practical hanging loop.\n\nAn essential tool for cooks who love preparing tasty, aromatic dishes.",
+     "meta_description": "Stainless steel grater for garlic, ginger and nuts with ease. Easy to clean, with a practical hanging loop.",
+     "meta_keywords": "garlic grater, ginger grater, fruit grater, stainless steel grater, kitchen tools",
+     "meta_title": "Grater for Garlic, Ginger & Fruit – Stainless Steel | Jemla En Ligne",
+     "name": "Grater for Garlic, Ginger & Fruit – Silver Stainless Steel Peeler Grater",
+     "short_description": "Stainless steel grater, ideal for grating garlic, ginger, nuts and more with ease."
+    },
+    "fr": {
+     "description": "Cette râpe en acier inoxydable est idéale pour râper l’ail, le gingembre, les noix et plus encore avec facilité.\n\nSa lame de râpe lisse et résistante permet de couper des copeaux fins et parfaitement dimensionnés avec un minimum d’effort.\n\nElle est facile à utiliser, à nettoyer et à ranger grâce à son œillet suspendu pratique.\n\nUn outil indispensable pour les cuisiniers qui aiment préparer des plats savoureux et aromatiques.",
+     "meta_description": "Râpe en acier inoxydable pour râper l’ail, le gingembre et les noix avec facilité. Facile à nettoyer, avec un œillet suspendu pratique.",
+     "meta_keywords": "râpe ail, râpe gingembre, râpe fruits, acier inoxydable, ustensiles de cuisine",
+     "meta_title": "Râpe pour ail, gingembre et fruits – Acier inoxydable | Jemla En Ligne",
+     "name": "Râpe pour ail, gingembre et fruits – Éplucheur en acier inoxydable argent",
+     "short_description": "Râpe en acier inoxydable, idéale pour râper l’ail, le gingembre, les noix et plus encore avec facilité."
+    }
+   },
+   "sku": "doshift-46831"
+  },
+  {
+   "doshift_id": 46821,
+   "locales": {
+    "ar": {
+     "description": "اكتشف الماوس اللاسلكي X2، إكسسوار مريح وعالي الأداء مصمم لتوفير دقة مثالية واتصال متعدد الاستخدامات. بفضل اتصاله المزدوج بالبلوتوث و2.4GHz، يتكيف تماماً مع احتياجاتك، سواء للعمل أو للألعاب. تصميمه الأنيق ومنفذ الشحن Type-C يضمنان استخداماً سلساً وعصرياً.\n\nالمزايا الرئيسية:\n- وضع اتصال مزدوج: متوافق مع 2.4GHz (عبر دونغل USB) والبلوتوث، لمرونة كبيرة في الاستخدام\n- دقة قابلة للتعديل: 800 / 1200 / 1600 DPI لضبط دقيق لجميع المهام\n- شحن سريع Type-C: بطارية قابلة للشحن بسعة 600 مللي أمبير لاستقلالية طويلة\n- مستشعر بصري متقدم: استجابة محسنة لاستخدام سلس دون تأخير\n- تصميم مريح: صغير وخفيف، مثالي للاستخدام اليومي والتنقل\n- متانة: مصمم لتحمل 3 إلى 5 ملايين نقرة، مما يضمن عمراً طويلاً\n\nالمواصفات التقنية:\n- الموديل: X2 Mouse\n- طريقة الاتصال: 2.4GHz لاسلكي وبلوتوث\n- الدقة: 800 / 1200 / 1600 DPI\n- منفذ الشحن: Type-C\n- تقنية التتبع: مستشعر بصري\n- مسافة التشغيل: 10 أمتار\n- الطاقة: بطارية ليثيوم قابلة للشحن 600 مللي أمبير\n- استهلاك التيار: 10 مللي أمبير\n\nخيارات الألوان: 2.4G لاسلكي + بلوتوث: رمادي",
+     "meta_description": "ماوس لاسلكي X2 باتصال مزدوج بلوتوث و2.4GHz، دقة قابلة للتعديل حتى 1600 DPI، بطارية 600 مللي أمبير وشحن Type-C.",
+     "meta_keywords": "ماوس لاسلكي، ماوس بلوتوث، ماوس 2.4GHz، ماوس X2، ماوس قابل للشحن",
+     "meta_title": "ماوس لاسلكي X2 بلوتوث و2.4GHz قابل للشحن 1600 DPI | جملة أونلاين",
+     "name": "ماوس لاسلكي باتصال مزدوج بلوتوث و2.4GHz قابل للشحن بدقة 1600 DPI مع 6 أزرار",
+     "short_description": "اكتشف الماوس اللاسلكي X2، إكسسوار مريح وعالي الأداء يوفر دقة مثالية واتصالاً متعدد الاستخدامات."
+    },
+    "en": {
+     "description": "Discover the X2 wireless mouse, an ergonomic, high-performance accessory designed for optimal precision and versatile connectivity. Thanks to its dual Bluetooth and 2.4 GHz connectivity, it adapts perfectly to your needs, whether for work or gaming. Its elegant design and Type-C charging port guarantee smooth, modern use.\n\nKey features:\n- Dual connection mode: compatible with 2.4 GHz (via USB dongle) and Bluetooth, for great flexibility\n- Adjustable resolution: 800 / 1200 / 1600 DPI, precise adjustment for every task\n- Fast Type-C charging: rechargeable 600 mAh battery for long battery life\n- Advanced optical sensor: improved responsiveness for smooth, lag-free use\n- Ergonomics and design: compact and lightweight, ideal for daily use and travel\n- Durability: designed to withstand 3 to 5 million clicks, for optimal longevity\n\nTechnical specifications:\n- Model: X2 Mouse\n- Connection method: 2.4 GHz wireless and Bluetooth\n- Resolution: 800 / 1200 / 1600 DPI\n- Charging interface: Type-C\n- Tracking technology: optical sensor\n- Operating distance: 10 metres\n- Power: rechargeable 600 mAh lithium battery\n- Current consumption: 10 mA\n\nColour options: 2.4G wireless + Bluetooth: grey",
+     "meta_description": "X2 wireless mouse with dual Bluetooth and 2.4GHz connection, adjustable resolution up to 1600 DPI, 600 mAh battery and Type-C charging.",
+     "meta_keywords": "wireless mouse, Bluetooth mouse, 2.4GHz mouse, X2 mouse, rechargeable mouse",
+     "meta_title": "X2 Wireless Mouse Bluetooth and 2.4GHz Rechargeable 1600 DPI | Jemla En Ligne",
+     "name": "Wireless Mouse Dual Connection Bluetooth and 2.4GHz Rechargeable 1600 DPI Adjustable Optical 6 Buttons",
+     "short_description": "Discover the X2 wireless mouse, an ergonomic, high-performance accessory designed for optimal precision and versatile connectivity."
+    },
+    "fr": {
+     "description": "Découvrez la souris sans fil X2, un accessoire ergonomique et performant conçu pour offrir une précision optimale et une connexion polyvalente. Grâce à sa double connectivité Bluetooth et 2,4 GHz, elle s’adapte parfaitement à vos besoins, que ce soit pour le travail ou le gaming. Son design élégant et son port de charge Type-C garantissent une utilisation fluide et moderne.\n\nCaractéristiques principales :\n- Double mode de connexion : compatible avec 2,4 GHz (via dongle USB) et Bluetooth, permettant une grande flexibilité d’utilisation\n- Résolution ajustable : 800 / 1200 / 1600 DPI, offrant un réglage précis pour toutes les tâches\n- Charge rapide Type-C : batterie rechargeable de 600 mAh, assurant une longue autonomie\n- Moteur optique avancé : une réactivité améliorée pour une utilisation fluide et sans latence\n- Ergonomie et design : compacte et légère, idéale pour un usage quotidien et les déplacements\n- Durabilité : conçue pour supporter 3 à 5 millions de clics, garantissant une longévité optimale\n\nSpécifications techniques :\n- Modèle : X2 Mouse\n- Méthode de connexion : 2,4 GHz sans fil et Bluetooth\n- Résolution : 800 / 1200 / 1600 DPI\n- Interface de charge : Type-C\n- Technologie de suivi : capteur optique\n- Distance de fonctionnement : 10 mètres\n- Alimentation : batterie lithium rechargeable de 600 mAh\n- Consommation de courant : 10 mA\n\nOptions de couleur : 2,4 G sans fil + Bluetooth : gris",
+     "meta_description": "Souris sans fil X2 à double connexion Bluetooth et 2,4 GHz, résolution ajustable jusqu’à 1600 DPI, batterie 600 mAh et charge Type-C.",
+     "meta_keywords": "souris sans fil, souris Bluetooth, souris 2,4 GHz, souris X2, souris rechargeable",
+     "meta_title": "Souris sans fil X2 Bluetooth et 2,4 GHz rechargeable 1600 DPI | Jemla En Ligne",
+     "name": "Souris sans fil double connexion Bluetooth et 2,4 GHz rechargeable 1600 DPI réglable optique 6 boutons",
+     "short_description": "Découvrez la souris sans fil X2, un accessoire ergonomique et performant conçu pour offrir une précision optimale et une connexion polyvalente."
+    }
+   },
+   "sku": "doshift-46821"
+  },
+  {
+   "doshift_id": 46811,
+   "locales": {
+    "ar": {
+     "description": "طقم مطبخ على حامل، من الخشب – كل ما تحتاجه للمطبخ. يشمل الطقم 3 ملاعق مسطحة من الخيزران و3 ملاعق خشبية مع حامل أنيق.\n\nتقاليد استخدام المواد الطبيعية تعود إلى سنوات عديدة وأصبحت أكثر وضوحاً اليوم. طقم أدوات المطبخ مصنوع من الخشب – مادة عالية الجودة وآمنة. الخيزران مثالي لصنع أدوات المطبخ. وسيكون طقم أدوات المطبخ الخشبي هدية ممتازة لربة المنزل. وللحصول على أفضل سطح ممكن، تخضع جميع المنتجات لتحضير دقيق، ثم تُغطى بالشمع أو الزيت.",
+     "meta_description": "طقم مطبخ خشبي: 3 ملاعق مسطحة من الخيزران و3 ملاعق خشبية مع حامل أنيق. مواد طبيعية عالية الجودة وآمنة.",
+     "meta_keywords": "طقم مطبخ خشبي، ملاعق خيزران، ملاعق خشبية، أدوات مطبخ، حامل ملاعق",
+     "meta_title": "طقم 3 ملاعق خيزران + 3 ملاعق خشبية مع حامل | جملة أونلاين",
+     "name": "طقم 3 ملاعق مسطحة من الخيزران + حامل أنيق مع 3 ملاعق خشبية",
+     "short_description": "طقم مطبخ على حامل، من الخشب – كل ما تحتاجه للمطبخ. مصنوع من مواد طبيعية عالية الجودة وآمنة."
+    },
+    "en": {
+     "description": "Kitchen set on a holder, in wood – everything for the kitchen. The set includes 3 bamboo spatulas and 3 wooden spoons with a nice holder.\n\nThe tradition of using natural materials goes back many years and is even more visible today. The kitchen set is made of wood – a high-quality, safe material. Bamboo is ideal for making kitchen utensils. A wooden kitchen utensil set makes an excellent gift for the lady of the house. To obtain the best possible surface, all products undergo careful preparation, after which they are coated with wax or oil.",
+     "meta_description": "Wooden kitchen set: 3 bamboo spatulas and 3 wooden spoons with a nice holder. High-quality, safe natural materials.",
+     "meta_keywords": "wooden kitchen set, bamboo spatulas, wooden spoons, kitchen utensils, spoon holder",
+     "meta_title": "Set of 3 Bamboo Spatulas + 3 Wooden Spoons with Holder | Jemla En Ligne",
+     "name": "Set of 3 Bamboo Spatulas + Nice Holder with 3 Wooden Spoons",
+     "short_description": "Kitchen set on a holder, in wood – everything for the kitchen. Made from high-quality, safe natural materials."
+    },
+    "fr": {
+     "description": "Set de cuisine sur support, en bois – tout pour la cuisine. Le set comprend 3 spatules en bambou et 3 cuillères en bois avec un joli support.\n\nLa tradition d’utilisation de matériaux naturels remonte à de nombreuses années et est devenue encore plus évidente aujourd’hui. L’ensemble culinaire est en bois – un matériau de haute qualité et sûr. Le bambou est idéal pour fabriquer des ustensiles de cuisine. Un ensemble d’ustensiles de cuisine en bois sera un excellent cadeau pour l’hôtesse. Pour obtenir la meilleure surface possible, tous les produits subissent une préparation minutieuse, après quoi ils sont recouverts de cire ou d’huile.",
+     "meta_description": "Set de cuisine en bois : 3 spatules en bambou et 3 cuillères en bois avec un joli support. Matériaux naturels de haute qualité et sûrs.",
+     "meta_keywords": "set cuisine bois, spatules bambou, cuillères en bois, ustensiles de cuisine, support cuillères",
+     "meta_title": "Set de 3 spatules en bambou + 3 cuillères en bois avec support | Jemla En Ligne",
+     "name": "Set de trois spatules en bambou + joli support avec 3 cuillères en bois",
+     "short_description": "Set de cuisine sur support, en bois – tout pour la cuisine. Des matériaux naturels de haute qualité et sûrs."
+    }
+   },
+   "sku": "doshift-46811"
+  },
+  {
+   "doshift_id": 46742,
+   "locales": {
+    "ar": {
+     "description": "نوكيا 106 بشريحتين هو هاتف بسيط لمن لا يحتاج إلى الوظائف الكثيرة للهاتف الذكي، لكنه يريد أن يبقى متاحاً في كل مكان.\n\nهذا الهاتف يقوم تماماً بما يُنتظر من الهاتف: الاتصال. يُشغَّل بأزرار فعلية، وسعره مناسب. خيار عملي وبسيط للاستخدام اليومي.",
+     "meta_description": "نوكيا 106 بشريحتين باللون الرمادي الداكن: هاتف بسيط بأزرار فعلية، مثالي للاتصال والبقاء متاحاً في كل مكان، دون وظائف الهاتف الذكي.",
+     "meta_keywords": "نوكيا 106, هاتف بسيط, شريحتان, هاتف بأزرار, رمادي داكن",
+     "meta_title": "نوكيا 106 بشريحتين رمادي داكن – هاتف بسيط بأزرار",
+     "name": "نوكيا 106 بشريحتين – رمادي داكن",
+     "short_description": "هاتف بسيط وعملي لتبقى متاحاً في كل مكان، بأزرار فعلية سهلة الاستخدام."
+    },
+    "en": {
+     "description": "The Nokia 106 Dual SIM is a simple phone for those who do not need the many features of a smartphone, but who want to stay reachable anywhere.\n\nThis mobile does exactly what a phone is made for: calling. It is operated with physical keys and its price stays low. A practical, no-fuss choice for everyday use.",
+     "meta_description": "Nokia 106 Dual SIM in dark grey: a simple phone with physical keys, ideal for calling and staying reachable anywhere, without smartphone features.",
+     "meta_keywords": "Nokia 106, simple phone, dual SIM, keypad phone, dark grey",
+     "meta_title": "Nokia 106 Dual SIM Dark Grey – Simple Keypad Phone",
+     "name": "Nokia 106 Dual SIM – Dark Grey",
+     "short_description": "A simple, practical phone to stay reachable anywhere, with easy-to-use physical keys."
+    },
+    "fr": {
+     "description": "Le Nokia 106 Dual SIM est un téléphone simple pour celles et ceux qui n'ont pas besoin des nombreuses fonctions d'un smartphone, mais qui veulent rester joignables partout.\n\nCe mobile fait exactement ce qu'on attend d'un téléphone : appeler. Il se commande avec des touches physiques et son prix reste doux. Un choix pratique et sans complication pour un usage quotidien.",
+     "meta_description": "Nokia 106 Dual SIM gris foncé : un téléphone simple à touches physiques, idéal pour appeler et rester joignable partout, sans les fonctions d'un smartphone.",
+     "meta_keywords": "Nokia 106, téléphone simple, dual SIM, téléphone à touches, gris foncé",
+     "meta_title": "Nokia 106 Dual SIM Gris Foncé – Téléphone Simple à Touches",
+     "name": "Nokia 106 Dual SIM – Gris Foncé",
+     "short_description": "Un téléphone simple et pratique pour rester joignable partout, avec des touches physiques faciles à utiliser."
+    }
+   },
+   "sku": "doshift-46742"
+  },
+  {
+   "doshift_id": 46732,
+   "locales": {
+    "ar": {
+     "description": "هاتف نوكيا 150 المحمول بشريحتين هو هاتف بسيط وعملي للاستعمال اليومي: شاشة 2.4 بوصة QVGA واضحة، ولوحة مفاتيح مريحة، ونظام S30+. يأتي بذاكرة 32 ميغابايت ويدعم بطاقات MicroSD حتى 32 غيغابايت، وبطارية 1450 مللي أمبير. الكاميرا 0.3 ميغابكسل مع فلاش، ويضم مشغل MP3 ومسجل صوت (يتطلب بطاقة MicroSD) وراديو FM بوضعين سلكي ولاسلكي. مقاوم للماء والغبار بمعيار IP52. اللون عشوائي حسب التوفر.",
+     "meta_description": "هاتف نوكيا 150 بشريحتين: شاشة 2.4 بوصة QVGA، كاميرا 0.3 ميغابكسل مع فلاش، راديو FM، مشغل MP3 وبطارية 1450 مللي أمبير. اللون عشوائي.",
+     "meta_keywords": "نوكيا 150, هاتف محمول, شريحتين, شاشة 2.4 بوصة, راديو FM, كاميرا 0.3 ميغابكسل, بطارية 1450 مللي أمبير",
+     "meta_title": "نوكيا 150 بشريحتين – شاشة 2.4 بوصة وكاميرا وراديو FM",
+     "name": "نوكيا 150 – هاتف محمول بشريحتين، شاشة واضحة ولوحة مفاتيح مريحة (اللون عشوائي)",
+     "short_description": "هاتف نوكيا 150 المحمول بشريحتين، بشاشة 2.4 بوصة QVGA واضحة ولوحة مفاتيح مريحة وكاميرا 0.3 ميغابكسل مع فلاش وراديو FM وبطارية 1450 مللي أمبير. اللون عشوائي."
+    },
+    "en": {
+     "description": "The Nokia 150 is a simple, practical dual SIM mobile phone for everyday use: a clear 2.4″ QVGA display, a comfortable keypad and the S30+ system. It comes with 32 MB of memory and supports MicroSD cards up to 32 GB, plus a 1450 mAh battery. The 0.3 MP camera has a flash, and the phone also includes an MP3 player, a voice recorder (MicroSD card required) and an FM radio with wired and wireless modes. Water resistant to IP52. Colour is random, depending on availability.",
+     "meta_description": "Nokia 150 dual SIM phone: 2.4″ QVGA display, 0.3 MP camera with flash, FM radio, MP3 player and 1450 mAh battery. Random colour.",
+     "meta_keywords": "Nokia 150, mobile phone, dual SIM, 2.4 inch display, FM radio, 0.3 MP camera, 1450 mAh battery",
+     "meta_title": "Nokia 150 Dual SIM – 2.4″ Display, Camera and FM Radio",
+     "name": "Nokia 150 Mobile Phone – Clear Display and Comfortable Keypad, Dual SIM (Random Colour)",
+     "short_description": "Nokia 150 dual SIM mobile phone with a clear 2.4″ QVGA display, comfortable keypad, 0.3 MP camera with flash, FM radio and a 1450 mAh battery. Random colour."
+    },
+    "fr": {
+     "description": "Le Nokia 150 est un téléphone portable double SIM simple et pratique pour le quotidien : un écran 2,4″ QVGA clair, un clavier confortable et le système S30+. Il offre une mémoire de 32 Mo et prend en charge les cartes MicroSD jusqu’à 32 Go, avec une batterie de 1450 mAh. Son appareil photo 0,3 MP est équipé d’un flash, et le téléphone comprend aussi un lecteur MP3, un enregistreur vocal (carte MicroSD nécessaire) et une radio FM à double mode, filaire et sans fil. Résistant à l’eau selon la norme IP52. Couleur aléatoire, selon disponibilité.",
+     "meta_description": "Nokia 150 double SIM : écran 2,4″ QVGA, appareil photo 0,3 MP avec flash, radio FM, lecteur MP3 et batterie 1450 mAh. Couleur aléatoire.",
+     "meta_keywords": "Nokia 150, téléphone portable, double SIM, écran 2,4 pouces, radio FM, appareil photo 0,3 MP, batterie 1450 mAh",
+     "meta_title": "Nokia 150 Double SIM – Écran 2,4″, Appareil Photo et Radio FM",
+     "name": "Nokia 150 – Téléphone Portable, Écran Clair et Clavier Confortable, Double SIM (Couleur aléatoire)",
+     "short_description": "Téléphone portable Nokia 150 double SIM avec écran 2,4″ QVGA clair, clavier confortable, appareil photo 0,3 MP avec flash, radio FM et batterie 1450 mAh. Couleur aléatoire."
+    }
+   },
+   "sku": "doshift-46732"
+  },
+  {
+   "doshift_id": 46673,
+   "locales": {
+    "ar": {
+     "description": "قفازات رياضية بنصف الأصابع للرجال والنساء، مصنوعة من مواد عالية الجودة لراحة ومتانة تدوم. التصميم بنصف الأصابع يمنح قبضة جيدة مع ترك الأصابع حرة، ويوفر دعما أساسيا ويساعد على الحد من الاحتكاك والبثور. الخياطة المعززة والقماش المثقب المريح والمسامي يسمحان بتصريف العرق بفعالية. شريط قابل للتعديل، وقماش مثقب مريح ومسامي، وراحة يد مانعة للانزلاق ومتينة، وخياطة مقاومة للتآكل. التصميم للجنسين يناسب الرجال والنساء. الوزن 0.3 كغ، اللون متعدد الألوان، المادة الرئيسية: البوليستر. العبوة: قطعتان.",
+     "meta_description": "قفازات رياضية بنصف الأصابع للجنسين من البوليستر المسامي، راحة يد مانعة للانزلاق وخياطة معززة. قطعتان، متعددة الألوان.",
+     "meta_keywords": "قفازات رياضية, قفازات نصف الأصابع, قفازات للجنسين, راحة يد مانعة للانزلاق, بوليستر مسامي",
+     "meta_title": "قفازات رياضية بنصف الأصابع للجنسين – قطعتان",
+     "name": "قفازات رياضية بنصف الأصابع – قطعتان، للجنسين",
+     "short_description": "قفازات رياضية بنصف الأصابع للجنسين، قطعتان، من البوليستر المريح مع راحة يد مانعة للانزلاق وخياطة معززة لثبات جيد أثناء التمرين."
+    },
+    "en": {
+     "description": "Half-finger sports gloves for men and women, made from quality materials for lasting comfort and durability. The half-finger design gives a good grip while leaving the fingers free, and provides essential support while helping to limit friction and blisters. Reinforced stitching and breathable perforated fabric let sweat escape effectively. Adjustable strap, comfortable breathable perforated fabric, durable non-slip palm and wear-resistant stitching. The unisex design suits both men and women. Weight 0.3 kg, multi-colour, main material: polyester. Pack of 2.",
+     "meta_description": "Unisex half-finger sports gloves in breathable polyester, non-slip palm and reinforced stitching. Pack of 2, multi-colour.",
+     "meta_keywords": "sports gloves, half-finger gloves, unisex gloves, non-slip palm, breathable polyester",
+     "meta_title": "Half-Finger Sports Gloves Unisex – Pack of 2",
+     "name": "Half-Finger Sports Gloves – Pack of 2, Unisex",
+     "short_description": "Unisex half-finger sports gloves, pack of 2, in breathable polyester with a non-slip palm and reinforced stitching for a secure grip during workouts."
+    },
+    "fr": {
+     "description": "Gants de sport à demi-doigts pour hommes et femmes, fabriqués avec des matériaux de qualité pour garantir confort et durabilité. Le design à demi-doigt offre une adhérence optimale tout en laissant les doigts libres. Ils offrent un soutien essentiel et aident à limiter les frottements et les ampoules. Dotés de coutures renforcées et d’un tissu perforé respirant, ils permettent une évacuation efficace de la transpiration. Patte réglable, tissu perforé confortable et respirant, paume antidérapante et durable, coutures résistantes à l’usure. La conception unisexe convient aussi bien aux hommes qu’aux femmes. Poids : 0,3 kg, couleur multi-couleur, matière principale : polyester. Lot de 2 pièces.",
+     "meta_description": "Gants de sport demi-doigts unisexes en polyester respirant, paume antidérapante et coutures renforcées. Lot de 2, multi-couleur.",
+     "meta_keywords": "gants de sport, gants demi-doigts, gants unisexes, paume antidérapante, polyester respirant",
+     "meta_title": "Gants de Sport Demi-Doigts Unisexes – Lot de 2",
+     "name": "Gants de Sport Demi-Doigts – Lot de 2, Unisexes",
+     "short_description": "Gants de sport demi-doigts unisexes, lot de 2, en polyester respirant avec paume antidérapante et coutures renforcées pour un bon maintien pendant l’effort."
+    }
+   },
+   "sku": "doshift-46673"
+  },
+  {
+   "doshift_id": 46617,
+   "locales": {
+    "ar": {
+     "description": "حزام شد أسود من SBR وقماش تيري، بمقاس قياسي. يمنح ثباتا جيدا ويحدد الخصر بمظهر متناسق ومريح للاستعمال اليومي. قطعة عملية تلبس تحت الملابس لمن يبحث عن دعم وشكل متناسق طوال اليوم.",
+     "meta_description": "حزام شد أسود من SBR وقماش تيري، مقاس قياسي، ثبات مريح ومظهر متناسق للاستعمال اليومي.",
+     "meta_keywords": "حزام شد, حزام أسود, مقاس قياسي, SBR, قماش تيري",
+     "meta_title": "حزام شد أسود – مقاس قياسي، SBR وقماش تيري",
+     "name": "حزام شد أسود – مقاس قياسي، SBR وقماش تيري",
+     "short_description": "حزام شد أسود من SBR وقماش تيري، مقاس قياسي، يمنح ثباتا مريحا ومظهرا متناسقا للاستعمال اليومي."
+    },
+    "en": {
+     "description": "Black shaping belt in SBR and terry fabric, in a standard size. It gives firm, comfortable support and shapes the waist for a smooth, defined look that feels comfortable all day. A practical piece to wear under clothes for anyone looking for support and a neat silhouette every day.",
+     "meta_description": "Black shaping belt in SBR and terry fabric, standard size, comfortable support and a smooth, defined look for everyday wear.",
+     "meta_keywords": "shaping belt, black belt, standard size, SBR, terry fabric",
+     "meta_title": "Black Shaping Belt – Standard Size, SBR and Terry Fabric",
+     "name": "Black Shaping Belt – Standard Size, SBR and Terry Fabric",
+     "short_description": "Black shaping belt in SBR and terry fabric, standard size, for comfortable support and a smooth, defined look for everyday wear."
+    },
+    "fr": {
+     "description": "Ceinture gainante noire en SBR et tissu éponge, en taille standard. Elle offre un maintien optimal, sculpte la taille et galbe la silhouette pour un effet gainant, tout en restant confortable au quotidien. Une pièce pratique à porter sous les vêtements pour un look affiné et un bon soutien toute la journée.",
+     "meta_description": "Ceinture gainante noire en SBR et tissu éponge, taille standard, maintien confortable et silhouette affinée au quotidien.",
+     "meta_keywords": "ceinture gainante, ceinture noire, taille standard, SBR, tissu éponge",
+     "meta_title": "Ceinture Gainante Noire – Taille Standard, SBR et Tissu Éponge",
+     "name": "Ceinture Gainante Noire – Taille Standard, SBR et Tissu Éponge",
+     "short_description": "Ceinture gainante noire en SBR et tissu éponge, taille standard, pour un maintien confortable et une silhouette affinée au quotidien."
+    }
+   },
+   "sku": "doshift-46617"
+  },
+  {
+   "doshift_id": 46576,
+   "locales": {
+    "ar": {
+     "description": "ضاغط هواء صغير 250 PSI، مثالي لحالات الطوارئ على الطريق. ينفخ إطارات السيارة والدراجة وكرات الرياضة وغيرها من الأشياء القابلة للنفخ. سهل الاستعمال: يكفي توصيله بولاعة السجائر في السيارة للتزود بالطاقة، ثم وضع المحول العام على صمام الإطار والبدء بالنفخ. جديد ومتين، ممتاز لحالات الطوارئ على الطريق، ومثالي للسيارات والدراجات. النفخ الصحيح للإطارات يساعد على توفير الوقود وإطالة عمر الإطارات، ويغني عن الذهاب إلى محطة الوقود. يعمل من مقبس ولاعة السجائر 12 فولط، مع مفتاح ومقياس مدمجين، وفوهة نفخ وإبرة للكرات الرياضية، وتصميم مناسب لتخزين الخرطوم والسلك. مثالي لنفخ جميع إطارات المركبات وغيرها من الأشياء القابلة للنفخ عالية الضغط.",
+     "meta_description": "ضاغط هواء صغير 250 PSI لإطارات السيارة والدراجة، يعمل من ولاعة السجائر 12 فولط، مع مقياس مدمج وفوهة نفخ. مثالي للطوارئ على الطريق.",
+     "meta_keywords": "ضاغط هواء, نفخ الإطارات, 250 PSI, 12 فولط, ولاعة السجائر, طوارئ الطريق",
+     "meta_title": "ضاغط هواء صغير للإطارات – 250 PSI، 12 فولط، ولاعة السجائر",
+     "name": "ضاغط هواء صغير لنفخ إطارات السيارة – 250 PSI، 12 فولط، يعمل بولاعة السجائر",
+     "short_description": "ضاغط هواء صغير 250 PSI لنفخ إطارات السيارة والدراجة، يعمل من ولاعة السجائر 12 فولط، مع مقياس مدمج وفوهة نفخ."
+    },
+    "en": {
+     "description": "The mini 250 PSI air compressor is perfect for unexpected roadside emergencies. It is ideal for inflating car and bike tyres, sports balls and other inflatables. Very easy to use: simply plug it into your car cigarette lighter for power and slide the universal adapter onto any tyre valve, and you are ready to inflate. Brand new and durable, excellent for roadside emergencies and perfect for cars and bikes. Correct tyre inflation helps save money with better fuel mileage and longer tyre life, and saves a trip to the petrol station. It runs from the DC 12 V cigarette lighter socket, with a built-in switch and gauge, an inflation nozzle and a sports needle, and a design that stores the hose and cord neatly. Ideal for inflating all vehicle tyres and other high-pressure inflatables.",
+     "meta_description": "Mini 250 PSI air compressor for car and bike tyres, powered from the 12 V cigarette lighter socket, with built-in gauge and nozzle. Ideal for roadside emergencies.",
+     "meta_keywords": "air compressor, tyre inflator, 250 PSI, 12 V, cigarette lighter, roadside emergency",
+     "meta_title": "Mini Car Tyre Air Compressor – 250 PSI, 12 V",
+     "name": "Mini Car Tyre Air Compressor – 250 PSI, 12 V Cigarette Lighter Plug",
+     "short_description": "Mini 250 PSI air compressor for car and bike tyres, powered from the 12 V cigarette lighter socket, with a built-in gauge and inflation nozzle."
+    },
+    "fr": {
+     "description": "Le mini compresseur d’air de 250 PSI est parfait en cas d’urgence routière inattendue. Il est idéal pour gonfler les pneus de voiture et de vélo, les ballons de sport et autres objets gonflables. Très facile à utiliser : branchez simplement l’allume-cigare de votre voiture pour l’alimentation et glissez l’adaptateur universel sur n’importe quelle valve de pneu, et vous êtes prêt à gonfler ! Tout neuf et durable, excellent pour les urgences en bordure de route, parfait pour les voitures et les vélos. Un gonflage approprié des pneus permet d’économiser de l’argent avec un meilleur kilométrage et une durée de vie plus longue des pneus, et vous évite un voyage à la station-service. Il fonctionne à partir de la prise allume-cigare en 12 V, avec interrupteur et jauge intégrés, buse de gonflage et aiguille de sport, et une conception adaptée pour ranger le tuyau et le cordon. Idéal pour gonfler tous les pneus de véhicule et autres gonflables haute pression.",
+     "meta_description": "Mini compresseur d’air 250 PSI pour pneus de voiture et de vélo, alimenté par la prise allume-cigare 12 V, avec jauge intégrée et buse de gonflage. Idéal en cas d’urgence.",
+     "meta_keywords": "compresseur d’air, gonfleur de pneus, 250 PSI, 12 V, allume-cigare, urgence routière",
+     "meta_title": "Mini Compresseur d’Air pour Pneus – 250 PSI, 12 V",
+     "name": "Mini Compresseur d’Air pour Pneus de Voiture – 250 PSI, 12 V, Prise Allume-Cigare",
+     "short_description": "Mini compresseur d’air 250 PSI pour pneus de voiture et de vélo, alimenté par la prise allume-cigare 12 V, avec jauge intégrée et buse de gonflage."
+    }
+   },
+   "sku": "doshift-46576"
+  },
+  {
+   "doshift_id": 46556,
+   "locales": {
+    "ar": {
+     "description": "غطاء مقبض ناقل الحركة من السيليكون هو إكسسوار عملي يحسن الراحة والقبضة أثناء القيادة. مصنوع من سيليكون مرن وناعم، يتكيف بسهولة مع أغلب مقابض ناقل الحركة ويحمي من التآكل والخدوش والحرارة. بفضل سطحه المحبب بنقاط مانعة للانزلاق، يمنح ثباتا ممتازا حتى في الطقس الحار أو الرطب. ناعم الملمس ومريح في الاستعمال، ويضفي أيضا لمسة عصرية وأنيقة على داخل سيارتك. تركيب بسيط وسريع بدون أدوات، وقابل للغسل وسهل التنظيف. مناسب للقيادة اليومية، في المدينة وعلى الطريق.",
+     "meta_description": "غطاء سيليكون مرن لمقبض ناقل الحركة، سطح محبب مانع للانزلاق، يحمي من التآكل والخدوش والحرارة. تركيب سهل بدون أدوات.",
+     "meta_keywords": "غطاء مقبض, ناقل الحركة, سيليكون, مانع للانزلاق, إكسسوار سيارة",
+     "meta_title": "غطاء مقبض ناقل الحركة سيليكون – مانع للانزلاق، مقاس عام",
+     "name": "غطاء مقبض ناقل الحركة من السيليكون – مانع للانزلاق، مقاس عام",
+     "short_description": "غطاء من السيليكون المرن لمقبض ناقل الحركة، بسطح محبب مانع للانزلاق لقبضة أفضل وحماية من التآكل والخدوش والحرارة."
+    },
+    "en": {
+     "description": "The silicone gear shift knob cover is a practical accessory that improves comfort and grip while driving. Made from soft, flexible silicone, it fits easily on most gear shift knobs and protects against wear, scratches and heat. Thanks to its textured surface with non-slip dots, it gives excellent grip even in hot or humid weather. Soft to the touch and pleasant to use, it also adds a modern, neat touch to your car interior. Simple, quick installation with no tools, washable and easy to clean. Suitable for daily driving, in town and on the road.",
+     "meta_description": "Soft silicone gear shift knob cover with textured non-slip surface, protecting against wear, scratches and heat. Easy fitting with no tools.",
+     "meta_keywords": "gear shift knob cover, silicone, non-slip, car accessory, universal fit",
+     "meta_title": "Silicone Gear Shift Knob Cover – Non-Slip, Universal",
+     "name": "Silicone Gear Shift Knob Cover – Non-Slip, Universal Fit",
+     "short_description": "Soft silicone cover for the gear shift knob, with a textured non-slip surface for a better grip and protection against wear, scratches and heat."
+    },
+    "fr": {
+     "description": "La housse de pommeau de levier de vitesse en silicone est un accessoire essentiel pour améliorer le confort et la prise en main lors de la conduite. Fabriquée en silicone souple et flexible, elle s’adapte facilement à la majorité des pommeaux de vitesse tout en protégeant contre l’usure, les rayures et la chaleur. Grâce à sa surface texturée avec points antidérapants, elle offre une excellente adhérence, même par temps chaud ou humide. Douce au toucher et agréable à utiliser, cette housse apporte également une touche moderne et soignée à l’intérieur de votre véhicule. Installation simple et rapide, sans outils, et entretien facile : lavable et simple à nettoyer. Idéale pour la conduite quotidienne, en ville et sur route.",
+     "meta_description": "Housse en silicone souple pour pommeau de levier de vitesse, surface antidérapante, protection contre l’usure, les rayures et la chaleur. Universelle.",
+     "meta_keywords": "housse de pommeau, levier de vitesse, silicone, antidérapant, accessoire voiture",
+     "meta_title": "Housse de Pommeau de Levier de Vitesse en Silicone – Antidérapante",
+     "name": "Housse de Pommeau de Levier de Vitesse en Silicone – Antidérapante, Universelle",
+     "short_description": "Housse en silicone souple pour pommeau de levier de vitesse, avec surface texturée antidérapante pour une meilleure prise en main et une protection contre l’usure."
+    }
+   },
+   "sku": "doshift-46556"
+  },
+  {
+   "doshift_id": 45772,
+   "locales": {
+    "ar": {
+     "description": "قفازات مثالية لقيادة الدراجة النارية والدراجة والأنشطة الخارجية. تصميمها العصري يجمع بين الدفء والراحة والأمان. بفضل القماش المقاوم للرياح والبطانة الحرارية والثبات الممتاز، تمنح قبضة مثالية على المقود مع الحفاظ على دفء اليدين. السحاب يمنح ضبطا مثاليا ومظهرا عصريا يناسب كل الأذواق. مقاومة للرياح والبرد ورذاذ الماء، بخياطة معززة ومواد متينة. مقاس عام للجنسين، مع ضبط مريح وحرية في الحركة. مناسبة للدراجة النارية والسكوتر والدراجة والمشي والأنشطة الشتوية.",
+     "meta_description": "قفازات حرارية مقاومة للرياح للدراجة النارية والدراجة، بطانة دافئة، راحة يد مانعة للانزلاق وسحاب عملي. مقاس عام للجنسين.",
+     "meta_keywords": "قفازات دراجة نارية, قفازات حرارية, مانعة للانزلاق, مقاومة للرياح, بطانة دافئة",
+     "meta_title": "قفازات دراجة نارية حرارية مانعة للانزلاق – مقاومة للرياح",
+     "name": "قفازات دراجة نارية حرارية مانعة للانزلاق – مقاومة للرياح وبطانة دافئة",
+     "short_description": "قفازات حرارية مقاومة للرياح للدراجة النارية والسكوتر والدراجة، مع بطانة دافئة وراحة يد مانعة للانزلاق وسحاب لضبط مثالي."
+    },
+    "en": {
+     "description": "The perfect gloves for motorcycle riding, cycling or outdoor activities. Their modern design combines warmth, comfort and safety. Thanks to the windproof fabric, thermal lining and excellent grip, they give an optimal hold on the handlebars while keeping your hands warm. The zip closure gives a perfect fit and a modern look to suit every style. Resistant to wind, cold and splashes, with reinforced stitching and durable materials. Universal unisex size, with an ergonomic fit and freedom of movement. Suitable for motorcycles, scooters, bikes, hiking and winter activities.",
+     "meta_description": "Thermal windproof motorcycle gloves with warm lining, non-slip palm and zip closure. Universal unisex size, warm, grippy and practical.",
+     "meta_keywords": "motorcycle gloves, thermal gloves, non-slip, windproof, warm lining",
+     "meta_title": "Thermal Motorcycle Gloves – Non-Slip, Windproof",
+     "name": "Thermal Non-Slip Motorcycle Gloves – Windproof, Warm Lining",
+     "short_description": "Thermal windproof gloves for motorcycle, scooter and bike riding, with a warm lining, non-slip palm and zip closure for a perfect fit."
+    },
+    "fr": {
+     "description": "Découvrez les gants parfaits pour la conduite moto, le vélo ou les activités extérieures. Leur conception moderne allie chaleur, confort et sécurité. Grâce à leur tissu coupe-vent, leur doublure thermique et leur excellente adhérence, ils garantissent une prise en main optimale du guidon tout en gardant vos mains au chaud. Leur fermeture zippée offre un ajustement parfait et un look moderne adapté à tous les styles. Ils résistent au vent, au froid et aux éclaboussures, avec des coutures renforcées et des matériaux résistants. Taille universelle unisexe, ajustement ergonomique et liberté de mouvement. Idéaux pour la moto, le scooter, le vélo, la randonnée et les activités hivernales.",
+     "meta_description": "Gants moto thermiques coupe-vent avec doublure chaude, paume antidérapante et fermeture zippée. Taille universelle unisexe, chauds et pratiques.",
+     "meta_keywords": "gants moto, gants thermiques, antidérapants, coupe-vent, doublure thermique",
+     "meta_title": "Gants Moto Thermiques et Antidérapants – Coupe-Vent",
+     "name": "Gants Moto Thermiques et Antidérapants – Coupe-Vent, Doublure Chaude",
+     "short_description": "Gants thermiques coupe-vent pour moto, scooter et vélo, avec doublure chaude, paume antidérapante et fermeture zippée pour un ajustement parfait."
+    }
+   },
+   "sku": "doshift-45772"
+  },
+  {
+   "doshift_id": 45735,
+   "locales": {
+    "ar": {
+     "description": "استمتع بغليان سريع وفعال مع هذه الغلاية الكهربائية سعة 1.8 لتر، المثالية لتحضير الشاي والقهوة والأعشاب أو الماء الساخن في لحظات. مصنوعة من الستانلس ستيل، تجمع بين المتانة والأناقة والعملية للاستعمال اليومي في المنزل أو المكتب. بفضل قدرتها 2200 واط، تسخن الماء بسرعة وتوفر الوقت. قاعدتها الدوارة 360° تسهل الإمساك بها وتناسب مستعملي اليد اليمنى واليسرى. تصميمها المدمج مع مقبض مريح يضمن استعمالا مريحا وآمنا. جسمها من الستانلس ستيل يمنح متانة جيدة ومظهرا عصريا يندمج بسهولة في كل المطابخ. بسعة 1.8 لتر، تناسب احتياجات عائلة أو استعمالا منتظما.",
+     "meta_description": "غلاية كهربائية سريعة 1.8 لتر من الستانلس ستيل، 2200 واط، قاعدة دوارة 360° ومقبض مريح. مثالية للشاي والقهوة والأعشاب.",
+     "meta_keywords": "غلاية كهربائية, غلاية سريعة, 1.8 لتر, ستانلس ستيل, 2200 واط, قاعدة دوارة",
+     "meta_title": "غلاية كهربائية سريعة 1.8 لتر – ستانلس ستيل، 2200 واط",
+     "name": "غلاية كهربائية سريعة 1.8 لتر – ستانلس ستيل، 2200 واط، قاعدة دوارة 360°",
+     "short_description": "غلاية كهربائية سريعة 1.8 لتر من الستانلس ستيل، بقدرة 2200 واط، مع قاعدة دوارة 360° ومقبض مريح لتحضير الشاي والقهوة والأعشاب."
+    },
+    "en": {
+     "description": "Enjoy fast, efficient boiling with this 1.8 litre electric kettle, ideal for preparing tea, coffee, herbal infusions or hot water in moments. Made from stainless steel, it combines strength, elegance and practicality for everyday use at home or in the office. Thanks to its 2200 W power, it heats water quickly and saves time. Its 360° swivel base makes it easy to pick up and suits right- and left-handed users alike. Its compact design with an ergonomic handle ensures comfortable, safe use. The stainless steel body brings good durability and a modern look that fits easily into any kitchen. With its 1.8 L capacity, it is perfect for a family or regular use.",
+     "meta_description": "Fast 1.8 litre stainless steel electric kettle, 2200 W, 360° swivel base and ergonomic handle. Ideal for tea, coffee and infusions.",
+     "meta_keywords": "electric kettle, fast kettle, 1.8 litre, stainless steel, 2200 W, swivel base",
+     "meta_title": "Fast Electric Kettle 1.8 L – Stainless Steel, 2200 W",
+     "name": "Fast Electric Kettle 1.8 L – Stainless Steel, 2200 W, 360° Swivel Base",
+     "short_description": "Fast 1.8 litre stainless steel electric kettle, 2200 W, with a 360° swivel base and ergonomic handle for tea, coffee and herbal infusions."
+    },
+    "fr": {
+     "description": "Profitez d’une ébullition rapide et efficace avec cette bouilloire électrique de 1,8 litre, idéale pour préparer thé, café, tisanes ou eau chaude en quelques instants. Conçue en acier inoxydable, elle associe résistance, élégance et praticité pour un usage quotidien à la maison ou au bureau. Grâce à sa puissance de 2200 W, elle chauffe l’eau rapidement pour vous faire gagner du temps. Sa base rotative à 360° facilite la prise en main et convient aussi bien aux droitiers qu’aux gauchers. Son design compact avec poignée ergonomique assure une utilisation confortable et sécurisée. Son corps en acier inoxydable apporte une bonne durabilité et un aspect moderne qui s’intègre facilement dans toutes les cuisines. Avec sa capacité de 1,8 L, elle convient parfaitement aux besoins d’une famille ou d’un usage régulier.",
+     "meta_description": "Bouilloire électrique rapide de 1,8 litre en acier inoxydable, 2200 W, base rotative à 360° et poignée ergonomique. Idéale pour le thé et le café.",
+     "meta_keywords": "bouilloire électrique, bouilloire rapide, 1,8 litre, acier inoxydable, 2200 W, base rotative",
+     "meta_title": "Bouilloire Électrique Rapide 1,8 L – Acier Inoxydable, 2200 W",
+     "name": "Bouilloire Électrique Rapide 1,8 L – Acier Inoxydable, 2200 W, Rotation 360°",
+     "short_description": "Bouilloire électrique rapide de 1,8 litre en acier inoxydable, 2200 W, avec base rotative à 360° et poignée ergonomique pour le thé, le café et les tisanes."
+    }
+   },
+   "sku": "doshift-45735"
+  },
+  {
+   "doshift_id": 45730,
+   "locales": {
+    "ar": {
+     "description": "رف مطبخ جداري متعدد المستويات هو الحل المثالي لتنظيم المطبخ دون ازدحام سطح العمل. مصمم ليعلق على الحائط، ويستغل المساحة بفضل التخزين العمودي العملي. درجه المدمج يسمح بتخزين الأطباق والأواني بعيدا عن الروائح مع الوصول السريع إليها. سهل التركيب بدون ثقب، ويمكن نقله أو إعادة وضعه حسب الحاجة. مصنوع من ABS متين، سهل التنظيف، يجف بسرعة ويضمن استعمالا يوميا مريحا. اللون حسب التوفر. مثالي للحفاظ على مطبخ نظيف ومرتب وعملي.",
+     "meta_description": "رف مطبخ جداري متعدد المستويات بدون ثقب، تخزين عمودي ودرج مدمج للأطباق والأواني. من ABS متين، سهل التنظيف.",
+     "meta_keywords": "رف مطبخ, رف جداري, متعدد المستويات, بدون ثقب, تخزين عمودي, ABS",
+     "meta_title": "رف مطبخ جداري متعدد المستويات – بدون ثقب",
+     "name": "رف مطبخ جداري متعدد المستويات – بدون ثقب، تخزين عمودي (اللون حسب التوفر)",
+     "short_description": "رف مطبخ جداري متعدد المستويات، يركب بدون ثقب، مع تخزين عمودي ودرج مدمج للأطباق والأواني."
+    },
+    "en": {
+     "description": "This multi-level wall shelf is the ideal solution for organising the kitchen without cluttering the worktop. Designed to hang on the wall, it makes the most of space with practical vertical storage. Its built-in drawer stores dishes and utensils away from odours while keeping them within easy reach. Easy to install with no drilling, it can be moved or repositioned as needed. Made from durable ABS, it is simple to clean, dries quickly and guarantees comfortable everyday use. Colour as available. Perfect for keeping a kitchen clean, tidy and functional.",
+     "meta_description": "Multi-level kitchen wall shelf with no drilling, vertical storage and built-in drawer for dishes and utensils. Durable ABS, easy to clean.",
+     "meta_keywords": "kitchen shelf, wall shelf, multi-level, no drilling, vertical storage, ABS",
+     "meta_title": "Multi-Level Kitchen Wall Shelf – No Drilling",
+     "name": "Multi-Level Wall Shelf for Kitchen – No Drilling, Vertical Storage (Colour as Available)",
+     "short_description": "Multi-level wall shelf for the kitchen, fitted with no drilling, with vertical storage and a built-in drawer for dishes and utensils."
+    },
+    "fr": {
+     "description": "Cette étagère murale multi-niveaux est la solution idéale pour organiser la cuisine sans encombrer le plan de travail. Conçue pour être suspendue, elle optimise l’espace grâce à son rangement vertical pratique, un vrai gain d’espace dans la cuisine. Son tiroir intégré permet de stocker les plats et ustensiles à l’abri des odeurs tout en offrant un accès rapide. Facile à installer sans perçage ni travaux d’installation, elle peut être déplacée ou repositionnée selon les besoins. Fabriquée en ABS durable, elle est simple à nettoyer, sèche rapidement et convient à l’usage de tous les jours. Couleur selon disponibilité. Parfaite pour garder une cuisine propre, ordonnée et fonctionnelle.",
+     "meta_description": "Étagère murale de cuisine multi-niveaux sans perçage, rangement vertical et tiroir intégré pour plats et ustensiles. ABS durable, facile à nettoyer.",
+     "meta_keywords": "étagère murale, étagère cuisine, multi-niveaux, sans perçage, rangement vertical, ABS",
+     "meta_title": "Étagère Murale de Cuisine Multi-Niveaux – Sans Perçage",
+     "name": "Étagère Murale de Cuisine Multi-Niveaux – Sans Perçage – Rangement Vertical (Couleur selon disponibilité)",
+     "short_description": "Étagère murale multi-niveaux pour la cuisine, à installer sans perçage, avec rangement vertical et tiroir intégré pour plats et ustensiles."
+    }
+   },
+   "sku": "doshift-45730"
+  },
+  {
+   "doshift_id": 45720,
+   "locales": {
+    "ar": {
+     "description": "فرشاة الباب اللاصقة العازلة للصوت هي الإكسسوار المثالي لتحسين عزل منزلك. مصنوعة من ABS أسود مع شريط مطاطي عالي الجودة، تحمي بفعالية من الرياح والغبار والماء والضجيج الخارجي. سهلة التركيب بدون أدوات، تقص بالطول المطلوب وتناسب تماما الأبواب المنزلقة والنوافذ والخزائن وأبواب الأمان. متينة ومقاومة للماء ومضادة للتقادم، تقلل الاحتكاك وتطيل عمر الفتحات مع تعزيز الراحة داخل المنزل. الوزن 0.2 كغ. اللون حسب التوفر.",
+     "meta_description": "فرشاة باب لاصقة عازلة للصوت من ABS والمطاط، تقص بالطول المطلوب وتركب بدون أدوات. للأبواب المنزلقة والنوافذ والخزائن.",
+     "meta_keywords": "فرشاة باب, عزل الصوت, مقاومة للماء, مانعة للرياح, لاصقة, ABS",
+     "meta_title": "فرشاة باب لاصقة عازلة للصوت – مقاومة للماء والرياح",
+     "name": "فرشاة باب لاصقة عازلة للصوت – مقاومة للماء والرياح (اللون حسب التوفر)",
+     "short_description": "شريط فرشاة لاصق للباب، من ABS والمطاط، يحد من الرياح والغبار والماء والضجيج. يقص بالطول المطلوب ويركب بدون أدوات."
+    },
+    "en": {
+     "description": "The self-adhesive soundproof door brush is the ideal accessory for improving your home insulation. Made from black ABS with a high-quality rubber strip, it protects effectively against wind, dust, water and outside noise. Easy to fit with no tools, it cuts to the length you want and adapts perfectly to sliding doors, windows, wardrobes and security doors. Durable, waterproof and anti-ageing, it reduces friction and extends the life of openings while improving comfort indoors. Weight 0.2 kg. Colour as available.",
+     "meta_description": "Self-adhesive soundproof door brush seal in ABS and rubber, cuts to length and fits with no tools. For sliding doors, windows and wardrobes.",
+     "meta_keywords": "door brush seal, soundproof, waterproof, draught-proof, self-adhesive, ABS",
+     "meta_title": "Self-Adhesive Soundproof Door Brush Seal – Waterproof",
+     "name": "Self-Adhesive Soundproof Door Brush Seal – Waterproof and Draught-Proof (Colour as Available)",
+     "short_description": "Self-adhesive door brush strip in ABS and rubber, to cut out draughts, dust, water and outside noise. Cuts to the length you need, with no tools."
+    },
+    "fr": {
+     "description": "La brosse autoadhésive insonorisée pour porte est l’accessoire idéal pour améliorer l’isolation de votre maison. Conçue en ABS noir avec une bande en caoutchouc de haute qualité, elle protège efficacement contre le vent, la poussière, l’eau et le bruit extérieur. Facile à installer sans outil, elle se découpe à la longueur souhaitée et s’adapte parfaitement aux portes coulissantes, fenêtres, placards et portes de sécurité. Durable, imperméable et anti-vieillissement, elle réduit les frottements et prolonge la durée de vie des ouvertures tout en renforçant le confort intérieur. Poids : 0,2 kg. Couleur selon disponibilité.",
+     "meta_description": "Brosse autoadhésive insonorisée pour porte en ABS et caoutchouc, se découpe à la longueur souhaitée et se pose sans outils. Imperméable et coupe-vent.",
+     "meta_keywords": "brosse de porte, insonorisée, imperméable, coupe-vent, autoadhésive, ABS",
+     "meta_title": "Brosse Autoadhésive Insonorisée pour Porte – Imperméable",
+     "name": "Brosse Autoadhésive Insonorisée pour Porte – Imperméable et Anti-Vent (Couleur selon disponibilité)",
+     "short_description": "Bande brosse autoadhésive pour porte, en ABS et caoutchouc, pour limiter le vent, la poussière, l’eau et le bruit. Elle se découpe à la longueur souhaitée, sans outils."
+    }
+   },
+   "sku": "doshift-45720"
+  },
+  {
+   "doshift_id": 45717,
+   "locales": {
+    "ar": {
+     "description": "نظام الري الدوّار هذا هو الحل المثالي لري حديقتك بسهولة وفعالية. بفضل دورانه الكامل 360 درجة وثلاث سرعات قابلة للتعديل، يغطي جميع المناطق بشكل متساوٍ، حتى الأماكن صعبة الوصول. وصلة التوصيل المزدوجة تسمح بربط عدة رشاشات لتغطية المساحات الكبيرة. اقتصادي في استهلاك الماء وسهل التركيب، وهو مناسب لري العشب وسقي النباتات، كما يوفر لعباً ممتعاً بالماء للأطفال خلال الصيف. مصنوع من مادة ABS المقاومة، خفيف ومتين ومتوفر بعدة ألوان.\n\nالمواصفات:\nالنوع: رشاش دوّار / نظام ري 360 درجة\nالمادة: ABS مقاوم\nاللون: حسب التوفر\nالدوران: 360 درجة\nالسرعات القابلة للتعديل: 3 مستويات\nتوفير الماء: نعم، بتصميم مُحسّن\nالمدى: يعتمد على ضغط الماء\nالتوسيع: وصلة مزدوجة لربط عدة رشاشات\nالتركيب: بسيط وسريع\nالاستخدام: العشب، الحديقة، الري، اللعب بالماء للأطفال\nالوزن: 0.1 كغ",
+     "meta_description": "رشاش حديقة دوّار 360 درجة بثلاث سرعات قابلة للتعديل، مصنوع من ABS المقاوم، اقتصادي في الماء وسهل التركيب. اللون حسب التوفر.",
+     "meta_keywords": "رشاش حديقة, نظام ري, ري دوار 360 درجة, سقي الحديقة, رشاش قابل للتعديل",
+     "meta_title": "رشاش حديقة دوّار 360 درجة – 3 سرعات قابلة للتعديل",
+     "name": "نظام ري دوّار 360 درجة – رشاش حديقة قابل للتعديل (اللون حسب التوفر)",
+     "short_description": "رشاش دوّار 360 درجة بثلاث سرعات قابلة للتعديل لري حديقتك بسهولة وبشكل متساوٍ."
+    },
+    "en": {
+     "description": "This complete rotating irrigation system is the ideal solution for watering your garden easily and effectively. With its full 360° rotation and 3 adjustable speeds, it covers every area evenly, even the hardest to reach. Its tandem connector lets you link several sprinklers to cover large surfaces. Water-saving and easy to install, it suits lawn irrigation and watering plants, and it also makes a fun water game for children in summer. Made from resistant ABS, it is light, durable and available in several colours.\n\nSpecifications:\nProduct type: Rotating sprinkler / 360° irrigation system\nMaterial: Resistant ABS\nColour: Subject to availability\nRotation: 360°\nAdjustable speeds: 3 levels\nWater saving: Yes, optimised design\nRange: Depends on water pressure\nExtension: Tandem connector for linking several sprinklers\nInstallation: Simple and quick\nUse: Lawn, garden, irrigation, water play for children\nWeight: 0.1 kg",
+     "meta_description": "360° rotating garden sprinkler with 3 adjustable speeds, made from resistant ABS, water-saving and easy to install. Colour subject to availability.",
+     "meta_keywords": "garden sprinkler, irrigation system, 360 rotating sprinkler, lawn watering, adjustable sprinkler",
+     "meta_title": "360° Rotating Garden Sprinkler – 3 Adjustable Speeds",
+     "name": "360° Rotating Irrigation System – Adjustable Garden Sprinkler (Colour Subject to Availability)",
+     "short_description": "A 360° rotating sprinkler with 3 adjustable speeds for easy, even watering of your garden."
+    },
+    "fr": {
+     "description": "Ce système d’irrigation rotatif complet est la solution idéale pour arroser facilement et efficacement votre jardin. Grâce à sa rotation complète à 360° et à ses 3 vitesses réglables, il couvre uniformément toutes les zones, même les plus difficiles d’accès. Son raccord tandem permet de connecter plusieurs arroseurs pour couvrir de grandes surfaces. Économique en eau et facile à installer, il convient aussi bien à l’irrigation de la pelouse qu’à l’arrosage des plantes, tout en offrant un jeu d’eau amusant pour les enfants pendant l’été. Fabriqué en ABS résistant, il est léger, durable et disponible en plusieurs couleurs.\n\nCaractéristiques :\nType de produit : arroseur rotatif / système d’irrigation 360°\nMatériau : ABS résistant\nCouleur : selon disponibilité\nRotation : 360°\nVitesses réglables : 3 niveaux\nÉconomie d’eau : oui, conception optimisée\nPortée : dépend de la pression de l’eau\nExtension : raccord tandem pour connecter plusieurs arroseurs\nInstallation : simple et rapide\nUtilisation : pelouse, jardin, irrigation, jeux d’eau pour enfants\nPoids : 0,1 kg",
+     "meta_description": "Arroseur de jardin rotatif 360° avec 3 vitesses réglables, en ABS résistant, économique en eau et facile à installer. Couleur selon disponibilité.",
+     "meta_keywords": "arroseur de jardin, système d’irrigation, arroseur rotatif 360, arrosage pelouse, arroseur réglable",
+     "meta_title": "Arroseur de Jardin Rotatif 360° – 3 Vitesses Réglables",
+     "name": "Arroseur de Jardin Rotatif 360° – 3 Vitesses Réglables (Couleur Selon Disponibilité)",
+     "short_description": "Arroseur rotatif 360° avec 3 vitesses réglables pour l’arrosage facile et uniforme de votre jardin."
+    }
+   },
+   "sku": "doshift-45717"
+  },
+  {
+   "doshift_id": 45707,
+   "locales": {
+    "ar": {
+     "description": "هذا المنبه المعدني على شكل أرنب بتصميمه الجميل مثالي لإضفاء لمسة من السحر على غرفتك أو مكتبك أو طاولة السرير. صغير الحجم وخفيف وزخرفي، يعرض الوقت بوضوح ويعمل في الوقت نفسه كقطعة ديكور. مصنوع من مواد عالية الجودة، وهو متين ومناسب للأطفال والكبار على حد سواء. أسلوبه اللطيف وحجمه الصغير يجعلان منه إكسسواراً عملياً وأنيقاً لأي مساحة.\n\nالمواصفات:\nالنوع: منبه زخرفي على شكل أرنب\nالمادة: معدن + ABS\nاللون: حسب التوفر\nالتصميم: دائري، لطيف، زخرفي\nالعرض: وقت بعقارب\nالحجم: 7 × 5 سم\nالاستخدام: غرفة النوم، المكتب، طاولة السرير\nالميزة: زخرفي وعملي",
+     "meta_description": "منبه معدني على شكل أرنب بتصميم لطيف، عرض بعقارب وحجم 7 × 5 سم، مثالي لغرفة النوم أو المكتب. اللون حسب التوفر.",
+     "meta_keywords": "منبه أرنب, منبه معدني, منبه زخرفي, منبه غرفة نوم, ديكور مكتب",
+     "meta_title": "منبه أرنب معدني – تصميم لطيف وزخرفي",
+     "name": "منبه على شكل أرنب معدني – تصميم لطيف وزخرفي (اللون حسب التوفر)",
+     "short_description": "منبه معدني على شكل أرنب بتصميم لطيف يضفي لمسة ساحرة على غرفتك أو مكتبك أو طاولة السرير."
+    },
+    "en": {
+     "description": "This adorable metal rabbit alarm clock is ideal for adding a touch of charm to your bedroom, desk or bedside table. Compact, light and decorative, it shows the time clearly while also serving as a decorative piece. Made from quality materials, it is durable and suits children and adults alike. Its cute style and small size make it a practical and attractive accessory for any space.\n\nSpecifications:\nProduct type: Decorative rabbit-shaped alarm clock\nMaterial: Metal + ABS\nColour: Subject to availability\nDesign: Round, cute, decorative\nDisplay: Analogue time\nSize: 7 × 5 cm\nUse: Bedroom, desk, bedside table\nAdvantage: Decorative and practical",
+     "meta_description": "Cute metal rabbit alarm clock with analogue display and a 7 × 5 cm size, perfect for the bedroom or desk. Colour subject to availability.",
+     "meta_keywords": "rabbit alarm clock, metal alarm clock, decorative clock, bedroom clock, desk decor",
+     "meta_title": "Metal Rabbit Alarm Clock – Cute Decorative Design",
+     "name": "Metal Rabbit Alarm Clock – Cute and Decorative Design (Colour Subject to Availability)",
+     "short_description": "A cute metal rabbit alarm clock that adds a charming touch to your bedroom, desk or bedside table."
+    },
+    "fr": {
+     "description": "Ce réveil lapin en métal au design adorable est idéal pour apporter une touche de charme à votre chambre, à votre bureau ou à votre table de chevet. Compact, léger et décoratif, il affiche l’heure clairement tout en servant d’élément de décoration. Fabriqué en matériaux de qualité, il offre une bonne durabilité et convient parfaitement aux enfants comme aux adultes. Son style mignon et sa petite taille en font un accessoire pratique et esthétique pour n’importe quel espace.\n\nCaractéristiques :\nType de produit : réveil décoratif en forme de lapin\nMatériau : métal + ABS\nCouleur : selon disponibilité\nDesign : rond, mignon, décoratif\nAffichage : heure analogique\nTaille : 7 × 5 cm\nUtilisation : chambre, bureau, table de chevet\nAvantage : décoratif et pratique",
+     "meta_description": "Réveil lapin en métal au design mignon, affichage analogique et taille 7 × 5 cm, parfait pour la chambre ou le bureau. Couleur selon disponibilité.",
+     "meta_keywords": "réveil lapin, réveil en métal, réveil décoratif, réveil chambre, décoration bureau",
+     "meta_title": "Réveil Lapin en Métal – Design Mignon et Décoratif",
+     "name": "Réveil Lapin en Métal – Design Mignon et Décoratif (Couleur Selon Disponibilité)",
+     "short_description": "Réveil lapin en métal au design adorable, idéal pour apporter une touche de charme à votre chambre, à votre bureau ou à votre table de chevet."
+    }
+   },
+   "sku": "doshift-45707"
+  },
+  {
+   "doshift_id": 45702,
+   "locales": {
+    "ar": {
+     "description": "هذا الشريط اللاصق الذهبي المضاد للعفن مثالي لإضفاء لمسة زخرفية أنيقة مع حماية أسطحك. مقاوم للماء وللتآكل، ومزوّد بطبقة لامعة، ويمنح لمسة نهائية براقة ومتينة. بفضل لاصقه المدمج، يُركَّب بسهولة دون أدوات: يكفي إزالة الورقة السفلية ولصقه. سطحه الأملس يُنظَّف بسرعة ويبقى لامعاً مع مرور الوقت. مثالي للديكور الداخلي، ويُستخدم على الأسقف وأبواب الخزائن والبلاط والجدران وخلفيات التلفاز وغيرها. متعدد الاستخدامات وأنيق، يُباع في لفة بطول 50 متراً ويشمل ملصقاً كهدية.\n\nالمواصفات:\nالنوع: شريط لاصق زخرفي مضاد للعفن\nالمادة: نحاس عالي الجودة + طبقة لامعة\nاللون: ذهبي (حسب التوفر)\nالطول: 50 متراً\nالعرض: 2 سم\nاللاصق: ذاتي اللصق – تركيب سهل دون أدوات\nالمقاومة: مقاوم للماء والتآكل والعفن\nالتنظيف: سطح أملس سهل التنظيف\nالاستخدام: ديكور المنزل: الأسقف، الخزائن، الجدران، البلاط، خلفية التلفاز\nالملحقات: الشريط + ملصق هدية\nالوزن: 0.1 كغ",
+     "meta_description": "شريط لاصق ذهبي مضاد للعفن، 50 متراً × 2 سم، مقاوم للماء، تركيب سهل دون أدوات، مع ملصق هدية.",
+     "meta_keywords": "شريط لاصق ذهبي, شريط زخرفي, مضاد للعفن, ديكور المنزل, شريط 50 متر",
+     "meta_title": "شريط لاصق ذهبي مضاد للعفن – 50 م × 2 سم",
+     "name": "شريط لاصق ذهبي مضاد للعفن – 50 م × 2 سم (اللون حسب التوفر)",
+     "short_description": "شريط لاصق ذهبي مضاد للعفن يضفي لمسة زخرفية أنيقة مع حماية أسطحك."
+    },
+    "en": {
+     "description": "This gold self-adhesive anti-mould tape is ideal for adding an elegant decorative touch while protecting your surfaces. Waterproof, wear-resistant and finished with a sparkling film, it gives a bright, durable finish. Thanks to its built-in adhesive, it goes on easily with no tools: just peel off the backing paper and stick it down. Its smooth surface cleans quickly and stays bright over time. Perfect for interior decoration, it can be used on ceilings, wardrobe doors, tiles, walls, TV backdrops and more. Versatile and attractive, it comes in a 50-metre roll and includes a sticker as a gift.\n\nSpecifications:\nProduct type: Decorative self-adhesive anti-mould tape\nMaterial: High-quality copper + shiny film\nColour: Gold (subject to availability)\nLength: 50 metres\nWidth: 2 cm\nAdhesive: Self-adhesive – easy fitting with no tools\nResistance: Waterproof, wear-resistant, anti-mould\nCleaning: Smooth surface, easy to clean\nUse: Home decoration: ceilings, wardrobes, walls, tiles, TV wall\nAccessories included: Tape + gift sticker\nWeight: 0.1 kg",
+     "meta_description": "Gold self-adhesive anti-mould tape, 50 m × 2 cm, waterproof and easy to fit with no tools, with a gift sticker included.",
+     "meta_keywords": "gold adhesive tape, decorative tape, anti-mould tape, home decoration, 50 m tape",
+     "meta_title": "Gold Self-Adhesive Anti-Mould Tape – 50 m × 2 cm",
+     "name": "Gold Self-Adhesive Anti-Mould Tape – 50 m × 2 cm (Colour Subject to Availability)",
+     "short_description": "A gold self-adhesive anti-mould tape that adds an elegant decorative touch while protecting your surfaces."
+    },
+    "fr": {
+     "description": "Ce ruban auto-adhésif doré anti-moisissure est idéal pour apporter une touche décorative élégante tout en protégeant vos surfaces. Imperméable, résistant à l’usure et doté d’un film scintillant, il offre une finition brillante et durable. Grâce à son adhésif intégré, il se pose facilement sans outils : il suffit de retirer le papier inférieur et de coller. Sa surface lisse se nettoie rapidement et reste éclatante dans le temps. Parfait pour la décoration intérieure, il s’utilise sur les plafonds, les portes d’armoires, les carrelages, les murs, les fonds TV et bien plus. Polyvalent et esthétique, il est vendu en rouleau de 50 mètres et inclut un sticker en cadeau.\n\nCaractéristiques :\nType de produit : ruban auto-adhésif décoratif anti-moisissure\nMatériau : cuivre haute qualité + film brillant\nCouleur : doré (selon disponibilité)\nLongueur : 50 mètres\nLargeur : 2 cm\nAdhésif : auto-adhésif – pose facile sans outils\nRésistance : imperméable, anti-usure, anti-moisissure\nNettoyage : surface lisse facile à nettoyer\nUtilisation : décoration maison : plafonds, armoires, murs, carrelage, fond TV\nAccessoires inclus : ruban + sticker cadeau\nPoids : 0,1 kg",
+     "meta_description": "Ruban adhésif doré anti-moisissure, 50 m × 2 cm, imperméable, pose facile sans outils, avec un sticker en cadeau.",
+     "meta_keywords": "ruban adhésif doré, ruban décoratif, anti-moisissure, décoration maison, ruban 50 mètres",
+     "meta_title": "Ruban Adhésif Doré Anti-Moisissure – 50 m × 2 cm",
+     "name": "Ruban Adhésif Doré Anti-Moisissure – 50 m × 2 cm (Couleur Selon Disponibilité)",
+     "short_description": "Ruban auto-adhésif doré anti-moisissure, idéal pour apporter une touche décorative élégante tout en protégeant vos surfaces."
+    }
+   },
+   "sku": "doshift-45702"
+  },
+  {
+   "doshift_id": 45692,
+   "locales": {
+    "ar": {
+     "description": "هذا الشريط اللاصق الشفاف مزدوج الوجه مصنوع من جل نانو بولي يوريثان فائق المقاومة، ويوفر التصاقاً استثنائياً لاحتياجات التثبيت اليومية. متين وقوي وقابل لإعادة الاستخدام، ويمكنه تحمّل حتى 1 كغ على الأسطح الملساء مثل الزجاج والبلاط والمعدن والبلاستيك. سهل القطع، ويتكيف مع جميع الأطوال اللازمة لمشاريع الأشغال اليدوية أو الديكور أو التنظيم. مقاوم لدرجات الحرارة القصوى، ويضمن أداءً موثوقاً في المنزل كما في المكتب. شفاف وغير ظاهر، وهو حل نظيف وفعال لتثبيت الأشياء والإطارات والزخارف والإكسسوارات دون مسامير أو براغٍ.\n\nالمواصفات:\nالنوع: شريط لاصق شفاف مزدوج الوجه\nالمادة: جل نانو بولي يوريثان فائق المقاومة\nالمقاومة: يتحمل حتى 1 كغ على سطح أملس\nالطول: 5 أمتار\nاللون: شفاف\nالقطع: قابل للقطع بأي حجم\nالتوافق: الأسطح الملساء والنظيفة وغير المسامية\nدرجة حرارة الاستخدام: من -16 درجة مئوية إلى +62 درجة مئوية\nالعلامة: marocor.com\nالوزن: 0.2 كغ\nالميزة الرئيسية: قابل لإعادة الاستخدام، لاصق جداً، غير ظاهر",
+     "meta_description": "شريط لاصق شفاف مزدوج الوجه من جل نانو بولي يوريثان، 5 أمتار، يتحمل حتى 1 كغ، قابل لإعادة الاستخدام وقابل للقطع.",
+     "meta_keywords": "شريط لاصق مزدوج, شريط شفاف, جل نانو, تثبيت دون مسامير, شريط قابل لإعادة الاستخدام",
+     "meta_title": "شريط لاصق شفاف مزدوج الوجه – جل نانو، 5 م",
+     "name": "شريط لاصق شفاف مزدوج الوجه – جل نانو بولي يوريثان فائق المقاومة، 5 م",
+     "short_description": "شريط لاصق شفاف مزدوج الوجه من جل نانو بولي يوريثان فائق المقاومة يمنح التصاقاً استثنائياً لاحتياجات التثبيت اليومية."
+    },
+    "en": {
+     "description": "This transparent double-sided adhesive tape is made from ultra-resistant nano-PU gel, offering exceptional adhesion for your everyday fixing needs. Durable, strong and reusable, it can hold up to 1 kg on smooth surfaces such as glass, tile, metal or plastic. Easy to cut, it adapts to any length needed for DIY, decoration or organisation projects. Resistant to extreme temperatures, it delivers reliable performance at home and in the office alike. Transparent and discreet, it is a clean, effective solution for fixing objects, frames, decorations or accessories with no nails or screws.\n\nSpecifications:\nProduct type: Transparent double-sided adhesive tape\nMaterial: Ultra-resistant nano-PU gel\nHolding strength: Holds up to 1 kg on a smooth surface\nLength: 5 metres\nColour: Transparent\nCutting: Can be cut to any size\nCompatibility: Smooth, clean, non-porous surfaces\nUsage temperature: -16°C to +62°C\nBrand: marocor.com\nWeight: 0.2 kg\nKey advantage: Reusable, very adhesive, discreet",
+     "meta_description": "Transparent double-sided nano-PU gel tape, 5 m, holds up to 1 kg, reusable and cut to any size.",
+     "meta_keywords": "double-sided tape, transparent tape, nano-PU gel, fix without nails, reusable tape",
+     "meta_title": "Transparent Double-Sided Adhesive Tape – Nano-PU Gel, 5 m",
+     "name": "Transparent Double-Sided Adhesive Tape – Ultra-Resistant Nano-PU Gel, 5 m",
+     "short_description": "A transparent double-sided adhesive tape made from ultra-resistant nano-PU gel, giving exceptional grip for everyday fixing needs."
+    },
+    "fr": {
+     "description": "Ce ruban adhésif double face transparent est fabriqué en gel nano-PU ultra-résistant offrant une adhérence exceptionnelle pour vos besoins de fixation quotidienne. Durable, robuste et réutilisable, il peut supporter jusqu’à 1 kg sur des surfaces lisses comme le verre, le carrelage, le métal ou le plastique. Facile à couper, il s’adapte à toutes les longueurs nécessaires pour vos projets de bricolage, de décoration ou d’organisation. Résistant aux températures extrêmes, il assure une performance fiable aussi bien à la maison qu’au bureau. Transparent et discret, il constitue une solution propre et efficace pour fixer des objets, des cadres, des décorations ou des accessoires sans clous ni vis.\n\nCaractéristiques :\nType de produit : ruban adhésif double face transparent\nMatériau : gel nano-PU ultra-résistant\nRésistance : supporte jusqu’à 1 kg sur surface lisse\nLongueur : 5 mètres\nCouleur : transparent\nDécoupe : découpable à n’importe quelle taille\nCompatibilité : surfaces lisses, propres et non poreuses\nTempérature d’usage : -16 °C à +62 °C\nMarque : marocor.com\nPoids : 0,2 kg\nAvantage clé : réutilisable, très adhésif, discret",
+     "meta_description": "Ruban adhésif double face transparent en gel nano-PU, 5 m, supporte jusqu’à 1 kg, réutilisable et découpable à la taille voulue.",
+     "meta_keywords": "ruban adhésif double face, ruban transparent, gel nano-PU, fixation sans clous, ruban réutilisable",
+     "meta_title": "Ruban Adhésif Double Face Transparent – Gel Nano-PU, 5 m",
+     "name": "Ruban Adhésif Double Face Transparent – Gel Nano-PU Ultra-Résistant, 5 m",
+     "short_description": "Ruban adhésif double face transparent en gel nano-PU ultra-résistant, offrant une adhérence exceptionnelle pour vos besoins de fixation quotidienne."
+    }
+   },
+   "sku": "doshift-45692"
+  },
+  {
+   "doshift_id": 45672,
+   "locales": {
+    "ar": {
+     "description": "هذا الحامل العالمي لمرآة السيارة بدوران 360 درجة مصمم لتثبيت هاتفك الذكي بأمان تام أثناء القيادة. يُثبَّت مباشرة على مرآة السيارة الداخلية، ويوفر دوراناً كاملاً 360 درجة يسمح بضبط زاوية الرؤية بدقة للملاحة أو المكالمات دون استخدام اليدين أو عرض المعلومات. مصنوع من مادة ABS متينة وصديقة للبيئة، ومزوّد بنظام مشبك قوي يسمح بتركيب سريع دون أدوات. وسائد بلاستيكية تحمي هاتفك من الخدوش، وتضمن الثبات والأمان حتى على الطرق الوعرة. متوافق مع معظم الهواتف الذكية، وهو إكسسوار مثالي لقيادة أكثر عملية وأماناً.\n\nالمواصفات:\nالنوع: حامل هاتف لمرآة السيارة الداخلية\nالدوران: 360 درجة – زاوية قابلة للتعديل\nالمادة: ABS متين وصديق للبيئة\nالتوافق: يناسب معظم موديلات الهواتف الذكية\nالتركيب: نظام مشبك سريع، دون أدوات\nالحماية: وسائد بلاستيكية مضادة للخدوش\nالوزن الصافي: 135 غ\nالوزن الإجمالي: 165 غ\nاللون: أسود\nالميزة الرئيسية: ثبات مستقر + ضبط كامل للاتجاه",
+     "meta_description": "حامل هاتف لمرآة السيارة بدوران 360 درجة، تثبيت سريع دون أدوات، وحماية مضادة للخدوش. أسود.",
+     "meta_keywords": "حامل هاتف سيارة, حامل مرآة, دوران 360 درجة, إكسسوار سيارة, حامل هاتف",
+     "meta_title": "حامل هاتف لمرآة السيارة 360 درجة – أسود",
+     "name": "حامل هاتف لمرآة السيارة 360 درجة – دوران قابل للتعديل وتثبيت سريع (أسود)",
+     "short_description": "حامل هاتف عالمي لمرآة السيارة بدوران 360 درجة يثبّت هاتفك بأمان أثناء القيادة."
+    },
+    "en": {
+     "description": "This universal 360° rear-view mirror holder is designed to hold your smartphone securely while driving. Fixed directly onto the car's interior rear-view mirror, it offers a full 360° rotation so you can adjust the viewing angle perfectly for navigation, hands-free calls or on-screen information. Made from durable, eco-friendly ABS, it has a sturdy clip system for quick, tool-free installation. Plastic cushions protect your phone from scratches, keeping it stable and safe even on rough roads. Compatible with most smartphones, it is an ideal accessory for more practical and safer driving.\n\nSpecifications:\nProduct type: Phone holder for interior rear-view mirror\nRotation: 360° – adjustable angle\nMaterial: Durable, eco-friendly ABS\nCompatibility: Fits most smartphone models\nInstallation: Quick clip system, no tools\nProtection: Anti-scratch plastic cushions\nNet weight: 135 g\nGross weight: 165 g\nColour: Black\nMain advantage: Stable position + full orientation adjustment",
+     "meta_description": "Universal 360° rear-view mirror phone holder with quick tool-free fixing and anti-scratch protection. Black.",
+     "meta_keywords": "car phone holder, mirror mount, 360 phone holder, car accessory, smartphone holder",
+     "meta_title": "Universal 360° Rear-View Mirror Phone Holder – Black",
+     "name": "Universal 360° Rear-View Mirror Phone Holder – Adjustable Rotation and Quick Fixing (Black)",
+     "short_description": "A universal 360° rear-view mirror phone holder that keeps your smartphone safe while you drive."
+    },
+    "fr": {
+     "description": "Ce support rétroviseur 360° universel est conçu pour maintenir votre smartphone en toute sécurité lors de la conduite. Fixé directement sur le rétroviseur intérieur de la voiture, il offre une rotation complète à 360°, permettant d’ajuster parfaitement l’angle de vision pour la navigation, les appels mains libres ou l’affichage d’informations. Fabriqué en ABS durable et écologique, il dispose d’un système de pince robuste permettant une installation rapide sans outils. Des coussinets en plastique protègent votre téléphone contre les rayures, garantissant stabilité et sécurité même sur routes accidentées. Compatible avec la plupart des smartphones, il est un accessoire idéal pour une conduite plus pratique et sécurisée.\n\nCaractéristiques :\nType de produit : support de téléphone pour rétroviseur intérieur\nRotation : 360° – angle ajustable\nMatériau : ABS durable, écologique\nCompatibilité : convient à la plupart des modèles de smartphones\nInstallation : système de pince rapide, sans outils\nProtection : mousses plastiques anti-rayures\nPoids net : 135 g\nPoids brut : 165 g\nCouleur : noir\nAvantage principal : position stable + réglage complet de l’orientation",
+     "meta_description": "Support de téléphone pour rétroviseur 360°, fixation rapide sans outils et protection anti-rayures. Noir.",
+     "meta_keywords": "support téléphone voiture, support rétroviseur, support 360, accessoire voiture, support smartphone",
+     "meta_title": "Support de Téléphone pour Rétroviseur 360° – Noir",
+     "name": "Support de Téléphone pour Rétroviseur 360° Universel – Rotation Ajustable et Fixation Rapide (Noir)",
+     "short_description": "Support rétroviseur 360° universel conçu pour maintenir votre smartphone en toute sécurité lors de la conduite."
+    }
+   },
+   "sku": "doshift-45672"
+  },
+  {
+   "doshift_id": 45653,
+   "locales": {
+    "ar": {
+     "description": "كماشة تسوية البلاط أداة لا غنى عنها للحصول على وضع متساوٍ تماماً. صُممت للحفاظ على كل بلاطة على الارتفاع نفسه، فتضمن محاذاة دقيقة وتمنع الفروقات بين الأسطح. سهلة الاستخدام، وتُسرّع الوضع مقارنة بالطرق التقليدية، مع تحسين جودة النتيجة النهائية. قوية ومتينة بفضل صناعتها من المعدن، وبلونها الأحمر، وهي مثالية لمبلّطي البلاط المحترفين كما للهواة الراغبين في نتيجة متقنة.\n\nالمواصفات:\nالنوع: كماشة تسوية للبلاط\nالفائدة: تحافظ على البلاطات على الارتفاع نفسه\nالوظيفة: تسهّل وتُسرّع وضع البلاط\nالتكوين: جزآن: قاعدة + كماشة شد\nالمادة: معدن مقاوم\nاللون: أحمر\nالوزن: 0.3 كغ\nالميزة الرئيسية: وضع أسرع ومتساوٍ وبلا عيوب\nالاستخدام: بلاط الأرضيات والجدران، للمحترفين أو الهواة",
+     "meta_description": "كماشة تسوية بلاط معدنية حمراء من جزأين، لوضع متساوٍ ودقيق لبلاط الأرضيات والجدران.",
+     "meta_keywords": "كماشة تسوية, أداة بلاط, وضع البلاط, أداة مبلط, تسوية البلاط",
+     "meta_title": "كماشة تسوية البلاط – أداة احترافية",
+     "name": "كماشة تسوية البلاط – أداة احترافية لوضع مثالي",
+     "short_description": "كماشة تسوية البلاط أداة لا غنى عنها للحصول على وضع متساوٍ تماماً."
+    },
+    "en": {
+     "description": "Tile levelling pliers are an essential tool for achieving a perfectly even lay. Designed to keep every tile at the same height, they guarantee precise alignment and prevent unevenness between surfaces. Easy to use, they speed up laying compared with traditional methods while improving the quality of the finished result. Strong and durable thanks to their metal construction, and in red, these pliers are ideal for professional tilers and for DIY users who want a flawless finish.\n\nSpecifications:\nProduct type: Tile levelling pliers\nPurpose: Keeps tiles at the same height\nFunction: Makes tile laying easier and faster\nConstruction: 2 parts: base + clamping pliers\nMaterial: Resistant metal\nColour: Red\nWeight: 0.3 kg\nMain advantage: Faster, even, flawless laying\nUse: Floor and wall tiles, professionals or DIY",
+     "meta_description": "Red metal tile levelling pliers in 2 parts, for an even, precise lay of floor and wall tiles.",
+     "meta_keywords": "tile levelling pliers, tile tool, tile laying, tiler tool, tile levelling",
+     "meta_title": "Tile Levelling Pliers – Professional Tool",
+     "name": "Tile Levelling Pliers – Professional Tool for a Perfect Lay",
+     "short_description": "Tile levelling pliers are an essential tool for a perfectly even tile lay."
+    },
+    "fr": {
+     "description": "La pince de nivellement pour carrelage est un outil indispensable pour obtenir une pose parfaitement uniforme. Conçue pour maintenir chaque carreau à la même hauteur, elle garantit un alignement précis et évite les décalages entre les surfaces. Facile à utiliser, elle accélère la pose par rapport aux méthodes traditionnelles, tout en améliorant la qualité du résultat final. Robuste et durable grâce à sa fabrication en métal, cette pince de couleur rouge est idéale pour les carreleurs professionnels comme pour les bricoleurs souhaitant un rendu impeccable.\n\nCaractéristiques :\nType de produit : pince de nivellement pour carrelage\nUtilité : maintient les carreaux à la même hauteur\nFonction : facilite et accélère la pose de carrelage\nComposition : 2 parties : base + pince de serrage\nMatériau : métal résistant\nCouleur : rouge\nPoids : 0,3 kg\nAvantage principal : pose plus rapide, uniforme et sans défaut\nUsage : carrelage sol et mur, professionnels ou bricoleurs",
+     "meta_description": "Pince de nivellement pour carrelage en métal rouge, en 2 parties, pour une pose uniforme et précise du carrelage sol et mur.",
+     "meta_keywords": "pince de nivellement, outil carrelage, pose carrelage, outil carreleur, nivellement carrelage",
+     "meta_title": "Pince de Nivellement pour Carrelage – Outil Professionnel",
+     "name": "Pince de Nivellement pour Carrelage – Outil Professionnel pour une Pose Parfaite",
+     "short_description": "La pince de nivellement pour carrelage est un outil indispensable pour obtenir une pose parfaitement uniforme."
+    }
+   },
+   "sku": "doshift-45653"
+  },
+  {
+   "doshift_id": 45648,
+   "locales": {
+    "ar": {
+     "description": "مرآة المكياج LED مزدوجة الوجه هذه هي الإكسسوار المثالي لروتين تجميل دقيق ومريح. بفضل وجهها العادي ووجهها المكبّر، تسمح بمكياج مفصّل وإزالة شعر دقيقة وتطبيق منتجات العناية بالوجه. إضاءتها LED المدمجة تعيد إنتاج ضوء طبيعي مثالي لنتيجة دقيقة. صغيرة الحجم وقابلة للطي وقابلة لضبط السطوع، تُحمل بسهولة وتتكيف مع جميع الأجواء. خفيفة وقوية، وتوفر عملية كبيرة في الحياة اليومية، سواء في المنزل أو أثناء السفر أو في المكتب.\n\nالمواصفات:\nالنوع: مرآة مكياج LED مزدوجة الوجه\nوجه المرآة: وجه عادي + وجه مكبّر\nالإضاءة: LED مدمجة بإضاءة طبيعية متوازنة\nالسطوع: قابل للتعديل\nالتصميم: قابلة للطي، صغيرة، سهلة الحمل\nالمواد: بلاستيك + زجاج\nالأبعاد: 47 × 17 سم\nالوزن: 0.3 كغ\nاللون: أبيض\nالاستخدام: المكياج، العناية بالوجه، إزالة الشعر\nالميزة الرئيسية: التكبير + إضاءة LED للدقة",
+     "meta_description": "مرآة مكياج LED مزدوجة الوجه: وجه عادي ووجه مكبّر، إضاءة طبيعية وساطع قابل للتعديل، 47 × 17 سم. بيضاء.",
+     "meta_keywords": "مرآة مكياج, مرآة LED, مرآة مكبرة, مرآة قابلة للطي, مرآة تجميل",
+     "meta_title": "مرآة مكياج LED مزدوجة الوجه ومكبّرة – قابلة للطي",
+     "name": "مرآة مكياج LED مزدوجة الوجه ومكبّرة – إضاءة طبيعية وتصميم قابل للطي",
+     "short_description": "مرآة مكياج LED مزدوجة الوجه هي الإكسسوار المثالي لروتين تجميل دقيق ومريح."
+    },
+    "en": {
+     "description": "This double-sided LED makeup mirror is the ideal accessory for a precise and comfortable beauty routine. With one normal side and one magnifying side, it allows detailed makeup, precise hair removal and facial skincare application. Its built-in LED lighting reproduces natural light, perfect for a true-to-life result. Compact, folding and brightness-adjustable, it travels easily and adapts to any setting. Light and sturdy, it is highly practical day to day, at home, when travelling or at the office.\n\nSpecifications:\nProduct type: Double-sided LED makeup mirror\nMirror faces: 1 normal side + 1 magnifying side\nLighting: Built-in LED with balanced natural light\nBrightness: Adjustable\nDesign: Folding, compact, easy to carry\nMaterials: Plastic + glass\nDimensions: 47 × 17 cm\nWeight: 0.3 kg\nColour: White\nUse: Makeup, facial skincare, hair removal\nMain advantage: Magnification + LED light for precision",
+     "meta_description": "Double-sided LED makeup mirror: normal side and magnifying side, natural light and adjustable brightness, 47 × 17 cm. White.",
+     "meta_keywords": "makeup mirror, LED mirror, magnifying mirror, folding mirror, beauty mirror",
+     "meta_title": "Double-Sided Magnifying LED Makeup Mirror – Folding",
+     "name": "Double-Sided Magnifying LED Makeup Mirror – Natural Light and Folding Design",
+     "short_description": "A double-sided LED makeup mirror is the ideal accessory for a precise, comfortable beauty routine."
+    },
+    "fr": {
+     "description": "Ce miroir de maquillage LED double face est l’accessoire idéal pour une routine beauté précise et confortable. Doté d’un côté normal et d’un côté grossissant, il permet un maquillage détaillé, une épilation précise ou l’application de soins du visage. Son éclairage LED intégré reproduit une lumière naturelle, parfaite pour un rendu fidèle. Compact, pliable et réglable en luminosité, il se transporte facilement et s’adapte à tous les environnements. Léger et robuste, il offre une grande praticité au quotidien, que ce soit à la maison, en voyage ou au bureau.\n\nCaractéristiques :\nType de produit : miroir de maquillage LED double face\nFaces du miroir : 1 côté normal + 1 côté grossissant\nÉclairage : LED intégré avec lumière naturelle équilibrée\nLuminosité : réglable\nDesign : pliable, compact, facile à transporter\nMatériaux : plastique + verre\nDimensions : 47 × 17 cm\nPoids : 0,3 kg\nCouleur : blanc\nUsage : maquillage, soins du visage, épilation\nAvantage principal : grossissement + lumière LED pour précision",
+     "meta_description": "Miroir de maquillage LED double face : côté normal et côté grossissant, lumière naturelle et luminosité réglable, 47 × 17 cm. Blanc.",
+     "meta_keywords": "miroir de maquillage, miroir LED, miroir grossissant, miroir pliable, miroir beauté",
+     "meta_title": "Miroir de Maquillage LED Double Face Grossissant – Pliable",
+     "name": "Miroir de Maquillage LED Double Face Grossissant – Lumière Naturelle et Design Pliable",
+     "short_description": "Ce miroir de maquillage LED double face est l’accessoire idéal pour une routine beauté précise et confortable."
+    }
+   },
+   "sku": "doshift-45648"
+  },
+  {
+   "doshift_id": 45593,
+   "locales": {
+    "ar": {
+     "description": "مجموعة مشابك خرطوم الماء هذه من 5 قطع هي الأداة الأساسية لأعمال السباكة والري والبستنة. مصنوعة من الفولاذ المقاوم للصدأ المقاوم للتآكل، وتوفر هذه المشابك قبضة ثابتة وآمنة على مختلف أنواع الخراطيم. مقبضها البلاستيكي المريح يسمح بمعالجة سهلة ومريحة حتى عند الاستخدام المطوّل. متعددة الاستخدامات وقوية، وهي مناسبة تماماً لخراطيم الغاز وخراطيم تصريف الغسالة وخراطيم الماء لغسل السيارة والخراطيم المطاطية. متينة وسهلة التركيب وعملية، وتضمن هذه المشابك تثبيتاً موثوقاً في جميع تركيباتك.\n\nالمواصفات:\nالنوع: مشابك خرطوم ماء\nالشكل: مجموعة من 5 قطع\nالمادة الرئيسية: فولاذ مقاوم للصدأ مقاوم للتآكل\nالمقبض: بلاستيك مريح لقبضة أفضل\nالاستخدام: السباكة، الري، البستنة\nالتوافق: خراطيم الغاز، خراطيم التصريف، خراطيم الماء، الخراطيم المطاطية\nالمتانة: مقاومة للتآكل وسهلة التركيب\nاللون: أصفر\nالوزن الإجمالي: 0.3 كغ\nالميزة الرئيسية: تثبيت آمن ومعالجة مريحة",
+     "meta_description": "مجموعة من 5 مشابك خرطوم ماء من الفولاذ المقاوم للصدأ بمقبض بلاستيكي مريح، للسباكة والري والبستنة. صفراء.",
+     "meta_keywords": "مشابك خرطوم, مشبك ماء, فولاذ مقاوم للصدأ, سباكة, مجموعة 5 قطع",
+     "meta_title": "مشابك خرطوم ماء ستانلس – مجموعة من 5",
+     "name": "مشابك خرطوم ماء من الفولاذ المقاوم للصدأ – مجموعة من 5 بمقبض بلاستيكي مريح",
+     "short_description": "مجموعة من 5 مشابك خرطوم ماء هي الأداة الأساسية لأعمال السباكة والري والبستنة."
+    },
+    "en": {
+     "description": "This pack of 5 water hose clamps is an essential tool for your plumbing, irrigation and gardening work. Made from corrosion-resistant stainless steel, these clamps give a firm, secure grip on different types of hose. Their ergonomic plastic handle allows easy, comfortable handling, even during prolonged use. Versatile and robust, they suit gas hoses, washing-machine drain hoses, car-wash water hoses and rubber hoses perfectly. Durable, easy to install and practical, these clamps guarantee reliable holding in all your installations.\n\nSpecifications:\nProduct type: Water hose clamps\nFormat: Pack of 5 pieces\nMain material: Corrosion-resistant stainless steel\nHandle: Ergonomic plastic for a better grip\nUse: Plumbing, irrigation, gardening\nCompatibility: Gas hoses, drain hoses, water hoses, rubber hoses\nDurability: Wear-resistant and easy to install\nColour: Yellow\nTotal weight: 0.3 kg\nKey advantage: Secure hold and comfortable handling",
+     "meta_description": "Pack of 5 stainless steel water hose clamps with ergonomic plastic handle, for plumbing, irrigation and gardening. Yellow.",
+     "meta_keywords": "hose clamps, water hose clamp, stainless steel clamp, plumbing, pack of 5",
+     "meta_title": "Stainless Steel Water Hose Clamps – Pack of 5",
+     "name": "Stainless Steel Water Hose Clamps – Pack of 5 with Ergonomic Plastic Handle",
+     "short_description": "A pack of 5 water hose clamps is an essential tool for plumbing, irrigation and gardening work."
+    },
+    "fr": {
+     "description": "Ce lot de 5 pinces à tuyau d’eau est l’outil indispensable pour vos travaux de plomberie, d’irrigation ou de jardinage. Fabriquées en acier inoxydable résistant à la corrosion, ces pinces assurent une prise ferme et sécurisée sur différents types de tuyaux. Leur poignée en plastique ergonomique permet une manipulation facile et confortable, même lors d’un usage prolongé. Polyvalentes et robustes, elles conviennent parfaitement aux tuyaux de gaz, aux tuyaux de vidange de lave-linge, aux tuyaux d’eau pour lavage de voiture et aux tuyaux en caoutchouc. Durables, faciles à installer et pratiques, ces pinces garantissent un maintien fiable dans toutes vos installations.\n\nCaractéristiques :\nType de produit : pinces à tuyau d’eau\nFormat : lot de 5 pièces\nMatériau principal : acier inoxydable résistant à la corrosion\nPoignée : plastique ergonomique pour une meilleure prise en main\nUtilisation : plomberie, irrigation, jardinage\nCompatibilité : tuyaux de gaz, tuyaux de vidange, tuyaux d’eau, tuyaux en caoutchouc\nDurabilité : résistantes à l’usure et faciles à installer\nCouleur : jaune\nPoids total : 0,3 kg\nAvantage clé : maintien sécurisé et manipulation confortable",
+     "meta_description": "Lot de 5 pinces à tuyau d’eau en acier inoxydable avec poignée plastique ergonomique, pour plomberie, irrigation et jardinage. Jaune.",
+     "meta_keywords": "pinces à tuyau, pince à eau, acier inoxydable, plomberie, lot de 5",
+     "meta_title": "Pinces à Tuyau d’Eau en Acier Inoxydable – Lot de 5",
+     "name": "Pinces à Tuyau d’Eau en Acier Inoxydable – Lot de 5 avec Poignée Plastique Ergonomique",
+     "short_description": "Ce lot de 5 pinces à tuyau d’eau est l’outil indispensable pour vos travaux de plomberie, d’irrigation ou de jardinage."
+    }
+   },
+   "sku": "doshift-45593"
+  },
+  {
+   "doshift_id": 45588,
+   "locales": {
+    "ar": {
+     "description": "اكتشف المثقاب الكهربائي الصغير مع طقمه الكامل جداً من 252 ملحقاً، الأداة الضرورية لكل أعمال الأشغال اليدوية والنقش والصنفرة والقطع والتلميع والتنظيف.\n\nبقدرة 130 واط ومنظم سرعة من 6 سرعات، من 8000 إلى 32000 دورة في الدقيقة، يمنح دقة استثنائية للمشاريع الأدق. يقبل ظرفه ملحقات من 0.5 إلى 3.2 ملم، ويتكيف مع جميع المواد: الخشب والمعدن والبلاستيك والزجاج والسيراميك والجلد وغيرها.\n\nبغطائه المصنوع من النايلون المتين وقبضته المريحة وعموده المرن بطول 110 سم، يضمن راحة مثالية وتنفيذاً سلساً لأدق المهام. طول كابل الطاقة 140 سم، والقابس من النوع الأوروبي، والجهد المقبول 110 / 220 فولط. يضم الطقم الكامل من 252 قطعة أقراصاً وأحجار جلخ ومثاقب وأشرطة صنفرة وفرشاً وظروفاً ولبادات. مثالي للمحترفين كما للهواة المتطلبين.",
+     "meta_description": "مثقاب كهربائي صغير احترافي 130 واط، 6 سرعات من 8000 إلى 32000 دورة في الدقيقة، مع 252 ملحقاً وعمود مرن بطول 110 سم. للخشب والمعدن والبلاستيك والزجاج والسيراميك.",
+     "meta_keywords": "مثقاب صغير, مثقاب كهربائي, طقم 252 قطعة, أداة دوارة, نقش, صنفرة, قطع, تلميع",
+     "meta_title": "مثقاب كهربائي صغير طقم 252 قطعة 130 واط 6 سرعات",
+     "name": "مثقاب كهربائي صغير – طقم احترافي من 252 قطعة، 130 واط، 6 سرعات",
+     "short_description": "اكتشف المثقاب الكهربائي الصغير مع طقم من 252 ملحقاً، الأداة الضرورية لكل أعمال الأشغال اليدوية والنقش والصنفرة والقطع والتلميع والتنظيف."
+    },
+    "en": {
+     "description": "Discover the electric mini drill with its ultra-complete kit of 252 accessories, the essential tool for all your DIY, engraving, sanding, cutting, polishing and cleaning work.\n\nWith 130 W of power and a 6-speed regulator, from 8,000 to 32,000 RPM, it delivers exceptional precision for the most delicate projects. Its chuck accepts accessories from 0.5 to 3.2 mm and it adapts to all materials: wood, metal, plastic, glass, ceramic, leather and more.\n\nWith its sturdy nylon housing, ergonomic grip and 110 cm flexible shaft, it guarantees optimal comfort and smooth execution of the most delicate tasks. The power cable is 140 cm long, the plug is EU type and the accepted voltage is 110 V / 220 V. The complete 252-piece kit includes discs, grinding stones, drill bits, sanding bands, brushes, chucks and felts. Perfect for professionals and demanding hobbyists alike.",
+     "meta_description": "Professional electric mini drill 130 W, 6 speeds from 8,000 to 32,000 RPM, with 252 accessories and a 110 cm flexible shaft. For wood, metal, plastic, glass and ceramic.",
+     "meta_keywords": "mini drill, electric drill, 252-piece kit, rotary tool, engraving, sanding, cutting, polishing",
+     "meta_title": "Electric Mini Drill 252-Piece Kit 130 W 6 Speeds",
+     "name": "Electric Mini Drill – Professional 252-Piece Kit, 130 W, 6 Speeds",
+     "short_description": "Discover the electric mini drill with its 252-accessory kit, the essential tool for DIY, engraving, sanding, cutting, polishing and cleaning."
+    },
+    "fr": {
+     "description": "Découvrez la mini perceuse électrique et son kit ultra-complet de 252 accessoires, l'outil indispensable pour tous vos travaux de bricolage, de gravure, de ponçage, de découpe, de polissage ou de nettoyage.\n\nDotée d'une puissance de 130 W et d'un régulateur à 6 vitesses, de 8 000 à 32 000 tours par minute, elle offre une précision exceptionnelle pour les projets les plus minutieux. Sa pince accepte les accessoires de 0,5 à 3,2 mm et elle s'adapte à tous les matériaux : bois, métal, plastique, verre, céramique, cuir et bien plus.\n\nAvec son capot en nylon robuste, sa prise en main ergonomique et son arbre flexible de 110 cm, elle garantit un confort optimal et une exécution fluide des tâches les plus délicates. Le câble d'alimentation mesure 140 cm, la prise est de type EU et la tension acceptée est de 110 V / 220 V. Le kit complet de 252 pièces comprend disques, meules, forets, bandes de ponçage, brosses, mandrins et feutres. Parfaite pour les professionnels comme pour les amateurs exigeants.",
+     "meta_description": "Mini perceuse électrique professionnelle 130 W, 6 vitesses de 8 000 à 32 000 tr/min, avec 252 accessoires et arbre flexible de 110 cm. Pour bois, métal, plastique, verre et céramique.",
+     "meta_keywords": "mini perceuse, perceuse électrique, kit 252 pièces, outil rotatif, gravure, ponçage, découpe, polissage",
+     "meta_title": "Mini Perceuse Électrique Kit 252 Pièces 130 W 6 Vitesses",
+     "name": "Mini Perceuse Électrique – Kit Professionnel de 252 Pièces, 130 W, 6 Vitesses",
+     "short_description": "Découvrez la mini perceuse électrique avec son kit de 252 accessoires, l'outil indispensable pour le bricolage, la gravure, le ponçage, la découpe, le polissage et le nettoyage."
+    }
+   },
+   "sku": "doshift-45588"
+  },
+  {
+   "doshift_id": 45560,
+   "locales": {
+    "ar": {
+     "description": "أضئ مساحاتك بسهولة مع هذا المصباح LED الشمسي المحمول، المثالي للتخييم والحديقة وانقطاع الكهرباء والورش وأسواق الليل. بفضل لوحه الشمسي المدمج وشحنه عبر USB وبطاريته الليثيوم القابلة لإعادة الشحن، يوفر حلاً عملياً واقتصادياً ومتيناً للاستخدام الداخلي والخارجي.\n\nالمواصفات:\nالنوع: مصباح LED شمسي محمول\nالشحن: شمسي + USB\nالبطارية: ليثيوم قابلة لإعادة الشحن\nمدة التشغيل: حوالي 6 إلى 8 ساعات\nالاستخدام: التخييم، الحديقة، المنزل، الورشة، السوق، الخارج\nالوظيفة: إضاءة رئيسية + مصباح أمامي مدمج\nالتركيب: خطاف تعليق معدني\nالتصميم: محمول وخفيف وسهل التعليق\nالمرجع: AA5BB099",
+     "meta_description": "مصباح LED شمسي محمول قابل لإعادة الشحن عبر USB، بطارية ليثيوم ومدة تشغيل حوالي 6 إلى 8 ساعات، مع خطاف تعليق.",
+     "meta_keywords": "مصباح شمسي, مصباح LED محمول, مصباح تخييم, شحن USB, مصباح قابل لإعادة الشحن",
+     "meta_title": "مصباح LED شمسي محمول قابل للشحن عبر USB",
+     "name": "مصباح LED شمسي محمول قابل لإعادة الشحن عبر USB مع خطاف تعليق",
+     "short_description": "أضئ مساحاتك بسهولة مع هذا المصباح LED الشمسي المحمول، المثالي للتخييم والحديقة وانقطاع الكهرباء والورش وأسواق الليل."
+    },
+    "en": {
+     "description": "Light up your spaces easily with this portable solar LED lamp, ideal for camping, the garden, power cuts, workshops or night markets. With its built-in solar panel, USB charging and rechargeable lithium battery, it offers a practical, economical and durable solution for indoor and outdoor use.\n\nSpecifications:\nProduct type: Portable solar LED lamp\nCharging: Solar + USB\nBattery: Rechargeable lithium\nBattery life: About 6 to 8 hours\nUse: Camping, garden, home, workshop, market, outdoors\nFunction: Main lighting + built-in front lamp\nFitting: Metal suspension hook\nDesign: Portable, light and easy to hang\nReference: AA5BB099",
+     "meta_description": "Portable solar LED lamp, USB rechargeable, lithium battery with about 6 to 8 hours of battery life, with a suspension hook.",
+     "meta_keywords": "solar lamp, portable LED lamp, camping lamp, USB charging, rechargeable lamp",
+     "meta_title": "Portable Solar LED Lamp, USB Rechargeable, with Hook",
+     "name": "Portable Solar LED Lamp, USB Rechargeable, with Suspension Hook",
+     "short_description": "Light up your spaces easily with this portable solar LED lamp, ideal for camping, the garden, power cuts, workshops or night markets."
+    },
+    "fr": {
+     "description": "Éclairez vos espaces facilement avec cette lampe LED solaire portable, idéale pour le camping, le jardin, les coupures d’électricité, les ateliers ou les marchés de nuit. Grâce à son panneau solaire intégré, à sa recharge USB et à sa batterie lithium rechargeable, elle offre une solution pratique, économique et durable pour une utilisation intérieure comme extérieure.\n\nCaractéristiques :\nType de produit : lampe LED portable solaire\nRecharge : solaire + USB\nBatterie : lithium rechargeable\nAutonomie : environ 6 à 8 heures\nUtilisation : camping, jardin, maison, atelier, marché, extérieur\nFonction : éclairage principal + lampe frontale intégrée\nInstallation : crochet de suspension métallique\nDesign : portable, léger et facile à accrocher\nRéférence : AA5BB099",
+     "meta_description": "Lampe LED solaire portable rechargeable par USB, batterie lithium et autonomie d’environ 6 à 8 heures, avec crochet de suspension.",
+     "meta_keywords": "lampe solaire, lampe LED portable, lampe de camping, recharge USB, lampe rechargeable",
+     "meta_title": "Lampe LED Solaire Portable Rechargeable par USB",
+     "name": "Lampe LED Solaire Portable Rechargeable par USB avec Crochet de Suspension",
+     "short_description": "Éclairez vos espaces facilement avec cette lampe LED solaire portable, idéale pour le camping, le jardin, les coupures d’électricité, les ateliers ou les marchés de nuit."
+    }
+   },
+   "sku": "doshift-45560"
+  },
+  {
+   "doshift_id": 45555,
+   "locales": {
+    "ar": {
+     "description": "توفر سماعات ريبونيك اللاسلكية تجربة صوتية سلسة وعصرية بفضل اتصال بلوتوث سريع ومستقر. وهي متوافقة مع أجهزة أندرويد وiOS، إضافة إلى الحواسيب المحمولة، وتتميز بزمن استجابة منخفض جداً، مثالي للمكالمات والموسيقى والفيديو دون تأخير. ويتم الاتصال فوراً: في أقل من ثانيتين بعد فتح العلبة.\n\nتصل مدة الاستماع المتواصل إلى 4 ساعات، ويمكن لعلبة الشحن إعادة شحن السماعات حتى 34 مرة، لترافقك طوال اليوم. كما يسهّل التحكم باللمس إدارة الموسيقى والمكالمات والمساعد الصوتي. خيار عملي وخفيف وفعّال للاستعمال اليومي.\n\nاللون حسب التوفر.",
+     "meta_description": "سماعات ريبونيك اللاسلكية بلوتوث متوافقة مع iOS وأندرويد: اتصال في أقل من ثانيتين، حتى 4 ساعات استماع، وعلبة شحن تعيد الشحن حتى 34 مرة.",
+     "meta_keywords": "سماعات لاسلكية، ريبونيك، بلوتوث، سماعات iOS، سماعات أندرويد، سماعات باللمس",
+     "meta_title": "سماعات ريبونيك اللاسلكية بلوتوث – iOS وأندرويد",
+     "name": "سماعات ريبونيك اللاسلكية بلوتوث – متوافقة مع iOS وأندرويد، بطارية تدوم طويلاً",
+     "short_description": "سماعات لاسلكية بلوتوث باتصال سريع ومستقر، لتجربة استماع سلسة وعصرية كل يوم، مع أجهزة iOS وأندرويد والحواسيب المحمولة."
+    },
+    "en": {
+     "description": "Reponic wireless earbuds deliver a smooth, modern audio experience thanks to a fast and stable Bluetooth connection. Compatible with Android and iOS devices as well as laptops, they offer very low latency, ideal for calls, music and videos without lag. Pairing is instant: connection takes less than 2 seconds after opening the case.\n\nWith up to 4 hours of continuous listening, and a case that can recharge the earbuds up to 34 times, they stay with you all day. Intuitive touch controls make it easy to manage music, calls and voice assistants. A practical, lightweight and high-performing choice for everyday use.\n\nColour depends on availability.",
+     "meta_description": "Reponic wireless Bluetooth earbuds for iOS and Android: connection in under 2 seconds, up to 4 hours of listening and a case that recharges up to 34 times.",
+     "meta_keywords": "wireless earbuds, Reponic, Bluetooth, iOS earbuds, Android earbuds, touch earbuds",
+     "meta_title": "Reponic Wireless Bluetooth Earbuds – iOS & Android",
+     "name": "Reponic Wireless Bluetooth Earbuds – Compatible with iOS & Android, Long-Lasting Recharge",
+     "short_description": "Wireless Bluetooth earbuds with a fast, stable connection for smooth, modern everyday listening, with iOS, Android and laptops."
+    },
+    "fr": {
+     "description": "Les écouteurs sans fil Reponic offrent une expérience audio fluide et moderne grâce à une connexion Bluetooth rapide et stable. Compatibles avec les appareils Android, iOS, ainsi qu'avec les ordinateurs portables, ils garantissent une latence très faible, idéale pour les appels, la musique et les vidéos sans décalage. L'activation est immédiate : la connexion se fait en moins de 2 secondes après l'ouverture du boîtier.\n\nAvec une autonomie allant jusqu'à 4 heures d'écoute continue, et un boîtier capable de les recharger jusqu'à 34 fois, ces écouteurs vous accompagnent toute la journée. Leur contrôle tactile intuitif facilite la gestion de la musique, des appels et des assistants vocaux. Un choix pratique, léger et performant pour l'usage de tous les jours.\n\nCouleur selon disponibilité.",
+     "meta_description": "Écouteurs sans fil Reponic Bluetooth compatibles iOS et Android : connexion en moins de 2 secondes, jusqu'à 4 heures d'écoute et un boîtier qui recharge jusqu'à 34 fois.",
+     "meta_keywords": "écouteurs sans fil, Reponic, Bluetooth, écouteurs iOS, écouteurs Android, oreillettes tactiles",
+     "meta_title": "Écouteurs sans fil Reponic Bluetooth – iOS et Android",
+     "name": "Écouteurs sans fil Reponic Bluetooth – Compatibles iOS et Android, recharge longue durée",
+     "short_description": "Des écouteurs sans fil Bluetooth à connexion rapide et stable, pour une expérience d'écoute fluide au quotidien, avec les appareils iOS, Android et les ordinateurs portables."
+    }
+   },
+   "sku": "doshift-45555"
+  },
+  {
+   "doshift_id": 45550,
+   "locales": {
+    "ar": {
+     "description": "سلة الطهي المصنوعة من الستانلس ستيل أداة ذكية تبسّط تحضير وجباتك. فبفضل تصميمها العملي، تتيح طهي عدة أطعمة في الوقت نفسه، ما يقلل مدة الطهي واستهلاك الطاقة. وهي قوية ومتينة ومقاومة للحرارة، ومناسبة للطهي بالبخار والسلق والتبييض وحتى التصفية. مثالية للمطابخ العصرية، وستصبح سريعاً من أساسيات مطبخك اليومية.\n\nمصنوعة من ستانلس ستيل عالي الجودة، سهلة الغسل ومتوافقة مع غسالة الصحون، خفيفة وعملية، وقابلة للطي حسب الموديل. اللون: فضي (إينوكس).",
+     "meta_description": "سلة طهي من الستانلس ستيل لطهي عدة أطعمة معاً: بخار، سلق، تبييض أو تصفية، مع توفير للطاقة وسهولة في التنظيف.",
+     "meta_keywords": "سلة طهي، ستانلس ستيل، طهي بالبخار، أدوات المطبخ، سلة تصفية",
+     "meta_title": "سلة طهي من الستانلس ستيل",
+     "name": "سلة طهي من الستانلس ستيل – طهي عدة أطعمة معاً وتوفير الطاقة",
+     "short_description": "سلة طهي من الستانلس ستيل تتيح طهي عدة أطعمة في الوقت نفسه، لتختصر وقت الطهي وتوفر الطاقة."
+    },
+    "en": {
+     "description": "The stainless steel cooking basket is a clever utensil designed to make meal preparation easier. Thanks to its practical design, it cooks several foods at the same time, reducing cooking time and energy consumption. Strong, durable and heat-resistant, it is perfect for steaming, boiling, blanching or even draining. Ideal for modern kitchens, this versatile basket will quickly become an everyday essential.\n\nMade from high-quality stainless steel, it is easy to wash and dishwasher-safe, lightweight, ergonomic and foldable depending on the model. Colour: silver (stainless steel).",
+     "meta_description": "Stainless steel cooking basket for cooking several foods at once: steaming, boiling, blanching or draining, while saving energy and time.",
+     "meta_keywords": "cooking basket, stainless steel, steaming, kitchen utensil, draining basket",
+     "meta_title": "Stainless Steel Cooking Basket",
+     "name": "Stainless Steel Cooking Basket – Cook Multiple Foods & Save Energy",
+     "short_description": "A stainless steel cooking basket that cooks several foods at the same time, saving cooking time and energy."
+    },
+    "fr": {
+     "description": "Le panier de cuisson en acier inoxydable est un ustensile ingénieux conçu pour simplifier la préparation de vos repas. Grâce à sa structure pratique, il permet de cuire plusieurs aliments en même temps, réduisant ainsi le temps de cuisson et la consommation d'énergie. Robuste, durable et résistant à la chaleur, il convient parfaitement pour la vapeur, l'ébullition, le blanchiment ou même l'égouttage. Idéal pour les cuisines modernes, ce panier polyvalent deviendra rapidement un indispensable au quotidien.\n\nFabriqué en acier inoxydable de haute qualité, il se nettoie facilement et passe au lave-vaisselle. Léger, ergonomique et pliable selon le modèle. Couleur : argent (inox).",
+     "meta_description": "Panier de cuisson en acier inoxydable pour cuire plusieurs aliments à la fois : vapeur, ébullition, blanchiment ou égouttage, avec un nettoyage facile.",
+     "meta_keywords": "panier de cuisson, acier inoxydable, cuisson vapeur, ustensile de cuisine, panier égouttoir",
+     "meta_title": "Panier de cuisson en acier inoxydable",
+     "name": "Panier de cuisson en acier inoxydable – Cuisson multiple et économie d'énergie",
+     "short_description": "Un panier de cuisson en acier inoxydable qui permet de cuire plusieurs aliments en même temps, pour gagner du temps et économiser l'énergie."
+    }
+   },
+   "sku": "doshift-45550"
+  },
+  {
+   "doshift_id": 45524,
+   "locales": {
+    "ar": {
+     "description": "حضّر الساندويتشات الساخنة والبانيني المقرمش والوجبات الخفيفة المشوية بسهولة مع جهاز ساندويتش بقوة 1000 واط، المصمم لطهي متجانس وفعّال كل يوم. ويتيح التحكم المدمج في درجة الحرارة ضبط الطهي حسب رغبتك، بينما يسهّل تصميمه المدمج التخزين حتى في المطابخ الصغيرة. وهو متعدد الاستعمالات، ويناسب الخبز واللحوم الرقيقة والخضار، لوجبات بسيطة وسريعة واقتصادية في المنزل.\n\nالجهد: 220–240 فولط. ألواح بطبقة غير لاصقة حسب الموديل، ومقبض عازل للحرارة. المرجع: AA13BB099. اللون حسب التوفر.",
+     "meta_description": "جهاز ساندويتش وشواية بانيني بقوة 1000 واط وجهد 220–240 فولط، مع التحكم في درجة الحرارة لساندويتشات وبانيني مقرمش.",
+     "meta_keywords": "جهاز ساندويتش، شواية بانيني، 1000 واط، ساندويتش ساخن، شواية كهربائية",
+     "meta_title": "جهاز ساندويتش وشواية بانيني 1000 واط",
+     "name": "جهاز ساندويتش وشواية بانيني 1000 واط – طهي سريع ومتعدد الاستعمالات",
+     "short_description": "حضّر ساندويتشات ساخنة وبانيني مقرمشاً بسهولة مع جهاز 1000 واط، بطهي متجانس والتحكم في درجة الحرارة."
+    },
+    "en": {
+     "description": "Make hot sandwiches, crispy paninis and grilled snacks easily with this 1000 W sandwich maker, designed for even, efficient everyday cooking. Its built-in temperature control lets you adjust cooking to your taste, while its compact design makes storage easy, even in small kitchens. Versatile, it suits bread, thin meats and vegetables alike, for simple, quick and economical meals at home.\n\nVoltage: 220–240 V. Non-stick plates depending on the model, and a heat-insulated handle. Reference: AA13BB099. Colour depends on availability.",
+     "meta_description": "Sandwich maker and panini grill, 1000 W, 220–240 V, with adjustable temperature control for hot sandwiches and crispy paninis.",
+     "meta_keywords": "sandwich maker, panini grill, 1000 W, hot sandwiches, electric grill",
+     "meta_title": "Sandwich Maker & Panini Grill 1000 W",
+     "name": "Sandwich Maker & Panini Grill 1000 W – Fast, Versatile Cooking",
+     "short_description": "Make hot sandwiches and crispy paninis easily with this 1000 W sandwich maker, for even cooking with adjustable temperature control."
+    },
+    "fr": {
+     "description": "Préparez facilement des sandwichs chauds, des paninis croustillants et des encas grillés grâce à cet appareil à sandwichs de 1000 W, pensé pour une cuisson homogène et efficace au quotidien. Son contrôle de température intégré permet d'ajuster la cuisson selon vos préférences, tandis que son design compact facilite le rangement, même dans les petites cuisines. Polyvalent, il convient aussi bien aux pains qu'aux viandes fines et légumes, pour des repas simples, rapides et économiques à la maison.\n\nTension : 220–240 V. Plaques avec revêtement antiadhésif selon le modèle. Poignée isolée thermiquement. Référence : AA13BB099. Couleur selon disponibilité.",
+     "meta_description": "Appareil à sandwichs et grill panini 1000 W, 220–240 V, avec contrôle de température réglable pour des sandwichs et paninis croustillants.",
+     "meta_keywords": "appareil à sandwichs, grill panini, 1000 W, sandwichs chauds, grill électrique",
+     "meta_title": "Appareil à sandwichs et grill panini 1000 W",
+     "name": "Appareil à sandwichs et grill panini 1000 W – Cuisson rapide et polyvalente",
+     "short_description": "Préparez des sandwichs chauds et des paninis croustillants avec cet appareil de 1000 W, à cuisson homogène et contrôle de température réglable."
+    }
+   },
+   "sku": "doshift-45524"
+  },
+  {
+   "doshift_id": 45468,
+   "locales": {
+    "ar": {
+     "description": "طقم غداء ميلتون هو الحل المثالي لحمل وجباتك بطريقة عملية وصحية وأنيقة. ويتكون من ثلاث علب غداء من الستانلس ستيل وقارورة مطابقة، مرتبة كلها في حقيبة معزولة مدمجة. وهو خالٍ من مادة BPA، ما يضمن سلامة غذائية تامة. وتمنع الأغطية المحكمة أي تسرب، بينما تحافظ الحقيبة المعزولة على الطعام ساخناً أو بارداً لمدة أطول. متين وخفيف وسهل التنظيف، وهو مثالي للمدرسة والمكتب والنزهات والسفر.\n\nالخامة الرئيسية: ستانلس ستيل + ABS. القارورة محكمة الإغلاق وتحافظ على برودة المشروبات. قابل للغسل في غسالة الصحون. اللون: أحمر. الوزن: 0.3 كغ.",
+     "meta_description": "طقم غداء ميلتون: 3 علب من الستانلس ستيل، وقارورة وحقيبة معزولة، خالٍ من BPA، بأغطية محكمة مانعة للتسرب.",
+     "meta_keywords": "علبة غداء، ميلتون، لانش بوكس إينوكس، قارورة معزولة، حقيبة معزولة، بدون BPA",
+     "meta_title": "طقم غداء ميلتون – 3 علب إينوكس وقارورة معزولة",
+     "name": "طقم علب غداء ميلتون – 3 علب ستانلس ستيل + قارورة معزولة",
+     "short_description": "طقم عملي وأنيق لحمل وجباتك: 3 علب غداء من الستانلس ستيل، وقارورة، وحقيبة معزولة."
+    },
+    "en": {
+     "description": "The Milton lunch set is the ideal solution for carrying your meals in a practical, healthy and elegant way. It includes three stainless steel lunch boxes and a matching bottle, all stored in a compact insulated bag. Made without BPA, the set guarantees full food safety. The airtight lids prevent any leaks, while the insulated bag keeps food hot or cold for longer. Strong, lightweight and easy to clean, this pack is perfect for school, the office, outings and travel.\n\nMain material: stainless steel + ABS. The bottle is leak-proof and keeps drinks fresh. Dishwasher-safe. Colour: red. Weight: 0.3 kg.",
+     "meta_description": "Milton lunch set: 3 stainless steel boxes, 1 bottle and 1 insulated bag, BPA-free, with airtight leak-proof lids.",
+     "meta_keywords": "lunch box, Milton, stainless steel lunch box, insulated bottle, insulated bag, BPA-free",
+     "meta_title": "Milton Lunch Set – 3 Stainless Boxes & Insulated Bottle",
+     "name": "Milton Lunch Box Set – 3 Stainless Steel Boxes + 1 Insulated Bottle",
+     "short_description": "A practical, elegant set for carrying your meals: 3 stainless steel lunch boxes, 1 bottle and 1 insulated bag."
+    },
+    "fr": {
+     "description": "L'ensemble de lunch Milton est la solution idéale pour transporter vos repas de manière pratique, saine et élégante. Il comprend trois boîtes à lunch en acier inoxydable ainsi qu'une bouteille assortie, le tout rangé dans un sac isotherme compact. Conçu sans BPA, cet ensemble garantit une parfaite sécurité alimentaire. Les couvercles hermétiques empêchent toute fuite, tandis que le sac isotherme permet de conserver les aliments chauds ou froids plus longtemps. Résistant, léger et facile à nettoyer, ce pack est parfait pour l'école, le bureau, les sorties ou les voyages.\n\nMatériau principal : acier inoxydable et ABS. La bouteille est étanche et conserve la fraîcheur des boissons. Lavable au lave-vaisselle. Couleur : rouge. Poids : 0,3 kg.",
+     "meta_description": "Ensemble de lunch Milton : 3 boîtes en acier inoxydable, 1 bouteille et 1 sac isotherme, sans BPA, avec couvercles hermétiques anti-fuites.",
+     "meta_keywords": "boîte à lunch, Milton, lunch box inox, bouteille isotherme, sac isotherme, sans BPA",
+     "meta_title": "Ensemble de lunch Milton – 3 boîtes inox et bouteille isotherme",
+     "name": "Ensemble de boîtes à lunch Milton – 3 boîtes en acier inoxydable et 1 bouteille isotherme",
+     "short_description": "Un ensemble pratique et élégant pour transporter vos repas : 3 boîtes en acier inoxydable, 1 bouteille et 1 sac isotherme."
+    }
+   },
+   "sku": "doshift-45468"
+  },
+  {
+   "doshift_id": 45455,
+   "locales": {
+    "ar": {
+     "description": "اكتشف فرشاة الشعر الكهربائية المحمولة مع شحن USB. وتوفر 6 مستويات حرارة تناسب جميع أنواع الشعر، ومشطاً مضاداً للحروق لتمليس لطيف، والتحكم الذكي في درجة الحرارة للحفاظ على جودة شعرك. اللون حسب التوفر.",
+     "meta_description": "فرشاة شعر كهربائية محمولة بشحن USB: 6 مستويات حرارة، مشط مضاد للحروق، والتحكم الذكي في درجة الحرارة.",
+     "meta_keywords": "فرشاة شعر كهربائية، فرشاة تمليس، شحن USB، فرشاة محمولة، تمليس الشعر",
+     "meta_title": "فرشاة شعر كهربائية USB – 6 مستويات حرارة",
+     "name": "فرشاة شعر كهربائية – شحن USB، صغيرة ومحمولة",
+     "short_description": "فرشاة شعر كهربائية محمولة بشحن USB، مع 6 مستويات حرارة والتحكم الذكي في درجة الحرارة."
+    },
+    "en": {
+     "description": "Discover the portable electric hair brush with USB charging. It offers 6 heat levels suited to all hair types, an anti-burn comb for gentle straightening, and smart temperature control to preserve the quality of your hair. Colour depends on availability.",
+     "meta_description": "Portable electric hair brush with USB charging: 6 heat levels, an anti-burn comb and smart temperature control.",
+     "meta_keywords": "electric hair brush, straightening brush, USB charging, portable brush, hair straightening",
+     "meta_title": "Electric Hair Brush USB – 6 Heat Levels",
+     "name": "Electric Hair Brush – USB Charging, Small & Portable",
+     "short_description": "A portable electric hair brush with USB charging, 6 heat levels and smart temperature control."
+    },
+    "fr": {
+     "description": "Découvrez la brosse à cheveux électrique portable avec chargement USB. Elle offre 6 niveaux de chaleur adaptés à tous les types de cheveux, un peigne anti-brûlure pour un lissage en douceur et un contrôle intelligent de la température pour préserver la qualité de vos cheveux. Couleur selon disponibilité.",
+     "meta_description": "Brosse à cheveux électrique portable à chargement USB : 6 niveaux de chaleur, peigne anti-brûlure et contrôle intelligent de la température.",
+     "meta_keywords": "brosse à cheveux électrique, brosse lissante, chargement USB, brosse portable, lissage des cheveux",
+     "meta_title": "Brosse à cheveux électrique USB – 6 niveaux de chaleur",
+     "name": "Brosse à cheveux électrique – Chargement USB, petite et portable",
+     "short_description": "Une brosse à cheveux électrique portable à chargement USB, avec 6 niveaux de chaleur et un contrôle intelligent de la température."
+    }
+   },
+   "sku": "doshift-45455"
+  },
+  {
+   "doshift_id": 45445,
+   "locales": {
+    "ar": {
+     "description": "حقيبة من النايلون المقاوم للماء عالي الجودة، مع شبكة تسمح بالتهوية من الخلف. وتبلغ أبعادها 18 × 10 × 30 سم (7 × 4 × 11.8 بوصة).\n\nوتضم عدة جيوب أمامية بسحّاب لتخزين الأجهزة اللوحية والهواتف والمظلات وغيرها، وعدة أقسام داخلية لتنظيم الأغراض. وحزام الكتف القابل للتعديل قابل للقلب.\n\nكما تضم الحقيبة منفذ شحن USB لشحن الأجهزة الإلكترونية بتوصيل بطارية خارجية. ويمكن استعمالها للرياضة والرحلات والمشي والأنشطة الخارجية والسفر وركوب الدراجة وصالة الرياضة والنزهات والعمل وغيرها.\n\nمتوفرة باللونين الفضي والأسود، وتزن 0.3 كغ. الخامة: نايلون.",
+     "meta_description": "حقيبة رحلات من النايلون المقاوم للماء مع منفذ شحن USB وحزام كتف قابل للتعديل وجيوب متعددة بسحّاب، 18 × 10 × 30 سم.",
+     "meta_keywords": "حقيبة رحلات، حقيبة USB، منفذ شحن USB، حقيبة نايلون مقاومة للماء، حقيبة كتف",
+     "meta_title": "حقيبة رحلات مع منفذ USB – نايلون مقاوم للماء",
+     "name": "حقيبة رحلات مع منفذ شحن USB – حزام كتف قابل للتعديل",
+     "short_description": "حقيبة من النايلون المقاوم للماء مع حزام كتف قابل للتعديل وقابل للقلب، وجيوب متعددة بسحّاب ومنفذ شحن USB."
+    },
+    "en": {
+     "description": "A bag made from high-quality waterproof nylon, with breathable mesh on the back.\n\nIt measures 7 x 4 x 11.8 inches / 18 x 10 x 30 cm.\n\nIt has several front zipped pockets for storing tablets, mobile phones, umbrellas and more, and many compartments inside to organise your belongings.\n\nThe adjustable shoulder strap is reversible.\n\nThe bag has a USB charging port to recharge electronic devices by connecting a power bank.\n\nIt can be used for sports, hiking, walking, the outdoors, travel, cycling, the gym, picnics, business and more.\n\nAvailable in silver / black and weighing 0.3 kg. Made from nylon.",
+     "meta_description": "Hiking bag in waterproof nylon with a USB charging port, adjustable shoulder strap and several zipped pockets, 18 x 10 x 30 cm.",
+     "meta_keywords": "hiking bag, USB bag, USB charging port, waterproof nylon bag, shoulder bag",
+     "meta_title": "Hiking Bag with USB Port – Waterproof Nylon",
+     "name": "Hiking Bag with USB Charging Port – Adjustable Shoulder Strap",
+     "short_description": "A waterproof nylon bag with an adjustable, reversible shoulder strap, several zipped pockets and a USB charging port."
+    },
+    "fr": {
+     "description": "Un sac en nylon imperméable de haute qualité, avec une maille respirante à l'arrière.\n\nIl mesure 7 x 4 x 11,8 pouces / 18 x 10 x 30 cm.\n\nIl possède plusieurs poches zippées à l'avant pour ranger des tablettes, des téléphones portables, des parapluies, etc.\n\nIl y a de nombreux compartiments à l'intérieur pour organiser les objets.\n\nLa bandoulière réglable est réversible.\n\nLe sac dispose d'un port de charge USB pour recharger les appareils électroniques en connectant une batterie externe.\n\nIl peut être utilisé pour les sports, la randonnée, la marche, le plein air, les voyages, le vélo, la gym, le pique-nique, les affaires, etc.\n\nLe sac est disponible en argent / noir et pèse 0,3 kg.\n\nIl est fait de nylon.",
+     "meta_description": "Sac de randonnée en nylon imperméable avec port de charge USB, bandoulière réglable et plusieurs poches zippées, 18 x 10 x 30 cm.",
+     "meta_keywords": "sac de randonnée, sac USB, port de charge USB, sac en nylon imperméable, sac bandoulière",
+     "meta_title": "Sac de randonnée avec port USB – Nylon imperméable",
+     "name": "Sac de randonnée avec port de charge USB – Bandoulière réglable, nylon imperméable",
+     "short_description": "Un sac en nylon imperméable avec bandoulière réglable et réversible, plusieurs poches zippées et un port de charge USB."
+    }
+   },
+   "sku": "doshift-45445"
+  },
+  {
+   "doshift_id": 45435,
+   "locales": {
+    "ar": {
+     "description": "كرات التدليك المسنّنة مصممة لتدليك الأنسجة بعمق، ولتدليك نقاط الضغط، ولدعم المرونة والحركة.\n\nوهي مصنوعة من PVC متين عالي الجودة، وقوية بما يكفي لتحمل أي وزن للجسم. وتدوم طويلاً وتمنح شداً مثالياً، وهي مناسبة للمناطق التي يصعب الوصول إليها بأسطوانة إسفنجية.\n\nوتُستعمل لتدليك القدمين والظهر والرقبة والكتفين، ولتخفيف التوتر. وتمنح طبقتها الخارجية المسنّنة تأثيراً محفّزاً للجسم. وهي مثالية لتدليك العضلات المشدودة والعقد العميقة.\n\nالحجم: 7.5 سم (القطر)، الموديل: رقم 4، الوزن: 0.03 كغ، الخامة الرئيسية: PVC.",
+     "meta_description": "كرات تدليك مسنّنة من PVC متين، بقطر 7.5 سم، لتدليك القدمين والظهر والرقبة والكتفين.",
+     "meta_keywords": "كرات تدليك، كرة مسنّنة، تدليك القدمين، تدليك الظهر، PVC",
+     "meta_title": "كرات تدليك مسنّنة – 7.5 سم",
+     "name": "كرات تدليك مسنّنة – لتدليك القدمين والظهر والكتفين",
+     "short_description": "كرات تدليك مسنّنة من PVC متين، لتدليك عميق للأنسجة وتدليك محفّز للقدمين والظهر والرقبة والكتفين."
+    },
+    "en": {
+     "description": "Spiky massage balls are designed for deep-tissue massage, pressure-point massage, flexibility and mobility.\n\nThey are made from durable, high-quality PVC, strong enough to support any body weight. They last for long-term use and provide the perfect tension, ideal for hard-to-reach areas that a foam roller cannot reach.\n\nThey are used to massage the feet, back, neck and shoulders, and to ease tension. The spiky outer layer gives a stimulating effect on the body and is perfect for working on deep tissue knots and tight muscles.\n\nSize: 7.5 cm (diameter), Model: No. 4, Weight: 0.03 kg, Main material: PVC.",
+     "meta_description": "Durable PVC spiky massage balls, 7.5 cm in diameter, for massaging the feet, back, neck and shoulders.",
+     "meta_keywords": "massage balls, spiky ball, foot massage, back massage, PVC",
+     "meta_title": "Spiky Massage Balls – 7.5 cm",
+     "name": "Spiky Massage Balls – For Feet, Back and Shoulders",
+     "short_description": "Durable PVC spiky massage balls, designed for deep-tissue massage and a stimulating massage for feet, back, neck and shoulders."
+    },
+    "fr": {
+     "description": "Les balles de massage à picots sont conçues pour masser les tissus en profondeur, stimuler les points de pression, la flexibilité et la mobilité.\n\nElles sont fabriquées en PVC durable et de haute qualité, suffisamment solides pour supporter tout poids corporel.\n\nElles sont durables et offrent une tension parfaite, idéale pour les zones difficiles à atteindre avec un rouleau en mousse.\n\nElles sont utilisées pour masser les pieds, le dos, le cou et les épaules, ainsi que pour détendre les tensions.\n\nLa surface à picots des balles offre un effet stimulant sur le corps.\n\nParfaites pour masser les nœuds de tissus profonds et détendre les muscles tendus.\n\nTaille : 7,5 cm (diamètre), Modèle : n° 4, Poids : 0,03 kg, Matière principale : PVC.",
+     "meta_description": "Balles de massage à picots en PVC durable, diamètre 7,5 cm, pour masser les pieds, le dos, le cou et les épaules.",
+     "meta_keywords": "balles de massage, balle à picots, massage des pieds, massage du dos, PVC",
+     "meta_title": "Balles de massage à picots – 7,5 cm",
+     "name": "Balles de massage à picots – Pour les pieds, le dos et les épaules",
+     "short_description": "Des balles de massage à picots en PVC durable, conçues pour masser les tissus en profondeur et stimuler le corps."
+    }
+   },
+   "sku": "doshift-45435"
+  },
+  {
+   "doshift_id": 45426,
+   "locales": {
+    "ar": {
+     "description": "هذا المنتج لعبة تعليمية ثنائية اللغة للأطفال لتعلم الإنجليزية والعربية.\n\nوتعرض البطاقات التفاعلية الناطقة رسوماً ملونة وجذابة، مع نطق واضح ودقيق لكل بطاقة لمساعدة الأطفال على إتقان الكلمات في اللغتين.\n\nوالبطاقات مصممة لتكون سهلة الإمساك بها للأطفال الصغار. واللعبة متوفرة بعدة مواضيع مثل المركبات والألوان والفواكه والخضار.\n\nوهي مكونة من بطاقات فلاش من البلاستيك الوردي، وتعمل ببطارية ليثيوم مدمجة. وتزن اللعبة 0.3 كغ.",
+     "meta_description": "بطاقات فلاش تعليمية ناطقة بالإنجليزية والعربية للأطفال الصغار: بطاقات صوتية تفاعلية، ورسوم ملونة، ونطق واضح.",
+     "meta_keywords": "بطاقات فلاش، بطاقات ناطقة، تعلم إنجليزي عربي، لعبة تعليمية للأطفال، بطاقات ثنائية اللغة",
+     "meta_title": "بطاقات فلاش ناطقة ثنائية اللغة إنجليزي عربي للأطفال",
+     "name": "بطاقات فلاش تعليمية ناطقة – بالإنجليزية والعربية للأطفال الصغار",
+     "short_description": "لعبة تعليمية ثنائية اللغة للأطفال، ببطاقات تفاعلية ناطقة لتعلم الإنجليزية والعربية بمتعة."
+    },
+    "en": {
+     "description": "This product is a bilingual learning game for children to learn English and Arabic.\n\nThe interactive talking cards feature colourful, engaging illustrations. Each card has clear, precise pronunciations to help children master words in both languages.\n\nThe cards are designed to be easy for young children to handle. The game comes in several themes, such as vehicles, colours, fruits and vegetables.\n\nIt is made of pink plastic flash cards and works with a built-in lithium battery. The game weighs 0.3 kg.",
+     "meta_description": "Talking educational flash cards in English and Arabic for young children: interactive sound cards, colourful illustrations and clear pronunciation.",
+     "meta_keywords": "flash cards, talking cards, learn English Arabic, educational game for kids, bilingual cards",
+     "meta_title": "Talking Bilingual Flash Cards English Arabic for Kids",
+     "name": "Talking Educational Flash Cards – English & Arabic for Young Children",
+     "short_description": "A bilingual learning game for children, with interactive talking cards to learn English and Arabic while having fun."
+    },
+    "fr": {
+     "description": "Ce produit est un jeu d'apprentissage bilingue pour enfants qui permet d'apprendre l'anglais et l'arabe.\n\nLes cartes interactives et sonores présentent des illustrations colorées et engageantes.\n\nChaque carte est équipée de prononciations claires et précises pour aider les enfants à maîtriser les mots dans les deux langues.\n\nLes cartes sont conçues pour être faciles à manipuler par les jeunes enfants.\n\nLe jeu est disponible en plusieurs thèmes, comme les véhicules, les couleurs, les fruits et les légumes.\n\nIl est composé de cartes flash en plastique rose et fonctionne avec une batterie au lithium intégrée.\n\nLe jeu pèse 0,3 kg.",
+     "meta_description": "Cartes flash éducatives parlantes en anglais et en arabe pour jeunes enfants : cartes sonores interactives, illustrations colorées et prononciations claires.",
+     "meta_keywords": "cartes flash, cartes parlantes, apprentissage anglais arabe, jeu éducatif enfants, cartes bilingues",
+     "meta_title": "Cartes flash parlantes bilingues anglais et arabe pour enfants",
+     "name": "Cartes flash éducatives parlantes en anglais et arabe pour jeunes enfants",
+     "short_description": "Un jeu d'apprentissage bilingue pour enfants, avec des cartes interactives et sonores pour apprendre l'anglais et l'arabe en s'amusant."
+    }
+   },
+   "sku": "doshift-45426"
+  },
+  {
+   "doshift_id": 45383,
+   "locales": {
+    "ar": {
+     "description": "مصنوعة من مواد غذائية عالية الجودة، غير سامة وغير ضارة، تضمن مياهاً آمنة ونظيفة وتدوم طويلاً. ومزودة بمفتاح بخار مدمج: عندما يغلي الماء، يقطع التيار تلقائياً. والقاعدة المسخّنة مصنوعة من الستانلس ستيل، وآمنة للاستعمال.\n\nوتبلغ سعتها 1000 مل، ما يتيح تقديم الماء لأشخاص أكثر معاً، وهي عملية أكثر للخروج مع العائلة أو الأصدقاء. كما تضم جهاز حماية مدمجاً: عندما ترتفع حرارة القاعدة المسخّنة أكثر من اللازم، يمكن قطع التيار تلقائياً لضمان سلامة الاستعمال.",
+     "meta_description": "غلاية كهربائية لاسلكية بقوة 2200 واط وسعة 1000 مل، مع إيقاف تلقائي عند الغليان وحماية من ارتفاع الحرارة، مثالية للسفر.",
+     "meta_keywords": "غلاية كهربائية، غلاية لاسلكية، 2200 واط، غلاية سفر، إيقاف تلقائي",
+     "meta_title": "غلاية كهربائية لاسلكية 2200 واط – 1000 مل",
+     "name": "غلاية كهربائية لاسلكية 2200 واط – غلاية سفر",
+     "short_description": "غلاية كهربائية لاسلكية بقوة 2200 واط، عملية في السفر كما في المنزل، مع إيقاف تلقائي."
+    },
+    "en": {
+     "description": "Made from high-quality food-grade materials, non-toxic and harmless, ensuring the water stays safe and clean, and built to last. With a built-in steam switch, it automatically cuts the power when the water boils. The heated base is made of stainless steel and is safe to use.\n\nIts large capacity of 1000 ml lets more people drink together, making it more convenient for outings with family or friends. It also has a built-in protection device: when the heated base gets too hot, the power can be cut automatically to ensure safe use.",
+     "meta_description": "Cordless electric kettle, 2200 W, 1000 ml, with automatic shut-off when water boils and overheat protection, ideal for travel.",
+     "meta_keywords": "electric kettle, cordless kettle, 2200 W, travel kettle, automatic shut-off",
+     "meta_title": "Cordless Electric Kettle 2200 W – 1000 ml",
+     "name": "Cordless Electric Kettle 2200 W – Travel Kettle",
+     "short_description": "A 2200 W cordless electric kettle, handy for travel and at home, with automatic shut-off."
+    },
+    "fr": {
+     "description": "Fabriquée en matériaux de qualité alimentaire de haute qualité, non toxiques et inoffensifs, cette bouilloire assure une eau sûre et propre, et elle est durable. Un interrupteur à vapeur intégré coupe automatiquement l'alimentation à l'ébullition, quand l'eau bout. La base chauffante est en acier inoxydable, sûre à l'usage.\n\nAvec sa grande capacité de 1000 ml, plus de personnes peuvent boire ensemble : c'est plus pratique pour sortir en famille ou entre amis. Un dispositif de protection intégré coupe automatiquement l'alimentation lorsque la température de la base chauffante est trop élevée, pour assurer la sécurité d'utilisation.",
+     "meta_description": "Bouilloire électrique sans fil 2200 W de 1000 ml, avec arrêt automatique à l'ébullition et protection contre la surchauffe, idéale en voyage.",
+     "meta_keywords": "bouilloire électrique, bouilloire sans fil, 2200 W, bouilloire de voyage, arrêt automatique",
+     "meta_title": "Bouilloire électrique sans fil 2200 W – 1000 ml",
+     "name": "Bouilloire électrique sans fil 2200 W – Bouilloire de voyage",
+     "short_description": "Une bouilloire électrique sans fil de 2200 W, pratique en voyage comme à la maison, dotée d'un arrêt automatique."
+    }
+   },
+   "sku": "doshift-45383"
+  },
+  {
+   "doshift_id": 45378,
+   "locales": {
+    "ar": {
+     "description": "يتكون هذا الطقم من 43 رأس مفك من الكروم فاناديوم.\n\nوهو متعدد الوظائف، وله ساق مرن. ويمكن ثني الساق وتدويره بزوايا مختلفة كثيرة، ويمكن استعماله في الأماكن الضيقة.\n\nويمكن تركيب رأس الساق المرن مع رأس مقبض سداسي. والطقم متوافق مع مفك لاسلكي صغير، ومثقاب يدوي منخفض السرعة، ومثقاب مفك هوائي، أو مفك كهربائي.\n\nويتكون الطقم من 43 قطعة وساق مرن. وهو متوفر بعدة ألوان. والخامة الرئيسية هي الستانلس ستيل وABS.\n\nوقد يختلف التغليف والتصميم حسب المخزون المتوفر، وقد يظهر المنتج الحقيقي باختلافات طفيفة في اللون والتصميم مقارنة بصور الموقع.",
+     "meta_description": "طقم من 43 رأس مفك من الكروم فاناديوم مع ساق مرن، للأماكن الضيقة، ومتوافق مع المفكات والمثاقب.",
+     "meta_keywords": "طقم مفكات، 43 قطعة، ساق مرن، رؤوس مفك، كروم فاناديوم",
+     "meta_title": "طقم مفكات مرنة 43 قطعة – ساق مرن",
+     "name": "طقم مفكات مرنة – 43 قطعة مع ساق مرن ورؤوس تمديد",
+     "short_description": "طقم من 43 رأس مفك من الكروم فاناديوم، مع ساق مرن للوصول إلى الأماكن الضيقة."
+    },
+    "en": {
+     "description": "This 43-piece screwdriver bit set is made of chrome-vanadium.\n\nIt is multifunctional and has a flexible shaft. The shaft can be bent and turned at many different angles, and it can be used in tight spaces.\n\nThe flexible shaft head can be fitted with a hexagonal handle head. The set is compatible with a small cordless screwdriver, a low-speed DC hand drill, a pneumatic drill-driver or an electric screwdriver.\n\nThe set consists of 43 pieces and a flexible shaft. It is available in several colours. The main material is stainless steel and ABS.\n\nPackaging and design may vary depending on available stock, and the actual item may show slight differences in colour and design compared with the site images.",
+     "meta_description": "43-piece chrome-vanadium screwdriver bit set with a flexible shaft, for tight spaces, compatible with screwdrivers and drills.",
+     "meta_keywords": "screwdriver set, 43 pieces, flexible shaft, screwdriver bits, chrome-vanadium",
+     "meta_title": "Flexible Screwdriver Set 43 Pieces – Flexible Shaft",
+     "name": "Flexible Screwdriver Set – 43 Pieces with Flexible Shaft & Extension Bits",
+     "short_description": "A 43-piece screwdriver bit set in chrome-vanadium, with a flexible shaft for reaching tight spaces."
+    },
+    "fr": {
+     "description": "Ce set de 43 embouts de tournevis est composé de chrome-vanadium.\n\nIl est multifonctionnel et possède une tige flexible.\n\nLa tige peut être pliée et tournée sous de nombreux angles différents.\n\nElle peut être utilisée dans les espaces étroits.\n\nLa tête de la tige flexible peut être installée avec une tête de poignée hexagonale.\n\nCe set est compatible avec un tournevis sans fil, une perceuse à main à courant continu à basse vitesse, une perceuse-visseuse pneumatique ou un tournevis électrique.\n\nLe set est composé de 43 pièces et d'une tige flexible.\n\nIl est disponible en plusieurs couleurs.\n\nLe matériau principal est l'acier inoxydable et l'ABS.\n\nL'emballage et le design peuvent varier en fonction du stock disponible.\n\nL'objet réel peut présenter de légères différences de couleurs et de design par rapport aux images du site.",
+     "meta_description": "Set de 43 embouts de tournevis en chrome-vanadium avec tige flexible, pour les espaces étroits, compatible avec tournevis et perceuses.",
+     "meta_keywords": "set de tournevis, 43 pièces, tige flexible, embouts de tournevis, chrome-vanadium",
+     "meta_title": "Set de tournevis flexibles 43 pièces – Tige flexible",
+     "name": "Set de tournevis flexibles – 43 pièces avec tige flexible et embouts d'extension",
+     "short_description": "Un set de 43 embouts de tournevis en chrome-vanadium, avec une tige flexible pour atteindre les espaces étroits."
+    }
+   },
+   "sku": "doshift-45378"
+  }
+ ]
+}

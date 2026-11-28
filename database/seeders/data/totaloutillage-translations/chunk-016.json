@@ -1,0 +1,731 @@
+{
+  "chunk": 16,
+  "source_batches": [
+    "bulk-076",
+    "bulk-077",
+    "bulk-078"
+  ],
+  "count": 24,
+  "products": [
+    {
+      "locales": {
+        "ar": {
+          "description": "خلاط كهربائي TOTAL بقوة 1400 واط (TD614006)، يخلط بسرعة وبشكل متجانس الملاط ولاصق البلاط والجص والجبس والراتنج والطلاء. بقوة 1400 واط، يتعامل مع الخلطات السميكة التي تعجز عنها المثقاب المزود بخلاط.\n\nيتوفر على سرعتين: من 180 إلى 480 دورة في الدقيقة للمنتجات السميكة مثل الملاط واللاصق، ومن 300 إلى 750 دورة في الدقيقة للمنتجات الأكثر سيولة مثل الطلاء.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TD614006\n- القوة: 1400 واط\n- التغذية: 220-240 فولط، 50/60 هرتز\n- السرعة بدون حمل: 180-480 دورة في الدقيقة و300-750 دورة في الدقيقة\n\nنصيحة: ابدأ بسرعة منخفضة مع غمر الخلاط في المنتج لتجنب التطاير، ونظف الخلاط بالماء مباشرة بعد الاستعمال قبل أن يجف المنتج.",
+          "meta_description": "خلاط كهربائي TOTAL TD614006 بقوة 1400 واط، سرعتان من 180 إلى 750 دورة في الدقيقة، لخلط الملاط واللاصق والجص والطلاء.",
+          "meta_keywords": "خلاط كهربائي, خلاط 1400 واط, TD614006, خلاط TOTAL, خلاط ملاط ولاصق",
+          "meta_title": "خلاط كهربائي TOTAL بقوة 1400 واط TD614006",
+          "name": "خلاط كهربائي TOTAL بقوة 1400 واط TD614006",
+          "short_description": "خلاط كهربائي TOTAL بقوة 1400 واط لخلط الملاط ولاصق البلاط والجص والطلاء بشكل متجانس، بسرعتين من 180 إلى 750 دورة في الدقيقة."
+        },
+        "en": {
+          "description": "The TOTAL 1400 W electric mixer (TD614006) mixes mortar, tile adhesive, render, plaster, resin and paint quickly and evenly. With 1400 W, it handles thick mixes where a drill fitted with a paddle runs out of power.\n\nIt has two speed ranges: 180 to 480 rpm for thick products such as mortar and adhesive, and 300 to 750 rpm for more fluid products such as paint.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TD614006\n- Power: 1400 W\n- Power supply: 220-240 V, 50/60 Hz\n- No-load speed: 180-480 rpm and 300-750 rpm\n\nTip: start at low speed with the paddle immersed in the product to avoid splashing, and clean the paddle with water right after use, before the product dries.",
+          "meta_description": "TOTAL TD614006 electric mixer, 1400 W, two speeds from 180 to 750 rpm, for mortar, adhesive, render and paint.",
+          "meta_keywords": "electric mixer, 1400 W mixer, TD614006, TOTAL mixer, mortar and adhesive mixer",
+          "meta_title": "TOTAL Electric Mixer 1400 W TD614006",
+          "name": "TOTAL Electric Mixer 1400 W TD614006",
+          "short_description": "TOTAL 1400 W electric mixer for evenly mixing mortar, tile adhesive, render and paint, with two speeds from 180 to 750 rpm."
+        },
+        "fr": {
+          "description": "Le malaxeur électrique TOTAL 1400 W (TD614006) mélange rapidement et de façon homogène le mortier, la colle à carrelage, l'enduit, le plâtre, la résine ou la peinture. Avec 1400 W, il vient à bout des mélanges épais là où une perceuse équipée d'un mélangeur s'essouffle.\n\nIl dispose de deux plages de vitesse : 180 à 480 tr/min pour les produits épais comme le mortier et la colle, et 300 à 750 tr/min pour les produits plus fluides comme la peinture.\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : TD614006\n- Puissance : 1400 W\n- Alimentation : 220-240 V, 50/60 Hz\n- Vitesse à vide : 180-480 tr/min et 300-750 tr/min\n\nConseil : démarrez à basse vitesse avec le fouet plongé dans le produit, pour éviter les projections, et nettoyez le fouet à l'eau juste après usage, avant que le produit ne sèche.",
+          "meta_description": "Malaxeur électrique TOTAL TD614006 1400 W, deux vitesses de 180 à 750 tr/min, pour mortier, colle, enduit et peinture.",
+          "meta_keywords": "malaxeur électrique, malaxeur 1400 W, TD614006, malaxeur TOTAL, malaxeur mortier colle",
+          "meta_title": "Malaxeur électrique TOTAL 1400 W TD614006",
+          "name": "Malaxeur électrique TOTAL 1400 W TD614006",
+          "short_description": "Malaxeur électrique TOTAL 1400 W pour mélanger mortier, colle à carrelage, enduit et peinture de façon homogène, à deux vitesses de 180 à 750 tr/min."
+        }
+      },
+      "sku": "totaloutillage-19456",
+      "totaloutillage_id": 19456
+    },
+    {
+      "sku": "totaloutillage-19426",
+      "totaloutillage_id": 19426,
+      "locales": {
+        "ar": {
+          "name": "منشار يدوي للمعادن 300 مم",
+          "short_description": "منشار يدوي للمعادن 300 مم بتصميم صناعي فريد: إطار متين 300 مم لقطع دقيق، مقبض من الألمنيوم مع ABS وTPR، شد قابل للتعديل وآلية تغيير شفرة سريعة التحرير.",
+          "description": "منشار يدوي للمعادن 300 مم لقطع دقيق في المعدن.\n\nالمواصفات:\n- إطار متين 300 مم\n- تصميم صناعي فريد\n- مقبض من الألمنيوم مع ABS وTPR لراحة فائقة\n- شد قابل للتعديل\n- آلية تغيير شفرة سريعة التحرير\n\nمنشار معادن مريح وعملي للقطع المستقيم في الورشة.",
+          "meta_title": "منشار يدوي للمعادن 300 مم",
+          "meta_description": "منشار يدوي للمعادن 300 مم، إطار متين، مقبض ألمنيوم وTPR، تغيير شفرة سريع.",
+          "meta_keywords": "منشار يدوي, منشار معادن, منشار يدوي 300 مم, منشار معادن 300 مم, منشار بإطار"
+        },
+        "en": {
+          "name": "300 mm Hand Hacksaw",
+          "short_description": "300 mm hand hacksaw with a unique industrial design: sturdy 300 mm frame for precise cuts, handle in aluminium alloyed with ABS and TPR, adjustable tension and quick-release blade change mechanism.",
+          "description": "300 mm hand hacksaw for precise cuts in metal.\n\nSpecifications:\n- Sturdy 300 mm frame\n- Unique industrial design\n- Handle in aluminium alloyed with ABS and TPR for superior comfort\n- Adjustable tension\n- Quick-release blade change mechanism\n\nA comfortable, practical hacksaw for straight cuts in the workshop.",
+          "meta_title": "300 mm Hand Hacksaw",
+          "meta_description": "300 mm hand hacksaw, sturdy frame, aluminium and TPR handle, quick blade change.",
+          "meta_keywords": "hand hacksaw, hacksaw, 300 mm hacksaw, metal saw, frame saw"
+        },
+        "fr": {
+          "name": "Scie à main à métaux 300 mm",
+          "short_description": "Scie à main à métaux 300 mm au design industriel unique : cadre robuste de 300 mm pour des coupes précises, poignée en aluminium alliée à l’ABS et au TPR, tension réglable et mécanisme de changement de lame à dégagement rapide.",
+          "description": "Scie à main à métaux 300 mm pour des coupes précises dans le métal.\n\nCaractéristiques :\n- Cadre robuste de 300 mm\n- Design industriel unique\n- Poignée en aluminium alliée à l’ABS et au TPR pour un confort supérieur\n- Tension réglable\n- Mécanisme de changement de lame à dégagement rapide\n\nUne scie à métaux confortable et pratique pour les coupes droites à l’atelier.",
+          "meta_title": "Scie à main à métaux 300 mm",
+          "meta_description": "Scie à main à métaux 300 mm, cadre robuste, poignée aluminium et TPR, changement rapide de lame.",
+          "meta_keywords": "scie à main, scie à métaux, scie à main 300 mm, scie à métaux 300 mm, scie à cadre"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "طقم من 8 مفاتيح مختلطة، بمقاسات من 6 مم إلى 19 مم، للأعمال الميكانيكية والصيانة والتركيب. كل مفتاح مصقول بدقة ليمنح قبضة مريحة وتحكما سلسا.\n\nالمقاسات المختارة بعناية هي: 6 مم، 8 مم، 10 مم، 12 مم، 14 مم، 15 مم، 17 مم و19 مم. كل مفتاح يجمع بين القوة والتحكم الدقيق، لتفكيك وشد البراغي والصواميل بسهولة.\n\nالمواصفات:\n- العدد: 8 مفاتيح مختلطة\n- المقاسات: 6، 8، 10، 12، 14، 15، 17، 19 مم\n- التشطيب: مصقول\n- التغليف: علاقة بلاستيكية\n\nنصيحة: اختر المفتاح بالمقاس المناسب تماما للصامولة لتجنب إتلاف حوافها.",
+          "meta_description": "طقم 8 مفاتيح مختلطة من 6 إلى 19 مم، مصقولة، لصيانة وأعمال الميكانيك.",
+          "meta_keywords": "طقم مفاتيح مختلطة, مفاتيح 6 إلى 19 مم, مفاتيح ميكانيك, طقم مفاتيح 8 قطع",
+          "meta_title": "طقم 8 مفاتيح مختلطة 6 إلى 19 مم",
+          "name": "طقم 8 مفاتيح مختلطة 6 إلى 19 مم",
+          "short_description": "طقم 8 مفاتيح مختلطة بمقاسات من 6 إلى 19 مم، مصقولة لقبضة مريحة وتحكم دقيق في أعمال الميكانيك والصيانة."
+        },
+        "en": {
+          "description": "A set of 8 combination spanners, in sizes from 6 mm to 19 mm, for mechanical work, maintenance and assembly. Each spanner is finely polished for a comfortable grip and smooth handling.\n\nThe carefully chosen sizes are: 6 mm, 8 mm, 10 mm, 12 mm, 14 mm, 15 mm, 17 mm and 19 mm. Each spanner balances strength with precise control, so you can loosen and tighten bolts and nuts with ease.\n\nSpecifications:\n- Pieces: 8 combination spanners\n- Sizes: 6, 8, 10, 12, 14, 15, 17, 19 mm\n- Finish: polished\n- Packaging: plastic hanger\n\nTip: pick the spanner that fits the nut exactly to avoid damaging its edges.",
+          "meta_description": "Set of 8 combination spanners from 6 to 19 mm, polished, for mechanical work and maintenance.",
+          "meta_keywords": "combination spanner set, spanners 6 to 19 mm, mechanic spanners, 8 piece spanner set",
+          "meta_title": "Set of 8 Combination Spanners 6 to 19 mm",
+          "name": "Set of 8 Combination Spanners 6 to 19 mm",
+          "short_description": "Set of 8 combination spanners in sizes from 6 to 19 mm, polished for a comfortable grip and precise control in mechanical work."
+        },
+        "fr": {
+          "description": "Le jeu de 8 clés mixtes, en tailles de 6 mm à 19 mm, sert aux travaux de mécanique, à la maintenance et au montage. Chaque clé est finement polie pour une prise confortable et une manipulation fluide.\n\nLes tailles soigneusement choisies sont : 6 mm, 8 mm, 10 mm, 12 mm, 14 mm, 15 mm, 17 mm et 19 mm. Chaque clé offre un équilibre entre la force et le contrôle précis, pour desserrer et serrer boulons et écrous avec aisance.\n\nCaractéristiques techniques :\n- Nombre : 8 clés mixtes\n- Tailles : 6, 8, 10, 12, 14, 15, 17, 19 mm\n- Finition : polie\n- Emballage : cintre en plastique\n\nConseil : choisissez la clé qui correspond exactement à l'écrou pour ne pas en abîmer les arêtes.",
+          "meta_description": "Jeu de 8 clés mixtes de 6 à 19 mm, polies, pour la mécanique et la maintenance.",
+          "meta_keywords": "jeu de clés mixtes, clés 6 à 19 mm, clés mécanique, jeu de 8 clés",
+          "meta_title": "Jeu de 8 clés mixtes 6 à 19 mm",
+          "name": "Jeu de 8 clés mixtes 6 à 19 mm",
+          "short_description": "Jeu de 8 clés mixtes de 6 à 19 mm, finement polies pour une prise confortable et un contrôle précis en mécanique et en maintenance."
+        }
+      },
+      "sku": "totaloutillage-19397",
+      "totaloutillage_id": 19397
+    },
+    {
+      "sku": "totaloutillage-19385",
+      "totaloutillage_id": 19385,
+      "locales": {
+        "ar": {
+          "name": "طقم لقم 24 قطعة 1/2 بوصة",
+          "short_description": "طقم لقم 24 قطعة 1/2 بوصة للميكانيكا: طقم كامل لمجموعة متنوعة من الاحتياجات، بمكونات دقيقة ومتينة.",
+          "description": "طقم لقم 24 قطعة 1/2 بوصة للميكانيكا والتركيب.\n\nطقم لقم 24 قطعة 1/2 بوصة يجمع بين الدقة والمتانة والهندسة المتقدمة في كل مكون.\n\nمصمم ليتجاوز أكثر التوقعات تطلبا، ويقدم مجموعة كاملة من الوظائف لمجموعة متنوعة من الاحتياجات.",
+          "meta_title": "طقم لقم 24 قطعة 1/2 بوصة",
+          "meta_description": "طقم لقم 24 قطعة 1/2 بوصة للميكانيكا، طقم كامل ومتين.",
+          "meta_keywords": "طقم لقم, طقم لقم 24 قطعة, لقم 1/2, لقم ميكانيكا, علبة لقم"
+        },
+        "en": {
+          "name": "24-Piece Socket Set 1/2″",
+          "short_description": "24-piece socket set 1/2″ for mechanical work: a complete set for a variety of jobs, with precise, sturdy components.",
+          "description": "24-piece socket set 1/2″ for mechanical work and assembly.\n\nGet to the heart of mechanical mastery with the 24-piece socket set 1/2″. Every component in this set combines precision, toughness and leading engineering.\n\nMade to exceed the most demanding expectations, this set offers a complete range of functions for a variety of needs.",
+          "meta_title": "24-Piece Socket Set 1/2″",
+          "meta_description": "24-piece socket set 1/2″ for mechanical work, complete and sturdy set.",
+          "meta_keywords": "socket set, 24-piece socket set, sockets 1/2, mechanical sockets, socket kit"
+        },
+        "fr": {
+          "name": "Jeu de 24 douilles 1/2″",
+          "short_description": "Jeu de 24 douilles 1/2″ pour la mécanique : un ensemble complet pour répondre à une variété de besoins, avec des composants de précision et de robustesse.",
+          "description": "Jeu de 24 douilles 1/2″ pour la mécanique et le montage.\n\nPlongez au cœur de la maîtrise mécanique avec le jeu de 24 douilles 1/2″. Chaque composant de cet ensemble incarne une fusion de précision, de robustesse et d’ingénierie de pointe.\n\nConçu pour surpasser les attentes les plus exigeantes, cet ensemble offre une gamme complète de fonctionnalités pour répondre à une variété de besoins.",
+          "meta_title": "Jeu de 24 douilles 1/2″",
+          "meta_description": "Jeu de 24 douilles 1/2″ pour la mécanique, ensemble complet et robuste.",
+          "meta_keywords": "jeu de douilles, jeu de 24 douilles, douilles 1/2, douilles mécanique, coffret douilles"
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-19377",
+      "totaloutillage_id": 19377,
+      "locales": {
+        "ar": {
+          "name": "طقم لقم 45 قطعة 1/4 بوصة",
+          "short_description": "طقم لقم 45 قطعة 1/4 بوصة للميكانيكا: طقم كامل لمجموعة متنوعة من الاحتياجات، بقطع متينة وراقية وجودة استثنائية.",
+          "description": "طقم لقم 45 قطعة 1/4 بوصة للميكانيكا والتركيب.\n\nطقم لقم 45 قطعة 1/4 بوصة يجمع بين المتانة والرقي والجودة الاستثنائية في كل قطعة.\n\nطقم كامل بمقاس 1/4 بوصة لأعمال الميكانيكا، مع مجموعة كاملة من الوظائف لمجموعة متنوعة من الاحتياجات.",
+          "meta_title": "طقم لقم 45 قطعة 1/4 بوصة",
+          "meta_description": "طقم لقم 45 قطعة 1/4 بوصة للميكانيكا، طقم كامل ومتين.",
+          "meta_keywords": "طقم لقم, طقم لقم 45 قطعة, لقم 1/4, لقم ميكانيكا, علبة لقم"
+        },
+        "en": {
+          "name": "45-Piece Socket Set 1/4″",
+          "short_description": "45-piece socket set 1/4″ for mechanical work: a complete set for a variety of jobs, with sturdy, refined pieces of exceptional quality.",
+          "description": "45-piece socket set 1/4″ for mechanical work and assembly.\n\nImmerse yourself in mechanical performance with the 45-piece socket set 1/4″. Every piece in this set shows the perfect blend of unshakeable toughness, superior refinement and exceptional quality.\n\nA complete set in 1/4″ drive for mechanical work, with a full range of functions for a variety of needs.",
+          "meta_title": "45-Piece Socket Set 1/4″",
+          "meta_description": "45-piece socket set 1/4″ for mechanical work, complete and sturdy set.",
+          "meta_keywords": "socket set, 45-piece socket set, sockets 1/4, mechanical sockets, socket kit"
+        },
+        "fr": {
+          "name": "Jeu de 45 douilles 1/4″",
+          "short_description": "Jeu de 45 douilles 1/4″ pour la mécanique : un ensemble complet pour répondre à une variété de besoins, avec des pièces robustes et raffinées, de qualité exceptionnelle.",
+          "description": "Jeu de 45 douilles 1/4″ pour la mécanique et le montage.\n\nImmergez-vous dans la performance mécanique avec le jeu de 45 douilles 1/4″, un chef-d’œuvre d’ingénierie. Chaque pièce de cet ensemble est un témoignage de l’alliance parfaite entre robustesse inébranlable, raffinement supérieur et qualité exceptionnelle.\n\nUn ensemble complet en prise 1/4″ pour les travaux de mécanique et l’atelier, avec une gamme complète de fonctionnalités pour répondre à une variété de besoins.",
+          "meta_title": "Jeu de 45 douilles 1/4″",
+          "meta_description": "Jeu de 45 douilles 1/4″ pour la mécanique, ensemble complet et robuste.",
+          "meta_keywords": "jeu de douilles, jeu de 45 douilles, douilles 1/4, douilles mécanique, coffret douilles"
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-19374",
+      "totaloutillage_id": 19374,
+      "locales": {
+        "ar": {
+          "name": "طقم لقم 25 قطعة 1/2 بوصة",
+          "short_description": "طقم لقم 25 قطعة 1/2 بوصة: مفتاح سقاطة واحد 1/2 بوصة، 45 سنا، 18 لقمة 1/2 بوصة، وصلة عالمية واحدة 1/2 بوصة، وصلتا تمديد 1/2 بوصة 125 مم و250 مم، لقمتا شمعة إشعال 16 مم و21 مم، قضيب منزلق على شكل حرف T، مادة CR-V ‏(50BV30)، معالج حراريا.",
+          "description": "طقم لقم 25 قطعة 1/2 بوصة للميكانيكا والتركيب.\n\nالمحتويات المذكورة:\n- مفتاح سقاطة واحد 1/2 بوصة، 45 سنا\n- 18 لقمة 1/2 بوصة\n- وصلة عالمية واحدة 1/2 بوصة\n- وصلتا تمديد 1/2 بوصة: 125 مم و250 مم\n- لقمتا شمعة إشعال 16 مم و21 مم\n- قضيب منزلق على شكل حرف T\n- المادة: CR-V ‏(50BV30)، معالج حراريا\n\nمحتويات إضافية مذكورة في الوصف:\n- مفتاح سقاطة واحد 1/4 بوصة بـ 45 سنا للتعامل الدقيق\n- 13 لقمة 1/4 بوصة من 4 مم إلى 14 مم\n- وصلة عالمية واحدة 1/4 بوصة\n- وصلتا تمديد 1/4 بوصة 50 مم و100 مم\n- مقبض سقاطة دوار 1/4 بوصة × 150 مم\n- 20 رأس مفك وحامل رؤوس مفك واحد\n- وصلة تمديد مرنة 1/4 بوصة × 150 مم\n- قضيب منزلق على شكل حرف T مقاس 1/4 بوصة × 114 مم\n- 4 مفاتيح سداسية من 1.5 مم إلى 3 مم\n\nطقم لقم من CR-V معالج حراريا لأعمال الميكانيكا.",
+          "meta_title": "طقم لقم 25 قطعة 1/2 بوصة",
+          "meta_description": "طقم لقم 25 قطعة 1/2 بوصة، مفتاح سقاطة 45 سنا، وصلتا تمديد 125 و250 مم، CR-V.",
+          "meta_keywords": "طقم لقم, طقم لقم 25 قطعة, لقم 1/2, لقم ميكانيكا, مفتاح سقاطة"
+        },
+        "en": {
+          "name": "25-Piece Socket Set 1/2″",
+          "short_description": "25-piece socket set 1/2″: 1 ratchet wrench 1/2″, 45 teeth, 18 sockets 1/2″, 1 universal joint 1/2″, 2 extension bars 1/2″ of 125 mm and 250 mm, 2 spark plug sockets of 16 mm and 21 mm, 1 sliding T-bar, CR-V material (50BV30), heat-treated.",
+          "description": "25-piece socket set 1/2″ for mechanical work and assembly.\n\nListed contents:\n- 1 ratchet wrench 1/2″, 45 teeth\n- 18 sockets 1/2″\n- 1 universal joint 1/2″\n- 2 extension bars 1/2″: 125 mm and 250 mm\n- 2 spark plug sockets of 16 mm and 21 mm\n- 1 sliding T-bar\n- Material: CR-V (50BV30), heat-treated\n\nFurther contents listed in the description:\n- 1 ratchet wrench 1/4″ with 45 teeth for precise handling\n- 13 sockets 1/4″ from 4 mm to 14 mm\n- 1 universal joint 1/4″\n- 2 extension bars 1/4″ of 50 mm and 100 mm\n- 1 spinner ratchet handle 1/4″ x 150 mm\n- 20 screwdriver bits and 1 screwdriver bit holder\n- 1 flexible extension bar 1/4″ x 150 mm\n- 1 sliding T-bar 1/4″ x 114 mm\n- 4 hex keys from 1.5 mm to 3 mm\n\nA heat-treated CR-V socket set for mechanical work.",
+          "meta_title": "25-Piece Socket Set 1/2″",
+          "meta_description": "25-piece socket set 1/2″, 45-tooth ratchet, 125 and 250 mm extensions, Cr-V.",
+          "meta_keywords": "socket set, 25-piece socket set, sockets 1/2, mechanical sockets, ratchet wrench"
+        },
+        "fr": {
+          "name": "Jeu de 25 douilles 1/2″",
+          "short_description": "Jeu de 25 douilles 1/2″ : 1 clé à cliquet 1/2″, 45 dents, 18 douilles 1/2″, 1 joint universel 1/2″, 2 barres d’extension 1/2″ de 125 mm et 250 mm, 2 prises de bougie d’allumage de 16 mm et 21 mm, 1 barre en T coulissante, matériau CR-V (50BV30), traité thermiquement.",
+          "description": "Jeu de 25 douilles 1/2″ pour la mécanique et le montage.\n\nContenu indiqué :\n- 1 clé à cliquet 1/2″, 45 dents\n- 18 douilles 1/2″\n- 1 joint universel 1/2″\n- 2 barres d’extension 1/2″ : 125 mm et 250 mm\n- 2 prises de bougie d’allumage de 16 mm et 21 mm\n- 1 barre en T coulissante\n- Matériau : CR-V (50BV30), traité thermiquement\n\nContenu supplémentaire indiqué dans la description :\n- 1 clé à cliquet 1/4″ avec 45 dents pour une manipulation précise\n- 13 prises 1/4″ allant de 4 mm à 14 mm\n- 1 joint universel 1/4″\n- 2 barres d’extension 1/4″ de 50 mm et 100 mm\n- 1 poignée à cliquet spinner de 1/4″ x 150 mm\n- 20 embouts de tournevis et 1 porte-embouts de tournevis\n- 1 barre d’extension flexible de 1/4″ x 150 mm\n- 1 barre en T coulissante de 1/4″ x 114 mm\n- 4 clés hexagonales de 1,5 mm à 3 mm\n\nUn ensemble de douilles en CR-V traité thermiquement pour les travaux de mécanique.",
+          "meta_title": "Jeu de 25 douilles 1/2″",
+          "meta_description": "Jeu de 25 douilles 1/2″, clé à cliquet 45 dents, extensions 125 et 250 mm, CR-V.",
+          "meta_keywords": "jeu de douilles, jeu de 25 douilles, douilles 1/2, douilles mécanique, clé à cliquet"
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-19360",
+      "totaloutillage_id": 19360,
+      "locales": {
+        "ar": {
+          "name": "طقم مفكات دقيقة 7 قطع من الكروم فاناديوم",
+          "short_description": "طقم مفكات دقيقة 7 قطع من Cr-V: SL2.0 × 50 وSL2.5 × 50 وSL3.0 × 50 وPH00 × 50 وPH0 × 50 وT6 × 50 وT8 × 50.",
+          "description": "طقم مفكات دقيقة 7 قطع من Cr-V للبراغي الصغيرة في الإلكترونيات والنظارات والساعات والأجهزة الصغيرة.\n\nمحتويات الطقم:\n- SL2.0 × 50 وSL2.5 × 50 وSL3.0 × 50\n- PH00 × 50 وPH0 × 50\n- T6 × 50 وT8 × 50\n\nالمادة: Cr-V. طقم مدمج من المفكات الدقيقة للإصلاحات الدقيقة.",
+          "meta_title": "طقم مفكات دقيقة 7 قطع من الكروم فاناديوم",
+          "meta_description": "طقم مفكات دقيقة 7 قطع Cr-V: SL وPH وTorx، طول 50 مم.",
+          "meta_keywords": "طقم مفكات دقيقة, مفكات دقيقة, طقم مفكات 7 قطع, مفكات Cr-V, مفكات إلكترونيات"
+        },
+        "en": {
+          "name": "7-Piece Precision Screwdriver Set in Cr-V Steel",
+          "short_description": "7-piece precision screwdriver set in Cr-V steel: SL2.0 x 50, SL2.5 x 50, SL3.0 x 50, PH00 x 50, PH0 x 50, T6 x 50 and T8 x 50.",
+          "description": "7-piece precision screwdriver set in Cr-V steel for small screws in electronics, glasses, watches and small devices.\n\nSet contents:\n- SL2.0 x 50, SL2.5 x 50 and SL3.0 x 50\n- PH00 x 50 and PH0 x 50\n- T6 x 50 and T8 x 50\n\nMaterial: Cr-V. A compact precision screwdriver set for fine repairs.",
+          "meta_title": "7-Piece Precision Screwdriver Set in Cr-V Steel",
+          "meta_description": "7-piece precision screwdriver set in Cr-V: SL, PH and Torx, 50 mm long.",
+          "meta_keywords": "precision screwdriver set, precision screwdrivers, 7-piece screwdriver set, Cr-V screwdrivers, electronics screwdrivers"
+        },
+        "fr": {
+          "name": "Jeu de 7 tournevis de précision en Cr-V",
+          "short_description": "Jeu de 7 tournevis de précision en Cr-V : SL2,0 x 50, SL2,5 x 50, SL3,0 x 50, PH00 x 50, PH0 x 50, T6 x 50 et T8 x 50.",
+          "description": "Jeu de 7 tournevis de précision en Cr-V pour les petites vis de l’électronique, des lunettes, des montres et des petits appareils.\n\nContenu du jeu :\n- SL2,0 x 50, SL2,5 x 50 et SL3,0 x 50\n- PH00 x 50 et PH0 x 50\n- T6 x 50 et T8 x 50\n\nMatériau : CR-V. Un jeu compact de tournevis de précision pour les réparations fines.",
+          "meta_title": "Jeu de 7 tournevis de précision en Cr-V",
+          "meta_description": "Jeu de 7 tournevis de précision en Cr-V : SL, PH et Torx, longueur 50 mm.",
+          "meta_keywords": "jeu de tournevis de précision, tournevis de précision, jeu de 7 tournevis, tournevis Cr-V, tournevis électronique"
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-19263",
+      "totaloutillage_id": 19263,
+      "locales": {
+        "ar": {
+          "name": "مفك كهربائي 10 مم 280 واط",
+          "short_description": "مفك كهربائي 10 مم 280 واط: الجهد 220-240 فولط ~ 50/60 هرتز، قوة الدخل 280 واط، سرعة بدون حمل 0-750 دورة في الدقيقة، قدرة ثقب قصوى 10 مم، ظرف بدون مفتاح 10 مم، إعدادات عزم 20 + 1، كابل 4 م، معبأ في علبة ملونة.",
+          "description": "مفك كهربائي 10 مم للثقب والفك في المنزل والورشة.\n\nالمواصفات:\n- الجهد: 220-240 فولط ~ 50/60 هرتز\n- قوة الدخل: 280 واط\n- السرعة بدون حمل: 0-750 دورة في الدقيقة\n- قدرة الثقب القصوى: 10 مم\n- ظرف بدون مفتاح 10 مم\n- إعدادات عزم 20 + 1\n- الكابل: 4 م\n- معبأ في علبة ملونة\n\nمفك كهربائي عملي للثقب والفك في الخشب والمواد اللينة.",
+          "meta_title": "مفك كهربائي 10 مم 280 واط",
+          "meta_description": "مفك كهربائي 10 مم 280 واط، 0-750 دورة في الدقيقة، إعدادات عزم 20 + 1، كابل 4 م.",
+          "meta_keywords": "مفك كهربائي, مثقاب كهربائي, مفك 280 واط, مثقاب 10 مم, مفك سلكي"
+        },
+        "en": {
+          "name": "280 W Electric Screwdriver 10 mm",
+          "short_description": "280 W electric screwdriver 10 mm: voltage 220-240 V ~ 50/60 Hz, input power 280 W, no-load speed 0-750 rpm, maximum drilling capacity 10 mm, keyless chuck 10 mm, 20 + 1 torque settings, 4 m cable, packed in a colour box.",
+          "description": "280 W electric screwdriver 10 mm for drilling and screwdriving at home and in the workshop.\n\nSpecifications:\n- Voltage: 220-240 V ~ 50/60 Hz\n- Input power: 280 W\n- No-load speed: 0-750 rpm\n- Maximum drilling capacity: 10 mm\n- Keyless chuck 10 mm\n- 20 + 1 torque settings\n- Cable: 4 m\n- Packed in a colour box\n\nA practical electric screwdriver for drilling and driving screws in wood and soft materials.",
+          "meta_title": "280 W Electric Screwdriver 10 mm",
+          "meta_description": "280 W electric screwdriver 10 mm, 0-750 rpm, 20 + 1 torque settings, 4 m cable.",
+          "meta_keywords": "electric screwdriver, electric drill, 280 W screwdriver, 10 mm drill, corded screwdriver"
+        },
+        "fr": {
+          "name": "Visseuse électrique 10 mm 280 W",
+          "short_description": "Visseuse électrique 10 mm 280 W : tension 220-240 V ~ 50/60 Hz, puissance d’entrée 280 W, vitesse à vide 0-750 tr/min, capacité de perçage maximale 10 mm, mandrin sans clé 10 mm, 20 + 1 réglages de couple, câble 4 m, emballée par boîte de couleur.",
+          "description": "Visseuse électrique 10 mm pour le perçage et le vissage à la maison et à l’atelier.\n\nCaractéristiques :\n- Tension : 220-240 V ~ 50/60 Hz\n- Puissance d’entrée : 280 W\n- Vitesse à vide : 0-750 tr/min\n- Capacité de perçage maximale : 10 mm\n- Mandrin sans clé 10 mm\n- 20 + 1 réglages de couple\n- Câble : 4 m\n- Emballée par boîte de couleur\n\nUne visseuse électrique pratique pour percer et visser dans le bois et les matériaux tendres.",
+          "meta_title": "Visseuse électrique 10 mm 280 W",
+          "meta_description": "Visseuse électrique 10 mm 280 W, 0-750 tr/min, 20 + 1 réglages de couple, câble 4 m.",
+          "meta_keywords": "visseuse électrique, perceuse électrique, visseuse 280 W, perceuse 10 mm, visseuse filaire"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "صندوق أدوات معدني TOTAL بثلاثة مستويات (THT10701)، يرتب وينقل أدواتك ومعداتك الصغيرة: مفاتيح ومفكات وكماشات ومتر وبراغي. مستوياته الثلاثة تفصل القطع الصغيرة عن الأدوات الأكبر لتجد كل شيء بسرعة.\n\nمصنوع من فولاذ بسمك 0,6 إلى 0,8 مم، ويبلغ مقاسه 495 × 200 × 290 مم، فيحمل أدواتك ويحميها أثناء النقل والتخزين.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: THT10701\n- المستويات: 3\n- المادة: فولاذ، 0,6 إلى 0,8 مم\n- الأبعاد: 495 × 200 × 290 مم\n\nنصيحة: ضع الأدوات الثقيلة في الأسفل والقطع الصغيرة في المستويات العلوية، وأغلق الصندوق جيدا قبل حمله.",
+          "meta_description": "صندوق أدوات معدني TOTAL THT10701 بثلاثة مستويات، فولاذ 0,6-0,8 مم، مقاس 495 × 200 × 290 مم.",
+          "meta_keywords": "صندوق أدوات, صندوق أدوات معدني 3 مستويات, THT10701, صندوق أدوات TOTAL",
+          "meta_title": "صندوق أدوات معدني 3 مستويات TOTAL THT10701",
+          "name": "صندوق أدوات معدني 3 مستويات TOTAL THT10701",
+          "short_description": "صندوق أدوات معدني TOTAL بثلاثة مستويات، من فولاذ بسمك 0,6 إلى 0,8 مم، مقاس 495 × 200 × 290 مم."
+        },
+        "en": {
+          "description": "The TOTAL 3-level metal toolbox (THT10701) stores and carries your tools and small hardware: spanners, screwdrivers, pliers, tape measure, screws. Its 3 levels separate small parts from bulkier tools so you find everything quickly.\n\nIt is made of steel 0.6 to 0.8 mm thick and measures 495 x 200 x 290 mm, carrying your tools and protecting them during transport and storage.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: THT10701\n- Levels: 3\n- Material: steel, 0.6 to 0.8 mm\n- Dimensions: 495 x 200 x 290 mm\n\nTip: put heavy tools at the bottom and small parts on the upper levels, and close the box properly before carrying it.",
+          "meta_description": "TOTAL THT10701 3-level metal toolbox, steel 0.6-0.8 mm, 495 x 200 x 290 mm.",
+          "meta_keywords": "toolbox, 3 level metal toolbox, THT10701, TOTAL toolbox",
+          "meta_title": "TOTAL 3-Level Metal Toolbox THT10701",
+          "name": "TOTAL 3-Level Metal Toolbox THT10701",
+          "short_description": "TOTAL 3-level metal toolbox, in steel 0.6 to 0.8 mm thick, measuring 495 x 200 x 290 mm."
+        },
+        "fr": {
+          "description": "La boîte à outils métallique TOTAL à 3 niveaux (THT10701) range et transporte vos outils et votre petit matériel : clés, tournevis, pinces, mètre, visserie. Ses 3 niveaux séparent les petites pièces des outils plus encombrants pour tout retrouver rapidement.\n\nElle est en acier de 0,6 à 0,8 mm d'épaisseur et mesure 495 x 200 x 290 mm, pour porter vos outils et les protéger pendant le transport et le rangement.\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : THT10701\n- Niveaux : 3\n- Matière : acier, 0,6 à 0,8 mm\n- Dimensions : 495 x 200 x 290 mm\n\nConseil : mettez les outils lourds en bas et les petites pièces sur les niveaux supérieurs, et fermez bien la boîte avant de la porter.",
+          "meta_description": "Boîte à outils métallique TOTAL THT10701 à 3 niveaux, acier 0,6-0,8 mm, 495 x 200 x 290 mm.",
+          "meta_keywords": "boîte à outils, boîte à outils métallique 3 niveaux, THT10701, boîte à outils TOTAL",
+          "meta_title": "Boîte à outils métallique 3 niveaux TOTAL THT10701",
+          "name": "Boîte à outils métallique 3 niveaux TOTAL THT10701",
+          "short_description": "Boîte à outils métallique TOTAL à 3 niveaux, en acier de 0,6 à 0,8 mm d'épaisseur, 495 x 200 x 290 mm."
+        }
+      },
+      "sku": "totaloutillage-19054",
+      "totaloutillage_id": 19054
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مرشة ظهر TOTAL بسعة 16 لترا (THSPP41602)، لمعالجة المساحات الكبيرة: حديقة كبيرة أو بستان أو قطعة أرض، دون إعادة التعبئة عند كل صف. تحمل على الظهر فتبقى اليدان حرتين للضخ وتوجيه الرمح.\n\nتصل إلى ضغط 4,5 بار. رمحها من الألياف الزجاجية خفيف ومتين، وفوهتها قابلة للتعديل من رش مستقيم إلى رذاذ ناعم.\n\nالاستعمالات الشائعة:\n- معالجة الأشجار المثمرة والبستان\n- إزالة الأعشاب من الممرات والساحات\n- معالجة المحاصيل وحديقة الخضروات\n- تطهير وتنظيف المساحات الكبيرة\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: THSPP41602\n- السعة: 16 لترا\n- الضغط: 4,5 بار\n- الرمح: ألياف زجاجية\n- الفوهة: قابلة للتعديل، من الرش المستقيم إلى الرذاذ الناعم\n\nللسلامة: ارتد القفازات والنظارات أثناء المعالجة، واشطف الجهاز بعد الاستعمال.",
+          "meta_description": "مرشة ظهر TOTAL THSPP41602 بسعة 16 لترا وضغط 4,5 بار، رمح من الألياف الزجاجية وفوهة قابلة للتعديل.",
+          "meta_keywords": "مرشة ظهر, مرشة 16 لترا, THSPP41602, مرشة TOTAL, مرشة حديقة 4,5 بار",
+          "meta_title": "مرشة ظهر 16 لترا 4,5 بار TOTAL THSPP41602",
+          "name": "مرشة ظهر 16 لترا 4,5 بار TOTAL THSPP41602",
+          "short_description": "مرشة ظهر TOTAL بسعة 16 لترا وضغط 4,5 بار، رمح من الألياف الزجاجية وفوهة قابلة للتعديل من الرش المستقيم إلى الرذاذ الناعم."
+        },
+        "en": {
+          "description": "The TOTAL 16 L backpack sprayer (THSPP41602) treats large areas: a big garden, an orchard or a plot, without refilling at every row. It is worn on the back, leaving the hands free to pump and aim the lance.\n\nIt reaches up to 4.5 bar of pressure. Its fibreglass lance is light and strong, and its nozzle adjusts from a straight jet to a fine mist.\n\nCommon uses:\n- Treating fruit trees and the orchard\n- Weeding paths and yards\n- Treating crops and the vegetable garden\n- Disinfecting and cleaning large surfaces\n\nSpecifications:\n- Brand: TOTAL\n- Reference: THSPP41602\n- Capacity: 16 L\n- Pressure: 4.5 bar\n- Lance: fibreglass\n- Nozzle: adjustable, from straight jet to fine mist\n\nSafety: wear gloves and goggles during treatments, and rinse the sprayer after use.",
+          "meta_description": "TOTAL THSPP41602 16 L backpack sprayer, 4.5 bar, fibreglass lance and adjustable nozzle.",
+          "meta_keywords": "backpack sprayer, 16 L sprayer, THSPP41602, TOTAL sprayer, garden sprayer 4.5 bar",
+          "meta_title": "TOTAL Backpack Sprayer 16 L 4.5 bar THSPP41602",
+          "name": "TOTAL Backpack Sprayer 16 L 4.5 bar THSPP41602",
+          "short_description": "TOTAL 16 L backpack sprayer, 4.5 bar, fibreglass lance and adjustable nozzle from straight jet to fine mist."
+        },
+        "fr": {
+          "description": "Le pulvérisateur à dos TOTAL 16 L (THSPP41602) traite de grandes surfaces : un grand jardin, un verger ou une parcelle, sans remplir à chaque rang. Il se porte sur le dos, ce qui laisse les mains libres pour pomper et diriger la lance.\n\nIl monte jusqu'à 4,5 bars de pression. Sa lance en fibre de verre est légère et solide, et sa buse se règle d'un jet droit à un brouillard fin.\n\nUsages courants :\n- Traitement des arbres fruitiers et du verger\n- Désherbage des allées et des cours\n- Traitement des cultures et du potager\n- Désinfection et nettoyage de grandes surfaces\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : THSPP41602\n- Capacité : 16 L\n- Pression : 4,5 bars\n- Lance : fibre de verre\n- Buse : réglable, du jet droit au brouillard\n\nSécurité : portez des gants et des lunettes lors des traitements, et rincez l'appareil après usage.",
+          "meta_description": "Pulvérisateur à dos TOTAL THSPP41602 16 L, 4,5 bars, lance en fibre de verre et buse réglable.",
+          "meta_keywords": "pulvérisateur à dos, pulvérisateur 16 L, THSPP41602, pulvérisateur TOTAL, pulvérisateur jardin 4,5 bars",
+          "meta_title": "Pulvérisateur à dos 16 L 4,5 bars TOTAL THSPP41602",
+          "name": "Pulvérisateur à dos 16 L 4,5 bars TOTAL THSPP41602",
+          "short_description": "Pulvérisateur à dos TOTAL 16 L, 4,5 bars, lance en fibre de verre et buse réglable du jet droit au brouillard."
+        }
+      },
+      "sku": "totaloutillage-19050",
+      "totaloutillage_id": 19050
+    },
+    {
+      "sku": "totaloutillage-19006",
+      "totaloutillage_id": 19006,
+      "locales": {
+        "ar": {
+          "name": "منظف ضغط عال 130 بار 1400 واط",
+          "short_description": "منظف ضغط عال 130 بار 1400 واط: ضغط أقصى 130 بار (1900 PSI)، تدفق 5.5 لتر/دقيقة، طقم مسدس ماء واحد وخرطوم ضغط عال 5 م.",
+          "description": "منظف ضغط عال لغسل السيارات والشرفات والأسطح الخارجية.\n\nالمواصفات:\n- الضغط الأقصى: 130 بار (1900 PSI)\n- التدفق: 5.5 لتر/دقيقة\n- القوة: 1400 واط\n- طقم مسدس ماء واحد\n- خرطوم ضغط عال 5 م\n\nمنظف ضغط عال قوي للتنظيف المنتظم في المنزل والورشة.",
+          "meta_title": "منظف ضغط عال 130 بار 1400 واط",
+          "meta_description": "منظف ضغط عال 130 بار 1400 واط، تدفق 5.5 لتر/دقيقة، خرطوم 5 م.",
+          "meta_keywords": "منظف ضغط عال, منظف 130 بار, منظف 1400 واط, منظف سيارات, غسالة ضغط كهربائية"
+        },
+        "en": {
+          "name": "130 Bar 1400 W High Pressure Cleaner",
+          "short_description": "130 bar 1400 W high pressure cleaner: maximum pressure 130 bar (1900 PSI), flow 5.5 L/min, 1 water gun set and 5 m high pressure hose.",
+          "description": "High pressure cleaner for washing cars, terraces and outdoor surfaces.\n\nSpecifications:\n- Maximum pressure: 130 bar (1900 PSI)\n- Flow: 5.5 L/min\n- Power: 1400 W\n- 1 water gun set\n- 5 m high pressure hose\n\nA powerful high pressure cleaner for regular cleaning at home and in the workshop.",
+          "meta_title": "130 Bar 1400 W High Pressure Cleaner",
+          "meta_description": "130 bar 1400 W high pressure cleaner, 5.5 L/min flow, 5 m hose.",
+          "meta_keywords": "high pressure cleaner, 130 bar cleaner, 1400 W cleaner, car cleaner, electric pressure washer"
+        },
+        "fr": {
+          "name": "Nettoyeur haute pression 130 Bar 1400 W",
+          "short_description": "Nettoyeur haute pression 130 bars 1400 W : pression maximale 130 bars (1900 PSI), débit 5,5 L/min, 1 jeu pistolet à eau et tuyau haute pression 5 m.",
+          "description": "Nettoyeur haute pression pour nettoyer les voitures, les terrasses et les surfaces extérieures.\n\nCaractéristiques :\n- Pression maximale : 130 bars (1900 PSI)\n- Débit : 5,5 L/min\n- Puissance : 1400 W\n- 1 jeu pistolet à eau\n- Tuyau haute pression 5 m\n\nUn nettoyeur haute pression puissant pour le nettoyage régulier à la maison et à l’atelier.",
+          "meta_title": "Nettoyeur haute pression 130 Bar 1400 W",
+          "meta_description": "Nettoyeur haute pression 130 bars 1400 W, débit 5,5 L/min, tuyau 5 m.",
+          "meta_keywords": "nettoyeur haute pression, nettoyeur 130 bars, nettoyeur 1400 W, nettoyeur voiture, nettoyeur haute pression électrique"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "رافعة زجاجة هيدروليكية TOTAL بقدرة 30 طن (THT109302)، ترفع الأحمال الثقيلة جدا: الشاحنات والآلات وسيارات الجر والمعدات الصناعية والهياكل في الورشة. شكلها العمودي المدمج يسمح لها بالانزلاق تحت الحمولة.\n\nبقدرة 30 طن وصمام أمان ضد الحمل الزائد، تعمل بين ارتفاع 260 و430 مم، بشوط 170 مم.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: THT109302\n- القدرة: 30 طن\n- الارتفاع الأدنى: 260 مم\n- الارتفاع الأقصى: 430 مم\n- الشوط: 170 مم\n- الأمان: صمام أمان ضد الحمل الزائد\n- الوزن الصافي: 15.9 كغ\n\nضع الرافعة على أرض صلبة ومستوية، وثبت الحمولة دائما على دعامات قبل العمل تحتها.",
+          "meta_description": "رافعة زجاجة هيدروليكية TOTAL THT109302 بقدرة 30 طن، ارتفاع من 260 إلى 430 مم، مع صمام أمان ضد الحمل الزائد.",
+          "meta_keywords": "رافعة زجاجة, رافعة هيدروليكية 30 طن, THT109302, رافعة TOTAL, رافعة شاحنات",
+          "meta_title": "رافعة زجاجة هيدروليكية TOTAL 30 طن THT109302",
+          "name": "رافعة زجاجة هيدروليكية TOTAL 30 طن THT109302",
+          "short_description": "رافعة زجاجة هيدروليكية TOTAL بقدرة 30 طن (THT109302)، ترفع الأحمال الثقيلة جدا، وتعمل بين 260 و430 مم، مع صمام أمان."
+        },
+        "en": {
+          "description": "The TOTAL 30 tonne hydraulic bottle jack (THT109302) lifts very heavy loads: trucks, machinery, trailers, industrial equipment or structures in the workshop. Its compact vertical shape lets it slide under the load.\n\nWith a capacity of 30 tonnes and a safety valve against overload, it works between 260 and 430 mm in height, with a 170 mm stroke.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: THT109302\n- Capacity: 30 tonnes\n- Minimum height: 260 mm\n- Maximum height: 430 mm\n- Stroke: 170 mm\n- Safety: overload safety valve\n- Net weight: 15.9 kg\n\nPlace the jack on hard, flat ground, and always support the load on jack stands before working underneath it.",
+          "meta_description": "TOTAL THT109302 hydraulic bottle jack, 30 tonnes, height from 260 to 430 mm, with overload safety valve.",
+          "meta_keywords": "bottle jack, 30 tonne hydraulic jack, THT109302, TOTAL jack, truck jack",
+          "meta_title": "TOTAL Hydraulic Bottle Jack 30 Tonnes THT109302",
+          "name": "TOTAL Hydraulic Bottle Jack 30 Tonnes THT109302",
+          "short_description": "TOTAL 30 tonne hydraulic bottle jack (THT109302), lifts very heavy loads, works between 260 and 430 mm, with safety valve."
+        },
+        "fr": {
+          "description": "Le cric bouteille hydraulique TOTAL 30 tonnes (THT109302) soulève de très lourdes charges : camions, engins, remorques, machines industrielles ou structures en atelier. Son format vertical compact lui permet de se glisser sous la charge.\n\nAvec une capacité de 30 tonnes et une soupape de sécurité contre les surcharges, il travaille entre 260 et 430 mm de hauteur, avec une course de 170 mm.\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : THT109302\n- Capacité : 30 tonnes\n- Hauteur minimale : 260 mm\n- Hauteur maximale : 430 mm\n- Course : 170 mm\n- Sécurité : soupape de sécurité contre les surcharges\n- Poids net : 15,9 kg\n\nPosez le cric sur un sol dur et plat, et calez toujours la charge sur des chandelles avant de travailler dessous.",
+          "meta_description": "Cric bouteille hydraulique TOTAL THT109302 30 tonnes, hauteur de 260 à 430 mm, avec soupape de sécurité.",
+          "meta_keywords": "cric bouteille, cric hydraulique 30 tonnes, THT109302, cric TOTAL, cric camions",
+          "meta_title": "Cric bouteille hydraulique TOTAL 30 tonnes THT109302",
+          "name": "Cric bouteille hydraulique TOTAL 30 tonnes THT109302",
+          "short_description": "Cric bouteille hydraulique TOTAL 30 tonnes (THT109302), soulève de très lourdes charges, travaille entre 260 et 430 mm, avec soupape de sécurité."
+        }
+      },
+      "sku": "totaloutillage-19002",
+      "totaloutillage_id": 19002
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "وحدة التحكم الأوتوماتيكية في المضخة TOTAL (TWPS102) تؤتمت مضخة الماء: تشغلها بمجرد فتح الصنبور وتوقفها عند إغلاقه، حسب الضغط في الدائرة. لا حاجة لتشغيل المضخة وإيقافها يدويا، ويبقى الضغط مستقرا في المنزل.\n\nتركب عند مخرج مضخة سطحية (محيطية أو طاردة مركزية أو نفاثة) بوصلات 1 بوصة.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TWPS102\n- التيار الأقصى: 10 أمبير\n- الضغط الأقصى: 10 بار\n- الوصلات: 1 بوصة × 1 بوصة\n- درجة الحماية: IP65\n\nتأكد أن شدة مضختك لا تتجاوز 10 أمبير. درجة الحماية IP65 تحمي العلبة من الغبار ورذاذ الماء، لكن ركبها في مكان محمي من الطقس قدر الإمكان.",
+          "meta_description": "وحدة تحكم أوتوماتيكية في المضخة TOTAL TWPS102، تيار أقصى 10 أمبير، ضغط أقصى 10 بار، وصلات 1 بوصة، حماية IP65.",
+          "meta_keywords": "تحكم أوتوماتيكي مضخة, تحكم مضخة TOTAL, TWPS102, مفتاح ضغط مضخة, أتمتة مضخة ماء",
+          "meta_title": "وحدة تحكم أوتوماتيكية في المضخة TOTAL TWPS102",
+          "name": "وحدة تحكم أوتوماتيكية في المضخة TOTAL TWPS102",
+          "short_description": "وحدة تحكم أوتوماتيكية في المضخة TOTAL TWPS102: تشغل المضخة عند فتح الصنبور وتوقفها عند إغلاقه، تيار أقصى 10 أمبير وضغط أقصى 10 بار."
+        },
+        "en": {
+          "description": "The TOTAL automatic pump control (TWPS102) automates your water pump: it starts the pump as soon as you open a tap and stops it when you close it, according to the pressure in the circuit. No more switching the pump on and off by hand, and the pressure stays stable in the house.\n\nIt fits at the outlet of a surface pump (peripheral, centrifugal or jet) with its 1 inch fittings.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TWPS102\n- Maximum current: 10 A\n- Maximum pressure: 10 bar\n- Fittings: 1 inch x 1 inch\n- Protection class: IP65\n\nCheck that your pump's current does not exceed 10 A. The IP65 class protects the housing against dust and water spray, but install it sheltered from the weather when possible.",
+          "meta_description": "TOTAL TWPS102 automatic pump control, maximum current 10 A, maximum pressure 10 bar, 1 inch fittings, IP65 protection.",
+          "meta_keywords": "automatic pump control, TOTAL pump control, TWPS102, pump pressure switch, water pump automation",
+          "meta_title": "TOTAL Automatic Pump Control TWPS102",
+          "name": "TOTAL Automatic Pump Control TWPS102",
+          "short_description": "TOTAL TWPS102 automatic pump control: starts the pump when a tap opens and stops it when it closes, maximum current 10 A and maximum pressure 10 bar."
+        },
+        "fr": {
+          "description": "Le contrôle automatique de pompe TOTAL (TWPS102) automatise votre pompe à eau : il la démarre dès que vous ouvrez un robinet et l'arrête quand vous le fermez, en fonction de la pression dans le circuit. Plus besoin d'allumer et d'éteindre la pompe à la main, et la pression reste stable dans la maison.\n\nIl se monte à la sortie d'une pompe de surface (périphérique, centrifuge ou à jet) avec ses raccords de 1 pouce.\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : TWPS102\n- Courant maximal : 10 A\n- Pression maximale : 10 bars\n- Raccords : 1 pouce x 1 pouce\n- Indice de protection : IP65\n\nVérifiez que l'intensité de votre pompe ne dépasse pas 10 A. L'indice IP65 protège le boîtier contre la poussière et les projections d'eau, mais installez-le à l'abri des intempéries quand c'est possible.",
+          "meta_description": "Contrôle automatique de pompe TOTAL TWPS102, courant maximal 10 A, pression maximale 10 bars, raccords 1 pouce, IP65.",
+          "meta_keywords": "contrôle automatique pompe, contrôle pompe TOTAL, TWPS102, pressostat pompe, automatisation pompe à eau",
+          "meta_title": "Contrôle automatique de pompe TOTAL TWPS102",
+          "name": "Contrôle automatique de pompe TOTAL TWPS102",
+          "short_description": "Contrôle automatique de pompe TOTAL TWPS102 : démarre la pompe à l'ouverture du robinet et l'arrête à la fermeture, courant maximal 10 A et pression maximale 10 bars."
+        }
+      },
+      "sku": "totaloutillage-18939",
+      "totaloutillage_id": 18939
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مضخة الماء النفاثة TOTAL TWP37506: سحب عميق وضغط ثابت\n\nمضخة الماء النفاثة TOTAL TWP37506 مضخة سطحية بقوة 750 واط (1 حصان). نظامها النفاث يسمح لها بسحب الماء حتى عمق 9 أمتار، أكثر من مضخة طاردة مركزية أو محيطية عادية. تضخ حتى 55 لترا في الدقيقة وترفع الماء حتى ارتفاع 51 مترا.\n\nمحركها الملفوف بالنحاس ووصلاتها مقاس 1 بوصة يجعلانها مضخة مناسبة للاستعمال المنتظم في المنزل أو الحديقة أو المزرعة. توصل بمقبس 220 فولط.\n\nالاستعمالات الشائعة:\n- ضخ الماء من بئر أو صهريج مدفون\n- تزويد المنزل بالماء ورفعه إلى الطابق العلوي\n- سقي حديقة أو قطعة أرض فلاحية صغيرة\n- ملء خزان على السطح\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TWP37506\n- التغذية: 220-240 فولط، 50 هرتز\n- القوة: 750 واط (1 حصان)\n- الارتفاع الأقصى: 51 مترا\n- التدفق الأقصى: 55 لترا في الدقيقة\n- السحب الأقصى: 9 أمتار\n- الوصلات: 1 بوصة × 1 بوصة\n- لف المحرك: نحاس\n\nاستعملها فقط مع الماء النظيف. املأ جسم المضخة قبل التشغيل الأول ولا تشغلها أبدا وهي جافة. صمام عدم الرجوع في طرف خرطوم السحب يجنبك إعادة التهيئة. بعد عمق 9 أمتار يلزم الانتقال إلى مضخة غاطسة.",
+          "meta_description": "مضخة ماء نفاثة TOTAL TWP37506 بقوة 750 واط، تدفق 55 لترا في الدقيقة، ارتفاع 51 مترا، سحب حتى 9 أمتار.",
+          "meta_keywords": "مضخة ماء نفاثة, مضخة 750 واط, TWP37506, مضخة TOTAL, مضخة بئر",
+          "meta_title": "مضخة ماء نفاثة TOTAL 750 واط TWP37506",
+          "name": "مضخة ماء نفاثة TOTAL 750 واط TWP37506",
+          "short_description": "مضخة ماء نفاثة TOTAL TWP37506 بقوة 750 واط، تدفق حتى 55 لترا في الدقيقة، ارتفاع 51 مترا، وسحب حتى عمق 9 أمتار."
+        },
+        "en": {
+          "description": "TOTAL TWP37506 jet water pump: deep suction and steady pressure\n\nThe TOTAL TWP37506 jet pump is a 750 W (1 HP) surface pump. Its jet system lets it draw water from up to 9 m deep, more than a standard centrifugal or peripheral pump. It delivers up to 55 litres per minute and pushes water up to 51 m high.\n\nIts copper-wound motor and 1 inch fittings make it a pump suited to regular use at home, in the garden or on the farm. It plugs into a 220 V socket.\n\nCommon uses:\n- Pumping water from a well or a buried tank\n- Supplying a house and lifting water upstairs\n- Watering a garden or a small farm plot\n- Filling a roof tank\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TWP37506\n- Power supply: 220-240 V, 50 Hz\n- Power: 750 W (1 HP)\n- Maximum head: 51 m\n- Maximum flow: 55 L/min\n- Maximum suction: 9 m\n- Fittings: 1 inch x 1 inch\n- Motor winding: copper\n\nUse it only with clean water. Fill the pump body before the first start and never run it dry. A non-return valve at the end of the suction hose avoids having to re-prime it. Beyond 9 m of depth, a submersible pump is needed.",
+          "meta_description": "TOTAL TWP37506 jet water pump, 750 W, flow 55 L/min, head 51 m, suction up to 9 m.",
+          "meta_keywords": "jet water pump, 750 W water pump, TWP37506, TOTAL water pump, well pump",
+          "meta_title": "TOTAL Jet Water Pump 750 W TWP37506",
+          "name": "TOTAL Jet Water Pump 750 W TWP37506",
+          "short_description": "TOTAL TWP37506 jet water pump, 750 W, flow up to 55 L/min, head 51 m, and suction up to 9 m deep."
+        },
+        "fr": {
+          "description": "Pompe à eau à jet TOTAL TWP37506 : aspirer profond et garder la pression\n\nLa pompe à jet TOTAL TWP37506 est une pompe de surface de 750 W (1 HP). Son système à jet lui permet d'aspirer l'eau jusqu'à 9 m de profondeur, plus qu'une pompe centrifuge ou périphérique classique. Elle débite jusqu'à 55 litres par minute et refoule l'eau jusqu'à 51 m de hauteur.\n\nSon moteur bobiné en cuivre et ses raccords de 1 pouce en font une pompe adaptée à un usage régulier à la maison, au jardin ou à la ferme. Elle se branche sur une prise 220 V.\n\nUsages courants :\n- Pomper l'eau d'un puits ou d'une citerne enterrée\n- Alimenter une maison et monter l'eau à l'étage\n- Arroser un jardin ou un petit terrain agricole\n- Remplir un réservoir sur le toit\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : TWP37506\n- Alimentation : 220-240 V / 50 Hz\n- Puissance : 750 W (1 HP)\n- Hauteur maximale : 51 m\n- Débit maximal : 55 L/min\n- Aspiration maximale : 9 m\n- Raccords : 1 pouce x 1 pouce\n- Bobinage moteur : cuivre\n\nUtilisez-la uniquement avec de l'eau propre. Remplissez le corps de pompe avant le premier démarrage et ne la faites jamais tourner à sec. Un clapet anti-retour au bout du tuyau d'aspiration évite de devoir la réamorcer. Au-delà de 9 m de profondeur, il faut passer à une pompe immergée.",
+          "meta_description": "Pompe à eau à jet TOTAL TWP37506 750 W, débit 55 L/min, hauteur 51 m, aspiration jusqu'à 9 m.",
+          "meta_keywords": "pompe à eau à jet, pompe 750 W, TWP37506, pompe TOTAL, pompe de puits",
+          "meta_title": "Pompe à eau à jet TOTAL 750 W TWP37506",
+          "name": "Pompe à eau à jet TOTAL 750 W TWP37506",
+          "short_description": "Pompe à eau à jet TOTAL TWP37506 750 W, débit jusqu'à 55 L/min, hauteur 51 m, et aspiration jusqu'à 9 m de profondeur."
+        }
+      },
+      "sku": "totaloutillage-18926",
+      "totaloutillage_id": 18926
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مضخة طاردة مركزية TOTAL TWP23706: تدفق كبير لسقي ونقل الماء\n\nمضخة TOTAL TWP23706 مضخة سطحية طاردة مركزية بقوة 370 واط (0.5 حصان). تضخ حتى 80 لترا في الدقيقة وترفع الماء حتى ارتفاع 18 مترا. تسحب حتى عمق 8 أمتار، ما يسمح بالضخ من صهريج أو حوض أو بئر غير عميق.\n\nمحركها الملفوف بالنحاس وتوربينها من الفولاذ المقاوم للصدأ يتحملان الاستعمال المنتظم جيدا. توصل بمقبس 220 فولط.\n\nالاستعمالات الشائعة:\n- سقي حديقة أو قطعة أرض فلاحية صغيرة\n- ملء سريع لصهريج أو خزان على السطح\n- نقل الماء النظيف من حوض أو بئر\n- تزويد منزل بالماء انطلاقا من مخزون\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TWP23706\n- النوع: مضخة سطحية طاردة مركزية\n- القوة: 370 واط (0.5 حصان)\n- التغذية: 220-240 فولط، 50 هرتز\n- التدفق الأقصى: 80 لترا في الدقيقة\n- الارتفاع الأقصى: 18 مترا\n- السحب الأقصى: 8 أمتار\n- التوربين: فولاذ مقاوم للصدأ\n- لف المحرك: نحاس\n\nاستعملها مع الماء النظيف واملأ جسم المضخة قبل التشغيل. صمام عدم الرجوع في أسفل خرطوم السحب يجنبك إعادة التهيئة.",
+          "meta_description": "مضخة ماء طاردة مركزية TOTAL TWP23706 بقوة 370 واط، تدفق 80 لترا في الدقيقة، ارتفاع 18 مترا، سحب حتى 8 أمتار.",
+          "meta_keywords": "مضخة ماء طاردة مركزية, مضخة 370 واط, TWP23706, مضخة TOTAL, مضخة سقي",
+          "meta_title": "مضخة ماء طاردة مركزية TOTAL 370 واط TWP23706",
+          "name": "مضخة ماء طاردة مركزية TOTAL 370 واط TWP23706",
+          "short_description": "مضخة ماء طاردة مركزية TOTAL TWP23706 بقوة 370 واط، تدفق حتى 80 لترا في الدقيقة، ارتفاع 18 مترا، وسحب حتى 8 أمتار."
+        },
+        "en": {
+          "description": "TOTAL TWP23706 centrifugal pump: high flow for watering and transferring water\n\nThe TOTAL TWP23706 is a 370 W (0.5 HP) centrifugal surface pump. It delivers up to 80 litres per minute and pushes water up to 18 m high. It draws from up to 8 m, so it can pump from a tank, a basin or a shallow well.\n\nIts copper-wound motor and stainless steel impeller stand up well to regular use. It plugs into a 220 V socket.\n\nCommon uses:\n- Watering a garden or a small farm plot\n- Quickly filling a tank or a roof reservoir\n- Transferring clean water from a basin or a well\n- Supplying a house with water from a reserve\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TWP23706\n- Type: centrifugal surface pump\n- Power: 370 W (0.5 HP)\n- Power supply: 220-240 V, 50 Hz\n- Maximum flow: 80 L/min\n- Maximum head: 18 m\n- Maximum suction: 8 m\n- Impeller: stainless steel\n- Winding: copper\n\nUse it with clean water and fill the pump body before starting. A non-return valve at the bottom of the suction hose avoids having to re-prime it.",
+          "meta_description": "TOTAL TWP23706 centrifugal water pump, 370 W, flow 80 L/min, head 18 m, suction up to 8 m.",
+          "meta_keywords": "centrifugal water pump, 370 W water pump, TWP23706, TOTAL water pump, garden watering pump",
+          "meta_title": "TOTAL Centrifugal Water Pump 370 W TWP23706",
+          "name": "TOTAL Centrifugal Water Pump 370 W TWP23706",
+          "short_description": "TOTAL TWP23706 centrifugal water pump, 370 W, flow up to 80 L/min, head 18 m, and suction up to 8 m."
+        },
+        "fr": {
+          "description": "Pompe centrifuge TOTAL TWP23706 : du débit pour l'arrosage et le transfert d'eau\n\nLa TOTAL TWP23706 est une pompe de surface centrifuge de 370 W (0,5 HP). Elle débite jusqu'à 80 litres par minute et refoule l'eau jusqu'à 18 m de hauteur. Elle aspire jusqu'à 8 m, ce qui permet de pomper dans une citerne, un bassin ou un puits peu profond.\n\nSon moteur bobiné en cuivre et sa turbine en acier inoxydable résistent bien à un usage régulier. Elle se branche sur le 220 V.\n\nUsages courants :\n- Arrosage d'un jardin ou d'un petit terrain agricole\n- Remplissage rapide d'une citerne ou d'un réservoir sur le toit\n- Transfert d'eau propre d'un bassin ou d'un puits\n- Alimentation en eau d'une maison à partir d'une réserve\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : TWP23706\n- Type : pompe centrifuge de surface\n- Puissance : 370 W (0,5 HP)\n- Alimentation : 220-240 V / 50 Hz\n- Débit maximal : 80 L/min\n- Hauteur maximale : 18 m\n- Aspiration maximale : 8 m\n- Turbine : acier inoxydable\n- Bobinage : cuivre\n\nUtilisez-la avec de l'eau propre et remplissez le corps de pompe avant le démarrage. Un clapet anti-retour en bas du tuyau d'aspiration évite de devoir la réamorcer.",
+          "meta_description": "Pompe centrifuge TOTAL TWP23706 370 W, débit 80 L/min, hauteur 18 m, aspiration jusqu'à 8 m.",
+          "meta_keywords": "pompe centrifuge, pompe à eau 370 W, TWP23706, pompe TOTAL, pompe arrosage",
+          "meta_title": "Pompe à eau centrifuge TOTAL 370 W TWP23706",
+          "name": "Pompe à eau centrifuge TOTAL 370 W TWP23706",
+          "short_description": "Pompe à eau centrifuge TOTAL TWP23706 370 W, débit jusqu'à 80 L/min, hauteur 18 m, et aspiration jusqu'à 8 m."
+        }
+      },
+      "sku": "totaloutillage-18921",
+      "totaloutillage_id": 18921
+    },
+    {
+      "sku": "totaloutillage-18905",
+      "totaloutillage_id": 18905,
+      "locales": {
+        "ar": {
+          "name": "آلة لحام PPR 1500 واط",
+          "short_description": "آلة لحام PPR 1500 واط، تأتي مع: 6 لقم تسخين (20 مم – 63 مم)، شريط قياس فولاذي واحد، قاطع أنابيب PVC واحد، مفك مصلب واحد، مفتاح سداسي واحد وعلبة نقل معدنية واحدة.",
+          "description": "آلة لحام PPR 1500 واط للحام أنابيب PPR في السباكة.\n\nتأتي العبوة مع:\n- 6 لقم تسخين (20 مم – 63 مم)\n- شريط قياس فولاذي واحد\n- قاطع أنابيب PVC واحد\n- مفك مصلب واحد\n- مفتاح سداسي واحد\n- علبة نقل معدنية واحدة\n\nتنبيه:\n- ينصح للمشغلين ارتداء القفازات أثناء العمل.\n- أطفئ المفتاح عندما تعمل الآلة أكثر من اللازم لتجنب التسخين المفرط.\n- لا تترك الأداة تعمل بدون مراقبة. قد يؤدي ذلك إلى إتلاف اللقم أو إذابتها ويشكل خطر حريق محتمل.",
+          "meta_title": "آلة لحام PPR 1500 واط",
+          "meta_description": "آلة لحام PPR 1500 واط، 6 لقم تسخين 20-63 مم، علبة معدنية.",
+          "meta_keywords": "آلة لحام PPR, لحام PPR, لحام أنابيب, آلة PPR 1500 واط, لحام سباكة"
+        },
+        "en": {
+          "name": "1500 W PPR Welding Machine",
+          "short_description": "1500 W PPR welding machine, supplied with: 6 heating sockets (20 mm – 63 mm), 1 steel measuring tape, 1 PVC pipe cutter, 1 Phillips screwdriver, 1 hex key and 1 metal carry case.",
+          "description": "1500 W PPR welding machine for welding PPR pipes in plumbing.\n\nThe package is supplied with:\n- 6 heating sockets (20 mm – 63 mm)\n- 1 steel measuring tape\n- 1 PVC pipe cutter\n- 1 Phillips screwdriver\n- 1 hex key\n- 1 metal carry case\n\nWarning:\n- Operators are advised to wear gloves while working.\n- Switch off when the machine has run longer than necessary to avoid excessive heating.\n- Never leave the tool running unattended. It could damage or melt the sockets and could be a fire risk.",
+          "meta_title": "1500 W PPR Welding Machine",
+          "meta_description": "1500 W PPR welding machine, 6 heating sockets 20-63 mm, metal case.",
+          "meta_keywords": "PPR welding machine, PPR welder, pipe welder, 1500 W PPR machine, plumbing welding"
+        },
+        "fr": {
+          "name": "Machine à souder PPR 1500 W",
+          "short_description": "Machine à souder PPR 1500 W, livrée avec : 6 douilles chauffantes (20 mm – 63 mm), 1 ruban à mesurer en acier, 1 coupe-tube en PVC, 1 tournevis cruciforme, 1 clé hexagonale et 1 étui de transport en métal.",
+          "description": "Machine à souder PPR 1500 W pour souder les tubes en PPR en plomberie.\n\nLe paquet est livré avec :\n- 6 douilles chauffantes (20 mm – 63 mm)\n- 1 ruban à mesurer en acier\n- 1 coupe-tube en PVC\n- 1 tournevis cruciforme\n- 1 clé hexagonale\n- 1 étui de transport en métal\n\nAttention :\n- Il est suggéré aux opérateurs de mettre des gants lorsqu’ils travaillent.\n- Éteignez le commutateur lorsque la machine a fonctionné plus longtemps que nécessaire pour éviter une chauffe excessive.\n- Ne laissez pas l’outil fonctionner sans surveillance. Cela pourrait endommager ou faire fondre les douilles et constituer potentiellement un risque d’incendie.",
+          "meta_title": "Machine à souder PPR 1500 W",
+          "meta_description": "Machine à souder PPR 1500 W, 6 douilles chauffantes 20-63 mm, étui métal.",
+          "meta_keywords": "machine à souder PPR, soudeuse PPR, soudeuse tubes, machine PPR 1500 W, soudure plomberie"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "منشار كهربائي TOTAL بقوة 800 واط (TS2081006)، يقطع المنحنيات والأشكال والفتحات التي لا يستطيع المنشار الدائري قطعها: قص فتحة حوض في سطح عمل، أو فتحة مقبس في لوح، أو شكل دائري في خشب رقائقي. بقوة 800 واط، يقطع حتى سمك 100 مم في الخشب.\n\nسرعته المتغيرة من 800 إلى 3000 ضربة في الدقيقة تسمح بتكييف القطع مع المادة: سرعة عالية للخشب الطري، وبطيئة للمعدن والبلاستيك.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TS2081006\n- التغذية: 220-240 فولط، 50/60 هرتز\n- القوة: 800 واط\n- السرعة بدون حمل: 800-3000 ضربة في الدقيقة\n- القطع في الخشب: 100 مم\n- القطع في الفولاذ: 10 مم\n- القطع في الألمنيوم: 20 مم\n\nاختر الشفرة المناسبة للمادة، وثبت القطعة بإحكام، واترك الشفرة تصل إلى سرعتها قبل بدء القطع.",
+          "meta_description": "منشار كهربائي TOTAL TS2081006 بقوة 800 واط، يقطع الخشب حتى 100 مم، الفولاذ 10 مم والألمنيوم 20 مم، بسرعة 800-3000 ضربة في الدقيقة.",
+          "meta_keywords": "منشار كهربائي, منشار 800 واط, TS2081006, منشار TOTAL, منشار قطع منحنيات",
+          "meta_title": "منشار كهربائي TOTAL بقوة 800 واط 100 مم TS2081006",
+          "name": "منشار كهربائي TOTAL بقوة 800 واط 100 مم TS2081006",
+          "short_description": "منشار كهربائي TOTAL بقوة 800 واط، يقطع الخشب حتى 100 مم والفولاذ 10 مم والألمنيوم 20 مم، بسرعة متغيرة 800-3000 ضربة في الدقيقة."
+        },
+        "en": {
+          "description": "The TOTAL 800 W jigsaw (TS2081006) cuts the curves, shapes and openings a circular saw cannot make: cutting a sink opening in a worktop, a socket opening in a panel, or a rounded shape in plywood. With 800 W, it cuts up to 100 mm thick in wood.\n\nIts variable speed, from 800 to 3000 strokes per minute, lets you adapt the cut to the material: fast for softwood, slow for metal and plastic.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TS2081006\n- Power supply: 220-240 V, 50/60 Hz\n- Power: 800 W\n- No-load speed: 800-3000 strokes/min\n- Cutting in wood: 100 mm\n- Cutting in steel: 10 mm\n- Cutting in aluminium: 20 mm\n\nChoose the blade suited to the material, hold the workpiece firmly, and let the blade reach full speed before starting the cut.",
+          "meta_description": "TOTAL TS2081006 jigsaw, 800 W, cuts wood up to 100 mm, steel 10 mm and aluminium 20 mm, at 800-3000 strokes per minute.",
+          "meta_keywords": "jigsaw, 800 W jigsaw, TS2081006, TOTAL jigsaw, curved cut saw",
+          "meta_title": "TOTAL Jigsaw 800 W 100 mm TS2081006",
+          "name": "TOTAL Jigsaw 800 W 100 mm TS2081006",
+          "short_description": "TOTAL 800 W jigsaw, cuts wood up to 100 mm, steel 10 mm and aluminium 20 mm, with variable speed 800-3000 strokes per minute."
+        },
+        "fr": {
+          "description": "La scie sauteuse TOTAL 800 W (TS2081006) découpe les courbes, les formes et les ouvertures qu'une scie circulaire ne peut pas faire : découpe d'un évier dans un plan de travail, d'une prise dans un panneau, d'un arrondi dans du contreplaqué. Avec 800 W, elle coupe jusqu'à 100 mm d'épaisseur dans le bois.\n\nSa vitesse variable, de 800 à 3000 coups par minute, permet d'adapter la coupe au matériau : vitesse rapide pour le bois tendre, lente pour le métal et le plastique.\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : TS2081006\n- Alimentation : 220-240 V / 50-60 Hz\n- Puissance : 800 W\n- Vitesse à vide : 800-3000 coups/min\n- Coupe bois : 100 mm\n- Coupe acier : 10 mm\n- Coupe aluminium : 20 mm\n\nChoisissez la lame adaptée au matériau, maintenez fermement la pièce et laissez la lame atteindre sa vitesse avant d'attaquer la coupe.",
+          "meta_description": "Scie sauteuse TOTAL TS2081006 800 W, coupe le bois jusqu'à 100 mm, l'acier 10 mm et l'aluminium 20 mm, à 800-3000 coups par minute.",
+          "meta_keywords": "scie sauteuse, scie sauteuse 800 W, TS2081006, scie sauteuse TOTAL, scie découpe courbes",
+          "meta_title": "Scie sauteuse TOTAL 800 W 100 mm TS2081006",
+          "name": "Scie sauteuse TOTAL 800 W 100 mm TS2081006",
+          "short_description": "Scie sauteuse TOTAL 800 W, coupe le bois jusqu'à 100 mm, l'acier 10 mm et l'aluminium 20 mm, vitesse variable 800-3000 coups par minute."
+        }
+      },
+      "sku": "totaloutillage-18867",
+      "totaloutillage_id": 18867
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "منشار كهربائي TOTAL بقوة 570 واط (TS206656)، يقطع المنحنيات والأشكال والفتحات في الخشب والخشب الرقائقي و PVC والمعدن الرقيق. أداة مثالية لهواة الأشغال اليدوية: قص فتحة مقبس، أو فتحة حوض في سطح عمل، أو قطع مستديرة.\n\nسرعته المتغيرة من 800 إلى 3000 ضربة في الدقيقة تتكيف مع المادة، ويقطع حتى سمك 65 مم في الخشب.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TS206656\n- التغذية: 220-240 فولط، 50/60 هرتز\n- القوة: 570 واط\n- السرعة بدون حمل: 800-3000 ضربة في الدقيقة\n- القطع في الخشب: 65 مم\n- القطع في الفولاذ: 8 مم\n- القطع في الألمنيوم: 12 مم\n\nاختر الشفرة المناسبة للمادة، وثبت القطعة بإحكام، واترك الشفرة تصل إلى سرعتها قبل بدء القطع.",
+          "meta_description": "منشار كهربائي TOTAL TS206656 بقوة 570 واط، يقطع الخشب حتى 65 مم، الفولاذ 8 مم والألمنيوم 12 مم، بسرعة 800-3000 ضربة في الدقيقة.",
+          "meta_keywords": "منشار كهربائي, منشار 570 واط, TS206656, منشار TOTAL, منشار هواة",
+          "meta_title": "منشار كهربائي TOTAL بقوة 570 واط 65 مم TS206656",
+          "name": "منشار كهربائي TOTAL بقوة 570 واط 65 مم TS206656",
+          "short_description": "منشار كهربائي TOTAL بقوة 570 واط، يقطع الخشب حتى 65 مم والفولاذ 8 مم والألمنيوم 12 مم، بسرعة متغيرة 800-3000 ضربة في الدقيقة."
+        },
+        "en": {
+          "description": "The TOTAL 570 W jigsaw (TS206656) cuts curves, shapes and openings in wood, plywood, PVC and thin metal. It is the ideal tool for DIY users: cutting a socket opening, a sink opening in a worktop, or rounded pieces.\n\nIts variable speed, from 800 to 3000 strokes per minute, adapts to the material, and it cuts up to 65 mm thick in wood.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TS206656\n- Power supply: 220-240 V, 50/60 Hz\n- Power: 570 W\n- No-load speed: 800-3000 strokes/min\n- Cutting in wood: 65 mm\n- Cutting in steel: 8 mm\n- Cutting in aluminium: 12 mm\n\nChoose the blade suited to the material, hold the workpiece firmly, and let the blade reach full speed before starting the cut.",
+          "meta_description": "TOTAL TS206656 jigsaw, 570 W, cuts wood up to 65 mm, steel 8 mm and aluminium 12 mm, at 800-3000 strokes per minute.",
+          "meta_keywords": "jigsaw, 570 W jigsaw, TS206656, TOTAL jigsaw, DIY jigsaw",
+          "meta_title": "TOTAL Jigsaw 570 W 65 mm TS206656",
+          "name": "TOTAL Jigsaw 570 W 65 mm TS206656",
+          "short_description": "TOTAL 570 W jigsaw, cuts wood up to 65 mm, steel 8 mm and aluminium 12 mm, with variable speed 800-3000 strokes per minute."
+        },
+        "fr": {
+          "description": "La scie sauteuse TOTAL 570 W (TS206656) découpe les courbes, les formes et les ouvertures dans le bois, le contreplaqué, le PVC et le métal fin. C'est l'outil idéal pour les bricoleurs : découpe d'un passage de prise, d'un évier dans un plan de travail ou de pièces arrondies.\n\nSa vitesse variable, de 800 à 3000 coups par minute, s'adapte au matériau, et elle coupe jusqu'à 65 mm d'épaisseur dans le bois.\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : TS206656\n- Alimentation : 220-240 V / 50-60 Hz\n- Puissance : 570 W\n- Vitesse à vide : 800-3000 coups/min\n- Coupe bois : 65 mm\n- Coupe acier : 8 mm\n- Coupe aluminium : 12 mm\n\nChoisissez la lame adaptée au matériau, maintenez fermement la pièce et laissez la lame atteindre sa vitesse avant d'attaquer la coupe.",
+          "meta_description": "Scie sauteuse TOTAL TS206656 570 W, coupe le bois jusqu'à 65 mm, l'acier 8 mm et l'aluminium 12 mm, à 800-3000 coups par minute.",
+          "meta_keywords": "scie sauteuse, scie sauteuse 570 W, TS206656, scie sauteuse TOTAL, scie sauteuse bricoleur",
+          "meta_title": "Scie sauteuse TOTAL 570 W 65 mm TS206656",
+          "name": "Scie sauteuse TOTAL 570 W 65 mm TS206656",
+          "short_description": "Scie sauteuse TOTAL 570 W, coupe le bois jusqu'à 65 mm, l'acier 8 mm et l'aluminium 12 mm, vitesse variable 800-3000 coups par minute."
+        }
+      },
+      "sku": "totaloutillage-18859",
+      "totaloutillage_id": 18859
+    },
+    {
+      "sku": "totaloutillage-18854",
+      "totaloutillage_id": 18854,
+      "locales": {
+        "ar": {
+          "name": "منشار أركت 400 واط 55 مم",
+          "short_description": "منشار أركت 400 واط 55 مم: الجهد 220-240 فولط ~ 50/60 هرتز، قوة الدخل 400 واط، سرعة بدون حمل 800-3000 دورة في الدقيقة، قدرة قطع خشب 55 مم وفولاذ 3 مم.",
+          "description": "منشار أركت 400 واط لقطع مستقيمة ومنحنية في الخشب والفولاذ.\n\nالمواصفات:\n- الجهد: 220-240 فولط ~ 50/60 هرتز\n- قوة الدخل: 400 واط\n- السرعة بدون حمل: 800-3000 دورة في الدقيقة\n- قدرة القطع: خشب 55 مم، فولاذ 3 مم\n\nمنشار أركت كهربائي لأعمال النجارة والقطع في الورشة.",
+          "meta_title": "منشار أركت 400 واط 55 مم",
+          "meta_description": "منشار أركت 400 واط 55 مم، 800-3000 دورة في الدقيقة، قطع خشب 55 مم وفولاذ 3 مم.",
+          "meta_keywords": "منشار أركت, منشار أركت 400 واط, منشار أركت كهربائي, منشار خشب, منشار أركت 55 مم"
+        },
+        "en": {
+          "name": "400 W 55 mm Jigsaw",
+          "short_description": "400 W 55 mm jigsaw: voltage 220-240 V ~ 50/60 Hz, input power 400 W, no-load speed 800-3000 rpm, cutting capacity wood 55 mm and steel 3 mm.",
+          "description": "400 W jigsaw for straight and curved cuts in wood and steel.\n\nSpecifications:\n- Voltage: 220-240 V ~ 50/60 Hz\n- Input power: 400 W\n- No-load speed: 800-3000 rpm\n- Cutting capacity: wood 55 mm, steel 3 mm\n\nAn electric jigsaw for joinery and cutting work in the workshop.",
+          "meta_title": "400 W 55 mm Jigsaw",
+          "meta_description": "400 W 55 mm jigsaw, 800-3000 rpm, wood 55 mm and steel 3 mm cut.",
+          "meta_keywords": "jigsaw, 400 W jigsaw, electric jigsaw, wood saw, 55 mm jigsaw"
+        },
+        "fr": {
+          "name": "Scie sauteuse 400 W 55 mm",
+          "short_description": "Scie sauteuse 400 W 55 mm : tension 220-240 V ~ 50/60 Hz, puissance d’entrée 400 W, vitesse à vide 800-3000/min, capacité de coupe bois 55 mm et acier 3 mm.",
+          "description": "Scie sauteuse 400 W pour des coupes droites et courbes dans le bois et l’acier.\n\nCaractéristiques :\n- Tension : 220-240 V ~ 50/60 Hz\n- Puissance d’entrée : 400 W\n- Vitesse à vide : 800-3000/min\n- Capacité de coupe : bois 55 mm, acier 3 mm\n\nUne scie sauteuse électrique pour la menuiserie et les découpes à l’atelier.",
+          "meta_title": "Scie sauteuse 400 W 55 mm",
+          "meta_description": "Scie sauteuse 400 W 55 mm, 800-3000/min, coupe bois 55 mm et acier 3 mm.",
+          "meta_keywords": "scie sauteuse, scie sauteuse 400 W, scie sauteuse électrique, scie bois, scie sauteuse 55 mm"
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-18824",
+      "totaloutillage_id": 18824,
+      "locales": {
+        "ar": {
+          "name": "جلاخة مثقاب صغيرة 130 واط 3.2 مم",
+          "short_description": "جلاخة مثقاب صغيرة 130 واط 3.2 مم مع 100 ملحق: الجهد 220-240 فولط ~ 50/60 هرتز، قوة الدخل 130 واط، مقاس المقبض 3.2 مم، تحكم في السرعة متغير، مع عمود مرن واحد و100 ملحق.",
+          "description": "جلاخة مثقاب صغيرة 130 واط 3.2 مم للطحن والثقب والتلميع والنقش الدقيق.\n\nالمواصفات:\n- الجهد: 220-240 فولط ~ 50/60 هرتز\n- قوة الدخل: 130 واط\n- مقاس المقبض: 3.2 مم\n- تحكم في السرعة متغير\n- مع عمود مرن واحد\n- مع 100 ملحق\n\nأداة دوارة متعددة الاستعمالات للأعمال الدقيقة والمفصلة.",
+          "meta_title": "جلاخة مثقاب صغيرة 130 واط 3.2 مم",
+          "meta_description": "جلاخة مثقاب صغيرة 130 واط 3.2 مم، 100 ملحق، سرعة متغيرة، عمود مرن.",
+          "meta_keywords": "جلاخة صغيرة, مثقاب صغير, أداة دوارة, جلاخة صغيرة 130 واط, أداة دقيقة"
+        },
+        "en": {
+          "name": "130 W 3.2 mm Mini Grinder Drill",
+          "short_description": "130 W 3.2 mm mini grinder drill with 100 accessories: voltage 220-240 V ~ 50/60 Hz, input power 130 W, collet size 3.2 mm, variable speed control, with 1 flexible shaft and 100 accessories.",
+          "description": "130 W 3.2 mm mini grinder drill for precision grinding, drilling, polishing and engraving.\n\nSpecifications:\n- Voltage: 220-240 V ~ 50/60 Hz\n- Input power: 130 W\n- Collet size: 3.2 mm\n- Variable speed control\n- With 1 flexible shaft\n- With 100 accessories\n\nA versatile rotary tool for fine, detailed work.",
+          "meta_title": "130 W 3.2 mm Mini Grinder Drill",
+          "meta_description": "130 W 3.2 mm mini grinder drill, 100 accessories, variable speed, flexible shaft.",
+          "meta_keywords": "mini grinder, mini drill, rotary tool, 130 W mini grinder, precision tool"
+        },
+        "fr": {
+          "name": "Mini meuleuse perceuse 130 W 3,2 mm",
+          "short_description": "Mini meuleuse perceuse 130 W 3,2 mm avec 100 accessoires : tension 220-240 V ~ 50/60 Hz, puissance d’entrée 130 W, taille de la pince 3,2 mm, contrôle de vitesse variable, avec 1 arbre flexible et 100 accessoires.",
+          "description": "Mini meuleuse perceuse 130 W 3,2 mm pour le meulage, le perçage, le polissage et la gravure de précision.\n\nCaractéristiques :\n- Tension : 220-240 V ~ 50/60 Hz\n- Puissance d’entrée : 130 W\n- Taille de la pince : 3,2 mm\n- Contrôle de vitesse variable\n- Avec 1 arbre flexible\n- Avec 100 accessoires\n\nUn outil rotatif polyvalent pour les travaux fins et détaillés.",
+          "meta_title": "Mini meuleuse perceuse 130 W 3,2 mm",
+          "meta_description": "Mini meuleuse perceuse 130 W 3,2 mm, 100 accessoires, vitesse variable, arbre flexible.",
+          "meta_keywords": "mini meuleuse, mini perceuse, outil rotatif, mini meuleuse 130 W, outil de précision"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "بطارية ليثيوم أيون TOTAL 20 فولط 2.0 أمبير ساعة (TFBLI2001)، بطارية احتياطية لمنصة TOTAL P20S 20 فولط: تناسب كل الأدوات اللاسلكية من نفس المنصة — مثاقب، ومفكات، وجلاخات، ومفاتيح صدم وغيرها. منصة بطارية واحدة لكل أدواتك.\n\nبطارية احتياطية تتيح لك مواصلة العمل بينما تشحن الأخرى، أو استبدال بطارية قديمة دون شراء أداة جديدة.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TFBLI2001\n- الجهد: 20 فولط\n- السعة: 2.0 أمبير ساعة\n- التقنية: ليثيوم أيون\n- التوافق: أدوات TOTAL P20S 20 فولط",
+          "meta_description": "بطارية ليثيوم أيون TOTAL 20 فولط 2.0 أمبير ساعة TFBLI2001، متوافقة مع كل أدوات TOTAL P20S 20 فولط.",
+          "meta_keywords": "بطارية ليثيوم أيون, بطارية 20 فولط, TFBLI2001, بطارية TOTAL, بطارية أدوات لاسلكية",
+          "meta_title": "بطارية ليثيوم أيون TOTAL 20 فولط 2.0 أمبير ساعة TFBLI2001",
+          "name": "بطارية ليثيوم أيون TOTAL 20 فولط 2.0 أمبير ساعة TFBLI2001",
+          "short_description": "بطارية ليثيوم أيون TOTAL 20 فولط 2.0 أمبير ساعة (TFBLI2001)، متوافقة مع كل أدوات TOTAL P20S 20 فولط اللاسلكية."
+        },
+        "en": {
+          "description": "The TOTAL 20 V 2.0 Ah lithium-ion battery (TFBLI2001) is the spare battery for the TOTAL P20S 20 V platform: it fits every cordless tool in the range — drills, screwdrivers, grinders, impact wrenches and more. One battery platform for all your tools.\n\nA spare battery lets you keep working while the other one charges, or replace a worn battery without buying a new tool.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TFBLI2001\n- Voltage: 20 V\n- Capacity: 2.0 Ah\n- Technology: Lithium-ion\n- Compatibility: TOTAL P20S 20 V tools",
+          "meta_description": "TOTAL 20 V 2.0 Ah lithium-ion battery TFBLI2001, fits all TOTAL P20S 20 V cordless tools.",
+          "meta_keywords": "lithium-ion battery, 20 V battery, TFBLI2001, TOTAL battery, cordless tool battery",
+          "meta_title": "TOTAL Lithium-Ion Battery 20 V 2.0 Ah TFBLI2001",
+          "name": "TOTAL Lithium-Ion Battery 20 V 2.0 Ah TFBLI2001",
+          "short_description": "TOTAL 20 V 2.0 Ah lithium-ion battery (TFBLI2001), compatible with all TOTAL P20S 20 V cordless tools."
+        },
+        "fr": {
+          "description": "La batterie lithium-ion TOTAL 20 V 2,0 Ah (TFBLI2001) est la batterie de rechange de la plateforme TOTAL P20S 20 V : elle s'adapte à tous les outils sans fil de la gamme — perceuses, visseuses, meuleuses, clés à chocs et autres. Une seule plateforme de batteries pour tout votre parc d'outils.\n\nUne batterie de rechange permet de continuer à travailler pendant que l'autre se recharge, ou de remplacer une batterie usée sans racheter l'outil.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : TFBLI2001\n- Tension : 20 V\n- Capacité : 2,0 Ah\n- Technologie : lithium-ion\n- Compatibilité : outils TOTAL P20S 20 V",
+          "meta_description": "Batterie lithium-ion TOTAL 20 V 2,0 Ah TFBLI2001, compatible avec tous les outils sans fil TOTAL P20S 20 V.",
+          "meta_keywords": "batterie lithium-ion, batterie 20 V, TFBLI2001, batterie TOTAL, batterie outil sans fil",
+          "meta_title": "Batterie lithium-ion TOTAL 20 V 2,0 Ah TFBLI2001",
+          "name": "Batterie lithium-ion TOTAL 20 V 2,0 Ah TFBLI2001",
+          "short_description": "Batterie lithium-ion TOTAL 20 V 2,0 Ah (TFBLI2001), compatible avec tous les outils sans fil TOTAL P20S 20 V."
+        }
+      },
+      "sku": "totaloutillage-18777",
+      "totaloutillage_id": 18777
+    },
+    {
+      "sku": "totaloutillage-18765",
+      "totaloutillage_id": 18765,
+      "locales": {
+        "ar": {
+          "name": "مفتاح صدمات ليثيوم أيون 20 فولط 2 أمبير ساعة وبطاريتين",
+          "short_description": "مفتاح صدمات ليثيوم أيون 20 فولط 2 أمبير ساعة مع بطاريتين: سرعة بدون حمل 0-1300/0-2100 دورة في الدقيقة، معدل الصدمات 0-2000/0-3300 نبضة في الدقيقة، عزم أقصى 300 نيوتن متر، مربع القيادة 1/2 بوصة، أبعاد 36 سم × 21 سم × 10 سم، بطاريتان ليثيوم أيون 20 فولط 2.0 أمبير ساعة، شاحن واحد ساعة واحدة، فولط الشاحن 100-240 فولط ~ 50/60 هرتز، وزن 3 كغ. يناسب بطارية 2.0 أمبير ساعة وبطارية 4.0 أمبير ساعة.",
+          "description": "مفتاح صدمات ليثيوم أيون 20 فولط لربط وفك الصواميل والبراغي بقوة، في الميكانيكا وموقع العمل.\n\nالمواصفات:\n- الجهد: 20 فولط\n- السرعة بدون حمل: 0-1300/0-2100 دورة في الدقيقة\n- معدل الصدمات: 0-2000/0-3300 نبضة في الدقيقة\n- العزم الأقصى: 300 نيوتن متر\n- مربع القيادة: 1/2 بوصة\n- الأبعاد: 36 سم × 21 سم × 10 سم\n- البطارية: بطاريتان ليثيوم أيون 20 فولط 2.0 أمبير ساعة\n- الشاحن: شاحن واحد ساعة واحدة\n- فولط الشاحن: 100-240 فولط ~ 50/60 هرتز\n- الوزن: 3 كغ\n- يناسب بطارية 2.0 أمبير ساعة وبطارية 4.0 أمبير ساعة\n\nمفتاح صدمات قوي يعمل بالبطارية للربط الثقيل.",
+          "meta_title": "مفتاح صدمات ليثيوم أيون 20 فولط 2 أمبير ساعة وبطاريتين",
+          "meta_description": "مفتاح صدمات ليثيوم أيون 20 فولط، عزم 300 نيوتن متر، بطاريتان 2.0 أمبير ساعة، شاحن ساعة واحدة.",
+          "meta_keywords": "مفتاح صدمات, مفتاح صدمات 20 فولط, مفتاح صدمات ليثيوم أيون, مفتاح صدمات 300 نيوتن متر, مفتاح صدمات لاسلكي"
+        },
+        "en": {
+          "name": "20 V 2 Ah Li-ion Impact Wrench with 2 Batteries",
+          "short_description": "20 V 2 Ah Li-ion impact wrench with 2 batteries: no-load speed 0-1300/0-2100 rpm, impact rate 0-2000/0-3300 bpm, maximum torque 300 Nm, drive square 1/2″, dimensions 36 cm x 21 cm x 10 cm, 2 lithium-ion batteries 20 V 2.0 Ah, 1 one-hour charger, charger volts 100-240 V ~ 50/60 Hz, weight 3 kg. Fits a 2.0 Ah battery and a 4.0 Ah battery.",
+          "description": "20 V Li-ion impact wrench for tightening and loosening nuts and bolts with force, in mechanical work and on site.\n\nSpecifications:\n- Voltage: 20 V\n- No-load speed: 0-1300/0-2100 rpm\n- Impact rate: 0-2000/0-3300 bpm\n- Maximum torque: 300 Nm\n- Drive square: 1/2″\n- Dimensions: 36 cm x 21 cm x 10 cm\n- Battery: 2 lithium-ion batteries 20 V 2.0 Ah\n- Charger: 1 one-hour charger\n- Charger volts: 100-240 V ~ 50/60 Hz\n- Weight: 3 kg\n- Fits a 2.0 Ah battery and a 4.0 Ah battery\n\nA powerful battery impact wrench for heavy fastening.",
+          "meta_title": "20 V 2 Ah Li-ion Impact Wrench with 2 Batteries",
+          "meta_description": "20 V Li-ion impact wrench, 300 Nm torque, 2 batteries 2.0 Ah, 1-hour charger.",
+          "meta_keywords": "impact wrench, 20 V impact wrench, Li-ion impact wrench, 300 Nm impact wrench, cordless impact wrench"
+        },
+        "fr": {
+          "name": "Clé à choc Li-ion 20 V 2 Ah 2 batteries",
+          "short_description": "Clé à choc Li-ion 20 V 2 Ah avec 2 batteries : vitesse à vide 0-1300/0-2100 min⁻¹, taux d’impact 0-2000/0-3300 bpm, couple maximal 300 Nm, carré d’entraînement 1/2″, dimensions 36 cm x 21 cm x 10 cm, 2 batteries lithium-ion 20 V 2,0 Ah, 1 chargeur 1 heure, volts du chargeur 100-240 V ~ 50/60 Hz, poids 3 kg. Convient avec une batterie de 2,0 Ah et une batterie de 4,0 Ah.",
+          "description": "Clé à choc Li-ion 20 V pour serrer et desserrer les écrous et les boulons avec force, en mécanique et sur chantier.\n\nCaractéristiques :\n- Tension : 20 V\n- Vitesse à vide : 0-1300/0-2100 min⁻¹\n- Taux d’impact : 0-2000/0-3300 bpm\n- Couple maximal : 300 Nm\n- Carré d’entraînement : 1/2″\n- Dimensions : 36 cm x 21 cm x 10 cm\n- Batterie : 2 batteries lithium-ion 20 V 2,0 Ah\n- Chargeur : 1 chargeur 1 heure\n- Volts du chargeur : 100-240 V ~ 50/60 Hz\n- Poids : 3 kg\n- Convient avec une batterie de 2,0 Ah et une batterie de 4,0 Ah\n\nUne clé à choc puissante sur batterie pour les gros serrages.",
+          "meta_title": "Clé à choc Li-ion 20 V 2 Ah 2 batteries",
+          "meta_description": "Clé à choc Li-ion 20 V, couple 300 Nm, 2 batteries 2,0 Ah, chargeur 1 heure.",
+          "meta_keywords": "clé à choc, clé à choc 20 V, clé à choc lithium-ion, clé à choc 300 Nm, clé à choc sans fil"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مثقاب مفك لاسلكي TOTAL 12 فولط مع بطاريتين (TDLI12325)، صغير وخفيف، مثالي للبيت والأشغال الصغيرة: تركيب الأثاث، وتعليق الرفوف والستائر والمفصلات، وثقب الخشب والمعدن الرقيق.\n\nبسرعتين: بطيئة (0-400 دورة في الدقيقة) للربط، وسريعة (0-1500 دورة في الدقيقة) للثقب. عزمه يصل إلى 20 نيوتن متر، ومصباح مدمج يضيء منطقة العمل. مع بطاريتين، تشحن واحدة بينما تعمل بالأخرى.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TDLI12325\n- الجهد: 12 فولط\n- السرعات بدون حمل: 0-400 / 0-1500 دورة في الدقيقة\n- أقصى عزم: 20 نيوتن متر\n- الإضاءة: مصباح عمل مدمج\n- في العلبة: المثقاب، بطاريتان 1.5 أمبير ساعة، شاحن، ورأس Cr-V بطول 65 مم، في حقيبة بلاستيكية",
+          "meta_description": "مثقاب مفك لاسلكي TOTAL 12 فولط TDLI12325، عزم 20 نيوتن متر، مع بطاريتين 1.5 أمبير ساعة وشاحن وحقيبة.",
+          "meta_keywords": "مثقاب مفك لاسلكي, مثقاب 12 فولط, TDLI12325, مثقاب TOTAL, مثقاب مفك بطاريتين",
+          "meta_title": "مثقاب مفك لاسلكي TOTAL 12 فولط، بطاريتان TDLI12325",
+          "name": "مثقاب مفك لاسلكي TOTAL 12 فولط، بطاريتان TDLI12325",
+          "short_description": "مثقاب مفك لاسلكي TOTAL 12 فولط (TDLI12325) بسرعتين وعزم 20 نيوتن متر، مع بطاريتين 1.5 أمبير ساعة وشاحن ومصباح عمل."
+        },
+        "en": {
+          "description": "The TOTAL 12 V cordless drill driver with 2 batteries (TDLI12325) is compact and light, ideal for the home and small jobs: assembling furniture, fitting shelves, curtain rods and hinges, drilling wood and thin metal.\n\nIt has 2 speeds: a slow one (0-400 rpm) for driving screws, and a fast one (0-1500 rpm) for drilling. Its torque reaches 20 Nm, and a built-in lamp lights the work area. With 2 batteries, one charges while you work with the other.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TDLI12325\n- Voltage: 12 V\n- No-load speeds: 0-400 / 0-1500 rpm\n- Maximum torque: 20 Nm\n- Lighting: built-in work lamp\n- In the box: the drill, 2 batteries 1.5 Ah, 1 charger and 1 Cr-V 65 mm bit, in a plastic case",
+          "meta_description": "TOTAL 12 V cordless drill driver TDLI12325, 20 Nm torque, with two 1.5 Ah batteries, charger and case.",
+          "meta_keywords": "cordless drill driver, 12 V drill, TDLI12325, TOTAL drill, drill driver 2 batteries",
+          "meta_title": "TOTAL Cordless Drill Driver 12 V, 2 Batteries TDLI12325",
+          "name": "TOTAL Cordless Drill Driver 12 V, 2 Batteries TDLI12325",
+          "short_description": "TOTAL 12 V cordless drill driver (TDLI12325) with 2 speeds and 20 Nm torque, two 1.5 Ah batteries, charger and built-in work lamp."
+        },
+        "fr": {
+          "description": "La perceuse visseuse sans fil TOTAL 12 V avec 2 batteries (TDLI12325) est compacte et légère, idéale pour la maison et les petits chantiers : montage de meubles, pose d'étagères, de tringles et de charnières, perçage du bois et du métal fin.\n\nElle a 2 vitesses : une lente (0-400 tr/min) pour le vissage, et une rapide (0-1500 tr/min) pour le perçage. Son couple atteint 20 Nm, et une lampe intégrée éclaire la zone de travail. Avec 2 batteries, l'une se recharge pendant que vous travaillez avec l'autre.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : TDLI12325\n- Tension : 12 V\n- Vitesses à vide : 0-400 / 0-1500 tr/min\n- Couple maximal : 20 Nm\n- Éclairage : lampe de travail intégrée\n- Dans la boîte : la perceuse, 2 batteries 1,5 Ah, 1 chargeur et 1 embout Cr-V de 65 mm, dans une mallette en plastique",
+          "meta_description": "Perceuse visseuse sans fil TOTAL 12 V TDLI12325, couple 20 Nm, avec deux batteries 1,5 Ah, chargeur et mallette.",
+          "meta_keywords": "perceuse visseuse sans fil, perceuse 12 V, TDLI12325, perceuse TOTAL, perceuse visseuse 2 batteries",
+          "meta_title": "Perceuse visseuse sans fil TOTAL 12 V, 2 batteries TDLI12325",
+          "name": "Perceuse visseuse sans fil TOTAL 12 V, 2 batteries TDLI12325",
+          "short_description": "Perceuse visseuse sans fil TOTAL 12 V (TDLI12325), 2 vitesses, couple 20 Nm, avec deux batteries 1,5 Ah, chargeur et lampe de travail."
+        }
+      },
+      "sku": "totaloutillage-18756",
+      "totaloutillage_id": 18756
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مسدس طلاء كهربائي TOTAL (TT5006): اطلِ بسرعة ونظافة\n\nمسدس الطلاء TOTAL TT5006 يرش حتى 850 مل من الطلاء في الدقيقة بمحرك 550 واط. خزانه بسعة 800 مل يتيح لك الطلاء طويلا دون إعادة التعبئة.\n\nيأتي مع كوب لقياس لزوجة الطلاء، وإبرة لتنظيف الفوهة، وحزام كتف لحمل الجهاز دون تعب.\n\nالاستخدامات الشائعة:\n- الجدران والأسوار والبوابات\n- الأثاث والأبواب والنوافذ\n- الورنيش والدهانات الخشبية\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TT5006\n- القوة: 550 واط\n- أقصى تدفق: 850 مل في الدقيقة\n- ضغط الرش: 0.1 إلى 0.2 بار\n- الخزان: 800 مل\n- مرفق معه: كوب لزوجة، إبرة تنظيف الفوهة، حزام كتف\n\nنصيحة: خفف الطلاء وتحقق من لزوجته بالكوب المرفق قبل البدء، ثم جرب على قطعة كرتون.",
+          "meta_description": "مسدس طلاء كهربائي TOTAL TT5006 بقوة 550 واط وخزان 800 مل، تدفق حتى 850 مل في الدقيقة.",
+          "meta_keywords": "مسدس طلاء كهربائي, مسدس طلاء 550 واط, TT5006, مسدس TOTAL, مسدس طلاء 800 مل",
+          "meta_title": "مسدس طلاء كهربائي TOTAL 550 واط 800 مل TT5006",
+          "name": "مسدس طلاء كهربائي TOTAL 550 واط 800 مل TT5006",
+          "short_description": "مسدس طلاء كهربائي TOTAL 550 واط (TT5006) بتدفق حتى 850 مل في الدقيقة وخزان 800 مل، مع كوب لزوجة وإبرة تنظيف وحزام كتف."
+        },
+        "en": {
+          "description": "The TOTAL electric paint spray gun (TT5006): paint fast and cleanly\n\nThe TOTAL TT5006 paint spray gun sprays up to 850 ml of paint per minute with a 550 W motor. Its 800 ml tank lets you paint for a long time without refilling.\n\nIt comes with a cup for measuring paint viscosity, a needle for cleaning the nozzle, and a shoulder strap for carrying the tool without fatigue.\n\nCommon uses:\n- Walls, fences and gates\n- Furniture, doors and shutters\n- Varnish and wood stain\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TT5006\n- Power: 550 W\n- Maximum flow: 850 ml/min\n- Spray pressure: 0.1 to 0.2 bar\n- Tank: 800 ml\n- Supplied with: viscosity cup, nozzle cleaning needle, shoulder strap\n\nTip: thin the paint and check its viscosity with the supplied cup before starting, then test on a piece of cardboard.",
+          "meta_description": "TOTAL TT5006 electric paint spray gun, 550 W, 800 ml tank, flow up to 850 ml per minute.",
+          "meta_keywords": "electric paint spray gun, 550 W spray gun, TT5006, TOTAL spray gun, 800 ml paint sprayer",
+          "meta_title": "TOTAL Electric Paint Spray Gun 550 W 800 ml TT5006",
+          "name": "TOTAL Electric Paint Spray Gun 550 W 800 ml TT5006",
+          "short_description": "TOTAL 550 W electric paint spray gun (TT5006), flow up to 850 ml/min, 800 ml tank, with viscosity cup, cleaning needle and shoulder strap."
+        },
+        "fr": {
+          "description": "Le pistolet à peinture électrique TOTAL (TT5006) : peindre vite et proprement\n\nLe pistolet à peinture TOTAL TT5006 projette jusqu'à 850 ml de peinture par minute avec un moteur de 550 W. Son réservoir de 800 ml permet de peindre longtemps sans remplir.\n\nIl est livré avec une coupe pour mesurer la viscosité de la peinture, une aiguille pour nettoyer la buse et une bandoulière pour porter l'appareil sans fatigue.\n\nUsages courants :\n- Murs, clôtures et portails\n- Meubles, portes et volets\n- Vernis et lasures sur le bois\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : TT5006\n- Puissance : 550 W\n- Débit max : 850 ml/min\n- Pression de pulvérisation : 0,1 à 0,2 bar\n- Réservoir : 800 ml\n- Fourni avec : coupe de viscosité, aiguille de nettoyage de buse, bandoulière\n\nConseil : diluez la peinture et vérifiez sa viscosité avec la coupe fournie avant de commencer, puis faites un essai sur un carton.",
+          "meta_description": "Pistolet à peinture électrique TOTAL TT5006 550 W, réservoir 800 ml, débit jusqu'à 850 ml/min.",
+          "meta_keywords": "pistolet à peinture électrique, pistolet à peinture 550 W, TT5006, pistolet TOTAL, pistolet à peinture 800 ml",
+          "meta_title": "Pistolet à peinture électrique TOTAL 550 W 800 ml TT5006",
+          "name": "Pistolet à peinture électrique TOTAL 550 W 800 ml TT5006",
+          "short_description": "Pistolet à peinture électrique TOTAL 550 W (TT5006), débit jusqu'à 850 ml/min, réservoir 800 ml, avec coupe de viscosité, aiguille de nettoyage et bandoulière."
+        }
+      },
+      "sku": "totaloutillage-18694",
+      "totaloutillage_id": 18694
+    }
+  ]
+}

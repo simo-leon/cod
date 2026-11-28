@@ -1,0 +1,1513 @@
+{
+  "chunk": 10,
+  "source_batches": [
+    "bulk-046",
+    "bulk-047",
+    "bulk-048",
+    "bulk-049",
+    "bulk-050"
+  ],
+  "count": 50,
+  "products": [
+    {
+      "locales": {
+        "ar": {
+          "description": "وحدة حماية وإدارة بطارية ليثيوم 3S 40 أمبير، مصممة لبطاريات الليثيوم أيون 18650 بجهد 3.6 إلى 3.7 فولط، مركبة من 3 خلايا على التوالي (3S)، بجهد اسمي حوالي 11.1 فولط وجهد شحن أقصى 12.6 فولط.\n\nتحمي الوحدة البطارية أثناء الشحن والتفريغ من الأعطاب الكهربائية الرئيسية: الشحن الزائد، والتفريغ الزائد، والتيار الزائد، والقصر. وتضم أيضا وظيفة موازنة الخلايا التي تحد من فروق الجهد بين الخلايا الثلاث أثناء الشحن.\n\nبتيار تفريغ يصل إلى 40 أمبير، تناسب هذه الوحدة البطاريات المستعملة مع المحركات والأدوات الكهربائية ومشاريع اصنعها بنفسك والأنظمة التي تعمل بخلايا 18650 والتطبيقات الأخرى التي تحتاج تيارا مرتفعا نسبيا.\n\nالمواصفات:\n- النوع: وحدة حماية وإدارة بطارية ليثيوم BMS\n- تكوين البطارية: 3S، ثلاث خلايا على التوالي\n- نوع البطارية: ليثيوم أيون 18650\n- الجهد الاسمي للحزمة: 11.1 فولط\n- جهد الشحن الأقصى: 12.6 فولط\n- تيار التفريغ المستمر الأقصى: 40 أمبير\n- تيار الشحن المستمر الأقصى: 20 أمبير\n- موازنة الخلايا: نعم\n- الحماية من الشحن الزائد: نعم\n- الحماية من التفريغ الزائد: نعم\n- الحماية من التيار الزائد: نعم\n- الحماية من القصر: نعم\n- المادة: لوحة دارة مطبوعة PCB\n- اللون: أخضر\n\nالتوصيل:\n- B-: الطرف السالب العام للبطارية\n- B1: التوصيل بين الخلية 1 والخلية 2\n- B2: التوصيل بين الخلية 2 والخلية 3\n- B+: الطرف الموجب العام للبطارية\n- P+ و P-: المخرج نحو الحمل وتوصيل الشاحن، حسب العلامات الموجودة على اللوحة\n\nلحزمة 3S مكونة من خلايا 3.7 فولط: 3 × 3.7 فولط = 11.1 فولط اسمي، وعند الشحن الكامل: 3 × 4.2 فولط = 12.6 فولط كحد أقصى. ينصح باستعمال خلايا من نفس النوع وبسعة متقاربة وبمستوى شحن قريب قبل تجميعها على التوالي.\n\nتنبيه: هذه الوحدة وحدة حماية وموازنة، ولا تعوض شاحن ليثيوم مناسبا. لشحن الحزمة، استعمل شاحن ليثيوم أيون 3S بقدرة 12.6 فولط مناسبا.",
+          "meta_description": "وحدة BMS 3S 40 أمبير لحماية وإدارة بطاريات الليثيوم أيون 18650 من 3 خلايا، 11.1 فولط، مع موازنة الخلايا وحماية من الشحن الزائد والتفريغ الزائد والقصر.",
+          "meta_keywords": "وحدة حماية بطارية, BMS 3S, بطارية ليثيوم 18650, موازنة خلايا, حماية بطارية 40 أمبير",
+          "meta_title": "وحدة حماية بطارية ليثيوم 3S 40 أمبير – موازنة خلايا – 18650",
+          "name": "وحدة حماية وإدارة بطارية ليثيوم 3S 40 أمبير",
+          "short_description": "وحدة حماية وإدارة BMS 3S بتيار تفريغ يصل إلى 40 أمبير لبطاريات الليثيوم أيون 18650 من 3 خلايا، بجهد اسمي 11.1 فولط وجهد شحن أقصى 12.6 فولط، مع موازنة الخلايا وحماية من الشحن الزائد والتفريغ الزائد والتيار الزائد والقصر."
+        },
+        "en": {
+          "description": "This 3S 40A BMS module is a protection and management circuit for Li-ion 18650 lithium batteries of 3.6 to 3.7V, assembled as 3 cells in series (3S), with a nominal voltage of about 11.1V and a maximum charge voltage of 12.6V.\n\nIt protects the battery during charge and discharge against the main electrical faults: overcharge, over-discharge, overcurrent and short circuit. This version also includes a cell balancing function, which limits voltage differences between the three cells during charging.\n\nWith a discharge current of up to 40A, this BMS suits batteries used with motors, power tools, DIY projects, systems powered by 18650 cells and other applications that need a relatively high current.\n\nSpecifications:\n- Type: BMS lithium battery protection circuit\n- Battery configuration: 3S, 3 cells in series\n- Battery type: Li-ion 18650\n- Nominal pack voltage: 11.1V\n- Maximum charge voltage: 12.6V\n- Maximum continuous discharge current: 40A\n- Maximum continuous charge current: 20A\n- Cell balancing: yes\n- Overcharge protection: yes\n- Over-discharge protection: yes\n- Overcurrent protection: yes\n- Short-circuit protection: yes\n- Material: PCB\n- Colour: green\n\nWiring:\n- B-: general negative terminal of the battery\n- B1: connection between cell 1 and cell 2\n- B2: connection between cell 2 and cell 3\n- B+: general positive terminal of the battery\n- P+ and P-: output to the load and charger connection, as marked on the board\n\nFor a 3S pack made of 3.7V cells: 3 x 3.7V = 11.1V nominal, and at full charge: 3 x 4.2V = 12.6V maximum. It is recommended to use cells of the same type, similar capacity and a similar charge level before assembling them in series.\n\nNote: this module is a protection and balancing BMS. It does not replace a suitable lithium charger. To charge the pack, use an appropriate 3S Li-ion 12.6V charger.",
+          "meta_description": "3S 40A BMS module to protect and manage 3-cell Li-ion 18650 battery packs, 11.1V, with cell balancing and protection against overcharge, over-discharge and short circuit.",
+          "meta_keywords": "BMS module, 3S BMS, 18650 lithium battery, battery protection, cell balancing",
+          "meta_title": "3S 40A BMS Lithium Battery Protection Module – 3 Cells – 18650",
+          "name": "3S 40A BMS Lithium Battery Protection Module – 3 Cells",
+          "short_description": "A 3S 40A BMS protection and management module for 3-cell Li-ion 18650 lithium batteries, with a nominal voltage of 11.1V and a maximum charge voltage of 12.6V, cell balancing and protection against overcharge, over-discharge, overcurrent and short circuit."
+        },
+        "fr": {
+          "description": "Ce module BMS 3S 40A est un circuit de protection et de gestion destiné aux batteries lithium Li-ion 18650 de 3,6 à 3,7 V, assemblées en 3 cellules en série (3S), soit une tension nominale d’environ 11,1 V et une tension de charge maximale de 12,6 V.\n\nIl protège la batterie pendant la charge et la décharge contre les principaux défauts électriques : surcharge, décharge excessive, surintensité et court-circuit. Cette version intègre également une fonction d’équilibrage des cellules, qui limite les différences de tension entre les trois cellules pendant la charge.\n\nGrâce à son courant de décharge pouvant atteindre 40 A, ce BMS convient notamment aux batteries utilisées avec des moteurs, des outils électriques, des projets DIY, des systèmes alimentés par des cellules 18650 et d’autres applications nécessitant un courant relativement élevé.\n\nCaractéristiques :\n- Type : BMS, circuit de protection de batterie lithium\n- Configuration de la batterie : 3S, 3 cellules en série\n- Type de batterie : lithium-ion 18650\n- Tension nominale du pack : 11,1 V\n- Tension maximale de charge : 12,6 V\n- Courant de décharge continu maximal : 40 A\n- Courant de charge continu maximal : 20 A\n- Équilibrage des cellules : oui\n- Protection contre la surcharge : oui\n- Protection contre la décharge excessive : oui\n- Protection contre la surintensité : oui\n- Protection contre les courts-circuits : oui\n- Matériau : PCB\n- Couleur : vert\n\nBranchement :\n- B- : borne négative générale de la batterie\n- B1 : connexion entre la cellule 1 et la cellule 2\n- B2 : connexion entre la cellule 2 et la cellule 3\n- B+ : borne positive générale de la batterie\n- P+ et P- : sortie vers la charge et connexion du chargeur, selon le marquage présent sur la carte\n\nPour un pack 3S constitué de cellules de 3,7 V : 3 × 3,7 V = 11,1 V nominal, et à pleine charge : 3 × 4,2 V = 12,6 V maximum. Il est recommandé d’utiliser des cellules de même type, de capacité similaire et avec un niveau de charge proche avant de les assembler en série.\n\nAttention : ce module est un BMS de protection et d’équilibrage. Il ne remplace pas un chargeur lithium adapté. Pour charger le pack, utilisez un chargeur Li-ion 3S de 12,6 V approprié.",
+          "meta_description": "Module BMS 3S 40A pour protéger et gérer les packs de batteries Li-ion 18650 de 3 cellules, 11,1 V, avec équilibrage des cellules et protection contre la surcharge, la décharge excessive et le court-circuit.",
+          "meta_keywords": "module BMS, BMS 3S, batterie lithium 18650, protection batterie, équilibrage cellules",
+          "meta_title": "Module BMS 3S 40A batterie lithium – 3 cellules – 18650",
+          "name": "Module BMS 3S 40A pour batterie lithium – 3 cellules",
+          "short_description": "Module BMS 3S 40A de protection et de gestion pour batteries lithium Li-ion 18650 de 3 cellules, tension nominale de 11,1 V et tension de charge maximale de 12,6 V, avec équilibrage des cellules et protection contre la surcharge, la décharge excessive, la surintensité et le court-circuit."
+        }
+      },
+      "microplanet_id": 50615,
+      "sku": "microplanet-50615"
+    },
+    {
+      "sku": "microplanet-42109",
+      "microplanet_id": 42109,
+      "locales": {
+        "ar": {
+          "name": "وحدة BMS 4S 40A لشحن بطاريات الليثيوم، 4 خلايا",
+          "short_description": "وحدة BMS هذه لأربع خلايا على التوالي (4S) تدعم تيار تفريغ مستمر 40A وتوفر حماية كاملة لحزمة Li-ion 14.8V (أقصى شحن 16.8V–18.1V). وتتضمن موازنة سلبية للخلايا لإطالة عمر البطارية.",
+          "description": "وحدة BMS 4S 40A لشحن بطاريات الليثيوم، 4 خلايا\n\nوحدة BMS هذه لأربع خلايا على التوالي (4S) تدعم تيار تفريغ مستمر 40A وتوفر حماية كاملة لحزمة Li-ion 14.8V (أقصى شحن 16.8V–18.1V). وتتضمن موازنة سلبية للخلايا لإطالة عمر البطارية.\n\nالخصائص التقنية:\n\nالتكوين: 4 خلايا على التوالي (3.6V / 3.7V اسمي، 16.8V كحد أقصى للشحن)\n\nتيار التفريغ المستمر: 40A (ذروة حتى 60A مع تبريد مناسب)\n\nتيار الشحن الأقصى: 20A مستمر (قابل للتعديل حسب الإصدار)\n\nتيار الموازنة: حوالي 100mA لكل خلية\n\nMOSFET: 10 ترانزستورات منخفضة المقاومة للحد من الفقد\n\nجهد الشحن الموصى به: 16.8V – 18.1V (4 × 4.2V)\n\nالحماية المدمجة: الشحن الزائد (OVP)، التفريغ الزائد (UVP)، التيار الزائد (OCP)، قصر الدائرة، عكس القطبية، الحرارة الزائدة\n\nأبعاد اللوحة: حوالي 55 × 45 × 3.4mm\n\nدرجة حرارة التشغيل: – 20 °C إلى + 60 °C\n\nالاستعمالات المعتادة:\n\nحزم Li-ion للدراجات الكهربائية والسكوتر الكهربائي والأدوات اللاسلكية\n\nالدرونات والنماذج التي تحتاج تيارات عالية\n\nطاولات الاختبار ومصادر الطاقة المحمولة\n\nأنظمة UPS وبنوك الطاقة اليدوية\n\nمشاريع أردوينو / ESP32 بتغذية 14.8V\n\nالتوصيلات / الأرجل:\n\nB–: سالب الحزمة (– الخلية 1)\n\nB1: الوصلة بين الخلية 1 والخلية 2\n\nB2: الوصلة بين الخلية 2 والخلية 3\n\nB3: الوصلة بين الخلية 3 والخلية 4\n\nB+: موجب الحزمة (+ الخلية 4)\n\nP–: خرج سالب نحو الشاحن أو الحمل (متصل عادة بـ B–)\n\nP+: خرج موجب نحو الشاحن أو الحمل (متصل عادة بـ B+)\n\nصل أسلاك B– → B1 → B2 → B3 → B+ بحزمة الخلايا الأربع، ثم صل P– / P+ بالحمل أو الشاحن. تحقق دائما من القطبية والعزل لضمان استعمال آمن.",
+          "meta_title": "وحدة BMS 4S 40A لشحن بطاريات الليثيوم، 4 خلايا",
+          "meta_description": "وحدة BMS 4S 40A لحزمة Li-ion 14.8V، مع موازنة الخلايا وحماية كاملة.",
+          "meta_keywords": "BMS، شاحن بطارية، بطارية ليثيوم، حماية البطارية"
+        },
+        "en": {
+          "name": "4S 40A BMS Lithium Battery Charger, 4 Cells",
+          "short_description": "This 4-cell series (4S) BMS module supports a continuous discharge current of 40 A and provides full protection for your 14.8 V Li-ion pack (maximum charge 16.8 V–18.1 V). It includes passive cell balancing to extend battery life.",
+          "description": "4S 40A BMS Lithium Battery Charger, 4 Cells\n\nThis 4-cell series (4S) BMS module supports a continuous discharge current of 40 A and provides full protection for your 14.8 V Li-ion pack (maximum charge 16.8 V–18.1 V). It includes passive cell balancing to extend battery life.\n\nTechnical specifications:\n\nConfiguration: 4 cells in series (3.6 V / 3.7 V nominal, 16.8 V maximum charge)\n\nContinuous discharge current: 40 A (peak up to 60 A with suitable cooling)\n\nMaximum charge current: 20 A continuous (adjustable by version)\n\nBalancing current: approx. 100 mA per cell\n\nMOSFETs: 10 low-resistance transistors to limit losses\n\nRecommended charge voltage: 16.8 V – 18.1 V (4 × 4.2 V)\n\nBuilt-in protections: overcharge (OVP), over-discharge (UVP), overcurrent (OCP), short circuit, reverse polarity, overheating\n\nPCB dimensions: approx. 55 × 45 × 3.4 mm\n\nOperating temperature: – 20 °C to + 60 °C\n\nTypical applications:\n\nLi-ion packs for e-bikes, electric scooters, cordless tools\n\nDrones and models that need high currents\n\nTest benches and portable power supplies\n\nUPS systems and DIY powerbanks\n\nArduino / ESP32 projects with 14.8 V power\n\nConnections / pinout:\n\nB–: pack negative (– of cell 1)\n\nB1: junction between cell 1 and cell 2\n\nB2: junction between cell 2 and cell 3\n\nB3: junction between cell 3 and cell 4\n\nB+: pack positive (+ of cell 4)\n\nP–: negative output to the charger or load (usually connected to B–)\n\nP+: positive output to the charger or load (usually connected to B+)\n\nConnect the B– → B1 → B2 → B3 → B+ wires to your 4-cell pack, then connect P– / P+ to the load or charger. Always check polarity and insulation to ensure safe use.",
+          "meta_title": "4S 40A BMS Lithium Battery Charger, 4 Cells",
+          "meta_description": "4S 40 A BMS module for 14.8 V Li-ion packs, with cell balancing and full protection.",
+          "meta_keywords": "BMS, battery charger, lithium battery, battery protection"
+        },
+        "fr": {
+          "name": "4S 40A BMS Chargeur de batteries lithium 4 cellules",
+          "short_description": "Ce module BMS 4 cellules en série (4S) supporte un courant de décharge continu de 40 A et assure la protection complète de votre pack Li-ion 14,8 V (charge maximum 16,8 V–18,1 V). Il intègre l’équilibrage passif des cellules pour prolonger la durée de vie de la batterie.",
+          "description": "4S 40A BMS Chargeur de batteries lithium 4 cellules\n\nCe module BMS 4 cellules en série (4S) supporte un courant de décharge continu de 40 A et assure la protection complète de votre pack Li-ion 14,8 V (charge maximum 16,8 V–18,1 V). Il intègre l’équilibrage passif des cellules pour prolonger la durée de vie de la batterie.\n\nCaractéristiques techniques :\n\nConfiguration : 4 cellules en série (3,6 V / 3,7 V nominal, 16,8 V maximum en charge)\n\nCourant de décharge continu : 40 A (pointe jusqu’à 60 A si le refroidissement est adapté)\n\nCourant de charge maximum : 20 A en continu (réglable selon la version)\n\nCourant d’équilibrage : environ 100 mA par cellule\n\nMOSFET : 10 transistors basse résistance pour limiter les pertes\n\nTension de charge recommandée : 16,8 V – 18,1 V (4 × 4,2 V)\n\nProtections intégrées : surcharge (OVP), décharge excessive (UVP), surintensité (OCP), court-circuit, inversion de polarité, surchauffe\n\nDimensions du PCB : environ 55 × 45 × 3,4 mm\n\nTempérature de fonctionnement : – 20 °C à + 60 °C\n\nApplications typiques :\n\nPacks Li-ion pour e-bike, trottinette électrique, outils sans fil\n\nDrones et modèles réduits qui ont besoin de forts courants\n\nBancs de test et alimentations portables\n\nSystèmes UPS et powerbanks DIY\n\nProjets Arduino / ESP32 avec alimentation 14,8 V\n\nConnexions / brochage :\n\nB– : négatif du pack (– de la cellule 1)\n\nB1 : jonction entre la cellule 1 et la cellule 2\n\nB2 : jonction entre la cellule 2 et la cellule 3\n\nB3 : jonction entre la cellule 3 et la cellule 4\n\nB+ : positif du pack (+ de la cellule 4)\n\nP– : sortie négative vers le chargeur ou la charge (généralement reliée à B–)\n\nP+ : sortie positive vers le chargeur ou la charge (généralement reliée à B+)\n\nBranchez d’abord les fils B– → B1 → B2 → B3 → B+ sur votre pack de 4 cellules, puis connectez P– / P+ à la charge ou au chargeur. Vérifiez toujours la polarité et l’isolation pour garantir une utilisation en toute sécurité.",
+          "meta_title": "4S 40A BMS Chargeur de batteries lithium 4 cellules",
+          "meta_description": "Module BMS 4S 40 A pour pack Li-ion 14,8 V, avec équilibrage des cellules et protection complète.",
+          "meta_keywords": "BMS, chargeur de batterie, batterie lithium, protection de batterie"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "وحدة حماية وشحن بطارية ليثيوم من 4 خلايا على التوالي (4S) بجهد 3.6 إلى 3.7 فولط مثل خلايا 18650، مزودة بدارة حماية من القصر والشحن الزائد والتفريغ الزائد والتيار الزائد عند مخرج البطارية، بتيار شحن أقصى 15 أمبير. تناسب الوحدة الجهود الاسمية 14.4 فولط (3.6 فولط × 4)، و14.8 فولط (3.7 فولط × 4)، و16.8 فولط (4.2 فولط × 4).\n\nالحماية من:\n- القصر\n- الشحن الزائد\n- التفريغ الزائد\n- التيار الزائد\n\nالمواصفات:\n- جهد كشف الشحن الزائد: 4.25 ± 0.025 فولط\n- جهد تحرير الشحن الزائد: 4.15 ± 0.05 فولط\n- جهد كشف التفريغ: 2.50 ± 0.08 فولط\n- جهد تحرير التفريغ: 3.00 ± 0.1 فولط\n- تيار التيار الزائد: 20 إلى 30 أمبير\n- تيار العمل: 15 أمبير كحد أقصى، 10 أمبير بالتبريد الطبيعي و15 أمبير مع إضافة مشتت حراري، والتيار اللحظي الأقصى 30 أمبير\n- درجة حرارة التشغيل: من -40 إلى 85 درجة مئوية\n- الأبعاد: 50 × 22 × 4 مم",
+          "meta_description": "وحدة حماية وشحن بطارية ليثيوم 4S 15 أمبير لخلايا 18650، بجهد اسمي 14.4 إلى 14.8 فولط، مع حماية من القصر والشحن الزائد والتفريغ الزائد والتيار الزائد.",
+          "meta_keywords": "وحدة حماية بطارية, BMS 4S, بطارية ليثيوم 18650, حماية بطارية 15 أمبير, شاحن بطارية ليثيوم",
+          "meta_title": "وحدة حماية بطارية ليثيوم 4S 15 أمبير – 18650 – 14.8 فولط",
+          "name": "وحدة حماية بطارية ليثيوم 4S 15 أمبير",
+          "short_description": "وحدة حماية وشحن بطارية ليثيوم من 4 خلايا على التوالي (4S) من نوع 18650 بجهد 3.6 إلى 3.7 فولط، بتيار عمل أقصى 15 أمبير، مع حماية من القصر والشحن الزائد والتفريغ الزائد والتيار الزائد."
+        },
+        "en": {
+          "description": "This lithium battery protection and charging module uses 4 cells in series (4S) of 3.6 to 3.7V, such as 18650 cells, and includes a protection circuit against short circuits, overcharge, over-discharge and overcurrent at the battery output, with a maximum charge current of 15A. The board suits nominal voltages of 14.4V (3.6V x 4), 14.8V (3.7V x 4) and 16.8V (4.2V x 4).\n\nProtection against:\n- Short circuits\n- Overcharge\n- Over-discharge\n- Overcurrent\n\nSpecifications:\n- Overcharge detection voltage: 4.25 ± 0.025V\n- Overcharge release voltage: 4.15 ± 0.05V\n- Discharge detection voltage: 2.50 ± 0.08V\n- Discharge release voltage: 3.00 ± 0.1V\n- Overcurrent: 20-30A\n- Working current: 15A maximum, 10A with natural cooling and 15A with a heatsink added, maximum instantaneous current 30A\n- Operating temperature: -40 to 85 °C\n- Size: 50 x 22 x 4 mm",
+          "meta_description": "4S 15A lithium battery protection and charging module for 18650 cells, nominal voltage 14.4 to 14.8V, with protection against short circuit, overcharge, over-discharge and overcurrent.",
+          "meta_keywords": "BMS module, 4S BMS, 18650 lithium battery, 15A battery protection, lithium battery charger",
+          "meta_title": "4S 15A BMS Lithium Battery Protection Module – 18650 – 14.8V",
+          "name": "4S 15A BMS Lithium Battery Protection Module – 4 Cells",
+          "short_description": "A 4-cell series (4S) lithium battery protection and charging module for 3.6 to 3.7V cells such as 18650, with a maximum working current of 15A and protection against short circuit, overcharge, over-discharge and overcurrent."
+        },
+        "fr": {
+          "description": "Ce module est un chargeur de batterie lithium de 4 cellules en série (4S) de 3,6 à 3,7 V, comme les 18650, équipé d’un circuit de protection contre les courts-circuits, la surcharge, la décharge excessive et la surintensité au niveau de la sortie de la batterie, avec un courant de charge maximal de 15 A. La carte est adaptée aux tensions nominales de 14,4 V (3,6 V × 4), 14,8 V (3,7 V × 4) et 16,8 V (4,2 V × 4).\n\nProtection contre :\n- Les courts-circuits\n- Les surcharges\n- Les décharges excessives\n- Les surintensités\n\nCaractéristiques :\n- Tension de détection de surcharge : 4,25 ± 0,025 V\n- Tension de libération de surcharge : 4,15 ± 0,05 V\n- Tension de détection de décharge : 2,50 ± 0,08 V\n- Tension de libération de décharge : 3,00 ± 0,1 V\n- Courant de surintensité : 20 à 30 A\n- Courant de fonctionnement : 15 A maximum, 10 A en refroidissement naturel et 15 A avec un dissipateur de chaleur ajouté, courant instantané maximal de 30 A\n- Température de fonctionnement : de -40 à 85 °C\n- Taille : 50 × 22 × 4 mm",
+          "meta_description": "Module de protection et de charge pour batterie lithium 4S 15A, cellules 18650, tension nominale de 14,4 à 14,8 V, avec protection contre les courts-circuits, la surcharge, la décharge excessive et la surintensité.",
+          "meta_keywords": "module BMS, BMS 4S, batterie lithium 18650, protection batterie 15A, chargeur batterie lithium",
+          "meta_title": "Module BMS 4S 15A batterie lithium – 18650 – 14,8 V",
+          "name": "Module BMS 4S 15A pour batterie lithium – 4 cellules",
+          "short_description": "Module de protection et de charge pour batterie lithium de 4 cellules en série (4S) de 3,6 à 3,7 V, comme les 18650, avec un courant de fonctionnement maximal de 15 A et une protection contre les courts-circuits, la surcharge, la décharge excessive et la surintensité."
+        }
+      },
+      "microplanet_id": 4099,
+      "sku": "microplanet-4099"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "وحدة حماية وشحن بطارية ليثيوم من 5 خلايا على التوالي (5S) بجهد 3.6 إلى 3.7 فولط مثل خلايا 18650، مزودة بدارة حماية من الحرارة المرتفعة والقصر والشحن الزائد والتفريغ الزائد والتيار الزائد عند مخرج البطارية، بتيار شحن أقصى 15 أمبير. تناسب الوحدة الجهود الاسمية 18 فولط (3.6 فولط × 5)، و18.5 فولط (3.7 فولط × 5)، و21 فولط (4.2 فولط × 5)، وجهد الشحن 21 فولط.\n\nالحماية من:\n- القصر\n- الشحن الزائد\n- التفريغ الزائد\n- التيار الزائد\n- الحرارة المرتفعة\n\nالمواصفات:\n- جهد الشحن: 21 فولط\n- جهد كشف الشحن الزائد: 4.25 ± 0.025 فولط\n- جهد تحرير الشحن الزائد: 4.15 ± 0.05 فولط\n- جهد كشف التفريغ: 2.50 ± 0.08 فولط\n- جهد تحرير التفريغ: 3.00 ± 0.1 فولط\n- تيار التيار الزائد: 20 إلى 30 أمبير\n- تيار العمل: 15 أمبير كحد أقصى، 10 أمبير بالتبريد الطبيعي و15 أمبير مع إضافة مشتت حراري، والتيار اللحظي الأقصى 30 أمبير\n- درجة حرارة التشغيل: من -40 إلى 85 درجة مئوية",
+          "meta_description": "وحدة حماية وشحن بطارية ليثيوم 5S 15 أمبير لخلايا 18650، بجهد اسمي 18 إلى 18.5 فولط وجهد شحن 21 فولط، مع حماية من الحرارة المرتفعة والقصر والشحن الزائد.",
+          "meta_keywords": "وحدة حماية بطارية, BMS 5S, بطارية ليثيوم 18650, حماية بطارية 15 أمبير, شاحن بطارية ليثيوم",
+          "meta_title": "وحدة حماية بطارية ليثيوم 5S 15 أمبير – 18650 – 18.5 فولط",
+          "name": "وحدة حماية بطارية ليثيوم 5S 15 أمبير",
+          "short_description": "وحدة حماية وشحن بطارية ليثيوم من 5 خلايا على التوالي (5S) من نوع 18650 بجهد 3.6 إلى 3.7 فولط، بتيار عمل أقصى 15 أمبير، مع حماية من الحرارة المرتفعة والقصر والشحن الزائد والتفريغ الزائد والتيار الزائد."
+        },
+        "en": {
+          "description": "This lithium battery protection and charging module uses 5 cells in series (5S) of 3.6 to 3.7V, such as 18650 cells, and includes a protection circuit against high temperature, short circuits, overcharge, over-discharge and overcurrent at the battery output, with a maximum charge current of 15A. The board suits nominal voltages of 18V (3.6V x 5), 18.5V (3.7V x 5) and 21V (4.2V x 5), with a charge voltage of 21V.\n\nProtection against:\n- Short circuits\n- Overcharge\n- Over-discharge\n- Overcurrent\n- High temperature\n\nSpecifications:\n- Charge voltage: 21V\n- Overcharge detection voltage: 4.25 ± 0.025V\n- Overcharge release voltage: 4.15 ± 0.05V\n- Discharge detection voltage: 2.50 ± 0.08V\n- Discharge release voltage: 3.00 ± 0.1V\n- Overcurrent: 20-30A\n- Working current: 15A maximum, 10A with natural cooling and 15A with a heatsink added, maximum instantaneous current 30A\n- Operating temperature: -40 to 85 °C",
+          "meta_description": "5S 15A lithium battery protection and charging module for 18650 cells, nominal voltage 18 to 18.5V and charge voltage 21V, with protection against high temperature, short circuit and overcharge.",
+          "meta_keywords": "BMS module, 5S BMS, 18650 lithium battery, 15A battery protection, lithium battery charger",
+          "meta_title": "5S 15A BMS Lithium Battery Protection Module – 18650 – 18.5V",
+          "name": "5S 15A BMS Lithium Battery Protection Module – 5 Cells",
+          "short_description": "A 5-cell series (5S) lithium battery protection and charging module for 3.6 to 3.7V cells such as 18650, with a maximum working current of 15A and protection against high temperature, short circuit, overcharge, over-discharge and overcurrent."
+        },
+        "fr": {
+          "description": "Ce module est un chargeur de batterie lithium de 5 cellules en série (5S) de 3,6 à 3,7 V, comme les 18650, équipé d’un circuit de protection contre la température élevée, les courts-circuits, la surcharge, la décharge excessive et la surintensité au niveau de la sortie de la batterie, avec un courant de charge maximal de 15 A. La carte est adaptée aux tensions nominales de 18 V (3,6 V × 5), 18,5 V (3,7 V × 5) et 21 V (4,2 V × 5), avec une tension de chargement de 21 V.\n\nProtection contre :\n- Les courts-circuits\n- Les surcharges\n- Les décharges excessives\n- Les surintensités\n- La température élevée\n\nCaractéristiques :\n- Tension de chargement : 21 V\n- Tension de détection de surcharge : 4,25 ± 0,025 V\n- Tension de libération de surcharge : 4,15 ± 0,05 V\n- Tension de détection de décharge : 2,50 ± 0,08 V\n- Tension de libération de décharge : 3,00 ± 0,1 V\n- Courant de surintensité : 20 à 30 A\n- Courant de fonctionnement : 15 A maximum, 10 A en refroidissement naturel et 15 A avec un dissipateur de chaleur ajouté, courant instantané maximal de 30 A\n- Température de fonctionnement : de -40 à 85 °C",
+          "meta_description": "Module de protection et de charge pour batterie lithium 5S 15A, cellules 18650, tension nominale de 18 à 18,5 V et tension de charge de 21 V, avec protection contre la température élevée, les courts-circuits et la surcharge.",
+          "meta_keywords": "module BMS, BMS 5S, batterie lithium 18650, protection batterie 15A, chargeur batterie lithium",
+          "meta_title": "Module BMS 5S 15A batterie lithium – 18650 – 18,5 V",
+          "name": "Module BMS 5S 15A pour batterie lithium – 5 cellules",
+          "short_description": "Module de protection et de charge pour batterie lithium de 5 cellules en série (5S) de 3,6 à 3,7 V, comme les 18650, avec un courant de fonctionnement maximal de 15 A et une protection contre la température élevée, les courts-circuits, la surcharge, la décharge excessive et la surintensité."
+        }
+      },
+      "microplanet_id": 20949,
+      "sku": "microplanet-20949"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "وحدة حماية وشحن بطارية ليثيوم من 6 خلايا على التوالي (6S) بجهد 3.6 إلى 3.7 فولط مثل خلايا 18650، مزودة بدارة حماية من الحرارة المرتفعة والقصر والشحن الزائد والتفريغ الزائد والتيار الزائد عند مخرج البطارية، بتيار شحن أقصى 15 أمبير. تناسب الوحدة الجهود الاسمية 21.6 فولط (3.6 فولط × 6)، و22.2 فولط (3.7 فولط × 6)، و25.2 فولط (4.2 فولط × 6)، وجهد الشحن 25.5 فولط.\n\nالحماية من:\n- القصر\n- الشحن الزائد\n- التفريغ الزائد\n- التيار الزائد\n- الحرارة المرتفعة\n\nالمواصفات:\n- جهد الشحن: 25.5 فولط\n- جهد كشف الشحن الزائد: 4.28 ± 0.05 فولط\n- جهد تحرير الشحن الزائد: 4.08 ± 0.05 فولط\n- جهد كشف التفريغ: 2.55 ± 0.08 فولط\n- جهد تحرير التفريغ: 2.9 ± 0.1 فولط\n- تيار التيار الزائد: 20 إلى 30 أمبير\n- تيار العمل: 15 أمبير كحد أقصى، 10 أمبير بالتبريد الطبيعي و15 أمبير مع إضافة مشتت حراري، والتيار اللحظي الأقصى 30 أمبير\n- درجة حرارة التشغيل: من -40 إلى 85 درجة مئوية\n- الأبعاد: 50 × 30 × 2 مم",
+          "meta_description": "وحدة حماية وشحن بطارية ليثيوم 6S 15 أمبير لخلايا 18650، بجهد اسمي 21.6 إلى 22.2 فولط وجهد شحن 25.5 فولط، مع حماية من الحرارة المرتفعة والقصر والشحن الزائد.",
+          "meta_keywords": "وحدة حماية بطارية, BMS 6S, بطارية ليثيوم 18650, حماية بطارية 15 أمبير, شاحن بطارية ليثيوم",
+          "meta_title": "وحدة حماية بطارية ليثيوم 6S 15 أمبير – 18650 – 22.2 فولط",
+          "name": "وحدة حماية بطارية ليثيوم 6S 15 أمبير",
+          "short_description": "وحدة حماية وشحن بطارية ليثيوم من 6 خلايا على التوالي (6S) من نوع 18650 بجهد 3.6 إلى 3.7 فولط، بتيار عمل أقصى 15 أمبير، مع حماية من الحرارة المرتفعة والقصر والشحن الزائد والتفريغ الزائد والتيار الزائد."
+        },
+        "en": {
+          "description": "This lithium battery protection and charging module uses 6 cells in series (6S) of 3.6 to 3.7V, such as 18650 cells, and includes a protection circuit against high temperature, short circuits, overcharge, over-discharge and overcurrent at the battery output, with a maximum charge current of 15A. The board suits nominal voltages of 21.6V (3.6V x 6), 22.2V (3.7V x 6) and 25.2V (4.2V x 6), with a charge voltage of 25.5V.\n\nProtection against:\n- Short circuits\n- Overcharge\n- Over-discharge\n- Overcurrent\n- High temperature\n\nSpecifications:\n- Charge voltage: 25.5V\n- Overcharge detection voltage: 4.28 ± 0.05V\n- Overcharge release voltage: 4.08 ± 0.05V\n- Discharge detection voltage: 2.55 ± 0.08V\n- Discharge release voltage: 2.9 ± 0.1V\n- Overcurrent: 20-30A\n- Working current: 15A maximum, 10A with natural cooling and 15A with a heatsink added, maximum instantaneous current 30A\n- Operating temperature: -40 to 85 °C\n- Dimensions: 50 x 30 x 2 mm",
+          "meta_description": "6S 15A lithium battery protection and charging module for 18650 cells, nominal voltage 21.6 to 22.2V and charge voltage 25.5V, with protection against high temperature, short circuit and overcharge.",
+          "meta_keywords": "BMS module, 6S BMS, 18650 lithium battery, 15A battery protection, lithium battery charger",
+          "meta_title": "6S 15A BMS Lithium Battery Protection Module – 18650 – 22.2V",
+          "name": "6S 15A BMS Lithium Battery Protection Module – 6 Cells",
+          "short_description": "A 6-cell series (6S) lithium battery protection and charging module for 3.6 to 3.7V cells such as 18650, with a maximum working current of 15A and protection against high temperature, short circuit, overcharge, over-discharge and overcurrent."
+        },
+        "fr": {
+          "description": "Ce module est un chargeur de batterie lithium de 6 cellules en série (6S) de 3,6 à 3,7 V, comme les 18650, équipé d’un circuit de protection contre la température élevée, les courts-circuits, la surcharge, la décharge excessive et la surintensité au niveau de la sortie de la batterie, avec un courant de charge maximal de 15 A. La carte est adaptée aux tensions nominales de 21,6 V (3,6 V × 6), 22,2 V (3,7 V × 6) et 25,2 V (4,2 V × 6), avec une tension de chargement de 25,5 V.\n\nProtection contre :\n- Les courts-circuits\n- Les surcharges\n- Les décharges excessives\n- Les surintensités\n- La température élevée\n\nCaractéristiques :\n- Tension de chargement : 25,5 V\n- Tension de détection de surcharge : 4,28 ± 0,05 V\n- Tension de libération de surcharge : 4,08 ± 0,05 V\n- Tension de détection de décharge : 2,55 ± 0,08 V\n- Tension de libération de décharge : 2,9 ± 0,1 V\n- Courant de surintensité : 20 à 30 A\n- Courant de fonctionnement : 15 A maximum, 10 A en refroidissement naturel et 15 A avec un dissipateur de chaleur ajouté, courant instantané maximal de 30 A\n- Température de fonctionnement : de -40 à 85 °C\n- Dimensions : 50 × 30 × 2 mm",
+          "meta_description": "Module de protection et de charge pour batterie lithium 6S 15A, cellules 18650, tension nominale de 21,6 à 22,2 V et tension de charge de 25,5 V, avec protection contre la température élevée, les courts-circuits et la surcharge.",
+          "meta_keywords": "module BMS, BMS 6S, batterie lithium 18650, protection batterie 15A, chargeur batterie lithium",
+          "meta_title": "Module BMS 6S 15A batterie lithium – 18650 – 22,2 V",
+          "name": "Module BMS 6S 15A pour batterie lithium – 6 cellules",
+          "short_description": "Module de protection et de charge pour batterie lithium de 6 cellules en série (6S) de 3,6 à 3,7 V, comme les 18650, avec un courant de fonctionnement maximal de 15 A et une protection contre la température élevée, les courts-circuits, la surcharge, la décharge excessive et la surintensité."
+        }
+      },
+      "microplanet_id": 20952,
+      "sku": "microplanet-20952"
+    },
+    {
+      "sku": "microplanet-3203",
+      "microplanet_id": 3203,
+      "locales": {
+        "ar": {
+          "name": "بطارية 9V عادية",
+          "short_description": "بطارية 9V عادية 6F22 Pb (غير قابلة لإعادة الشحن).",
+          "description": "بطارية 9V عادية\n\nبطارية 9V عادية 6F22 Pb (غير قابلة لإعادة الشحن).",
+          "meta_title": "بطارية 9V عادية 6F22",
+          "meta_description": "بطارية 9V عادية 6F22، غير قابلة لإعادة الشحن.",
+          "meta_keywords": "بطارية 9V، بطارية عادية"
+        },
+        "en": {
+          "name": "Standard 9V Battery",
+          "short_description": "Standard 9V 6F22 Pb battery (non-rechargeable).",
+          "description": "Standard 9V Battery\n\nStandard 9V 6F22 Pb battery (non-rechargeable).",
+          "meta_title": "Standard 9V Battery 6F22",
+          "meta_description": "Standard 9V 6F22 battery, non-rechargeable.",
+          "meta_keywords": "9V battery, standard battery, 6F22 battery"
+        },
+        "fr": {
+          "name": "Pile 9V standard",
+          "short_description": "Pile 9V standard 6F22 Pb (non rechargeable).",
+          "description": "Pile 9V standard\n\nPile 9V standard 6F22 Pb (non rechargeable).",
+          "meta_title": "Pile 9V standard 6F22",
+          "meta_description": "Pile 9V standard 6F22, non rechargeable.",
+          "meta_keywords": "pile 9V, batterie 9V, pile standard"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-34279",
+      "microplanet_id": 34279,
+      "locales": {
+        "ar": {
+          "name": "بطارية VARTA قلوية 9V",
+          "short_description": "بطارية Varta Energy 6LR61 9V هي بطارية عالية الجودة تقدم أداء يدوم طويلا. وتمنح المنتج طاقة تدوم طويلا بسعر مناسب. طاقة تدوم طويلا للأجهزة ذات الاحتياجات الطاقية الثابتة والمنخفضة، مثل أجهزة التحكم عن بعد للتلفاز وأنظمة الموسيقى، والساعات الجدارية، وأجهزة الراديو، وغيرها. عبوة فردية Single Press Out، تضمن فتحا سهلا وتخزينا مثاليا للبطاريات غير المستعملة. مدة التخزين: 10 سنوات.",
+          "description": "بطارية VARTA قلوية 9V\n\nبطارية Varta Energy 6LR61 9V هي بطارية عالية الجودة تقدم أداء يدوم طويلا. وتمنح المنتج طاقة تدوم طويلا بسعر مناسب. طاقة تدوم طويلا للأجهزة ذات الاحتياجات الطاقية الثابتة والمنخفضة، مثل أجهزة التحكم عن بعد للتلفاز وأنظمة الموسيقى، والساعات الجدارية، وأجهزة الراديو، وغيرها. عبوة فردية Single Press Out، تضمن فتحا سهلا وتخزينا مثاليا للبطاريات غير المستعملة. مدة التخزين: 10 سنوات.\n\nالحجم: 6LR61\n\nمرجع CEI: 6LP3146\n\nنوع VARTA: 04122\n\nالارتفاع: 48.5mm\n\nالوزن: 46g\n\nالنظام الكيميائي: منغنيز قلوي أولي\n\nالجهد: 9V",
+          "meta_title": "بطارية VARTA قلوية 9V",
+          "meta_description": "بطارية Varta Energy 6LR61 9V قلوية، عالية الجودة وأداء يدوم طويلا، مدة تخزين 10 سنوات.",
+          "meta_keywords": "بطارية 9V، بطارية قلوية، VARTA، بطارية"
+        },
+        "en": {
+          "name": "VARTA 9V Alkaline Battery",
+          "short_description": "The Varta Energy 6LR61 9 V battery is a high-quality battery offering long-lasting performance. It gives the product long-lasting energy at an affordable price. Long-lasting energy for devices with constant and low energy needs, such as TV and music system remote controls, wall clocks, radios, and more. Individual Single Press Out packaging, ensuring easy opening and optimal storage of unused batteries. Storage life: 10 years.",
+          "description": "VARTA 9V Alkaline Battery\n\nThe Varta Energy 6LR61 9 V battery is a high-quality battery offering long-lasting performance. It gives the product long-lasting energy at an affordable price. Long-lasting energy for devices with constant and low energy needs, such as TV and music system remote controls, wall clocks, radios, and more. Individual Single Press Out packaging, ensuring easy opening and optimal storage of unused batteries. Storage life: 10 years.\n\nSize: 6LR61\n\nIEC reference: 6LP3146\n\nVARTA type: 04122\n\nHeight: 48.5 mm\n\nWeight: 46 g\n\nChemical system: primary alkaline manganese\n\nVoltage: 9 V",
+          "meta_title": "VARTA 9V Alkaline Battery",
+          "meta_description": "Varta Energy 6LR61 9 V alkaline battery, high quality and long-lasting performance, 10-year storage life.",
+          "meta_keywords": "9V battery, alkaline battery, VARTA, 9V alkaline"
+        },
+        "fr": {
+          "name": "Pile 9V alcaline VARTA",
+          "short_description": "La pile Varta Energy 6LR61 9 V est une pile de haute qualité qui offre des performances durables. Elle fournit au produit une énergie durable à un prix abordable. Une énergie durable pour les appareils à besoins énergétiques constants et faibles, tels que les télécommandes pour téléviseurs et systèmes de musique, les horloges murales, les radios, etc. Emballage individuel Single Press Out, qui garantit l’ouverture facile et le stockage optimal des piles non utilisées. Conservation : 10 ans.",
+          "description": "Pile 9V alcaline VARTA\n\nLa pile Varta Energy 6LR61 9 V est une pile de haute qualité qui offre des performances durables. Elle fournit au produit une énergie durable à un prix abordable. Une énergie durable pour les appareils à besoins énergétiques constants et faibles, tels que les télécommandes pour téléviseurs et systèmes de musique, les horloges murales, les radios, etc. Emballage individuel Single Press Out, qui garantit l’ouverture facile et le stockage optimal des piles non utilisées. Conservation : 10 ans.\n\nTaille : 6LR61\n\nRéférence CEI : 6LP3146\n\nType VARTA : 04122\n\nHauteur : 48,5 mm\n\nPoids : 46 g\n\nSystème chimique : manganèse alcalin primaire\n\nTension : 9 V",
+          "meta_title": "Pile 9V alcaline VARTA",
+          "meta_description": "Pile Varta Energy 6LR61 9 V, alcaline, haute qualité et performances durables, conservation 10 ans.",
+          "meta_keywords": "pile 9V, pile alcaline, VARTA, batterie 9V"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3204",
+      "microplanet_id": 3204,
+      "locales": {
+        "ar": {
+          "name": "موصل بطارية 9V",
+          "short_description": "موصل بطارية 9V، يسهل تغذية مشاريعك ببطاريات 9V.",
+          "description": "موصل بطارية 9V\n\nموصل بطارية 9V، يسهل تغذية مشاريعك ببطاريات 9V.",
+          "meta_title": "موصل بطارية 9V",
+          "meta_description": "موصل بطارية 9V لتغذية مشاريعك بسهولة ببطاريات 9V.",
+          "meta_keywords": "موصل بطارية، موصل 9V، بطارية 9V"
+        },
+        "en": {
+          "name": "9V Battery Connector",
+          "short_description": "9V battery connector, to make it easy to power your projects with 9V batteries.",
+          "description": "9V Battery Connector\n\n9V battery connector, to make it easy to power your projects with 9V batteries.",
+          "meta_title": "9V Battery Connector",
+          "meta_description": "9V battery connector to easily power your projects with 9V batteries.",
+          "meta_keywords": "battery connector, 9V connector, 9V battery"
+        },
+        "fr": {
+          "name": "Connecteur de batterie 9V",
+          "short_description": "Connecteur de batterie 9V, qui sert à faciliter l’alimentation de vos projets par des batteries 9V.",
+          "description": "Connecteur de batterie 9V\n\nConnecteur de batterie 9V, qui sert à faciliter l’alimentation de vos projets par des batteries 9V.",
+          "meta_title": "Connecteur de batterie 9V",
+          "meta_description": "Connecteur de batterie 9V pour alimenter facilement vos projets par des batteries 9V.",
+          "meta_keywords": "connecteur de batterie, connecteur 9V, batterie 9V"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3205",
+      "microplanet_id": 3205,
+      "locales": {
+        "ar": {
+          "name": "موصل بطارية 9V مع قابس DC",
+          "short_description": "موصل بطارية 9V مع قابس DC، يسهل تغذية مشاريعك ببطاريات 9V.",
+          "description": "موصل بطارية 9V مع قابس DC\n\nموصل بطارية 9V مع قابس DC، يسهل تغذية مشاريعك ببطاريات 9V.",
+          "meta_title": "موصل بطارية 9V مع قابس DC",
+          "meta_description": "موصل بطارية 9V مع قابس DC لتغذية مشاريعك بسهولة ببطاريات 9V.",
+          "meta_keywords": "موصل بطارية، موصل 9V، قابس DC"
+        },
+        "en": {
+          "name": "9V Battery Connector with DC Plug",
+          "short_description": "9V battery connector with DC plug, to make it easy to power your projects with 9V batteries.",
+          "description": "9V Battery Connector with DC Plug\n\n9V battery connector with DC plug, to make it easy to power your projects with 9V batteries.",
+          "meta_title": "9V Battery Connector with DC Plug",
+          "meta_description": "9V battery connector with DC plug to easily power your projects with 9V batteries.",
+          "meta_keywords": "battery connector, 9V connector, DC plug"
+        },
+        "fr": {
+          "name": "Connecteur de batterie 9V avec prise DC",
+          "short_description": "Connecteur de batterie 9V avec prise DC, qui sert à faciliter l’alimentation de vos projets par des batteries 9V.",
+          "description": "Connecteur de batterie 9V avec prise DC\n\nConnecteur de batterie 9V avec prise DC, qui sert à faciliter l’alimentation de vos projets par des batteries 9V.",
+          "meta_title": "Connecteur de batterie 9V avec prise DC",
+          "meta_description": "Connecteur de batterie 9V avec prise DC pour alimenter facilement vos projets par des batteries 9V.",
+          "meta_keywords": "connecteur de batterie, connecteur 9V, prise DC"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3206",
+      "microplanet_id": 3206,
+      "locales": {
+        "ar": {
+          "name": "علبة بطارية 9V مع قابس DC",
+          "short_description": "حامل بطارية 9V مع قابس DC ومفتاح تشغيل / إيقاف. يسهل تغذية مشاريعك ببطاريات 9V.",
+          "description": "حامل بطارية 9V مع قابس DC\n\nحامل بطارية 9V مع قابس DC ومفتاح تشغيل / إيقاف. يسهل تغذية مشاريعك ببطاريات 9V.",
+          "meta_title": "علبة بطارية 9V مع قابس DC",
+          "meta_description": "حامل بطارية 9V مع قابس DC ومفتاح تشغيل / إيقاف، لتغذية مشاريعك بسهولة.",
+          "meta_keywords": "حامل بطارية، علبة بطارية، بطارية 9V"
+        },
+        "en": {
+          "name": "9V Battery Holder with DC Plug",
+          "short_description": "9V battery holder with DC plug and ON/OFF switch. It makes it easy to power your projects with 9V batteries.",
+          "description": "9V Battery Holder with DC Plug\n\n9V battery holder with DC plug and ON/OFF switch. It makes it easy to power your projects with 9V batteries.",
+          "meta_title": "9V Battery Holder with DC Plug",
+          "meta_description": "9V battery holder with DC plug and ON/OFF switch, to easily power your projects.",
+          "meta_keywords": "battery holder, battery case, 9V battery"
+        },
+        "fr": {
+          "name": "Boîtier pour batterie 9V avec prise DC",
+          "short_description": "Support de batterie 9V avec prise DC et interrupteur ON/OFF. Il sert à faciliter l’alimentation de vos projets par des batteries 9V.",
+          "description": "Support de batterie 9V avec prise DC\n\nSupport de batterie 9V avec prise DC et interrupteur ON/OFF. Il sert à faciliter l’alimentation de vos projets par des batteries 9V.",
+          "meta_title": "Boîtier pour batterie 9V avec prise DC",
+          "meta_description": "Support de batterie 9V avec prise DC et interrupteur ON/OFF, pour alimenter facilement vos projets.",
+          "meta_keywords": "support de batterie, boîtier de batterie, batterie 9V"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-6559",
+      "microplanet_id": 6559,
+      "locales": {
+        "ar": {
+          "name": "بطارية LR44 1.5V قلوية",
+          "short_description": "بطارية 1.5V قلوية LR44 A76 / AG13.",
+          "description": "بطارية LR44 1.5V قلوية\n\nبطارية 1.5V قلوية LR44 A76 / AG13.",
+          "meta_title": "بطارية LR44 1.5V قلوية",
+          "meta_description": "بطارية 1.5V قلوية LR44 A76 / AG13.",
+          "meta_keywords": "بطارية LR44، بطارية 1.5V، بطارية قلوية"
+        },
+        "en": {
+          "name": "LR44 1.5V Alkaline Battery",
+          "short_description": "1.5 V alkaline LR44 A76 / AG13 battery.",
+          "description": "LR44 1.5V Alkaline Battery\n\n1.5 V alkaline LR44 A76 / AG13 battery.",
+          "meta_title": "LR44 1.5V Alkaline Battery",
+          "meta_description": "1.5 V alkaline LR44 A76 / AG13 battery.",
+          "meta_keywords": "LR44 battery, 1.5V battery, alkaline battery"
+        },
+        "fr": {
+          "name": "Batterie LR44 1.5V alcaline",
+          "short_description": "Pile 1.5 V alcaline LR44 A76 / AG13.",
+          "description": "Batterie 1.5V alcaline LR44\n\nPile 1.5 V alcaline LR44 A76 / AG13.",
+          "meta_title": "Batterie LR44 1.5V alcaline",
+          "meta_description": "Pile 1.5 V alcaline LR44 A76 / AG13.",
+          "meta_keywords": "pile LR44, batterie 1.5V, pile alcaline"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "علبة حامل لأربع بطاريات AAA تسهل تغذية مشاريعك وبطاقاتك الإلكترونية بالطاقة.\n\nتقبل بطاريات AAA القابلة للشحن بجهد 1.2 فولط أو غير القابلة للشحن بجهد 1.5 فولط، فتمنحك مصدر طاقة عمليا ومتنقلا لنماذجك الأولية وداراتك.\n\nالمواصفات:\n- النوع: حامل بطاريات AAA\n- عدد البطاريات: 4 بطاريات AAA\n- البطاريات المدعومة: AAA قابلة للشحن 1.2 فولط أو غير قابلة للشحن 1.5 فولط\n- الاستعمال: تغذية المشاريع والبطاقات الإلكترونية",
+          "meta_description": "حامل بطاريات AAA لأربع بطاريات لتغذية مشاريعك وبطاقاتك الإلكترونية، يقبل بطاريات AAA القابلة للشحن 1.2 فولط أو غير القابلة للشحن 1.5 فولط.",
+          "meta_keywords": "حامل بطاريات AAA, علبة بطاريات, حامل بطارية, تغذية أردوينو, بطاريات AAA",
+          "meta_title": "حامل بطاريات AAA لأربع بطاريات – لتغذية المشاريع الإلكترونية",
+          "name": "حامل بطاريات AAA لأربع بطاريات",
+          "short_description": "علبة حامل لأربع بطاريات AAA لتغذية مشاريعك وبطاقاتك الإلكترونية بسهولة، تقبل بطاريات AAA القابلة للشحن 1.2 فولط أو غير القابلة للشحن 1.5 فولط."
+        },
+        "en": {
+          "description": "Battery holder case for 4 AAA batteries that makes powering your projects and electronic boards easy.\n\nIt accepts rechargeable AAA batteries at 1.2V or non-rechargeable AAA batteries at 1.5V, giving you a practical, portable power source for your prototypes and circuits.\n\nSpecifications:\n- Type: AAA battery holder\n- Number of batteries: 4 AAA batteries\n- Supported batteries: rechargeable AAA 1.2V or non-rechargeable AAA 1.5V\n- Use: powering projects and electronic boards",
+          "meta_description": "AAA battery holder for 4 batteries to power your projects and electronic boards, accepting rechargeable 1.2V or non-rechargeable 1.5V AAA batteries.",
+          "meta_keywords": "AAA battery holder, battery case, battery box, Arduino power supply, AAA batteries",
+          "meta_title": "AAA Battery Holder for 4 Batteries – Power Your Electronic Projects",
+          "name": "AAA Battery Holder for 4 Batteries",
+          "short_description": "Battery holder case for 4 AAA batteries, an easy way to power your projects and electronic boards, accepting rechargeable 1.2V or non-rechargeable 1.5V AAA batteries."
+        },
+        "fr": {
+          "description": "Boîtier porte-piles pour 4 piles AAA, qui facilite l'alimentation de vos projets et de vos cartes électroniques.\n\nIl accepte les piles AAA rechargeables de 1,2 V ou non rechargeables de 1,5 V, et vous offre une source d'alimentation pratique et portable pour vos prototypes et vos circuits.\n\nCaractéristiques :\n- Type : porte-piles AAA\n- Nombre de piles : 4 piles AAA\n- Piles compatibles : AAA rechargeables 1,2 V ou non rechargeables 1,5 V\n- Usage : alimentation de projets et de cartes électroniques",
+          "meta_description": "Porte-piles pour 4 piles AAA pour alimenter vos projets et cartes électroniques, compatible avec les piles AAA rechargeables 1,2 V ou non rechargeables 1,5 V.",
+          "meta_keywords": "porte-piles AAA, boîtier piles, support piles, alimentation Arduino, piles AAA",
+          "meta_title": "Porte-Piles AAA pour 4 Piles – Alimentation de Projets Électroniques",
+          "name": "Porte-Piles AAA pour 4 Piles",
+          "short_description": "Boîtier porte-piles pour 4 piles AAA, pour alimenter facilement vos projets et vos cartes électroniques, compatible avec les piles AAA rechargeables 1,2 V ou non rechargeables 1,5 V."
+        }
+      },
+      "microplanet_id": 22074,
+      "sku": "microplanet-22074"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "طقم 65 سلك دوبونت ذكر / ذكر بأطوال مختلفة، مصمم للوحة التجارب (breadboard).\n\nالأسلاك ذات النهايات الذكرية تتيح لك ربط المكونات والبطاقات والوحدات بسرعة وبدون لحام، فيسهل تركيب النماذج الأولية وتعديلها واختبارها.\n\nالمواصفات:\n- النوع: أسلاك دوبونت ذكر / ذكر\n- العدد: 65 سلكا\n- الأطوال: أطوال مختلفة\n- الاستعمال: لوحة التجارب (breadboard)، النماذج الأولية الإلكترونية",
+          "meta_description": "طقم 65 سلك دوبونت ذكر / ذكر بأطوال مختلفة للوحة التجارب، لربط مكونات مشاريعك الإلكترونية بسرعة وبدون لحام.",
+          "meta_keywords": "أسلاك دوبونت, سلك ذكر ذكر, أسلاك لوحة التجارب, أسلاك جامبر, أسلاك أردوينو",
+          "meta_title": "طقم 65 سلك دوبونت ذكر / ذكر – للوحة التجارب",
+          "name": "طقم 65 سلك دوبونت ذكر / ذكر",
+          "short_description": "طقم 65 سلك دوبونت ذكر / ذكر بأطوال مختلفة للوحة التجارب (breadboard)، لربط مكونات مشاريعك الإلكترونية بسرعة وبدون لحام."
+        },
+        "en": {
+          "description": "Kit of 65 male-to-male Dupont wires in several lengths, designed for breadboards.\n\nThe male-ended wires let you connect components, boards and modules quickly and without soldering, making prototypes easy to assemble, adjust and test.\n\nSpecifications:\n- Type: male-to-male Dupont wires\n- Quantity: 65 wires\n- Lengths: several different lengths\n- Use: breadboard, electronic prototyping",
+          "meta_description": "Kit of 65 male-to-male Dupont wires in several lengths for breadboards, to connect your electronic project components quickly and without soldering.",
+          "meta_keywords": "Dupont wires, male to male jumper wires, breadboard wires, jumper wire kit, Arduino wires",
+          "meta_title": "65-Piece Dupont Male to Male Wire Kit – For Breadboards",
+          "name": "65-Piece Dupont Male to Male Wire Kit",
+          "short_description": "Kit of 65 male-to-male Dupont wires in several lengths for breadboards, to connect the components of your electronic projects quickly and without soldering."
+        },
+        "fr": {
+          "description": "Kit de 65 fils Dupont mâle / mâle de plusieurs longueurs, conçu pour la plaque d'essai (breadboard).\n\nLes fils à embouts mâles permettent de relier composants, cartes et modules rapidement et sans soudure, ce qui facilite le montage, la modification et le test de vos prototypes.\n\nCaractéristiques :\n- Type : fils Dupont mâle / mâle\n- Quantité : 65 fils\n- Longueurs : plusieurs longueurs différentes\n- Usage : plaque d'essai (breadboard), prototypage électronique",
+          "meta_description": "Kit de 65 fils Dupont mâle / mâle de plusieurs longueurs pour plaque d'essai, pour relier les composants de vos projets électroniques rapidement et sans soudure.",
+          "meta_keywords": "fils Dupont, fils mâle mâle, fils breadboard, kit de fils jumper, fils Arduino",
+          "meta_title": "Kit de 65 Fils Dupont Mâle / Mâle – Pour Breadboard",
+          "name": "Kit de 65 Fils Dupont Mâle / Mâle",
+          "short_description": "Kit de 65 fils Dupont mâle / mâle de plusieurs longueurs pour plaque d'essai (breadboard), pour relier les composants de vos projets électroniques rapidement et sans soudure."
+        }
+      },
+      "microplanet_id": 4600,
+      "sku": "microplanet-4600"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "كابل بمشبكي تمساح في الطرفين لتوصيل الدارات واختبارها بسرعة وبدون لحام.\n\nالطول 50 سم، ويتوفر بخمسة ألوان تساعدك على تمييز التوصيلات في مشاريعك: أحمر وأسود وأخضر وأبيض وأصفر.\n\nالمواصفات:\n- النوع: كابل بمشبكي تمساح / تمساح\n- الطول: 50 سم\n- الألوان: أحمر، أسود، أخضر، أبيض، أصفر\n- الاستعمال: توصيل الدارات واختبارها، النماذج الأولية",
+          "meta_description": "كابل بمشبكي تمساح في الطرفين بطول 50 سم، بخمسة ألوان: أحمر وأسود وأخضر وأبيض وأصفر، لربط الدارات واختبارها بسهولة.",
+          "meta_keywords": "كابل تمساح, مشبك تمساح, كابل اختبار, كابل توصيل, كابل 50 سم",
+          "meta_title": "كابل بمشبكي تمساح / تمساح 50 سم – 5 ألوان",
+          "name": "كابل بمشبكي تمساح / تمساح 50 سم",
+          "short_description": "كابل بمشبكي تمساح في الطرفين بطول 50 سم، متوفر بخمسة ألوان: أحمر وأسود وأخضر وأبيض وأصفر، لربط الدارات واختبارها بسهولة."
+        },
+        "en": {
+          "description": "Alligator clip to alligator clip cable for quick circuit connections and testing without soldering.\n\nIt is 50 cm long and comes in 5 colours to help you identify your connections in your projects: red, black, green, white and yellow.\n\nSpecifications:\n- Type: alligator clip to alligator clip cable\n- Length: 50 cm\n- Colours: red, black, green, white, yellow\n- Use: circuit connections and testing, prototyping",
+          "meta_description": "Alligator clip to alligator clip cable, 50 cm long, in 5 colours: red, black, green, white and yellow, for easy circuit connections and testing.",
+          "meta_keywords": "alligator clip cable, crocodile clip cable, test lead cable, jumper cable, 50 cm cable",
+          "meta_title": "Alligator Clip to Alligator Clip Cable 50 cm – 5 Colours",
+          "name": "Alligator Clip to Alligator Clip Cable 50 cm",
+          "short_description": "Alligator clip to alligator clip cable, 50 cm long, available in 5 colours: red, black, green, white and yellow, for easy circuit connections and testing."
+        },
+        "fr": {
+          "description": "Câble avec pinces crocodile aux deux extrémités, pour relier et tester vos circuits rapidement et sans soudure.\n\nIl mesure 50 cm de long et existe en 5 couleurs pour vous aider à identifier vos connexions dans vos projets : rouge, noir, vert, blanc et jaune.\n\nCaractéristiques :\n- Type : câble avec pinces crocodile / crocodile\n- Longueur : 50 cm\n- Couleurs : rouge, noir, vert, blanc, jaune\n- Usage : connexion et test de circuits, prototypage",
+          "meta_description": "Câble avec pinces crocodile aux deux extrémités, longueur 50 cm, en 5 couleurs : rouge, noir, vert, blanc et jaune, pour relier et tester vos circuits facilement.",
+          "meta_keywords": "câble crocodile, pince crocodile, câble de test, câble de connexion, câble 50 cm",
+          "meta_title": "Câble avec Pinces Crocodile / Crocodile 50 cm – 5 Couleurs",
+          "name": "Câble avec Pinces Crocodile / Crocodile 50 cm",
+          "short_description": "Câble avec pinces crocodile aux deux extrémités, longueur 50 cm, disponible en 5 couleurs : rouge, noir, vert, blanc et jaune, pour relier et tester vos circuits facilement."
+        }
+      },
+      "microplanet_id": 3241,
+      "sku": "microplanet-3241"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "كابل بمشبك تمساح من جهة وموصل USB ذكر من الجهة الأخرى بطول 60 سم.\n\nيوصل مشبك التمساح بالدارة والطرف USB بأي منفذ USB، فيمنحك طريقة عملية لتغذية مشاريعك واختبارها من مصدر USB متوفر.\n\nالمواصفات:\n- النوع: كابل USB / مشبك تمساح\n- الطول: 60 سم\n- الطرف الأول: موصل USB ذكر\n- الطرف الثاني: مشبك تمساح\n- الاستعمال: تغذية الدارات واختبارها من منفذ USB",
+          "meta_description": "كابل بمشبك تمساح من جهة وموصل USB ذكر من الجهة الأخرى بطول 60 سم، لتغذية الدارات واختبارها من منفذ USB.",
+          "meta_keywords": "كابل USB تمساح, مشبك تمساح USB, كابل اختبار USB, كابل تغذية, كابل 60 سم",
+          "meta_title": "كابل USB / مشبك تمساح 60 سم – لتغذية الدارات واختبارها",
+          "name": "كابل USB / مشبك تمساح 60 سم",
+          "short_description": "كابل بمشبك تمساح من جهة وموصل USB ذكر من الجهة الأخرى بطول 60 سم، لتغذية الدارات واختبارها من منفذ USB."
+        },
+        "en": {
+          "description": "Cable with an alligator clip on one end and a male USB connector on the other, 60 cm long.\n\nClip the alligator end to your circuit and plug the USB end into any USB port, giving you a practical way to power and test your projects from an available USB source.\n\nSpecifications:\n- Type: USB to alligator clip cable\n- Length: 60 cm\n- First end: male USB connector\n- Second end: alligator clip\n- Use: powering and testing circuits from a USB port",
+          "meta_description": "Cable with an alligator clip on one end and a male USB connector on the other, 60 cm long, to power and test your circuits from a USB port.",
+          "meta_keywords": "USB alligator clip cable, crocodile clip USB cable, USB test cable, power cable, 60 cm cable",
+          "meta_title": "USB to Alligator Clip Cable 60 cm – Power and Test Circuits",
+          "name": "USB to Alligator Clip Cable 60 cm",
+          "short_description": "Cable with an alligator clip on one end and a male USB connector on the other, 60 cm long, to power and test your circuits from a USB port."
+        },
+        "fr": {
+          "description": "Câble avec une pince crocodile d'un côté et un connecteur USB mâle de l'autre, longueur 60 cm.\n\nBranchez la pince crocodile sur votre circuit et le connecteur USB sur n'importe quel port USB, pour alimenter et tester vos projets de façon pratique depuis une source USB disponible.\n\nCaractéristiques :\n- Type : câble USB / pince crocodile\n- Longueur : 60 cm\n- Première extrémité : connecteur USB mâle\n- Deuxième extrémité : pince crocodile\n- Usage : alimentation et test de circuits depuis un port USB",
+          "meta_description": "Câble avec une pince crocodile d'un côté et un connecteur USB mâle de l'autre, longueur 60 cm, pour alimenter et tester vos circuits depuis un port USB.",
+          "meta_keywords": "câble USB crocodile, pince crocodile USB, câble de test USB, câble d'alimentation, câble 60 cm",
+          "meta_title": "Câble USB / Pince Crocodile 60 cm – Alimenter et Tester vos Circuits",
+          "name": "Câble USB / Pince Crocodile 60 cm",
+          "short_description": "Câble avec une pince crocodile d'un côté et un connecteur USB mâle de l'autre, longueur 60 cm, pour alimenter et tester vos circuits depuis un port USB."
+        }
+      },
+      "microplanet_id": 3244,
+      "sku": "microplanet-3244"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "كابل USB نوع B إلى موصل USB ذكر بطول 30 سم.\n\nيمكن استعماله لتغذية لوحات أردوينو أونو وميغا وتوصيلها، كما يناسب الأجهزة الأخرى ذات منفذ USB نوع B. طوله القصير 30 سم عملي للتركيبات المدمجة على مكتب العمل.\n\nالمواصفات:\n- النوع: كابل USB نوع B إلى USB ذكر\n- الطول: 30 سم\n- الاستعمال: تغذية وتوصيل أردوينو أونو وميغا",
+          "meta_description": "كابل USB نوع B إلى موصل USB ذكر بطول 30 سم، لتغذية لوحات أردوينو أونو وميغا وتوصيلها.",
+          "meta_keywords": "كابل USB نوع B, كابل أردوينو, كابل USB أونو, كابل USB ميغا, كابل 30 سم",
+          "meta_title": "كابل USB نوع B بطول 30 سم – لأردوينو أونو وميغا",
+          "name": "كابل USB نوع B بطول 30 سم",
+          "short_description": "كابل USB نوع B إلى موصل USB ذكر بطول 30 سم، يمكن استعماله لتغذية لوحات أردوينو أونو وميغا وتوصيلها."
+        },
+        "en": {
+          "description": "USB Type B to male USB cable, 30 cm long.\n\nIt can be used to power and connect Arduino Uno and Mega boards, and also suits other devices with a USB Type B port. Its short 30 cm length is practical for compact setups on your workbench.\n\nSpecifications:\n- Type: USB Type B to male USB cable\n- Length: 30 cm\n- Use: powering and connecting Arduino Uno and Mega",
+          "meta_description": "USB Type B to male USB cable, 30 cm long, to power and connect Arduino Uno and Mega boards.",
+          "meta_keywords": "USB Type B cable, Arduino cable, Arduino Uno cable, Arduino Mega cable, 30 cm cable",
+          "meta_title": "USB Type B Cable 30 cm – For Arduino Uno and Mega",
+          "name": "USB Type B Cable 30 cm",
+          "short_description": "USB Type B to male USB cable, 30 cm long, can be used to power and connect Arduino Uno and Mega boards."
+        },
+        "fr": {
+          "description": "Câble USB type B vers connecteur USB mâle, longueur 30 cm.\n\nIl peut être utilisé pour alimenter et connecter les cartes Arduino Uno et Mega, et convient aussi aux autres appareils équipés d'un port USB type B. Sa courte longueur de 30 cm est pratique pour les montages compacts sur votre plan de travail.\n\nCaractéristiques :\n- Type : câble USB type B vers USB mâle\n- Longueur : 30 cm\n- Usage : alimentation et connexion d'Arduino Uno et Mega",
+          "meta_description": "Câble USB type B vers connecteur USB mâle, longueur 30 cm, pour alimenter et connecter les cartes Arduino Uno et Mega.",
+          "meta_keywords": "câble USB type B, câble Arduino, câble Arduino Uno, câble Arduino Mega, câble 30 cm",
+          "meta_title": "Câble USB Type B 30 cm – Pour Arduino Uno et Mega",
+          "name": "Câble USB Type B 30 cm",
+          "short_description": "Câble USB type B vers connecteur USB mâle, longueur 30 cm, peut être utilisé pour alimenter et connecter les cartes Arduino Uno et Mega."
+        }
+      },
+      "microplanet_id": 3247,
+      "sku": "microplanet-3247"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مقبس DC أنثى 5.5 × 2.1 مم بثلاثة أطراف، مع إمكانية التركيب على اللوحة.\n\nيعمل مع القابس الذكر ذي القطر الداخلي 2.1 مم والقطر الخارجي 5.5 مم، ويأتي مع حلقة وصامولة سداسية للتثبيت.\n\nالمواصفات:\n- النوع: مقبس DC أنثى\n- حجم الموصل: 5.5 مم × 2.1 مم\n- عدد الأطراف: 3\n- التركيب: تركيب على اللوحة\n- التصنيف: 1 أمبير، 16 فولط مستمر\n- الأبعاد: 12 مم × 12 مم × 20 مم\n- مرفق معه: حلقة وصامولة سداسية للتثبيت",
+          "meta_description": "مقبس DC أنثى 5.5 × 2.1 مم بثلاثة أطراف، تركيب على اللوحة، 1 أمبير 16 فولط مستمر، مع حلقة وصامولة سداسية للتثبيت.",
+          "meta_keywords": "مقبس DC, مقبس طاقة DC, مقبس 5.5 2.1, موصل DC أنثى, مقبس لوحة",
+          "meta_title": "مقبس DC أنثى 5.5 × 2.1 مم – تركيب على اللوحة",
+          "name": "مقبس DC أنثى 5.5 × 2.1 مم",
+          "short_description": "مقبس DC أنثى 5.5 × 2.1 مم بثلاثة أطراف، مع إمكانية التركيب على اللوحة، ويأتي مع حلقة وصامولة سداسية للتثبيت."
+        },
+        "en": {
+          "description": "DC female jack 5.5 x 2.1 mm with 3 pins, panel-mountable.\n\nIt works with a male plug with an inner diameter of 2.1 mm and an outer diameter of 5.5 mm, and it is supplied with a washer and a hexagonal fixing nut.\n\nSpecifications:\n- Type: DC female jack\n- Connector size: 5.5 mm x 2.1 mm\n- Pins: 3\n- Mounting: panel mount\n- Current / voltage: 1A, 16V DC\n- Dimensions: 12 mm x 12 mm x 20 mm\n- Supplied with: washer and hexagonal fixing nut",
+          "meta_description": "DC female jack 5.5 x 2.1 mm with 3 pins, panel-mountable, 1A 16V DC, supplied with a washer and hexagonal fixing nut.",
+          "meta_keywords": "DC jack, DC power jack, 5.5 2.1 jack, DC female connector, panel mount jack",
+          "meta_title": "DC Female Jack 5.5 x 2.1 mm – Panel Mount",
+          "name": "DC Female Jack 5.5 x 2.1 mm",
+          "short_description": "DC female jack 5.5 x 2.1 mm with 3 pins, panel-mountable, supplied with a washer and a hexagonal fixing nut."
+        },
+        "fr": {
+          "description": "Prise DC femelle 5,5 x 2,1 mm à 3 broches, avec possibilité de montage sur panneau.\n\nElle fonctionne avec une fiche mâle de diamètre intérieur 2,1 mm et de diamètre extérieur 5,5 mm, et elle est fournie avec une rondelle et un écrou de fixation hexagonal.\n\nCaractéristiques :\n- Type : prise DC femelle\n- Taille du connecteur : 5,5 mm x 2,1 mm\n- Broches : 3\n- Montage : sur panneau\n- Spécifications : 1 A, 16 V DC\n- Dimensions : 12 mm x 12 mm x 20 mm\n- Fournie avec : rondelle et écrou de fixation hexagonal",
+          "meta_description": "Prise DC femelle 5,5 x 2,1 mm à 3 broches, montage sur panneau, 1 A 16 V DC, fournie avec rondelle et écrou de fixation hexagonal.",
+          "meta_keywords": "prise DC, prise d'alimentation DC, prise 5,5 2,1, connecteur DC femelle, prise panneau",
+          "meta_title": "Prise DC Femelle 5,5 x 2,1 mm – Montage sur Panneau",
+          "name": "Prise DC Femelle 5,5 x 2,1 mm",
+          "short_description": "Prise DC femelle 5,5 x 2,1 mm à 3 broches, avec possibilité de montage sur panneau, fournie avec une rondelle et un écrou de fixation hexagonal."
+        }
+      },
+      "microplanet_id": 6203,
+      "sku": "microplanet-6203"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مشتت حراري مدمج من الألمنيوم يقدم حلا بسيطا وفعالا لتفريغ حرارة مكوناتك: MOSFET، منظمات الجهد، مشغلات المحركات خطوة بخطوة، والدوائر المتكاملة. اللاصق الحراري المرفق يضمن تلامسا جيدا ونقلا أفضل للحرارة نحو المشتت.\n\nالتركيب سهل: أزل فيلم الحماية عن اللاصق، ضعه على المكون، ثم اضغط على المشتت بقوة لبضع ثوان.\n\nالمواصفات:\n- المادة: ألمنيوم\n- الأبعاد: 20 × 20 × 6 مم (طول × عرض × ارتفاع)\n- اللون: فضي طبيعي مصقول\n- اللاصق الحراري: سيليكون لاصق في الوجه السفلي (سماكة حوالي 1 مم)\n- المقاومة الكهربائية: عازل\n- درجة حرارة التشغيل: من -40 درجة مئوية إلى +155 درجة مئوية\n- مقاومة التآكل: ممتازة\n- التركيب: سهل التركيب والإزالة بدون إتلاف المكون\n\nتطبيقات نموذجية:\n- تبريد مشغلات المحركات خطوة بخطوة (A4988، DRV8825)\n- الإدارة الحرارية لمنظمات الجهد (LM2596، AMS1117)\n- تفريغ الحرارة على وحدات LED عالية الطاقة\n- تبريد رقائق FPGA والمتحكمات الدقيقة أو راسبيري باي / أورانج باي\n- الاستعمال على بطاقات الطاقة ومزودات الطاقة ومضخمات الصوت",
+          "meta_description": "مشتت حراري مدمج من الألمنيوم 20 × 20 × 6 مم مع لاصق حراري، لتبريد MOSFET ومنظمات الجهد ومشغلات المحركات والدوائر المتكاملة.",
+          "meta_keywords": "مشتت حراري, مشتت ألمنيوم, تبريد إلكتروني, مشتت MOSFET, مشتت راسبيري باي",
+          "meta_title": "مشتت حراري من الألمنيوم 20 × 20 × 6 مم – مع لاصق حراري",
+          "name": "مشتت حراري من الألمنيوم 20 × 20 × 6 مم",
+          "short_description": "مشتت حراري مدمج من الألمنيوم 20 × 20 × 6 مم مع لاصق حراري لتفريغ حرارة مكوناتك (MOSFET، منظمات الجهد، مشغلات المحركات، الدوائر المتكاملة) بسهولة وفعالية."
+        },
+        "en": {
+          "description": "Compact aluminium heatsink that offers a simple, effective way to remove heat from your components: MOSFETs, voltage regulators, stepper motor drivers and integrated circuits. Its adhesive thermal pad ensures good contact and better heat transfer to the heatsink.\n\nFitting is easy: remove the protective film from the pad, place it on your component, then press the heatsink firmly for a few seconds.\n\nSpecifications:\n- Material: aluminium\n- Dimensions: 20 x 20 x 6 mm (L x W x H)\n- Colour: natural brushed silver\n- Thermal pad: adhesive silicone on the underside (about 1 mm thick)\n- Electrical resistance: insulating\n- Operating temperature: -40 °C to +155 °C\n- Corrosion resistance: excellent\n- Fitting: easy to fit and remove without damaging the component\n\nTypical applications:\n- Cooling stepper motor drivers (A4988, DRV8825)\n- Thermal management of voltage regulators (LM2596, AMS1117)\n- Heat dissipation on high-power LED modules\n- Cooling FPGA chips, microcontrollers or Raspberry Pi / Orange Pi\n- Use on power boards, switch-mode power supplies and audio amplifiers",
+          "meta_description": "Compact aluminium heatsink 20 x 20 x 6 mm with adhesive thermal pad, for cooling MOSFETs, voltage regulators, stepper drivers and ICs.",
+          "meta_keywords": "aluminium heatsink, heatsink, electronic cooling, MOSFET heatsink, Raspberry Pi heatsink",
+          "meta_title": "Aluminium Heatsink 20 x 20 x 6 mm – With Thermal Pad",
+          "name": "Aluminium Heatsink 20 x 20 x 6 mm",
+          "short_description": "Compact aluminium heatsink, 20 x 20 x 6 mm, with an adhesive thermal pad for simple, effective heat removal from your components (MOSFETs, voltage regulators, stepper drivers, ICs)."
+        },
+        "fr": {
+          "description": "Dissipateur compact en aluminium qui offre une solution simple et efficace pour évacuer la chaleur de vos composants : MOSFET, régulateurs de tension, drivers de moteurs pas-à-pas et circuits intégrés. Son pad thermoconducteur adhésif garantit un bon contact et une meilleure transmission de la chaleur vers le radiateur.\n\nLa pose est simple : retirez le film de protection du pad, positionnez-le sur votre composant, puis appuyez fermement sur le dissipateur pendant quelques secondes.\n\nCaractéristiques :\n- Matériau : aluminium\n- Dimensions : 20 x 20 x 6 mm (L x l x h)\n- Couleur : argent naturel brossé\n- Pad thermoconducteur : silicone adhésif en face inférieure (épaisseur environ 1 mm)\n- Résistance électrique : isolant\n- Température de service : -40 °C à +155 °C\n- Résistance à la corrosion : excellente\n- Pose : facile à poser et à retirer sans endommager le composant\n\nApplications typiques :\n- Refroidissement de drivers de moteurs pas-à-pas (A4988, DRV8825)\n- Gestion thermique de régulateurs de tension (LM2596, AMS1117)\n- Dissipation de chaleur sur modules LED haute puissance\n- Refroidissement de puces FPGA, de microcontrôleurs ou de Raspberry Pi / Orange Pi\n- Utilisation sur cartes d'alimentation, alimentations à découpage et amplificateurs audio",
+          "meta_description": "Dissipateur compact en aluminium 20 x 20 x 6 mm avec pad thermoconducteur adhésif, pour refroidir MOSFET, régulateurs, drivers pas-à-pas et circuits intégrés.",
+          "meta_keywords": "dissipateur aluminium, radiateur, refroidissement électronique, dissipateur MOSFET, dissipateur Raspberry Pi",
+          "meta_title": "Dissipateur de Chaleur en Aluminium 20 x 20 x 6 mm – Avec Pad Thermique",
+          "name": "Dissipateur de Chaleur en Aluminium 20 x 20 x 6 mm",
+          "short_description": "Dissipateur compact en aluminium de 20 x 20 x 6 mm avec pad thermoconducteur adhésif, pour évacuer simplement et efficacement la chaleur de vos composants (MOSFET, régulateurs, drivers pas-à-pas, circuits intégrés)."
+        }
+      },
+      "microplanet_id": 4669,
+      "sku": "microplanet-4669"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مشتت حراري من الألمنيوم، مثالي لتبريد الدوائر المتكاملة (DIP أو SMD) والترانزستورات عالية الطاقة ومصابيح LED عالية الطاقة والمعالجات مثل راسبيري باي.\n\nيمكن استعمال معجون حراري لتثبيت المشتت على الدائرة المتكاملة أو المعالج.\n\nالمواصفات:\n- المادة: ألمنيوم\n- الأبعاد: 8.8 × 8.8 × 5 مم\n- الاستعمال: تبريد الدوائر المتكاملة والترانزستورات ومصابيح LED عالية الطاقة والمعالجات\n- التثبيت: بمعجون حراري",
+          "meta_description": "مشتت حراري صغير من الألمنيوم 8.8 × 8.8 × 5 مم، لتبريد الدوائر المتكاملة والترانزستورات ومصابيح LED عالية الطاقة والمعالجات مثل راسبيري باي.",
+          "meta_keywords": "مشتت حراري, مشتت ألمنيوم صغير, تبريد إلكتروني, مشتت دائرة متكاملة, مشتت راسبيري باي",
+          "meta_title": "مشتت حراري من الألمنيوم 8.8 × 8.8 × 5 مم – للدوائر المتكاملة والمعالجات",
+          "name": "مشتت حراري من الألمنيوم 8.8 × 8.8 × 5 مم",
+          "short_description": "مشتت حراري صغير من الألمنيوم 8.8 × 8.8 × 5 مم، مثالي لتبريد الدوائر المتكاملة والترانزستورات ومصابيح LED عالية الطاقة والمعالجات مثل راسبيري باي."
+        },
+        "en": {
+          "description": "Aluminium heatsink, ideal for cooling integrated circuits (DIP or SMD), power transistors, high-power LEDs and processors such as Raspberry Pi.\n\nThermal paste can be used to fix the heatsink onto the integrated circuit or processor.\n\nSpecifications:\n- Material: aluminium\n- Dimensions: 8.8 x 8.8 x 5 mm\n- Use: cooling integrated circuits, power transistors, high-power LEDs and processors\n- Fixing: with thermal paste",
+          "meta_description": "Small aluminium heatsink 8.8 x 8.8 x 5 mm, for cooling integrated circuits, power transistors, high-power LEDs and processors such as Raspberry Pi.",
+          "meta_keywords": "aluminium heatsink, small heatsink, electronic cooling, IC heatsink, Raspberry Pi heatsink",
+          "meta_title": "Aluminium Heatsink 8.8 x 8.8 x 5 mm – For ICs and Processors",
+          "name": "Aluminium Heatsink 8.8 x 8.8 x 5 mm",
+          "short_description": "Small aluminium heatsink, 8.8 x 8.8 x 5 mm, ideal for cooling integrated circuits, power transistors, high-power LEDs and processors such as Raspberry Pi."
+        },
+        "fr": {
+          "description": "Dissipateur de chaleur en aluminium, idéal pour le refroidissement des circuits intégrés (DIP ou SMD), des transistors de puissance, des LED de puissance et des processeurs comme le Raspberry Pi.\n\nUne pâte thermique peut être utilisée pour fixer le dissipateur sur le circuit intégré ou le processeur.\n\nCaractéristiques :\n- Matière : aluminium\n- Dimensions : 8,8 x 8,8 x 5 mm\n- Usage : refroidissement des circuits intégrés, des transistors de puissance, des LED de puissance et des processeurs\n- Fixation : avec de la pâte thermique",
+          "meta_description": "Petit dissipateur en aluminium 8,8 x 8,8 x 5 mm, pour le refroidissement des circuits intégrés, des transistors de puissance, des LED de puissance et des processeurs comme le Raspberry Pi.",
+          "meta_keywords": "dissipateur aluminium, petit dissipateur, refroidissement électronique, dissipateur circuit intégré, dissipateur Raspberry Pi",
+          "meta_title": "Dissipateur de Chaleur en Aluminium 8,8 x 8,8 x 5 mm – Pour Circuits Intégrés et Processeurs",
+          "name": "Dissipateur de Chaleur en Aluminium 8,8 x 8,8 x 5 mm",
+          "short_description": "Petit dissipateur en aluminium de 8,8 x 8,8 x 5 mm, idéal pour le refroidissement des circuits intégrés, des transistors de puissance, des LED de puissance et des processeurs comme le Raspberry Pi."
+        }
+      },
+      "microplanet_id": 4665,
+      "sku": "microplanet-4665"
+    },
+    {
+      "sku": "microplanet-34556",
+      "microplanet_id": 34556,
+      "locales": {
+        "ar": {
+          "name": "مروحة 24V DC 92x92x38mm 9238",
+          "short_description": "مروحة صغيرة 24V DC 92 × 92 × 38mm 9238 بدون فرش، مع موصل برجلين، مستوى ضجيج منخفض جدا، مثالية لمشاريعك الصغيرة التي تحتاج تبريدا.",
+          "description": "مروحة 24V DC 92x92x38mm 9238\n\nمروحة صغيرة 24V DC 92 × 92 × 38mm 9238 بدون فرش، مع موصل برجلين، مستوى ضجيج منخفض جدا، مثالية لمشاريعك الصغيرة التي تحتاج تبريدا.",
+          "meta_title": "مروحة 24V DC 92x92x38mm 9238",
+          "meta_description": "مروحة صغيرة 24V DC 92 × 92 × 38mm 9238، بدون فرش، موصل برجلين، مستوى ضجيج منخفض جدا.",
+          "meta_keywords": "مروحة 24V، مروحة DC، تبريد، إلكترونيات"
+        },
+        "en": {
+          "name": "24V DC Fan 92x92x38mm 9238",
+          "short_description": "Mini 24 V DC 92 x 92 x 38 mm 9238 brushless fan, with a 2-pin connector, very low noise level, ideal for your small projects that need cooling.",
+          "description": "24V DC Fan 92x92x38mm 9238\n\nMini 24 V DC 92 x 92 x 38 mm 9238 brushless fan, with a 2-pin connector, very low noise level, ideal for your small projects that need cooling.",
+          "meta_title": "24V DC Fan 92x92x38mm 9238",
+          "meta_description": "Mini 24 V DC 92 x 92 x 38 mm 9238 brushless fan, 2-pin connector, very low noise level.",
+          "meta_keywords": "24V fan, DC fan, cooling fan, electronics"
+        },
+        "fr": {
+          "name": "Ventilateur 24V DC 92x92x38mm 9238",
+          "short_description": "Mini ventilateur 24 V DC 92 x 92 x 38 mm 9238 brushless, avec connecteur 2 broches, très faible niveau de bruit, idéal pour vos petits projets qui ont besoin d’un refroidissement.",
+          "description": "Ventilateur 24V DC 92x92x38mm 9238\n\nMini ventilateur 24 V DC 92 x 92 x 38 mm 9238 brushless, avec connecteur 2 broches, très faible niveau de bruit, idéal pour vos petits projets qui ont besoin d’un refroidissement.",
+          "meta_title": "Ventilateur 24V DC 92x92x38mm 9238",
+          "meta_description": "Mini ventilateur 24 V DC 92 x 92 x 38 mm 9238, brushless, 2 broches, très faible niveau de bruit.",
+          "meta_keywords": "ventilateur 24V, ventilateur DC, refroidissement, électronique"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-42124",
+      "microplanet_id": 42124,
+      "locales": {
+        "ar": {
+          "name": "مروحة 12V DC 92x92x25mm 9225",
+          "short_description": "هذه المروحة المحورية 92 × 92 × 25mm، 9225، 12V DC، 0.4A، مصممة لتبريد علب الحاسوب ومصادر الطاقة والمضخمات والمعدات الإلكترونية.",
+          "description": "مروحة 12V DC 92x92x25mm 9225\n\nهذه المروحة المحورية 92 × 92 × 25mm، 9225، 12V DC، 0.4A، مصممة لتبريد علب الحاسوب ومصادر الطاقة والمضخمات والمعدات الإلكترونية. حجمها القياسي وموصلها ذو الرجلين يجعلانها حلا سهل الدمج.\n\nالخصائص التقنية:\n\nجهد التشغيل: 12V DC\n\nالتيار: 0.4A (كحد أقصى)\n\nالأبعاد: 92 × 92 × 25mm\n\nالموصل: موصل قياسي برجلين 0.1 بوصة (أحمر = +12V، أسود = GND)\n\nالسرعة: حوالي 2200 دورة في الدقيقة (± 10%)\n\nتدفق الهواء: حوالي 30 CFM (حوالي 50 m³/h)\n\nمستوى الضجيج: حوالي 30 dB(A)\n\nالمحمل: محمل انزلاقي\n\nدرجة حرارة التشغيل: – 10 °C إلى + 70 °C\n\nأبعاد التثبيت: تثبيت 82.5 × 82.5mm (4 ثقوب بقطر 4.5mm)\n\nالاستعمالات المعتادة:\n\nتبريد علب الحاسوب والخوادم\n\nتهوية مصادر الطاقة والمحولات\n\nتبديد الحرارة للمضخمات الصوتية\n\nتبريد وحدات LED عالية القدرة\n\nالدمج في المشاريع اليدوية والأنظمة المدمجة\n\nالتوصيل / الأسلاك:\n\nأحمر: +12V DC، تغذية +12V\n\nأسود: الأرضي (GND)، تغذية GND\n\nصل السلك الأحمر بـ +12V والسلك الأسود بالأرضي لتشغيل المروحة. تغذية 12V مستقرة وأسلاك مرتبة تضمن عمرا أطول.",
+          "meta_title": "مروحة 12V DC 92x92x25mm 9225",
+          "meta_description": "مروحة محورية 12V DC 92 × 92 × 25mm، 9225، 0.4A، لعلب الحاسوب ومصادر الطاقة والمضخمات.",
+          "meta_keywords": "مروحة 12V، مروحة حاسوب، تبريد، إلكترونيات"
+        },
+        "en": {
+          "name": "12V DC Fan 92x92x25mm 9225",
+          "short_description": "This 92 × 92 × 25 mm axial fan, 9225, 12 V DC, 0.4 A, is designed for cooling PC cases, power supplies, amplifiers and electronic equipment.",
+          "description": "12V DC Fan 92x92x25mm 9225\n\nThis 92 × 92 × 25 mm axial fan, 9225, 12 V DC, 0.4 A, is designed for cooling PC cases, power supplies, amplifiers and electronic equipment. Its standard size and 2-pin connector make it a simple solution to integrate.\n\nTechnical specifications:\n\nOperating voltage: 12 V DC\n\nCurrent: 0.4 A (max.)\n\nDimensions: 92 × 92 × 25 mm\n\nConnector: standard 2-pin 0.1 inch (red = +12 V, black = GND)\n\nSpeed: approx. 2200 rpm (± 10%)\n\nAirflow: approx. 30 CFM (approx. 50 m³/h)\n\nNoise level: approx. 30 dB(A)\n\nBearing: sleeve bearing\n\nOperating temperature: – 10 °C to + 70 °C\n\nMounting dimensions: 82.5 × 82.5 mm mounting (4 holes, 4.5 mm diameter)\n\nTypical applications:\n\nCooling PC cases and servers\n\nVentilating power supplies and inverters\n\nHeat dissipation for audio amplifiers\n\nCooling high-power LED modules\n\nIntegration into DIY projects and embedded systems\n\nPinout / wiring:\n\nRed: +12 V DC, +12 V supply\n\nBlack: ground (GND), GND supply\n\nConnect the red wire to +12 V and the black wire to ground to start the fan. A stable 12 V supply and neat wiring ensure maximum lifetime.",
+          "meta_title": "12V DC Fan 92x92x25mm 9225",
+          "meta_description": "12 V DC axial fan, 92 × 92 × 25 mm, 9225, 0.4 A, for PC cases, power supplies and amplifiers.",
+          "meta_keywords": "12V fan, PC fan, cooling fan, electronics"
+        },
+        "fr": {
+          "name": "Ventilateur 12V DC 92x92x25mm 9225",
+          "short_description": "Ce ventilateur axial de 92 × 92 × 25 mm, 9225, 12 V DC, 0,4 A, est conçu pour le refroidissement des boîtiers PC, des alimentations, des amplificateurs et des équipements électroniques.",
+          "description": "Ventilateur 12V DC 92x92x25mm 9225\n\nCe ventilateur axial de 92 × 92 × 25 mm, 9225, 12 V DC, 0,4 A, est conçu pour le refroidissement des boîtiers PC, des alimentations, des amplificateurs et des équipements électroniques. Son format standard et son connecteur 2 broches en font une solution simple à intégrer.\n\nCaractéristiques techniques :\n\nTension de fonctionnement : 12 V DC\n\nCourant : 0,4 A (maximum)\n\nDimensions : 92 × 92 × 25 mm\n\nConnecteur : 2 broches standard 0,1 pouce (rouge = +12 V, noir = GND)\n\nVitesse : environ 2200 tr/min (± 10 %)\n\nDébit d’air : environ 30 CFM (environ 50 m³/h)\n\nNiveau sonore : environ 30 dB(A)\n\nPalier : sleeve bearing (palier lisse)\n\nTempérature de fonctionnement : – 10 °C à + 70 °C\n\nDimensions de perçage : fixation 82,5 × 82,5 mm (4 trous de 4,5 mm de diamètre)\n\nApplications typiques :\n\nRefroidissement de boîtiers PC et de serveurs\n\nVentilation d’alimentations et d’onduleurs\n\nDissipation de chaleur pour des amplificateurs audio\n\nRefroidissement de modules LED haute puissance\n\nIntégration dans des projets DIY et des systèmes embarqués\n\nBrochage / câblage :\n\nRouge : +12 V DC, alimentation +12 V\n\nNoir : masse (GND), alimentation GND\n\nBranchez le fil rouge sur le +12 V et le noir sur la masse pour démarrer le ventilateur. Une alimentation 12 V stable et un câblage soigné garantissent une longévité maximale.",
+          "meta_title": "Ventilateur 12V DC 92x92x25mm 9225",
+          "meta_description": "Ventilateur axial 12 V DC 92 × 92 × 25 mm, 9225, 0,4 A, pour boîtiers PC, alimentations et amplificateurs.",
+          "meta_keywords": "ventilateur 12V, ventilateur PC, refroidissement, électronique"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "نظم واحم كابلاتك بسهولة مع هذا الأنبوب الحراري القابل للانكماش بطول 1 متر. يحمي الكابلات من التآكل والمواد الكيميائية وسوء الأحوال الجوية، ويساعد على تنظيمها وعزلها وإصلاحها في مشاريع الإلكترونيات والكهرباء والصيانة.\n\nعند تعريضه لمصدر حرارة يبدأ الأنبوب بالانكماش من 70 درجة مئوية ويصل إلى انكماشه الكامل عند 110 درجات مئوية، ليصبح قطره النهائي نصف قطره الأصلي، بنسبة انكماش 2 إلى 1. اختر القطر المناسب لمشروعك من بين 10 أقطار من 1 مم إلى 20 مم. إذا احتجت طولا أكبر، اطلب عدة قطع بطول 1 متر وستصلك غير مقطعة.\n\nالمواصفات:\n- الطول: 1 متر\n- الأقطار المتوفرة: 1، 2، 3، 4، 5، 6، 8، 10، 14، 20 مم\n- نسبة الانكماش: 2 إلى 1\n- درجة حرارة الانكماش: تبدأ من 70 درجة مئوية، والانكماش الكامل عند 110 درجات مئوية\n- درجة حرارة التشغيل: من ناقص 55 إلى زائد 125 درجة مئوية\n- مقاومة الشد: 10.4 ميغاباسكال\n- الصلابة العازلة: 15 كيلوفولط لكل مم\n- معيار التصنيع: ISO9001\n- القابلية للاشتعال: مثبط للهب\n- الاستعمال: حماية الكابلات وتنظيمها وعزلها وإصلاحها",
+          "meta_description": "أنبوب حراري قابل للانكماش بطول 1 متر، نسبة انكماش 2 إلى 1، أقطار من 1 إلى 20 مم، لحماية الكابلات وعزلها وتنظيمها.",
+          "meta_keywords": "أنبوب حراري, غلاف قابل للانكماش, حماية الكابلات, عزل الكابلات, heat shrink",
+          "meta_title": "أنبوب حراري قابل للانكماش 1 متر – حماية وعزل الكابلات",
+          "name": "أنبوب حراري قابل للانكماش بطول 1 متر",
+          "short_description": "أنبوب حراري قابل للانكماش بطول 1 متر لحماية الكابلات وعزلها وتنظيمها وإصلاحها، يتقلص إلى نصف قطره الأصلي عند التسخين، ومتوفر بأقطار من 1 إلى 20 مم."
+        },
+        "en": {
+          "description": "Organise and protect your cables easily with this 1 m heat shrink tube. It shields cables against abrasion, chemicals and bad weather, and helps you organise, insulate and repair them in electronics, electrical and maintenance projects.\n\nWhen exposed to a heat source, the tube starts shrinking from 70 degrees Celsius and reaches full shrinkage at 110 degrees Celsius, ending at half its original diameter, a shrink ratio of 2 to 1. Choose the diameter that fits your project from 10 diameters from 1 mm to 20 mm. If you need a longer piece, order several 1 m pieces and they will be sent uncut.\n\nSpecifications:\n- Length: 1 m\n- Available diameters: 1, 2, 3, 4, 5, 6, 8, 10, 14, 20 mm\n- Shrink ratio: 2 to 1\n- Shrink temperature: starts at 70 degrees Celsius, full shrinkage at 110 degrees Celsius\n- Operating temperature: minus 55 to plus 125 degrees Celsius\n- Tensile strength: 10.4 MPa\n- Dielectric strength: 15 kV per mm\n- Manufacturing standard: ISO9001\n- Flammability: flame retardant\n- Use: protecting, organising, insulating and repairing cables",
+          "meta_description": "1 m heat shrink tube, 2 to 1 shrink ratio, diameters from 1 to 20 mm, to protect, insulate and organise cables.",
+          "meta_keywords": "heat shrink tube, shrink tubing, cable protection, cable insulation, heat shrink",
+          "meta_title": "Heat Shrink Tube 1 m – Cable Protection and Insulation",
+          "name": "Heat Shrink Tube 1 m",
+          "short_description": "A 1 m heat shrink tube to protect, insulate, organise and repair cables. It shrinks to half its original diameter when heated, and is available in diameters from 1 to 20 mm."
+        },
+        "fr": {
+          "description": "Organisez et protégez vos câbles facilement avec cette gaine thermorétractable de 1 m. Elle protège les câbles contre l'abrasion, les produits chimiques et les intempéries, et permet de les organiser, de les isoler et de les réparer dans les projets d'électronique, d'électricité et de maintenance.\n\nExposée à une source de chaleur, la gaine commence à se rétracter à partir de 70 degrés Celsius et atteint son rétract complet à 110 degrés Celsius, avec un diamètre final égal à la moitié du diamètre d'origine, soit un rapport de rétract de 2 pour 1. Choisissez le diamètre adapté à votre projet parmi 10 diamètres de 1 mm à 20 mm. Si vous avez besoin d'une plus grande longueur, commandez plusieurs morceaux de 1 m et ils vous seront envoyés non coupés.\n\nCaractéristiques :\n- Longueur : 1 m\n- Diamètres disponibles : 1, 2, 3, 4, 5, 6, 8, 10, 14, 20 mm\n- Rapport de rétract : 2 pour 1\n- Température de rétract : début à 70 degrés Celsius, rétract complet à 110 degrés Celsius\n- Température de fonctionnement : de moins 55 à plus 125 degrés Celsius\n- Résistance à la traction : 10,4 MPa\n- Rigidité diélectrique : 15 kV par mm\n- Norme de fabrication : ISO9001\n- Inflammabilité : retardateur de flamme\n- Utilisation : protection, organisation, isolation et réparation des câbles",
+          "meta_description": "Gaine thermorétractable de 1 m, rapport de rétract 2 pour 1, diamètres de 1 à 20 mm, pour protéger, isoler et organiser les câbles.",
+          "meta_keywords": "gaine thermorétractable, heat shrink tube, protection de câble, isolation de câble, gaine thermique",
+          "meta_title": "Gaine thermorétractable 1 m – Protection et isolation des câbles",
+          "name": "Gaine thermorétractable 1 m",
+          "short_description": "Gaine thermorétractable de 1 m pour protéger, isoler, organiser et réparer vos câbles. Elle se rétracte jusqu'à la moitié de son diamètre d'origine sous l'effet de la chaleur, et existe en diamètres de 1 à 20 mm."
+        }
+      },
+      "microplanet_id": 3251,
+      "sku": "microplanet-3251"
+    },
+    {
+      "sku": "microplanet-22545",
+      "microplanet_id": 22545,
+      "locales": {
+        "ar": {
+          "name": "ملقط تمساح أسود / أحمر",
+          "short_description": "ملقط تمساح أسود / أحمر.",
+          "description": "ملقط تمساح أسود / أحمر\n\nملقط تمساح أسود / أحمر.\n\nالقطر: 4mm\n\nالطول: 52mm",
+          "meta_title": "ملقط تمساح أسود / أحمر",
+          "meta_description": "ملقط تمساح أسود / أحمر، قطر 4mm، طول 52mm.",
+          "meta_keywords": "ملقط تمساح، موصل، إلكترونيات"
+        },
+        "en": {
+          "name": "Black / Red Alligator Clip",
+          "short_description": "Black / red alligator clip.",
+          "description": "Black / Red Alligator Clip\n\nBlack / red alligator clip.\n\nDiameter: 4 mm\n\nLength: 52 mm",
+          "meta_title": "Black / Red Alligator Clip",
+          "meta_description": "Black / red alligator clip, 4 mm diameter, 52 mm length.",
+          "meta_keywords": "alligator clip, connector, electronics"
+        },
+        "fr": {
+          "name": "Pince crocodile noire / rouge",
+          "short_description": "Pince crocodile noire / rouge.",
+          "description": "Pince crocodile noire / rouge\n\nPince crocodile noire / rouge.\n\nDiamètre : 4 mm\n\nLongueur : 52 mm",
+          "meta_title": "Pince crocodile noire / rouge",
+          "meta_description": "Pince crocodile noire / rouge, diamètre 4 mm, longueur 52 mm.",
+          "meta_keywords": "pince crocodile, connecteur, électronique"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "طرفية البراغي KF128-4P هي طرفية مستقيمة للوحة الدوائر المطبوعة بأربع نقاط اتصال متينة وخطوة قياسية 5.08 مم. تتيح توصيل الأسلاك بسهولة عن طريق البراغي، وهي مثالية للنماذج الأولية ومزودات الطاقة والتطبيقات الصناعية.\n\nجسمها من النايلون PA66 وملامساتها من النحاس الأصفر المطلي بالقصدير، لتوصيل موثوق ومقاوم. تُركب مباشرة على لوحة بسماكة 1.6 مم.\n\nالمواصفات:\n- الموديل: KF128-4P\n- عدد النقاط: 4\n- الخطوة بين الأطراف: 5.08 مم\n- التيار الاسمي: 8 أمبير كحد أقصى\n- الجهد الاسمي: 300 فولط تيار متردد أو مستمر\n- مادة الجسم: PA66 نايلون، UL94V-0\n- مادة الملامسات: نحاس أصفر مطلي بالقصدير\n- قطر البرغي: M2.5\n- مقطع السلك: 0.5 إلى 2.5 مم مربع\n- الارتفاع الكلي: تقارب 10 مم\n- الطول: تقارب 27 مم\n- التركيب: تركيب مستقيم على لوحة الدوائر، سماكة 1.6 مم\n- الاستعمال: طرفيات تغذية على اللوحات الإلكترونية، توصيل الحساسات والمشغلات، مشاريع أردوينو وراسبيري باي، لوحات التحكم والصناديق الكهربائية، النماذج الأولية والمعدات الصناعية الصغيرة",
+          "meta_description": "طرفية براغي KF128-4P بأربع نقاط، خطوة 5.08 مم، 8 أمبير و300 فولط، لتوصيل الأسلاك على لوحات الدوائر المطبوعة.",
+          "meta_keywords": "طرفية براغي, KF128-4P, طرفية لوحة دوائر, موصل براغي, طرفية 4 نقاط",
+          "meta_title": "طرفية براغي KF128-4P بأربع نقاط – 5.08 مم، 8 أمبير",
+          "name": "طرفية براغي KF128-4P بأربع نقاط",
+          "short_description": "طرفية براغي KF128-4P مستقيمة للوحة الدوائر المطبوعة بأربع نقاط وخطوة 5.08 مم، تيار اسمي 8 أمبير وجهد 300 فولط، لتوصيل الأسلاك بسهولة ومتانة."
+        },
+        "en": {
+          "description": "The KF128-4P is a straight PCB screw terminal block with 4 sturdy connection positions and a standard 5.08 mm pitch. It lets you connect wires easily with screws, making it ideal for prototypes, power supplies and industrial applications.\n\nIts body is made of PA66 nylon and its contacts of tinned brass, for a reliable and durable connection. It mounts straight onto a 1.6 mm thick PCB.\n\nSpecifications:\n- Model: KF128-4P\n- Number of positions: 4\n- Pin pitch: 5.08 mm\n- Nominal current: 8 A maximum\n- Nominal voltage: 300 V AC or DC\n- Body material: PA66 nylon, UL94V-0\n- Contact material: tinned brass\n- Screw diameter: M2.5\n- Wire cross-section: 0.5 to 2.5 square mm\n- Total height: around 10 mm\n- Length: around 27 mm\n- Mounting: straight insertion on PCB, 1.6 mm thick\n- Use: power terminals on electronic boards, sensor and actuator connections, Arduino and Raspberry Pi projects, control panels and electrical enclosures, prototyping and small industrial equipment",
+          "meta_description": "KF128-4P screw terminal block, 4 positions, 5.08 mm pitch, 8 A and 300 V, for wire connections on printed circuit boards.",
+          "meta_keywords": "screw terminal block, KF128-4P, PCB terminal, screw terminal, 4 position terminal",
+          "meta_title": "KF128-4P Screw Terminal Block 4 Positions – 5.08 mm, 8 A",
+          "name": "KF128-4P Screw Terminal Block, 4 Positions",
+          "short_description": "A KF128-4P straight PCB screw terminal block with 4 positions and a 5.08 mm pitch, nominal 8 A and 300 V, for easy and sturdy wire connections."
+        },
+        "fr": {
+          "description": "Le KF128-4P est un bornier à vis droit pour PCB, avec 4 positions de connexion robustes et un pas standard de 5,08 mm. Il permet de raccorder facilement des fils avec des vis, idéal pour les prototypes, les alimentations et les applications industrielles.\n\nSon corps est en nylon PA66 et ses contacts en laiton étamé, pour une connexion fiable et durable. Il se monte droit sur un PCB de 1,6 mm d'épaisseur.\n\nCaractéristiques :\n- Modèle : KF128-4P\n- Nombre de positions : 4\n- Pas entre broches : 5,08 mm\n- Courant nominal : 8 A maximum\n- Tension nominale : 300 V AC ou DC\n- Matériau du corps : PA66 nylon, UL94V-0\n- Matériau des contacts : laiton étamé\n- Diamètre de vis : M2,5\n- Section de fil : 0,5 à 2,5 mm carrés\n- Hauteur totale : environ 10 mm\n- Longueur : environ 27 mm\n- Montage : insertion droite sur PCB, épaisseur 1,6 mm\n- Utilisation : borniers d'alimentation sur cartes électroniques, connexions de capteurs et actionneurs, projets Arduino et Raspberry Pi, tableaux de commande et coffrets électriques, prototypage et petits équipements industriels",
+          "meta_description": "Bornier à vis KF128-4P, 4 positions, pas de 5,08 mm, 8 A et 300 V, pour raccorder les fils sur circuits imprimés.",
+          "meta_keywords": "bornier à vis, KF128-4P, bornier PCB, terminal à vis, bornier 4 positions",
+          "meta_title": "Bornier à vis KF128-4P 4 broches – 5,08 mm, 8 A",
+          "name": "Bornier à vis KF128-4P, 4 broches",
+          "short_description": "Bornier à vis droit pour PCB KF128-4P à 4 positions et pas de 5,08 mm, courant nominal 8 A et tension 300 V, pour raccorder facilement les fils avec des vis."
+        }
+      },
+      "microplanet_id": 42129,
+      "sku": "microplanet-42129"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "طرفية البراغي KF301-3P بثلاث نقاط هي حل عملي ومتين لتوصيل الأسلاك على لوحات الدوائر المطبوعة. تثبت الأسلاك بالبراغي لتوصيلة ثابتة وآمنة، وتناسب النماذج الأولية ومزودات الطاقة ولوحات التحكم.\n\nبتيار اسمي 16 أمبير وجهد اسمي 300 فولط، تتحمل هذه الطرفية أحمالا أكبر من الطرفيات الصغيرة المماثلة، مع الحفاظ على مقاس مدمج يسهل دمجه في اللوحات الإلكترونية.\n\nالمواصفات:\n- الموديل: KF301-3P\n- عدد النقاط: 3\n- الجهد الاسمي: 300 فولط\n- التيار الاسمي: 16 أمبير\n- المسافة بين الأطراف: 4.5 إلى 5.0 مم\n- مقاومة التلامس: 20 ملي أوم\n- مقاومة العزل: 5000 ميغا أوم عند 1000 فولط مستمر\n- جهد التحمل: 1500 فولط تيار متردد لمدة دقيقة واحدة\n- مقطع السلك: 24 إلى 14 AWG، أي 2.5 مم مربع\n- نطاق درجة الحرارة: من ناقص 40 إلى زائد 105 درجة مئوية\n- الاستعمال: توصيل الأسلاك على لوحات الدوائر، النماذج الأولية ومزودات الطاقة، لوحات التحكم والتطبيقات الصناعية",
+          "meta_description": "طرفية براغي KF301-3P بثلاث نقاط، 300 فولط و16 أمبير، لتوصيل الأسلاك على لوحات الدوائر المطبوعة.",
+          "meta_keywords": "طرفية براغي, KF301-3P, طرفية لوحة دوائر, موصل براغي, طرفية 3 نقاط",
+          "meta_title": "طرفية براغي KF301-3P بثلاث نقاط – 300 فولط، 16 أمبير",
+          "name": "طرفية براغي KF301-3P بثلاث نقاط",
+          "short_description": "طرفية براغي KF301-3P بثلاث نقاط، جهد اسمي 300 فولط وتيار اسمي 16 أمبير، لتوصيل الأسلاك على لوحات الدوائر المطبوعة في مشاريع الإلكترونيات والكهرباء."
+        },
+        "en": {
+          "description": "The KF301-3P 3-position screw terminal block is a practical and sturdy solution for connecting wires to printed circuit boards. Wires are held by screws for a firm and secure connection, suiting prototypes, power supplies and control panels.\n\nWith a nominal current of 16 A and a nominal voltage of 300 V, this terminal block handles heavier loads than similar small terminal blocks, while keeping a compact size that is easy to fit on electronic boards.\n\nSpecifications:\n- Model: KF301-3P\n- Number of positions: 3\n- Nominal voltage: 300 V\n- Nominal current: 16 A\n- Pin spacing: 4.5 to 5.0 mm\n- Contact resistance: 20 milliohms\n- Insulation resistance: 5000 megaohms at 1000 V DC\n- Withstand voltage: AC 1500 V for 1 minute\n- Wire range: 24 to 14 AWG, 2.5 square mm\n- Temperature range: minus 40 to plus 105 degrees Celsius\n- Use: wire connections on circuit boards, prototypes and power supplies, control panels and industrial applications",
+          "meta_description": "KF301-3P screw terminal block, 3 positions, 300 V and 16 A, for wire connections on printed circuit boards.",
+          "meta_keywords": "screw terminal block, KF301-3P, PCB terminal, screw terminal, 3 position terminal",
+          "meta_title": "KF301-3P Screw Terminal Block 3 Positions – 300 V, 16 A",
+          "name": "KF301-3P Screw Terminal Block, 3 Positions",
+          "short_description": "A KF301-3P screw terminal block with 3 positions, nominal 300 V and 16 A, for wire connections on printed circuit boards in electronics and electrical projects."
+        },
+        "fr": {
+          "description": "Le bornier à vis KF301-3P à 3 broches est une solution pratique et robuste pour raccorder les fils sur les circuits imprimés. Les fils sont maintenus par des vis pour une connexion ferme et sûre, adaptée aux prototypes, aux alimentations et aux tableaux de commande.\n\nAvec un courant nominal de 16 A et une tension nominale de 300 V, ce bornier supporte des charges plus importantes que les petits borniers similaires, tout en gardant un format compact facile à intégrer sur les cartes électroniques.\n\nCaractéristiques :\n- Modèle : KF301-3P\n- Nombre de positions : 3\n- Tension nominale : 300 V\n- Courant nominal : 16 A\n- Distance entre broches : 4,5 à 5,0 mm\n- Résistance de contact : 20 milliohms\n- Résistance d'isolement : 5000 mégohms sous 1000 V DC\n- Tension de tenue : AC 1500 V pendant 1 minute\n- Gamme de fil : 24 à 14 AWG, 2,5 mm carrés\n- Plage de température : de moins 40 à plus 105 degrés Celsius\n- Utilisation : raccordement de fils sur circuits imprimés, prototypes et alimentations, tableaux de commande et applications industrielles",
+          "meta_description": "Bornier à vis KF301-3P, 3 positions, 300 V et 16 A, pour raccorder les fils sur circuits imprimés.",
+          "meta_keywords": "bornier à vis, KF301-3P, bornier PCB, terminal à vis, bornier 3 positions",
+          "meta_title": "Bornier à vis KF301-3P 3 broches – 300 V, 16 A",
+          "name": "Bornier à vis KF301-3P, 3 broches",
+          "short_description": "Bornier à vis KF301-3P à 3 broches, tension nominale 300 V et courant nominal 16 A, pour raccorder les fils sur circuits imprimés dans les projets d'électronique et d'électricité."
+        }
+      },
+      "microplanet_id": 3275,
+      "sku": "microplanet-3275"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "طرفية البراغي KF128-3P بثلاث نقاط هي طرفية عملية لتوصيل الأسلاك على لوحات الدوائر المطبوعة. تثبت الأسلاك بالبراغي لتوصيلة ثابتة وموثوقة في النماذج الأولية ومزودات الطاقة ولوحات التحكم ومشاريع الإلكترونيات.\n\nبخطوة 5.0 مم وتيار اسمي 10 أمبير، توفر هذه الطرفية توازنا جيدا بين الحجم المدمج والقدرة على تحمل التيار، لتناسب كثيرا من التطبيقات اليومية على اللوحات الإلكترونية.\n\nالمواصفات:\n- الموديل: KF128-3P\n- عدد النقاط: 3\n- الجهد الاسمي: 300 فولط\n- التيار الاسمي: 10 أمبير\n- المسافة بين الأطراف: 5.0 مم\n- مقاومة التلامس: 20 ملي أوم\n- مقاومة العزل: 5000 ميغا أوم عند 1000 فولط مستمر\n- جهد التحمل: 1500 فولط تيار متردد لمدة دقيقة واحدة\n- مقطع السلك: 22 إلى 14 AWG\n- نطاق درجة الحرارة: من ناقص 30 إلى زائد 120 درجة مئوية\n- الاستعمال: توصيل الأسلاك على لوحات الدوائر، النماذج الأولية ومزودات الطاقة، لوحات التحكم ومشاريع الإلكترونيات",
+          "meta_description": "طرفية براغي KF128-3P بثلاث نقاط، خطوة 5 مم، 300 فولط و10 أمبير، لتوصيل الأسلاك على لوحات الدوائر المطبوعة.",
+          "meta_keywords": "طرفية براغي, KF128-3P, طرفية لوحة دوائر, موصل براغي, طرفية 3 نقاط",
+          "meta_title": "طرفية براغي KF128-3P بثلاث نقاط – 5 مم، 300 فولط، 10 أمبير",
+          "name": "طرفية براغي KF128-3P بثلاث نقاط",
+          "short_description": "طرفية براغي KF128-3P بثلاث نقاط وخطوة 5.0 مم، جهد اسمي 300 فولط وتيار اسمي 10 أمبير، لتوصيل الأسلاك على لوحات الدوائر المطبوعة."
+        },
+        "en": {
+          "description": "The KF128-3P 3-position screw terminal block is a practical terminal for connecting wires to printed circuit boards. Wires are held by screws for a firm and reliable connection in prototypes, power supplies, control panels and electronics projects.\n\nWith a 5.0 mm pitch and a nominal current of 10 A, this terminal block offers a good balance between compact size and current handling, suiting many everyday applications on electronic boards.\n\nSpecifications:\n- Model: KF128-3P\n- Number of positions: 3\n- Nominal voltage: 300 V\n- Nominal current: 10 A\n- Pin spacing: 5.0 mm\n- Contact resistance: 20 milliohms\n- Insulation resistance: 5000 megaohms at 1000 V DC\n- Withstand voltage: AC 1500 V for 1 minute\n- Wire range: 22 to 14 AWG\n- Temperature range: minus 30 to plus 120 degrees Celsius\n- Use: wire connections on circuit boards, prototypes and power supplies, control panels and electronics projects",
+          "meta_description": "KF128-3P screw terminal block, 3 positions, 5 mm pitch, 300 V and 10 A, for wire connections on printed circuit boards.",
+          "meta_keywords": "screw terminal block, KF128-3P, PCB terminal, screw terminal, 3 position terminal",
+          "meta_title": "KF128-3P Screw Terminal Block 3 Positions – 5 mm, 300 V, 10 A",
+          "name": "KF128-3P Screw Terminal Block, 3 Positions",
+          "short_description": "A KF128-3P screw terminal block with 3 positions and a 5.0 mm pitch, nominal 300 V and 10 A, for wire connections on printed circuit boards."
+        },
+        "fr": {
+          "description": "Le bornier à vis KF128-3P à 3 broches est un bornier pratique pour raccorder les fils sur les circuits imprimés. Les fils sont maintenus par des vis pour une connexion ferme et fiable dans les prototypes, les alimentations, les tableaux de commande et les projets d'électronique.\n\nAvec un pas de 5,0 mm et un courant nominal de 10 A, ce bornier offre un bon équilibre entre format compact et capacité de courant, adapté à de nombreuses applications courantes sur les cartes électroniques.\n\nCaractéristiques :\n- Modèle : KF128-3P\n- Nombre de positions : 3\n- Tension nominale : 300 V\n- Courant nominal : 10 A\n- Distance entre broches : 5,0 mm\n- Résistance de contact : 20 milliohms\n- Résistance d'isolement : 5000 mégohms sous 1000 V DC\n- Tension de tenue : AC 1500 V pendant 1 minute\n- Gamme de fil : 22 à 14 AWG\n- Plage de température : de moins 30 à plus 120 degrés Celsius\n- Utilisation : raccordement de fils sur circuits imprimés, prototypes et alimentations, tableaux de commande et projets d'électronique",
+          "meta_description": "Bornier à vis KF128-3P, 3 positions, pas de 5 mm, 300 V et 10 A, pour raccorder les fils sur circuits imprimés.",
+          "meta_keywords": "bornier à vis, KF128-3P, bornier PCB, terminal à vis, bornier 3 positions",
+          "meta_title": "Bornier à vis KF128-3P 3 broches – 5 mm, 300 V, 10 A",
+          "name": "Bornier à vis KF128-3P, 3 broches",
+          "short_description": "Bornier à vis KF128-3P à 3 broches et pas de 5,0 mm, tension nominale 300 V et courant nominal 10 A, pour raccorder les fils sur circuits imprimés."
+        }
+      },
+      "microplanet_id": 21419,
+      "sku": "microplanet-21419"
+    },
+    {
+      "sku": "microplanet-3277",
+      "microplanet_id": 3277,
+      "locales": {
+        "ar": {
+          "name": "وصلة قصر الدائرة",
+          "short_description": "وصلة قصر دائرة متوافقة مع رؤوس 2.54mm القياسية.",
+          "description": "وصلة قصر الدائرة\n\nوصلة قصر دائرة متوافقة مع رؤوس 2.54mm القياسية.",
+          "meta_title": "وصلة قصر الدائرة 2.54mm",
+          "meta_description": "وصلة قصر دائرة متوافقة مع رؤوس 2.54mm القياسية.",
+          "meta_keywords": "وصلة، جمبر، قصر الدائرة، إلكترونيات"
+        },
+        "en": {
+          "name": "Short-Circuit Shunt Jumper",
+          "short_description": "Short-circuit shunt compatible with standard 2.54 mm headers.",
+          "description": "Short-Circuit Shunt Jumper\n\nShort-circuit shunt compatible with standard 2.54 mm headers.",
+          "meta_title": "Short-Circuit Shunt Jumper 2.54 mm",
+          "meta_description": "Short-circuit shunt compatible with standard 2.54 mm headers.",
+          "meta_keywords": "shunt, jumper, short circuit, electronics"
+        },
+        "fr": {
+          "name": "Shunt de court-circuit",
+          "short_description": "Shunt de court-circuit compatible avec les en-têtes 2.54 mm standard.",
+          "description": "Shunt de court-circuit\n\nShunt de court-circuit compatible avec les en-têtes 2.54 mm standard.",
+          "meta_title": "Shunt de court-circuit 2.54 mm",
+          "meta_description": "Shunt de court-circuit compatible avec les en-têtes 2.54 mm standard.",
+          "meta_keywords": "shunt, jumper, court-circuit, électronique"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "الموصل GX16 هو موصل دائري متين بنظام الدفع والسحب، مناسب للبيئات الصناعية. يتوفر بـ 3 أو 6 أو 9 أطراف وبنسختي ذكر وأنثى، ويوفر ربطا موثوقا للتغذية ونقل الإشارات.\n\nجسمه من سبيكة ألومنيوم مطلية بالنيكل وملامساته من النحاس الأصفر المطلي بالقصدير بقطر 1.5 مم. يُركب على اللوحة عبر فتحة دائرية مع صامولة خلفية وحلقة مانعة، وتشمل نسخة الكابل الذكر مشبك كابل مدمجا.\n\nالمواصفات:\n- الموديل: GX16\n- فتحة اللوحة: قطر 16 مم\n- الجسم: سبيكة ألومنيوم مطلية بالنيكل\n- الملامسات: نحاس أصفر مطلي بالقصدير، قطر 1.5 مم\n- التيار لكل طرف: 5 أمبير اسمي\n- الجهد الاسمي: 250 فولط تيار متردد أو مستمر\n- عدد الأطراف: 3 أو 6 أو 9\n- النسخ: ذكر بأطراف بارزة، وأنثى بمقابس غائرة\n- درجة الحماية: IP50 قياسي\n- درجة حرارة التشغيل: من ناقص 40 إلى زائد 85 درجة مئوية\n- التركيب على اللوحة: فتحة دائرية مع صامولة خلفية وحلقة مانعة\n- التركيب على الكابل للنسخة الذكر: مشبك كابل مدمج\n- الاستعمال: تغذية أحادية أو ثلاثية الطور والتحكم في المحركات بنسخة 3 أطراف، نقل البيانات والتغذية المساعدة بنسخة 6 أطراف، إشارات متعددة للصوت والفيديو والحساسات بنسخة 9 أطراف، الربط على الخزائن الكهربائية وآلات CNC والطباعة ثلاثية الأبعاد، الأنظمة الصوتية والمرئية الاحترافية وإضاءة المسارح",
+          "meta_description": "موصل دائري GX16 متين، فتحة لوحة 16 مم، 3 أو 6 أو 9 أطراف، ذكر وأنثى، 5 أمبير و250 فولط، للتغذية والإشارات الصناعية.",
+          "meta_keywords": "موصل GX16, موصل دائري, موصل صناعي, موصل 16 مم, موصل طاقة",
+          "meta_title": "موصل دائري GX16 مقاس 16 مم – 3 أو 6 أو 9 أطراف",
+          "name": "موصل دائري GX16 مقاس 16 مم",
+          "short_description": "موصل دائري GX16 متين بقطر لوحة 16 مم، متوفر بـ 3 أو 6 أو 9 أطراف وبنسختي ذكر وأنثى، لربط موثوق للتغذية والإشارات في البيئات الصناعية."
+        },
+        "en": {
+          "description": "The GX16 connector is a rugged circular push-pull connector suited to industrial environments. It is available with 3, 6 or 9 pins and in male and female versions, providing reliable connections for power and signal transmission.\n\nIts body is made of nickel-plated aluminium alloy and its contacts of tinned brass, 1.5 mm in diameter. It mounts on a panel through a circular hole with a rear nut and O-ring seal, and the male cable version includes an integrated cable clamp.\n\nSpecifications:\n- Model: GX16\n- Panel hole: 16 mm diameter\n- Body: nickel-plated aluminium alloy\n- Contacts: tinned brass, 1.5 mm diameter\n- Current per pin: 5 A nominal\n- Nominal voltage: 250 V AC or DC\n- Number of pins: 3, 6 or 9\n- Versions: male with protruding pins, and female with recessed sockets\n- Protection class: IP50 standard\n- Operating temperature: minus 40 to plus 85 degrees Celsius\n- Panel mounting: circular hole with rear nut and O-ring seal\n- Cable mounting for the male version: integrated cable clamp\n- Use: single-phase or three-phase power and motor control with the 3-pin version, data transmission and auxiliary power with the 6-pin version, multi-signal audio, video, sensors and switching with the 9-pin version, connections on electrical cabinets, CNC machines and 3D printers, professional audio and video systems and stage lighting",
+          "meta_description": "Rugged GX16 circular connector, 16 mm panel hole, 3, 6 or 9 pins, male and female, 5 A and 250 V, for industrial power and signals.",
+          "meta_keywords": "GX16 connector, circular connector, industrial connector, 16 mm connector, power connector",
+          "meta_title": "GX16 Circular Connector 16 mm – 3, 6 or 9 Pins",
+          "name": "GX16 Circular Connector 16 mm",
+          "short_description": "A rugged GX16 circular push-pull connector with a 16 mm panel hole, available with 3, 6 or 9 pins in male and female versions, for reliable power and signal connections in industrial environments."
+        },
+        "fr": {
+          "description": "Le connecteur GX16 est un connecteur circulaire push-pull robuste, adapté aux environnements industriels. Il est disponible en 3, 6 ou 9 broches et en versions mâle et femelle, et assure des liaisons fiables pour l'alimentation et la transmission des signaux.\n\nSon corps est en alliage d'aluminium nickelé et ses contacts en laiton étamé de 1,5 mm de diamètre. Il se monte sur panneau par un trou circulaire avec un écrou arrière et un joint torique, et la version mâle pour câble comprend un serre-câble intégré.\n\nCaractéristiques :\n- Modèle : GX16\n- Orifice de panneau : 16 mm de diamètre\n- Corps : alliage d'aluminium nickelé\n- Contacts : laiton étamé, 1,5 mm de diamètre\n- Courant par broche : 5 A nominal\n- Tension nominale : 250 V AC ou DC\n- Nombre de broches : 3, 6 ou 9\n- Versions : mâle avec broches saillantes, et femelle avec douilles encastrées\n- Indice de protection : IP50 standard\n- Température de service : de moins 40 à plus 85 degrés Celsius\n- Montage sur panneau : trou circulaire avec écrou arrière et joint torique\n- Montage sur câble pour la version mâle : serre-câble intégré\n- Utilisation : alimentation monophasée ou triphasée et contrôle de moteurs avec la version 3 broches, transmission de données et alimentation auxiliaire avec la version 6 broches, multi-signal audio, vidéo, capteurs et commutations avec la version 9 broches, raccordements sur armoires électriques, machines CNC et impression 3D, systèmes audio et vidéo professionnels et éclairage de scène",
+          "meta_description": "Connecteur circulaire GX16 robuste, trou de panneau 16 mm, 3, 6 ou 9 broches, mâle et femelle, 5 A et 250 V, pour l'alimentation et les signaux industriels.",
+          "meta_keywords": "connecteur GX16, connecteur circulaire, connecteur industriel, connecteur 16 mm, connecteur d'alimentation",
+          "meta_title": "Connecteur circulaire GX16 16 mm – 3, 6 ou 9 broches",
+          "name": "Connecteur circulaire GX16 16 mm",
+          "short_description": "Connecteur circulaire GX16 robuste à verrouillage push-pull, avec un trou de panneau de 16 mm, disponible en 3, 6 ou 9 broches et en versions mâle et femelle, pour des liaisons fiables d'alimentation et de signaux en milieu industriel."
+        }
+      },
+      "microplanet_id": 25127,
+      "sku": "microplanet-25127"
+    },
+    {
+      "sku": "microplanet-3281",
+      "microplanet_id": 3281,
+      "locales": {
+        "ar": {
+          "name": "قابس طاقة DC ذكر",
+          "short_description": "قابس طاقة DC ذكر إلى أطراف لولبية، الأبعاد 5.5 × 2.1mm.",
+          "description": "قابس طاقة DC ذكر\n\nقابس طاقة DC ذكر إلى أطراف لولبية، الأبعاد 5.5 × 2.1mm.",
+          "meta_title": "قابس طاقة DC ذكر 5.5 × 2.1mm",
+          "meta_description": "قابس طاقة DC ذكر إلى أطراف لولبية، 5.5 × 2.1mm.",
+          "meta_keywords": "قابس DC، موصل DC، مصدر طاقة"
+        },
+        "en": {
+          "name": "Male DC Power Plug",
+          "short_description": "Male DC power plug to screw terminals, 5.5 × 2.1 mm.",
+          "description": "Male DC Power Plug\n\nMale DC power plug to screw terminals, 5.5 × 2.1 mm.",
+          "meta_title": "Male DC Power Plug 5.5 × 2.1 mm",
+          "meta_description": "Male DC power plug to screw terminals, 5.5 × 2.1 mm.",
+          "meta_keywords": "DC plug, DC connector, power supply"
+        },
+        "fr": {
+          "name": "Prise d’alimentation DC mâle",
+          "short_description": "Prise d’alimentation DC mâle vers borniers à vis, dimensions 5.5 × 2.1 mm.",
+          "description": "Prise d’alimentation DC mâle\n\nPrise d’alimentation DC mâle vers borniers à vis, dimensions 5.5 × 2.1 mm.",
+          "meta_title": "Prise d’alimentation DC mâle 5.5 × 2.1 mm",
+          "meta_description": "Prise d’alimentation DC mâle vers borniers à vis, 5.5 × 2.1 mm.",
+          "meta_keywords": "prise DC, connecteur DC, alimentation"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3282",
+      "microplanet_id": 3282,
+      "locales": {
+        "ar": {
+          "name": "قابس طاقة DC أنثى",
+          "short_description": "قابس طاقة DC أنثى إلى أطراف لولبية، الأبعاد 5.5 × 2.1mm.",
+          "description": "قابس طاقة DC أنثى\n\nقابس طاقة DC أنثى إلى أطراف لولبية، الأبعاد 5.5 × 2.1mm.",
+          "meta_title": "قابس طاقة DC أنثى 5.5 × 2.1mm",
+          "meta_description": "قابس طاقة DC أنثى إلى أطراف لولبية، 5.5 × 2.1mm.",
+          "meta_keywords": "قابس DC، موصل DC، مصدر طاقة"
+        },
+        "en": {
+          "name": "Female DC Power Plug",
+          "short_description": "Female DC power plug to screw terminals, 5.5 × 2.1 mm.",
+          "description": "Female DC Power Plug\n\nFemale DC power plug to screw terminals, 5.5 × 2.1 mm.",
+          "meta_title": "Female DC Power Plug 5.5 × 2.1 mm",
+          "meta_description": "Female DC power plug to screw terminals, 5.5 × 2.1 mm.",
+          "meta_keywords": "DC plug, DC connector, power supply"
+        },
+        "fr": {
+          "name": "Prise d’alimentation DC femelle",
+          "short_description": "Prise d’alimentation DC femelle vers borniers à vis, dimensions 5.5 × 2.1 mm.",
+          "description": "Prise d’alimentation DC femelle\n\nPrise d’alimentation DC femelle vers borniers à vis, dimensions 5.5 × 2.1 mm.",
+          "meta_title": "Prise d’alimentation DC femelle 5.5 × 2.1 mm",
+          "meta_description": "Prise d’alimentation DC femelle vers borniers à vis, 5.5 × 2.1 mm.",
+          "meta_keywords": "prise DC, connecteur DC, alimentation"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-21109",
+      "microplanet_id": 21109,
+      "locales": {
+        "ar": {
+          "name": "موصل XT60 60A",
+          "short_description": "موصل XT60 هو موصل طاقة موثوق، مصمم للتيارات العالية (حتى 60A) ولتطبيقات التحكم عن بعد والدرونات وبطاريات LiPo.",
+          "description": "موصل XT60 XT-60 ذكر / أنثى\n\nموصل XT60 هو موصل طاقة موثوق، مصمم للتيارات العالية (حتى 60A) ولتطبيقات التحكم عن بعد والدرونات وبطاريات LiPo. متوفر بنسخة ذكر وأنثى، من علامة Amass (معتمدة UL، بلاستيك عالي الحرارة) وعلامة Generic (بديل اقتصادي).\n\nالخصائص التقنية:\n\nالتيار الاسمي: 60A مستمر\n\nجهد الخدمة: حتى 500V DC\n\nمقاومة التلامس: 0.5mΩ كحد أقصى\n\nمادة العزل:\n\nAmass: نايلون PA66، UL94 V-0، يتحمل 105 °C\n\nGeneric: بولي بروبيلين أو PA6، UL94 HB، يتحمل 80 °C\n\nالتلامسات: نحاس مطلي بالذهب (Amass) أو قصدير (Generic)\n\nالقطبية: المقبض الأصفر = +، الجسم الأسود = –\n\nعزم شد اللحامات: 40–60 N·cm\n\nالأبعاد (الوحدة): حوالي 21 × 12 × 9mm\n\nالتركيب: لحام مباشر على أسلاك سميكة أو على لوحة PCB بأرجل منحنية\n\nالاستعمالات المعتادة:\n\nتغذية محركات بدون فرش على الدرونات وطائرات وسيارات التحكم عن بعد\n\nتوصيل حزم LiPo للطيران FPV والنماذج والروبوتات\n\nنقل الطاقة للمحولات والأنظمة المدمجة\n\nتركيبات يدوية للبطاريات الخارجية وبنوك الطاقة\n\nنماذج أولية لمحولات DC-DC وطاولات اختبار البطاريات\n\nالتوصيلات:\n\nنحو الحزمة / البطارية — نحو الجهاز / ESC — القطبية\n\nXT60 ذكر (أصفر) — XT60 أنثى (أسود) — + (الوسط)\n\nXT60 ذكر (أسود) — XT60 أنثى (أصفر) — – (الغلاف)\n\nتحضير الكابل: قشر 8–10mm من الغلاف، وقصدر السلك.\n\nالتسخين: اضبط المكواة على 350–380 °C، وثبت الموصل.\n\nاللحام: أدخل القصدير على الرجل مع دفع السلك حتى الامتلاء الكامل.\n\nالتحقق: تأكد من عدم وجود قصر دائرة بين + و–.\n\nالتوصيل: ادفع الجزء الذكر في الأنثى حتى صوت القفل.",
+          "meta_title": "موصل XT60 60A",
+          "meta_description": "موصل طاقة XT60 60A، ذكر / أنثى، للتحكم عن بعد والدرونات وبطاريات LiPo.",
+          "meta_keywords": "موصل XT60، موصل طاقة، LiPo، نماذج"
+        },
+        "en": {
+          "name": "XT60 60A Power Connector",
+          "short_description": "The XT60 is a reliable power connector, designed for high currents (up to 60 A) and RC applications, drones and LiPo batteries.",
+          "description": "XT60 XT-60 Male / Female Connector\n\nThe XT60 is a reliable power connector, designed for high currents (up to 60 A) and RC applications, drones and LiPo batteries. Available in male and female versions, in Amass (UL certified, high-temperature plastic) and generic (economical equivalent) versions.\n\nTechnical specifications:\n\nRated current: 60 A continuous\n\nService voltage: up to 500 V DC\n\nContact resistance: 0.5 mΩ maximum\n\nInsulating material:\n\nAmass: PA66 nylon, UL94 V-0, withstands 105 °C\n\nGeneric: polypropylene or PA6, UL94 HB, withstands 80 °C\n\nContacts: gold-plated brass (Amass) or tin (generic)\n\nPolarity: yellow handle = +, black body = –\n\nSolder joint tightening torque: 40–60 N·cm\n\nDimensions (unit): approx. 21 × 12 × 9 mm\n\nMounting: direct soldering onto heavy-gauge wires or onto PCB with bent tabs\n\nTypical applications:\n\nPowering brushless motors on drones, RC planes and RC cars\n\nConnecting LiPo packs for FPV, modelling and robotics\n\nPower transfer for inverters and embedded systems\n\nDIY assemblies of external batteries and powerbanks\n\nPrototyping DC-DC converters and battery test benches\n\nConnections:\n\nTo the pack / battery — to the device / ESC — polarity\n\nXT60 male (yellow) — XT60 female (black) — + (centre)\n\nXT60 male (black) — XT60 female (yellow) — – (shell)\n\nCable preparation: strip 8–10 mm of insulation, tin the strand.\n\nHeating: set the iron to 350–380 °C, hold the connector steady.\n\nSoldering: feed solder onto the pin while pushing the wire in until fully filled.\n\nCheck: make sure there is no short circuit between + and –.\n\nMating: push the male part into the female part until the locking click.",
+          "meta_title": "XT60 60A Power Connector",
+          "meta_description": "XT60 60 A power connector, male / female, for RC, drones and LiPo batteries.",
+          "meta_keywords": "XT60 connector, power connector, LiPo, RC modelling"
+        },
+        "fr": {
+          "name": "Connecteur XT60 60A",
+          "short_description": "Le XT60 est un connecteur de puissance fiable, conçu pour les courants élevés (jusqu’à 60 A) et les applications RC, les drones et les batteries LiPo.",
+          "description": "Connecteur XT60 XT-60 mâle / femelle\n\nLe XT60 est un connecteur de puissance fiable, conçu pour les courants élevés (jusqu’à 60 A) et les applications RC, les drones et les batteries LiPo. Il est disponible en version mâle et femelle, en deux marques : Amass (certifié UL, plastique haute température) et Generic (équivalent économique).\n\nCaractéristiques techniques :\n\nCourant nominal : 60 A en continu\n\nTension de service : jusqu’à 500 V DC\n\nRésistance de contact : 0,5 mΩ maximum\n\nMatériau isolant :\n\nAmass : nylon PA66, UL94 V-0, supporte 105 °C\n\nGeneric : polypropylène ou PA6, UL94 HB, supporte 80 °C\n\nContacts : laiton plaqué or (Amass) ou étain (Generic)\n\nPolarité : anse jaune = +, corps noir = –\n\nCouple de serrage des soudures : 40–60 N·cm\n\nDimensions (unité) : environ 21 × 12 × 9 mm\n\nMontage : soudure directe sur des fils de gros calibre ou sur PCB via des pattes coudées\n\nApplications typiques :\n\nAlimentation de moteurs brushless sur des drones, des avions RC et des voitures RC\n\nConnexion de packs LiPo pour le FPV, le modélisme et la robotique\n\nTransfert de puissance pour des onduleurs et des systèmes embarqués\n\nAssemblages DIY de batteries externes et de powerbanks\n\nPrototypage de convertisseurs DC-DC et de bancs d’essai de batteries\n\nConnexions :\n\nVers le pack / la batterie — vers l’appareil / l’ESC — polarité\n\nXT60 mâle (jaune) — XT60 femelle (noir) — + (centre)\n\nXT60 mâle (noir) — XT60 femelle (jaune) — – (coque)\n\nPréparation du câble : dénudez 8–10 mm de gaine, étamez le brin.\n\nChauffage : placez le fer à 350–380 °C, maintenez le connecteur stable.\n\nSoudure : injectez l’étain sur la broche en appuyant le fil jusqu’à remplissage complet.\n\nVérification : assurez-vous qu’il n’y a pas de court-circuit entre + et –.\n\nEmmanchement : poussez la partie mâle dans la femelle jusqu’au clic de verrouillage.",
+          "meta_title": "Connecteur XT60 60A",
+          "meta_description": "Connecteur de puissance XT60 60 A, mâle / femelle, pour RC, drones et batteries LiPo.",
+          "meta_keywords": "connecteur XT60, connecteur de puissance, LiPo, modélisme"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-42146",
+      "microplanet_id": 42146,
+      "locales": {
+        "ar": {
+          "name": "موصل XT90 90A",
+          "short_description": "موصل XT90 هو موصل طاقة مدمج، مصمم لتيارات حتى 90A.",
+          "description": "موصل XT90 XT-90 90A\n\nموصل XT90 هو موصل طاقة عالية، مصمم لتيارات حتى 90A مستمر، مثالي لبطاريات LiPo عالية السعة والدرونات والدراجات الكهربائية والأنظمة المدمجة. متوفر بنسخة ذكر وأنثى، من علامة Amass (UL94 V-0، تلامسات مطلية بالذهب) وعلامة Generic (بولي بروبيلين، تلامسات قصدير).\n\nالخصائص التقنية:\n\nالتيار الاسمي: 90A مستمر\n\nجهد الخدمة: حتى 500V DC\n\nمقاومة التلامس: 0.5mΩ كحد أقصى\n\nمادة العزل:\n\nAmass: نايلون PA66 UL94 V-0، يتحمل 105 °C\n\nGeneric: بولي بروبيلين / PA6 UL94 HB، يتحمل 80 °C\n\nالتلامسات: نحاس مطلي بالذهب (Amass) أو قصدير (Generic)\n\nالقطبية: الوسط = +، الجسم = –\n\nالأبعاد (الوحدة): حوالي 21 × 16 × 8mm\n\nالتركيب: لحام مباشر على أسلاك سميكة أو على لوحة PCB بأرجل منحنية\n\nالاستعمالات المعتادة:\n\nتغذية الدرونات الثقيلة والطائرات متعددة المراوح\n\nحزم LiPo للدراجات الكهربائية والسكوتر الكهربائي ونماذج التحكم عن بعد عالية الأداء\n\nأنظمة بطاريات UPS والمحولات المحمولة\n\nنماذج أولية لمحولات DC-DC وأنظمة إدارة الطاقة\n\nتطبيقات روبوتية ودرونات احترافية\n\nالتوصيلات:\n\nنحو البطارية (XT90 ذكر) — نحو الجهاز (XT90 أنثى) — القطبية\n\nالرجل الوسطى — الرجل الوسطى — + (موجب)\n\nالجسم المعدني — الجسم المعدني — – (سالب)\n\nحضر الكابل: قشر 10–12mm، وقصدر الأسلاك بعناية.\n\nسخن مكواة اللحام: 350–380 °C، وثبت الموصل.\n\nالحم القصدير على كل رجل مع إدخال السلك حتى الامتلاء الكامل.\n\nالتحقق: تأكد من عدم وجود قصر دائرة بين + و–.\n\nالتوصيل: ادفع الجزء الذكر في الأنثى حتى صوت القفل.\n\nنصيحة: لأفضل أداء، استعمل كابلات بمقطع مناسب (8 AWG كحد أدنى) واعزل اللحامات بأنبوب حراري منكمش.",
+          "meta_title": "موصل XT90 90A",
+          "meta_description": "موصل طاقة XT90 90A، ذكر / أنثى، للدرونات والدراجات الكهربائية وبطاريات LiPo.",
+          "meta_keywords": "موصل XT90، موصل طاقة، LiPo، نماذج"
+        },
+        "en": {
+          "name": "XT90 90A Power Connector",
+          "short_description": "The XT90 is a compact power connector, designed for currents up to 90 A.",
+          "description": "XT90 XT-90 90A Connector\n\nThe XT90 is a high-power connector, designed for currents up to 90 A continuous, ideal for high-capacity LiPo batteries, drones, electric bikes and embedded systems. Available in male and female versions, in Amass (UL94 V-0, gold-plated contacts) and generic (polypropylene, tin contacts) versions.\n\nTechnical specifications:\n\nRated current: 90 A continuous\n\nService voltage: up to 500 V DC\n\nContact resistance: 0.5 mΩ maximum\n\nInsulating material:\n\nAmass: PA66 nylon UL94 V-0, withstands 105 °C\n\nGeneric: polypropylene / PA6 UL94 HB, withstands 80 °C\n\nContacts: gold-plated brass (Amass) or tin (generic)\n\nPolarity: centre = +, body = –\n\nDimensions (unit): approx. 21 × 16 × 8 mm\n\nMounting: direct soldering onto heavy-gauge wires or onto PCB with bent tabs\n\nTypical applications:\n\nPowering heavy drones and multicopters\n\nLiPo packs for e-bikes, e-scooters, high-performance RC modelling\n\nUPS battery systems and portable inverters\n\nPrototyping DC-DC converters and energy management systems\n\nRobotics applications and professional drones\n\nConnections:\n\nTo the battery (XT90 male) — to the device (XT90 female) — polarity\n\nCentre pin — centre pin — + (positive)\n\nMetal body — metal body — – (negative)\n\nPrepare the cable: strip 10–12 mm, tin the strands carefully.\n\nHeat the soldering iron: 350–380 °C, hold the connector steady.\n\nSolder tin onto each pin while inserting the wire until fully filled.\n\nCheck: make sure there is no short circuit between + and –.\n\nMating: push the male part into the female part until the locking click.\n\nTip: for best performance, use cables of suitable gauge (8 AWG minimum) and insulate the solder joints with heat-shrink tubing.",
+          "meta_title": "XT90 90A Power Connector",
+          "meta_description": "XT90 90 A power connector, male / female, for drones, e-bikes and LiPo batteries.",
+          "meta_keywords": "XT90 connector, power connector, LiPo, RC modelling"
+        },
+        "fr": {
+          "name": "Connecteur XT90 90A",
+          "short_description": "Le XT90 est un connecteur de puissance compact, conçu pour des courants jusqu’à 90 A.",
+          "description": "Connecteur XT90 XT-90 90A\n\nLe XT90 est un connecteur haute puissance, conçu pour des courants jusqu’à 90 A en continu, idéal pour les batteries LiPo de forte capacité, les drones, les vélos électriques et les systèmes embarqués. Il est disponible en version mâle et femelle, en version Amass (UL94 V-0, contacts plaqués or) et en version Generic (polypropylène, contacts étain).\n\nCaractéristiques techniques :\n\nCourant nominal : 90 A en continu\n\nTension de service : jusqu’à 500 V DC\n\nRésistance de contact : 0,5 mΩ maximum\n\nMatériau isolant :\n\nAmass : nylon PA66 UL94 V-0, résiste à 105 °C\n\nGeneric : polypropylène / PA6 UL94 HB, résiste à 80 °C\n\nContacts : laiton plaqué or (Amass) ou étain (Generic)\n\nPolarité : centre = +, corps = –\n\nDimensions (unité) : environ 21 × 16 × 8 mm\n\nMontage : soudure directe sur des fils de gros calibre ou sur PCB via des pattes coudées\n\nApplications typiques :\n\nAlimentation de drones et de multicoptères lourds\n\nPacks LiPo pour e-bikes, e-scooters, modélisme RC hautes performances\n\nSystèmes de batterie UPS et onduleurs portables\n\nPrototypage de convertisseurs DC-DC et de systèmes de gestion d’énergie\n\nApplications robotiques et drones professionnels\n\nConnexions :\n\nVers la batterie (XT90 mâle) — vers l’appareil (XT90 femelle) — polarité\n\nBroche centrale — broche centrale — + (positif)\n\nCorps métallique — corps métallique — – (négatif)\n\nPréparez le câble : dénudez 10–12 mm, étamez soigneusement les brins.\n\nChauffez le fer à souder : 350–380 °C, maintenez le connecteur stable.\n\nSoudez l’étain sur chaque broche tout en insérant le fil jusqu’à remplissage complet.\n\nVérification : assurez-vous qu’il n’y a aucun court-circuit entre + et –.\n\nEmmanchement : poussez la partie mâle dans la femelle jusqu’au clic de verrouillage.\n\nConseil : pour des performances optimales, utilisez des câbles de section adaptée (8 AWG minimum) et isolez les soudures avec de la gaine thermorétractable.",
+          "meta_title": "Connecteur XT90 90A",
+          "meta_description": "Connecteur de puissance XT90 90 A, mâle / femelle, pour drones, e-bikes et batteries LiPo.",
+          "meta_keywords": "connecteur XT90, connecteur de puissance, LiPo, modélisme"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-42131",
+      "microplanet_id": 42131,
+      "locales": {
+        "ar": {
+          "name": "موصل XT30 30A",
+          "short_description": "موصل XT30 هو موصل طاقة مدمج، مصمم لتيارات حتى 30A، مثالي للدرونات الصغيرة وحزم LiPo والنماذج المصغرة.",
+          "description": "موصل XT30 XT-30 30A\n\nموصل XT30 هو موصل طاقة مدمج، مصمم لتيارات حتى 30A، مثالي للدرونات الصغيرة وحزم LiPo والنماذج المصغرة. متوفر بنسخة ذكر وأنثى، من علامة Amass (UL94 V-0، تلامسات مطلية بالذهب) وعلامة Generic (بولي بروبيلين، تلامسات قصدير).\n\nالخصائص التقنية:\n\nالتيار الاسمي: 30A مستمر\n\nجهد الخدمة: حتى 500V DC\n\nمقاومة التلامس: 1mΩ كحد أقصى\n\nمادة العزل:\n\nAmass: نايلون PA66، UL94 V-0، يتحمل 105 °C\n\nGeneric: بولي بروبيلين أو PA6، UL94 HB، يتحمل 80 °C\n\nالتلامسات: نحاس مطلي بالذهب (Amass) أو قصدير (Generic)\n\nالقطبية: الوسط = +، الجسم = –\n\nالأبعاد: حوالي 15 × 12 × 7mm\n\nالتركيب: لحام مباشر على أسلاك سميكة أو على لوحة PCB بأرجل منحنية\n\nالاستعمالات المعتادة:\n\nتوصيل حزم LiPo الصغيرة للدرونات الصغيرة وFPV Cinéwhoop\n\nتغذية وحدات micro-ESC والمحركات الصغيرة بدون فرش\n\nمشاريع أردوينو / ESP32 التي تحتاج تغذية 30A\n\nبنوك طاقة وبطاريات خارجية مدمجة\n\nنماذج أولية لمحولات DC-DC صغيرة الحجم\n\nالتوصيلات:\n\nنحو الحزمة / البطارية — نحو الجهاز / ESC — القطبية\n\nXT30 ذكر (+) — XT30 أنثى (+) — + (الوسط)\n\nXT30 ذكر (–) — XT30 أنثى (–) — – (الغلاف)\n\nحضر الكابل: قشر 6–8mm وقصدر السلك.\n\nسخن المكواة إلى 350–380 °C، وثبت الموصل.\n\nالحم القصدير على الرجل مع إدخال السلك حتى الامتلاء الكامل.\n\nتحقق من عدم وجود قصر دائرة بين + و–.\n\nأدخل الجزء الذكر في الأنثى حتى صوت القفل.",
+          "meta_title": "موصل XT30 30A",
+          "meta_description": "موصل طاقة XT30 30A، ذكر / أنثى، للدرونات الصغيرة وحزم LiPo.",
+          "meta_keywords": "موصل XT30، موصل طاقة، LiPo، نماذج"
+        },
+        "en": {
+          "name": "XT30 30A Power Connector",
+          "short_description": "The XT30 is a compact power connector, designed for currents up to 30 A, ideal for small drones, LiPo packs and scale models.",
+          "description": "XT30 XT-30 30A Connector\n\nThe XT30 is a compact power connector, designed for currents up to 30 A, ideal for small drones, LiPo packs and scale models. Available in male and female versions, offered by Amass (UL94 V-0, gold-plated contacts) and Generic (polypropylene, tin contacts).\n\nTechnical specifications:\n\nRated current: 30 A continuous\n\nService voltage: up to 500 V DC\n\nContact resistance: 1 mΩ maximum\n\nInsulating material:\n\nAmass: PA66 nylon, UL94 V-0, withstands 105 °C\n\nGeneric: polypropylene or PA6, UL94 HB, withstands 80 °C\n\nContacts: gold-plated brass (Amass) or tin (generic)\n\nPolarity: centre = +, body = –\n\nDimensions: approx. 15 × 12 × 7 mm\n\nMounting: direct soldering onto heavy-gauge wires or onto PCB with bent tabs\n\nTypical applications:\n\nConnecting small LiPo packs for mini drones, FPV Cinéwhoop\n\nPowering micro-ESCs and micro brushless motors\n\nArduino / ESP32 projects that need a 30 A supply\n\nCompact powerbanks and external batteries\n\nPrototyping low-footprint DC-DC converters\n\nConnections:\n\nTo the pack / battery — to the device / ESC — polarity\n\nXT30 male (+) — XT30 female (+) — + (centre)\n\nXT30 male (–) — XT30 female (–) — – (shell)\n\nPrepare the cable: strip 6–8 mm and tin the strand.\n\nHeat your iron to 350–380 °C, hold the connector steady.\n\nSolder tin onto the pin while inserting the wire until fully filled.\n\nCheck that there is no short circuit between + and –.\n\nFit the male part into the female part until the locking click.",
+          "meta_title": "XT30 30A Power Connector",
+          "meta_description": "XT30 30 A power connector, male / female, for small drones and LiPo packs.",
+          "meta_keywords": "XT30 connector, power connector, LiPo, RC modelling"
+        },
+        "fr": {
+          "name": "Connecteur XT30 30A",
+          "short_description": "Le XT30 est un connecteur de puissance compact, conçu pour des courants jusqu’à 30 A, idéal pour les petits drones, les packs LiPo et les modèles réduits.",
+          "description": "Connecteur XT30 XT-30 30A\n\nLe XT30 est un connecteur de puissance compact, conçu pour des courants jusqu’à 30 A, idéal pour les petits drones, les packs LiPo et les modèles réduits. Il est disponible en version mâle et femelle, proposé par Amass (UL94 V-0, contacts plaqués or) et Generic (polypropylène, contacts étain).\n\nCaractéristiques techniques :\n\nCourant nominal : 30 A en continu\n\nTension de service : jusqu’à 500 V DC\n\nRésistance de contact : 1 mΩ maximum\n\nMatériau isolant :\n\nAmass : nylon PA66, UL94 V-0, supporte 105 °C\n\nGeneric : polypropylène ou PA6, UL94 HB, supporte 80 °C\n\nContacts : laiton plaqué or (Amass) ou étain (Generic)\n\nPolarité : centre = +, corps = –\n\nDimensions : environ 15 × 12 × 7 mm\n\nMontage : soudure directe sur des fils de gros calibre ou sur PCB via des pattes coudées\n\nApplications typiques :\n\nConnexion de petits packs LiPo pour drones mini, FPV Cinéwhoop\n\nAlimentation de micro-ESC et de micro-moteurs brushless\n\nProjets Arduino / ESP32 qui ont besoin d’une alimentation 30 A\n\nPowerbanks et batteries externes compactes\n\nPrototypage de convertisseurs DC-DC à faible encombrement\n\nConnexions :\n\nVers le pack / la batterie — vers l’appareil / l’ESC — polarité\n\nXT30 mâle (+) — XT30 femelle (+) — + (centre)\n\nXT30 mâle (–) — XT30 femelle (–) — – (coque)\n\nPréparez le câble : dénudez 6–8 mm et étamez le brin.\n\nChauffez votre fer à 350–380 °C, maintenez le connecteur stable.\n\nSoudez l’étain sur la broche tout en insérant le fil jusqu’à remplissage complet.\n\nVérifiez l’absence de court-circuit entre + et –.\n\nEmboîtez la partie mâle dans la femelle jusqu’au clic de verrouillage.",
+          "meta_title": "Connecteur XT30 30A",
+          "meta_description": "Connecteur de puissance XT30 30 A, mâle / femelle, pour petits drones et packs LiPo.",
+          "meta_keywords": "connecteur XT30, connecteur de puissance, LiPo, modélisme"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3283",
+      "microplanet_id": 3283,
+      "locales": {
+        "ar": {
+          "name": "قواعد الدوائر المتكاملة",
+          "short_description": "قواعد الدوائر المتكاملة تستعمل كمكان مخصص للدوائر المتكاملة، وتسمح بإزالة الدوائر المتكاملة وإدخالها بأمان دون لحام. عدة أبعاد متوفرة: من 6 إلى 40 رجل.\n\nالمقاسات: 6، 8، 14، 16، 18، 20، 24 (حجم صغير)، 24 (حجم كبير)، 28، 32، 40",
+          "description": "قواعد الدوائر المتكاملة 6-40 رجل\n\nقواعد الدوائر المتكاملة تستعمل كمكان مخصص للدوائر المتكاملة، وتسمح بإزالة الدوائر المتكاملة وإدخالها بأمان دون لحام. عدة أبعاد متوفرة: من 6 إلى 40 رجل.\n\nالمقاسات: 6، 8، 14، 16، 18، 20، 24 (حجم صغير)، 24 (حجم كبير)، 28، 32، 40.",
+          "meta_title": "قواعد الدوائر المتكاملة 6-40 رجل",
+          "meta_description": "قواعد دوائر متكاملة من 6 إلى 40 رجل، لإدخال الدوائر المتكاملة وإزالتها دون لحام.",
+          "meta_keywords": "قاعدة دائرة متكاملة، سوكيت، إلكترونيات"
+        },
+        "en": {
+          "name": "IC Sockets",
+          "short_description": "IC sockets are used as a placeholder for integrated circuits, and they allow safe removal and insertion of integrated circuits without soldering. Several sizes are available: from 6 to 40 pins.\n\nSizes: 6, 8, 14, 16, 18, 20, 24 (small size), 24 (large size), 28, 32, 40",
+          "description": "IC Sockets 6-40 Pins\n\nIC sockets are used as a placeholder for integrated circuits, and they allow safe removal and insertion of integrated circuits without soldering. Several sizes are available: from 6 to 40 pins.\n\nSizes: 6, 8, 14, 16, 18, 20, 24 (small size), 24 (large size), 28, 32, 40.",
+          "meta_title": "IC Sockets 6-40 Pins",
+          "meta_description": "IC sockets from 6 to 40 pins, to insert and remove integrated circuits without soldering.",
+          "meta_keywords": "IC socket, integrated circuit socket, electronics"
+        },
+        "fr": {
+          "name": "Supports de circuits intégrés",
+          "short_description": "Les supports de circuits intégrés sont utilisés comme espace réservé pour les circuits intégrés, et ils servent à permettre l’enlèvement et l’insertion sécurisés des circuits intégrés sans soudure. Plusieurs dimensions sont disponibles : de 6 à 40 broches.\n\nTailles : 6, 8, 14, 16, 18, 20, 24 (taille petite), 24 (taille large), 28, 32, 40",
+          "description": "Supports de circuits intégrés 6-40 broches\n\nLes supports de circuits intégrés sont utilisés comme espace réservé pour les circuits intégrés, et ils servent à permettre l’enlèvement et l’insertion sécurisés des circuits intégrés sans soudure. Plusieurs dimensions sont disponibles : de 6 à 40 broches.\n\nTailles : 6, 8, 14, 16, 18, 20, 24 (taille petite), 24 (taille large), 28, 32, 40.",
+          "meta_title": "Supports de circuits intégrés 6-40 broches",
+          "meta_description": "Supports de circuits intégrés de 6 à 40 broches, pour insérer et retirer les circuits intégrés sans soudure.",
+          "meta_keywords": "support de circuit intégré, socket, électronique"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "موصل طرف كهربائي مسطح (كوس) ذكر وأنثى بعرض شفرة 6.3 مم، لتوصيل الأسلاك بسرعة وبشكل آمن في مشاريع الإلكترونيات والكهرباء.\n\nالمواصفات:\n- المادة: نحاس وPVC وحديد مطلي بالقصدير\n- اللون: أحمر وأزرق\n- الموصلات الأنثى معزولة بالكامل\n- عرض الشفرة الذكر: 6.3 مم\n- قطر الكابل المناسب: 1.25 إلى 2.5 مم\n- التيار الأقصى: 15 أمبير\n- جهد العزل: 600 فولط\n\nمناسب لتوصيلات اللوحات والأجهزة والمشاريع التي تحتاج فصلا وإعادة توصيل متكررة دون لحام. اختر اللون والمقاس المطابقين لقطر السلك قبل الكبس.",
+          "meta_description": "موصل طرف كهربائي مسطح 6.3 مم ذكر وأنثى، معزول بالكامل، لأسلاك 1.25 إلى 2.5 مم، بتيار أقصى 15 أمبير وجهد عزل 600 فولط.",
+          "meta_keywords": "طرف كهربائي, كوس 6.3 مم, موصل مسطح, موصل كبس, طرف ذكر أنثى",
+          "meta_title": "طرف كهربائي مسطح 6.3 مم – ذكر وأنثى – 15 أمبير",
+          "name": "طرف كهربائي مسطح 6.3 مم ذكر وأنثى",
+          "short_description": "موصل طرف كهربائي مسطح ذكر وأنثى بعرض شفرة 6.3 مم، لأسلاك بقطر 1.25 إلى 2.5 مم، بتيار أقصى 15 أمبير."
+        },
+        "en": {
+          "description": "Male and female 6.3mm spade terminal connector for fast, secure wire connections in electronics and electrical projects.\n\nSpecifications:\n- Material: copper, PVC, tin-plated iron\n- Colour: red and blue\n- Female connectors fully insulated\n- Male blade width: 6.3 mm\n- Cable diameter: 1.25 to 2.5 mm\n- Maximum current: 15A\n- Insulation voltage: 600V\n\nSuitable for board and appliance wiring and projects that need repeated disconnection and reconnection without soldering. Choose the colour and size matching your wire diameter before crimping.",
+          "meta_description": "6.3mm male and female spade terminal connector, fully insulated, for cables 1.25 to 2.5mm, maximum current 15A and insulation voltage 600V.",
+          "meta_keywords": "spade terminal, 6.3mm terminal, crimp connector, spade connector, electrical terminal",
+          "meta_title": "6.3mm Spade Terminal Male and Female – 15A",
+          "name": "6.3mm Spade Terminal Male and Female",
+          "short_description": "Male and female 6.3mm spade terminal connector, with a 6.3mm male blade width, for cable diameters of 1.25 to 2.5mm and a maximum current of 15A."
+        },
+        "fr": {
+          "description": "Connecteur de cosse électrique mâle et femelle de 6,3 mm, pour des raccordements de fils rapides et sûrs dans les projets d’électronique et d’électricité.\n\nCaractéristiques :\n- Matière : cuivre, PVC, fer étamé\n- Couleur : rouge et bleu\n- Connecteurs femelles entièrement isolés\n- Largeur de lame mâle : 6,3 mm\n- Diamètre de câble utilisable : 1,25 à 2,5 mm\n- Courant maximum : 15 A\n- Tension d’isolation : 600 V\n\nAdapté aux câblages de cartes et d’appareils et aux projets qui demandent des déconnexions et reconnexions répétées sans soudure. Choisissez la couleur et la taille correspondant au diamètre de votre fil avant le sertissage.",
+          "meta_description": "Cosse électrique mâle et femelle 6,3 mm, entièrement isolée, pour câbles de 1,25 à 2,5 mm, courant maximum 15 A et tension d’isolation 600 V.",
+          "meta_keywords": "cosse électrique, cosse 6.3 mm, connecteur à sertir, cosse plate, connecteur électrique",
+          "meta_title": "Cosse Électrique 6.3 mm Mâle et Femelle – 15A",
+          "name": "Cosse Électrique 6.3 mm Mâle et Femelle",
+          "short_description": "Connecteur de cosse électrique mâle et femelle de 6,3 mm, avec une lame mâle de 6,3 mm de large, pour des câbles de 1,25 à 2,5 mm et un courant maximum de 15 A."
+        }
+      },
+      "microplanet_id": 5653,
+      "sku": "microplanet-5653"
+    },
+    {
+      "sku": "microplanet-6217",
+      "microplanet_id": 6217,
+      "locales": {
+        "ar": {
+          "name": "قاعدة ZIF للدوائر المتكاملة",
+          "short_description": "قاعدة 14 / 20 / 40 رجل لاختبار الدوائر المتكاملة / المتحكمات الدقيقة…",
+          "description": "قاعدة 14 / 20 / 40 رجل للدوائر المتكاملة\n\nقاعدة 14 / 20 / 40 رجل لاختبار الدوائر المتكاملة / المتحكمات الدقيقة…",
+          "meta_title": "قاعدة ZIF للدوائر المتكاملة 14 / 20 / 40 رجل",
+          "meta_description": "قاعدة ZIF بـ 14 / 20 / 40 رجل لاختبار الدوائر المتكاملة والمتحكمات الدقيقة.",
+          "meta_keywords": "قاعدة ZIF، قاعدة دائرة متكاملة، سوكيت، إلكترونيات"
+        },
+        "en": {
+          "name": "ZIF IC Socket",
+          "short_description": "14 / 20 / 40-pin socket for testing integrated circuits / microcontrollers…",
+          "description": "14 / 20 / 40-Pin ZIF Socket for Integrated Circuits\n\n14 / 20 / 40-pin socket for testing integrated circuits / microcontrollers…",
+          "meta_title": "ZIF IC Socket 14 / 20 / 40 Pins",
+          "meta_description": "ZIF socket, 14 / 20 / 40 pins, for testing integrated circuits and microcontrollers.",
+          "meta_keywords": "ZIF socket, IC socket, electronics"
+        },
+        "fr": {
+          "name": "Support pour circuits intégrés ZIF",
+          "short_description": "Support de 14 / 20 / 40 broches pour tester les circuits intégrés / microcontrôleurs…",
+          "description": "Support 14 / 20 / 40 broches pour circuits intégrés\n\nSupport de 14 / 20 / 40 broches pour tester les circuits intégrés / microcontrôleurs…",
+          "meta_title": "Support pour circuits intégrés ZIF 14 / 20 / 40 broches",
+          "meta_description": "Support ZIF de 14 / 20 / 40 broches pour tester les circuits intégrés et microcontrôleurs.",
+          "meta_keywords": "support ZIF, support de circuit intégré, socket, électronique"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-7268",
+      "microplanet_id": 7268,
+      "locales": {
+        "ar": {
+          "name": "موصل OTG لأندرويد",
+          "short_description": "موصل USB OTG، للهواتف الذكية، يسمح لك بتوصيل أي جهاز USB بهاتفك الذكي أندرويد.",
+          "description": "موصل OTG micro USB / Type-C لأندرويد\n\nموصل USB OTG، للهواتف الذكية، يسمح لك بتوصيل أي جهاز USB بهاتفك الذكي أندرويد.",
+          "meta_title": "موصل OTG لأندرويد",
+          "meta_description": "موصل USB OTG micro USB / Type-C لتوصيل أي جهاز USB بهاتفك الذكي أندرويد.",
+          "meta_keywords": "موصل OTG، USB OTG، أندرويد، محول USB"
+        },
+        "en": {
+          "name": "OTG Connector for Android",
+          "short_description": "USB OTG connector for smartphones, that lets you connect any USB device to your Android smartphone.",
+          "description": "Micro USB / Type-C OTG Connector for Android\n\nUSB OTG connector for smartphones, that lets you connect any USB device to your Android smartphone.",
+          "meta_title": "OTG Connector for Android",
+          "meta_description": "Micro USB / Type-C USB OTG connector to connect any USB device to your Android smartphone.",
+          "meta_keywords": "OTG connector, USB OTG, Android, USB adapter"
+        },
+        "fr": {
+          "name": "Connecteur OTG pour Android",
+          "short_description": "Connecteur USB OTG, pour les smartphones, qui vous permet de connecter n’importe quel périphérique USB à votre smartphone Android.",
+          "description": "Connecteur OTG micro USB / Type-C pour Android\n\nConnecteur USB OTG, pour les smartphones, qui vous permet de connecter n’importe quel périphérique USB à votre smartphone Android.",
+          "meta_title": "Connecteur OTG pour Android",
+          "meta_description": "Connecteur USB OTG micro USB / Type-C pour connecter n’importe quel périphérique USB à votre smartphone Android.",
+          "meta_keywords": "connecteur OTG, USB OTG, Android, adaptateur USB"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مغناطيس نيوديميوم قوي متوفر بعدة أشكال ومقاسات ليناسب كل مشاريع DIY والصناعة والنمذجة. طلاء Ni-Cu-Ni (نيكل-نحاس-نيكل) لمقاومة جيدة للتآكل.\n\nالمواصفات:\n- الطلاء: Ni-Cu-Ni (نيكل-نحاس-نيكل)\n- درجة حرارة التشغيل: حتى 80 درجة مئوية\n- المغنطة: محورية (الوجهان المتقابلان)\n- الأشكال والمقاسات:\n  - دائري (القطر × السمك): 5×2.5 مم، 12×2.5 مم، 20×2.5 مم، 30×2.5 مم\n  - مثقوب (بثقب قطر 4 مم وبرغي M4): 10×2 مم، 20×5 مم\n  - مستطيل (الطول × العرض × السمك): 20×10×1.5 مم، 30×10×2.5 مم\n- التفاوت: زائد أو ناقص 1.5 مم\n\nالاستعمالات:\n- تثبيتات مغناطيسية للحوامل واللوحات والكابلات\n- آليات قفل سريع (أبواب وأغطية)\n- النمذجة الأولية والروبوتات (حساسات تأثير هول)\n- النمذجة (طائرات وقوارب وقطارات)\n- صناعة وصلات مغناطيسية وإغلاقات ممغنطة\n\nتنبيه: تعامل معه بحذر، فهذه المغناطيسات هشة وقد تلتصق بعنف ببعضها أو بالأسطح المعدنية. استعمل حماية (قفاز رقيق) وتجنب ملامستها لأجهزة تنظيم ضربات القلب.",
+          "meta_description": "مغناطيس نيوديميوم قوي بعدة أشكال ومقاسات لمشاريع DIY والصناعة والنمذجة، بطلاء نيكل-نحاس-نيكل مقاوم للتآكل.",
+          "meta_keywords": "مغناطيس نيوديميوم, مغناطيس قوي, مغناطيس دائري, مغناطيس مستطيل, مغناطيس DIY",
+          "meta_title": "مغناطيس نيوديميوم قوي – عدة أشكال ومقاسات",
+          "name": "مغناطيس نيوديميوم قوي",
+          "short_description": "مغناطيس نيوديميوم قوي متوفر بعدة أشكال ومقاسات لمشاريع DIY والصناعة والنمذجة، بطلاء نيكل-نحاس-نيكل مقاوم للتآكل."
+        },
+        "en": {
+          "description": "Powerful neodymium magnets available in several shapes and sizes to fit all your DIY, industrial and modelling projects. Ni-Cu-Ni coating for good corrosion resistance.\n\nSpecifications:\n- Coating: Ni-Cu-Ni (nickel-copper-nickel)\n- Operating temperature: up to 80 C\n- Magnetisation: axial (opposite faces)\n- Shapes and dimensions:\n  - Round (diameter x thickness): 5x2.5 mm, 12x2.5 mm, 20x2.5 mm, 30x2.5 mm\n  - Countersunk (with 4 mm hole and M4 screw): 10x2 mm, 20x5 mm\n  - Rectangular (length x width x thickness): 20x10x1.5 mm, 30x10x2.5 mm\n- Tolerance: plus or minus 1.5 mm\n\nTypical applications:\n- Magnetic fixings for mounts, panels and cables\n- Quick-lock mechanisms (doors, covers)\n- Prototyping and robotics (Hall effect sensors)\n- Modelling (planes, boats, trains)\n- Making magnetic joints and magnetic closures\n\nCaution: handle with care, these magnets are fragile and can snap violently onto each other or onto metal surfaces. Use protection (a thin glove) and avoid contact with pacemakers.",
+          "meta_description": "Powerful neodymium magnet in several shapes and sizes for DIY, industrial and modelling projects, with Ni-Cu-Ni coating for good corrosion resistance.",
+          "meta_keywords": "neodymium magnet, strong magnet, round magnet, rectangular magnet, DIY magnet",
+          "meta_title": "Neodymium Magnet – Several Shapes and Sizes",
+          "name": "Neodymium Magnet",
+          "short_description": "A powerful neodymium magnet available in several shapes and sizes for DIY, industrial and modelling projects, with a Ni-Cu-Ni coating for good corrosion resistance."
+        },
+        "fr": {
+          "description": "Des aimants néodyme puissants, disponibles en plusieurs formats pour s’adapter à tous vos projets DIY, industriels ou de modélisme. Revêtement Ni-Cu-Ni pour une bonne résistance à la corrosion.\n\nCaractéristiques techniques :\n- Revêtement : Ni-Cu-Ni (nickel-cuivre-nickel)\n- Température de service : jusqu’à 80 °C\n- Aimantation : axiale (faces opposées)\n- Formes et dimensions :\n  - Ronds (diamètre × épaisseur) : 5×2,5 mm, 12×2,5 mm, 20×2,5 mm, 30×2,5 mm\n  - Fraisés (avec trou de 4 mm et vis M4) : 10×2 mm, 20×5 mm\n  - Rectangulaires (longueur × largeur × épaisseur) : 20×10×1,5 mm, 30×10×2,5 mm\n- Tolérance : plus ou moins 1,5 mm\n\nApplications typiques :\n- Fixations magnétiques pour supports, panneaux et câbles\n- Mécanismes à verrouillage rapide (portes, capots)\n- Prototypage et robotique (capteurs à effet Hall)\n- Modélisme (avions, bateaux, trains)\n- Fabrication de joints magnétiques et de fermetures aimantées\n\nConseil : manipulez avec précaution, ces aimants sont fragiles et peuvent s’accrocher violemment les uns aux autres ou à des surfaces métalliques. Utilisez une protection (gant fin) et évitez le contact avec les stimulateurs cardiaques.",
+          "meta_description": "Aimants néodyme puissants en plusieurs formats pour projets DIY, industriels ou de modélisme, avec revêtement Ni-Cu-Ni résistant à la corrosion.",
+          "meta_keywords": "aimant néodyme, aimant neodymium, aimant puissant, aimant rond, aimant rectangulaire",
+          "meta_title": "Aimant Néodyme (Neodymium) – Plusieurs Formats",
+          "name": "Aimant Néodyme (Neodymium)",
+          "short_description": "Aimants néodyme puissants, disponibles en plusieurs formats pour s’adapter à tous vos projets DIY, industriels ou de modélisme, avec un revêtement Ni-Cu-Ni résistant à la corrosion."
+        }
+      },
+      "microplanet_id": 22360,
+      "sku": "microplanet-22360"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "فاصل سداسي M3 ذكر وأنثى مع برغي وصامولة للوحات PCB. يثبت اللوحات على مسافة محددة ويرفعها عن السطح، ما يسهل التركيب والتبريد ويحمي المكونات.\n\nالأنواع المتوفرة:\n- فاصل ذكر وأنثى: 6 مم زائد 6 مم، 10 مم زائد 6 مم، 15 مم زائد 6 مم، 20 مم زائد 6 مم، 30 مم زائد 6 مم\n- فاصل أنثى وأنثى: 6 مم، 10 مم، 15 مم، 20 مم، 30 مم\n- برغي وصامولة M3 بطول 6 مم\n\nاختر الطول والنوع المطابقين لمشروعك قبل التركيب، سواء لتثبيت لوحة فوق أخرى أو لتثبيت لوحة على هيكل.",
+          "meta_description": "فاصل سداسي M3 ذكر وأنثى أو أنثى وأنثى بأطوال 6 إلى 30 مم مع برغي وصامولة، لتركيب لوحات PCB وتثبيتها على مسافة محددة.",
+          "meta_keywords": "فاصل M3, فاصل سداسي, فاصل PCB, فاصل نحاسي, برغي M3",
+          "meta_title": "فاصل سداسي M3 ذكر وأنثى – للوحات PCB",
+          "name": "فاصل سداسي M3 ذكر وأنثى",
+          "short_description": "فاصل سداسي M3 ذكر وأنثى أو أنثى وأنثى مع برغي وصامولة، لتركيب لوحات PCB وتثبيتها على مسافة محددة."
+        },
+        "en": {
+          "description": "An M3 hexagonal male-female spacer with screw and nut for PCB boards. It holds boards apart at a set distance and lifts them off the surface, making mounting and cooling easier and protecting the components.\n\nAvailable variants:\n- Male-female spacer: 6mm plus 6mm, 10mm plus 6mm, 15mm plus 6mm, 20mm plus 6mm, 30mm plus 6mm\n- Female-female spacer: 6mm, 10mm, 15mm, 20mm, 30mm\n- M3 screw and nut, 6mm\n\nChoose the length and type that match your project before fitting, whether stacking one board above another or mounting a board onto a frame.",
+          "meta_description": "M3 hex spacer, male-female or female-female, in lengths from 6 to 30mm with screw and nut, for mounting PCB boards at a set distance.",
+          "meta_keywords": "M3 spacer, hex spacer, PCB spacer, brass spacer, M3 screw",
+          "meta_title": "M3 Hex Spacer Male and Female – For PCB Boards",
+          "name": "M3 Hex Spacer Male and Female",
+          "short_description": "An M3 hexagonal spacer, male-female or female-female, with screw and nut, for mounting PCB boards at a set distance."
+        },
+        "fr": {
+          "description": "Entretoise hexagonale M3 mâle-femelle à vis et écrou pour les cartes PCB. Elle maintient les cartes à une distance définie et les surélève, ce qui facilite le montage et le refroidissement et protège les composants.\n\nVariantes disponibles :\n- Entretoise mâle-femelle : 6 mm plus 6 mm, 10 mm plus 6 mm, 15 mm plus 6 mm, 20 mm plus 6 mm, 30 mm plus 6 mm\n- Entretoise femelle-femelle : 6 mm, 10 mm, 15 mm, 20 mm, 30 mm\n- Vis et écrou M3 de 6 mm\n\nChoisissez la longueur et le type qui correspondent à votre projet avant le montage, pour empiler une carte au-dessus d’une autre ou fixer une carte sur un châssis.",
+          "meta_description": "Entretoise hexagonale M3 mâle-femelle ou femelle-femelle, longueurs de 6 à 30 mm, avec vis et écrou, pour monter les cartes PCB à une distance définie.",
+          "meta_keywords": "entretoise M3, entretoise hexagonale, entretoise PCB, entretoise laiton, vis M3",
+          "meta_title": "Entretoise Hexagonale M3 Mâle et Femelle – Cartes PCB",
+          "name": "Entretoise Hexagonale M3 Mâle et Femelle",
+          "short_description": "Entretoise hexagonale M3 mâle-femelle ou femelle-femelle, avec vis et écrou, pour monter les cartes PCB à une distance définie."
+        }
+      },
+      "microplanet_id": 22651,
+      "sku": "microplanet-22651"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مفتاح تشغيل وإيقاف 6 أمبير 250 فولط متردد، بموضعين و3 أطراف، يتيح لك تشغيل مشاريعك الصغيرة أو إضافة مدخل مستخدم إضافي.\n\nالمواصفات:\n- الحمل الاسمي: 250 فولط متردد 6 أمبير، و125 فولط متردد 10 أمبير\n- مقاومة التماس: 0.05 أوم أو أقل\n- العمر الافتراضي: 100,000 دورة\n\nمناسب للوحات التحكم ومشاريع أردوينو والأجهزة الصغيرة التي تحتاج مفتاح تشغيل وإيقاف بسيط وموثوق.",
+          "meta_description": "مفتاح تشغيل وإيقاف 6 أمبير 250 فولط متردد، بموضعين و3 أطراف، لتشغيل المشاريع الصغيرة وإضافة مدخل مستخدم.",
+          "meta_keywords": "مفتاح تشغيل إيقاف, مفتاح 6 أمبير, مفتاح 3 أطراف, مفتاح 250 فولط, مفتاح أردوينو",
+          "meta_title": "مفتاح تشغيل وإيقاف 3 أطراف 6 أمبير 250 فولط",
+          "name": "مفتاح تشغيل وإيقاف 3 أطراف 6 أمبير 250 فولط",
+          "short_description": "مفتاح تشغيل وإيقاف 6 أمبير 250 فولط بموضعين و3 أطراف، لتشغيل مشاريعك الصغيرة أو لإضافة مدخل مستخدم إضافي."
+        },
+        "en": {
+          "description": "A 6A 250VAC ON/OFF switch with 2 positions and 3 pins, to power your small projects or simply add an extra user input.\n\nSpecifications:\n- Rated load: AC 250V 6A, AC 125V 10A\n- Contact resistance: 0.05 Ohm or less\n- Service life: 100,000 cycles\n\nSuitable for control panels, Arduino projects and small devices that need a simple, reliable ON/OFF switch.",
+          "meta_description": "6A 250VAC ON/OFF switch with 2 positions and 3 pins, to power small projects or add an extra user input.",
+          "meta_keywords": "ON OFF switch, 6A switch, 3 pin switch, 250V switch, Arduino switch",
+          "meta_title": "ON/OFF Switch 3 Pins 6A 250V",
+          "name": "ON/OFF Switch 3 Pins 6A 250V",
+          "short_description": "A 6A 250VAC ON/OFF switch with 2 positions and 3 pins, to power your small projects or add an extra user input."
+        },
+        "fr": {
+          "description": "Interrupteur ON/OFF 6 A 250 VCA, 2 positions et 3 broches, pour mettre sous tension vos petits projets ou simplement ajouter une entrée utilisateur supplémentaire.\n\nCaractéristiques :\n- Charge nominale : AC 250 V 6 A, AC 125 V 10 A\n- Résistance de contact : 0,05 Ω ou moins\n- Durée de vie : 100 000 cycles\n\nAdapté aux panneaux de commande, aux projets Arduino et aux petits appareils qui demandent un interrupteur ON/OFF simple et fiable.",
+          "meta_description": "Interrupteur ON/OFF 6 A 250 VCA, 2 positions et 3 broches, pour mettre sous tension vos petits projets ou ajouter une entrée utilisateur.",
+          "meta_keywords": "interrupteur ON OFF, interrupteur 6A, interrupteur 3 broches, interrupteur 250V, interrupteur Arduino",
+          "meta_title": "Interrupteur ON/OFF 3 Broches 6A 250V",
+          "name": "Interrupteur ON/OFF 3 Broches 6A 250V",
+          "short_description": "Interrupteur ON/OFF 6 A 250 VCA, 2 positions et 3 broches, pour mettre sous tension vos petits projets ou ajouter une entrée utilisateur supplémentaire."
+        }
+      },
+      "microplanet_id": 6511,
+      "sku": "microplanet-6511"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "تحكم في تشغيل أجهزتك ومشاريعك بأمان مع هذا المفتاح الذي يعمل بمفتاح قفل. لا يمكن تشغيل الدارة أو إيقافها إلا بالمفتاح، ما يمنع التشغيل العرضي أو غير المصرح به، وهو حل عملي للوحات التحكم والأجهزة والمشاريع الإلكترونية التي تحتاج إلى حماية إضافية.\n\nيأتي المفتاح مع مفتاحين، ويعمل بتيار 3 أمبير وجهد 250 فولط، بتصميم بسيط وموثوق يسهل تركيبه في لوحة أو علبة مشروع.\n\nالمواصفات:\n- النوع: مفتاح تشغيل وإيقاف بمفتاح قفل\n- التيار: 3 أمبير\n- الجهد: 250 فولط\n- المفاتيح المرفقة: مفتاحان\n- الاستعمال: لوحات التحكم، الأجهزة، المشاريع الإلكترونية",
+          "meta_description": "مفتاح تشغيل وإيقاف بمفتاح قفل 3 أمبير 250 فولط، مع مفتاحين، لتأمين تشغيل الأجهزة ولوحات التحكم والمشاريع الإلكترونية.",
+          "meta_keywords": "مفتاح قفل, مفتاح تشغيل وإيقاف, مفتاح بمفتاح, مفتاح 3 أمبير, لوحة تحكم",
+          "meta_title": "مفتاح تشغيل وإيقاف بمفتاح قفل 3 أمبير 250 فولط – مع مفتاحين",
+          "name": "مفتاح تشغيل وإيقاف بمفتاح قفل 3 أمبير 250 فولط",
+          "short_description": "مفتاح تشغيل وإيقاف يعمل بمفتاح قفل، يأتي مع مفتاحين، بتيار 3 أمبير وجهد 250 فولط، لتأمين تشغيل الأجهزة والمشاريع الإلكترونية ضد الاستخدام غير المرغوب فيه."
+        },
+        "en": {
+          "description": "Control your devices and projects securely with this key-operated switch. The circuit can only be switched on or off with the key, preventing accidental or unauthorised operation, a practical solution for control panels, equipment and electronic projects that need extra protection.\n\nThe switch comes with 2 keys and is rated 3A 250V, in a simple, reliable design that is easy to mount in a panel or project enclosure.\n\nSpecifications:\n- Type: key-operated ON/OFF switch\n- Current: 3A\n- Voltage: 250V\n- Keys supplied: 2\n- Use: control panels, equipment, electronic projects",
+          "meta_description": "Key ON/OFF switch 3A 250V with 2 keys, to lock the power of devices, control panels and electronic projects against unwanted use.",
+          "meta_keywords": "key switch, ON OFF switch, key lock switch, 3A switch, control panel switch",
+          "meta_title": "Key ON/OFF Switch 3A 250V – With 2 Keys",
+          "name": "Key ON/OFF Switch 3A 250V",
+          "short_description": "A key-operated ON/OFF switch supplied with 2 keys, rated 3A 250V, to lock the power of your devices and electronic projects against unwanted use."
+        },
+        "fr": {
+          "description": "Commandez vos appareils et vos projets en toute sécurité avec cet interrupteur à clé. Le circuit ne peut être mis sous tension ou coupé qu'avec la clé, ce qui évite toute mise en marche accidentelle ou non autorisée, une solution pratique pour les tableaux de commande, les équipements et les projets électroniques qui demandent une protection supplémentaire.\n\nL'interrupteur est livré avec 2 clés et supporte 3A sous 250V, dans un format simple et fiable, facile à monter dans un tableau ou un boîtier de projet.\n\nCaractéristiques :\n- Type : interrupteur ON/OFF à clé\n- Courant : 3A\n- Tension : 250V\n- Clés fournies : 2\n- Usage : tableaux de commande, équipements, projets électroniques",
+          "meta_description": "Interrupteur ON/OFF à clé 3A 250V livré avec 2 clés, pour sécuriser la mise sous tension des appareils, tableaux de commande et projets électroniques.",
+          "meta_keywords": "interrupteur à clé, interrupteur ON OFF, interrupteur verrouillable, interrupteur 3A, tableau de commande",
+          "meta_title": "Interrupteur ON/OFF à Clé 3A 250V – Avec 2 Clés",
+          "name": "Interrupteur ON/OFF à Clé 3A 250V",
+          "short_description": "Interrupteur ON/OFF à clé, livré avec 2 clés, 3A 250V, pour sécuriser la mise sous tension de vos appareils et projets électroniques contre toute utilisation non souhaitée."
+        }
+      },
+      "microplanet_id": 6214,
+      "sku": "microplanet-6214"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "أمّن خزانتك أو صندوقك أو بابك مع هذا القفل الإلكتروني الكهرومغناطيسي بملف لولبي. عند تطبيق جهد من 9 إلى 12 فولط مستمر، ينسحب اللسان المائل فيسُمح بفتح الباب، وعند انقطاع الجهد يبقى القفل مغلقا. لا يستهلك أي طاقة في حالة القفل، ما يجعله حلا اقتصاديا لأنظمة القفل التلقائي للأبواب.\n\nيأتي القفل مع دعامة تثبيت جيدة ولسان بقطع مائل، ويسهل تركيبه مع لوحة تثبيت في أنظمة قفل الأبواب الكهربائية.\n\nالمواصفات:\n- النوع: قفل كهرومغناطيسي بملف لولبي\n- جهد التشغيل: 12 فولط مستمر، يعمل من 9 إلى 12 فولط مستمر\n- زمن فتح القفل: ثانية واحدة\n- تيار الدخل: 0.4 أمبير عند 12 فولط مستمر\n- الأبعاد: الطول 27 مم، العرض 15 مم، الارتفاع 17 مم\n- طول اللسان: 7 مم، ارتفاع اللسان: 10 مم\n- طول الكابل: 120 مم\n- الاستعمال: خزانة، صندوق، باب، أنظمة قفل الأبواب التلقائية",
+          "meta_description": "قفل كهرومغناطيسي 12 فولط بملف لولبي للخزائن والصناديق والأبواب، يفتح في ثانية واحدة، تيار 0.4 أمبير، مع كابل بطول 120 مم.",
+          "meta_keywords": "قفل كهرومغناطيسي, قفل باب كهربائي, قفل ملف لولبي, قفل 12 فولط, قفل خزانة",
+          "meta_title": "قفل كهرومغناطيسي 12 فولط – قفل باب إلكتروني بملف لولبي",
+          "name": "قفل كهرومغناطيسي 12 فولط",
+          "short_description": "قفل إلكتروني كهرومغناطيسي بملف لولبي 12 فولط، للخزائن والصناديق والأبواب، يفتح في ثانية واحدة عند تطبيق جهد 9 إلى 12 فولط مستمر."
+        },
+        "en": {
+          "description": "Secure your cabinet, safe or door with this electronic electromagnetic solenoid lock. When 9 to 12V DC is applied, the bevelled bolt retracts so the door can be opened, and when the voltage is removed the lock stays closed. It draws no power in the locked state, making it an economical solution for automatic door locking systems.\n\nThe lock comes with a good mounting bracket and a bevelled bolt, and installs easily with a mounting plate in electric door lock systems.\n\nSpecifications:\n- Type: electromagnetic solenoid lock\n- Operating voltage: 12V DC, works from 9 to 12V DC\n- Unlock time: 1 second\n- Input current: 0.4A at 12V DC\n- Dimensions: length 27 mm, width 15 mm, height 17 mm\n- Bolt length: 7 mm, bolt height: 10 mm\n- Cable length: 120 mm\n- Use: cabinet, safe, door, automatic door locking systems",
+          "meta_description": "12V electromagnetic solenoid lock for cabinets, safes and doors, unlocks in 1 second, 0.4A input, with a 120 mm cable.",
+          "meta_keywords": "electromagnetic lock, electric door lock, solenoid lock, 12V lock, cabinet lock",
+          "meta_title": "12V Electromagnetic Lock – Electronic Solenoid Door Lock",
+          "name": "12V Electromagnetic Lock",
+          "short_description": "An electronic electromagnetic solenoid lock, 12V, for cabinets, safes and doors, unlocking in 1 second when 9 to 12V DC is applied."
+        },
+        "fr": {
+          "description": "Sécurisez votre armoire, votre coffre-fort ou votre porte avec cette serrure électronique électromagnétique à solénoïde. Lorsqu'une tension de 9 à 12V continu est appliquée, le pêne biseauté se rétracte et la porte peut être ouverte, et lorsque la tension est coupée, la serrure reste fermée. Elle ne consomme aucune énergie à l'état verrouillé, ce qui en fait une solution économique pour les systèmes de verrouillage automatique des portes.\n\nLa serrure est livrée avec un bon support de montage et un pêne à coupe inclinée, et s'installe très facilement avec un panneau de montage dans les systèmes de serrure de porte électrique.\n\nCaractéristiques :\n- Type : serrure électromagnétique à solénoïde\n- Tension de fonctionnement : 12V continu, de 9 à 12V continu\n- Temps de déverrouillage : 1 seconde\n- Courant d'entrée : 0,4A sous 12V continu\n- Dimensions : longueur 27 mm, largeur 15 mm, hauteur 17 mm\n- Longueur du pêne : 7 mm, hauteur du pêne : 10 mm\n- Longueur du câble : 120 mm\n- Usage : armoire, coffre-fort, porte, systèmes de verrouillage automatique des portes",
+          "meta_description": "Serrure électromagnétique 12V à solénoïde pour armoire, coffre-fort ou porte, déverrouillage en 1 seconde, courant 0,4A, câble de 120 mm.",
+          "meta_keywords": "serrure électromagnétique, serrure de porte électrique, serrure à solénoïde, serrure 12V, serrure armoire",
+          "meta_title": "Serrure Électromagnétique 12V – Serrure de Porte à Solénoïde",
+          "name": "Serrure Électromagnétique 12V",
+          "short_description": "Serrure électronique électromagnétique à solénoïde 12V, pour armoire, coffre-fort ou porte, qui se déverrouille en 1 seconde sous 9 à 12V continu."
+        }
+      },
+      "microplanet_id": 25113,
+      "sku": "microplanet-25113"
+    },
+    {
+      "sku": "microplanet-3296",
+      "microplanet_id": 3296,
+      "locales": {
+        "ar": {
+          "name": "زر ضغط 6x6x5mm",
+          "short_description": "زر ضغط 6 × 6 × 5mm، يسمح لك بتشغيل مشاريعك الصغيرة أو ببساطة باستقبال إدخال إضافي من المستخدم.\n\nالحمل الاسمي: DC 12V 0.1A\n\nمقاومة الجهد: AC 250V (50Hz) / دقيقة\n\nمقاومة التلامس: 0.03Ω كحد أقصى\n\nقوة التشغيل: 1.3N ± 0.5\n\nمقاومة العزل: 100MΩ كحد أدنى\n\nدرجة حرارة التشغيل: -25 إلى + 85 °C\n\nالعمر: 100000 دورة",
+          "description": "زر ضغط 6x6x5mm\n\nزر ضغط 6 × 6 × 5mm، 4 أرجل (نسخة برجلين: هذه)، يسمح لك بتشغيل مشاريعك الصغيرة أو ببساطة باستقبال إدخال إضافي من المستخدم.\n\nالحمل الاسمي: DC 12V 0.1A\n\nمقاومة الجهد: AC 250V (50Hz) / دقيقة\n\nمقاومة التلامس: 0.03Ω كحد أقصى\n\nقوة التشغيل: 1.3N ± 0.5\n\nمقاومة العزل: 100MΩ كحد أدنى\n\nدرجة حرارة التشغيل: -25 إلى + 85 °C\n\nالعمر: 100000 دورة.",
+          "meta_title": "زر ضغط 6x6x5mm",
+          "meta_description": "زر ضغط 6 × 6 × 5mm، حمل DC 12V 0.1A، عمر 100000 دورة.",
+          "meta_keywords": "زر ضغط، مفتاح، إلكترونيات"
+        },
+        "en": {
+          "name": "6x6x5mm Push Button",
+          "short_description": "6 x 6 x 5 mm push button, that lets you power your small projects or simply receive an extra user input.\n\nRated load: DC 12 V 0.1 A\n\nVoltage resistance: AC 250 V (50 Hz) / min\n\nContact resistance: 0.03 Ω maximum\n\nActuation force: 1.3 N ± 0.5\n\nInsulation resistance: 100 MΩ minimum\n\nOperating temperature: -25 to + 85 °C\n\nLife: 100,000 cycles",
+          "description": "6x6x5mm Push Button\n\n6 x 6 x 5 mm push button, 4 pins (2-pin version: this one), that lets you power your small projects or simply receive an extra user input.\n\nRated load: DC 12 V 0.1 A\n\nVoltage resistance: AC 250 V (50 Hz) / min\n\nContact resistance: 0.03 Ω maximum\n\nActuation force: 1.3 N ± 0.5\n\nInsulation resistance: 100 MΩ minimum\n\nOperating temperature: -25 to + 85 °C\n\nLife: 100,000 cycles.",
+          "meta_title": "6x6x5mm Push Button",
+          "meta_description": "6 x 6 x 5 mm push button, DC 12 V 0.1 A rated load, 100,000-cycle life.",
+          "meta_keywords": "push button, switch, momentary switch, electronics"
+        },
+        "fr": {
+          "name": "Bouton poussoir 6x6x5mm",
+          "short_description": "Bouton poussoir 6 x 6 x 5 mm, qui vous permettra de mettre sous tension vos petits projets ou tout simplement de recevoir une entrée utilisateur supplémentaire.\n\nCharge nominale : DC 12 V 0.1 A\n\nRésistance de tension : AC 250 V (50 Hz) / min\n\nRésistance de contact : 0,03 Ω maximum\n\nForce d’actionnement : 1,3 N ± 0,5\n\nRésistance d’isolement : 100 MΩ minimum\n\nTempérature de fonctionnement : -25 à + 85 °C\n\nDurée de vie : 100 000 cycles",
+          "description": "Bouton poussoir 6x6x5mm\n\nBouton poussoir 6 x 6 x 5 mm, 4 broches (version 2 broches : ici), qui vous permettra de mettre sous tension vos petits projets ou tout simplement de recevoir une entrée utilisateur supplémentaire.\n\nCharge nominale : DC 12 V 0.1 A\n\nRésistance de tension : AC 250 V (50 Hz) / min\n\nRésistance de contact : 0,03 Ω maximum\n\nForce d’actionnement : 1,3 N ± 0,5\n\nRésistance d’isolement : 100 MΩ minimum\n\nTempérature de fonctionnement : -25 à + 85 °C\n\nDurée de vie : 100 000 cycles.",
+          "meta_title": "Bouton poussoir 6x6x5mm",
+          "meta_description": "Bouton poussoir 6 x 6 x 5 mm, charge DC 12 V 0.1 A, durée de vie 100 000 cycles.",
+          "meta_keywords": "bouton poussoir, switch, interrupteur, électronique"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "أضف زر تحكم صغيرا وموثوقا إلى مشاريعك الإلكترونية مع هذا الزر الضاغط 6×6×5 مم برجلين. اضغط عليه لتشغيل مشاريعك الصغيرة أو لاستقبال مدخل إضافي من المستخدم في لوحات أردوينو والدارات المطبوعة.\n\nبتصميمه البسيط برجلين يسهل لحامه وتركيبه، ويتحمل حتى 100000 دورة تشغيل.\n\nالمواصفات:\n- النوع: زر ضاغط لحظي\n- الأبعاد: 6×6×5 مم\n- عدد الأرجل: 2\n- الحمل الاسمي: 12 فولط مستمر 0.1 أمبير\n- تحمل الجهد: 250 فولط متردد، 50 هرتز، في الدقيقة\n- مقاومة التماس: 0.03 أوم أو أقل\n- قوة التشغيل: 1.3 نيوتن زائد أو ناقص 0.5\n- مقاومة العزل: 100 ميغا أوم أو أكثر\n- درجة حرارة التشغيل: من -25 إلى +85 درجة مئوية\n- العمر: 100000 دورة\n- الاستعمال: مشاريع أردوينو، لوحات التحكم، الدارات الإلكترونية الصغيرة",
+          "meta_description": "زر ضاغط 6×6×5 مم برجلين، حمل اسمي 12 فولط مستمر 0.1 أمبير، عمر 100000 دورة، لمشاريع أردوينو والدارات الإلكترونية الصغيرة.",
+          "meta_keywords": "زر ضاغط, زر لحظي, زر 6x6x5, زر برجلين, زر أردوينو",
+          "meta_title": "زر ضاغط 6×6×5 مم برجلين – زر لحظي للمشاريع الإلكترونية",
+          "name": "زر ضاغط 6×6×5 مم برجلين",
+          "short_description": "زر ضاغط صغير 6×6×5 مم برجلين، لتشغيل مشاريعك الصغيرة أو إضافة مدخل جديد للمستخدم، بحمل اسمي 12 فولط مستمر 0.1 أمبير وعمر 100000 دورة."
+        },
+        "en": {
+          "description": "Add a small, reliable control button to your electronic projects with this 6x6x5mm 2-pin push button. Press it to power your small projects or to receive an extra user input on Arduino boards and printed circuits.\n\nIts simple two-pin design solders and mounts easily, and it lasts up to 100,000 cycles.\n\nSpecifications:\n- Type: momentary push button\n- Dimensions: 6x6x5 mm\n- Pins: 2\n- Rated load: DC 12V 0.1A\n- Withstand voltage: AC 250V, 50Hz, per minute\n- Contact resistance: 0.03 ohm or less\n- Actuation force: 1.3N plus or minus 0.5\n- Insulation resistance: 100 megaohm or more\n- Operating temperature: -25 to +85 degrees Celsius\n- Life: 100,000 cycles\n- Use: Arduino projects, control panels, small electronic circuits",
+          "meta_description": "6x6x5mm 2-pin push button, rated DC 12V 0.1A, life 100,000 cycles, for Arduino projects and small electronic circuits.",
+          "meta_keywords": "push button, momentary button, 6x6x5 button, 2-pin button, Arduino button",
+          "meta_title": "Push Button 6x6x5mm 2-Pin – Momentary Button for Electronics",
+          "name": "Push Button 6x6x5mm 2-Pin",
+          "short_description": "A small 6x6x5mm 2-pin push button to power your small projects or add an extra user input, rated DC 12V 0.1A with a life of 100,000 cycles."
+        },
+        "fr": {
+          "description": "Ajoutez un petit bouton de commande fiable à vos projets électroniques avec ce bouton poussoir 6x6x5mm à 2 broches. Appuyez dessus pour mettre sous tension vos petits projets ou pour recevoir une entrée utilisateur supplémentaire sur les cartes Arduino et les circuits imprimés.\n\nSon design simple à deux broches se soude et se monte facilement, et il supporte jusqu'à 100 000 cycles.\n\nCaractéristiques :\n- Type : bouton poussoir momentané\n- Dimensions : 6x6x5 mm\n- Broches : 2\n- Charge nominale : 12V continu 0,1A\n- Tension de tenue : 250V alternatif, 50Hz, par minute\n- Résistance de contact : 0,03 ohm ou moins\n- Force d'actionnement : 1,3N plus ou moins 0,5\n- Résistance d'isolement : 100 mégohms ou plus\n- Température de fonctionnement : de -25 à +85 degrés Celsius\n- Durée de vie : 100 000 cycles\n- Usage : projets Arduino, tableaux de commande, petits circuits électroniques",
+          "meta_description": "Bouton poussoir 6x6x5mm 2 broches, charge nominale 12V continu 0,1A, durée de vie 100 000 cycles, pour projets Arduino et petits circuits électroniques.",
+          "meta_keywords": "bouton poussoir, bouton momentané, bouton 6x6x5, bouton 2 broches, bouton Arduino",
+          "meta_title": "Bouton Poussoir 6x6x5mm 2 Broches – Bouton Momentané pour Électronique",
+          "name": "Bouton Poussoir 6x6x5mm 2 Broches",
+          "short_description": "Petit bouton poussoir 6x6x5mm à 2 broches, pour mettre sous tension vos petits projets ou ajouter une entrée utilisateur, charge nominale 12V continu 0,1A et durée de vie de 100 000 cycles."
+        }
+      },
+      "microplanet_id": 21128,
+      "sku": "microplanet-21128"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "أضف زر تحكم موثوقا إلى مشاريعك الإلكترونية مع هذا الزر الضاغط 6×6×10 مم. اضغط عليه لتشغيل مشاريعك الصغيرة أو لاستقبال مدخل إضافي من المستخدم في لوحات أردوينو والدارات المطبوعة، وارتفاعه 10 مم يجعله أسهل في الضغط والوصول إليه داخل العلبة.\n\nيثبت بسهولة على اللوحة، ويتحمل حتى 100000 دورة تشغيل.\n\nالمواصفات:\n- النوع: زر ضاغط لحظي\n- الأبعاد: 6×6×10 مم\n- الحمل الاسمي: 12 فولط مستمر 0.1 أمبير\n- تحمل الجهد: 250 فولط متردد، 50 هرتز، في الدقيقة\n- مقاومة التماس: 0.03 أوم أو أقل\n- قوة التشغيل: 1.3 نيوتن زائد أو ناقص 0.5\n- مقاومة العزل: 100 ميغا أوم أو أكثر\n- درجة حرارة التشغيل: من -25 إلى +85 درجة مئوية\n- العمر: 100000 دورة\n- الاستعمال: مشاريع أردوينو، لوحات التحكم، الدارات الإلكترونية الصغيرة",
+          "meta_description": "زر ضاغط 6×6×10 مم، حمل اسمي 12 فولط مستمر 0.1 أمبير، عمر 100000 دورة، لمشاريع أردوينو والدارات الإلكترونية الصغيرة.",
+          "meta_keywords": "زر ضاغط, زر لحظي, زر 6x6x10, زر أردوينو, زر لوحة",
+          "meta_title": "زر ضاغط 6×6×10 مم – زر لحظي للمشاريع الإلكترونية",
+          "name": "زر ضاغط 6×6×10 مم",
+          "short_description": "زر ضاغط 6×6×10 مم، لتشغيل مشاريعك الصغيرة أو إضافة مدخل جديد للمستخدم، بحمل اسمي 12 فولط مستمر 0.1 أمبير وعمر 100000 دورة."
+        },
+        "en": {
+          "description": "Add a reliable control button to your electronic projects with this 6x6x10mm push button. Press it to power your small projects or to receive an extra user input on Arduino boards and printed circuits, and its 10 mm height makes it easier to press and reach inside an enclosure.\n\nIt mounts easily on a board and lasts up to 100,000 cycles.\n\nSpecifications:\n- Type: momentary push button\n- Dimensions: 6x6x10 mm\n- Rated load: DC 12V 0.1A\n- Withstand voltage: AC 250V, 50Hz, per minute\n- Contact resistance: 0.03 ohm or less\n- Actuation force: 1.3N plus or minus 0.5\n- Insulation resistance: 100 megaohm or more\n- Operating temperature: -25 to +85 degrees Celsius\n- Life: 100,000 cycles\n- Use: Arduino projects, control panels, small electronic circuits",
+          "meta_description": "6x6x10mm push button, rated DC 12V 0.1A, life 100,000 cycles, for Arduino projects and small electronic circuits.",
+          "meta_keywords": "push button, momentary button, 6x6x10 button, Arduino button, tactile button",
+          "meta_title": "Push Button 6x6x10mm – Momentary Button for Electronics",
+          "name": "Push Button 6x6x10mm",
+          "short_description": "A 6x6x10mm push button to power your small projects or add an extra user input, rated DC 12V 0.1A with a life of 100,000 cycles."
+        },
+        "fr": {
+          "description": "Ajoutez un bouton de commande fiable à vos projets électroniques avec ce bouton poussoir 6x6x10mm. Appuyez dessus pour mettre sous tension vos petits projets ou pour recevoir une entrée utilisateur supplémentaire sur les cartes Arduino et les circuits imprimés, et sa hauteur de 10 mm le rend plus facile à presser et à atteindre dans un boîtier.\n\nIl se monte facilement sur une carte et supporte jusqu'à 100 000 cycles.\n\nCaractéristiques :\n- Type : bouton poussoir momentané\n- Dimensions : 6x6x10 mm\n- Charge nominale : 12V continu 0,1A\n- Tension de tenue : 250V alternatif, 50Hz, par minute\n- Résistance de contact : 0,03 ohm ou moins\n- Force d'actionnement : 1,3N plus ou moins 0,5\n- Résistance d'isolement : 100 mégohms ou plus\n- Température de fonctionnement : de -25 à +85 degrés Celsius\n- Durée de vie : 100 000 cycles\n- Usage : projets Arduino, tableaux de commande, petits circuits électroniques",
+          "meta_description": "Bouton poussoir 6x6x10mm, charge nominale 12V continu 0,1A, durée de vie 100 000 cycles, pour projets Arduino et petits circuits électroniques.",
+          "meta_keywords": "bouton poussoir, bouton momentané, bouton 6x6x10, bouton Arduino, bouton tactile",
+          "meta_title": "Bouton Poussoir 6x6x10mm – Bouton Momentané pour Électronique",
+          "name": "Bouton Poussoir 6x6x10mm",
+          "short_description": "Bouton poussoir 6x6x10mm, pour mettre sous tension vos petits projets ou ajouter une entrée utilisateur, charge nominale 12V continu 0,1A et durée de vie de 100 000 cycles."
+        }
+      },
+      "microplanet_id": 3297,
+      "sku": "microplanet-3297"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "أضف زر تحكم موثوقا إلى مشاريعك الإلكترونية مع هذا الزر الضاغط السطحي SMD مقاس 6×6×10 مم بأربع أرجل. اضغط عليه لتشغيل مشاريعك الصغيرة أو لاستقبال مدخل إضافي من المستخدم في لوحات أردوينو والدارات المطبوعة، وارتفاعه 10 مم يجعله أسهل في الضغط والوصول إليه داخل العلبة.\n\nبتصميمه السطحي SMD وأرجله الأربع يثبت بسهولة على اللوحة، ويتحمل حتى 100000 دورة تشغيل.\n\nالمواصفات:\n- النوع: زر ضاغط لحظي سطحي SMD\n- الأبعاد: 6×6×10 مم\n- عدد الأرجل: 4\n- الحمل الاسمي: 12 فولط مستمر 0.1 أمبير\n- تحمل الجهد: 250 فولط متردد، 50 هرتز، في الدقيقة\n- مقاومة التماس: 0.03 أوم أو أقل\n- قوة التشغيل: 1.3 نيوتن زائد أو ناقص 0.5\n- مقاومة العزل: 100 ميغا أوم أو أكثر\n- درجة حرارة التشغيل: من -25 إلى +85 درجة مئوية\n- العمر: 100000 دورة\n- الاستعمال: مشاريع أردوينو، لوحات التحكم، الدارات الإلكترونية الصغيرة",
+          "meta_description": "زر ضاغط سطحي SMD مقاس 6×6×10 مم بأربع أرجل، حمل اسمي 12 فولط مستمر 0.1 أمبير، عمر 100000 دورة، لمشاريع أردوينو والدارات الصغيرة.",
+          "meta_keywords": "زر ضاغط SMD, زر لحظي, زر 6x6x10, زر سطحي, زر أردوينو",
+          "meta_title": "زر ضاغط 6×6×10 مم SMD بأربع أرجل – زر لحظي سطحي",
+          "name": "زر ضاغط 6×6×10 مم SMD بأربع أرجل",
+          "short_description": "زر ضاغط سطحي SMD مقاس 6×6×10 مم بأربع أرجل، لتشغيل مشاريعك الصغيرة أو إضافة مدخل جديد للمستخدم، بحمل اسمي 12 فولط مستمر 0.1 أمبير وعمر 100000 دورة."
+        },
+        "en": {
+          "description": "Add a reliable control button to your electronic projects with this 6x6x10mm SMD surface-mount push button with 4 pins. Press it to power your small projects or to receive an extra user input on Arduino boards and printed circuits, and its 10 mm height makes it easier to press and reach inside an enclosure.\n\nIts SMD design and four pins mount easily on a board, and it lasts up to 100,000 cycles.\n\nSpecifications:\n- Type: SMD momentary push button\n- Dimensions: 6x6x10 mm\n- Pins: 4\n- Rated load: DC 12V 0.1A\n- Withstand voltage: AC 250V, 50Hz, per minute\n- Contact resistance: 0.03 ohm or less\n- Actuation force: 1.3N plus or minus 0.5\n- Insulation resistance: 100 megaohm or more\n- Operating temperature: -25 to +85 degrees Celsius\n- Life: 100,000 cycles\n- Use: Arduino projects, control panels, small electronic circuits",
+          "meta_description": "6x6x10mm SMD push button with 4 pins, rated DC 12V 0.1A, life 100,000 cycles, for Arduino projects and small electronic circuits.",
+          "meta_keywords": "SMD push button, momentary button, 6x6x10 button, surface mount button, Arduino button",
+          "meta_title": "Push Button 6x6x10mm SMD 4-Pin – SMD Momentary Button",
+          "name": "Push Button 6x6x10mm SMD 4-Pin",
+          "short_description": "A 6x6x10mm SMD surface-mount push button with 4 pins, to power your small projects or add an extra user input, rated DC 12V 0.1A with a life of 100,000 cycles."
+        },
+        "fr": {
+          "description": "Ajoutez un bouton de commande fiable à vos projets électroniques avec ce bouton poussoir CMS SMD 6x6x10mm à 4 broches. Appuyez dessus pour mettre sous tension vos petits projets ou pour recevoir une entrée utilisateur supplémentaire sur les cartes Arduino et les circuits imprimés, et sa hauteur de 10 mm le rend plus facile à presser et à atteindre dans un boîtier.\n\nSon format CMS SMD et ses quatre broches se montent facilement sur une carte, et il supporte jusqu'à 100 000 cycles.\n\nCaractéristiques :\n- Type : bouton poussoir momentané CMS SMD\n- Dimensions : 6x6x10 mm\n- Broches : 4\n- Charge nominale : 12V continu 0,1A\n- Tension de tenue : 250V alternatif, 50Hz, par minute\n- Résistance de contact : 0,03 ohm ou moins\n- Force d'actionnement : 1,3N plus ou moins 0,5\n- Résistance d'isolement : 100 mégohms ou plus\n- Température de fonctionnement : de -25 à +85 degrés Celsius\n- Durée de vie : 100 000 cycles\n- Usage : projets Arduino, tableaux de commande, petits circuits électroniques",
+          "meta_description": "Bouton poussoir CMS SMD 6x6x10mm 4 broches, charge nominale 12V continu 0,1A, durée de vie 100 000 cycles, pour projets Arduino et petits circuits électroniques.",
+          "meta_keywords": "bouton poussoir SMD, bouton momentané, bouton 6x6x10, bouton CMS, bouton Arduino",
+          "meta_title": "Bouton Poussoir 6x6x10mm SMD 4 Broches – Bouton Momentané CMS",
+          "name": "Bouton Poussoir 6x6x10mm SMD 4 Broches",
+          "short_description": "Bouton poussoir CMS SMD 6x6x10mm à 4 broches, pour mettre sous tension vos petits projets ou ajouter une entrée utilisateur, charge nominale 12V continu 0,1A et durée de vie de 100 000 cycles."
+        }
+      },
+      "microplanet_id": 21126,
+      "sku": "microplanet-21126"
+    },
+    {
+      "sku": "microplanet-3299",
+      "microplanet_id": 3299,
+      "locales": {
+        "ar": {
+          "name": "غطاء زر ضغط 6x6x10mm",
+          "short_description": "غطاء زر ضغط 6 × 6 × 10mm، 6 ألوان.",
+          "description": "غطاء زر ضغط 6x6x10mm\n\nغطاء زر ضغط 6 × 6 × 10mm، 6 ألوان.",
+          "meta_title": "غطاء زر ضغط 6x6x10mm",
+          "meta_description": "غطاء زر ضغط 6 × 6 × 10mm، 6 ألوان.",
+          "meta_keywords": "غطاء زر، زر ضغط، إلكترونيات"
+        },
+        "en": {
+          "name": "Cap for 6x6x10mm Push Button",
+          "short_description": "Cap for 6 x 6 x 10 mm push button, 6 colours.",
+          "description": "Cap for 6x6x10mm Push Button\n\nCap for 6 x 6 x 10 mm push button, 6 colours.",
+          "meta_title": "Cap for 6x6x10mm Push Button",
+          "meta_description": "Cap for 6 x 6 x 10 mm push button, 6 colours.",
+          "meta_keywords": "push button cap, switch cap, electronics"
+        },
+        "fr": {
+          "name": "Bouchon pour bouton poussoir 6x6x10mm",
+          "short_description": "Bouchon pour bouton poussoir 6 x 6 x 10 mm, 6 couleurs.",
+          "description": "Bouchon pour bouton poussoir 6x6x10mm\n\nBouchon pour bouton poussoir 6 x 6 x 10 mm, 6 couleurs.",
+          "meta_title": "Bouchon pour bouton poussoir 6x6x10mm",
+          "meta_description": "Bouchon pour bouton poussoir 6 x 6 x 10 mm, 6 couleurs.",
+          "meta_keywords": "bouchon de bouton, bouton poussoir, switch, électronique"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "أضف زر تحكم أكبر وأسهل في الضغط إلى مشاريعك الإلكترونية مع هذا الزر الضاغط 12×12×7.3 مم. اضغط عليه لتشغيل مشاريعك الصغيرة أو لاستقبال مدخل إضافي من المستخدم في لوحات أردوينو والدارات المطبوعة، وحجمه الأكبر يجعله مريحا للاستخدام المتكرر.\n\nيثبت بسهولة على اللوحة، ويتحمل حتى 100000 دورة تشغيل.\n\nالمواصفات:\n- النوع: زر ضاغط لحظي\n- الأبعاد: 12×12×7.3 مم\n- الحمل الاسمي: 12 فولط مستمر 0.5 أمبير\n- تحمل الجهد: 250 فولط متردد، 50 هرتز، في الدقيقة\n- مقاومة التماس: 0.03 أوم أو أقل\n- قوة التشغيل: 230 غرام قوة زائد أو ناقص 30\n- مقاومة العزل: 100 ميغا أوم أو أكثر\n- درجة حرارة التشغيل: من -25 إلى +70 درجة مئوية\n- العمر: 100000 دورة\n- الاستعمال: مشاريع أردوينو، لوحات التحكم، الدارات الإلكترونية الصغيرة",
+          "meta_description": "زر ضاغط 12×12×7.3 مم، حمل اسمي 12 فولط مستمر 0.5 أمبير، عمر 100000 دورة، لمشاريع أردوينو والدارات الإلكترونية الصغيرة.",
+          "meta_keywords": "زر ضاغط, زر لحظي, زر 12x12, زر أردوينو, زر لوحة",
+          "meta_title": "زر ضاغط 12×12×7.3 مم – زر لحظي كبير للمشاريع الإلكترونية",
+          "name": "زر ضاغط 12×12×7.3 مم",
+          "short_description": "زر ضاغط أكبر مقاس 12×12×7.3 مم، لتشغيل مشاريعك الصغيرة أو إضافة مدخل جديد للمستخدم، بحمل اسمي 12 فولط مستمر 0.5 أمبير وعمر 100000 دورة."
+        },
+        "en": {
+          "description": "Add a larger, easier-to-press control button to your electronic projects with this 12x12x7.3mm push button. Press it to power your small projects or to receive an extra user input on Arduino boards and printed circuits, and its larger size makes it comfortable for repeated use.\n\nIt mounts easily on a board and lasts up to 100,000 cycles.\n\nSpecifications:\n- Type: momentary push button\n- Dimensions: 12x12x7.3 mm\n- Rated load: DC 12V 0.5A\n- Withstand voltage: AC 250V, 50Hz, per minute\n- Contact resistance: 0.03 ohm or less\n- Actuation force: 230 gram-force plus or minus 30\n- Insulation resistance: 100 megaohm or more\n- Operating temperature: -25 to +70 degrees Celsius\n- Life: 100,000 cycles\n- Use: Arduino projects, control panels, small electronic circuits",
+          "meta_description": "12x12x7.3mm push button, rated DC 12V 0.5A, life 100,000 cycles, for Arduino projects and small electronic circuits.",
+          "meta_keywords": "push button, momentary button, 12x12 button, Arduino button, tactile button",
+          "meta_title": "Push Button 12x12x7.3mm – Large Momentary Button for Electronics",
+          "name": "Push Button 12x12x7.3mm",
+          "short_description": "A larger 12x12x7.3mm push button to power your small projects or add an extra user input, rated DC 12V 0.5A with a life of 100,000 cycles."
+        },
+        "fr": {
+          "description": "Ajoutez un bouton de commande plus grand et plus facile à presser à vos projets électroniques avec ce bouton poussoir 12x12x7.3mm. Appuyez dessus pour mettre sous tension vos petits projets ou pour recevoir une entrée utilisateur supplémentaire sur les cartes Arduino et les circuits imprimés, et sa taille plus grande le rend confortable pour un usage répété.\n\nIl se monte facilement sur une carte et supporte jusqu'à 100 000 cycles.\n\nCaractéristiques :\n- Type : bouton poussoir momentané\n- Dimensions : 12x12x7.3 mm\n- Charge nominale : 12V continu 0,5A\n- Tension de tenue : 250V alternatif, 50Hz, par minute\n- Résistance de contact : 0,03 ohm ou moins\n- Force d'actionnement : 230 grammes-force plus ou moins 30\n- Résistance d'isolement : 100 mégohms ou plus\n- Température de fonctionnement : de -25 à +70 degrés Celsius\n- Durée de vie : 100 000 cycles\n- Usage : projets Arduino, tableaux de commande, petits circuits électroniques",
+          "meta_description": "Bouton poussoir 12x12x7.3mm, charge nominale 12V continu 0,5A, durée de vie 100 000 cycles, pour projets Arduino et petits circuits électroniques.",
+          "meta_keywords": "bouton poussoir, bouton momentané, bouton 12x12, bouton Arduino, bouton tactile",
+          "meta_title": "Bouton Poussoir 12x12x7.3mm – Grand Bouton Momentané pour Électronique",
+          "name": "Bouton Poussoir 12x12x7.3mm",
+          "short_description": "Bouton poussoir plus grand 12x12x7.3mm, pour mettre sous tension vos petits projets ou ajouter une entrée utilisateur, charge nominale 12V continu 0,5A et durée de vie de 100 000 cycles."
+        }
+      },
+      "microplanet_id": 3300,
+      "sku": "microplanet-3300"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "أكمل زر مشروعك مع هذا الغطاء المخصص للأزرار الضاغطة 12×12×7.3 مم. يركب فوق الزر ليجعله أوضح وأسهل في التمييز والضغط، ويمنح لوحة مشروعك مظهرا أنظف وأكثر احترافية.\n\nمتوفر بسبعة ألوان: أحمر، أزرق، أخضر، أبيض، أسود، أصفر ورمادي، لتختار اللون المناسب لوظيفة كل زر في مشروعك.\n\nالمواصفات:\n- النوع: غطاء لزر ضاغط\n- التوافق: أزرار ضاغطة 12×12×7.3 مم\n- الألوان: 7 ألوان، أحمر، أزرق، أخضر، أبيض، أسود، أصفر، رمادي\n- الاستعمال: مشاريع أردوينو، لوحات التحكم، الدارات الإلكترونية الصغيرة",
+          "meta_description": "غطاء لزر ضاغط 12×12×7.3 مم بسبعة ألوان: أحمر، أزرق، أخضر، أبيض، أسود، أصفر ورمادي، لزر أوضح وأسهل في التمييز.",
+          "meta_keywords": "غطاء زر, غطاء زر ضاغط, غطاء 12x12, إكسسوارات زر, زر أردوينو",
+          "meta_title": "غطاء لزر ضاغط 12×12×7.3 مم – 7 ألوان",
+          "name": "غطاء لزر ضاغط 12×12×7.3 مم – 7 ألوان",
+          "short_description": "غطاء لزر ضاغط 12×12×7.3 مم، متوفر بسبعة ألوان: أحمر، أزرق، أخضر، أبيض، أسود، أصفر ورمادي، ليمنح زر مشروعك مظهرا أوضح وأسهل في التمييز والضغط."
+        },
+        "en": {
+          "description": "Finish your project button with this cap made for 12x12x7.3mm push buttons. It fits over the button to make it clearer, easier to identify and easier to press, and gives your project panel a cleaner, more professional look.\n\nAvailable in 7 colours: red, blue, green, white, black, yellow and grey, so you can pick the right colour for each button function in your project.\n\nSpecifications:\n- Type: push button cap\n- Compatibility: 12x12x7.3mm push buttons\n- Colours: 7 colours, red, blue, green, white, black, yellow, grey\n- Use: Arduino projects, control panels, small electronic circuits",
+          "meta_description": "Cap for 12x12x7.3mm push buttons in 7 colours: red, blue, green, white, black, yellow and grey, for a clearer, easier-to-identify button.",
+          "meta_keywords": "button cap, push button cap, 12x12 cap, button accessories, Arduino button",
+          "meta_title": "Cap for 12x12x7.3mm Push Button – 7 Colours",
+          "name": "Cap for 12x12x7.3mm Push Button – 7 Colours",
+          "short_description": "A cap for 12x12x7.3mm push buttons, available in 7 colours: red, blue, green, white, black, yellow and grey, to make your project button clearer, easier to identify and easier to press."
+        },
+        "fr": {
+          "description": "Complétez le bouton de votre projet avec ce bouchon conçu pour les boutons poussoirs 12x12x7.3mm. Il se place sur le bouton pour le rendre plus visible, plus facile à identifier et à presser, et donne à votre tableau de projet un aspect plus net et plus professionnel.\n\nDisponible en 7 couleurs : rouge, bleu, vert, blanc, noir, jaune et gris, pour choisir la couleur adaptée à la fonction de chaque bouton de votre projet.\n\nCaractéristiques :\n- Type : bouchon pour bouton poussoir\n- Compatibilité : boutons poussoirs 12x12x7.3mm\n- Couleurs : 7 couleurs, rouge, bleu, vert, blanc, noir, jaune, gris\n- Usage : projets Arduino, tableaux de commande, petits circuits électroniques",
+          "meta_description": "Bouchon pour bouton poussoir 12x12x7.3mm en 7 couleurs : rouge, bleu, vert, blanc, noir, jaune et gris, pour un bouton plus visible et facile à identifier.",
+          "meta_keywords": "bouchon bouton, bouchon bouton poussoir, bouchon 12x12, accessoire bouton, bouton Arduino",
+          "meta_title": "Bouchon pour Bouton Poussoir 12x12x7.3mm – 7 Couleurs",
+          "name": "Bouchon pour Bouton Poussoir 12x12x7.3mm – 7 Couleurs",
+          "short_description": "Bouchon pour bouton poussoir 12x12x7.3mm, disponible en 7 couleurs : rouge, bleu, vert, blanc, noir, jaune et gris, pour rendre le bouton de votre projet plus visible, plus facile à identifier et à presser."
+        }
+      },
+      "microplanet_id": 3301,
+      "sku": "microplanet-3301"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "اكتشف نهاية الحركة بدقة مع مفتاح نهاية الشوط KW11-3Z. بثلاث أرجل، مشترك وتماس مفتوح عادة وتماس مغلق عادة، يرسل إشارة عند وصول جزء متحرك إلى نهاية مساره، ما يجعله مثاليا للطابعات ثلاثية الأبعاد وآلات CNC والأبواب الآلية والمشاريع الروبوتية.\n\nيعمل بتيار 5 أمبير وجهد 250 فولط متردد، ويتحمل حتى 1000000 دورة تشغيل لعمر طويل وموثوق.\n\nالمواصفات:\n- النوع: مفتاح نهاية شوط KW11-3Z\n- الأرجل: 3، مشترك، تماس مفتوح عادة، تماس مغلق عادة\n- الحمل الاسمي: 250 فولط متردد 5 أمبير\n- تحمل الجهد: 1000 فولط متردد في الدقيقة\n- مقاومة التماس: 0.05 أوم أو أقل\n- مقاومة العزل: 100 ميغا أوم أو أكثر\n- العمر: 1000000 دورة\n- الاستعمال: طابعات ثلاثية الأبعاد، آلات CNC، أبواب آلية، مشاريع روبوتية",
+          "meta_description": "مفتاح نهاية شوط KW11-3Z بتيار 5 أمبير وجهد 250 فولط متردد، بثلاث أرجل مشترك ومفتوح عادة ومغلق عادة، وعمر 1000000 دورة.",
+          "meta_keywords": "مفتاح نهاية شوط, مفتاح حد, KW11-3Z, مفتاح 5 أمبير, طابعة ثلاثية الأبعاد",
+          "meta_title": "مفتاح نهاية الشوط KW11-3Z 5 أمبير 250 فولط – مفتاح حد",
+          "name": "مفتاح نهاية الشوط KW11-3Z 5 أمبير 250 فولط",
+          "short_description": "مفتاح نهاية شوط KW11-3Z بتيار 5 أمبير وجهد 250 فولط متردد، بثلاث أرجل: مشترك، تماس مفتوح عادة، وتماس مغلق عادة، لكشف نهاية الحركة في الآلات والمشاريع."
+        },
+        "en": {
+          "description": "Detect the end of travel precisely with the KW11-3Z limit switch. With 3 pins, common, normally open and normally closed contacts, it sends a signal when a moving part reaches the end of its travel, making it ideal for 3D printers, CNC machines, automatic doors and robotics projects.\n\nIt handles 5A at 250V AC and lasts up to 1,000,000 cycles for long, reliable service.\n\nSpecifications:\n- Type: KW11-3Z limit switch\n- Pins: 3, common, normally open, normally closed\n- Rated load: AC 250V 5A\n- Withstand voltage: AC 1000V per minute\n- Contact resistance: 0.05 ohm or less\n- Insulation resistance: 100 megaohm or more\n- Life: 1,000,000 cycles\n- Use: 3D printers, CNC machines, automatic doors, robotics projects",
+          "meta_description": "KW11-3Z limit switch 5A 250V AC with 3 pins, common, normally open and normally closed, and a life of 1,000,000 cycles.",
+          "meta_keywords": "limit switch, end stop switch, KW11-3Z, 5A switch, 3D printer switch",
+          "meta_title": "KW11-3Z Limit Switch 5A 250V – End of Travel Switch",
+          "name": "KW11-3Z Limit Switch 5A 250V",
+          "short_description": "A KW11-3Z limit switch rated 5A 250V AC, with 3 pins: common, normally open and normally closed contacts, to detect the end of travel in machines and projects."
+        },
+        "fr": {
+          "description": "Détectez la fin de course avec précision grâce à l'interrupteur de fin de course KW11-3Z. Avec 3 broches, commun, contact normalement ouvert et contact normalement fermé, il envoie un signal lorsqu'une pièce mobile atteint la fin de sa course, ce qui le rend idéal pour les imprimantes 3D, les machines CNC, les portes automatiques et les projets de robotique.\n\nIl supporte 5A sous 250V alternatif et dure jusqu'à 1 000 000 de cycles pour un service long et fiable.\n\nCaractéristiques :\n- Type : interrupteur de fin de course KW11-3Z\n- Broches : 3, commun, normalement ouvert, normalement fermé\n- Charge nominale : 250V alternatif 5A\n- Tension de tenue : 1000V alternatif par minute\n- Résistance de contact : 0,05 ohm ou moins\n- Résistance d'isolement : 100 mégohms ou plus\n- Durée de vie : 1 000 000 de cycles\n- Usage : imprimantes 3D, machines CNC, portes automatiques, projets de robotique",
+          "meta_description": "Interrupteur de fin de course KW11-3Z 5A 250V alternatif, 3 broches commun, normalement ouvert et normalement fermé, durée de vie 1 000 000 de cycles.",
+          "meta_keywords": "interrupteur fin de course, interrupteur de limite, KW11-3Z, interrupteur 5A, imprimante 3D",
+          "meta_title": "Interrupteur Fin de Course KW11-3Z 5A 250V – Interrupteur de Limite",
+          "name": "Interrupteur Fin de Course KW11-3Z 5A 250V",
+          "short_description": "Interrupteur de fin de course KW11-3Z 5A 250V alternatif, à 3 broches : commun, contact normalement ouvert et contact normalement fermé, pour détecter la fin de course dans les machines et les projets."
+        }
+      },
+      "microplanet_id": 3302,
+      "sku": "microplanet-3302"
+    }
+  ]
+}

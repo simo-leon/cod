@@ -1,0 +1,1513 @@
+{
+ "chunk": 43,
+ "source_batches": [
+  "bulk-211",
+  "bulk-212",
+  "bulk-213",
+  "bulk-214",
+  "bulk-215"
+ ],
+ "count": 50,
+ "products": [
+  {
+   "bricolya_id": 145911,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH0 من Harden، بطول 150 مم، مرجع 550273، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH0.",
+     "meta_description": "مفك فيليبس Harden PH0، 150 مم، مرجع 550273، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH0, Harden, مفك, 150 مم, 550273",
+     "meta_title": "مفك فيليبس Harden PH0 – 150 مم",
+     "name": "مفك فيليبس Harden PH0 – 150 مم",
+     "short_description": "مفك فيليبس PH0 من Harden، بطول 150 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH0, 150 mm, reference 550273, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH0 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH0, 150 mm, ref. 550273, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH0, Harden, screwdriver, 150 mm, 550273",
+     "meta_title": "Harden Phillips Screwdriver PH0 – 150 mm",
+     "name": "Harden Phillips Screwdriver PH0 – 150 mm",
+     "short_description": "Harden Phillips screwdriver PH0, 150 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH0 Harden, 150 mm, référence 550273, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH0.",
+     "meta_description": "Tournevis Philips Harden PH0, 150 mm, réf. 550273, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH0, Harden, tournevis, 150 mm, 550273",
+     "meta_title": "Tournevis Philips Harden PH0 – 150 mm",
+     "name": "Tournevis Philips Harden PH0 – 150 mm",
+     "short_description": "Tournevis Philips PH0 Harden, 150 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145911"
+  },
+  {
+   "bricolya_id": 145912,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH0 من Harden، بطول 200 مم، مرجع 550274، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH0.",
+     "meta_description": "مفك فيليبس Harden PH0، 200 مم، مرجع 550274، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH0, Harden, مفك, 200 مم, 550274",
+     "meta_title": "مفك فيليبس Harden PH0 – 200 مم",
+     "name": "مفك فيليبس Harden PH0 – 200 مم",
+     "short_description": "مفك فيليبس PH0 من Harden، بطول 200 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH0, 200 mm, reference 550274, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH0 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH0, 200 mm, ref. 550274, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH0, Harden, screwdriver, 200 mm, 550274",
+     "meta_title": "Harden Phillips Screwdriver PH0 – 200 mm",
+     "name": "Harden Phillips Screwdriver PH0 – 200 mm",
+     "short_description": "Harden Phillips screwdriver PH0, 200 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH0 Harden, 200 mm, référence 550274, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH0.",
+     "meta_description": "Tournevis Philips Harden PH0, 200 mm, réf. 550274, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH0, Harden, tournevis, 200 mm, 550274",
+     "meta_title": "Tournevis Philips Harden PH0 – 200 mm",
+     "name": "Tournevis Philips Harden PH0 – 200 mm",
+     "short_description": "Tournevis Philips PH0 Harden, 200 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145912"
+  },
+  {
+   "bricolya_id": 145913,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH1 من Harden، بطول 75 مم، مرجع 550275، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH1.",
+     "meta_description": "مفك فيليبس Harden PH1، 75 مم، مرجع 550275، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH1, Harden, مفك, 75 مم, 550275",
+     "meta_title": "مفك فيليبس Harden PH1 – 75 مم",
+     "name": "مفك فيليبس Harden PH1 – 75 مم",
+     "short_description": "مفك فيليبس PH1 من Harden، بطول 75 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH1, 75 mm, reference 550275, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH1 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH1, 75 mm, ref. 550275, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH1, Harden, screwdriver, 75 mm, 550275",
+     "meta_title": "Harden Phillips Screwdriver PH1 – 75 mm",
+     "name": "Harden Phillips Screwdriver PH1 – 75 mm",
+     "short_description": "Harden Phillips screwdriver PH1, 75 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH1 Harden, 75 mm, référence 550275, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH1.",
+     "meta_description": "Tournevis Philips Harden PH1, 75 mm, réf. 550275, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH1, Harden, tournevis, 75 mm, 550275",
+     "meta_title": "Tournevis Philips Harden PH1 – 75 mm",
+     "name": "Tournevis Philips Harden PH1 – 75 mm",
+     "short_description": "Tournevis Philips PH1 Harden, 75 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145913"
+  },
+  {
+   "bricolya_id": 145914,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH1 من Harden، بطول 100 مم، مرجع 550276، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH1.",
+     "meta_description": "مفك فيليبس Harden PH1، 100 مم، مرجع 550276، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH1, Harden, مفك, 100 مم, 550276",
+     "meta_title": "مفك فيليبس Harden PH1 – 100 مم",
+     "name": "مفك فيليبس Harden PH1 – 100 مم",
+     "short_description": "مفك فيليبس PH1 من Harden، بطول 100 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH1, 100 mm, reference 550276, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH1 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH1, 100 mm, ref. 550276, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH1, Harden, screwdriver, 100 mm, 550276",
+     "meta_title": "Harden Phillips Screwdriver PH1 – 100 mm",
+     "name": "Harden Phillips Screwdriver PH1 – 100 mm",
+     "short_description": "Harden Phillips screwdriver PH1, 100 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH1 Harden, 100 mm, référence 550276, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH1.",
+     "meta_description": "Tournevis Philips Harden PH1, 100 mm, réf. 550276, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH1, Harden, tournevis, 100 mm, 550276",
+     "meta_title": "Tournevis Philips Harden PH1 – 100 mm",
+     "name": "Tournevis Philips Harden PH1 – 100 mm",
+     "short_description": "Tournevis Philips PH1 Harden, 100 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145914"
+  },
+  {
+   "bricolya_id": 145915,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH1 من Harden، بطول 125 مم، مرجع 550277، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH1.",
+     "meta_description": "مفك فيليبس Harden PH1، 125 مم، مرجع 550277، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH1, Harden, مفك, 125 مم, 550277",
+     "meta_title": "مفك فيليبس Harden PH1 – 125 مم",
+     "name": "مفك فيليبس Harden PH1 – 125 مم",
+     "short_description": "مفك فيليبس PH1 من Harden، بطول 125 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH1, 125 mm, reference 550277, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH1 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH1, 125 mm, ref. 550277, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH1, Harden, screwdriver, 125 mm, 550277",
+     "meta_title": "Harden Phillips Screwdriver PH1 – 125 mm",
+     "name": "Harden Phillips Screwdriver PH1 – 125 mm",
+     "short_description": "Harden Phillips screwdriver PH1, 125 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH1 Harden, 125 mm, référence 550277, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH1.",
+     "meta_description": "Tournevis Philips Harden PH1, 125 mm, réf. 550277, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH1, Harden, tournevis, 125 mm, 550277",
+     "meta_title": "Tournevis Philips Harden PH1 – 125 mm",
+     "name": "Tournevis Philips Harden PH1 – 125 mm",
+     "short_description": "Tournevis Philips PH1 Harden, 125 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145915"
+  },
+  {
+   "bricolya_id": 145916,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH1 من Harden، بطول 150 مم، مرجع 550278، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH1.",
+     "meta_description": "مفك فيليبس Harden PH1، 150 مم، مرجع 550278، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH1, Harden, مفك, 150 مم, 550278",
+     "meta_title": "مفك فيليبس Harden PH1 – 150 مم",
+     "name": "مفك فيليبس Harden PH1 – 150 مم",
+     "short_description": "مفك فيليبس PH1 من Harden، بطول 150 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH1, 150 mm, reference 550278, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH1 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH1, 150 mm, ref. 550278, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH1, Harden, screwdriver, 150 mm, 550278",
+     "meta_title": "Harden Phillips Screwdriver PH1 – 150 mm",
+     "name": "Harden Phillips Screwdriver PH1 – 150 mm",
+     "short_description": "Harden Phillips screwdriver PH1, 150 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH1 Harden, 150 mm, référence 550278, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH1.",
+     "meta_description": "Tournevis Philips Harden PH1, 150 mm, réf. 550278, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH1, Harden, tournevis, 150 mm, 550278",
+     "meta_title": "Tournevis Philips Harden PH1 – 150 mm",
+     "name": "Tournevis Philips Harden PH1 – 150 mm",
+     "short_description": "Tournevis Philips PH1 Harden, 150 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145916"
+  },
+  {
+   "bricolya_id": 145917,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH1 من Harden، بطول 200 مم، مرجع 550279، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH1.",
+     "meta_description": "مفك فيليبس Harden PH1، 200 مم، مرجع 550279، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH1, Harden, مفك, 200 مم, 550279",
+     "meta_title": "مفك فيليبس Harden PH1 – 200 مم",
+     "name": "مفك فيليبس Harden PH1 – 200 مم",
+     "short_description": "مفك فيليبس PH1 من Harden، بطول 200 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH1, 200 mm, reference 550279, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH1 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH1, 200 mm, ref. 550279, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH1, Harden, screwdriver, 200 mm, 550279",
+     "meta_title": "Harden Phillips Screwdriver PH1 – 200 mm",
+     "name": "Harden Phillips Screwdriver PH1 – 200 mm",
+     "short_description": "Harden Phillips screwdriver PH1, 200 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH1 Harden, 200 mm, référence 550279, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH1.",
+     "meta_description": "Tournevis Philips Harden PH1, 200 mm, réf. 550279, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH1, Harden, tournevis, 200 mm, 550279",
+     "meta_title": "Tournevis Philips Harden PH1 – 200 mm",
+     "name": "Tournevis Philips Harden PH1 – 200 mm",
+     "short_description": "Tournevis Philips PH1 Harden, 200 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145917"
+  },
+  {
+   "bricolya_id": 145918,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH1 من Harden، بطول 250 مم، مرجع 550280، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH1.",
+     "meta_description": "مفك فيليبس Harden PH1، 250 مم، مرجع 550280، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH1, Harden, مفك, 250 مم, 550280",
+     "meta_title": "مفك فيليبس Harden PH1 – 250 مم",
+     "name": "مفك فيليبس Harden PH1 – 250 مم",
+     "short_description": "مفك فيليبس PH1 من Harden، بطول 250 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH1, 250 mm, reference 550280, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH1 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH1, 250 mm, ref. 550280, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH1, Harden, screwdriver, 250 mm, 550280",
+     "meta_title": "Harden Phillips Screwdriver PH1 – 250 mm",
+     "name": "Harden Phillips Screwdriver PH1 – 250 mm",
+     "short_description": "Harden Phillips screwdriver PH1, 250 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH1 Harden, 250 mm, référence 550280, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH1.",
+     "meta_description": "Tournevis Philips Harden PH1, 250 mm, réf. 550280, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH1, Harden, tournevis, 250 mm, 550280",
+     "meta_title": "Tournevis Philips Harden PH1 – 250 mm",
+     "name": "Tournevis Philips Harden PH1 – 250 mm",
+     "short_description": "Tournevis Philips PH1 Harden, 250 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145918"
+  },
+  {
+   "bricolya_id": 145919,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH2 من Harden، بطول 38 مم، مرجع 550281، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH2.",
+     "meta_description": "مفك فيليبس Harden PH2، 38 مم، مرجع 550281، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH2, Harden, مفك, 38 مم, 550281",
+     "meta_title": "مفك فيليبس Harden PH2 – 38 مم",
+     "name": "مفك فيليبس Harden PH2 – 38 مم",
+     "short_description": "مفك فيليبس PH2 من Harden، بطول 38 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH2, 38 mm, reference 550281, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH2 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH2, 38 mm, ref. 550281, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH2, Harden, screwdriver, 38 mm, 550281",
+     "meta_title": "Harden Phillips Screwdriver PH2 – 38 mm",
+     "name": "Harden Phillips Screwdriver PH2 – 38 mm",
+     "short_description": "Harden Phillips screwdriver PH2, 38 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH2 Harden, 38 mm, référence 550281, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH2.",
+     "meta_description": "Tournevis Philips Harden PH2, 38 mm, réf. 550281, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH2, Harden, tournevis, 38 mm, 550281",
+     "meta_title": "Tournevis Philips Harden PH2 – 38 mm",
+     "name": "Tournevis Philips Harden PH2 – 38 mm",
+     "short_description": "Tournevis Philips PH2 Harden, 38 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145919"
+  },
+  {
+   "bricolya_id": 145920,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH2 من Harden، بطول 100 مم، مرجع 550283، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH2.",
+     "meta_description": "مفك فيليبس Harden PH2، 100 مم، مرجع 550283، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH2, Harden, مفك, 100 مم, 550283",
+     "meta_title": "مفك فيليبس Harden PH2 – 100 مم",
+     "name": "مفك فيليبس Harden PH2 – 100 مم",
+     "short_description": "مفك فيليبس PH2 من Harden، بطول 100 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH2, 100 mm, reference 550283, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH2 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH2, 100 mm, ref. 550283, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH2, Harden, screwdriver, 100 mm, 550283",
+     "meta_title": "Harden Phillips Screwdriver PH2 – 100 mm",
+     "name": "Harden Phillips Screwdriver PH2 – 100 mm",
+     "short_description": "Harden Phillips screwdriver PH2, 100 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH2 Harden, 100 mm, référence 550283, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH2.",
+     "meta_description": "Tournevis Philips Harden PH2, 100 mm, réf. 550283, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH2, Harden, tournevis, 100 mm, 550283",
+     "meta_title": "Tournevis Philips Harden PH2 – 100 mm",
+     "name": "Tournevis Philips Harden PH2 – 100 mm",
+     "short_description": "Tournevis Philips PH2 Harden, 100 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145920"
+  },
+  {
+   "bricolya_id": 145921,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH2 من Harden، بطول 125 مم، مرجع 550284، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH2.",
+     "meta_description": "مفك فيليبس Harden PH2، 125 مم، مرجع 550284، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH2, Harden, مفك, 125 مم, 550284",
+     "meta_title": "مفك فيليبس Harden PH2 – 125 مم",
+     "name": "مفك فيليبس Harden PH2 – 125 مم",
+     "short_description": "مفك فيليبس PH2 من Harden، بطول 125 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH2, 125 mm, reference 550284, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH2 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH2, 125 mm, ref. 550284, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH2, Harden, screwdriver, 125 mm, 550284",
+     "meta_title": "Harden Phillips Screwdriver PH2 – 125 mm",
+     "name": "Harden Phillips Screwdriver PH2 – 125 mm",
+     "short_description": "Harden Phillips screwdriver PH2, 125 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH2 Harden, 125 mm, référence 550284, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH2.",
+     "meta_description": "Tournevis Philips Harden PH2, 125 mm, réf. 550284, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH2, Harden, tournevis, 125 mm, 550284",
+     "meta_title": "Tournevis Philips Harden PH2 – 125 mm",
+     "name": "Tournevis Philips Harden PH2 – 125 mm",
+     "short_description": "Tournevis Philips PH2 Harden, 125 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145921"
+  },
+  {
+   "bricolya_id": 145922,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH2 من Harden، بطول 150 مم، مرجع 550285، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH2.",
+     "meta_description": "مفك فيليبس Harden PH2، 150 مم، مرجع 550285، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH2, Harden, مفك, 150 مم, 550285",
+     "meta_title": "مفك فيليبس Harden PH2 – 150 مم",
+     "name": "مفك فيليبس Harden PH2 – 150 مم",
+     "short_description": "مفك فيليبس PH2 من Harden، بطول 150 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH2, 150 mm, reference 550285, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH2 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH2, 150 mm, ref. 550285, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH2, Harden, screwdriver, 150 mm, 550285",
+     "meta_title": "Harden Phillips Screwdriver PH2 – 150 mm",
+     "name": "Harden Phillips Screwdriver PH2 – 150 mm",
+     "short_description": "Harden Phillips screwdriver PH2, 150 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH2 Harden, 150 mm, référence 550285, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH2.",
+     "meta_description": "Tournevis Philips Harden PH2, 150 mm, réf. 550285, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH2, Harden, tournevis, 150 mm, 550285",
+     "meta_title": "Tournevis Philips Harden PH2 – 150 mm",
+     "name": "Tournevis Philips Harden PH2 – 150 mm",
+     "short_description": "Tournevis Philips PH2 Harden, 150 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145922"
+  },
+  {
+   "bricolya_id": 145923,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH2 من Harden، بطول 200 مم، مرجع 550286، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH2.",
+     "meta_description": "مفك فيليبس Harden PH2، 200 مم، مرجع 550286، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH2, Harden, مفك, 200 مم, 550286",
+     "meta_title": "مفك فيليبس Harden PH2 – 200 مم",
+     "name": "مفك فيليبس Harden PH2 – 200 مم",
+     "short_description": "مفك فيليبس PH2 من Harden، بطول 200 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH2, 200 mm, reference 550286, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH2 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH2, 200 mm, ref. 550286, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH2, Harden, screwdriver, 200 mm, 550286",
+     "meta_title": "Harden Phillips Screwdriver PH2 – 200 mm",
+     "name": "Harden Phillips Screwdriver PH2 – 200 mm",
+     "short_description": "Harden Phillips screwdriver PH2, 200 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH2 Harden, 200 mm, référence 550286, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH2.",
+     "meta_description": "Tournevis Philips Harden PH2, 200 mm, réf. 550286, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH2, Harden, tournevis, 200 mm, 550286",
+     "meta_title": "Tournevis Philips Harden PH2 – 200 mm",
+     "name": "Tournevis Philips Harden PH2 – 200 mm",
+     "short_description": "Tournevis Philips PH2 Harden, 200 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145923"
+  },
+  {
+   "bricolya_id": 145924,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH2 من Harden، بطول 250 مم، مرجع 550287، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH2.",
+     "meta_description": "مفك فيليبس Harden PH2، 250 مم، مرجع 550287، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH2, Harden, مفك, 250 مم, 550287",
+     "meta_title": "مفك فيليبس Harden PH2 – 250 مم",
+     "name": "مفك فيليبس Harden PH2 – 250 مم",
+     "short_description": "مفك فيليبس PH2 من Harden، بطول 250 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH2, 250 mm, reference 550287, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH2 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH2, 250 mm, ref. 550287, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH2, Harden, screwdriver, 250 mm, 550287",
+     "meta_title": "Harden Phillips Screwdriver PH2 – 250 mm",
+     "name": "Harden Phillips Screwdriver PH2 – 250 mm",
+     "short_description": "Harden Phillips screwdriver PH2, 250 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH2 Harden, 250 mm, référence 550287, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH2.",
+     "meta_description": "Tournevis Philips Harden PH2, 250 mm, réf. 550287, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH2, Harden, tournevis, 250 mm, 550287",
+     "meta_title": "Tournevis Philips Harden PH2 – 250 mm",
+     "name": "Tournevis Philips Harden PH2 – 250 mm",
+     "short_description": "Tournevis Philips PH2 Harden, 250 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145924"
+  },
+  {
+   "bricolya_id": 145925,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH2 من Harden، بطول 300 مم، مرجع 550288، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH2.",
+     "meta_description": "مفك فيليبس Harden PH2، 300 مم، مرجع 550288، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH2, Harden, مفك, 300 مم, 550288",
+     "meta_title": "مفك فيليبس Harden PH2 – 300 مم",
+     "name": "مفك فيليبس Harden PH2 – 300 مم",
+     "short_description": "مفك فيليبس PH2 من Harden، بطول 300 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH2, 300 mm, reference 550288, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH2 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH2, 300 mm, ref. 550288, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH2, Harden, screwdriver, 300 mm, 550288",
+     "meta_title": "Harden Phillips Screwdriver PH2 – 300 mm",
+     "name": "Harden Phillips Screwdriver PH2 – 300 mm",
+     "short_description": "Harden Phillips screwdriver PH2, 300 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH2 Harden, 300 mm, référence 550288, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH2.",
+     "meta_description": "Tournevis Philips Harden PH2, 300 mm, réf. 550288, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH2, Harden, tournevis, 300 mm, 550288",
+     "meta_title": "Tournevis Philips Harden PH2 – 300 mm",
+     "name": "Tournevis Philips Harden PH2 – 300 mm",
+     "short_description": "Tournevis Philips PH2 Harden, 300 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145925"
+  },
+  {
+   "bricolya_id": 145926,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH3 من Harden، بطول 150 مم، مرجع 550289، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH3.",
+     "meta_description": "مفك فيليبس Harden PH3، 150 مم، مرجع 550289، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH3, Harden, مفك, 150 مم, 550289",
+     "meta_title": "مفك فيليبس Harden PH3 – 150 مم",
+     "name": "مفك فيليبس Harden PH3 – 150 مم",
+     "short_description": "مفك فيليبس PH3 من Harden، بطول 150 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH3, 150 mm, reference 550289, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH3 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH3, 150 mm, ref. 550289, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH3, Harden, screwdriver, 150 mm, 550289",
+     "meta_title": "Harden Phillips Screwdriver PH3 – 150 mm",
+     "name": "Harden Phillips Screwdriver PH3 – 150 mm",
+     "short_description": "Harden Phillips screwdriver PH3, 150 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH3 Harden, 150 mm, référence 550289, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH3.",
+     "meta_description": "Tournevis Philips Harden PH3, 150 mm, réf. 550289, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH3, Harden, tournevis, 150 mm, 550289",
+     "meta_title": "Tournevis Philips Harden PH3 – 150 mm",
+     "name": "Tournevis Philips Harden PH3 – 150 mm",
+     "short_description": "Tournevis Philips PH3 Harden, 150 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145926"
+  },
+  {
+   "bricolya_id": 145927,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH3 من Harden، بطول 200 مم، مرجع 550290، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH3.",
+     "meta_description": "مفك فيليبس Harden PH3، 200 مم، مرجع 550290، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH3, Harden, مفك, 200 مم, 550290",
+     "meta_title": "مفك فيليبس Harden PH3 – 200 مم",
+     "name": "مفك فيليبس Harden PH3 – 200 مم",
+     "short_description": "مفك فيليبس PH3 من Harden، بطول 200 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH3, 200 mm, reference 550290, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH3 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH3, 200 mm, ref. 550290, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH3, Harden, screwdriver, 200 mm, 550290",
+     "meta_title": "Harden Phillips Screwdriver PH3 – 200 mm",
+     "name": "Harden Phillips Screwdriver PH3 – 200 mm",
+     "short_description": "Harden Phillips screwdriver PH3, 200 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH3 Harden, 200 mm, référence 550290, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH3.",
+     "meta_description": "Tournevis Philips Harden PH3, 200 mm, réf. 550290, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH3, Harden, tournevis, 200 mm, 550290",
+     "meta_title": "Tournevis Philips Harden PH3 – 200 mm",
+     "name": "Tournevis Philips Harden PH3 – 200 mm",
+     "short_description": "Tournevis Philips PH3 Harden, 200 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145927"
+  },
+  {
+   "bricolya_id": 145928,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH3 من Harden، بطول 250 مم، مرجع 550291، بمقبض مصبوب من مادتين مع 3 مناطق قبض تناسب تطبيقات الدقة والعزم والسرعة. نوع الرأس واضح على المقبض لاختيار الأداة المناسبة بسرعة. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH3.",
+     "meta_description": "مفك فيليبس Harden PH3، 250 مم، مرجع 550291، بمقبض من مادتين و3 مناطق قبض للدقة والعزم والسرعة.",
+     "meta_keywords": "مفك فيليبس, PH3, Harden, مفك, 250 مم, 550291",
+     "meta_title": "مفك فيليبس Harden PH3 – 250 مم",
+     "name": "مفك فيليبس Harden PH3 – 250 مم",
+     "short_description": "مفك فيليبس PH3 من Harden، بطول 250 مم، بمقبض مصبوب من مادتين مع 3 مناطق قبض للدقة والعزم والسرعة، ونوع الرأس واضح على المقبض."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH3, 250 mm, reference 550291, with a moulded bi-material handle featuring three grip zones suited to precision, torque and speed applications. The tip type is easy to identify on the handle, so the right tool is found quickly. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH3 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH3, 250 mm, ref. 550291, with a bi-material handle and three grip zones for precision, torque and speed.",
+     "meta_keywords": "Phillips screwdriver, PH3, Harden, screwdriver, 250 mm, 550291",
+     "meta_title": "Harden Phillips Screwdriver PH3 – 250 mm",
+     "name": "Harden Phillips Screwdriver PH3 – 250 mm",
+     "short_description": "Harden Phillips screwdriver PH3, 250 mm, with a moulded bi-material handle and three grip zones for precision, torque and speed, and the tip type marked on the handle."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH3 Harden, 250 mm, référence 550291, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse. Le type de pointe est facilement identifiable sur la poignée pour retrouver l’outil adapté rapidement. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH3.",
+     "meta_description": "Tournevis Philips Harden PH3, 250 mm, réf. 550291, avec manche bi-matériau et 3 zones de préhension pour la précision, le couple et la vitesse.",
+     "meta_keywords": "tournevis Philips, PH3, Harden, tournevis, 250 mm, 550291",
+     "meta_title": "Tournevis Philips Harden PH3 – 250 mm",
+     "name": "Tournevis Philips Harden PH3 – 250 mm",
+     "short_description": "Tournevis Philips PH3 Harden, 250 mm, doté d’un manche moulé bi-matériau avec 3 zones de préhension adaptées aux applications de précision, de couple et de vitesse."
+    }
+   },
+   "sku": "bricolya-145928"
+  },
+  {
+   "bricolya_id": 145939,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH1 من Harden للاستعمال المكثف، بطول 100 مم، مرجع 550326، برأس مغناطيسي من الأكسيد الأسود يمنح ثباتاً آمناً على البراغي ويقلل الانزلاق. مصمم ليتحمل التطبيقات المكثفة. مناسب للربط المكثف وأعمال البناء. محتويات التسليم: مفك فيليبس واحد PH1 للاستعمال المكثف.",
+     "meta_description": "مفك فيليبس Harden PH1 للاستعمال المكثف، 100 مم، مرجع 550326، برأس مغناطيسي من الأكسيد الأسود لثبات آمن على البراغي.",
+     "meta_keywords": "مفك فيليبس, PH1, Harden, مفك للطرق, رأس مغناطيسي, 100 مم, 550326",
+     "meta_title": "مفك فيليبس Harden PH1 للاستعمال المكثف – 100 مم",
+     "name": "مفك فيليبس Harden PH1 للاستعمال المكثف – 100 مم",
+     "short_description": "مفك فيليبس PH1 من Harden للاستعمال المكثف، بطول 100 مم، برأس مغناطيسي من الأكسيد الأسود لثبات آمن على البراغي."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH1 for heavy-duty use, 100 mm, reference 550326, with a magnetic black-oxide tip that gives a secure grip on fasteners and reduces slipping. Designed to withstand intensive applications. Suitable for heavy-duty driving and construction work. Delivery contents: one PH1 heavy-duty Phillips screwdriver.",
+     "meta_description": "Harden heavy-duty Phillips screwdriver PH1, 100 mm, ref. 550326, with a magnetic black-oxide tip for a secure grip on fasteners.",
+     "meta_keywords": "Phillips screwdriver, PH1, Harden, striking screwdriver, magnetic tip, 100 mm, 550326",
+     "meta_title": "Harden Heavy-Duty Phillips Screwdriver PH1 – 100 mm",
+     "name": "Harden Heavy-Duty Phillips Screwdriver PH1 – 100 mm",
+     "short_description": "Harden Phillips screwdriver PH1 for heavy-duty use, 100 mm, with a magnetic black-oxide tip for a secure grip on fasteners."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH1 Harden à frapper, 100 mm, référence 550326, conçu pour les applications intensives, avec une pointe magnétique en oxyde noir permettant une prise sûre sur les fixations et réduisant les glissements. Convient au vissage intensif et aux travaux de construction. Contenu de la livraison : 1 tournevis Philips à frapper Harden PH1.",
+     "meta_description": "Tournevis Philips Harden PH1 à frapper, 100 mm, réf. 550326, avec pointe magnétique en oxyde noir pour une prise sûre sur les fixations.",
+     "meta_keywords": "tournevis Philips, PH1, Harden, tournevis à frapper, pointe magnétique, 100 mm, 550326",
+     "meta_title": "Tournevis Philips Harden PH1 à frapper – 100 mm",
+     "name": "Tournevis Philips Harden PH1 à frapper – 100 mm",
+     "short_description": "Tournevis Philips PH1 Harden à frapper, 100 mm, conçu pour les applications intensives, avec une pointe magnétique en oxyde noir pour une prise sûre sur les fixations."
+    }
+   },
+   "sku": "bricolya-145939"
+  },
+  {
+   "bricolya_id": 145945,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH2 من Harden للاستعمال المكثف، بطول 150 مم، مرجع 550329، برأس مغناطيسي من الأكسيد الأسود يمنح ثباتاً آمناً على البراغي ويقلل الانزلاق. مصمم ليتحمل التطبيقات المكثفة. مناسب للربط المكثف وأعمال البناء. محتويات التسليم: مفك فيليبس واحد PH2 للاستعمال المكثف.",
+     "meta_description": "مفك فيليبس Harden PH2 للاستعمال المكثف، 150 مم، مرجع 550329، برأس مغناطيسي من الأكسيد الأسود لثبات آمن على البراغي.",
+     "meta_keywords": "مفك فيليبس, PH2, Harden, مفك للطرق, رأس مغناطيسي, 150 مم, 550329",
+     "meta_title": "مفك فيليبس Harden PH2 للاستعمال المكثف – 150 مم",
+     "name": "مفك فيليبس Harden PH2 للاستعمال المكثف – 150 مم",
+     "short_description": "مفك فيليبس PH2 من Harden للاستعمال المكثف، بطول 150 مم، برأس مغناطيسي من الأكسيد الأسود لثبات آمن على البراغي."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH2 for heavy-duty use, 150 mm, reference 550329, with a magnetic black-oxide tip that gives a secure grip on fasteners and reduces slipping. Designed to withstand intensive applications. Suitable for heavy-duty driving and construction work. Delivery contents: one PH2 heavy-duty Phillips screwdriver.",
+     "meta_description": "Harden heavy-duty Phillips screwdriver PH2, 150 mm, ref. 550329, with a magnetic black-oxide tip for a secure grip on fasteners.",
+     "meta_keywords": "Phillips screwdriver, PH2, Harden, striking screwdriver, magnetic tip, 150 mm, 550329",
+     "meta_title": "Harden Heavy-Duty Phillips Screwdriver PH2 – 150 mm",
+     "name": "Harden Heavy-Duty Phillips Screwdriver PH2 – 150 mm",
+     "short_description": "Harden Phillips screwdriver PH2 for heavy-duty use, 150 mm, with a magnetic black-oxide tip for a secure grip on fasteners."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH2 Harden à frapper, 150 mm, référence 550329, conçu pour les applications intensives, avec une pointe magnétique en oxyde noir permettant une prise sûre sur les fixations et réduisant les glissements. Convient au vissage intensif et aux travaux de construction. Contenu de la livraison : 1 tournevis Philips à frapper Harden PH2.",
+     "meta_description": "Tournevis Philips Harden PH2 à frapper, 150 mm, réf. 550329, avec pointe magnétique en oxyde noir pour une prise sûre sur les fixations.",
+     "meta_keywords": "tournevis Philips, PH2, Harden, tournevis à frapper, pointe magnétique, 150 mm, 550329",
+     "meta_title": "Tournevis Philips Harden PH2 à frapper – 150 mm",
+     "name": "Tournevis Philips Harden PH2 à frapper – 150 mm",
+     "short_description": "Tournevis Philips PH2 Harden à frapper, 150 mm, conçu pour les applications intensives, avec une pointe magnétique en oxyde noir pour une prise sûre sur les fixations."
+    }
+   },
+   "sku": "bricolya-145945"
+  },
+  {
+   "bricolya_id": 145947,
+   "locales": {
+    "ar": {
+     "description": "مفك مسطح من Harden، مقاس 3×75 مم، مرجع 550421، بمقبض مصبوب من مادتين يمنح قبضة مريحة مانعة للانزلاق لربط دقيق. الشفرة المسطحة مناسبة لربط البراغي ذات الرأس المشقوق الكلاسيكي. مناسب لربط البراغي المشقوقة وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك مسطح واحد 3×75 مم.",
+     "meta_description": "مفك مسطح Harden 3×75 مم، مرجع 550421، بمقبض من مادتين مريح ومانع للانزلاق لربط دقيق.",
+     "meta_keywords": "مفك مسطح, Harden, مفك, 3×75 مم, 550421",
+     "meta_title": "مفك مسطح Harden – 3×75 مم",
+     "name": "مفك مسطح Harden – 3×75 مم",
+     "short_description": "مفك مسطح من Harden، مقاس 3×75 مم، بمقبض مصبوب من مادتين يمنح قبضة مريحة مانعة للانزلاق لربط دقيق."
+    },
+    "en": {
+     "description": "Harden slotted screwdriver, 3x75 mm, reference 550421, with a moulded bi-material handle offering a comfortable, non-slip grip for precise driving. The flat blade suits classic slotted-head screws. Suitable for driving slotted screws, furniture assembly and general maintenance. Delivery contents: one 3x75 mm slotted screwdriver.",
+     "meta_description": "Harden slotted screwdriver, 3x75 mm, ref. 550421, with a comfortable non-slip bi-material handle for precise driving.",
+     "meta_keywords": "slotted screwdriver, flat screwdriver, Harden, screwdriver, 3x75 mm, 550421",
+     "meta_title": "Harden Slotted Screwdriver – 3x75 mm",
+     "name": "Harden Slotted Screwdriver – 3x75 mm",
+     "short_description": "Harden slotted screwdriver, 3x75 mm, with a moulded bi-material handle offering a comfortable, non-slip grip for precise driving."
+    },
+    "fr": {
+     "description": "Tournevis plat Harden 3x75 mm, référence 550421, doté d’un manche moulé bi-matériau offrant une prise en main confortable et antidérapante pour un vissage précis. La lame plate convient au vissage des vis à tête fendue classique. Convient au vissage de vis à tête fendue, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis plat Harden 3x75 mm.",
+     "meta_description": "Tournevis plat Harden 3x75 mm, réf. 550421, avec manche bi-matériau confortable et antidérapant pour un vissage précis.",
+     "meta_keywords": "tournevis plat, Harden, tournevis, 3x75 mm, 550421",
+     "meta_title": "Tournevis plat Harden – 3x75 mm",
+     "name": "Tournevis plat Harden – 3x75 mm",
+     "short_description": "Tournevis plat Harden 3x75 mm, doté d’un manche moulé bi-matériau offrant une prise en main confortable et antidérapante pour un vissage précis."
+    }
+   },
+   "sku": "bricolya-145947"
+  },
+  {
+   "bricolya_id": 145953,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH3 من Harden للاستعمال المكثف، بطول 200 مم، مرجع 550332، برأس مغناطيسي من الأكسيد الأسود يمنح ثباتاً آمناً على البراغي ويقلل الانزلاق. مصمم ليتحمل التطبيقات المكثفة. مناسب للربط المكثف وأعمال البناء. محتويات التسليم: مفك فيليبس واحد PH3 للاستعمال المكثف.",
+     "meta_description": "مفك فيليبس Harden PH3 للاستعمال المكثف، 200 مم، مرجع 550332، برأس مغناطيسي من الأكسيد الأسود لثبات آمن على البراغي.",
+     "meta_keywords": "مفك فيليبس, PH3, Harden, مفك للطرق, رأس مغناطيسي, 200 مم, 550332",
+     "meta_title": "مفك فيليبس Harden PH3 للاستعمال المكثف – 200 مم",
+     "name": "مفك فيليبس Harden PH3 للاستعمال المكثف – 200 مم",
+     "short_description": "مفك فيليبس PH3 من Harden للاستعمال المكثف، بطول 200 مم، برأس مغناطيسي من الأكسيد الأسود لثبات آمن على البراغي."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH3 for heavy-duty use, 200 mm, reference 550332, with a magnetic black-oxide tip that gives a secure grip on fasteners and reduces slipping. Designed to withstand intensive applications. Suitable for heavy-duty driving and construction work. Delivery contents: one PH3 heavy-duty Phillips screwdriver.",
+     "meta_description": "Harden heavy-duty Phillips screwdriver PH3, 200 mm, ref. 550332, with a magnetic black-oxide tip for a secure grip on fasteners.",
+     "meta_keywords": "Phillips screwdriver, PH3, Harden, striking screwdriver, magnetic tip, 200 mm, 550332",
+     "meta_title": "Harden Heavy-Duty Phillips Screwdriver PH3 – 200 mm",
+     "name": "Harden Heavy-Duty Phillips Screwdriver PH3 – 200 mm",
+     "short_description": "Harden Phillips screwdriver PH3 for heavy-duty use, 200 mm, with a magnetic black-oxide tip for a secure grip on fasteners."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH3 Harden à frapper, 200 mm, référence 550332, conçu pour les applications intensives, avec une pointe magnétique en oxyde noir permettant une prise sûre sur les fixations et réduisant les glissements. Convient au vissage intensif et aux travaux de construction. Contenu de la livraison : 1 tournevis Philips à frapper Harden PH3.",
+     "meta_description": "Tournevis Philips Harden PH3 à frapper, 200 mm, réf. 550332, avec pointe magnétique en oxyde noir pour une prise sûre sur les fixations.",
+     "meta_keywords": "tournevis Philips, PH3, Harden, tournevis à frapper, pointe magnétique, 200 mm, 550332",
+     "meta_title": "Tournevis Philips Harden PH3 à frapper – 200 mm",
+     "name": "Tournevis Philips Harden PH3 à frapper – 200 mm",
+     "short_description": "Tournevis Philips PH3 Harden à frapper, 200 mm, conçu pour les applications intensives, avec une pointe magnétique en oxyde noir pour une prise sûre sur les fixations."
+    }
+   },
+   "sku": "bricolya-145953"
+  },
+  {
+   "bricolya_id": 145954,
+   "locales": {
+    "ar": {
+     "description": "مفك مسطح من Harden، مقاس 6×38 مم، مرجع 550431، بمقبض مصبوب من مادتين يمنح قبضة مريحة مانعة للانزلاق لربط دقيق. الشفرة المسطحة مناسبة لربط البراغي ذات الرأس المشقوق الكلاسيكي. مناسب لربط البراغي المشقوقة وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك مسطح واحد 6×38 مم.",
+     "meta_description": "مفك مسطح Harden 6×38 مم، مرجع 550431، بمقبض من مادتين مريح ومانع للانزلاق لربط دقيق.",
+     "meta_keywords": "مفك مسطح, Harden, مفك, 6×38 مم, 550431",
+     "meta_title": "مفك مسطح Harden – 6×38 مم",
+     "name": "مفك مسطح Harden – 6×38 مم",
+     "short_description": "مفك مسطح من Harden، مقاس 6×38 مم، بمقبض مصبوب من مادتين يمنح قبضة مريحة مانعة للانزلاق لربط دقيق."
+    },
+    "en": {
+     "description": "Harden slotted screwdriver, 6x38 mm, reference 550431, with a moulded bi-material handle offering a comfortable, non-slip grip for precise driving. The flat blade suits classic slotted-head screws. Suitable for driving slotted screws, furniture assembly and general maintenance. Delivery contents: one 6x38 mm slotted screwdriver.",
+     "meta_description": "Harden slotted screwdriver, 6x38 mm, ref. 550431, with a comfortable non-slip bi-material handle for precise driving.",
+     "meta_keywords": "slotted screwdriver, flat screwdriver, Harden, screwdriver, 6x38 mm, 550431",
+     "meta_title": "Harden Slotted Screwdriver – 6x38 mm",
+     "name": "Harden Slotted Screwdriver – 6x38 mm",
+     "short_description": "Harden slotted screwdriver, 6x38 mm, with a moulded bi-material handle offering a comfortable, non-slip grip for precise driving."
+    },
+    "fr": {
+     "description": "Tournevis plat Harden 6x38 mm, référence 550431, doté d’un manche moulé bi-matériau offrant une prise en main confortable et antidérapante pour un vissage précis. La lame plate convient au vissage des vis à tête fendue classique. Convient au vissage de vis à tête fendue, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis plat Harden 6x38 mm.",
+     "meta_description": "Tournevis plat Harden 6x38 mm, réf. 550431, avec manche bi-matériau confortable et antidérapant pour un vissage précis.",
+     "meta_keywords": "tournevis plat, Harden, tournevis, 6x38 mm, 550431",
+     "meta_title": "Tournevis plat Harden – 6x38 mm",
+     "name": "Tournevis plat Harden – 6x38 mm",
+     "short_description": "Tournevis plat Harden 6x38 mm, doté d’un manche moulé bi-matériau offrant une prise en main confortable et antidérapante pour un vissage précis."
+    }
+   },
+   "sku": "bricolya-145954"
+  },
+  {
+   "bricolya_id": 145955,
+   "locales": {
+    "ar": {
+     "description": "مفك مسطح من Harden، مقاس 5×100 مم، مرجع 550426، بمقبض مصبوب من مادتين يمنح قبضة مريحة مانعة للانزلاق لربط دقيق. الشفرة المسطحة مناسبة لربط البراغي ذات الرأس المشقوق الكلاسيكي. مناسب لربط البراغي المشقوقة وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك مسطح واحد 5×100 مم.",
+     "meta_description": "مفك مسطح Harden 5×100 مم، مرجع 550426، بمقبض من مادتين مريح ومانع للانزلاق لربط دقيق.",
+     "meta_keywords": "مفك مسطح, Harden, مفك, 5×100 مم, 550426",
+     "meta_title": "مفك مسطح Harden – 5×100 مم",
+     "name": "مفك مسطح Harden – 5×100 مم",
+     "short_description": "مفك مسطح من Harden، مقاس 5×100 مم، بمقبض مصبوب من مادتين يمنح قبضة مريحة مانعة للانزلاق لربط دقيق."
+    },
+    "en": {
+     "description": "Harden slotted screwdriver, 5x100 mm, reference 550426, with a moulded bi-material handle offering a comfortable, non-slip grip for precise driving. The flat blade suits classic slotted-head screws. Suitable for driving slotted screws, furniture assembly and general maintenance. Delivery contents: one 5x100 mm slotted screwdriver.",
+     "meta_description": "Harden slotted screwdriver, 5x100 mm, ref. 550426, with a comfortable non-slip bi-material handle for precise driving.",
+     "meta_keywords": "slotted screwdriver, flat screwdriver, Harden, screwdriver, 5x100 mm, 550426",
+     "meta_title": "Harden Slotted Screwdriver – 5x100 mm",
+     "name": "Harden Slotted Screwdriver – 5x100 mm",
+     "short_description": "Harden slotted screwdriver, 5x100 mm, with a moulded bi-material handle offering a comfortable, non-slip grip for precise driving."
+    },
+    "fr": {
+     "description": "Tournevis plat Harden 5x100 mm, référence 550426, doté d’un manche moulé bi-matériau offrant une prise en main confortable et antidérapante pour un vissage précis. La lame plate convient au vissage des vis à tête fendue classique. Convient au vissage de vis à tête fendue, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis plat Harden 5x100 mm.",
+     "meta_description": "Tournevis plat Harden 5x100 mm, réf. 550426, avec manche bi-matériau confortable et antidérapant pour un vissage précis.",
+     "meta_keywords": "tournevis plat, Harden, tournevis, 5x100 mm, 550426",
+     "meta_title": "Tournevis plat Harden – 5x100 mm",
+     "name": "Tournevis plat Harden – 5x100 mm",
+     "short_description": "Tournevis plat Harden 5x100 mm, doté d’un manche moulé bi-matériau offrant une prise en main confortable et antidérapante pour un vissage précis."
+    }
+   },
+   "sku": "bricolya-145955"
+  },
+  {
+   "bricolya_id": 145956,
+   "locales": {
+    "ar": {
+     "description": "مفك مسطح من Harden، مقاس 6×150 مم، مرجع 550435، بمقبض مصبوب من مادتين يمنح قبضة مريحة مانعة للانزلاق لربط دقيق. الشفرة المسطحة مناسبة لربط البراغي ذات الرأس المشقوق الكلاسيكي. مناسب لربط البراغي المشقوقة وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك مسطح واحد 6×150 مم.",
+     "meta_description": "مفك مسطح Harden 6×150 مم، مرجع 550435، بمقبض من مادتين مريح ومانع للانزلاق لربط دقيق.",
+     "meta_keywords": "مفك مسطح, Harden, مفك, 6×150 مم, 550435",
+     "meta_title": "مفك مسطح Harden – 6×150 مم",
+     "name": "مفك مسطح Harden – 6×150 مم",
+     "short_description": "مفك مسطح من Harden، مقاس 6×150 مم، بمقبض مصبوب من مادتين يمنح قبضة مريحة مانعة للانزلاق لربط دقيق."
+    },
+    "en": {
+     "description": "Harden slotted screwdriver, 6x150 mm, reference 550435, with a moulded bi-material handle offering a comfortable, non-slip grip for precise driving. The flat blade suits classic slotted-head screws. Suitable for driving slotted screws, furniture assembly and general maintenance. Delivery contents: one 6x150 mm slotted screwdriver.",
+     "meta_description": "Harden slotted screwdriver, 6x150 mm, ref. 550435, with a comfortable non-slip bi-material handle for precise driving.",
+     "meta_keywords": "slotted screwdriver, flat screwdriver, Harden, screwdriver, 6x150 mm, 550435",
+     "meta_title": "Harden Slotted Screwdriver – 6x150 mm",
+     "name": "Harden Slotted Screwdriver – 6x150 mm",
+     "short_description": "Harden slotted screwdriver, 6x150 mm, with a moulded bi-material handle offering a comfortable, non-slip grip for precise driving."
+    },
+    "fr": {
+     "description": "Tournevis plat Harden 6x150 mm, référence 550435, doté d’un manche moulé bi-matériau offrant une prise en main confortable et antidérapante pour un vissage précis. La lame plate convient au vissage des vis à tête fendue classique. Convient au vissage de vis à tête fendue, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis plat Harden 6x150 mm.",
+     "meta_description": "Tournevis plat Harden 6x150 mm, réf. 550435, avec manche bi-matériau confortable et antidérapant pour un vissage précis.",
+     "meta_keywords": "tournevis plat, Harden, tournevis, 6x150 mm, 550435",
+     "meta_title": "Tournevis plat Harden – 6x150 mm",
+     "name": "Tournevis plat Harden – 6x150 mm",
+     "short_description": "Tournevis plat Harden 6x150 mm, doté d’un manche moulé bi-matériau offrant une prise en main confortable et antidérapante pour un vissage précis."
+    }
+   },
+   "sku": "bricolya-145956"
+  },
+  {
+   "bricolya_id": 145957,
+   "locales": {
+    "ar": {
+     "description": "مفك مسطح من Harden، مقاس 8×200 مم، مرجع 550440، بمقبض مصبوب من مادتين يمنح قبضة مريحة مانعة للانزلاق لربط دقيق. الشفرة المسطحة مناسبة لربط البراغي ذات الرأس المشقوق الكلاسيكي. مناسب لربط البراغي المشقوقة وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك مسطح واحد 8×200 مم.",
+     "meta_description": "مفك مسطح Harden 8×200 مم، مرجع 550440، بمقبض من مادتين مريح ومانع للانزلاق لربط دقيق.",
+     "meta_keywords": "مفك مسطح, Harden, مفك, 8×200 مم, 550440",
+     "meta_title": "مفك مسطح Harden – 8×200 مم",
+     "name": "مفك مسطح Harden – 8×200 مم",
+     "short_description": "مفك مسطح من Harden، مقاس 8×200 مم، بمقبض مصبوب من مادتين يمنح قبضة مريحة مانعة للانزلاق لربط دقيق."
+    },
+    "en": {
+     "description": "Harden slotted screwdriver, 8x200 mm, reference 550440, with a moulded bi-material handle offering a comfortable, non-slip grip for precise driving. The flat blade suits classic slotted-head screws. Suitable for driving slotted screws, furniture assembly and general maintenance. Delivery contents: one 8x200 mm slotted screwdriver.",
+     "meta_description": "Harden slotted screwdriver, 8x200 mm, ref. 550440, with a comfortable non-slip bi-material handle for precise driving.",
+     "meta_keywords": "slotted screwdriver, flat screwdriver, Harden, screwdriver, 8x200 mm, 550440",
+     "meta_title": "Harden Slotted Screwdriver – 8x200 mm",
+     "name": "Harden Slotted Screwdriver – 8x200 mm",
+     "short_description": "Harden slotted screwdriver, 8x200 mm, with a moulded bi-material handle offering a comfortable, non-slip grip for precise driving."
+    },
+    "fr": {
+     "description": "Tournevis plat Harden 8x200 mm, référence 550440, doté d’un manche moulé bi-matériau offrant une prise en main confortable et antidérapante pour un vissage précis. La lame plate convient au vissage des vis à tête fendue classique. Convient au vissage de vis à tête fendue, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis plat Harden 8x200 mm.",
+     "meta_description": "Tournevis plat Harden 8x200 mm, réf. 550440, avec manche bi-matériau confortable et antidérapant pour un vissage précis.",
+     "meta_keywords": "tournevis plat, Harden, tournevis, 8x200 mm, 550440",
+     "meta_title": "Tournevis plat Harden – 8x200 mm",
+     "name": "Tournevis plat Harden – 8x200 mm",
+     "short_description": "Tournevis plat Harden 8x200 mm, doté d’un manche moulé bi-matériau offrant une prise en main confortable et antidérapante pour un vissage précis."
+    }
+   },
+   "sku": "bricolya-145957"
+  },
+  {
+   "bricolya_id": 145959,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH1 من Harden، بطول 100 مم، مرجع 550476، بمقبض مريح محزز مانع للانزلاق يمنح قبضة مريحة حتى في الظروف الرطبة. ساقه من سبيكة فولاذية معالجة حرارياً تتحمل الاستخدام المتكرر. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH1.",
+     "meta_description": "مفك فيليبس Harden PH1، 100 مم، مرجع 550476، بمقبض مريح محزز مانع للانزلاق وساق من الفولاذ المعالج حرارياً.",
+     "meta_keywords": "مفك فيليبس, PH1, Harden, مفك, 100 مم, 550476",
+     "meta_title": "مفك فيليبس Harden PH1 – 100 مم",
+     "name": "مفك فيليبس Harden PH1 – 100 مم",
+     "short_description": "مفك فيليبس PH1 من Harden، بطول 100 مم، بمقبض مريح محزز مانع للانزلاق وساق من سبيكة فولاذية معالجة حرارياً تتحمل الاستخدام المتكرر."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH1, 100 mm, reference 550476, with a textured non-slip ergonomic handle for a comfortable grip, even in wet conditions. Its heat-treated steel alloy shaft withstands repeated use. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH1 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH1, 100 mm, ref. 550476, with a textured non-slip ergonomic handle and a heat-treated steel shaft.",
+     "meta_keywords": "Phillips screwdriver, PH1, Harden, screwdriver, 100 mm, 550476",
+     "meta_title": "Harden Phillips Screwdriver PH1 – 100 mm",
+     "name": "Harden Phillips Screwdriver PH1 – 100 mm",
+     "short_description": "Harden Phillips screwdriver PH1, 100 mm, with a textured non-slip ergonomic handle for a comfortable grip and a heat-treated steel alloy shaft that withstands repeated use."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH1 Harden, 100 mm, référence 550476, avec une poignée ergonomique texturée antidérapante pour une prise confortable, même en conditions humides. Sa barre en alliage d’acier traité thermiquement résiste à une utilisation répétée. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH1.",
+     "meta_description": "Tournevis Philips Harden PH1, 100 mm, réf. 550476, avec poignée ergonomique texturée antidérapante et barre en acier traité thermiquement.",
+     "meta_keywords": "tournevis Philips, PH1, Harden, tournevis, 100 mm, 550476",
+     "meta_title": "Tournevis Philips Harden PH1 – 100 mm",
+     "name": "Tournevis Philips Harden PH1 – 100 mm",
+     "short_description": "Tournevis Philips PH1 Harden, 100 mm, avec une poignée ergonomique texturée antidérapante pour une prise confortable et une barre en alliage d’acier traité thermiquement."
+    }
+   },
+   "sku": "bricolya-145959"
+  },
+  {
+   "bricolya_id": 145965,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH2 من Harden، بطول 38 مم، مرجع 550481، بمقبض مريح محزز مانع للانزلاق يمنح قبضة مريحة حتى في الظروف الرطبة. ساقه من سبيكة فولاذية معالجة حرارياً تتحمل الاستخدام المتكرر. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH2.",
+     "meta_description": "مفك فيليبس Harden PH2، 38 مم، مرجع 550481، بمقبض مريح محزز مانع للانزلاق وساق من الفولاذ المعالج حرارياً.",
+     "meta_keywords": "مفك فيليبس, PH2, Harden, مفك, 38 مم, 550481",
+     "meta_title": "مفك فيليبس Harden PH2 – 38 مم",
+     "name": "مفك فيليبس Harden PH2 – 38 مم",
+     "short_description": "مفك فيليبس PH2 من Harden، بطول 38 مم، بمقبض مريح محزز مانع للانزلاق وساق من سبيكة فولاذية معالجة حرارياً تتحمل الاستخدام المتكرر."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH2, 38 mm, reference 550481, with a textured non-slip ergonomic handle for a comfortable grip, even in wet conditions. Its heat-treated steel alloy shaft withstands repeated use. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH2 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH2, 38 mm, ref. 550481, with a textured non-slip ergonomic handle and a heat-treated steel shaft.",
+     "meta_keywords": "Phillips screwdriver, PH2, Harden, screwdriver, 38 mm, 550481",
+     "meta_title": "Harden Phillips Screwdriver PH2 – 38 mm",
+     "name": "Harden Phillips Screwdriver PH2 – 38 mm",
+     "short_description": "Harden Phillips screwdriver PH2, 38 mm, with a textured non-slip ergonomic handle for a comfortable grip and a heat-treated steel alloy shaft that withstands repeated use."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH2 Harden, 38 mm, référence 550481, avec une poignée ergonomique texturée antidérapante pour une prise confortable, même en conditions humides. Sa barre en alliage d’acier traité thermiquement résiste à une utilisation répétée. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH2.",
+     "meta_description": "Tournevis Philips Harden PH2, 38 mm, réf. 550481, avec poignée ergonomique texturée antidérapante et barre en acier traité thermiquement.",
+     "meta_keywords": "tournevis Philips, PH2, Harden, tournevis, 38 mm, 550481",
+     "meta_title": "Tournevis Philips Harden PH2 – 38 mm",
+     "name": "Tournevis Philips Harden PH2 – 38 mm",
+     "short_description": "Tournevis Philips PH2 Harden, 38 mm, avec une poignée ergonomique texturée antidérapante pour une prise confortable et une barre en alliage d’acier traité thermiquement."
+    }
+   },
+   "sku": "bricolya-145965"
+  },
+  {
+   "bricolya_id": 145966,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH2 من Harden، بطول 150 مم، مرجع 550485، بمقبض مريح محزز مانع للانزلاق يمنح قبضة مريحة حتى في الظروف الرطبة. ساقه من سبيكة فولاذية معالجة حرارياً تتحمل الاستخدام المتكرر. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH2.",
+     "meta_description": "مفك فيليبس Harden PH2، 150 مم، مرجع 550485، بمقبض مريح محزز مانع للانزلاق وساق من الفولاذ المعالج حرارياً.",
+     "meta_keywords": "مفك فيليبس, PH2, Harden, مفك, 150 مم, 550485",
+     "meta_title": "مفك فيليبس Harden PH2 – 150 مم",
+     "name": "مفك فيليبس Harden PH2 – 150 مم",
+     "short_description": "مفك فيليبس PH2 من Harden، بطول 150 مم، بمقبض مريح محزز مانع للانزلاق وساق من سبيكة فولاذية معالجة حرارياً تتحمل الاستخدام المتكرر."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH2, 150 mm, reference 550485, with a textured non-slip ergonomic handle for a comfortable grip, even in wet conditions. Its heat-treated steel alloy shaft withstands repeated use. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH2 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH2, 150 mm, ref. 550485, with a textured non-slip ergonomic handle and a heat-treated steel shaft.",
+     "meta_keywords": "Phillips screwdriver, PH2, Harden, screwdriver, 150 mm, 550485",
+     "meta_title": "Harden Phillips Screwdriver PH2 – 150 mm",
+     "name": "Harden Phillips Screwdriver PH2 – 150 mm",
+     "short_description": "Harden Phillips screwdriver PH2, 150 mm, with a textured non-slip ergonomic handle for a comfortable grip and a heat-treated steel alloy shaft that withstands repeated use."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH2 Harden, 150 mm, référence 550485, avec une poignée ergonomique texturée antidérapante pour une prise confortable, même en conditions humides. Sa barre en alliage d’acier traité thermiquement résiste à une utilisation répétée. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH2.",
+     "meta_description": "Tournevis Philips Harden PH2, 150 mm, réf. 550485, avec poignée ergonomique texturée antidérapante et barre en acier traité thermiquement.",
+     "meta_keywords": "tournevis Philips, PH2, Harden, tournevis, 150 mm, 550485",
+     "meta_title": "Tournevis Philips Harden PH2 – 150 mm",
+     "name": "Tournevis Philips Harden PH2 – 150 mm",
+     "short_description": "Tournevis Philips PH2 Harden, 150 mm, avec une poignée ergonomique texturée antidérapante pour une prise confortable et une barre en alliage d’acier traité thermiquement."
+    }
+   },
+   "sku": "bricolya-145966"
+  },
+  {
+   "bricolya_id": 145967,
+   "locales": {
+    "ar": {
+     "description": "مفك فيليبس PH3 من Harden، بطول 200 مم، مرجع 550490، بمقبض مريح محزز مانع للانزلاق يمنح قبضة مريحة حتى في الظروف الرطبة. ساقه من سبيكة فولاذية معالجة حرارياً تتحمل الاستخدام المتكرر. مناسب لربط البراغي الصليبية فيليبس وتركيب الأثاث والصيانة العامة. محتويات التسليم: مفك فيليبس واحد PH3.",
+     "meta_description": "مفك فيليبس Harden PH3، 200 مم، مرجع 550490، بمقبض مريح محزز مانع للانزلاق وساق من الفولاذ المعالج حرارياً.",
+     "meta_keywords": "مفك فيليبس, PH3, Harden, مفك, 200 مم, 550490",
+     "meta_title": "مفك فيليبس Harden PH3 – 200 مم",
+     "name": "مفك فيليبس Harden PH3 – 200 مم",
+     "short_description": "مفك فيليبس PH3 من Harden، بطول 200 مم، بمقبض مريح محزز مانع للانزلاق وساق من سبيكة فولاذية معالجة حرارياً تتحمل الاستخدام المتكرر."
+    },
+    "en": {
+     "description": "Harden Phillips screwdriver PH3, 200 mm, reference 550490, with a textured non-slip ergonomic handle for a comfortable grip, even in wet conditions. Its heat-treated steel alloy shaft withstands repeated use. Suitable for driving Phillips cross-head screws, furniture assembly and general maintenance. Delivery contents: one PH3 Phillips screwdriver.",
+     "meta_description": "Harden Phillips screwdriver PH3, 200 mm, ref. 550490, with a textured non-slip ergonomic handle and a heat-treated steel shaft.",
+     "meta_keywords": "Phillips screwdriver, PH3, Harden, screwdriver, 200 mm, 550490",
+     "meta_title": "Harden Phillips Screwdriver PH3 – 200 mm",
+     "name": "Harden Phillips Screwdriver PH3 – 200 mm",
+     "short_description": "Harden Phillips screwdriver PH3, 200 mm, with a textured non-slip ergonomic handle for a comfortable grip and a heat-treated steel alloy shaft that withstands repeated use."
+    },
+    "fr": {
+     "description": "Tournevis Philips PH3 Harden, 200 mm, référence 550490, avec une poignée ergonomique texturée antidérapante pour une prise confortable, même en conditions humides. Sa barre en alliage d’acier traité thermiquement résiste à une utilisation répétée. Convient au vissage de vis cruciformes Philips, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 1 tournevis Philips Harden PH3.",
+     "meta_description": "Tournevis Philips Harden PH3, 200 mm, réf. 550490, avec poignée ergonomique texturée antidérapante et barre en acier traité thermiquement.",
+     "meta_keywords": "tournevis Philips, PH3, Harden, tournevis, 200 mm, 550490",
+     "meta_title": "Tournevis Philips Harden PH3 – 200 mm",
+     "name": "Tournevis Philips Harden PH3 – 200 mm",
+     "short_description": "Tournevis Philips PH3 Harden, 200 mm, avec une poignée ergonomique texturée antidérapante pour une prise confortable et une barre en alliage d’acier traité thermiquement."
+    }
+   },
+   "sku": "bricolya-145967"
+  },
+  {
+   "bricolya_id": 145969,
+   "locales": {
+    "ar": {
+     "description": "طقم Harden من 20 رأس مفك PH2 بطول 25 مم، مرجع 550512، مصنوع من فولاذ S2 لمقاومة وجودة أعلى وعمر أطول للرأس. يُستخدم مع المثقاب الكهربائي أو عمود تمديد المفك. مناسب للربط بالمثقاب الكهربائي وتركيب الأثاث والصيانة العامة. محتويات التسليم: 20 رأس PH2 بطول 25 مم.",
+     "meta_description": "طقم Harden من 20 رأس مفك PH2، 25 مم، مرجع 550512، من فولاذ S2، للاستخدام مع المثقاب الكهربائي أو عمود التمديد.",
+     "meta_keywords": "رؤوس مفك, PH2, Harden, طقم 20 قطعة, 25 مم, فولاذ S2, 550512",
+     "meta_title": "طقم 20 رأس مفك Harden PH2 – 25 مم",
+     "name": "طقم 20 رأس مفك Harden PH2 – 25 مم",
+     "short_description": "طقم Harden من 20 رأس مفك PH2 بطول 25 مم، من فولاذ S2 لمقاومة وجودة أعلى وعمر أطول للرأس، للاستخدام مع المثقاب الكهربائي أو عمود التمديد."
+    },
+    "en": {
+     "description": "Harden set of 20 PH2 screwdriver bits, 25 mm, reference 550512, made from S2 steel for greater strength and quality and a longer tip life. Usable with an electric drill or a screwdriver extension bar. Suitable for driving with an electric drill, furniture assembly and general maintenance. Delivery contents: 20 PH2 bits, 25 mm.",
+     "meta_description": "Harden set of 20 PH2 screwdriver bits, 25 mm, ref. 550512, in S2 steel, for use with an electric drill or extension bar.",
+     "meta_keywords": "screwdriver bits, PH2, Harden, 20-piece set, 25 mm, S2 steel, 550512",
+     "meta_title": "Harden 20-Piece PH2 Screwdriver Bit Set – 25 mm",
+     "name": "Harden 20-Piece PH2 Screwdriver Bit Set – 25 mm",
+     "short_description": "Harden set of 20 PH2 screwdriver bits, 25 mm, in S2 steel for greater strength and quality and a longer tip life, for use with an electric drill or extension bar."
+    },
+    "fr": {
+     "description": "Jeu Harden de 20 embouts PH2 de 25 mm, référence 550512, fabriqué en acier S2, offrant une résistance et une qualité accrues tout en augmentant la durée de vie de la pointe. Utilisable avec une perceuse électrique ou une tige d’extension de tournevis. Convient au vissage avec perceuse électrique, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 20 embouts PH2 de 25 mm.",
+     "meta_description": "Jeu Harden de 20 embouts PH2, 25 mm, réf. 550512, en acier S2, utilisable avec perceuse électrique ou tige d’extension.",
+     "meta_keywords": "embouts de tournevis, PH2, Harden, jeu 20 pièces, 25 mm, acier S2, 550512",
+     "meta_title": "Jeu de 20 embouts Harden PH2 – 25 mm",
+     "name": "Jeu de 20 embouts Harden PH2 – 25 mm",
+     "short_description": "Jeu Harden de 20 embouts PH2 de 25 mm, en acier S2 pour une résistance et une qualité accrues et une pointe plus durable, utilisable avec perceuse électrique ou tige d’extension."
+    }
+   },
+   "sku": "bricolya-145969"
+  },
+  {
+   "bricolya_id": 145975,
+   "locales": {
+    "ar": {
+     "description": "طقم Harden من 20 رأس مفك PZ2 بطول 25 مم، مرجع 550516، مصنوع من فولاذ S2 لمقاومة وجودة أعلى وعمر أطول للرأس. يُستخدم مع المثقاب الكهربائي أو عمود تمديد المفك. مناسب للربط بالمثقاب الكهربائي وتركيب الأثاث والصيانة العامة. محتويات التسليم: 20 رأس PZ2 بطول 25 مم.",
+     "meta_description": "طقم Harden من 20 رأس مفك PZ2، 25 مم، مرجع 550516، من فولاذ S2، للاستخدام مع المثقاب الكهربائي أو عمود التمديد.",
+     "meta_keywords": "رؤوس مفك, PZ2, Harden, طقم 20 قطعة, 25 مم, فولاذ S2, 550516",
+     "meta_title": "طقم 20 رأس مفك Harden PZ2 – 25 مم",
+     "name": "طقم 20 رأس مفك Harden PZ2 – 25 مم",
+     "short_description": "طقم Harden من 20 رأس مفك PZ2 بطول 25 مم، من فولاذ S2 لمقاومة وجودة أعلى وعمر أطول للرأس، للاستخدام مع المثقاب الكهربائي أو عمود التمديد."
+    },
+    "en": {
+     "description": "Harden set of 20 PZ2 screwdriver bits, 25 mm, reference 550516, made from S2 steel for greater strength and quality and a longer tip life. Usable with an electric drill or a screwdriver extension bar. Suitable for driving with an electric drill, furniture assembly and general maintenance. Delivery contents: 20 PZ2 bits, 25 mm.",
+     "meta_description": "Harden set of 20 PZ2 screwdriver bits, 25 mm, ref. 550516, in S2 steel, for use with an electric drill or extension bar.",
+     "meta_keywords": "screwdriver bits, PZ2, Harden, 20-piece set, 25 mm, S2 steel, 550516",
+     "meta_title": "Harden 20-Piece PZ2 Screwdriver Bit Set – 25 mm",
+     "name": "Harden 20-Piece PZ2 Screwdriver Bit Set – 25 mm",
+     "short_description": "Harden set of 20 PZ2 screwdriver bits, 25 mm, in S2 steel for greater strength and quality and a longer tip life, for use with an electric drill or extension bar."
+    },
+    "fr": {
+     "description": "Jeu Harden de 20 embouts PZ2 de 25 mm, référence 550516, fabriqué en acier S2, offrant une résistance et une qualité accrues tout en augmentant la durée de vie de la pointe. Utilisable avec une perceuse électrique ou une tige d’extension de tournevis. Convient au vissage avec perceuse électrique, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 20 embouts PZ2 de 25 mm.",
+     "meta_description": "Jeu Harden de 20 embouts PZ2, 25 mm, réf. 550516, en acier S2, utilisable avec perceuse électrique ou tige d’extension.",
+     "meta_keywords": "embouts de tournevis, PZ2, Harden, jeu 20 pièces, 25 mm, acier S2, 550516",
+     "meta_title": "Jeu de 20 embouts Harden PZ2 – 25 mm",
+     "name": "Jeu de 20 embouts Harden PZ2 – 25 mm",
+     "short_description": "Jeu Harden de 20 embouts PZ2 de 25 mm, en acier S2 pour une résistance et une qualité accrues et une pointe plus durable, utilisable avec perceuse électrique ou tige d’extension."
+    }
+   },
+   "sku": "bricolya-145975"
+  },
+  {
+   "bricolya_id": 145981,
+   "locales": {
+    "ar": {
+     "description": "طقم Harden من 10 رؤوس مفك PH2 بطول 50 مم، مرجع 550562، مصنوع من فولاذ S2 لمقاومة وجودة أعلى وعمر أطول للرأس. يُستخدم مع المثقاب الكهربائي أو عمود تمديد المفك. مناسب للربط بالمثقاب الكهربائي وتركيب الأثاث والصيانة العامة. محتويات التسليم: 10 رؤوس PH2 بطول 50 مم.",
+     "meta_description": "طقم Harden من 10 رؤوس مفك PH2، 50 مم، مرجع 550562، من فولاذ S2، للاستخدام مع المثقاب الكهربائي أو عمود التمديد.",
+     "meta_keywords": "رؤوس مفك, PH2, Harden, طقم 10 قطع, 50 مم, فولاذ S2, 550562",
+     "meta_title": "طقم 10 رؤوس مفك Harden PH2 – 50 مم",
+     "name": "طقم 10 رؤوس مفك Harden PH2 – 50 مم",
+     "short_description": "طقم Harden من 10 رؤوس مفك PH2 بطول 50 مم، من فولاذ S2 لمقاومة وجودة أعلى وعمر أطول للرأس، للاستخدام مع المثقاب الكهربائي أو عمود التمديد."
+    },
+    "en": {
+     "description": "Harden set of 10 PH2 screwdriver bits, 50 mm, reference 550562, made from S2 steel for greater strength and quality and a longer tip life. Usable with an electric drill or a screwdriver extension bar. Suitable for driving with an electric drill, furniture assembly and general maintenance. Delivery contents: 10 PH2 bits, 50 mm.",
+     "meta_description": "Harden set of 10 PH2 screwdriver bits, 50 mm, ref. 550562, in S2 steel, for use with an electric drill or extension bar.",
+     "meta_keywords": "screwdriver bits, PH2, Harden, 10-piece set, 50 mm, S2 steel, 550562",
+     "meta_title": "Harden 10-Piece PH2 Screwdriver Bit Set – 50 mm",
+     "name": "Harden 10-Piece PH2 Screwdriver Bit Set – 50 mm",
+     "short_description": "Harden set of 10 PH2 screwdriver bits, 50 mm, in S2 steel for greater strength and quality and a longer tip life, for use with an electric drill or extension bar."
+    },
+    "fr": {
+     "description": "Jeu Harden de 10 embouts PH2 de 50 mm, référence 550562, fabriqué en acier S2, offrant une résistance et une qualité accrues tout en augmentant la durée de vie de la pointe. Utilisable avec une perceuse électrique ou une tige d’extension de tournevis. Convient au vissage avec perceuse électrique, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 10 embouts PH2 de 50 mm.",
+     "meta_description": "Jeu Harden de 10 embouts PH2, 50 mm, réf. 550562, en acier S2, utilisable avec perceuse électrique ou tige d’extension.",
+     "meta_keywords": "embouts de tournevis, PH2, Harden, jeu 10 pièces, 50 mm, acier S2, 550562",
+     "meta_title": "Jeu de 10 embouts Harden PH2 – 50 mm",
+     "name": "Jeu de 10 embouts Harden PH2 – 50 mm",
+     "short_description": "Jeu Harden de 10 embouts PH2 de 50 mm, en acier S2 pour une résistance et une qualité accrues et une pointe plus durable, utilisable avec perceuse électrique ou tige d’extension."
+    }
+   },
+   "sku": "bricolya-145981"
+  },
+  {
+   "bricolya_id": 145987,
+   "locales": {
+    "ar": {
+     "description": "طقم Harden من 10 رؤوس مفك PZ2 بطول 50 مم، مرجع 550566، مصنوع من فولاذ S2 لمقاومة وجودة أعلى وعمر أطول للرأس. يُستخدم مع المثقاب الكهربائي أو عمود تمديد المفك. مناسب للربط بالمثقاب الكهربائي وتركيب الأثاث والصيانة العامة. محتويات التسليم: 10 رؤوس PZ2 بطول 50 مم.",
+     "meta_description": "طقم Harden من 10 رؤوس مفك PZ2، 50 مم، مرجع 550566، من فولاذ S2، للاستخدام مع المثقاب الكهربائي أو عمود التمديد.",
+     "meta_keywords": "رؤوس مفك, PZ2, Harden, طقم 10 قطع, 50 مم, فولاذ S2, 550566",
+     "meta_title": "طقم 10 رؤوس مفك Harden PZ2 – 50 مم",
+     "name": "طقم 10 رؤوس مفك Harden PZ2 – 50 مم",
+     "short_description": "طقم Harden من 10 رؤوس مفك PZ2 بطول 50 مم، من فولاذ S2 لمقاومة وجودة أعلى وعمر أطول للرأس، للاستخدام مع المثقاب الكهربائي أو عمود التمديد."
+    },
+    "en": {
+     "description": "Harden set of 10 PZ2 screwdriver bits, 50 mm, reference 550566, made from S2 steel for greater strength and quality and a longer tip life. Usable with an electric drill or a screwdriver extension bar. Suitable for driving with an electric drill, furniture assembly and general maintenance. Delivery contents: 10 PZ2 bits, 50 mm.",
+     "meta_description": "Harden set of 10 PZ2 screwdriver bits, 50 mm, ref. 550566, in S2 steel, for use with an electric drill or extension bar.",
+     "meta_keywords": "screwdriver bits, PZ2, Harden, 10-piece set, 50 mm, S2 steel, 550566",
+     "meta_title": "Harden 10-Piece PZ2 Screwdriver Bit Set – 50 mm",
+     "name": "Harden 10-Piece PZ2 Screwdriver Bit Set – 50 mm",
+     "short_description": "Harden set of 10 PZ2 screwdriver bits, 50 mm, in S2 steel for greater strength and quality and a longer tip life, for use with an electric drill or extension bar."
+    },
+    "fr": {
+     "description": "Jeu Harden de 10 embouts PZ2 de 50 mm, référence 550566, fabriqué en acier S2, offrant une résistance et une qualité accrues tout en augmentant la durée de vie de la pointe. Utilisable avec une perceuse électrique ou une tige d’extension de tournevis. Convient au vissage avec perceuse électrique, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 10 embouts PZ2 de 50 mm.",
+     "meta_description": "Jeu Harden de 10 embouts PZ2, 50 mm, réf. 550566, en acier S2, utilisable avec perceuse électrique ou tige d’extension.",
+     "meta_keywords": "embouts de tournevis, PZ2, Harden, jeu 10 pièces, 50 mm, acier S2, 550566",
+     "meta_title": "Jeu de 10 embouts Harden PZ2 – 50 mm",
+     "name": "Jeu de 10 embouts Harden PZ2 – 50 mm",
+     "short_description": "Jeu Harden de 10 embouts PZ2 de 50 mm, en acier S2 pour une résistance et une qualité accrues et une pointe plus durable, utilisable avec perceuse électrique ou tige d’extension."
+    }
+   },
+   "sku": "bricolya-145987"
+  },
+  {
+   "bricolya_id": 145993,
+   "locales": {
+    "ar": {
+     "description": "طقم Harden من 10 رؤوس مفك PH2 بطول 100 مم، مرجع 550590، مصنوع من فولاذ سبائكي S2 يقاوم الصدمات والتآكل لاستخدام طويل. رأس PH2 الصليبي يناسب مجموعة واسعة من البراغي الشائعة. مناسب للربط بالمثقاب الكهربائي والصيانة العامة. محتويات التسليم: 10 رؤوس PH2 بطول 100 مم.",
+     "meta_description": "طقم Harden من 10 رؤوس مفك PH2، 100 مم، مرجع 550590، من فولاذ سبائكي S2 مقاوم للصدمات والتآكل.",
+     "meta_keywords": "رؤوس مفك, PH2, Harden, طقم 10 قطع, 100 مم, فولاذ S2, 550590",
+     "meta_title": "طقم 10 رؤوس مفك Harden PH2 – 100 مم",
+     "name": "طقم 10 رؤوس مفك Harden PH2 – 100 مم",
+     "short_description": "طقم Harden من 10 رؤوس مفك PH2 بطول 100 مم، من فولاذ سبائكي S2 مقاوم للصدمات والتآكل لاستخدام طويل."
+    },
+    "en": {
+     "description": "Harden set of 10 PH2 screwdriver bits, 100 mm, reference 550590, made from S2 alloy steel, resistant to impact and wear for prolonged use. The PH2 Phillips cross tip suits a wide range of common screws. Suitable for driving with an electric drill and general maintenance. Delivery contents: 10 PH2 bits, 100 mm.",
+     "meta_description": "Harden set of 10 PH2 screwdriver bits, 100 mm, ref. 550590, in S2 alloy steel resistant to impact and wear.",
+     "meta_keywords": "screwdriver bits, PH2, Harden, 10-piece set, 100 mm, S2 steel, 550590",
+     "meta_title": "Harden 10-Piece PH2 Screwdriver Bit Set – 100 mm",
+     "name": "Harden 10-Piece PH2 Screwdriver Bit Set – 100 mm",
+     "short_description": "Harden set of 10 PH2 screwdriver bits, 100 mm, in S2 alloy steel resistant to impact and wear for prolonged use."
+    },
+    "fr": {
+     "description": "Jeu Harden de 10 embouts PH2 de 100 mm, référence 550590, fabriqué en acier allié S2, résistant aux chocs et à l’usure pour une utilisation prolongée. L’empreinte PH2 cruciforme Philips convient à un large éventail de vis courantes. Convient au vissage avec perceuse électrique et à la maintenance générale. Contenu de la livraison : 10 embouts PH2 de 100 mm.",
+     "meta_description": "Jeu Harden de 10 embouts PH2, 100 mm, réf. 550590, en acier allié S2 résistant aux chocs et à l’usure.",
+     "meta_keywords": "embouts de tournevis, PH2, Harden, jeu 10 pièces, 100 mm, acier S2, 550590",
+     "meta_title": "Jeu de 10 embouts Harden PH2 – 100 mm",
+     "name": "Jeu de 10 embouts Harden PH2 – 100 mm",
+     "short_description": "Jeu Harden de 10 embouts PH2 de 100 mm, en acier allié S2, résistant aux chocs et à l’usure pour une utilisation prolongée."
+    }
+   },
+   "sku": "bricolya-145993"
+  },
+  {
+   "bricolya_id": 145998,
+   "locales": {
+    "ar": {
+     "description": "طقم Harden من 10 رؤوس مفك PH2 بطول 150 مم، مرجع 550591، مصنوع من فولاذ سبائكي S2 يقاوم الصدمات والتآكل لاستخدام طويل. رأس PH2 الصليبي يناسب مجموعة واسعة من البراغي الشائعة. مناسب للربط بالمثقاب الكهربائي والصيانة العامة. محتويات التسليم: 10 رؤوس PH2 بطول 150 مم.",
+     "meta_description": "طقم Harden من 10 رؤوس مفك PH2، 150 مم، مرجع 550591، من فولاذ سبائكي S2 مقاوم للصدمات والتآكل.",
+     "meta_keywords": "رؤوس مفك, PH2, Harden, طقم 10 قطع, 150 مم, فولاذ S2, 550591",
+     "meta_title": "طقم 10 رؤوس مفك Harden PH2 – 150 مم",
+     "name": "طقم 10 رؤوس مفك Harden PH2 – 150 مم",
+     "short_description": "طقم Harden من 10 رؤوس مفك PH2 بطول 150 مم، من فولاذ سبائكي S2 مقاوم للصدمات والتآكل لاستخدام طويل."
+    },
+    "en": {
+     "description": "Harden set of 10 PH2 screwdriver bits, 150 mm, reference 550591, made from S2 alloy steel, resistant to impact and wear for prolonged use. The PH2 Phillips cross tip suits a wide range of common screws. Suitable for driving with an electric drill and general maintenance. Delivery contents: 10 PH2 bits, 150 mm.",
+     "meta_description": "Harden set of 10 PH2 screwdriver bits, 150 mm, ref. 550591, in S2 alloy steel resistant to impact and wear.",
+     "meta_keywords": "screwdriver bits, PH2, Harden, 10-piece set, 150 mm, S2 steel, 550591",
+     "meta_title": "Harden 10-Piece PH2 Screwdriver Bit Set – 150 mm",
+     "name": "Harden 10-Piece PH2 Screwdriver Bit Set – 150 mm",
+     "short_description": "Harden set of 10 PH2 screwdriver bits, 150 mm, in S2 alloy steel resistant to impact and wear for prolonged use."
+    },
+    "fr": {
+     "description": "Jeu Harden de 10 embouts PH2 de 150 mm, référence 550591, fabriqué en acier allié S2, résistant aux chocs et à l’usure pour une utilisation prolongée. L’empreinte PH2 cruciforme Philips convient à un large éventail de vis courantes. Convient au vissage avec perceuse électrique et à la maintenance générale. Contenu de la livraison : 10 embouts PH2 de 150 mm.",
+     "meta_description": "Jeu Harden de 10 embouts PH2, 150 mm, réf. 550591, en acier allié S2 résistant aux chocs et à l’usure.",
+     "meta_keywords": "embouts de tournevis, PH2, Harden, jeu 10 pièces, 150 mm, acier S2, 550591",
+     "meta_title": "Jeu de 10 embouts Harden PH2 – 150 mm",
+     "name": "Jeu de 10 embouts Harden PH2 – 150 mm",
+     "short_description": "Jeu Harden de 10 embouts PH2 de 150 mm, en acier allié S2, résistant aux chocs et à l’usure pour une utilisation prolongée."
+    }
+   },
+   "sku": "bricolya-145998"
+  },
+  {
+   "bricolya_id": 146000,
+   "locales": {
+    "ar": {
+     "description": "طقم Harden من 10 رؤوس مفك PH2 بطول 150 مم، مرجع 550593، مصنوع من فولاذ سبائكي S2 يقاوم الصدمات والتآكل لاستخدام طويل. رأس PH2 الصليبي يناسب مجموعة واسعة من البراغي الشائعة. مناسب للربط بالمثقاب الكهربائي والصيانة العامة. محتويات التسليم: 10 رؤوس PH2 بطول 150 مم.",
+     "meta_description": "طقم Harden من 10 رؤوس مفك PH2، 150 مم، مرجع 550593، من فولاذ سبائكي S2 مقاوم للصدمات والتآكل.",
+     "meta_keywords": "رؤوس مفك, PH2, Harden, طقم 10 قطع, 150 مم, فولاذ S2, 550593",
+     "meta_title": "طقم 10 رؤوس مفك Harden PH2 – 150 مم",
+     "name": "طقم 10 رؤوس مفك Harden PH2 – 150 مم",
+     "short_description": "طقم Harden من 10 رؤوس مفك PH2 بطول 150 مم، من فولاذ سبائكي S2 مقاوم للصدمات والتآكل لاستخدام طويل."
+    },
+    "en": {
+     "description": "Harden set of 10 PH2 screwdriver bits, 150 mm, reference 550593, made from S2 alloy steel, resistant to impact and wear for prolonged use. The PH2 Phillips cross tip suits a wide range of common screws. Suitable for driving with an electric drill and general maintenance. Delivery contents: 10 PH2 bits, 150 mm.",
+     "meta_description": "Harden set of 10 PH2 screwdriver bits, 150 mm, ref. 550593, in S2 alloy steel resistant to impact and wear.",
+     "meta_keywords": "screwdriver bits, PH2, Harden, 10-piece set, 150 mm, S2 steel, 550593",
+     "meta_title": "Harden 10-Piece PH2 Screwdriver Bit Set – 150 mm",
+     "name": "Harden 10-Piece PH2 Screwdriver Bit Set – 150 mm",
+     "short_description": "Harden set of 10 PH2 screwdriver bits, 150 mm, in S2 alloy steel resistant to impact and wear for prolonged use."
+    },
+    "fr": {
+     "description": "Jeu Harden de 10 embouts PH2 de 150 mm, référence 550593, fabriqué en acier allié S2, résistant aux chocs et à l’usure pour une utilisation prolongée. L’empreinte PH2 cruciforme Philips convient à un large éventail de vis courantes. Convient au vissage avec perceuse électrique et à la maintenance générale. Contenu de la livraison : 10 embouts PH2 de 150 mm.",
+     "meta_description": "Jeu Harden de 10 embouts PH2, 150 mm, réf. 550593, en acier allié S2 résistant aux chocs et à l’usure.",
+     "meta_keywords": "embouts de tournevis, PH2, Harden, jeu 10 pièces, 150 mm, acier S2, 550593",
+     "meta_title": "Jeu de 10 embouts Harden PH2 – 150 mm",
+     "name": "Jeu de 10 embouts Harden PH2 – 150 mm",
+     "short_description": "Jeu Harden de 10 embouts PH2 de 150 mm, en acier allié S2, résistant aux chocs et à l’usure pour une utilisation prolongée."
+    }
+   },
+   "sku": "bricolya-146000"
+  },
+  {
+   "bricolya_id": 146006,
+   "locales": {
+    "ar": {
+     "description": "طقم Harden من 9 رؤوس مفك متنوعة، مرجع 550601، مصنوع من فولاذ سبائكي S2 يقاوم الصدمات والتآكل لاستخدام طويل. مناسب لفك الأثاث وصيانة الأجهزة الإلكترونية والميكانيكية. محتويات التسليم: 9 رؤوس مفك متنوعة.",
+     "meta_description": "طقم Harden من 9 رؤوس مفك متنوعة، مرجع 550601، من فولاذ سبائكي S2 مقاوم للصدمات والتآكل.",
+     "meta_keywords": "رؤوس مفك, Harden, طقم 9 قطع, فولاذ S2, 550601",
+     "meta_title": "طقم 9 رؤوس مفك Harden",
+     "name": "طقم 9 رؤوس مفك Harden",
+     "short_description": "طقم Harden من 9 رؤوس مفك، من فولاذ سبائكي S2 مقاوم للصدمات والتآكل، مناسب لفك الأثاث وصيانة الأجهزة الإلكترونية والميكانيكية."
+    },
+    "en": {
+     "description": "Harden set of 9 assorted screwdriver bits, reference 550601, made from S2 alloy steel, resistant to impact and wear for prolonged use. Suitable for furniture disassembly and maintenance of electronic and mechanical equipment. Delivery contents: 9 assorted screwdriver bits.",
+     "meta_description": "Harden set of 9 assorted screwdriver bits, ref. 550601, in S2 alloy steel resistant to impact and wear.",
+     "meta_keywords": "screwdriver bits, Harden, 9-piece set, S2 steel, 550601",
+     "meta_title": "Harden 9-Piece Screwdriver Bit Set",
+     "name": "Harden 9-Piece Screwdriver Bit Set",
+     "short_description": "Harden set of 9 screwdriver bits, in S2 alloy steel resistant to impact and wear, for furniture disassembly and maintenance of electronic and mechanical equipment."
+    },
+    "fr": {
+     "description": "Jeu Harden de 9 embouts de tournevis, référence 550601, fabriqué en acier allié S2, résistant aux chocs et à l’usure, pour une utilisation prolongée. Convient au démontage de meubles et à l’entretien d’équipements électroniques et mécaniques. Contenu de la livraison : 9 embouts de tournevis assortis.",
+     "meta_description": "Jeu Harden de 9 embouts de tournevis, réf. 550601, en acier allié S2 résistant aux chocs et à l’usure.",
+     "meta_keywords": "embouts de tournevis, Harden, jeu 9 pièces, acier S2, 550601",
+     "meta_title": "Jeu de 9 embouts de tournevis Harden",
+     "name": "Jeu de 9 embouts de tournevis Harden",
+     "short_description": "Jeu Harden de 9 embouts de tournevis, en acier allié S2, résistant aux chocs et à l’usure, pour le démontage de meubles et l’entretien d’équipements électroniques et mécaniques."
+    }
+   },
+   "sku": "bricolya-146006"
+  },
+  {
+   "bricolya_id": 146012,
+   "locales": {
+    "ar": {
+     "description": "طقم Harden من 10 رؤوس مفك PH2 مزدوجة الطرف (65 مم و100 مم)، مرجع 550603، معالجة حرارياً لمقاومة الكسر والتآكل. كل رأس له طرفان لمزيد من التنوع. يُستخدم مع المثقاب الكهربائي والمثقاب اللاسلكي Harden. مناسب للربط بالمثقاب الكهربائي أو اللاسلكي والصيانة العامة. محتويات التسليم: 10 رؤوس PH2 مزدوجة الطرف.",
+     "meta_description": "طقم Harden من 10 رؤوس مفك PH2 مزدوجة الطرف، 65 و100 مم، مرجع 550603، معالجة حرارياً لمقاومة الكسر والتآكل.",
+     "meta_keywords": "رؤوس مفك, PH2, مزدوج الطرف, Harden, طقم 10 قطع, 550603",
+     "meta_title": "طقم 10 رؤوس مفك Harden PH2 مزدوجة الطرف – 65/100 مم",
+     "name": "طقم 10 رؤوس مفك Harden PH2 مزدوجة الطرف – 65/100 مم",
+     "short_description": "طقم Harden من 10 رؤوس مفك PH2 مزدوجة الطرف (65 مم و100 مم)، معالجة حرارياً لمقاومة الكسر والتآكل، للاستخدام مع المثقاب الكهربائي واللاسلكي."
+    },
+    "en": {
+     "description": "Harden set of 10 double-ended PH2 screwdriver bits (65 mm and 100 mm), reference 550603, heat-treated to resist breakage and wear. Each bit has two ends for extra versatility. Usable with Harden electric and cordless drills. Suitable for driving with an electric or cordless drill and general maintenance. Delivery contents: 10 double-ended PH2 bits.",
+     "meta_description": "Harden set of 10 double-ended PH2 screwdriver bits, 65 and 100 mm, ref. 550603, heat-treated to resist breakage and wear.",
+     "meta_keywords": "screwdriver bits, PH2, double-ended, Harden, 10-piece set, 550603",
+     "meta_title": "Harden 10-Piece Double-Ended PH2 Bit Set – 65/100 mm",
+     "name": "Harden 10-Piece Double-Ended PH2 Bit Set – 65/100 mm",
+     "short_description": "Harden set of 10 double-ended PH2 screwdriver bits (65 mm and 100 mm), heat-treated to resist breakage and wear, for use with electric and cordless drills."
+    },
+    "fr": {
+     "description": "Jeu Harden de 10 embouts PH2 à double extrémité (65 mm et 100 mm), référence 550603, traité thermiquement pour résister à la casse et à l’usure. Chaque embout dispose de deux extrémités pour plus de polyvalence. Utilisable avec la perceuse électrique et la perceuse sans fil Harden. Convient au vissage avec perceuse électrique ou sans fil et à la maintenance générale. Contenu de la livraison : 10 embouts PH2 à double extrémité.",
+     "meta_description": "Jeu Harden de 10 embouts PH2 à double extrémité, 65 et 100 mm, réf. 550603, traité thermiquement pour résister à la casse et à l’usure.",
+     "meta_keywords": "embouts de tournevis, PH2, double extrémité, Harden, jeu 10 pièces, 550603",
+     "meta_title": "Jeu de 10 embouts Harden PH2 à double extrémité – 65/100 mm",
+     "name": "Jeu de 10 embouts Harden PH2 à double extrémité – 65/100 mm",
+     "short_description": "Jeu Harden de 10 embouts PH2 à double extrémité (65 mm et 100 mm), traité thermiquement pour résister à la casse et à l’usure, utilisable avec perceuse électrique et sans fil."
+    }
+   },
+   "sku": "bricolya-146012"
+  },
+  {
+   "bricolya_id": 146025,
+   "locales": {
+    "ar": {
+     "description": "طقم Harden من 5 رؤوس صواميل مغناطيسية بطول 65 مم، يغطي المقاسات من 6 إلى 14 مم، مرجع 550621، مثالي لتطبيقات العزم العالي وجاهز للاستخدام مع مفكات الصدمات. المغناطيس القوي يزيد من ثبات البراغي أثناء العمل، والتصميم يشغّل جوانب الصامولة مع تقليل النشارة. مناسب للربط بعزم عالٍ والاستخدام مع مفك الصدمات. محتويات التسليم: 5 رؤوس صواميل مغناطيسية من 6 إلى 14 مم.",
+     "meta_description": "طقم Harden من 5 رؤوس صواميل مغناطيسية، 65 مم، 6 إلى 14 مم، مرجع 550621، للعزم العالي والاستخدام مع مفكات الصدمات.",
+     "meta_keywords": "رؤوس صواميل, مغناطيسية, Harden, طقم 5 قطع, 6-14 مم, 550621",
+     "meta_title": "طقم 5 رؤوس صواميل مغناطيسية Harden – 65 مم (6–14 مم)",
+     "name": "طقم 5 رؤوس صواميل مغناطيسية Harden – 65 مم (6–14 مم)",
+     "short_description": "طقم Harden من 5 رؤوس صواميل مغناطيسية بطول 65 مم، من 6 إلى 14 مم، مثالي للعزم العالي وجاهز لمفكات الصدمات، بمغناطيس قوي يثبّت البراغي."
+    },
+    "en": {
+     "description": "Harden set of 5 magnetic nut drivers, 65 mm long, covering sizes 6 to 14 mm, reference 550621, ideal for high-torque applications and ready for impact drivers. The strong magnet maximises fastener retention, and the design drives the nut flats while minimising shavings. Suitable for high-torque driving and use with an impact driver. Delivery contents: 5 magnetic nut drivers, 6 to 14 mm.",
+     "meta_description": "Harden set of 5 magnetic nut drivers, 65 mm, 6 to 14 mm, ref. 550621, for high-torque work and impact driver use.",
+     "meta_keywords": "magnetic nut drivers, Harden, 5-piece set, 6-14 mm, 550621",
+     "meta_title": "Harden 5-Piece Magnetic Nut Driver Set – 65 mm (6–14 mm)",
+     "name": "Harden 5-Piece Magnetic Nut Driver Set – 65 mm (6–14 mm)",
+     "short_description": "Harden set of 5 magnetic nut drivers, 65 mm, covering 6 to 14 mm, ideal for high-torque applications and ready for impact drivers, with a strong magnet for fastener retention."
+    },
+    "fr": {
+     "description": "Jeu Harden de 5 douilles magnétiques de 65 mm, couvrant les tailles de 6 à 14 mm, référence 550621, idéal pour les applications à couple élevé et prêt pour les visseuses à impact. L’aimant puissant maximise la rétention des fixations, et la conception entraîne les méplats tout en minimisant les copeaux. Convient au vissage à couple élevé et à l’utilisation avec une visseuse à impact. Contenu de la livraison : 5 douilles magnétiques de 6 à 14 mm.",
+     "meta_description": "Jeu Harden de 5 douilles magnétiques, 65 mm, 6 à 14 mm, réf. 550621, pour le couple élevé et l’utilisation avec visseuse à impact.",
+     "meta_keywords": "douilles magnétiques, Harden, jeu 5 pièces, 6-14 mm, 550621",
+     "meta_title": "Jeu de 5 douilles magnétiques Harden – 65 mm (6–14 mm)",
+     "name": "Jeu de 5 douilles magnétiques Harden – 65 mm (6–14 mm)",
+     "short_description": "Jeu Harden de 5 douilles magnétiques de 65 mm, de 6 à 14 mm, idéal pour les applications à couple élevé et prêt pour les visseuses à impact, avec un aimant puissant."
+    }
+   },
+   "sku": "bricolya-146025"
+  },
+  {
+   "bricolya_id": 146054,
+   "locales": {
+    "ar": {
+     "description": "حامل رؤوس مفك Harden مقاس 1/4 بوصة مع فك سريع، مرجع 550711، بنظام قفل مغناطيسي 10X يضمن ثباتاً موثوقاً للرؤوس أثناء الاستخدام. مثالي لمفكات الصدمات والمثاقب والمفكات الكهربائية. رأسه المصنوع بدقة يناسب تجاويف رأس البرغي تماماً، ما يحد من إتلاف رؤوس البراغي، وحلقته المغناطيسية العائمة تقلل من سقوط الرؤوس والاهتزاز. محتويات التسليم: حامل رؤوس مفك واحد Harden مقاس 1/4 بوصة.",
+     "meta_description": "حامل رؤوس مفك Harden 1/4 بوصة مع فك سريع، مرجع 550711، بنظام قفل مغناطيسي 10X لمفكات الصدمات والمثاقب.",
+     "meta_keywords": "حامل رؤوس, 1/4 بوصة, Harden, فك سريع, مغناطيسي, 550711",
+     "meta_title": "حامل رؤوس مفك Harden 1/4 بوصة مع فك سريع",
+     "name": "حامل رؤوس مفك Harden 1/4 بوصة مع فك سريع",
+     "short_description": "حامل رؤوس Harden مقاس 1/4 بوصة مع فك سريع، بنظام قفل مغناطيسي 10X، مثالي لمفكات الصدمات والمثاقب، برأس دقيق وحلقة مغناطيسية عائمة تقلل السقوط."
+    },
+    "en": {
+     "description": "Harden 1/4 inch screwdriver bit holder with quick release, reference 550711, with a 10X magnetic locking system that ensures reliable bit retention during use. Ideal for impact drivers and drill drivers. Its precisely machined tip fits perfectly into screw head recesses, reducing damaged screw heads, and its floating magnetic ring minimises bit drops and wobble. Delivery contents: one Harden 1/4 inch bit holder.",
+     "meta_description": "Harden 1/4 inch bit holder with quick release, ref. 550711, with a 10X magnetic locking system for impact drivers and drill drivers.",
+     "meta_keywords": "bit holder, 1/4 inch, Harden, quick release, magnetic, 550711",
+     "meta_title": "Harden 1/4 Inch Bit Holder with Quick Release",
+     "name": "Harden 1/4 Inch Bit Holder with Quick Release",
+     "short_description": "Harden 1/4 inch bit holder with quick release, featuring a 10X magnetic locking system, ideal for impact drivers and drill drivers, with a precise tip and a floating magnetic ring that minimises drops."
+    },
+    "fr": {
+     "description": "Porte-embout de tournevis Harden 1/4″ avec dégagement rapide, référence 550711, doté d’un système de verrouillage magnétique 10X qui assure une rétention fiable des embouts pendant l’utilisation. Idéal pour les visseuses à percussion et les perceuses et visseuses. Sa pointe usinée avec précision s’ajuste parfaitement dans les creux de la tête de vis, réduisant les vis abîmées, et son anneau magnétique flottant minimise les chutes d’embouts et les oscillations. Contenu de la livraison : 1 porte-embout de tournevis Harden 1/4″.",
+     "meta_description": "Porte-embout Harden 1/4″ avec dégagement rapide, réf. 550711, avec système de verrouillage magnétique 10X pour visseuses à percussion et perceuses.",
+     "meta_keywords": "porte-embout, 1/4 pouce, Harden, dégagement rapide, magnétique, 550711",
+     "meta_title": "Porte-embout Harden 1/4″ avec dégagement rapide",
+     "name": "Porte-embout Harden 1/4″ avec dégagement rapide",
+     "short_description": "Porte-embout Harden 1/4″ avec dégagement rapide, doté d’un système de verrouillage magnétique 10X, idéal pour les visseuses à percussion et les perceuses, avec pointe usinée et anneau magnétique flottant."
+    }
+   },
+   "sku": "bricolya-146054"
+  },
+  {
+   "bricolya_id": 146066,
+   "locales": {
+    "ar": {
+     "description": "طقم Harden من 7 رؤوس مفك مقاس 1/4 بوصة × 25 مم، مرجع 550807، مصنوع من فولاذ الكروم فاناديوم (CRV) لمقاومة ومتانة جيدة. يضم رؤوساً مشقوقة (SL5، SL6) وفيليبس (PH1، PH2) وبوزيدريف (PZ1، PZ2)، مع حامل رؤوس مغناطيسي بطول 60 مم للربط في مواد متنوعة. مناسب للربط في مواد متنوعة وتركيب الأثاث والصيانة العامة. محتويات التسليم: 6 رؤوس متنوعة (SL5، SL6، PH1، PH2، PZ1، PZ2) وحامل رؤوس مغناطيسي 1/4 بوصة × 60 مم.",
+     "meta_description": "طقم Harden من 7 رؤوس مفك 1/4 بوصة × 25 مم، مرجع 550807، من الكروم فاناديوم، مشقوقة وفيليبس وبوزيدريف، مع حامل مغناطيسي 60 مم.",
+     "meta_keywords": "رؤوس مفك, Harden, طقم 7 قطع, 1/4 بوصة, CRV, 550807",
+     "meta_title": "طقم 7 رؤوس مفك Harden 1/4 بوصة × 25 مم",
+     "name": "طقم 7 رؤوس مفك Harden 1/4 بوصة × 25 مم",
+     "short_description": "طقم Harden من 7 رؤوس مفك 1/4 بوصة × 25 مم، من الكروم فاناديوم، يضم رؤوساً مشقوقة وفيليبس وبوزيدريف، مع حامل رؤوس مغناطيسي 60 مم للربط في مواد متنوعة."
+    },
+    "en": {
+     "description": "Harden set of 7 screwdriver bits, 1/4 inch x 25 mm, reference 550807, made from chrome-vanadium (CRV) steel for good strength and durability. It includes slotted bits (SL5, SL6), Phillips bits (PH1, PH2) and Pozidriv bits (PZ1, PZ2), with a 60 mm magnetic bit holder for driving into various materials. Suitable for driving into various materials, furniture assembly and general maintenance. Delivery contents: 6 assorted bits (SL5, SL6, PH1, PH2, PZ1, PZ2) and one 1/4 inch x 60 mm magnetic bit holder.",
+     "meta_description": "Harden set of 7 screwdriver bits, 1/4 inch x 25 mm, ref. 550807, in chrome-vanadium steel, slotted, Phillips and Pozidriv, with a 60 mm magnetic holder.",
+     "meta_keywords": "screwdriver bits, Harden, 7-piece set, 1/4 inch, CRV, 550807",
+     "meta_title": "Harden 7-Piece Screwdriver Bit Set 1/4 Inch x 25 mm",
+     "name": "Harden 7-Piece Screwdriver Bit Set 1/4 Inch x 25 mm",
+     "short_description": "Harden set of 7 screwdriver bits, 1/4 inch x 25 mm, in CRV steel, including slotted, Phillips and Pozidriv bits, with a 60 mm magnetic bit holder for driving into various materials."
+    },
+    "fr": {
+     "description": "Jeu Harden de 7 embouts 1/4″ x 25 mm, référence 550807, fabriqué en acier chrome-vanadium (CRV), comprenant des embouts fendus (SL5, SL6), Philips (PH1, PH2) et Pozidriv (PZ1, PZ2), avec un porte-embout magnétique de 60 mm pour visser dans divers matériaux. Convient au vissage dans divers matériaux, au montage de mobilier et à la maintenance générale. Contenu de la livraison : 6 embouts assortis (SL5, SL6, PH1, PH2, PZ1, PZ2) et 1 porte-embout magnétique 1/4″ x 60 mm.",
+     "meta_description": "Jeu Harden de 7 embouts 1/4″ x 25 mm, réf. 550807, en chrome-vanadium, fendus, Philips et Pozidriv, avec porte-embout magnétique de 60 mm.",
+     "meta_keywords": "embouts de tournevis, Harden, jeu 7 pièces, 1/4 pouce, CRV, 550807",
+     "meta_title": "Jeu de 7 embouts Harden 1/4″ x 25 mm",
+     "name": "Jeu de 7 embouts Harden 1/4″ x 25 mm",
+     "short_description": "Jeu Harden de 7 embouts 1/4″ x 25 mm, en acier chrome-vanadium, comprenant des embouts fendus, Philips et Pozidriv, avec un porte-embout magnétique de 60 mm."
+    }
+   },
+   "sku": "bricolya-146066"
+  },
+  {
+   "bricolya_id": 146082,
+   "locales": {
+    "ar": {
+     "description": "طقم Harden من 39 قطعة: مفك بسقاطة ورؤوس مفك، مرجع 550939. الرؤوس المعالجة حرارياً تمنح مقاومة ومتانة للمحترفين، وعملية التصليب المتقدمة توفر عزماً أعلى وقوة ربط محسّنة. كل القطع مرتبة بعناية في علبة لتنظيم سهل. مناسب للربط الاحترافي والصيانة العامة وأعمال الورشة. محتويات التسليم: مفك سقاطة واحد، و38 رأساً وملحقاً متنوعاً، وعلبة تخزين واحدة.",
+     "meta_description": "طقم Harden من 39 قطعة: مفك بسقاطة ورؤوس مفك، مرجع 550939، برؤوس معالجة حرارياً وعزم أعلى، في علبة تخزين.",
+     "meta_keywords": "مفك سقاطة, رؤوس مفك, Harden, طقم 39 قطعة, 550939",
+     "meta_title": "طقم مفك سقاطة ورؤوس Harden – 39 قطعة",
+     "name": "طقم مفك سقاطة ورؤوس Harden – 39 قطعة",
+     "short_description": "طقم Harden من 39 قطعة: مفك بسقاطة ورؤوس مفك معالجة حرارياً لعزم أعلى ومتانة للمحترفين، مرتبة في علبة تخزين."
+    },
+    "en": {
+     "description": "Harden 39-piece ratchet screwdriver and bit set, reference 550939. The heat-treated bits offer strength and durability for demanding professionals, and the advanced hardening process delivers higher torque and improved driving power. All pieces are neatly stored in a case for easy organisation. Suitable for professional driving, general maintenance and workshop work. Delivery contents: one ratchet screwdriver, 38 assorted bits and accessories, and one storage case.",
+     "meta_description": "Harden 39-piece ratchet screwdriver and bit set, ref. 550939, with heat-treated bits for higher torque, in a storage case.",
+     "meta_keywords": "ratchet screwdriver, screwdriver bits, Harden, 39-piece set, 550939",
+     "meta_title": "Harden 39-Piece Ratchet Screwdriver and Bit Set",
+     "name": "Harden 39-Piece Ratchet Screwdriver and Bit Set",
+     "short_description": "Harden 39-piece ratchet screwdriver and bit set, with heat-treated bits for higher torque and durability for professionals, neatly stored in a case."
+    },
+    "fr": {
+     "description": "Jeu Harden de 39 pièces : tournevis à cliquet et embouts, référence 550939. La résistance et la durabilité des embouts traités thermiquement en font un excellent choix pour les professionnels exigeants. Le processus de durcissement avancé permet de fournir un couple plus élevé et une puissance d’entraînement améliorée. Tous les embouts sont soigneusement rangés dans un étui pour une organisation facile. Convient au vissage professionnel, à la maintenance générale et aux travaux d’atelier. Contenu de la livraison : 1 tournevis à cliquet, 38 embouts et accessoires assortis et 1 étui de rangement.",
+     "meta_description": "Jeu Harden de 39 pièces : tournevis à cliquet et embouts, réf. 550939, avec embouts traités thermiquement pour un couple plus élevé, en étui.",
+     "meta_keywords": "tournevis à cliquet, embouts, Harden, jeu 39 pièces, 550939",
+     "meta_title": "Jeu de 39 tournevis à cliquet et embouts Harden",
+     "name": "Jeu de 39 tournevis à cliquet et embouts Harden",
+     "short_description": "Jeu Harden de 39 pièces : tournevis à cliquet et embouts traités thermiquement pour un couple plus élevé et une durabilité pour les professionnels exigeants, rangés dans un étui."
+    }
+   },
+   "sku": "bricolya-146082"
+  },
+  {
+   "bricolya_id": 146093,
+   "locales": {
+    "ar": {
+     "description": "طقم Harden من 46 قطعة: مفك بسقاطة ورؤوس مفك، مرجع 551046. الرؤوس المعالجة حرارياً تمنح مقاومة ومتانة للمحترفين، وعملية التصليب المتقدمة توفر عزماً أعلى وقوة ربط محسّنة. كل القطع مرتبة بعناية في علبة لتنظيم سهل. مناسب للربط الاحترافي والصيانة العامة وأعمال الورشة. محتويات التسليم: مفك سقاطة واحد، و45 رأساً وملحقاً متنوعاً، وعلبة تخزين واحدة.",
+     "meta_description": "طقم Harden من 46 قطعة: مفك بسقاطة ورؤوس مفك، مرجع 551046، برؤوس معالجة حرارياً وعزم أعلى، في علبة تخزين.",
+     "meta_keywords": "مفك سقاطة, رؤوس مفك, Harden, طقم 46 قطعة, 551046",
+     "meta_title": "طقم مفك سقاطة ورؤوس Harden – 46 قطعة",
+     "name": "طقم مفك سقاطة ورؤوس Harden – 46 قطعة",
+     "short_description": "طقم Harden من 46 قطعة: مفك بسقاطة ورؤوس مفك معالجة حرارياً لعزم أعلى ومتانة للمحترفين، مرتبة في علبة تخزين."
+    },
+    "en": {
+     "description": "Harden 46-piece ratchet screwdriver and bit set, reference 551046. The heat-treated bits offer strength and durability for demanding professionals, and the advanced hardening process delivers higher torque and improved driving power. All pieces are neatly stored in a case for easy organisation. Suitable for professional driving, general maintenance and workshop work. Delivery contents: one ratchet screwdriver, 45 assorted bits and accessories, and one storage case.",
+     "meta_description": "Harden 46-piece ratchet screwdriver and bit set, ref. 551046, with heat-treated bits for higher torque, in a storage case.",
+     "meta_keywords": "ratchet screwdriver, screwdriver bits, Harden, 46-piece set, 551046",
+     "meta_title": "Harden 46-Piece Ratchet Screwdriver and Bit Set",
+     "name": "Harden 46-Piece Ratchet Screwdriver and Bit Set",
+     "short_description": "Harden 46-piece ratchet screwdriver and bit set, with heat-treated bits for higher torque and durability for professionals, neatly stored in a case."
+    },
+    "fr": {
+     "description": "Jeu Harden de 46 pièces : tournevis à cliquet et embouts, référence 551046. La résistance et la durabilité des embouts traités thermiquement en font un excellent choix pour les professionnels exigeants. Le processus de durcissement avancé permet de fournir un couple plus élevé et une puissance d’entraînement améliorée. Tous les embouts sont soigneusement rangés dans un étui pour une organisation facile. Convient au vissage professionnel, à la maintenance générale et aux travaux d’atelier. Contenu de la livraison : 1 tournevis à cliquet, 45 embouts et accessoires assortis et 1 étui de rangement.",
+     "meta_description": "Jeu Harden de 46 pièces : tournevis à cliquet et embouts, réf. 551046, avec embouts traités thermiquement pour un couple plus élevé, en étui.",
+     "meta_keywords": "tournevis à cliquet, embouts, Harden, jeu 46 pièces, 551046",
+     "meta_title": "Jeu de 46 tournevis à cliquet et embouts Harden",
+     "name": "Jeu de 46 tournevis à cliquet et embouts Harden",
+     "short_description": "Jeu Harden de 46 pièces : tournevis à cliquet et embouts traités thermiquement pour un couple plus élevé et une durabilité pour les professionnels exigeants, rangés dans un étui."
+    }
+   },
+   "sku": "bricolya-146093"
+  },
+  {
+   "bricolya_id": 146208,
+   "locales": {
+    "ar": {
+     "description": "كماشة تعرية احترافية من Harden بطول 6 بوصات، مرجع 560235، لتعرية الأسلاك الكهربائية بفعالية. مصنوعة من الفولاذ المطروق لمتانة وعمر طويل. مناسبة لتعرية الأسلاك الكهربائية وأعمال الكهرباء. محتويات التسليم: كماشة تعرية احترافية واحدة بطول 6 بوصات.",
+     "meta_description": "كماشة تعرية احترافية Harden، 6 بوصات، مرجع 560235، من الفولاذ المطروق لتعرية الأسلاك الكهربائية.",
+     "meta_keywords": "كماشة تعرية, Harden, 6 بوصات, فولاذ مطروق, 560235",
+     "meta_title": "كماشة تعرية احترافية Harden – 6 بوصات",
+     "name": "كماشة تعرية احترافية Harden – 6 بوصات",
+     "short_description": "كماشة تعرية احترافية من Harden بطول 6 بوصات، من الفولاذ المطروق لمتانة وعمر طويل، لتعرية الأسلاك الكهربائية."
+    },
+    "en": {
+     "description": "Harden professional wire stripper, 6 inches, reference 560235, for stripping wires effectively. Made from forged steel for durability and a long product life. Suitable for stripping electrical wires and electrical work. Delivery contents: one professional 6-inch wire stripper.",
+     "meta_description": "Harden professional wire stripper, 6 inches, ref. 560235, in forged steel for stripping electrical wires.",
+     "meta_keywords": "wire stripper, Harden, 6 inches, forged steel, 560235",
+     "meta_title": "Harden Professional Wire Stripper – 6 Inches",
+     "name": "Harden Professional Wire Stripper – 6 Inches",
+     "short_description": "Harden professional wire stripper, 6 inches, made from forged steel for durability and a long life, for stripping electrical wires."
+    },
+    "fr": {
+     "description": "Pince à dénuder professionnelle Harden de 6 po, référence 560235, pour dénuder efficacement les fils électriques. Fabriquée en acier forgé, elle offre une durabilité et une durée de vie prolongée du produit. Convient au dénudage de fils électriques et aux travaux d’électricité. Contenu de la livraison : 1 pince à dénuder professionnelle Harden de 6 po.",
+     "meta_description": "Pince à dénuder professionnelle Harden, 6 po, réf. 560235, en acier forgé pour dénuder les fils électriques.",
+     "meta_keywords": "pince à dénuder, Harden, 6 po, acier forgé, 560235",
+     "meta_title": "Pince à dénuder professionnelle Harden – 6 po",
+     "name": "Pince à dénuder professionnelle Harden – 6 po",
+     "short_description": "Pince à dénuder professionnelle Harden de 6 po, en acier forgé pour une durabilité et une longue durée de vie, pour dénuder les fils."
+    }
+   },
+   "sku": "bricolya-146208"
+  },
+  {
+   "bricolya_id": 146270,
+   "locales": {
+    "ar": {
+     "description": "طقم Harden من 3 كماشات صغيرة بطول 4.5 بوصات، مرجع 560309، يغطي مجموعة متنوعة من احتياجات الإمساك والقطع. مناسب لصيانة الأجهزة المنزلية وشد القطع المعدنية الصغيرة والثني والقص. محتويات التسليم: 3 كماشات صغيرة متنوعة.",
+     "meta_description": "طقم Harden من 3 كماشات صغيرة، 4.5 بوصات، مرجع 560309، لصيانة الأجهزة المنزلية والشد والثني والقص.",
+     "meta_keywords": "كماشات صغيرة, Harden, طقم 3 قطع, 4.5 بوصات, 560309",
+     "meta_title": "طقم 3 كماشات صغيرة Harden – 4.5 بوصات",
+     "name": "طقم 3 كماشات صغيرة Harden – 4.5 بوصات",
+     "short_description": "طقم Harden من 3 كماشات صغيرة بطول 4.5 بوصات، لصيانة الأجهزة المنزلية وشد القطع المعدنية الصغيرة والثني والقص."
+    },
+    "en": {
+     "description": "Harden set of 3 mini pliers, 4.5 inches, reference 560309, covering a variety of gripping and cutting needs. Suitable for household appliance maintenance, gripping small metal parts, bending and cutting. Delivery contents: 3 assorted mini pliers.",
+     "meta_description": "Harden set of 3 mini pliers, 4.5 inches, ref. 560309, for appliance maintenance, gripping, bending and cutting.",
+     "meta_keywords": "mini pliers, Harden, 3-piece set, 4.5 inches, 560309",
+     "meta_title": "Harden 3-Piece Mini Plier Set – 4.5 Inches",
+     "name": "Harden 3-Piece Mini Plier Set – 4.5 Inches",
+     "short_description": "Harden set of 3 mini pliers, 4.5 inches, for household appliance maintenance, gripping small metal parts, bending and cutting."
+    },
+    "fr": {
+     "description": "Jeu Harden de 3 mini-pinces de 4,5 po, référence 560309, couvrant une variété de besoins de préhension et de coupe. Convient pour l’entretien des appareils électroménagers, le serrage de petites pièces métalliques, le pliage et le cisaillement. Contenu de la livraison : 3 mini-pinces assorties.",
+     "meta_description": "Jeu Harden de 3 mini-pinces, 4,5 po, réf. 560309, pour l’entretien des appareils électroménagers, le serrage, le pliage et le cisaillement.",
+     "meta_keywords": "mini-pinces, Harden, jeu 3 pièces, 4,5 po, 560309",
+     "meta_title": "Jeu de 3 mini-pinces Harden – 4,5 po",
+     "name": "Jeu de 3 mini-pinces Harden – 4,5 po",
+     "short_description": "Jeu Harden de 3 mini-pinces de 4,5 po, pour l’entretien des appareils électroménagers, le serrage de petites pièces métalliques, le pliage et le cisaillement."
+    }
+   },
+   "sku": "bricolya-146270"
+  },
+  {
+   "bricolya_id": 146314,
+   "locales": {
+    "ar": {
+     "description": "كماشة نجارة (pince à tour) من Harden بطول 200 مم، مرجع 560531، لسحب المسامير الحديدية وقطع أسلاك الفولاذ وربطها، في ورش البناء والصيانة. محتويات التسليم: كماشة نجارة واحدة بطول 200 مم.",
+     "meta_description": "كماشة نجارة Harden، 200 مم، مرجع 560531، لسحب المسامير وقطع أسلاك الفولاذ وربطها في ورش البناء والصيانة.",
+     "meta_keywords": "كماشة نجارة, Harden, 200 مم, 560531",
+     "meta_title": "كماشة نجارة Harden – 200 مم",
+     "name": "كماشة نجارة Harden – 200 مم",
+     "short_description": "كماشة نجارة من Harden بطول 200 مم، لسحب المسامير الحديدية وقطع أسلاك الفولاذ وربطها، في ورش البناء والصيانة."
+    },
+    "en": {
+     "description": "Harden tower pincer, 200 mm, reference 560531, for pulling iron nails, cutting steel wire and tying steel wire, on construction and maintenance sites. Delivery contents: one 200 mm tower pincer.",
+     "meta_description": "Harden tower pincer, 200 mm, ref. 560531, for pulling nails, cutting and tying steel wire on construction and maintenance sites.",
+     "meta_keywords": "tower pincer, Harden, 200 mm, 560531",
+     "meta_title": "Harden Tower Pincer – 200 mm",
+     "name": "Harden Tower Pincer – 200 mm",
+     "short_description": "Harden tower pincer, 200 mm, for pulling iron nails, cutting steel wire and tying steel wire, on construction and maintenance sites."
+    },
+    "fr": {
+     "description": "Pince à tour Harden de 200 mm, référence 560531, pour tirer des clous en fer, couper des fils d’acier et attacher des fils d’acier, sur les chantiers de construction et de maintenance. Contenu de la livraison : 1 pince à tour Harden de 200 mm.",
+     "meta_description": "Pince à tour Harden, 200 mm, réf. 560531, pour tirer des clous, couper et attacher des fils d’acier sur les chantiers de construction et de maintenance.",
+     "meta_keywords": "pince à tour, Harden, 200 mm, 560531",
+     "meta_title": "Pince à tour Harden – 200 mm",
+     "name": "Pince à tour Harden – 200 mm",
+     "short_description": "Pince à tour Harden de 200 mm, pour tirer des clous en fer, couper des fils d’acier et attacher des fils d’acier, sur les chantiers de construction et de maintenance."
+    }
+   },
+   "sku": "bricolya-146314"
+  },
+  {
+   "bricolya_id": 146319,
+   "locales": {
+    "ar": {
+     "description": "كماشة نجارة (pince à tour) من Harden بطول 250 مم، مرجع 560532، لسحب المسامير الحديدية وقطع أسلاك الفولاذ وربطها، في ورش البناء والصيانة. محتويات التسليم: كماشة نجارة واحدة بطول 250 مم.",
+     "meta_description": "كماشة نجارة Harden، 250 مم، مرجع 560532، لسحب المسامير وقطع أسلاك الفولاذ وربطها في ورش البناء والصيانة.",
+     "meta_keywords": "كماشة نجارة, Harden, 250 مم, 560532",
+     "meta_title": "كماشة نجارة Harden – 250 مم",
+     "name": "كماشة نجارة Harden – 250 مم",
+     "short_description": "كماشة نجارة من Harden بطول 250 مم، لسحب المسامير الحديدية وقطع أسلاك الفولاذ وربطها، في ورش البناء والصيانة."
+    },
+    "en": {
+     "description": "Harden tower pincer, 250 mm, reference 560532, for pulling iron nails, cutting steel wire and tying steel wire, on construction and maintenance sites. Delivery contents: one 250 mm tower pincer.",
+     "meta_description": "Harden tower pincer, 250 mm, ref. 560532, for pulling nails, cutting and tying steel wire on construction and maintenance sites.",
+     "meta_keywords": "tower pincer, Harden, 250 mm, 560532",
+     "meta_title": "Harden Tower Pincer – 250 mm",
+     "name": "Harden Tower Pincer – 250 mm",
+     "short_description": "Harden tower pincer, 250 mm, for pulling iron nails, cutting steel wire and tying steel wire, on construction and maintenance sites."
+    },
+    "fr": {
+     "description": "Pince à tour Harden de 250 mm, référence 560532, pour tirer des clous en fer, couper des fils d’acier et attacher des fils d’acier, sur les chantiers de construction et de maintenance. Contenu de la livraison : 1 pince à tour Harden de 250 mm.",
+     "meta_description": "Pince à tour Harden, 250 mm, réf. 560532, pour tirer des clous, couper et attacher des fils d’acier sur les chantiers de construction et de maintenance.",
+     "meta_keywords": "pince à tour, Harden, 250 mm, 560532",
+     "meta_title": "Pince à tour Harden – 250 mm",
+     "name": "Pince à tour Harden – 250 mm",
+     "short_description": "Pince à tour Harden de 250 mm, pour tirer des clous en fer, couper des fils d’acier et attacher des fils d’acier, sur les chantiers de construction et de maintenance."
+    }
+   },
+   "sku": "bricolya-146319"
+  },
+  {
+   "bricolya_id": 146320,
+   "locales": {
+    "ar": {
+     "description": "كماشة نجارة (pince à tour) من Harden بطول 300 مم، مرجع 560533، لسحب المسامير الحديدية وقطع أسلاك الفولاذ وربطها، في ورش البناء والصيانة. محتويات التسليم: كماشة نجارة واحدة بطول 300 مم.",
+     "meta_description": "كماشة نجارة Harden، 300 مم، مرجع 560533، لسحب المسامير وقطع أسلاك الفولاذ وربطها في ورش البناء والصيانة.",
+     "meta_keywords": "كماشة نجارة, Harden, 300 مم, 560533",
+     "meta_title": "كماشة نجارة Harden – 300 مم",
+     "name": "كماشة نجارة Harden – 300 مم",
+     "short_description": "كماشة نجارة من Harden بطول 300 مم، لسحب المسامير الحديدية وقطع أسلاك الفولاذ وربطها، في ورش البناء والصيانة."
+    },
+    "en": {
+     "description": "Harden tower pincer, 300 mm, reference 560533, for pulling iron nails, cutting steel wire and tying steel wire, on construction and maintenance sites. Delivery contents: one 300 mm tower pincer.",
+     "meta_description": "Harden tower pincer, 300 mm, ref. 560533, for pulling nails, cutting and tying steel wire on construction and maintenance sites.",
+     "meta_keywords": "tower pincer, Harden, 300 mm, 560533",
+     "meta_title": "Harden Tower Pincer – 300 mm",
+     "name": "Harden Tower Pincer – 300 mm",
+     "short_description": "Harden tower pincer, 300 mm, for pulling iron nails, cutting steel wire and tying steel wire, on construction and maintenance sites."
+    },
+    "fr": {
+     "description": "Pince à tour Harden de 300 mm, référence 560533, pour tirer des clous en fer, couper des fils d’acier et attacher des fils d’acier, sur les chantiers de construction et de maintenance. Contenu de la livraison : 1 pince à tour Harden de 300 mm.",
+     "meta_description": "Pince à tour Harden, 300 mm, réf. 560533, pour tirer des clous, couper et attacher des fils d’acier sur les chantiers de construction et de maintenance.",
+     "meta_keywords": "pince à tour, Harden, 300 mm, 560533",
+     "meta_title": "Pince à tour Harden – 300 mm",
+     "name": "Pince à tour Harden – 300 mm",
+     "short_description": "Pince à tour Harden de 300 mm, pour tirer des clous en fer, couper des fils d’acier et attacher des fils d’acier, sur les chantiers de construction et de maintenance."
+    }
+   },
+   "sku": "bricolya-146320"
+  },
+  {
+   "bricolya_id": 146322,
+   "locales": {
+    "ar": {
+     "description": "كماشة نجار من Harden بطول 200 مم، مرجع 560536، لسحب المسامير الحديدية وقطع أسلاك الفولاذ وربطها، في ورش البناء والصيانة. محتويات التسليم: كماشة نجار واحدة بطول 200 مم.",
+     "meta_description": "كماشة نجار Harden، 200 مم، مرجع 560536، لسحب المسامير وقطع أسلاك الفولاذ وربطها في ورش البناء والصيانة.",
+     "meta_keywords": "كماشة نجار, Harden, 200 مم, 560536",
+     "meta_title": "كماشة نجار Harden – 200 مم",
+     "name": "كماشة نجار Harden – 200 مم",
+     "short_description": "كماشة نجار من Harden بطول 200 مم، لسحب المسامير الحديدية وقطع أسلاك الفولاذ وربطها، في ورش البناء والصيانة."
+    },
+    "en": {
+     "description": "Harden carpenter pincer, 200 mm, reference 560536, for pulling iron nails, cutting steel wire and tying steel wire, on construction and maintenance sites. Delivery contents: one 200 mm carpenter pincer.",
+     "meta_description": "Harden carpenter pincer, 200 mm, ref. 560536, for pulling nails, cutting and tying steel wire on construction and maintenance sites.",
+     "meta_keywords": "carpenter pincer, Harden, 200 mm, 560536",
+     "meta_title": "Harden Carpenter Pincer – 200 mm",
+     "name": "Harden Carpenter Pincer – 200 mm",
+     "short_description": "Harden carpenter pincer, 200 mm, for pulling iron nails, cutting steel wire and tying steel wire, on construction and maintenance sites."
+    },
+    "fr": {
+     "description": "Pince de charpentier Harden de 200 mm, référence 560536, pour tirer des clous en fer, couper des fils d’acier et attacher des fils d’acier, sur les chantiers de construction et de maintenance. Contenu de la livraison : 1 pince de charpentier Harden de 200 mm.",
+     "meta_description": "Pince de charpentier Harden, 200 mm, réf. 560536, pour tirer des clous, couper et attacher des fils d’acier sur les chantiers de construction et de maintenance.",
+     "meta_keywords": "pince de charpentier, Harden, 200 mm, 560536",
+     "meta_title": "Pince de charpentier Harden – 200 mm",
+     "name": "Pince de charpentier Harden – 200 mm",
+     "short_description": "Pince de charpentier Harden de 200 mm, pour tirer des clous en fer, couper des fils d’acier et attacher des fils d’acier, sur les chantiers de construction et de maintenance."
+    }
+   },
+   "sku": "bricolya-146322"
+  }
+ ]
+}

@@ -1,0 +1,1513 @@
+{
+  "chunk": 11,
+  "source_batches": [
+    "bulk-051",
+    "bulk-052",
+    "bulk-053",
+    "bulk-054",
+    "bulk-055"
+  ],
+  "count": 50,
+  "products": [
+    {
+      "doshift_id": 84303,
+      "locales": {
+        "ar": {
+          "description": "امنحوا شعركم عناية مكثفة مع سيروم الشعر الاحترافي Kiss Beauty. تركيبته الغنية بالبيوتين وزيت جوز الهند وزيت الزيتون تساعد على تغذية ألياف الشعر وتقليل التجعد وإضفاء لمعان ساطع منذ الاستعمالات الأولى.\n\nالمواصفات:\n- النوع: سيروم شعر\n- العلامة: Kiss Beauty\n- الحجم: 100 مل\n- المكونات الرئيسية: البيوتين، زيت جوز الهند، زيت الزيتون\n- القوام: خفيف وغير دهني\n- الاستعمال: يومي\n- مناسب لـ: جميع أنواع الشعر\n- التأثيرات: التغذية والنعومة واللمعان\n- المرجع: AA8BB599",
+          "meta_description": "سيروم شعر احترافي Kiss Beauty بالبيوتين 100 مل، بزيت جوز الهند وزيت الزيتون، قوام خفيف غير دهني، لجميع أنواع الشعر.",
+          "meta_keywords": "سيروم شعر, سيروم احترافي, بيوتين, Kiss Beauty, عناية بالشعر",
+          "meta_title": "سيروم شعر احترافي Kiss Beauty بالبيوتين",
+          "name": "سيروم شعر احترافي Kiss Beauty بالبيوتين",
+          "short_description": "امنحوا شعركم عناية مكثفة مع سيروم الشعر الاحترافي Kiss Beauty."
+        },
+        "en": {
+          "description": "Give your hair intensive care with the Kiss Beauty Professional Hair Serum. Its formula enriched with biotin, coconut oil and olive oil helps nourish the hair fibre, reduce frizz and bring a radiant shine from the very first applications.\n\nSpecifications:\n- Type: hair serum\n- Brand: Kiss Beauty\n- Volume: 100 ml\n- Main ingredients: biotin, coconut oil, olive oil\n- Texture: light and non-greasy\n- Use: daily\n- Suited to: all hair types\n- Effects: nutrition, softness, shine\n- Reference: AA8BB599",
+          "meta_description": "Kiss Beauty Professional Hair Serum with biotin 100 ml, coconut oil and olive oil, light non-greasy texture, for all hair types.",
+          "meta_keywords": "hair serum, professional serum, biotin, Kiss Beauty, hair care",
+          "meta_title": "Kiss Beauty Professional Hair Serum with Biotin",
+          "name": "Kiss Beauty Professional Hair Serum with Biotin",
+          "short_description": "Give your hair intensive care with the Kiss Beauty Professional Hair Serum."
+        },
+        "fr": {
+          "description": "Offrez à vos cheveux un soin intensif avec le Sérum Capillaire Professionnel Kiss Beauty. Sa formule enrichie en biotine, huile de coco et huile d’olive aide à nourrir la fibre capillaire, réduire les frisottis et apporter une brillance éclatante dès les premières applications.\n\nCaractéristiques :\n- Type : sérum capillaire\n- Marque : Kiss Beauty\n- Contenance : 100 ml\n- Principaux ingrédients : biotine, huile de coco, huile d’olive\n- Texture : légère et non grasse\n- Utilisation : quotidienne\n- Convient à : tous types de cheveux\n- Effets : nutrition, douceur, brillance\n- Référence : AA8BB599",
+          "meta_description": "Sérum capillaire professionnel Kiss Beauty à la biotine 100 ml, huile de coco et huile d’olive, texture légère et non grasse, pour tous types de cheveux.",
+          "meta_keywords": "sérum capillaire, sérum professionnel, biotine, Kiss Beauty, soin cheveux",
+          "meta_title": "Sérum Capillaire Professionnel Kiss Beauty à la Biotine",
+          "name": "Sérum Capillaire Professionnel Kiss Beauty à la Biotine",
+          "short_description": "Offrez à vos cheveux un soin intensif avec le Sérum Capillaire Professionnel Kiss Beauty."
+        }
+      },
+      "sku": "doshift-84303"
+    },
+    {
+      "doshift_id": 84297,
+      "locales": {
+        "ar": {
+          "description": "امنحوا بشرتكم تنظيفا عميقا وإحساسا بالانتعاش كل يوم بفضل جل التنظيف المفتح DermaDoc Skin Gel. تركيبته اللطيفة تساعد على إزالة الشوائب والدهون الزائدة والبقايا المتراكمة طوال اليوم مع ترك البشرة نظيفة وصافية ومشرقة.\n\nمصمم للوجه والجسم، يساهم جل التنظيف هذا في توحيد مظهر لون البشرة وإبراز إشراقها الطبيعي. قوامه الخفيف يمنح إحساسا بالراحة بعد كل استعمال دون تجفيف البشرة.\n\nالمواصفات:\n- النوع: جل تنظيف مفتح\n- الاستعمال: الوجه والجسم\n- العمل: تنظيف وتنقية وإشراق\n- نوع البشرة: جميع أنواع البشرة\n- الاستعمال: يومي\n- القوام: جل\n- المرجع: AA8BB599",
+          "meta_description": "جل تنظيف مفتح DermaDoc Skin Gel للوجه والجسم، ينظف وينقي ويمنح الإشراق، لجميع أنواع البشرة، استعمال يومي.",
+          "meta_keywords": "جل منظف, جل مفتح, تنظيف الوجه, DermaDoc, عناية بالبشرة",
+          "meta_title": "جل تنظيف مفتح DermaDoc Skin Gel",
+          "name": "جل تنظيف مفتح DermaDoc Skin Gel",
+          "short_description": "امنحوا بشرتكم تنظيفا عميقا وإحساسا بالانتعاش كل يوم بفضل جل التنظيف المفتح DermaDoc Skin Gel."
+        },
+        "en": {
+          "description": "Give your skin a deep cleanse and a feeling of freshness every day with the DermaDoc Skin Gel Brightening Cleansing Gel. Its gentle formula helps remove impurities, excess sebum and residue built up throughout the day while leaving the skin clean, clear and radiant.\n\nDesigned for the face and body, this cleansing gel helps even out the appearance of the complexion and reveal the skin's natural radiance. Its light texture gives a feeling of comfort after each use, without drying the skin.\n\nSpecifications:\n- Type: brightening cleansing gel\n- Use: face and body\n- Action: cleansing, purifying and illuminating\n- Skin type: all skin types\n- Use: daily\n- Texture: gel\n- Reference: AA8BB599",
+          "meta_description": "DermaDoc Skin Gel brightening cleansing gel for face and body, cleanses, purifies and illuminates, for all skin types, daily use.",
+          "meta_keywords": "cleansing gel, brightening gel, face cleansing, DermaDoc, skin care",
+          "meta_title": "DermaDoc Skin Gel Brightening Cleansing Gel",
+          "name": "DermaDoc Skin Gel Brightening Cleansing Gel",
+          "short_description": "Give your skin a deep cleanse and a feeling of freshness every day with the DermaDoc Skin Gel Brightening Cleansing Gel."
+        },
+        "fr": {
+          "description": "Offrez à votre peau un nettoyage profond et une sensation de fraîcheur au quotidien grâce au Gel Nettoyant Éclaircissant DermaDoc Skin Gel. Sa formule douce aide à éliminer les impuretés, l’excès de sébum et les résidus accumulés tout au long de la journée tout en laissant la peau propre, nette et éclatante.\n\nConçu pour le visage et le corps, ce gel nettoyant contribue à unifier l’apparence du teint et à révéler l’éclat naturel de la peau. Sa texture légère procure une sensation de confort après chaque utilisation, sans dessécher la peau.\n\nCaractéristiques :\n- Type : gel nettoyant éclaircissant\n- Utilisation : visage et corps\n- Action : nettoyante, purifiante et illuminatrice\n- Type de peau : tous types de peau\n- Usage : quotidien\n- Texture : gel\n- Référence : AA8BB599",
+          "meta_description": "Gel nettoyant éclaircissant DermaDoc Skin Gel pour le visage et le corps, nettoie, purifie et illumine, pour tous types de peau, usage quotidien.",
+          "meta_keywords": "gel nettoyant, gel éclaircissant, nettoyage visage, DermaDoc, soin peau",
+          "meta_title": "Gel Nettoyant Éclaircissant DermaDoc Skin Gel",
+          "name": "Gel Nettoyant Éclaircissant DermaDoc Skin Gel",
+          "short_description": "Offrez à votre peau un nettoyage profond et une sensation de fraîcheur au quotidien grâce au Gel Nettoyant Éclaircissant DermaDoc Skin Gel."
+        }
+      },
+      "sku": "doshift-84297"
+    },
+    {
+      "doshift_id": 84283,
+      "locales": {
+        "ar": {
+          "description": "اعتني بنظافتك الحميمة مع الجل الحميمي المحايد ديرمادوك. تركيبته اللطيفة عالية التحمل تحترم التوازن الطبيعي للمناطق الحساسة وتمنح إحساسا دائما بالانتعاش والراحة. مناسب للاستعمال اليومي، ينظف بلطف دون أن يهيج البشرة، بتركيبة بدون صابون وبدون عطر وبدون كحول.\n\nالمواصفات:\n- المنتج: جل حميمي\n- العلامة: ديرمادوك\n- الاستعمال: نظافة حميمة يومية\n- التركيبة: عالية التحمل\n- بدون صابون: نعم\n- بدون عطر: نعم\n- بدون كحول: نعم\n- يناسب البشرة الحساسة: نعم",
+          "meta_description": "جل حميمي محايد ديرمادوك للاستعمال اليومي، تركيبة لطيفة عالية التحمل، بدون صابون وبدون عطر وبدون كحول، يناسب البشرة الحساسة.",
+          "meta_keywords": "جل حميمي, ديرمادوك, نظافة حميمة, جل محايد, بشرة حساسة",
+          "meta_title": "جل حميمي محايد ديرمادوك – نعومة وحماية يومية",
+          "name": "جل حميمي محايد ديرمادوك – نعومة وحماية يومية",
+          "short_description": "جل حميمي محايد بتركيبة لطيفة عالية التحمل، يحترم التوازن الطبيعي للمناطق الحساسة، بدون صابون وبدون عطر وبدون كحول."
+        },
+        "en": {
+          "description": "Take care of your intimate hygiene with the DermaDoc Neutral Intimate Gel. Its gentle, high-tolerance formula respects the natural balance of sensitive areas for a lasting feeling of freshness and comfort. Suitable for daily use, it cleanses gently without irritating the skin, thanks to a soap-free, fragrance-free and alcohol-free formula.\n\nSpecifications:\n- Product: intimate gel\n- Brand: DermaDoc\n- Use: daily intimate hygiene\n- Formula: high tolerance\n- Soap-free: yes\n- Fragrance-free: yes\n- Alcohol-free: yes\n- Suitable for sensitive skin: yes",
+          "meta_description": "DermaDoc neutral intimate gel for daily use, gentle high-tolerance formula, soap-free, fragrance-free and alcohol-free, suitable for sensitive skin.",
+          "meta_keywords": "intimate gel, DermaDoc, intimate hygiene, neutral gel, sensitive skin",
+          "meta_title": "DermaDoc Neutral Intimate Gel – Daily Softness and Protection",
+          "name": "DermaDoc Neutral Intimate Gel – Daily Softness and Protection",
+          "short_description": "A neutral intimate gel with a gentle, high-tolerance formula that respects the natural balance of sensitive areas, soap-free, fragrance-free and alcohol-free."
+        },
+        "fr": {
+          "description": "Prenez soin de votre hygiène intime avec le Gel Intime Neutre DermaDoc. Sa formule douce à haute tolérance respecte l'équilibre naturel des zones sensibles pour une sensation durable de fraîcheur et de confort. Adapté à un usage quotidien, il nettoie délicatement sans agresser la peau grâce à sa composition sans savon, sans parfum et sans alcool.\n\nCaractéristiques :\n- Produit : gel intime\n- Marque : DermaDoc\n- Utilisation : hygiène intime quotidienne\n- Formule : haute tolérance\n- Sans savon : oui\n- Sans parfum : oui\n- Sans alcool : oui\n- Convient aux peaux sensibles : oui",
+          "meta_description": "Gel intime neutre DermaDoc pour un usage quotidien, formule douce à haute tolérance, sans savon, sans parfum et sans alcool, convient aux peaux sensibles.",
+          "meta_keywords": "gel intime, DermaDoc, hygiène intime, gel neutre, peau sensible",
+          "meta_title": "Gel Intime Neutre DermaDoc – Douceur et Protection au Quotidien",
+          "name": "Gel Intime Neutre DermaDoc – Douceur et Protection au Quotidien",
+          "short_description": "Un gel intime neutre à la formule douce à haute tolérance, qui respecte l'équilibre naturel des zones sensibles, sans savon, sans parfum et sans alcool."
+        }
+      },
+      "sku": "doshift-84283"
+    },
+    {
+      "doshift_id": 84268,
+      "locales": {
+        "ar": {
+          "description": "امنحوا شعركم ترطيبا مكثفا ودائما مع شامبو Elseve Hyaluron Repulp. تركيبته الغنية بحمض الهيالورونيك تساعد على الاحتفاظ بالترطيب في قلب ألياف الشعر لشعر أكثر مرونة ولمعانا وحيوية بشكل واضح.\n\nمثالي للشعر الجاف، ينظف هذا الشامبو بلطف مع منح إحساس بالانتعاش والخفة. منذ الاستعمالات الأولى، يبدو الشعر أنعم وأكثر انضباطا وأفضل ترطيبا.\n\nالمواصفات:\n- العلامة: L’Oréal Paris\n- المجموعة: Elseve Hyaluron Repulp\n- النوع: شامبو مرطب\n- العمل: الترطيب وإعادة الامتلاء\n- المكون الرئيسي: حمض الهيالورونيك\n- مناسب لـ: الشعر الجاف\n- الاستعمال: يومي\n- المرجع: AA4BB599",
+          "meta_description": "شامبو مرطب L’Oréal Paris Elseve Hyaluron Repulp 72H بحمض الهيالورونيك، للشعر الجاف، ترطيب مكثف وشعر أنعم وأكثر لمعانا.",
+          "meta_keywords": "شامبو مرطب, Elseve, حمض الهيالورونيك, L’Oréal Paris, شعر جاف",
+          "meta_title": "شامبو مرطب L’Oréal Paris Elseve Hyaluron Repulp 72H",
+          "name": "شامبو مرطب L’Oréal Paris Elseve Hyaluron Repulp 72H",
+          "short_description": "امنحوا شعركم ترطيبا مكثفا ودائما مع شامبو Elseve Hyaluron Repulp."
+        },
+        "en": {
+          "description": "Give your hair intense, long-lasting hydration with the Elseve Hyaluron Repulp shampoo. Its formula enriched with hyaluronic acid helps retain hydration deep inside the hair fibre for visibly softer, shinier and more vibrant hair.\n\nIdeal for dehydrated hair, this shampoo gently cleanses while bringing a feeling of freshness and lightness. From the very first uses, the hair looks softer, more disciplined and better hydrated.\n\nSpecifications:\n- Brand: L’Oréal Paris\n- Range: Elseve Hyaluron Repulp\n- Type: hydrating shampoo\n- Action: hydration and replumping\n- Key ingredient: hyaluronic acid\n- Suited to: dehydrated hair\n- Use: daily\n- Reference: AA4BB599",
+          "meta_description": "L’Oréal Paris Elseve Hyaluron Repulp 72H hydrating shampoo with hyaluronic acid, for dehydrated hair, intense hydration and softer, shinier hair.",
+          "meta_keywords": "hydrating shampoo, Elseve, hyaluronic acid, L’Oréal Paris, dehydrated hair",
+          "meta_title": "L’Oréal Paris Elseve Hyaluron Repulp 72H Hydrating Shampoo",
+          "name": "L’Oréal Paris Elseve Hyaluron Repulp 72H Hydrating Shampoo",
+          "short_description": "Give your hair intense, long-lasting hydration with the Elseve Hyaluron Repulp shampoo."
+        },
+        "fr": {
+          "description": "Offrez à vos cheveux une hydratation intense et durable avec le shampooing Elseve Hyaluron Repulp. Sa formule enrichie en acide hyaluronique aide à retenir l’hydratation au cœur de la fibre capillaire pour des cheveux visiblement plus souples, plus brillants et pleins de vitalité.\n\nIdéal pour les cheveux déshydratés, ce shampooing nettoie en douceur tout en apportant une sensation de fraîcheur et de légèreté. Dès les premières utilisations, les cheveux paraissent plus doux, plus disciplinés et mieux hydratés.\n\nCaractéristiques :\n- Marque : L’Oréal Paris\n- Gamme : Elseve Hyaluron Repulp\n- Type : shampooing hydratant\n- Action : hydratation et repulpation\n- Ingrédient clé : acide hyaluronique\n- Convient pour : cheveux déshydratés\n- Utilisation : quotidienne\n- Référence : AA4BB599",
+          "meta_description": "Shampooing hydratant L’Oréal Paris Elseve Hyaluron Repulp 72H à l’acide hyaluronique, pour cheveux déshydratés, hydratation intense et cheveux plus doux et brillants.",
+          "meta_keywords": "shampooing hydratant, Elseve, acide hyaluronique, L’Oréal Paris, cheveux déshydratés",
+          "meta_title": "Shampooing Hydratant L’Oréal Paris Elseve Hyaluron Repulp 72H",
+          "name": "Shampooing Hydratant L’Oréal Paris Elseve Hyaluron Repulp 72H",
+          "short_description": "Offrez à vos cheveux une hydratation intense et durable avec le shampooing Elseve Hyaluron Repulp."
+        }
+      },
+      "sku": "doshift-84268"
+    },
+    {
+      "doshift_id": 84257,
+      "locales": {
+        "ar": {
+          "description": "استعيدي التوازن المثالي بين الانتعاش والنعومة مع شامبو دوس أنجايل دوس أرجيل المنظم. تركيبته الغنية بالطين المنقي تساعد على امتصاص فائض الدهون من الجذور مع احترام الأطوال والأطراف. مثالي للشعر ذي الجذور الدهنية والأطراف الجافة، يمنح إحساسا بالخفة يدوم منذ الاستعمالات الأولى.\n\nالمواصفات:\n- العلامة: ديسانج\n- المجموعة: دوس أرجيل\n- النوع: شامبو منظم\n- الاستعمال: شعر بجذور دهنية وأطراف جافة\n- الفعل: ينقي وينظم وينعم\n- القوام: شامبو سائل\n- الاستخدام: يومي",
+          "meta_description": "شامبو منظم ديسانج دوس أرجيل بالطين المنقي، للشعر ذي الجذور الدهنية والأطراف الجافة، ينقي وينظم وينعم، للاستعمال اليومي.",
+          "meta_keywords": "شامبو ديسانج, دوس أرجيل, شامبو منظم, شامبو للجذور الدهنية, طين منقي",
+          "meta_title": "شامبو منظم ديسانج دوس أرجيل",
+          "name": "شامبو منظم ديسانج دوس أرجيل",
+          "short_description": "شامبو منظم بالطين المنقي يوازن الشعر ذا الجذور الدهنية والأطراف الجافة، وينقي وينعم مع إحساس بالخفة يدوم."
+        },
+        "en": {
+          "description": "Restore the perfect balance between freshness and softness with the Dessange Douce Argile Regulating Shampoo. Its formula enriched with purifying clay helps absorb excess sebum at the roots while respecting lengths and ends. Ideal for hair with oily roots and dry ends, it brings a lasting feeling of lightness from the first uses.\n\nSpecifications:\n- Brand: Dessange\n- Range: Douce Argile\n- Type: regulating shampoo\n- Use: hair with oily roots and dry ends\n- Action: purifies, regulates and softens\n- Texture: liquid shampoo\n- Usage: daily",
+          "meta_description": "Dessange Douce Argile regulating shampoo with purifying clay, for hair with oily roots and dry ends, purifies, regulates and softens, daily use.",
+          "meta_keywords": "Dessange shampoo, Douce Argile, regulating shampoo, oily roots shampoo, purifying clay",
+          "meta_title": "Dessange Douce Argile Regulating Shampoo",
+          "name": "Dessange Douce Argile Regulating Shampoo",
+          "short_description": "A regulating shampoo with purifying clay that balances hair with oily roots and dry ends, purifying and softening with a lasting feeling of lightness."
+        },
+        "fr": {
+          "description": "Retrouvez l'équilibre parfait entre fraîcheur et douceur avec le Shampoing Régulateur Dessange Douce Argile. Sa formule enrichie en argile purifiante aide à absorber l'excès de sébum à la racine tout en respectant les longueurs et les pointes. Idéal pour les cheveux aux racines grasses et aux pointes sèches, il procure une sensation de légèreté durable dès les premières utilisations.\n\nCaractéristiques :\n- Marque : Dessange\n- Gamme : Douce Argile\n- Type : shampoing régulateur\n- Utilisation : cheveux aux racines grasses et pointes sèches\n- Action : purifie, régule et adoucit\n- Texture : shampooing liquide\n- Usage : quotidien",
+          "meta_description": "Shampoing régulateur Dessange Douce Argile à l'argile purifiante, pour cheveux aux racines grasses et pointes sèches, purifie, régule et adoucit, usage quotidien.",
+          "meta_keywords": "shampoing Dessange, Douce Argile, shampoing régulateur, shampoing racines grasses, argile purifiante",
+          "meta_title": "Shampoing Régulateur Dessange Douce Argile",
+          "name": "Shampoing Régulateur Dessange Douce Argile",
+          "short_description": "Un shampoing régulateur à l'argile purifiante qui équilibre les cheveux aux racines grasses et pointes sèches, purifie et adoucit avec une sensation de légèreté durable."
+        }
+      },
+      "sku": "doshift-84257"
+    },
+    {
+      "doshift_id": 84235,
+      "locales": {
+        "ar": {
+          "description": "امنحي بشرتك إحساسا بالانتعاش المكثف مع جل الاستحمام نيفيا ليمونجراس وأويل. تركيبته الغنية بالفيتامينات تجمع بين عطر الليمونجراس المنعش وقطرات زيت مغذية دقيقة، لتنظف البشرة بلطف مع الحفاظ على ترطيبها الطبيعي.\n\nمثالي للاستعمال اليومي، يحول هذا الجل كل استحمام إلى لحظة رفاهية، ويترك البشرة ناعمة ومنتعشة ومعطرة بلطف.\n\nالمواصفات:\n- العلامة: نيفيا\n- النوع: جل استحمام\n- المجموعة: فريش شاور\n- العطر: ليمونجراس وزيت\n- الاستعمال: الجسم\n- نوع البشرة: جميع أنواع البشرة\n- التركيبة: غنية بالفيتامينات C و E\n- الحجم: 250 مل",
+          "meta_description": "جل استحمام نيفيا ليمونجراس وأويل، 250 مل، غني بالفيتامينات C و E، عطر منعش وقطرات زيت مغذية، لجميع أنواع البشرة، للاستعمال اليومي.",
+          "meta_keywords": "جل استحمام نيفيا, ليمونجراس, جل استحمام 250 مل, جل منعش, عناية بالجسم",
+          "meta_title": "جل استحمام نيفيا ليمونجراس وأويل – انتعاش منشط يومي – 250 مل",
+          "name": "جل استحمام نيفيا ليمونجراس وأويل – انتعاش منشط يومي – 250 مل",
+          "short_description": "جل استحمام بعطر الليمونجراس المنعش وقطرات زيت مغذية، غني بالفيتامينات C و E، ينظف البشرة بلطف ويتركها ناعمة ومنتعشة."
+        },
+        "en": {
+          "description": "Give your skin a feeling of intense freshness with the NIVEA Lemongrass and Oil Shower Gel. Its vitamin-enriched formula combines the invigorating scent of lemongrass with nourishing micro-drops of oil to cleanse skin gently while preserving its natural hydration.\n\nPerfect for daily use, this shower gel turns every shower into a moment of well-being, leaving skin soft, fresh and delicately scented.\n\nSpecifications:\n- Brand: NIVEA\n- Type: shower gel\n- Range: Fresh Shower\n- Fragrance: lemongrass and oil\n- Use: body\n- Skin type: all skin types\n- Formula: enriched with vitamins C and E\n- Size: 250 ml",
+          "meta_description": "NIVEA Lemongrass and Oil shower gel, 250 ml, enriched with vitamins C and E, invigorating scent and nourishing oil micro-drops, all skin types, daily use.",
+          "meta_keywords": "NIVEA shower gel, lemongrass, shower gel 250 ml, refreshing shower gel, body care",
+          "meta_title": "NIVEA Lemongrass and Oil Shower Gel – Daily Revitalising Freshness – 250 ml",
+          "name": "NIVEA Lemongrass and Oil Shower Gel – Daily Revitalising Freshness – 250 ml",
+          "short_description": "A shower gel with an invigorating lemongrass scent and nourishing oil micro-drops, enriched with vitamins C and E, that gently cleanses skin and leaves it soft and fresh."
+        },
+        "fr": {
+          "description": "Offrez à votre peau une sensation de fraîcheur intense avec le Gel Douche NIVEA Lemongrass et Oil. Sa formule enrichie en vitamines associe le parfum vivifiant de la citronnelle à des micro-gouttes d'huile nourrissante pour nettoyer la peau en douceur tout en préservant son hydratation naturelle.\n\nParfait pour une utilisation quotidienne, ce gel douche transforme chaque douche en un moment de bien-être, laissant la peau douce, fraîche et délicatement parfumée.\n\nCaractéristiques :\n- Marque : NIVEA\n- Type : gel douche\n- Gamme : Fresh Shower\n- Parfum : citronnelle et huile\n- Utilisation : corps\n- Type de peau : tous types de peau\n- Formule : enrichie en vitamines C et E\n- Contenance : 250 ml",
+          "meta_description": "Gel douche NIVEA Lemongrass et Oil, 250 ml, enrichi en vitamines C et E, parfum vivifiant et micro-gouttes d'huile nourrissante, tous types de peau, usage quotidien.",
+          "meta_keywords": "gel douche NIVEA, lemongrass, gel douche 250 ml, gel douche frais, soin du corps",
+          "meta_title": "Gel Douche NIVEA Lemongrass et Oil – Fraîcheur Revitalisante au Quotidien – 250 ml",
+          "name": "Gel Douche NIVEA Lemongrass et Oil – Fraîcheur Revitalisante au Quotidien – 250 ml",
+          "short_description": "Un gel douche au parfum vivifiant de citronnelle et micro-gouttes d'huile nourrissante, enrichi en vitamines C et E, qui nettoie la peau en douceur et la laisse douce et fraîche."
+        }
+      },
+      "sku": "doshift-84235"
+    },
+    {
+      "doshift_id": 84225,
+      "locales": {
+        "ar": {
+          "description": "امنحي شعرك عناية كاملة مع شامبو الكيراتين فيتامين B5. تركيبته الغنية بالكيراتين وبروفيتامين B5 تنظف بلطف وتساعد على إصلاح الشعر وتغذيته وتقويته. مثالي للاستعمال المنتظم، يترك الشعر أنعم وأكثر لمعانا وأكثر صحة بشكل واضح.\n\nالمواصفات:\n- المنتج: شامبو بالكيراتين\n- العلامة: فيتامين\n- التركيبة: كيراتين وبروفيتامين B5\n- نوع الشعر: جميع أنواع الشعر\n- الحجم: 420 مل\n- الاستعمال: يومي",
+          "meta_description": "شامبو كيراتين فيتامين B5، 420 مل، بالكيراتين وبروفيتامين B5، ينظف بلطف ويساعد على إصلاح الشعر وتغذيته وتقويته، لجميع أنواع الشعر.",
+          "meta_keywords": "شامبو كيراتين, فيتامين B5, شامبو 420 مل, شامبو مغذي, عناية بالشعر",
+          "meta_title": "شامبو كيراتين فيتامين B5 – 420 مل",
+          "name": "شامبو كيراتين فيتامين B5 – 420 مل",
+          "short_description": "شامبو بالكيراتين وبروفيتامين B5 ينظف الشعر بلطف ويساعد على إصلاحه وتغذيته وتقويته، ويتركه أنعم وأكثر لمعانا."
+        },
+        "en": {
+          "description": "Give your hair complete care with the Phytamine B5 Keratin Shampoo. Its formula enriched with keratin and pro-vitamin B5 cleanses gently while helping to repair, nourish and strengthen the hair fibre. Ideal for regular use, it leaves hair softer, shinier and visibly healthier.\n\nSpecifications:\n- Product: keratin shampoo\n- Brand: Phytamine\n- Formula: keratin and pro-vitamin B5\n- Hair type: all hair types\n- Size: 420 ml\n- Use: daily",
+          "meta_description": "Phytamine B5 keratin shampoo, 420 ml, with keratin and pro-vitamin B5, gently cleanses and helps repair, nourish and strengthen hair, all hair types.",
+          "meta_keywords": "keratin shampoo, Phytamine B5, shampoo 420 ml, nourishing shampoo, hair care",
+          "meta_title": "Phytamine B5 Keratin Shampoo – 420 ml",
+          "name": "Phytamine B5 Keratin Shampoo – 420 ml",
+          "short_description": "A keratin and pro-vitamin B5 shampoo that gently cleanses hair and helps repair, nourish and strengthen it, leaving it softer and shinier."
+        },
+        "fr": {
+          "description": "Offrez à vos cheveux un soin complet avec le Shampoing Kératine Phytamine B5. Sa formule enrichie en kératine et pro-vitamine B5 nettoie délicatement tout en aidant à réparer, nourrir et renforcer la fibre capillaire. Idéal pour un usage régulier, il laisse les cheveux plus doux, plus brillants et visiblement plus sains.\n\nCaractéristiques :\n- Produit : shampoing à la kératine\n- Marque : Phytamine\n- Formule : kératine et pro-vitamine B5\n- Type de cheveux : tous types de cheveux\n- Contenance : 420 ml\n- Utilisation : quotidienne",
+          "meta_description": "Shampoing kératine Phytamine B5, 420 ml, à la kératine et pro-vitamine B5, nettoie délicatement et aide à réparer, nourrir et renforcer les cheveux, tous types de cheveux.",
+          "meta_keywords": "shampoing kératine, Phytamine B5, shampoing 420 ml, shampoing nourrissant, soin des cheveux",
+          "meta_title": "Shampoing Kératine Phytamine B5 – 420 ml",
+          "name": "Shampoing Kératine Phytamine B5 – 420 ml",
+          "short_description": "Un shampoing à la kératine et pro-vitamine B5 qui nettoie délicatement les cheveux et aide à les réparer, nourrir et renforcer, pour des cheveux plus doux et plus brillants."
+        }
+      },
+      "sku": "doshift-84225"
+    },
+    {
+      "doshift_id": 84219,
+      "locales": {
+        "ar": {
+          "description": "استمتعي بالشمس براحة بال مع حليب الشمس المرطب SPF 50 من بيافين سولاي. تركيبته عالية الحماية تساعد على حماية البشرة بفعالية من أشعة UVA و UVB، مع إحساس بالترطيب والراحة. قوامه الخفيف يمتص بسرعة دون أثر دهني، ويترك البشرة ناعمة ومريحة عند اللمس.\n\nالمواصفات:\n- المنتج: حليب شمسي\n- العلامة: بيافين سولاي\n- معامل الحماية: SPF 50\n- الحماية: UVA / UVB\n- نوع البشرة: البشرة الجافة أو الحساسة\n- القوام: خفيف وغير دهني\n- التركيبة: مضادة للحساسية\n- بدون بارابين: نعم\n- الاستعمال: الوجه والجسم",
+          "meta_description": "حليب شمسي مرطب بيافين سولاي SPF 50، حماية UVA / UVB، قوام خفيف غير دهني، تركيبة مضادة للحساسية بدون بارابين، للوجه والجسم.",
+          "meta_keywords": "حليب شمسي, بيافين, SPF 50, واقي شمسي, حماية من الشمس",
+          "meta_title": "حليب شمسي مرطب SPF 50 بيافين سولاي",
+          "name": "حليب شمسي مرطب SPF 50 بيافين سولاي",
+          "short_description": "حليب شمسي مرطب بحماية عالية SPF 50 ضد أشعة UVA و UVB، بقوام خفيف غير دهني وتركيبة مضادة للحساسية، للوجه والجسم."
+        },
+        "en": {
+          "description": "Enjoy the sun with peace of mind with the Biafine Soleil SPF 50 Refreshing Sun Milk. Its high-protection formula helps effectively protect skin against UVA and UVB rays while bringing a feeling of hydration and comfort. Its light texture absorbs quickly with no greasy effect, leaving skin soft and pleasant to the touch.\n\nSpecifications:\n- Product: sun milk\n- Brand: Biafine Soleil\n- Protection factor: SPF 50\n- Protection: UVA / UVB\n- Skin type: dry or sensitive skin\n- Texture: light and non-greasy\n- Formula: hypoallergenic\n- Paraben-free: yes\n- Use: face and body",
+          "meta_description": "Biafine Soleil SPF 50 refreshing sun milk, UVA / UVB protection, light non-greasy texture, hypoallergenic paraben-free formula, for face and body.",
+          "meta_keywords": "sun milk, Biafine, SPF 50, sunscreen, sun protection",
+          "meta_title": "Biafine Soleil SPF 50 Refreshing Sun Milk",
+          "name": "Biafine Soleil SPF 50 Refreshing Sun Milk",
+          "short_description": "A refreshing sun milk with high SPF 50 protection against UVA and UVB rays, in a light, non-greasy, hypoallergenic formula, for face and body."
+        },
+        "fr": {
+          "description": "Profitez du soleil en toute sérénité avec le Lait Solaire Désaltérant SPF 50 Soleil Biafine. Sa formule haute protection aide à protéger efficacement la peau contre les rayons UVA et UVB tout en apportant une sensation d'hydratation et de confort. Sa texture légère pénètre rapidement sans effet gras pour une peau douce et agréable au toucher.\n\nCaractéristiques :\n- Type : lait solaire\n- Marque : Soleil Biafine\n- Indice de protection : SPF 50\n- Protection : UVA / UVB\n- Type de peau : peaux sèches ou sensibles\n- Texture : légère et non grasse\n- Formule : hypoallergénique\n- Sans parabène : oui\n- Utilisation : visage et corps",
+          "meta_description": "Lait solaire désaltérant Soleil Biafine SPF 50, protection UVA / UVB, texture légère non grasse, formule hypoallergénique sans parabène, visage et corps.",
+          "meta_keywords": "lait solaire, Biafine, SPF 50, écran solaire, protection solaire",
+          "meta_title": "Lait Solaire Désaltérant SPF 50 Soleil Biafine",
+          "name": "Lait Solaire Désaltérant SPF 50 Soleil Biafine",
+          "short_description": "Un lait solaire désaltérant à haute protection SPF 50 contre les rayons UVA et UVB, à la texture légère non grasse et formule hypoallergénique, pour le visage et le corps."
+        }
+      },
+      "sku": "doshift-84219"
+    },
+    {
+      "doshift_id": 84122,
+      "locales": {
+        "ar": {
+          "description": "استرجعي الانتعاش الأيقوني لنينوكو في ماء كولونيا لطيف وممتع لجميع أفراد العائلة. رائحته الخفيفة والمنعشة تمنح إحساسا فوريا بالنظافة والراحة، وهو مثالي بعد الاستحمام أو في أي وقت من اليوم.\n\nبفضل تركيبته المختبرة من قبل أطباء الجلد، يناسب الاستعمال اليومي ويترك على البشرة عطرا رقيقا بنفحات منعشة ومريحة. حجمه الكبير 650 مل مثالي للاستعمال المنتظم في البيت.\n\nالمواصفات:\n- العلامة: نينوكو\n- المجموعة: كلاسيك\n- النوع: ماء كولونيا\n- الحجم: 650 مل\n- الاستعمال: يومي\n- يناسب: جميع أفراد العائلة",
+          "meta_description": "ماء كولونيا نينوكو كلاسيك، 650 مل، عطر خفيف ومنعش لجميع أفراد العائلة، تركيبة مختبرة من قبل أطباء الجلد، للاستعمال اليومي.",
+          "meta_keywords": "نينوكو, ماء كولونيا, كولونيا كلاسيك, كولونيا 650 مل, عطر عائلي",
+          "meta_title": "ماء كولونيا نينوكو كلاسيك – 650 مل",
+          "name": "ماء كولونيا نينوكو كلاسيك – 650 مل",
+          "short_description": "ماء كولونيا لطيف ومنعش برائحة نينوكو الأيقونية، لجميع أفراد العائلة، بحجم كبير 650 مل للاستعمال اليومي."
+        },
+        "en": {
+          "description": "Rediscover the iconic freshness of Nenuco in a gentle, pleasant cologne water for the whole family. Its light, refreshing fragrance brings an immediate feeling of cleanliness and well-being, ideal after bathing or at any time of day.\n\nThanks to its dermatologically tested formula, it suits daily use and leaves a delicate scent on the skin with fresh, comforting notes. Its large 650 ml format is perfect for regular use at home.\n\nSpecifications:\n- Brand: Nenuco\n- Range: Classic\n- Type: cologne water\n- Size: 650 ml\n- Use: daily\n- Suitable for: the whole family",
+          "meta_description": "Nenuco Classic cologne water, 650 ml, light refreshing fragrance for the whole family, dermatologically tested formula, daily use.",
+          "meta_keywords": "Nenuco, cologne water, Classic cologne, cologne 650 ml, family fragrance",
+          "meta_title": "Nenuco Classic Cologne Water – 650 ml",
+          "name": "Nenuco Classic Cologne Water – 650 ml",
+          "short_description": "A gentle, refreshing cologne water with the iconic Nenuco freshness, for the whole family, in a large 650 ml format for daily use."
+        },
+        "fr": {
+          "description": "Retrouvez toute la fraîcheur emblématique de Nenuco dans une eau de cologne douce et agréable pour toute la famille. Sa fragrance légère et rafraîchissante procure une sensation immédiate de propreté et de bien-être, idéale après la toilette ou à tout moment de la journée.\n\nGrâce à sa formule testée dermatologiquement, elle convient à un usage quotidien et laisse sur la peau un parfum délicat aux notes fraîches et réconfortantes. Son grand format de 650 ml est parfait pour une utilisation régulière à la maison.\n\nCaractéristiques :\n- Marque : Nenuco\n- Gamme : Classic\n- Type : eau de Cologne\n- Contenance : 650 ml\n- Utilisation : quotidienne\n- Public : toute la famille",
+          "meta_description": "Eau de Cologne Nenuco Classic, 650 ml, fragrance légère et rafraîchissante pour toute la famille, formule testée dermatologiquement, usage quotidien.",
+          "meta_keywords": "Nenuco, eau de Cologne, Cologne Classic, Cologne 650 ml, parfum famille",
+          "meta_title": "Nenuco Classic Agua de Colonia – 650 ml",
+          "name": "Nenuco Classic Agua de Colonia – 650 ml",
+          "short_description": "Une eau de cologne douce et rafraîchissante à la fraîcheur emblématique de Nenuco, pour toute la famille, en grand format 650 ml pour un usage quotidien."
+        }
+      },
+      "sku": "doshift-84122"
+    },
+    {
+      "doshift_id": 84060,
+      "locales": {
+        "ar": {
+          "description": "امنحي أطفالك حماية شمسية عالية الأداء مع كريم الشمس نيفيا صن كيدز SPF 50+. تركيبته 5 في 1 تساعد على حماية بشرة الأطفال الحساسة بفعالية من أشعة UVA و UVB، مع الحفاظ على ترطيب مثالي أثناء الأنشطة في الهواء الطلق.\n\nمصممة لأيام الشاطئ والمسبح والخروجات العائلية، هذه الحماية الشمسية مقاومة للماء وتساعد على منع جفاف البشرة. قوامها الممتع يطبق بسهولة ليرافق الأطفال في كل مغامراتهم تحت الشمس.\n\nالمواصفات:\n- العلامة: نيفيا صن\n- النوع: كريم شمسي للأطفال\n- معامل الحماية: SPF 50+\n- الحماية: UVA / UVB\n- الفعل: حماية وترطيب 5 في 1\n- مقاومة للماء: نعم\n- الاستعمال: الشاطئ، المسبح، الأنشطة الخارجية\n- يناسب: الأطفال",
+          "meta_description": "كريم شمسي للأطفال نيفيا صن كيدز SPF 50+، حماية وترطيب 5 في 1 ضد أشعة UVA و UVB، مقاوم للماء، للشاطئ والمسبح والأنشطة الخارجية.",
+          "meta_keywords": "كريم شمسي أطفال, نيفيا صن كيدز, SPF 50+, واقي شمسي أطفال, حماية شمسية",
+          "meta_title": "كريم شمسي للأطفال نيفيا صن كيدز SPF 50+ – حماية وترطيب 5 في 1",
+          "name": "كريم شمسي للأطفال نيفيا صن كيدز SPF 50+ – حماية وترطيب 5 في 1",
+          "short_description": "كريم شمسي للأطفال بحماية عالية SPF 50+ وترطيب 5 في 1 ضد أشعة UVA و UVB، مقاوم للماء، للشاطئ والمسبح والأنشطة الخارجية."
+        },
+        "en": {
+          "description": "Give your children very high-performance sun protection with the NIVEA SUN Kids SPF 50+ Sunscreen. Its 5 in 1 formula helps effectively protect children's delicate skin against UVA and UVB rays while maintaining optimal hydration during outdoor activities.\n\nDesigned for days at the beach, the pool or family outings, this sun protection is water resistant and helps prevent skin from drying out. Its pleasant texture applies easily to accompany children in all their adventures under the sun.\n\nSpecifications:\n- Brand: NIVEA SUN\n- Type: kids sunscreen\n- Protection factor: SPF 50+\n- Protection: UVA / UVB\n- Action: 5 in 1 protection and hydration\n- Water resistant: yes\n- Use: beach, pool, outdoor activities\n- Suitable for: children",
+          "meta_description": "NIVEA SUN Kids SPF 50+ kids sunscreen, 5 in 1 protection and hydration against UVA and UVB rays, water resistant, for beach, pool and outdoor activities.",
+          "meta_keywords": "kids sunscreen, NIVEA SUN Kids, SPF 50+, children sunscreen, sun protection",
+          "meta_title": "NIVEA SUN Kids SPF 50+ Sunscreen – 5 in 1 Protection and Hydration",
+          "name": "NIVEA SUN Kids SPF 50+ Sunscreen – 5 in 1 Protection and Hydration",
+          "short_description": "A kids sunscreen with very high SPF 50+ protection and 5 in 1 hydration against UVA and UVB rays, water resistant, for beach, pool and outdoor activities."
+        },
+        "fr": {
+          "description": "Offrez à vos enfants une protection solaire très haute performance avec la Crème Solaire NIVEA SUN Kids SPF 50+. Sa formule 5 en 1 aide à protéger efficacement la peau délicate des enfants contre les rayons UVA et UVB tout en maintenant une hydratation optimale pendant les activités en plein air.\n\nConçue pour les journées à la plage, à la piscine ou lors des sorties en famille, cette protection solaire résiste à l'eau et contribue à prévenir le dessèchement de la peau. Sa texture agréable s'applique facilement pour accompagner les enfants dans toutes leurs aventures sous le soleil.\n\nCaractéristiques :\n- Marque : NIVEA SUN\n- Type : crème solaire enfants\n- Indice de protection : SPF 50+\n- Protection : UVA / UVB\n- Action : protection et hydratation 5 en 1\n- Résistance à l'eau : oui\n- Utilisation : plage, piscine, activités extérieures\n- Public : enfants",
+          "meta_description": "Crème solaire enfants NIVEA SUN Kids SPF 50+, protection et hydratation 5 en 1 contre les rayons UVA et UVB, résiste à l'eau, plage, piscine et activités extérieures.",
+          "meta_keywords": "crème solaire enfants, NIVEA SUN Kids, SPF 50+, écran solaire enfants, protection solaire",
+          "meta_title": "Crème Solaire NIVEA SUN Kids SPF 50+ – Protection et Hydratation 5 en 1",
+          "name": "Crème Solaire NIVEA SUN Kids SPF 50+ – Protection et Hydratation 5 en 1",
+          "short_description": "Une crème solaire enfants à très haute protection SPF 50+ et hydratation 5 en 1 contre les rayons UVA et UVB, résistante à l'eau, pour la plage, la piscine et les activités extérieures."
+        }
+      },
+      "sku": "doshift-84060"
+    },
+    {
+      "doshift_id": 84053,
+      "locales": {
+        "ar": {
+          "description": "امنحي أطفالك تجربة غسل ممتعة مع شامبو باليا هابي بيري لفك التشابك. تركيبته اللطيفة تنظف الشعر بفعالية وتسهل فك التشابك، ليصبح التمشيط أبسط كل يوم. ورائحته الفاكهية اللذيذة تمنح إحساسا بالانتعاش والمتعة مع كل استعمال.\n\nمثالي للاستعمال اليومي، يترك الشعر نظيفا وناعما وسهل التصفيف، مع مضخة عملية تسهل توزيع الكمية المناسبة.\n\nالمواصفات:\n- العلامة: باليا\n- المجموعة: هابي بيري\n- النوع: شامبو لفك التشابك\n- الاستعمال: تنظيف الشعر وفك التشابك\n- الرائحة: فواكه حمراء / توت العليق\n- التركيبة: لطيفة للاستعمال اليومي\n- القوام: سائل رغوي\n- نوع الشعر: جميع أنواع الشعر\n- الفئة: أطفال\n- التوزيع: مضخة عملية\n- الميزة: يسهل التمشيط وفك التشابك\n- تركيبة نباتية: نعم\n- مادة القارورة: بلاستيك قابل لإعادة التدوير\n- لون القارورة: وردي\n- التغليف: قارورة مع مضخة",
+          "meta_description": "شامبو باليا هابي بيري لفك التشابك للأطفال، برائحة الفواكه الحمراء، تركيبة لطيفة ونباتية، قارورة وردية مع مضخة عملية.",
+          "meta_keywords": "شامبو أطفال, باليا هابي بيري, شامبو فك التشابك, شامبو فواكه حمراء, شامبو للأطفال",
+          "meta_title": "شامبو باليا هابي بيري لفك التشابك – فواكه حمراء – للأطفال",
+          "name": "شامبو باليا هابي بيري لفك التشابك – فواكه حمراء – للأطفال",
+          "short_description": "شامبو لطيف للأطفال برائحة الفواكه الحمراء، ينظف الشعر بفعالية ويسهل فك التشابك ليصبح التمشيط أبسط كل يوم."
+        },
+        "en": {
+          "description": "Give children a fun washing experience with the Balea Happy Berry Detangling Shampoo. Its gentle formula effectively cleans the hair while making detangling easier, for simpler everyday styling. Its delicious fruity scent brings a feeling of freshness and pleasure with every use.\n\nIdeal for daily use, it leaves hair clean, soft and easy to style, with a handy pump that makes it easy to dispense the right amount.\n\nSpecifications:\n- Brand: Balea\n- Range: Happy Berry\n- Product type: detangling shampoo\n- Use: hair cleansing and detangling\n- Scent: red fruits / raspberry\n- Formula: gentle for daily use\n- Texture: foaming liquid\n- Hair type: all hair types\n- Audience: children\n- Dispenser: handy pump\n- Benefit: makes combing and detangling easier\n- Vegan formula: yes\n- Bottle material: recyclable plastic\n- Bottle colour: pink\n- Packaging: pump bottle",
+          "meta_description": "Balea Happy Berry detangling shampoo for children, red fruits scent, gentle vegan formula, pink pump bottle.",
+          "meta_keywords": "kids shampoo, Balea Happy Berry, detangling shampoo, red fruits shampoo, shampoo for children",
+          "meta_title": "Balea Happy Berry Detangling Shampoo – Red Fruits – For Kids",
+          "name": "Balea Happy Berry Detangling Shampoo – Red Fruits – For Kids",
+          "short_description": "A gentle shampoo for children with a red fruits scent that cleans hair effectively and makes detangling easier for simpler everyday styling."
+        },
+        "fr": {
+          "description": "Offrez aux enfants une expérience de lavage amusante avec le Shampooing Démêlant Balea Happy Berry. Sa formule douce nettoie efficacement les cheveux tout en facilitant le démêlage, pour une coiffure plus simple au quotidien. Son délicieux parfum fruité apporte une sensation de fraîcheur et de plaisir à chaque utilisation.\n\nIdéal pour un usage quotidien, il laisse les cheveux propres, doux et faciles à coiffer, avec une pompe doseuse pratique qui permet de doser la juste quantité.\n\nCaractéristiques :\n- Marque : Balea\n- Gamme : Happy Berry\n- Type de produit : shampooing démêlant\n- Utilisation : nettoyage et démêlage des cheveux\n- Parfum : fruits rouges / framboise\n- Formule : douce pour un usage quotidien\n- Texture : liquide moussante\n- Type de cheveux : tous types de cheveux\n- Public : enfants\n- Distributeur : pompe doseuse pratique\n- Particularité : facilite le coiffage et le démêlage\n- Formule vegan : oui\n- Matière du flacon : plastique recyclable\n- Couleur du flacon : rose\n- Conditionnement : flacon avec pompe",
+          "meta_description": "Shampooing démêlant Balea Happy Berry pour enfants, parfum fruits rouges, formule douce et vegan, flacon rose avec pompe doseuse.",
+          "meta_keywords": "shampooing enfants, Balea Happy Berry, shampooing démêlant, shampooing fruits rouges, shampooing pour enfants",
+          "meta_title": "Shampooing Démêlant Balea Happy Berry – Fruits Rouges – Pour Enfants",
+          "name": "Shampooing Démêlant Balea Happy Berry – Fruits Rouges – Pour Enfants",
+          "short_description": "Un shampooing doux pour enfants au parfum de fruits rouges, qui nettoie efficacement les cheveux et facilite le démêlage pour une coiffure plus simple au quotidien."
+        }
+      },
+      "sku": "doshift-84053"
+    },
+    {
+      "doshift_id": 84030,
+      "locales": {
+        "ar": {
+          "description": "اكتشف جل سيرافي الرغوي، المصمم خصيصا لتنظيف البشرة بفعالية مع احترام حاجزها الواقي الطبيعي. تركيبته اللطيفة تزيل فائض الدهون والشوائب وبقايا اليوم دون أن تجفف البشرة.\n\nمناسب للوجه والجسم، وبلا عطر، يمنحك بشرة نظيفة ومنتعشة ومتوازنة كل يوم.\n\nالمواصفات:\n- المنتج: جل رغوي منظف\n- الاستعمال: الوجه والجسم\n- نوع البشرة: عادية إلى دهنية\n- العطر: بلا عطر\n- الحجم: 473 مل\n- القوام: جل رغوي\n- الفائدة: بشرة نظيفة ومنتعشة ومتوازنة",
+          "meta_description": "جل سيرافي الرغوي للتنظيف اللطيف، للبشرة العادية إلى الدهنية، للوجه والجسم، بلا عطر، 473 مل.",
+          "meta_keywords": "جل سيرافي, جل رغوي, منظف وجه, بشرة دهنية, تنظيف لطيف",
+          "meta_title": "جل سيرافي الرغوي للتنظيف اللطيف – بشرة عادية إلى دهنية – 473 مل",
+          "name": "جل سيرافي الرغوي للتنظيف اللطيف – بشرة عادية إلى دهنية – 473 مل",
+          "short_description": "جل رغوي لطيف من سيرافي ينظف البشرة بفعالية مع احترام حاجزها الواقي الطبيعي، للبشرة العادية إلى الدهنية."
+        },
+        "en": {
+          "description": "Discover the CeraVe Foaming Cleanser, specially designed to cleanse the skin effectively while respecting its natural protective barrier. Its gentle formula removes excess sebum, impurities and daily residue without drying out the skin.\n\nSuitable for face and body and fragrance-free, it leaves skin clean, fresh and balanced every day.\n\nSpecifications:\n- Product: foaming cleansing gel\n- Use: face and body\n- Skin type: normal to oily\n- Fragrance: fragrance-free\n- Size: 473 ml\n- Texture: foaming gel\n- Benefit: clean, fresh, balanced skin",
+          "meta_description": "CeraVe foaming cleanser for gentle cleansing, normal to oily skin, face and body, fragrance-free, 473 ml.",
+          "meta_keywords": "CeraVe cleanser, foaming gel, face cleanser, oily skin, gentle cleansing",
+          "meta_title": "CeraVe Foaming Cleanser – Gentle Cleansing – Normal to Oily Skin – 473 ml",
+          "name": "CeraVe Foaming Cleanser – Gentle Cleansing – Normal to Oily Skin – 473 ml",
+          "short_description": "A gentle foaming cleanser from CeraVe that cleanses skin effectively while respecting its natural protective barrier, for normal to oily skin."
+        },
+        "fr": {
+          "description": "Découvrez le Gel Moussant CeraVe, spécialement conçu pour nettoyer efficacement la peau tout en respectant sa barrière protectrice naturelle. Sa formule douce élimine l'excès de sébum, les impuretés et les résidus du quotidien sans dessécher la peau.\n\nAdapté au visage et au corps, et sans parfum, il laisse une peau propre, fraîche et équilibrée au quotidien.\n\nCaractéristiques :\n- Produit : gel moussant nettoyant\n- Utilisation : visage et corps\n- Type de peau : normale à grasse\n- Parfum : sans parfum\n- Contenance : 473 ml\n- Texture : gel moussant\n- Bienfait : peau propre, fraîche et équilibrée",
+          "meta_description": "Gel moussant CeraVe pour un nettoyage doux, peaux normales à grasses, visage et corps, sans parfum, 473 ml.",
+          "meta_keywords": "gel CeraVe, gel moussant, nettoyant visage, peau grasse, nettoyage doux",
+          "meta_title": "Gel Moussant CeraVe – Nettoyage Doux – Peaux Normales à Grasses – 473 ml",
+          "name": "Gel Moussant CeraVe – Nettoyage Doux – Peaux Normales à Grasses – 473 ml",
+          "short_description": "Un gel moussant doux de CeraVe qui nettoie efficacement la peau tout en respectant sa barrière protectrice naturelle, pour les peaux normales à grasses."
+        }
+      },
+      "sku": "doshift-84030"
+    },
+    {
+      "doshift_id": 84043,
+      "locales": {
+        "ar": {
+          "description": "امنحي بشرتك ترطيبا مكثفا مع زيت الجسم فازلين كوكوا راديانت. تركيبته الخفيفة الغنية بزبدة الكاكاو تساعد على تغذية البشرة بعمق وتمنحها إشراقا طبيعيا وإحساسا دائما بالنعومة.\n\nيمتص بسرعة دون أن يترك إحساسا دهنيا، ويترك البشرة ناعمة ومرنة ومشرقة. مثالي للاستعمال بعد الاستحمام أو حسب الحاجة.\n\nالمواصفات:\n- المنتج: زيت الجسم فازلين كوكوا راديانت\n- النوع: زيت مرطب للجسم\n- التركيبة: غنية بزبدة الكاكاو\n- الحجم: 200 مل\n- الاستعمال: الجسم\n- القوام: زيت خفيف\n- الامتصاص: سريع، غير لزج\n- الفوائد: يرطب ويغذي وينعم البشرة\n- النتيجة: بشرة ناعمة ومرنة ومشرقة\n- نوع البشرة: جميع أنواع البشرة\n- الاستعمال الموصى به: بعد الاستحمام أو حسب الحاجة",
+          "meta_description": "زيت الجسم فازلين كوكوا راديانت، غني بزبدة الكاكاو، 200 مل، ترطيب مكثف وامتصاص سريع، لبشرة ناعمة ومشرقة.",
+          "meta_keywords": "زيت الجسم فازلين, كوكوا راديانت, زيت مرطب, زبدة الكاكاو, ترطيب البشرة",
+          "meta_title": "زيت الجسم فازلين كوكوا راديانت – ترطيب وإشراق طبيعي – 200 مل",
+          "name": "زيت الجسم فازلين كوكوا راديانت – ترطيب وإشراق طبيعي – 200 مل",
+          "short_description": "زيت جسم خفيف غني بزبدة الكاكاو يرطب البشرة بعمق ويمنحها إشراقا طبيعيا ونعومة دائمة."
+        },
+        "en": {
+          "description": "Give your skin intense hydration with Vaseline Cocoa Radiant Body Oil. Enriched with cocoa butter, its light formula helps nourish the skin deeply while giving it a natural glow and a lasting feeling of softness.\n\nIt absorbs quickly without leaving a sticky feeling and leaves skin soft, supple and radiant. Ideal for use after a shower or as needed.\n\nSpecifications:\n- Product: Vaseline Cocoa Radiant Body Oil\n- Type: moisturising body oil\n- Formula: enriched with cocoa butter\n- Size: 200 ml\n- Use: body\n- Texture: light oil\n- Absorption: fast, non-sticky\n- Benefits: hydrates, nourishes and softens the skin\n- Result: soft, supple, radiant skin\n- Skin type: all skin types\n- Recommended use: after a shower or as needed",
+          "meta_description": "Vaseline Cocoa Radiant body oil, enriched with cocoa butter, 200 ml, intense hydration and fast absorption, for soft, radiant skin.",
+          "meta_keywords": "Vaseline body oil, Cocoa Radiant, moisturising oil, cocoa butter, skin hydration",
+          "meta_title": "Vaseline Cocoa Radiant Body Oil – Hydration and Natural Glow – 200 ml",
+          "name": "Vaseline Cocoa Radiant Body Oil – Hydration and Natural Glow – 200 ml",
+          "short_description": "A light body oil enriched with cocoa butter that deeply hydrates the skin and gives it a natural glow and lasting softness."
+        },
+        "fr": {
+          "description": "Offrez à votre peau une hydratation intense avec l'Huile Corps Vaseline Cocoa Radiant. Enrichie en beurre de cacao, sa formule légère aide à nourrir la peau en profondeur tout en lui apportant un éclat naturel et une sensation de douceur durable.\n\nElle pénètre rapidement sans laisser de sensation collante et laisse la peau douce, souple et éclatante. Idéale après la douche ou selon les besoins.\n\nCaractéristiques :\n- Produit : Huile Corps Vaseline Cocoa Radiant\n- Type : huile corporelle hydratante\n- Formule : enrichie en beurre de cacao\n- Contenance : 200 ml\n- Utilisation : corps\n- Texture : huile légère\n- Absorption : rapide, non collante\n- Bienfaits : hydrate, nourrit et adoucit la peau\n- Effet : peau douce, souple et éclatante\n- Type de peau : tous types de peau\n- Utilisation recommandée : après la douche ou selon les besoins",
+          "meta_description": "Huile corps Vaseline Cocoa Radiant, enrichie en beurre de cacao, 200 ml, hydratation intense et absorption rapide, pour une peau douce et éclatante.",
+          "meta_keywords": "huile corps Vaseline, Cocoa Radiant, huile hydratante, beurre de cacao, hydratation peau",
+          "meta_title": "Huile Corps Vaseline Cocoa Radiant – Hydratation et Éclat Naturel – 200 ml",
+          "name": "Huile Corps Vaseline Cocoa Radiant – Hydratation et Éclat Naturel – 200 ml",
+          "short_description": "Une huile corporelle légère enrichie en beurre de cacao qui hydrate la peau en profondeur et lui donne un éclat naturel et une douceur durable."
+        }
+      },
+      "sku": "doshift-84043"
+    },
+    {
+      "doshift_id": 83948,
+      "locales": {
+        "ar": {
+          "description": "عناية مكثفة بالشعر مصممة للشعر الجاف والتالف والضعيف. تركيبته بمركب الزيوت والكيراتين تساعد على تغذية ألياف الشعر وتسهيل فك التشابك، ليصبح الشعر أكثر نعومة ومرونة ولمعانا.\n\nمثالي لروتين العناية اليومي بعد الشامبو، ويساعد على تقليل التكسر مع كل استعمال.\n\nالمواصفات:\n- العلامة: باليا بروفيشنال\n- الموديل: أويل ريبير انتنسيف\n- النوع: بلسم مرمم\n- الاستعمال: العناية بالشعر وفك التشابك\n- نوع الشعر: شعر جاف وتالف وضعيف\n- التركيبة: مركب زيوت وكيراتين\n- بدون سيليكون: نعم\n- الفوائد: يغذي ويرمم ويحمي ألياف الشعر\n- الفعل: يسهل فك التشابك ويقلل التكسر\n- النتيجة: شعر أكثر نعومة ومرونة ولمعانا\n- تكرار الاستعمال: بعد كل شامبو",
+          "meta_description": "بلسم باليا أويل ريبير انتنسيف المرمم للشعر الجاف والتالف، بمركب الزيوت والكيراتين، بدون سيليكون، لشعر ناعم ومرن ولامع.",
+          "meta_keywords": "بلسم باليا, أويل ريبير, بلسم مرمم, شعر جاف, كيراتين",
+          "meta_title": "بلسم باليا أويل ريبير انتنسيف المرمم – للشعر الجاف والتالف",
+          "name": "بلسم باليا أويل ريبير انتنسيف المرمم – للشعر الجاف والتالف",
+          "short_description": "بلسم مرمم مكثف للشعر الجاف والتالف والضعيف، بمركب الزيوت والكيراتين، يغذي ألياف الشعر ويسهل فك التشابك."
+        },
+        "en": {
+          "description": "An intensive hair care treatment designed for dry, damaged and weakened hair. Its formula with an oil complex and keratin helps nourish the hair fibre, make detangling easier and leave hair softer, more supple and shinier.\n\nIdeal for a daily care routine after shampooing, it also helps reduce breakage with every use.\n\nSpecifications:\n- Brand: Balea Professional\n- Model: Oil Repair Intensiv\n- Product type: repairing conditioner\n- Use: hair care and detangling\n- Hair type: dry, damaged and weakened hair\n- Formula: oil complex and keratin\n- Silicone-free: yes\n- Benefits: nourishes, repairs and protects the hair fibre\n- Action: makes detangling easier and reduces breakage\n- Result: softer, more supple, shinier hair\n- Frequency of use: after every shampoo",
+          "meta_description": "Balea Oil Repair Intensiv repairing conditioner for dry, damaged hair, with oil complex and keratin, silicone-free, for soft, supple, shiny hair.",
+          "meta_keywords": "Balea conditioner, Oil Repair, repairing conditioner, dry hair, keratin",
+          "meta_title": "Balea Oil Repair Intensiv Repairing Conditioner – Dry and Damaged Hair",
+          "name": "Balea Oil Repair Intensiv Repairing Conditioner – Dry and Damaged Hair",
+          "short_description": "An intensive repairing conditioner for dry, damaged and weakened hair, with an oil complex and keratin, that nourishes the hair fibre and eases detangling."
+        },
+        "fr": {
+          "description": "Soin capillaire intensif conçu pour les cheveux secs, abîmés et fragilisés. Sa formule au complexe d'huiles et à la kératine aide à nourrir la fibre capillaire, à faciliter le démêlage et à laisser les cheveux plus doux, souples et brillants.\n\nIdéal pour une routine de soin quotidienne après le shampooing, il aide aussi à réduire la casse à chaque utilisation.\n\nCaractéristiques :\n- Marque : Balea Professional\n- Modèle : Oil Repair Intensiv\n- Type de produit : après-shampooing réparateur\n- Utilisation : soin et démêlage des cheveux\n- Type de cheveux : cheveux secs, abîmés et fragilisés\n- Formule : complexe d'huiles et kératine\n- Sans silicone : oui\n- Bienfaits : nourrit, répare et protège la fibre capillaire\n- Action : facilite le démêlage et réduit la casse\n- Résultat : cheveux plus doux, souples et brillants\n- Fréquence d'utilisation : après chaque shampooing",
+          "meta_description": "Après-shampooing réparateur Balea Oil Repair Intensiv pour cheveux secs et abîmés, complexe d'huiles et kératine, sans silicone, cheveux doux, souples et brillants.",
+          "meta_keywords": "après-shampooing Balea, Oil Repair, après-shampooing réparateur, cheveux secs, kératine",
+          "meta_title": "Après-Shampooing Réparateur Balea Oil Repair Intensiv – Cheveux Secs et Abîmés",
+          "name": "Après-Shampooing Réparateur Balea Oil Repair Intensiv – Cheveux Secs et Abîmés",
+          "short_description": "Un soin réparateur intensif pour cheveux secs, abîmés et fragilisés, au complexe d'huiles et à la kératine, qui nourrit la fibre capillaire et facilite le démêlage."
+        }
+      },
+      "sku": "doshift-83948"
+    },
+    {
+      "doshift_id": 83959,
+      "locales": {
+        "ar": {
+          "description": "شامبو مقوٍّ مصمم للمساعدة على تقليل تساقط الشعر وتقوية أليافه كل يوم. تركيبته ترافق نمو الشعر وتحسن مظهر كثافته، وتناسب جميع أنواع الشعر. عملي بقارورته المزودة بمضخة، يستعمل بسهولة تحت الدش لروتين بسيط وفعال للعناية بالشعر.\n\nالمواصفات:\n- النوع: شامبو ضد تساقط الشعر\n- الفعل: مقوٍّ للشعر\n- الاستعمال: استعمال يومي\n- يناسب: جميع أنواع الشعر\n- التغليف: قارورة مع مضخة\n- الفوائد: يساعد على تقوية الشعر وتحسين مظهر كثافته ودعم نموه",
+          "meta_description": "شامبو ديرما دوك ضد تساقط الشعر، مقوٍّ لجميع أنواع الشعر، يساعد على تقوية ألياف الشعر وتحسين مظهر كثافتها، قارورة مع مضخة.",
+          "meta_keywords": "شامبو ضد تساقط الشعر, ديرما دوك, شامبو مقوٍّ, شامبو للشعر, عناية بالشعر",
+          "meta_title": "شامبو ديرما دوك ضد تساقط الشعر – مقوٍّ – لجميع أنواع الشعر",
+          "name": "شامبو ديرما دوك ضد تساقط الشعر – مقوٍّ – لجميع أنواع الشعر",
+          "short_description": "شامبو مقوٍّ يساعد على تقليل تساقط الشعر وتقوية أليافه كل يوم، ويناسب جميع أنواع الشعر."
+        },
+        "en": {
+          "description": "A strengthening shampoo designed to help reduce hair loss and strengthen the hair fibre day after day. Its formula supports regrowth, improves the appearance of hair density and suits all hair types. Handy with its pump bottle, it is easy to use in the shower for a simple, effective hair care routine.\n\nSpecifications:\n- Type: anti-hair loss shampoo\n- Action: hair strengthening\n- Use: daily use\n- Suits: all hair types\n- Packaging: pump bottle\n- Benefits: helps strengthen, densify and support regrowth",
+          "meta_description": "Derma/Doc Hair Care anti-hair loss shampoo, strengthening, for all hair types, helps strengthen the hair fibre and improve the appearance of density, pump bottle.",
+          "meta_keywords": "anti-hair loss shampoo, Derma/Doc, strengthening shampoo, hair shampoo, hair care",
+          "meta_title": "Derma/Doc Hair Care Anti-Hair Loss Shampoo – Strengthening – All Hair Types",
+          "name": "Derma/Doc Hair Care Anti-Hair Loss Shampoo – Strengthening – All Hair Types",
+          "short_description": "A strengthening shampoo that helps reduce hair loss and strengthen the hair fibre day after day, for all hair types."
+        },
+        "fr": {
+          "description": "Shampooing fortifiant conçu pour aider à réduire la chute des cheveux et renforcer la fibre capillaire au quotidien. Sa formule accompagne la repousse, améliore l'apparence de la densité capillaire et convient à tous les types de cheveux. Pratique avec son flacon pompe, il s'utilise facilement sous la douche pour une routine capillaire simple et efficace.\n\nCaractéristiques :\n- Type : shampooing anti-chute\n- Action : fortifiant capillaire\n- Utilisation : usage quotidien\n- Convient pour : tous types de cheveux\n- Format : flacon pompe\n- Bénéfices : aide à renforcer, densifier et stimuler la repousse",
+          "meta_description": "Shampooing anti-chute Derma/Doc Hair Care, fortifiant, pour tous types de cheveux, aide à renforcer la fibre capillaire et l'apparence de la densité, flacon pompe.",
+          "meta_keywords": "shampooing anti-chute, Derma/Doc, shampooing fortifiant, shampooing cheveux, soin capillaire",
+          "meta_title": "Shampooing Anti-Chute Derma/Doc Hair Care – Fortifiant – Tous Types de Cheveux",
+          "name": "Shampooing Anti-Chute Derma/Doc Hair Care – Fortifiant – Tous Types de Cheveux",
+          "short_description": "Un shampooing fortifiant conçu pour aider à réduire la chute des cheveux et renforcer la fibre capillaire au quotidien, pour tous types de cheveux."
+        }
+      },
+      "sku": "doshift-83959"
+    },
+    {
+      "doshift_id": 83783,
+      "locales": {
+        "ar": {
+          "description": "اعتنِ بالحيوانات الصغيرة مع طقم الرضاعة العملي هذا، المثالي لتغذية القطط والكلاب والأرانب وغيرها من الرفاق الصغار بسهولة. قارورته المدرجة تتيح التحكم في الكمية المعطاة، بينما تتكيف الحلمات المختلفة مع احتياجات كل حيوان.\n\nيأتي الطقم مع فرشاة تنظيف وأداة لفتح الحلمات، لرضاعة لطيفة ومضبوطة وتنظيف سهل.\n\nالمواصفات:\n- النوع: طقم رضاعة للحيوانات\n- المحتوى: قارورة، حلمات، فرشاة تنظيف، أداة فتح\n- السعة: 45 مل\n- الاستعمال: قطط، كلاب، أرانب، حيوانات صغيرة\n- الميزة: رضاعة لطيفة ومضبوطة\n- التنظيف: فرشاة مرفقة",
+          "meta_description": "طقم رضاعة للحيوانات الصغيرة 45 مل، قارورة مدرجة مع حلمات وفرشاة تنظيف، للقطط والكلاب والأرانب.",
+          "meta_keywords": "طقم رضاعة حيوانات, رضاعة قطط, رضاعة كلاب, قارورة حيوانات, عناية بالحيوانات",
+          "meta_title": "طقم رضاعة للحيوانات الصغيرة – 45 مل – قطط وكلاب وأرانب",
+          "name": "طقم رضاعة للحيوانات الصغيرة – 45 مل – قطط وكلاب وأرانب",
+          "short_description": "طقم رضاعة عملي لتغذية القطط والكلاب والأرانب والحيوانات الصغيرة بسهولة، مع قارورة مدرجة وحلمات متنوعة."
+        },
+        "en": {
+          "description": "Take care of small animals with this handy nursing bottle kit, ideal for easily feeding kittens, puppies, rabbits and other small companions. Its graduated bottle lets you control the amount given, while the different teats adapt to each animal's needs.\n\nThe kit comes with a cleaning brush and an unblocking tool, for gentle, controlled feeding and easy cleaning.\n\nSpecifications:\n- Type: pet nursing bottle kit\n- Contents: bottle, teats, cleaning brush, unblocking tool\n- Capacity: 45 ml\n- Use: kittens, puppies, rabbits, small animals\n- Benefit: gentle, controlled feeding\n- Cleaning: brush included",
+          "meta_description": "Pet nursing bottle kit for baby animals, 45 ml, graduated bottle with teats and cleaning brush, for kittens, puppies and rabbits.",
+          "meta_keywords": "pet nursing kit, kitten bottle, puppy bottle, pet bottle, pet care",
+          "meta_title": "Pet Nursing Bottle Kit for Baby Animals – 45 ml – Kittens, Puppies and Rabbits",
+          "name": "Pet Nursing Bottle Kit for Baby Animals – 45 ml – Kittens, Puppies and Rabbits",
+          "short_description": "A handy nursing bottle kit for easily feeding kittens, puppies, rabbits and other small animals, with a graduated bottle and assorted teats."
+        },
+        "fr": {
+          "description": "Prenez soin des petits animaux avec ce kit biberon pratique, idéal pour nourrir facilement les chatons, chiots, lapins et autres petits compagnons. Son biberon gradué permet de contrôler la quantité donnée, tandis que les différentes tétines s'adaptent aux besoins de chaque animal.\n\nLe kit est livré avec une brosse de nettoyage et un accessoire de débouchage, pour un nourrissage doux et contrôlé et un nettoyage facile.\n\nCaractéristiques :\n- Type : kit biberon pour animaux\n- Contenu : biberon, tétines, goupillon, accessoire de débouchage\n- Capacité : 45 ml\n- Utilisation : chatons, chiots, lapins, petits animaux\n- Avantage : nourrissage doux et contrôlé\n- Nettoyage : brosse incluse",
+          "meta_description": "Kit biberon pour animaux nourrissons 45 ml, biberon gradué avec tétines et brosse de nettoyage, pour chatons, chiots et lapins.",
+          "meta_keywords": "kit biberon animaux, biberon chaton, biberon chiot, biberon animaux, soin animaux",
+          "meta_title": "Kit Biberon pour Animaux Nourrissons – 45 ml – Chatons, Chiots et Lapins",
+          "name": "Kit Biberon pour Animaux Nourrissons – 45 ml – Chatons, Chiots et Lapins",
+          "short_description": "Un kit biberon pratique pour nourrir facilement chatons, chiots, lapins et autres petits animaux, avec biberon gradué et tétines adaptées."
+        }
+      },
+      "sku": "doshift-83783"
+    },
+    {
+      "doshift_id": 83756,
+      "locales": {
+        "ar": {
+          "description": "استمتع بأمسياتك دون بعوض مع هذا المصباح العملي والفعال ضد الحشرات. ضوءه فوق البنفسجي يجذب البعوض والحشرات الطائرة، ثم يقضي عليها بالصدمة الكهربائية، دون مواد كيميائية أو رائحة.\n\nتصميمه على شكل فانوس مع مقبض يجعله سهلا للحمل والتعليق، في الداخل أو الخارج، وسهل التنظيف.\n\nالمواصفات:\n- النوع: مصباح كهربائي ضد البعوض\n- الوظيفة: جذب UV + صدمة كهربائية\n- الاستعمال: داخل المنزل وخارجه\n- التصميم: شكل فانوس مع مقبض\n- الميزة: بدون دخان وبدون رائحة وبدون مواد كيميائية\n- الصيانة: سهل التنظيف",
+          "meta_description": "مصباح ضد البعوض بالصدمة الكهربائية، ضوء UV، تصميم فانوس مع مقبض، بدون مواد كيميائية أو رائحة، للداخل والخارج.",
+          "meta_keywords": "مصباح ضد البعوض, مصباح UV, قاتل بعوض كهربائي, فانوس بعوض, طارد حشرات",
+          "meta_title": "مصباح ضد البعوض بالصدمة الكهربائية – ضوء UV – تصميم فانوس",
+          "name": "مصباح ضد البعوض بالصدمة الكهربائية – ضوء UV – تصميم فانوس",
+          "short_description": "مصباح عملي وفعال ضد البعوض والحشرات الطائرة، يجذبها بضوء UV ويقضي عليها بالصدمة الكهربائية، دون مواد كيميائية."
+        },
+        "en": {
+          "description": "Enjoy your evenings without mosquitoes thanks to this handy, effective insect lamp. Its UV light attracts mosquitoes and flying insects, then eliminates them with an electric shock, without chemicals or odour.\n\nIts lantern design with a handle makes it easy to carry and hang, indoors or outdoors, and easy to clean.\n\nSpecifications:\n- Type: electric mosquito lamp\n- Function: UV attraction plus electric shock\n- Use: indoors and outdoors\n- Design: lantern format with handle\n- Benefit: no smoke, no odour, no chemicals\n- Maintenance: easy to clean",
+          "meta_description": "Electric mosquito zapper lamp, UV light, lantern design with handle, no chemicals or odour, for indoors and outdoors.",
+          "meta_keywords": "mosquito lamp, UV lamp, electric mosquito zapper, mosquito lantern, insect killer",
+          "meta_title": "Electric Mosquito Zapper Lamp – UV Light – Lantern Design",
+          "name": "Electric Mosquito Zapper Lamp – UV Light – Lantern Design",
+          "short_description": "A handy, effective lamp against mosquitoes and flying insects: its UV light attracts them and an electric shock eliminates them, with no chemicals."
+        },
+        "fr": {
+          "description": "Profitez de vos soirées sans moustiques grâce à cette lampe anti-insectes pratique et efficace. Sa lumière UV attire les moustiques et insectes volants, puis les élimine par choc électrique, sans produits chimiques ni odeur.\n\nSon design en format lanterne avec poignée la rend facile à transporter et à suspendre, à l'intérieur comme à l'extérieur, et facile à nettoyer.\n\nCaractéristiques :\n- Type : lampe anti-moustiques électrique\n- Fonction : attraction UV et choc électrique\n- Utilisation : intérieur et extérieur\n- Design : format lanterne avec poignée\n- Avantage : sans fumée, sans odeur, sans produits chimiques\n- Entretien : facile à nettoyer",
+          "meta_description": "Lampe anti-moustiques à choc électrique, lumière UV, format lanterne avec poignée, sans produits chimiques ni odeur, intérieur et extérieur.",
+          "meta_keywords": "lampe anti-moustiques, lampe UV, lampe choc électrique, lanterne anti-moustiques, anti-insectes",
+          "meta_title": "Lampe Anti-Moustiques à Choc Électrique – Lumière UV – Format Lanterne",
+          "name": "Lampe Anti-Moustiques à Choc Électrique – Lumière UV – Format Lanterne",
+          "short_description": "Une lampe anti-insectes pratique et efficace : sa lumière UV attire moustiques et insectes volants, puis les élimine par choc électrique, sans produits chimiques."
+        }
+      },
+      "sku": "doshift-83756"
+    },
+    {
+      "doshift_id": 83735,
+      "locales": {
+        "ar": {
+          "description": "نظّم مساحة حمامك مع هذا المنظم الجداري العملي والأنيق. مزود بـ 3 أكواب قابلة للإزالة لجميع أفراد العائلة، يتيح ترتيب فرش الأسنان ومعجون الأسنان والإكسسوارات اليومية بسهولة. رفه العلوي يوفر مساحة إضافية لمنتجات العناية، بينما تسهل الخطافات المدمجة وحامل المنشفة تنظيم مساحتك.\n\nتركيبه الجداري بدون حفر يوفر مساحة مثالية مع الحفاظ على إكسسواراتك نظيفة وفي متناول اليد ومرتبة جيدا.\n\nالمواصفات:\n- النوع: منظم حمام جداري\n- الأقسام: 3 أكواب قابلة للإزالة\n- التركيب: تثبيت جداري بدون حفر\n- رف علوي: نعم\n- حامل منشفة: مدمج\n- الخطافات: 4 خطافات متعددة الاستعمالات\n- المادة: بلاستيك ABS\n- الاستعمال: حمام، مغسلة، عائلة\n- المزايا: توفير المساحة، ترتيب عملي، تصميم عصري",
+          "meta_description": "منظم حمام جداري بـ 3 أكواب قابلة للإزالة، تركيب بدون حفر، رف علوي وحامل منشفة و4 خطافات، بلاستيك ABS.",
+          "meta_keywords": "منظم حمام, منظم جداري, أكواب فرش أسنان, منظم بدون حفر, إكسسوارات حمام",
+          "meta_title": "منظم حمام جداري – 3 أكواب – بدون حفر",
+          "name": "منظم حمام جداري – 3 أكواب – بدون حفر",
+          "short_description": "منظم حمام جداري عملي وأنيق بـ 3 أكواب قابلة للإزالة، مع رف علوي وحامل منشفة وخطافات، بتركيب بدون حفر."
+        },
+        "en": {
+          "description": "Make the most of your bathroom space with this handy, elegant wall-mounted organiser. Fitted with 3 removable cups for the whole family, it makes it easy to store toothbrushes, toothpaste and everyday accessories. Its upper shelf offers extra space for your care products, while the built-in hooks and towel holder make organising your space easier.\n\nIts no-drilling wall installation saves space while keeping your accessories clean, within reach and neatly arranged.\n\nSpecifications:\n- Type: wall-mounted bathroom organiser\n- Compartments: 3 removable cups\n- Installation: wall fixing, no drilling\n- Upper shelf: yes\n- Towel holder: built-in\n- Hooks: 4 multi-purpose hooks\n- Material: ABS plastic\n- Use: bathroom, washbasin, family\n- Benefits: space saving, handy storage, modern design",
+          "meta_description": "Wall-mounted bathroom organiser with 3 removable cups, no-drilling fixing, upper shelf, towel holder and 4 hooks, ABS plastic.",
+          "meta_keywords": "bathroom organiser, wall organiser, toothbrush cups, no-drilling organiser, bathroom accessories",
+          "meta_title": "Wall-Mounted Bathroom Organizer – 3 Cups – No Drilling",
+          "name": "Wall-Mounted Bathroom Organizer – 3 Cups – No Drilling",
+          "short_description": "A handy, elegant wall-mounted bathroom organiser with 3 removable cups, an upper shelf, towel holder and hooks, installed without drilling."
+        },
+        "fr": {
+          "description": "Optimisez l'espace de votre salle de bain avec cet organisateur mural pratique et élégant. Équipé de 3 gobelets amovibles pour toute la famille, il permet de ranger facilement les brosses à dents, dentifrices et accessoires du quotidien. Son étagère supérieure offre un espace supplémentaire pour vos produits de soin, tandis que les crochets intégrés et le porte-serviette facilitent l'organisation de votre espace.\n\nSon installation murale sans perçage permet un gain de place optimal tout en gardant vos accessoires propres, accessibles et bien rangés.\n\nCaractéristiques :\n- Type : organisateur mural de salle de bain\n- Compartiments : 3 gobelets amovibles\n- Installation : fixation murale sans perçage\n- Rangement supérieur : oui\n- Porte-serviette : intégré\n- Crochets : 4 crochets multifonctions\n- Matériau : plastique ABS\n- Utilisation : salle de bain, lavabo, famille\n- Avantages : gain de place, rangement pratique, design moderne",
+          "meta_description": "Organisateur mural de salle de bain avec 3 gobelets amovibles, fixation sans perçage, étagère supérieure, porte-serviette et 4 crochets, plastique ABS.",
+          "meta_keywords": "organisateur salle de bain, organisateur mural, gobelets brosse à dents, organisateur sans perçage, accessoires salle de bain",
+          "meta_title": "Organisateur Mural de Salle de Bain – 3 Gobelets – Sans Perçage",
+          "name": "Organisateur Mural de Salle de Bain – 3 Gobelets – Sans Perçage",
+          "short_description": "Un organisateur mural pratique et élégant pour la salle de bain, avec 3 gobelets amovibles, étagère supérieure, porte-serviette et crochets, sans perçage."
+        }
+      },
+      "sku": "doshift-83735"
+    },
+    {
+      "doshift_id": 83749,
+      "locales": {
+        "ar": {
+          "description": "استمتع بأمسياتك براحة تامة مع مصباح موسكيتو تراب USB ضد البعوض. مزود بضوء LED UV جذاب، يجذب البعوض والحشرات الطائرة بفعالية ليقضي عليها بصمت وبدون مواد كيميائية. تصميمه المدمج ووظيفته المزدوجة كمصباح إضاءة يجعلانه الإكسسوار المثالي للبيت أو الحديقة أو الشرفة أو التخييم.\n\nالمواصفات:\n- النوع: مصباح ضد البعوض USB\n- التغذية: USB قابلة لإعادة الشحن\n- الإضاءة: LED مدمجة\n- التقنية: جذب الحشرات بـ UV\n- مساحة التغطية: حتى 25 م²\n- الاستعمال: داخل المنزل وخارجه\n- الوظيفة: إضاءة + القضاء على الحشرات\n- الميزة: بدون مواد كيميائية\n- مستوى الصوت: تشغيل صامت",
+          "meta_description": "مصباح موسكيتو تراب USB ضد البعوض، LED UV، تغطية حتى 25 م²، قابل لإعادة الشحن، تشغيل صامت، للبيت والحديقة والشرفة.",
+          "meta_keywords": "مصباح ضد البعوض, موسكيتو تراب, مصباح USB, LED UV, طارد بعوض",
+          "meta_title": "مصباح موسكيتو تراب USB ضد البعوض – LED UV – حتى 25 م²",
+          "name": "مصباح موسكيتو تراب USB ضد البعوض – LED UV – حتى 25 م²",
+          "short_description": "مصباح USB ضد البعوض بضوء LED UV يجذب البعوض والحشرات الطائرة ويقضي عليها بصمت، مع وظيفة إضاءة مزدوجة."
+        },
+        "en": {
+          "description": "Enjoy your evenings in complete peace with this USB Mosquito Trap lamp. Fitted with an attractive UV LED light, it effectively attracts mosquitoes and other flying insects and eliminates them silently, without chemicals. Its compact design and dual function as a light make it the ideal accessory for the home, garden, terrace or camping.\n\nSpecifications:\n- Type: USB mosquito lamp\n- Power supply: rechargeable USB\n- Lighting: built-in LED\n- Technology: UV insect attraction\n- Coverage area: up to 25 m²\n- Use: indoors and outdoors\n- Function: lighting plus insect elimination\n- Benefit: no chemicals\n- Noise level: silent operation",
+          "meta_description": "USB Mosquito Trap lamp, UV LED, coverage up to 25 m², rechargeable, silent operation, for home, garden and terrace.",
+          "meta_keywords": "mosquito lamp, Mosquito Trap, USB lamp, UV LED, mosquito repellent",
+          "meta_title": "USB Mosquito Trap Lamp – UV LED – Up to 25 m²",
+          "name": "USB Mosquito Trap Lamp – UV LED – Up to 25 m²",
+          "short_description": "A USB mosquito lamp with UV LED light that attracts mosquitoes and flying insects and eliminates them silently, with a dual lighting function."
+        },
+        "fr": {
+          "description": "Profitez de vos soirées en toute tranquillité grâce à cette lampe anti-moustiques USB Mosquito Trap. Équipée d'une lumière LED UV attractive, elle attire efficacement les moustiques et autres insectes volants pour les éliminer de manière silencieuse et sans produits chimiques. Son design compact et sa double fonction lampe d'éclairage en font l'accessoire idéal pour la maison, le jardin, la terrasse ou le camping.\n\nCaractéristiques :\n- Type : lampe anti-moustiques USB\n- Alimentation : USB rechargeable\n- Éclairage : LED intégrée\n- Technologie : attraction UV des insectes\n- Zone de couverture : jusqu'à 25 m²\n- Utilisation : intérieur et extérieur\n- Fonction : éclairage et élimination des insectes\n- Avantage : sans produits chimiques\n- Niveau sonore : fonctionnement silencieux",
+          "meta_description": "Lampe anti-moustiques USB Mosquito Trap, LED UV, couverture jusqu'à 25 m², rechargeable, fonctionnement silencieux, pour maison, jardin et terrasse.",
+          "meta_keywords": "lampe anti-moustiques, Mosquito Trap, lampe USB, LED UV, anti-moustiques",
+          "meta_title": "Lampe Anti-Moustiques USB Mosquito Trap – LED UV – Jusqu'à 25 m²",
+          "name": "Lampe Anti-Moustiques USB Mosquito Trap – LED UV – Jusqu'à 25 m²",
+          "short_description": "Une lampe anti-moustiques USB à LED UV qui attire moustiques et insectes volants pour les éliminer silencieusement, avec une double fonction d'éclairage."
+        }
+      },
+      "sku": "doshift-83749"
+    },
+    {
+      "doshift_id": 83564,
+      "locales": {
+        "ar": {
+          "description": "نظّم مطبخك مع هذا المنظم الجداري العملي والأنيق للتوابل. بفضل أقسامه الثلاثة الشفافة، حافظ على توابلك وبذورك وسكرك وتوابلك المفضلة دائما في متناول اليد مع توفير المساحة على سطح العمل. تصميمه العصري يندمج تماما مع جميع المطابخ ويضمن تنظيما نظيفا وفعالا.\n\nالمواصفات:\n- النوع: منظم توابل جداري\n- الأقسام: 3 برطمانات مدمجة\n- المادة: بلاستيك متين وشفاف\n- التركيب: تثبيت جداري\n- الاستعمال: توابل، سكر، ملح، بذور، توابل\n- الميزة: توفير المساحة ووصول سريع\n- الصيانة: برطمانات قابلة للإزالة، تنظيف سهل\n- التصميم: عصري ومدمج",
+          "meta_description": "منظم توابل جداري بـ 3 أقسام شفافة، بلاستيك متين، تثبيت جداري، للتوابل والسكر والملح والبذور، برطمانات قابلة للإزالة.",
+          "meta_keywords": "منظم توابل, منظم جداري, برطمانات توابل, منظم مطبخ, تخزين توابل",
+          "meta_title": "منظم توابل جداري – 3 أقسام شفافة",
+          "name": "منظم توابل جداري – 3 أقسام شفافة",
+          "short_description": "منظم توابل جداري عملي وأنيق بـ 3 أقسام شفافة، يحافظ على توابلك في متناول اليد ويوفر مساحة سطح العمل."
+        },
+        "en": {
+          "description": "Organise your kitchen with this handy, elegant wall-mounted spice organiser. Thanks to its 3 transparent compartments, keep your favourite spices, seeds, sugar or condiments always within reach while saving space on your worktop. Its modern design fits perfectly into any kitchen and ensures clean, efficient organisation.\n\nSpecifications:\n- Type: wall-mounted spice organiser\n- Compartments: 3 built-in jars\n- Material: sturdy, transparent plastic\n- Installation: wall fixing\n- Use: spices, sugar, salt, seeds, condiments\n- Benefit: space saving and quick access\n- Maintenance: removable jars, easy cleaning\n- Design: modern and compact",
+          "meta_description": "Wall-mounted spice organiser with 3 transparent compartments, sturdy plastic, wall fixing, for spices, sugar, salt and seeds, removable jars.",
+          "meta_keywords": "spice organiser, wall organiser, spice jars, kitchen organiser, spice storage",
+          "meta_title": "Wall-Mounted Spice Organizer – 3 Transparent Compartments",
+          "name": "Wall-Mounted Spice Organizer – 3 Transparent Compartments",
+          "short_description": "A handy, elegant wall-mounted spice organiser with 3 transparent compartments, keeping your spices within reach while saving worktop space."
+        },
+        "fr": {
+          "description": "Optimisez votre cuisine avec cet organisateur d'épices mural pratique et élégant. Grâce à ses 3 compartiments transparents, gardez vos épices, graines, sucre ou condiments préférés toujours à portée de main tout en économisant de l'espace sur votre plan de travail. Son design moderne s'intègre parfaitement à toutes les cuisines et assure une organisation propre et efficace.\n\nCaractéristiques :\n- Type : organisateur d'épices mural\n- Compartiments : 3 bocaux intégrés\n- Matériau : plastique robuste et transparent\n- Installation : fixation murale\n- Utilisation : épices, sucre, sel, graines, condiments\n- Avantage : gain de place et accès rapide\n- Entretien : bocaux amovibles, nettoyage facile\n- Design : moderne et compact",
+          "meta_description": "Organisateur d'épices mural avec 3 compartiments transparents, plastique robuste, fixation murale, pour épices, sucre, sel et graines, bocaux amovibles.",
+          "meta_keywords": "organisateur épices, organisateur mural, bocaux épices, organisateur cuisine, rangement épices",
+          "meta_title": "Organisateur d'Épices Mural – 3 Compartiments Transparents",
+          "name": "Organisateur d'Épices Mural – 3 Compartiments Transparents",
+          "short_description": "Un organisateur d'épices mural pratique et élégant avec 3 compartiments transparents, qui garde vos épices à portée de main tout en économisant de l'espace sur le plan de travail."
+        }
+      },
+      "sku": "doshift-83564"
+    },
+    {
+      "doshift_id": 83497,
+      "locales": {
+        "ar": {
+          "description": "استمتع بلحظات من الاسترخاء والمرح مع هذه العوامة القابلة للنفخ على شكل تمساح. تصميمها الواقعي وحجمها الكبير يمنحان تجربة ممتعة مثالية للمسبح أو البحيرة أو عطلات الشاطئ. ومقابضها القوية تمنح ثباتا أفضل، ليستمتع بها الأطفال والكبار براحة بال.\n\nالمواصفات:\n- المنتج: عوامة قابلة للنفخ على شكل تمساح\n- التصميم: تمساح واقعي\n- الأبعاد: 170 × 86 سم\n- المادة: PVC مقاوم\n- المقابض: نعم، مقابض معززة\n- الاستعمال: مسبح، شاطئ، بحيرة\n- الجمهور: أطفال وكبار\n- الميزة: حجم كبير وطفو ممتاز",
+          "meta_description": "عوامة قابلة للنفخ على شكل تمساح عملاق، 170 × 86 سم، PVC مقاوم، مقابض معززة، للمسبح والشاطئ والبحيرة، للأطفال والكبار.",
+          "meta_keywords": "عوامة قابلة للنفخ, عوامة تمساح, عوامة مسبح, عوامة شاطئ, عوامة عملاقة",
+          "meta_title": "عوامة قابلة للنفخ على شكل تمساح عملاق – 170 × 86 سم",
+          "name": "عوامة قابلة للنفخ على شكل تمساح عملاق – 170 × 86 سم",
+          "short_description": "عوامة قابلة للنفخ على شكل تمساح بتصميم واقعي وحجم كبير، مع مقابض قوية، مثالية للمسبح والشاطئ والبحيرة للأطفال والكبار."
+        },
+        "en": {
+          "description": "Enjoy moments of relaxation and fun with this inflatable float in the shape of a crocodile. Its realistic design and large size offer a playful experience ideal for the pool, the lake or beach holidays. Its sturdy handles provide better stability, so children and adults alike can enjoy it with peace of mind.\n\nSpecifications:\n- Product: inflatable crocodile float\n- Design: realistic crocodile\n- Dimensions: 170 x 86 cm\n- Material: resistant PVC\n- Handles: yes, reinforced handles\n- Use: pool, beach, lake\n- For: children and adults\n- Advantage: large size and excellent buoyancy",
+          "meta_description": "Giant inflatable crocodile float, 170 x 86 cm, resistant PVC, reinforced handles, for pool, beach and lake, for children and adults.",
+          "meta_keywords": "inflatable float, crocodile float, pool float, beach float, giant float",
+          "meta_title": "Giant Inflatable Crocodile Float – 170 x 86 cm",
+          "name": "Giant Inflatable Crocodile Float – 170 x 86 cm",
+          "short_description": "An inflatable float in the shape of a crocodile with a realistic design and large size, with sturdy handles, ideal for the pool, beach and lake for children and adults."
+        },
+        "fr": {
+          "description": "Profitez de moments de détente et d'amusement avec cette bouée gonflable en forme de crocodile. Son design réaliste et sa grande taille offrent une expérience ludique idéale pour la piscine, le lac ou les vacances à la plage. Équipée de poignées solides pour une meilleure stabilité, elle permet aux enfants comme aux adultes de s'amuser en toute tranquillité.\n\nCaractéristiques :\n- Produit : bouée gonflable crocodile\n- Design : crocodile réaliste\n- Dimensions : 170 x 86 cm\n- Matière : PVC résistant\n- Poignées : oui, poignées renforcées\n- Utilisation : piscine, plage, lac\n- Public : enfants et adultes\n- Avantage : grande taille et excellente flottabilité",
+          "meta_description": "Bouée gonflable crocodile géante, 170 x 86 cm, PVC résistant, poignées renforcées, pour piscine, plage et lac, pour enfants et adultes.",
+          "meta_keywords": "bouée gonflable, bouée crocodile, bouée piscine, bouée plage, bouée géante",
+          "meta_title": "Bouée Gonflable Crocodile Géante – 170 x 86 cm",
+          "name": "Bouée Gonflable Crocodile Géante – 170 x 86 cm",
+          "short_description": "Une bouée gonflable en forme de crocodile au design réaliste et de grande taille, avec des poignées solides, idéale pour la piscine, la plage et le lac, pour enfants et adultes."
+        }
+      },
+      "sku": "doshift-83497"
+    },
+    {
+      "doshift_id": 82742,
+      "locales": {
+        "ar": {
+          "description": "حسّن أداء جهاز الألعاب الخاص بك مع مروحة التبريد عالية الكفاءة هذه المصممة لجهاز PS5. بفضل مراوحها الثلاث القوية المدمجة وإضاءتها LED الزرقاء، تساعد على تبديد الحرارة بسرعة للحفاظ على درجة حرارة مثالية حتى خلال جلسات اللعب الطويلة.\n\nالمواصفات:\n- المنتج: مروحة تبريد لجهاز الألعاب\n- التوافق: PS5\n- عدد المراوح: 3\n- الإضاءة: LED أزرق\n- التغذية: USB\n- مستوى الصوت: منخفض\n- التركيب: مشبك سهل\n- اللون: أسود شفاف",
+          "meta_description": "مروحة تبريد لجهاز PS5 بثلاث مراوح وإضاءة LED زرقاء، تغذية USB، صوت منخفض، تركيب بمشبك سهل، أسود شفاف.",
+          "meta_keywords": "مروحة تبريد PS5, تبريد PS5, مروحة جهاز ألعاب, مروحة USB, إضاءة LED زرقاء",
+          "meta_title": "مروحة تبريد لجهاز PS5 – 3 مراوح + إضاءة LED زرقاء",
+          "name": "مروحة تبريد لجهاز PS5 – 3 مراوح + إضاءة LED زرقاء",
+          "short_description": "مروحة تبريد عالية الكفاءة لجهاز PS5 بثلاث مراوح قوية وإضاءة LED زرقاء، تساعد على تبديد الحرارة بسرعة خلال جلسات اللعب الطويلة."
+        },
+        "en": {
+          "description": "Optimise your console's performance with this high-efficiency cooling fan designed for PS5. With its 3 powerful built-in fans and blue LED lighting, it helps dissipate heat quickly to maintain an ideal temperature even during long gaming sessions.\n\nSpecifications:\n- Product: cooling fan for games console\n- Compatibility: PS5\n- Number of fans: 3\n- Lighting: blue LED\n- Power supply: USB\n- Noise level: low\n- Installation: easy clip-on\n- Colour: transparent black",
+          "meta_description": "PS5 cooling fan with 3 fans and blue LED lighting, USB powered, low noise, easy clip-on installation, transparent black.",
+          "meta_keywords": "PS5 cooling fan, PS5 cooler, console cooling fan, USB fan, blue LED fan",
+          "meta_title": "PS5 Cooling Fan – 3 Fans + Blue LED Lighting",
+          "name": "PS5 Cooling Fan – 3 Fans + Blue LED Lighting",
+          "short_description": "A high-efficiency cooling fan for PS5 with 3 powerful fans and blue LED lighting, helping dissipate heat quickly during long gaming sessions."
+        },
+        "fr": {
+          "description": "Optimisez les performances de votre console avec ce ventilateur de refroidissement haute efficacité conçu pour PS5. Grâce à ses 3 puissants ventilateurs intégrés et son éclairage LED bleu, il aide à dissiper la chaleur rapidement pour maintenir une température idéale même lors des longues sessions de jeu.\n\nCaractéristiques :\n- Produit : ventilateur de refroidissement pour console\n- Compatibilité : PS5\n- Nombre de ventilateurs : 3\n- Éclairage : LED bleu\n- Alimentation : USB\n- Niveau sonore : faible\n- Installation : clip facile\n- Couleur : noir transparent",
+          "meta_description": "Ventilateur de refroidissement pour PS5 avec 3 ventilateurs et éclairage LED bleu, alimentation USB, faible bruit, installation par clip facile, noir transparent.",
+          "meta_keywords": "ventilateur refroidissement PS5, refroidisseur PS5, ventilateur console, ventilateur USB, LED bleu",
+          "meta_title": "Ventilateur de Refroidissement pour PS5 – 3 Ventilateurs + LED Bleu",
+          "name": "Ventilateur de Refroidissement pour PS5 – 3 Ventilateurs + LED Bleu",
+          "short_description": "Un ventilateur de refroidissement haute efficacité pour PS5 avec 3 ventilateurs puissants et éclairage LED bleu, pour dissiper la chaleur rapidement lors des longues sessions de jeu."
+        }
+      },
+      "sku": "doshift-82742"
+    },
+    {
+      "doshift_id": 82709,
+      "locales": {
+        "ar": {
+          "description": "استفد بالكامل من جهاز الألعاب الخاص بك مع محطة الإرساء العملية والفعالة هذه. وصّل جهاز Nintendo Switch بالتلفاز في ثوان، واشحن جهازك أثناء اللعب، واستمتع بتجربة لعب مريحة على الشاشة الكبيرة.\n\nالمواصفات:\n- المنتج: محطة إرساء لجهاز الألعاب\n- التوافق: Nintendo Switch\n- التوصيل: HDMI، USB، تغذية كهربائية\n- الوظيفة الرئيسية: الاتصال بالتلفاز والشحن\n- اللون: أسود\n- التصميم: مدمج وغير لافت\n- الاستعمال: بيت، مكتب، سفر",
+          "meta_description": "محطة إرساء متوافقة مع Nintendo Switch، توصيل HDMI وUSB، اتصال بالتلفاز وشحن أثناء اللعب، سوداء، مدمجة.",
+          "meta_keywords": "محطة إرساء Nintendo Switch, قاعدة Nintendo Switch, إرساء Switch, محطة شحن Switch, Nintendo Switch",
+          "meta_title": "محطة إرساء متوافقة مع Nintendo Switch – اتصال بالتلفاز وشحن",
+          "name": "محطة إرساء متوافقة مع Nintendo Switch – اتصال بالتلفاز وشحن",
+          "short_description": "محطة إرساء عملية وفعالة لجهاز Nintendo Switch، توصله بالتلفاز في ثوان وتشحنه أثناء اللعب لتجربة مريحة على الشاشة الكبيرة."
+        },
+        "en": {
+          "description": "Enjoy your console to the full with this handy, high-performing docking station. Connect your Nintendo Switch to your TV in seconds, charge your console while you play, and enjoy a comfortable gaming experience on the big screen.\n\nSpecifications:\n- Product: docking station for games console\n- Compatibility: Nintendo Switch\n- Connectivity: HDMI, USB, power supply\n- Main function: TV connection and charging\n- Colour: black\n- Design: compact and discreet\n- Use: home, office, travel",
+          "meta_description": "Docking station compatible with Nintendo Switch, HDMI and USB connectivity, TV connection and charging while playing, black, compact.",
+          "meta_keywords": "Nintendo Switch dock, Nintendo Switch docking station, Switch dock, Switch charging dock, Nintendo Switch",
+          "meta_title": "Docking Station Compatible with Nintendo Switch – TV Connection and Charging",
+          "name": "Docking Station Compatible with Nintendo Switch – TV Connection and Charging",
+          "short_description": "A handy, high-performing docking station for Nintendo Switch that connects it to your TV in seconds and charges it while you play, for comfortable big-screen gaming."
+        },
+        "fr": {
+          "description": "Profitez pleinement de votre console avec cette station d'accueil pratique et performante. Connectez votre Nintendo Switch à votre téléviseur en quelques secondes, rechargez votre console tout en jouant et profitez d'une expérience de jeu confortable sur grand écran.\n\nCaractéristiques :\n- Produit : station d'accueil pour console\n- Compatibilité : Nintendo Switch\n- Connectique : HDMI, USB, alimentation\n- Fonction principale : connexion TV et recharge\n- Couleur : noir\n- Design : compact et discret\n- Utilisation : maison, bureau, voyage",
+          "meta_description": "Station d'accueil compatible Nintendo Switch, connectique HDMI et USB, connexion TV et recharge en jouant, noire, compacte.",
+          "meta_keywords": "station accueil Nintendo Switch, dock Nintendo Switch, station Switch, dock recharge Switch, Nintendo Switch",
+          "meta_title": "Station d'Accueil Compatible Nintendo Switch – Connexion TV et Recharge",
+          "name": "Station d'Accueil Compatible Nintendo Switch – Connexion TV et Recharge",
+          "short_description": "Une station d'accueil pratique et performante pour Nintendo Switch, qui la connecte au téléviseur en quelques secondes et la recharge en jouant, pour un jeu confortable sur grand écran."
+        }
+      },
+      "sku": "doshift-82709"
+    },
+    {
+      "doshift_id": 82315,
+      "locales": {
+        "ar": {
+          "description": "نظّم مطبخك بأناقة مع منظم التوابل Baroness المكوّن من 12 قطعة. تصميمه العصري والمدمج يتيح لك إبقاء كل توابلك في متناول اليد، مع إضافة لمسة راقية إلى مساحة مطبخك.\n\nالمواصفات:\n- العلامة: Baroness\n- المنتج: منظم توابل جداري\n- عدد العلب: 12 علبة\n- الاستعمال: مطبخ / تنظيم\n- المادة: بلاستيك مقاوم\n- اللون: أسود وأبيض\n- التركيب: جداري\n- التنظيف: سهل التنظيف",
+          "meta_description": "منظم توابل Baroness من 12 قطعة، 12 علبة توابل، تركيب جداري، بلاستيك مقاوم، أسود وأبيض، سهل التنظيف.",
+          "meta_keywords": "منظم توابل, علب توابل, رف توابل, Baroness, تنظيم المطبخ",
+          "meta_title": "منظم توابل Baroness من 12 قطعة – 12 علبة توابل",
+          "name": "منظم توابل Baroness من 12 قطعة – 12 علبة توابل",
+          "short_description": "منظم توابل Baroness من 12 قطعة بتصميم عصري ومدمج، يبقي كل توابلك في متناول اليد ويضفي لمسة راقية على مطبخك."
+        },
+        "en": {
+          "description": "Organise your kitchen elegantly with the Baroness 12-piece spice storage set. Its modern, compact design keeps all your spices within easy reach while adding a refined touch to your kitchen space.\n\nSpecifications:\n- Brand: Baroness\n- Product: wall-mounted spice storage\n- Number of jars: 12 jars\n- Use: kitchen / organisation\n- Material: resistant plastic\n- Colour: black and white\n- Installation: wall-mounted\n- Cleaning: easy to clean",
+          "meta_description": "Baroness 12-piece spice storage set, 12 spice jars, wall-mounted, resistant plastic, black and white, easy to clean.",
+          "meta_keywords": "spice storage, spice jars, spice rack, Baroness, kitchen organisation",
+          "meta_title": "Baroness 12-Piece Spice Storage – 12 Spice Jars",
+          "name": "Baroness 12-Piece Spice Storage – 12 Spice Jars",
+          "short_description": "A Baroness 12-piece spice storage set with a modern, compact design that keeps all your spices within reach and adds a refined touch to your kitchen."
+        },
+        "fr": {
+          "description": "Organisez votre cuisine avec élégance grâce au rangement à épices Baroness 12 pièces. Son design moderne et compact permet de garder toutes vos épices à portée de main tout en apportant une touche raffinée à votre espace cuisine.\n\nCaractéristiques :\n- Marque : Baroness\n- Type : rangement à épices mural\n- Nombre de pots : 12 pots\n- Utilisation : cuisine / organisation\n- Matière : plastique résistant\n- Couleur : noir et blanc\n- Installation : murale\n- Entretien : facile à nettoyer",
+          "meta_description": "Rangement à épices Baroness 12 pièces, 12 pots à épices, installation murale, plastique résistant, noir et blanc, facile à nettoyer.",
+          "meta_keywords": "rangement épices, pots à épices, étagère épices, Baroness, organisation cuisine",
+          "meta_title": "Baroness Rangement 12 Pièces – 12 Pots à Épices",
+          "name": "Baroness Rangement 12 Pièces – 12 Pots à Épices",
+          "short_description": "Un rangement à épices Baroness 12 pièces au design moderne et compact, qui garde toutes vos épices à portée de main et apporte une touche raffinée à votre cuisine."
+        }
+      },
+      "sku": "doshift-82315"
+    },
+    {
+      "doshift_id": 80508,
+      "locales": {
+        "ar": {
+          "description": "تخلّص من البعوض بفعالية مع الاستمتاع ببيئة هادئة ومريحة، بفضل مصباح طارد البعوض الذكي هذا بقوة شفط قوية. تصميمه العصري مع الضوء البنفسجي يجذب الحشرات لحماية مثالية في البيت أو المكتب أو أثناء التخييم.\n\nالمواصفات:\n- المنتج: مصباح طارد للبعوض USB\n- التقنية: شفط + ضوء UV\n- التغذية: USB\n- مدة التشغيل: حتى 60 ساعة\n- التشغيل: صامت\n- الاستعمال: داخلي / خارجي\n- اللون: أبيض ووردي\n- التنظيف: وعاء تجميع قابل للإزالة",
+          "meta_description": "مصباح طارد للبعوض Starry Sky USB، شفط + ضوء UV، تشغيل صامت، حتى 60 ساعة، أبيض ووردي، للبيت والمكتب والتخييم.",
+          "meta_keywords": "مصباح طارد البعوض, مصباح بعوض USB, طارد بعوض, Starry Sky, مصباح UV",
+          "meta_title": "مصباح طارد للبعوض Starry Sky USB – شفط + ضوء UV",
+          "name": "مصباح طارد للبعوض Starry Sky USB – شفط + ضوء UV",
+          "short_description": "مصباح طارد للبعوض ذكي بقوة شفط قوية وضوء بنفسجي، يعمل بصمت حتى 60 ساعة، لحماية البيت والمكتب وأثناء التخييم."
+        },
+        "en": {
+          "description": "Get rid of mosquitoes effectively while enjoying a calm, comfortable environment, thanks to this smart anti-mosquito lamp with powerful suction. Its modern design with violet light attracts insects for ideal protection at home, in the office or while camping.\n\nSpecifications:\n- Product: USB anti-mosquito lamp\n- Technology: suction plus UV light\n- Power supply: USB\n- Battery life: up to 60 hours\n- Operation: silent\n- Use: indoor / outdoor\n- Colour: white and pink\n- Cleaning: removable collection tray",
+          "meta_description": "Starry Sky USB anti-mosquito lamp, suction plus UV light, silent operation, up to 60 hours, white and pink, for home, office and camping.",
+          "meta_keywords": "anti-mosquito lamp, USB mosquito lamp, mosquito trap lamp, Starry Sky, UV lamp",
+          "meta_title": "Starry Sky USB Anti-Mosquito Lamp – Suction plus UV Light",
+          "name": "Starry Sky USB Anti-Mosquito Lamp – Suction plus UV Light",
+          "short_description": "A smart anti-mosquito lamp with powerful suction and violet light, silent for up to 60 hours, for protection at home, in the office or while camping."
+        },
+        "fr": {
+          "description": "Éliminez efficacement les moustiques tout en profitant d'un environnement calme et confortable grâce à cette lampe anti-moustique intelligente à aspiration puissante. Son design moderne avec lumière violette attire les insectes pour une protection optimale à la maison, au bureau ou en camping.\n\nCaractéristiques :\n- Type : lampe anti-moustique USB\n- Technologie : aspiration + lumière UV\n- Alimentation : USB\n- Autonomie : jusqu'à 60 h\n- Fonctionnement : silencieux\n- Utilisation : intérieur / extérieur\n- Couleur : blanc et rose\n- Nettoyage : bac collecteur amovible",
+          "meta_description": "Lampe anti-moustique Starry Sky USB, aspiration + lumière UV, fonctionnement silencieux, jusqu'à 60 h, blanc et rose, pour maison, bureau et camping.",
+          "meta_keywords": "lampe anti-moustique, lampe moustique USB, piège moustiques, Starry Sky, lampe UV",
+          "meta_title": "Lampe Anti-Moustique Starry Sky USB – Aspiration + Lumière UV",
+          "name": "Lampe Anti-Moustique Starry Sky USB – Aspiration + Lumière UV",
+          "short_description": "Une lampe anti-moustique intelligente à aspiration puissante et lumière violette, silencieuse jusqu'à 60 h, pour protéger la maison, le bureau ou le camping."
+        }
+      },
+      "sku": "doshift-80508"
+    },
+    {
+      "doshift_id": 80353,
+      "locales": {
+        "ar": {
+          "description": "استمتع بهواء أكثر انتعاشا وراحة مع مرطب الهواء USB المدمج هذا بتصميمه العصري. مثالي للمكتب أو غرفة النوم أو السيارة أو الصالون، ينشر رذاذا ناعما صامتا مع خلق أجواء مريحة بإضاءته LED متعددة الألوان.\n\nشكله العملي والأنيق يندمج تماما في كل المساحات لتحسين راحتك اليومية.\n\nالمواصفات:\n- المنتج: مرطب هواء USB\n- النوع: موزع عطر ومرطب هواء\n- الإضاءة: LED RGB متعددة الألوان\n- التغذية: USB\n- الاستعمال: بيت، مكتب، سيارة\n- الوظيفة: ترطيب ونشر العطر\n- مستوى الصوت: منخفض / صامت\n- التصميم: مدمج وعصري\n- اللون: أبيض",
+          "meta_description": "مرطب هواء USB Aroma بإضاءة LED RGB، مدمج وعصري، أبيض، ينشر رذاذا ناعما صامتا، للبيت والمكتب والسيارة.",
+          "meta_keywords": "مرطب هواء, مرطب USB, موزع عطر, LED RGB, مرطب هواء USB",
+          "meta_title": "مرطب هواء USB Aroma بإضاءة LED RGB",
+          "name": "مرطب هواء USB Aroma بإضاءة LED RGB",
+          "short_description": "مرطب هواء USB مدمج بتصميم عصري، ينشر رذاذا ناعما صامتا مع إضاءة LED متعددة الألوان، مثالي للمكتب وغرفة النوم والسيارة والصالون."
+        },
+        "en": {
+          "description": "Enjoy fresher, more pleasant air with this compact USB humidifier with a modern design. Ideal for the office, bedroom, car or living room, it diffuses a fine, silent mist while creating a relaxing atmosphere with its multicolour LED lighting.\n\nIts handy, elegant format fits perfectly into any space to improve your everyday comfort.\n\nSpecifications:\n- Product: USB air humidifier\n- Type: aroma diffuser and humidifier\n- Lighting: multicolour RGB LED\n- Power supply: USB\n- Use: home, office, car\n- Function: humidifying and aroma diffusion\n- Noise level: low / silent\n- Design: compact and modern\n- Colour: white",
+          "meta_description": "USB Aroma air humidifier with RGB LED lighting, compact and modern, white, fine silent mist, for home, office and car.",
+          "meta_keywords": "air humidifier, USB humidifier, aroma diffuser, RGB LED, USB air humidifier",
+          "meta_title": "USB Aroma Air Humidifier with RGB LED Lighting",
+          "name": "USB Aroma Air Humidifier with RGB LED Lighting",
+          "short_description": "A compact USB air humidifier with a modern design, diffusing a fine silent mist with multicolour LED lighting, ideal for the office, bedroom, car and living room."
+        },
+        "fr": {
+          "description": "Profitez d'un air plus frais et plus agréable grâce à cet humidificateur USB compact au design moderne. Idéal pour le bureau, la chambre, la voiture ou le salon, il diffuse une fine brume silencieuse tout en créant une ambiance relaxante avec son éclairage LED multicolore.\n\nSon format pratique et élégant s'intègre parfaitement dans tous les espaces pour améliorer votre confort au quotidien.\n\nCaractéristiques :\n- Produit : humidificateur d'air USB\n- Type : diffuseur d'arôme et humidificateur\n- Éclairage : LED RGB multicolore\n- Alimentation : USB\n- Utilisation : maison, bureau, voiture\n- Fonction : humidification et diffusion d'arôme\n- Niveau sonore : faible / silencieux\n- Design : compact et moderne\n- Couleur : blanc",
+          "meta_description": "Humidificateur d'air USB Aroma avec éclairage LED RGB, compact et moderne, blanc, fine brume silencieuse, pour maison, bureau et voiture.",
+          "meta_keywords": "humidificateur air, humidificateur USB, diffuseur arôme, LED RGB, humidificateur air USB",
+          "meta_title": "Humidificateur d'Air USB Aroma LED RGB",
+          "name": "Humidificateur d'Air USB Aroma LED RGB",
+          "short_description": "Un humidificateur USB compact au design moderne, qui diffuse une fine brume silencieuse avec éclairage LED multicolore, idéal pour le bureau, la chambre, la voiture et le salon."
+        }
+      },
+      "sku": "doshift-80353"
+    },
+    {
+      "doshift_id": 80165,
+      "locales": {
+        "ar": {
+          "description": "استمتع بداخل أكثر راحة مع مروحة السقف 2 في 1 هذه، التي تجمع بين التهوية وإضاءة LED في جهاز واحد. حجمها المدمج يتيح تركيبها مباشرة على مقبس B22 ذي الحراب، مثل مصباح عادي، دون تركيب معقد.\n\nبفضل جهاز التحكم عن بعد، يمكنك ضبط التهوية والإضاءة عن بعد بسهولة. سرعات تهوية متعددة و3 درجات لون للضوء تتيح لك تكييف الأجواء حسب احتياجاتك، بينما يسهّل المؤقت 1 ساعة / 2 ساعة / 4 ساعات استعماله اليومي.\n\nمثالي للصالون أو غرفة النوم أو المطبخ أو المكتب أو الممر، وهو حل عملي للاستمتاع في الوقت نفسه بإضاءة لطيفة وتدفق هواء فعال.\n\nالمواصفات:\n- المنتج: مروحة سقف مع إضاءة LED\n- الوظيفة: تهوية + إضاءة 2 في 1\n- المقبس: B22 ذو حراب\n- اللون: أبيض\n- التحكم: جهاز تحكم عن بعد مرفق\n- سرعات التهوية: 3 مستويات\n- الإضاءة: LED مدمج\n- ألوان الإضاءة: 3 درجات\n- المؤقت: 1 ساعة / 2 ساعة / 4 ساعات\n- التركيب: على مقبس متوافق B22\n- الاستعمال: صالون، غرفة نوم، مطبخ، مكتب، ممر\n- محتوى العلبة: مروحة سقف LED + جهاز تحكم عن بعد",
+          "meta_description": "مروحة سقف LED 2 في 1 مع جهاز تحكم عن بعد، مقبس B22، 3 سرعات و3 درجات إضاءة ومؤقت 1 / 2 / 4 ساعات، بيضاء.",
+          "meta_keywords": "مروحة سقف, مروحة سقف LED, مروحة B22, مروحة مع جهاز تحكم, إضاءة LED",
+          "meta_title": "مروحة سقف LED 2 في 1 مع جهاز تحكم عن بعد – مقبس B22",
+          "name": "مروحة سقف LED 2 في 1 مع جهاز تحكم عن بعد – مقبس B22",
+          "short_description": "مروحة سقف 2 في 1 تجمع بين التهوية وإضاءة LED، تُركب مباشرة على مقبس B22، مع جهاز تحكم عن بعد و3 سرعات و3 درجات إضاءة ومؤقت."
+        },
+        "en": {
+          "description": "Enjoy a more comfortable interior with this 2-in-1 ceiling fan, combining ventilation and LED lighting in a single device. Its compact format lets you install it directly on a B22 bayonet socket, like a standard bulb, with no complex installation.\n\nThanks to its remote control, you can easily adjust ventilation and lighting from a distance. Several ventilation speeds and 3 light tones let you adapt the atmosphere to your needs, while the 1 h / 2 h / 4 h timer makes daily use easier.\n\nIdeal for the living room, bedroom, kitchen, office or hallway, it is a handy solution for enjoying pleasant lighting and effective air circulation at the same time.\n\nSpecifications:\n- Product: ceiling fan with LED lighting\n- Function: ventilation plus lighting, 2-in-1\n- Socket: B22 bayonet\n- Colour: white\n- Control: remote control included\n- Ventilation speeds: 3 levels\n- Lighting: built-in LED\n- Light colours: 3 tones\n- Timer: 1 h / 2 h / 4 h\n- Installation: on a compatible B22 socket\n- Use: living room, bedroom, kitchen, office, hallway\n- Pack contents: LED ceiling fan plus remote control",
+          "meta_description": "2-in-1 LED ceiling fan with remote control, B22 socket, 3 speeds, 3 light tones and 1 / 2 / 4 hour timer, white.",
+          "meta_keywords": "ceiling fan, LED ceiling fan, B22 fan, fan with remote control, LED lighting",
+          "meta_title": "2-in-1 LED Ceiling Fan with Remote Control – B22 Socket",
+          "name": "2-in-1 LED Ceiling Fan with Remote Control – B22 Socket",
+          "short_description": "A 2-in-1 ceiling fan combining ventilation and LED lighting, fitting directly on a B22 socket, with remote control, 3 speeds, 3 light tones and a timer."
+        },
+        "fr": {
+          "description": "Profitez d'un intérieur plus confortable avec ce ventilateur plafonnier 2-en-1, combinant ventilation et éclairage LED dans un seul appareil. Son format compact permet de l'installer directement sur une douille B22 à baïonnette, comme une ampoule classique, sans installation complexe.\n\nGrâce à sa télécommande, vous pouvez régler facilement la ventilation et l'éclairage à distance. Plusieurs vitesses de ventilation ainsi que 3 tonalités de lumière permettent d'adapter l'ambiance selon vos besoins, tandis que la minuterie 1 h / 2 h / 4 h facilite son utilisation au quotidien.\n\nIdéal pour le salon, la chambre, la cuisine, le bureau ou le couloir, il constitue une solution pratique pour profiter simultanément d'un éclairage agréable et d'une circulation d'air efficace.\n\nCaractéristiques :\n- Type de produit : ventilateur plafonnier avec éclairage LED\n- Fonction : ventilation + éclairage 2-en-1\n- Culot : B22 à baïonnette\n- Couleur : blanc\n- Commande : télécommande incluse\n- Vitesses de ventilation : 3 niveaux\n- Éclairage : LED intégré\n- Couleurs d'éclairage : 3 tonalités\n- Minuterie : 1 h / 2 h / 4 h\n- Installation : sur douille compatible B22\n- Utilisation : salon, chambre, cuisine, bureau, couloir\n- Contenu du pack : ventilateur plafonnier LED + télécommande",
+          "meta_description": "Ventilateur plafonnier LED 2-en-1 avec télécommande, culot B22, 3 vitesses, 3 tonalités de lumière et minuterie 1 h / 2 h / 4 h, blanc.",
+          "meta_keywords": "ventilateur plafonnier, ventilateur plafonnier LED, ventilateur B22, ventilateur télécommande, éclairage LED",
+          "meta_title": "Ventilateur Plafonnier LED 2-en-1 avec Télécommande – Culot B22",
+          "name": "Ventilateur Plafonnier LED 2-en-1 avec Télécommande – Culot B22",
+          "short_description": "Un ventilateur plafonnier 2-en-1 combinant ventilation et éclairage LED, qui s'installe directement sur une douille B22, avec télécommande, 3 vitesses, 3 tonalités et minuterie."
+        }
+      },
+      "sku": "doshift-80165"
+    },
+    {
+      "doshift_id": 79868,
+      "locales": {
+        "ar": {
+          "description": "سجّل فيديوهاتك بتكتم مع كاميرا الجسم الصغيرة L12 Mini Body Camera WiFi. مدمجة وخفيفة وسهلة الحمل، توفر جودة فيديو Full HD 1080P مثالية للأمن أو العمل أو الرياضة أو التنقلات اليومية.\n\nبفضل اتصال WiFi المدمج، يمكنك عرض تسجيلاتك ونقلها بسهولة من هاتفك الذكي. رؤيتها الليلية تتيح التقاط صور واضحة حتى في الأماكن المظلمة، بينما يضمن شكلها المحمول مع المشبك استعمالا عمليا ومريحا.\n\nالمواصفات:\n- الموديل: L12\n- النوع: كاميرا جسم صغيرة WiFi\n- دقة الفيديو: 1080P Full HD\n- الاتصال: WiFi\n- الرؤية الليلية: نعم\n- الوظائف: فيديو، صوت، صورة\n- الكشف: كشف الحركة Motion Detection\n- التثبيت: مشبك محمول\n- الاستعمال: محمول / يُرتدى\n- اللون: أسود",
+          "meta_description": "كاميرا جسم صغيرة L12 Mini Body Camera WiFi، فيديو Full HD 1080P، رؤية ليلية، كشف الحركة، مشبك محمول، سوداء.",
+          "meta_keywords": "كاميرا جسم, كاميرا L12, كاميرا WiFi, كاميرا 1080P, رؤية ليلية",
+          "meta_title": "كاميرا جسم صغيرة L12 Mini Body Camera WiFi – فيديو 1080P ورؤية ليلية",
+          "name": "كاميرا جسم صغيرة L12 Mini Body Camera WiFi – فيديو 1080P ورؤية ليلية",
+          "short_description": "كاميرا جسم صغيرة L12 Mini Body Camera WiFi، مدمجة وخفيفة، بجودة فيديو Full HD 1080P ورؤية ليلية، مثالية للأمن والعمل والرياضة والتنقلات اليومية."
+        },
+        "en": {
+          "description": "Record your videos discreetly with the L12 Mini Body Camera WiFi. Compact, light and easy to wear, it offers Full HD 1080P video quality ideal for security, work, sport or everyday travel.\n\nThanks to its built-in WiFi connection, you can easily view and transfer your recordings from your smartphone. Its night vision lets you capture clear images even in dark environments, while its portable clip-on format ensures handy, comfortable use.\n\nSpecifications:\n- Model: L12\n- Type: mini WiFi body camera\n- Video resolution: 1080P Full HD\n- Connectivity: WiFi\n- Night vision: yes\n- Functions: video, audio, photo\n- Detection: Motion Detection\n- Mounting: portable clip\n- Use: portable / wearable\n- Colour: black",
+          "meta_description": "L12 Mini Body Camera WiFi, Full HD 1080P video, night vision, Motion Detection, portable clip, black.",
+          "meta_keywords": "body camera, L12 camera, WiFi camera, 1080P camera, night vision",
+          "meta_title": "L12 Mini Body Camera WiFi Video Recorder 1080P – Night Vision",
+          "name": "L12 Mini Body Camera WiFi Video Recorder 1080P – Night Vision",
+          "short_description": "A compact, light L12 Mini Body Camera WiFi with Full HD 1080P video quality and night vision, ideal for security, work, sport or everyday travel."
+        },
+        "fr": {
+          "description": "Enregistrez vos vidéos en toute discrétion avec la caméra corporelle L12 Mini Body Camera WiFi. Compacte, légère et facile à porter, elle offre une qualité vidéo Full HD 1080P idéale pour la sécurité, le travail, le sport ou les déplacements quotidiens.\n\nGrâce à sa connexion WiFi intégrée, visualisez et transférez facilement vos enregistrements depuis votre smartphone. Sa vision nocturne permet de capturer des images claires même dans des environnements sombres, tandis que son format portable avec clip assure une utilisation pratique et confortable.\n\nCaractéristiques :\n- Modèle : L12\n- Type : mini body camera WiFi\n- Résolution vidéo : 1080P Full HD\n- Connectivité : WiFi\n- Vision nocturne : oui\n- Fonctions : vidéo, audio, photo\n- Détection : Motion Detection\n- Fixation : clip portable\n- Utilisation : portable / wearable\n- Couleur : noir",
+          "meta_description": "Caméra corporelle L12 Mini Body Camera WiFi, vidéo Full HD 1080P, vision nocturne, Motion Detection, clip portable, noire.",
+          "meta_keywords": "caméra corporelle, caméra L12, caméra WiFi, caméra 1080P, vision nocturne",
+          "meta_title": "L12 Mini Body Camera WiFi Video Recorder 1080P – Vision Nocturne",
+          "name": "L12 Mini Body Camera WiFi Video Recorder 1080P – Vision Nocturne",
+          "short_description": "Une caméra corporelle compacte et légère L12 Mini Body Camera WiFi, avec qualité vidéo Full HD 1080P et vision nocturne, idéale pour la sécurité, le travail, le sport ou les déplacements quotidiens."
+        }
+      },
+      "sku": "doshift-79868"
+    },
+    {
+      "doshift_id": 79828,
+      "locales": {
+        "ar": {
+          "description": "سجّل بتكتم بجودة Full HD في كل مكان.\n\nمدمجة وخفيفة وسهلة الحمل، كاميرا التجسس الصغيرة Mini L13 Full HD 1080P مثالية لالتقاط الفيديو والصور بتكتم كبير. بفضل عدستها الدوارة بزاوية 180 درجة ورؤيتها الليلية المدمجة وبطاريتها طويلة المدة، ترافقك في كل أنشطتك اليومية والرياضية والمهنية.\n\nالمواصفات:\n- المنتج: كاميرا تجسس صغيرة Mini L13\n- دقة الفيديو: Full HD 1080P\n- زاوية الدوران: 180 درجة\n- الإضاءة: 4 مصابيح LED مدمجة\n- الرؤية الليلية: نعم\n- البطارية: 1200mAh قابلة لإعادة الشحن\n- مدة التشغيل: حتى 6 ساعات\n- مدة الشحن: حوالي 3 ساعات\n- التخزين: يدعم بطاقة micro SD حتى 128GB\n- الوظائف: فيديو، صورة، صوت\n- الشاشة: 1.3 بوصة\n- التثبيت: مشبك مدمج\n- اللون: أسود",
+          "meta_description": "كاميرا تجسس صغيرة Mini L13 Full HD 1080P، عدسة دوارة 180 درجة، رؤية ليلية، بطارية 1200mAh حتى 6 ساعات، شاشة 1.3 بوصة، تخزين micro SD حتى 128GB.",
+          "meta_keywords": "كاميرا تجسس, كاميرا Mini L13, كاميرا 1080P, رؤية ليلية, كاميرا صغيرة",
+          "meta_title": "كاميرا تجسس صغيرة Mini L13 Full HD 1080P",
+          "name": "كاميرا تجسس صغيرة Mini L13 Full HD 1080P",
+          "short_description": "كاميرا تجسس صغيرة Mini L13 Full HD 1080P، مدمجة وخفيفة، بعدسة دوارة 180 درجة ورؤية ليلية وبطارية حتى 6 ساعات، لتسجيل الفيديو والصور بتكتم."
+        },
+        "en": {
+          "description": "Record discreetly in Full HD everywhere.\n\nCompact, light and easy to carry, the Mini L13 Full HD 1080P spy camera is ideal for capturing video and photos with great discretion. With its 180-degree rotating lens, built-in night vision and long-life battery, it accompanies you in all your everyday, sporting and professional activities.\n\nSpecifications:\n- Product: Mini L13 spy camera\n- Video resolution: Full HD 1080P\n- Rotation angle: 180 degrees\n- Lighting: 4 built-in LEDs\n- Night vision: yes\n- Battery: 1200mAh rechargeable\n- Battery life: up to 6 hours\n- Charging time: about 3 hours\n- Storage: micro SD support up to 128GB\n- Functions: video, photo, audio\n- Screen: 1.3 inches\n- Mounting: built-in clip\n- Colour: black",
+          "meta_description": "Mini L13 Full HD 1080P spy camera, 180-degree rotating lens, night vision, 1200mAh battery up to 6 hours, 1.3 inch screen, micro SD up to 128GB.",
+          "meta_keywords": "spy camera, Mini L13 camera, 1080P camera, night vision, mini camera",
+          "meta_title": "Mini L13 Spy Camera Full HD 1080P",
+          "name": "Mini L13 Spy Camera Full HD 1080P",
+          "short_description": "A compact, light Mini L13 Full HD 1080P spy camera with a 180-degree rotating lens, night vision and up to 6 hours of battery, for discreet video and photo recording."
+        },
+        "fr": {
+          "description": "Enregistrez discrètement en Full HD partout.\n\nCompacte, légère et facile à transporter, la caméra espion Mini L13 Full HD 1080P est idéale pour capturer vidéos et photos avec une grande discrétion. Grâce à son objectif rotatif à 180°, sa vision nocturne intégrée et sa batterie longue durée, elle vous accompagne dans toutes vos activités quotidiennes, sportives ou professionnelles.\n\nCaractéristiques :\n- Produit : caméra espion Mini L13\n- Résolution vidéo : Full HD 1080P\n- Angle de rotation : 180°\n- Éclairage : 4 LEDs intégrées\n- Vision nocturne : oui\n- Batterie : 1200mAh rechargeable\n- Autonomie : jusqu'à 6 heures\n- Temps de charge : environ 3 heures\n- Stockage : support micro SD jusqu'à 128GB\n- Fonctions : vidéo, photo, audio\n- Écran : 1,3 pouce\n- Fixation : clip intégré\n- Couleur : noir",
+          "meta_description": "Caméra espion Mini L13 Full HD 1080P, objectif rotatif à 180°, vision nocturne, batterie 1200mAh jusqu'à 6 heures, écran 1,3 pouce, micro SD jusqu'à 128GB.",
+          "meta_keywords": "caméra espion, caméra Mini L13, caméra 1080P, vision nocturne, mini caméra",
+          "meta_title": "Caméra Espion Mini L13 Full HD 1080P",
+          "name": "Caméra Espion Mini L13 Full HD 1080P",
+          "short_description": "Une caméra espion compacte et légère Mini L13 Full HD 1080P, avec objectif rotatif à 180°, vision nocturne et batterie jusqu'à 6 heures, pour enregistrer vidéos et photos discrètement."
+        }
+      },
+      "sku": "doshift-79828"
+    },
+    {
+      "doshift_id": 79837,
+      "locales": {
+        "ar": {
+          "description": "وثّق تنقلاتك وتدخلاتك وأنشطتك اليومية مع كاميرا الجسم المدمجة والعملية هذه. سهلة التثبيت بفضل تصميمها مع المشبك، ترافق بشكل مثالي أعوان الأمن والموزعين وراكبي الدراجات والرياضيين أو أي شخص يريد تسجيل رحلاته بكل بساطة.\n\nشكلها المحمول يتيح استعمالا دون استخدام اليدين، بينما يوفر فيديو Full HD صورا واضحة ومفصلة. بفضل الرؤية الليلية بالأشعة تحت الحمراء وتقليل الضوضاء، تبقى مفيدة حتى في ظروف الإضاءة المنخفضة أو في الأماكن المزدحمة.\n\nالمواصفات:\n- النوع: كاميرا جسم / كاميرا محمولة\n- الموديل: L9\n- الفيديو: Full HD\n- الرؤية الليلية: بالأشعة تحت الحمراء\n- الصوت: تقليل الضوضاء\n- التثبيت: تصميم مع مشبك\n- البطارية: بطارية داخلية\n- الاستعمال: أمن، توصيل، رياضة، تنقلات، استعمال يومي\n- الميزة: مدمجة وعملية وسهلة الحمل",
+          "meta_description": "كاميرا جسم L9، فيديو Full HD، رؤية ليلية بالأشعة تحت الحمراء، تقليل الضوضاء، مشبك، بطارية داخلية، للأمن والتوصيل والرياضة والتنقلات.",
+          "meta_keywords": "كاميرا جسم, كاميرا L9, كاميرا محمولة, كاميرا Full HD, رؤية ليلية",
+          "meta_title": "كاميرا جسم L9 – فيديو Full HD ورؤية ليلية بالأشعة تحت الحمراء",
+          "name": "كاميرا جسم L9 – فيديو Full HD ورؤية ليلية بالأشعة تحت الحمراء",
+          "short_description": "كاميرا جسم مدمجة وعملية L9 بفيديو Full HD ورؤية ليلية بالأشعة تحت الحمراء وتقليل الضوضاء، مثالية للأمن والتوصيل والرياضة والتنقلات اليومية."
+        },
+        "en": {
+          "description": "Capture your journeys, interventions or everyday activities with this compact, handy body camera. Easy to attach thanks to its clip design, it perfectly accompanies security staff, couriers, cyclists, sportspeople or anyone wanting to record their trips simply.\n\nIts portable format allows hands-free use, while Full HD video offers clear, detailed images. With infrared night vision and noise reduction, it stays useful even in low-light conditions or busy environments.\n\nSpecifications:\n- Type: body camera / wearable camera\n- Model: L9\n- Video: Full HD\n- Night vision: infrared\n- Audio: noise reduction\n- Mounting: clip design\n- Battery: internal battery\n- Use: security, delivery, sport, travel, everyday use\n- Advantage: compact, handy and easy to wear",
+          "meta_description": "L9 body camera, Full HD video, infrared night vision, noise reduction, clip, internal battery, for security, delivery, sport and travel.",
+          "meta_keywords": "body camera, L9 camera, wearable camera, Full HD camera, night vision",
+          "meta_title": "L9 Body Camera – Full HD Video and Infrared Night Vision",
+          "name": "L9 Body Camera – Full HD Video and Infrared Night Vision",
+          "short_description": "A compact, handy L9 body camera with Full HD video, infrared night vision and noise reduction, ideal for security, delivery, sport and everyday travel."
+        },
+        "fr": {
+          "description": "Capturez vos déplacements, interventions ou activités quotidiennes avec cette caméra piéton compacte et pratique. Facile à fixer grâce à son design avec clip, elle accompagne parfaitement les agents de sécurité, livreurs, cyclistes, sportifs ou toute personne souhaitant enregistrer ses trajets en toute simplicité.\n\nSon format portable permet une utilisation mains libres, tandis que la vidéo Full HD offre des images nettes et détaillées. Grâce à la vision nocturne infrarouge et à la réduction du bruit, elle reste utile même dans des conditions de faible luminosité ou dans des environnements animés.\n\nCaractéristiques :\n- Type : caméra piéton / body camera\n- Modèle : L9\n- Vidéo : Full HD\n- Vision nocturne : infrarouge\n- Audio : réduction du bruit\n- Fixation : design avec clip\n- Batterie : batterie interne\n- Utilisation : sécurité, livraison, sport, déplacements, usage quotidien\n- Avantage : compacte, pratique et facile à porter",
+          "meta_description": "Caméra piéton L9, vidéo Full HD, vision nocturne infrarouge, réduction du bruit, clip, batterie interne, pour sécurité, livraison, sport et déplacements.",
+          "meta_keywords": "caméra piéton, caméra L9, caméra portable, caméra Full HD, vision nocturne",
+          "meta_title": "Caméra Piéton L9 – Vidéo Full HD et Vision Nocturne Infrarouge",
+          "name": "Caméra Piéton L9 – Vidéo Full HD et Vision Nocturne Infrarouge",
+          "short_description": "Une caméra piéton compacte et pratique L9 avec vidéo Full HD, vision nocturne infrarouge et réduction du bruit, idéale pour la sécurité, la livraison, le sport et les déplacements quotidiens."
+        }
+      },
+      "sku": "doshift-79837"
+    },
+    {
+      "doshift_id": 79807,
+      "locales": {
+        "ar": {
+          "description": "حافظ على طعامك طازجا لفترة أطول مع هذه العلب الشفافة محكمة الإغلاق، العملية والأنيقة. مثالية للثلاجة والوجبات المحضرة والفواكه والخضار والوجبات الخفيفة وبقايا الطعام، فهي توفر إغلاقا آمنا مانعا للتسرب وتنظيما مثاليا في مطبخك.\n\nتصميمها الشفاف يتيح لك رؤية المحتوى بسرعة، بينما تتكيف أحجامها المختلفة مع جميع احتياجاتك اليومية. وهي قابلة للتكديس لتوفير المساحة.\n\nالمواصفات:\n- النوع: علب حفظ طعام محكمة الإغلاق\n- المادة: بلاستيك غذائي بدون BPA\n- اللون: شفاف مع مشابك بيضاء\n- الإغلاق: محكم ومانع للتسرب\n- الاستعمال: المطبخ، الثلاجة، تنظيم الطعام\n- التوافق: الثلاجة، غسالة الصحون\n- الميزة: قابلة للتكديس وتوفر المساحة\n- عدد الأحجام: 3 أحجام مختلفة",
+          "meta_description": "علب شفافة محكمة الإغلاق لحفظ الطعام، بلاستيك غذائي بدون BPA، مانعة للتسرب، قابلة للتكديس، 3 أحجام مختلفة، للثلاجة والمطبخ.",
+          "meta_keywords": "علب حفظ طعام, علب محكمة الإغلاق, علب شفافة, تنظيم المطبخ, علب ثلاجة",
+          "meta_title": "علب محكمة الإغلاق لحفظ الطعام – شفافة – 3 أحجام",
+          "name": "علب محكمة الإغلاق لحفظ الطعام – شفافة – 3 أحجام",
+          "short_description": "علب شفافة محكمة الإغلاق، عملية وأنيقة، تحفظ طعامك لفترة أطول في الثلاجة وتنظم مطبخك."
+        },
+        "en": {
+          "description": "Keep your food fresh for longer with these transparent airtight boxes, practical and elegant. Ideal for the fridge, prepared meals, fruit, vegetables, snacks or leftovers, they offer a secure leak-proof seal and optimised storage in your kitchen.\n\nTheir transparent design lets you see the contents at a glance, while the different sizes adapt perfectly to all your everyday needs. They are stackable to save space.\n\nSpecifications:\n- Type: airtight food storage boxes\n- Material: BPA-free food-grade plastic\n- Colour: transparent with white clips\n- Seal: airtight, leak-proof\n- Use: kitchen, fridge, food organisation\n- Compatible with: fridge, dishwasher\n- Benefit: stackable and space-saving\n- Number of sizes: 3 different sizes",
+          "meta_description": "Transparent airtight food storage boxes, BPA-free food-grade plastic, leak-proof seal, stackable, 3 different sizes, for the fridge and kitchen.",
+          "meta_keywords": "food storage boxes, airtight boxes, transparent storage boxes, kitchen organisation, fridge boxes",
+          "meta_title": "Airtight Food Storage Boxes – Transparent – 3 Sizes",
+          "name": "Airtight Food Storage Boxes – Transparent – 3 Sizes",
+          "short_description": "Transparent, practical and elegant airtight boxes to keep your food fresh for longer in the fridge and organise your kitchen."
+        },
+        "fr": {
+          "description": "Conservez vos aliments plus longtemps grâce à ces boîtes hermétiques transparentes, pratiques et élégantes. Idéales pour le réfrigérateur, les repas préparés, les fruits, légumes, snacks ou restes alimentaires, elles offrent une fermeture sécurisée anti-fuite et un rangement optimisé dans votre cuisine.\n\nLeur design transparent permet de voir rapidement le contenu, tandis que les différentes tailles s'adaptent parfaitement à tous vos besoins du quotidien. Elles sont empilables pour gagner de la place.\n\nCaractéristiques :\n- Type : boîtes de conservation hermétiques\n- Matière : plastique alimentaire sans BPA\n- Couleur : transparent avec clips blancs\n- Fermeture : hermétique anti-fuite\n- Utilisation : cuisine, réfrigérateur, organisation alimentaire\n- Compatibilité : réfrigérateur, lave-vaisselle\n- Avantage : empilables et gain de place\n- Nombre de tailles : 3 tailles différentes",
+          "meta_description": "Boîtes hermétiques transparentes de conservation alimentaire, plastique alimentaire sans BPA, fermeture anti-fuite, empilables, 3 tailles différentes, pour réfrigérateur et cuisine.",
+          "meta_keywords": "boîtes conservation, boîtes hermétiques, boîtes transparentes, rangement cuisine, boîtes réfrigérateur",
+          "meta_title": "Boîtes Hermétiques de Conservation Alimentaire – Transparentes – 3 Tailles",
+          "name": "Boîtes Hermétiques de Conservation Alimentaire – Transparentes – 3 Tailles",
+          "short_description": "Des boîtes hermétiques transparentes, pratiques et élégantes pour conserver vos aliments plus longtemps au réfrigérateur et organiser votre cuisine."
+        }
+      },
+      "sku": "doshift-79807"
+    },
+    {
+      "doshift_id": 79725,
+      "locales": {
+        "ar": {
+          "description": "نظم بيضك بسهولة مع منظم البيض هذا من الخيزران الطبيعي، بتصميم عملي وأنيق. بفضل نظامه المائل، تتدحرج البيضات تلقائيا نحو الأمام لتأخذها بسرعة كل يوم. مدمج وعصري، يوفر المساحة ويضفي لمسة طبيعية على مطبخك.\n\nالمواصفات:\n- المنتج: منظم بيض مائل\n- المادة: خيزران طبيعي\n- السعة: حتى 30 بيضة\n- التصميم: مائل مع تدحرج تلقائي\n- اللون: خشب طبيعي\n- الاستعمال: المطبخ، الثلاجة، سطح العمل\n- المزايا: توفير المساحة، عملي، صديق للبيئة\n- التنظيف: سهل التنظيف",
+          "meta_description": "منظم بيض من الخيزران الطبيعي، مائل مع تدحرج تلقائي، سعة حتى 30 بيضة، مدمج وعملي وصديق للبيئة، للمطبخ والثلاجة.",
+          "meta_keywords": "منظم بيض, منظم بيض خيزران, تخزين البيض, تنظيم المطبخ, خيزران طبيعي",
+          "meta_title": "منظم بيض من الخيزران الطبيعي – حتى 30 بيضة",
+          "name": "منظم بيض من الخيزران الطبيعي – حتى 30 بيضة",
+          "short_description": "منظم بيض من الخيزران الطبيعي بتصميم عملي وأنيق، بنظام مائل يجعل البيض يتدحرج تلقائيا نحو الأمام."
+        },
+        "en": {
+          "description": "Organise your eggs easily with this natural bamboo egg holder, practical and elegant in design. Thanks to its sloping system, the eggs roll automatically towards the front for a quick grab every day. Compact and modern, it saves space while bringing a natural touch to your kitchen.\n\nSpecifications:\n- Product: sloping egg holder\n- Material: natural bamboo\n- Capacity: up to 30 eggs\n- Design: sloping with automatic rolling\n- Colour: natural wood\n- Use: kitchen, fridge, worktop\n- Benefits: space-saving, practical, eco-friendly\n- Cleaning: easy to clean",
+          "meta_description": "Natural bamboo egg holder, sloping with automatic rolling, holds up to 30 eggs, compact, practical and eco-friendly, for the kitchen and fridge.",
+          "meta_keywords": "egg holder, bamboo egg holder, egg storage, kitchen organisation, natural bamboo",
+          "meta_title": "Natural Bamboo Egg Holder – Holds up to 30 Eggs",
+          "name": "Natural Bamboo Egg Holder – Holds up to 30 Eggs",
+          "short_description": "A natural bamboo egg holder with a practical, elegant design, whose sloping system rolls the eggs automatically to the front."
+        },
+        "fr": {
+          "description": "Organisez facilement vos œufs avec ce range-œufs en bambou au design pratique et élégant. Grâce à son système incliné, les œufs roulent automatiquement vers l'avant pour une prise rapide au quotidien. Compact et moderne, il permet de gagner de la place tout en apportant une touche naturelle à votre cuisine.\n\nCaractéristiques :\n- Produit : range-œufs inclinable\n- Matière : bambou naturel\n- Capacité : jusqu'à 30 œufs\n- Design : incliné avec roulement automatique\n- Couleur : bois naturel\n- Utilisation : cuisine, réfrigérateur, plan de travail\n- Avantages : gain de place, pratique, écologique\n- Entretien : facile à nettoyer",
+          "meta_description": "Range-œufs en bambou naturel, incliné avec roulement automatique, capacité jusqu'à 30 œufs, compact, pratique et écologique, pour cuisine et réfrigérateur.",
+          "meta_keywords": "range-œufs, range-œufs bambou, rangement œufs, organisation cuisine, bambou naturel",
+          "meta_title": "Range-Œufs en Bambou Naturel – Jusqu'à 30 Œufs",
+          "name": "Range-Œufs en Bambou Naturel – Jusqu'à 30 Œufs",
+          "short_description": "Un range-œufs en bambou au design pratique et élégant, avec système incliné qui fait rouler les œufs automatiquement vers l'avant."
+        }
+      },
+      "sku": "doshift-79725"
+    },
+    {
+      "doshift_id": 79699,
+      "locales": {
+        "ar": {
+          "description": "حضروا العصائر والصلصات والشوربات والمهروسات والحلويات في ثوان معدودة بفضل هذا الخلاط اليدوي متعدد الوظائف بقوة 500W. مصمم ليقدم الأداء والعملية، وهو مزود بعدة إكسسوارات لتلبية كل احتياجاتكم في المطبخ كل يوم.\n\nتصميمه الأنيق من الفولاذ المقاوم للصدأ يضفي لمسة عصرية على مطبخكم، بينما شفراته الأربع الفعالة تضمن خلطا سريعا ومتجانسا. مدمج ومريح وسهل التنظيف، هذا الطقم الكامل مثالي للاستعمال اليومي.\n\nالمواصفات:\n- النوع: خلاط يدوي متعدد الوظائف\n- القوة: 500W\n- عدد السرعات: 2\n- السعة: 700 مل\n- الشفرات: 4 شفرات من الستانلس ستيل\n- الوظائف: الخلط والفرم والخفق\n- المادة: فولاذ مقاوم للصدأ + ABS\n- اللون: أسود وفولاذ مقاوم للصدأ\n- المرجع: AA30BB099",
+          "meta_description": "خلاط يدوي متعدد الوظائف RAF R.3004 5 في 1 بقوة 500W، سعة 700 مل، 4 شفرات ستانلس ستيل، سرعتان، فولاذ مقاوم للصدأ.",
+          "meta_keywords": "خلاط يدوي, خلاط, RAF, خلاط 5 في 1, أدوات مطبخ",
+          "meta_title": "خلاط يدوي متعدد الوظائف RAF R.3004 5 في 1",
+          "name": "خلاط يدوي متعدد الوظائف RAF R.3004 5 في 1",
+          "short_description": "حضروا العصائر والصلصات والشوربات والمهروسات والحلويات في ثوان معدودة بفضل هذا الخلاط اليدوي متعدد الوظائف بقوة 500W."
+        },
+        "en": {
+          "description": "Prepare smoothies, sauces, soups, purées and desserts in seconds with this powerful 500W multifunctional hand blender. Designed for performance and practicality, it comes with several accessories to meet all your everyday cooking needs.\n\nIts elegant stainless steel design brings a modern touch to your kitchen, while its 4 high-performance blades guarantee fast, even blending. Compact, ergonomic and easy to clean, this complete set is perfect for daily use.\n\nSpecifications:\n- Type: multifunctional hand blender\n- Power: 500W\n- Number of speeds: 2\n- Capacity: 700 ml\n- Blades: 4 stainless steel blades\n- Functions: blend, chop, whisk\n- Material: stainless steel + ABS\n- Colour: black and stainless steel\n- Reference: AA30BB099",
+          "meta_description": "RAF R.3004 5-in-1 multifunctional hand blender, 500W, 700 ml capacity, 4 stainless steel blades, 2 speeds, stainless steel.",
+          "meta_keywords": "hand blender, blender, RAF, 5-in-1 blender, kitchen tools",
+          "meta_title": "RAF R.3004 5-in-1 Multifunctional Hand Blender",
+          "name": "RAF R.3004 5-in-1 Multifunctional Hand Blender",
+          "short_description": "Prepare smoothies, sauces, soups, purées and desserts in seconds with this powerful 500W multifunctional hand blender."
+        },
+        "fr": {
+          "description": "Préparez vos smoothies, sauces, soupes, purées et desserts en quelques secondes grâce à ce blender plongeant multifonction puissant de 500W. Conçu pour offrir performance et praticité, il est équipé de plusieurs accessoires pour répondre à tous vos besoins culinaires au quotidien.\n\nSon design élégant en acier inoxydable apporte une touche moderne à votre cuisine, tandis que ses 4 lames performantes garantissent un mixage rapide et homogène. Compact, ergonomique et simple à nettoyer, ce set complet est parfait pour une utilisation quotidienne.\n\nCaractéristiques :\n- Type : blender plongeant multifonction\n- Puissance : 500W\n- Nombre de vitesses : 2\n- Capacité : 700 ml\n- Lames : 4 lames inox\n- Fonctions : mixer, hacher, fouetter\n- Matériau : acier inoxydable + ABS\n- Couleur : noir et acier inoxydable\n- Référence : AA30BB099",
+          "meta_description": "Blender plongeant multifonction RAF R.3004 5 en 1, 500W, capacité 700 ml, 4 lames inox, 2 vitesses, acier inoxydable.",
+          "meta_keywords": "blender plongeant, blender, RAF, blender 5 en 1, ustensiles cuisine",
+          "meta_title": "Blender Plongeant Multifonction RAF R.3004 5 en 1",
+          "name": "Blender Plongeant Multifonction RAF R.3004 5 en 1",
+          "short_description": "Préparez vos smoothies, sauces, soupes, purées et desserts en quelques secondes grâce à ce blender plongeant multifonction puissant de 500W."
+        }
+      },
+      "sku": "doshift-79699"
+    },
+    {
+      "doshift_id": 79692,
+      "locales": {
+        "ar": {
+          "description": "أضف لمسة عصرية ومنظمة إلى منزلك مع سلة الغسيل الأنيقة والعملية هذه. تصميمها الأسود بلمسة محببة، وشريطها البيج وعبارة “LAUNDRY sweet home” تجعل منها قطعة ديكور مثالية لغرفة النوم أو الحمام أو غرفة الغسيل.\n\nمزودة بغطاء بمقبض من الحبل، تحافظ على الغسيل بعيدا عن الأنظار مع الحفاظ على مساحة نظيفة ومرتبة. ومقابضها الجانبية المتينة تسهل نقلها كل يوم.\n\nالمواصفات:\n- المنتج: سلة غسيل بغطاء\n- اللون: أسود وبيج\n- التصميم: عصري مع عبارة “LAUNDRY sweet home”\n- المقابض: مقبض على الغطاء + مقابض جانبية من الحبل\n- الاستعمال: تخزين الغسيل، غرفة النوم، الحمام، غرفة الغسيل\n- الأبعاد: ارتفاع 50 سم، 40 × 30 سم",
+          "meta_description": "سلة غسيل بغطاء، أسود وبيج، بتصميم عصري وعبارة LAUNDRY sweet home، مقابض من الحبل، ارتفاع 50 سم، لغرفة النوم والحمام وغرفة الغسيل.",
+          "meta_keywords": "سلة غسيل, سلة غسيل بغطاء, تنظيم الغسيل, سلة أسود وبيج, تخزين الغسيل",
+          "meta_title": "سلة غسيل بغطاء – أسود وبيج – 50 سم",
+          "name": "سلة غسيل بغطاء – أسود وبيج – 50 سم",
+          "short_description": "سلة غسيل أنيقة وعملية بغطاء، بتصميم أسود عصري وشريط بيج، تضفي لمسة منظمة على منزلك."
+        },
+        "en": {
+          "description": "Bring a modern, organised touch to your home with this elegant and practical laundry basket. Its black design with a textured finish, beige band and “LAUNDRY sweet home” inscription make it an ideal decorative accessory for the bedroom, bathroom or laundry room.\n\nFitted with a lid with a rope handle, it keeps the laundry out of sight while keeping your space clean and tidy. Its sturdy side handles make it easy to move around every day.\n\nSpecifications:\n- Product: laundry basket with lid\n- Colour: black and beige\n- Design: modern with “LAUNDRY sweet home” inscription\n- Handles: handle on the lid + rope side handles\n- Use: laundry storage, bedroom, bathroom, laundry room\n- Dimensions: 50 cm high, 40 x 30 cm",
+          "meta_description": "Laundry basket with lid, black and beige, modern design with LAUNDRY sweet home inscription, rope handles, 50 cm high, for bedroom, bathroom and laundry room.",
+          "meta_keywords": "laundry basket, laundry basket with lid, laundry storage, black and beige basket, laundry organisation",
+          "meta_title": "Laundry Basket with Lid – Black and Beige – 50 cm",
+          "name": "Laundry Basket with Lid – Black and Beige – 50 cm",
+          "short_description": "An elegant, practical laundry basket with a lid, in a modern black design with a beige band, for a tidy, organised home."
+        },
+        "fr": {
+          "description": "Apportez une touche moderne et organisée à votre intérieur avec ce panier à linge élégant et pratique. Son design noir avec finition texturée, son bandeau beige et son inscription “LAUNDRY sweet home” en font un accessoire décoratif idéal pour la chambre, la salle de bain ou la buanderie.\n\nÉquipé d'un couvercle avec poignée en corde, il permet de garder le linge à l'abri des regards tout en conservant un espace propre et bien rangé. Ses poignées latérales robustes facilitent le déplacement au quotidien.\n\nCaractéristiques :\n- Produit : panier à linge avec couvercle\n- Couleur : noir et beige\n- Design : moderne avec inscription “LAUNDRY sweet home”\n- Poignées : poignée sur couvercle + poignées latérales en corde\n- Utilisation : rangement du linge, chambre, salle de bain, buanderie\n- Dimensions : 50 cm de hauteur, 40 x 30 cm",
+          "meta_description": "Panier à linge avec couvercle, noir et beige, design moderne avec inscription LAUNDRY sweet home, poignées en corde, 50 cm de hauteur, pour chambre, salle de bain et buanderie.",
+          "meta_keywords": "panier à linge, panier à linge avec couvercle, rangement linge, panier noir beige, panier buanderie",
+          "meta_title": "Panier à Linge avec Couvercle – Noir et Beige – 50 cm",
+          "name": "Panier à Linge avec Couvercle – Noir et Beige – 50 cm",
+          "short_description": "Un panier à linge élégant et pratique avec couvercle, au design noir moderne et bandeau beige, pour un intérieur organisé."
+        }
+      },
+      "sku": "doshift-79692"
+    },
+    {
+      "doshift_id": 79582,
+      "locales": {
+        "ar": {
+          "description": "حسنوا تخزين مطبخكم مع هذا الموزع الدوار الأنيق والعملي. بفضل أقسامه الستة المنفصلة، احتفظوا بسهولة بالأرز والمعكرونة والحبوب والعدس وغيرها من الأغذية الجافة مع الحفاظ على مساحتكم نظيفة ومنظمة. تصميمه العصري باللون الأبيض والذهبي الوردي يضفي لمسة راقية على مطبخكم.\n\nالمواصفات:\n- النوع: موزع غذائي دوار\n- الأقسام: 6 أقسام منفصلة\n- الاستعمال: الأرز والحبوب والمعكرونة والبقوليات والفواكه الجافة\n- المادة: بلاستيك ABS + خزان شفاف\n- اللون: أبيض وذهبي وردي\n- الوظيفة: توزيع يدوي أوتوماتيكي\n- التنظيف: سهل التفكيك والغسل\n- المرجع: AA17BB099",
+          "meta_description": "موزع دوار بستة أقسام للأغذية الجافة، أبيض وذهبي وردي، بلاستيك ABS مع خزان شفاف، توزيع يدوي، سهل التفكيك والغسل.",
+          "meta_keywords": "موزع طعام, موزع دوار, تخزين مطبخ, موزع أرز, منظم مطبخ",
+          "meta_title": "موزع دوار بستة أقسام متعدد الوظائف",
+          "name": "موزع دوار بستة أقسام متعدد الوظائف",
+          "short_description": "حسنوا تخزين مطبخكم مع هذا الموزع الدوار الأنيق والعملي."
+        },
+        "en": {
+          "description": "Optimise your kitchen storage with this elegant and practical rotating dispenser. With its 6 separate compartments, easily store rice, pasta, cereals, lentils and other dry foods while keeping your space clean and organised. Its modern white and rose gold design brings a refined touch to your kitchen.\n\nSpecifications:\n- Type: rotating food dispenser\n- Compartments: 6 separate sections\n- Use: rice, cereals, pasta, pulses, dried fruit\n- Material: ABS plastic + transparent tank\n- Colour: white and rose gold\n- Function: manual automatic dispensing\n- Cleaning: easy to take apart and wash\n- Reference: AA17BB099",
+          "meta_description": "Rotating dispenser with 6 compartments for dry food, white and rose gold, ABS plastic with transparent tank, manual dispensing, easy to take apart and wash.",
+          "meta_keywords": "food dispenser, rotating dispenser, kitchen storage, rice dispenser, kitchen organiser",
+          "meta_title": "Rotating Dispenser with 6 Compartments, Multifunctional",
+          "name": "Rotating Dispenser with 6 Compartments, Multifunctional",
+          "short_description": "Optimise your kitchen storage with this elegant and practical rotating dispenser."
+        },
+        "fr": {
+          "description": "Optimisez le rangement de votre cuisine avec ce distributeur rotatif élégant et pratique. Grâce à ses 6 compartiments séparés, conservez facilement riz, pâtes, céréales, lentilles et autres aliments secs tout en gardant votre espace propre et organisé. Son design moderne blanc et or rose apporte une touche raffinée à votre cuisine.\n\nCaractéristiques :\n- Type : distributeur alimentaire rotatif\n- Compartiments : 6 sections séparées\n- Utilisation : riz, céréales, pâtes, légumineuses, fruits secs\n- Matière : plastique ABS + réservoir transparent\n- Couleur : blanc et or rose\n- Fonction : distribution automatique manuelle\n- Nettoyage : facile à démonter et laver\n- Référence : AA17BB099",
+          "meta_description": "Distributeur rotatif 6 compartiments pour aliments secs, blanc et or rose, plastique ABS avec réservoir transparent, distribution manuelle, facile à démonter et laver.",
+          "meta_keywords": "distributeur alimentaire, distributeur rotatif, rangement cuisine, distributeur riz, organisateur cuisine",
+          "meta_title": "Distributeur Rotatif 6 Compartiments Multifonction",
+          "name": "Distributeur Rotatif 6 Compartiments Multifonction",
+          "short_description": "Optimisez le rangement de votre cuisine avec ce distributeur rotatif élégant et pratique."
+        }
+      },
+      "sku": "doshift-79582"
+    },
+    {
+      "doshift_id": 79435,
+      "locales": {
+        "ar": {
+          "description": "حسن مساحتك بأناقة مع هذا المنظم بـ 3 مستويات بتصميم عصري وراق. مثالي لترتيب العطور ومستحضرات التجميل والإكسسوارات والمجوهرات أو لوازم المكتب، يضفي لمسة فاخرة على حمامك أو طاولة الزينة أو مكتبك. هيكله الذهبي المتين وأرففه الشفافة توفر تخزينا عمليا مع إبقاء أغراضك مرئية وفي متناول اليد.\n\nالمواصفات:\n- النوع: منظم طاولة\n- عدد المستويات: 3\n- المادة: بلاستيك شفاف + معدن\n- اللون: شفاف وذهبي\n- الاستعمال: مستحضرات التجميل، العطور، الإكسسوارات، المكتب\n- الأسلوب: عصري وبسيط",
+          "meta_description": "منظم طاولة بـ 3 مستويات، شفاف وذهبي، هيكل معدني متين وأرفف شفافة، للعطور ومستحضرات التجميل والإكسسوارات والمكتب.",
+          "meta_keywords": "منظم طاولة, منظم مستحضرات تجميل, منظم 3 مستويات, منظم شفاف ذهبي, تنظيم المكتب",
+          "meta_title": "منظم طاولة بـ 3 مستويات – شفاف وذهبي",
+          "name": "منظم طاولة بـ 3 مستويات – شفاف وذهبي",
+          "short_description": "منظم أنيق بـ 3 مستويات بتصميم عصري وراق، لترتيب العطور ومستحضرات التجميل والإكسسوارات ولوازم المكتب."
+        },
+        "en": {
+          "description": "Optimise your space with elegance thanks to this 3-tier organiser with a modern, refined design. Ideal for storing perfumes, cosmetics, accessories, jewellery or office supplies, it brings a luxurious touch to your bathroom, dressing table or desk. Its sturdy gold structure and transparent trays offer practical storage while keeping your items visible and within reach.\n\nSpecifications:\n- Type: counter organiser\n- Number of tiers: 3\n- Material: transparent plastic + metal\n- Colour: transparent and gold\n- Use: cosmetics, perfumes, accessories, office\n- Style: modern and minimalist",
+          "meta_description": "3-tier counter organiser, transparent and gold, sturdy metal structure and transparent trays, for perfumes, cosmetics, accessories and office.",
+          "meta_keywords": "counter organiser, cosmetics organiser, 3-tier organiser, transparent gold organiser, desk organisation",
+          "meta_title": "3-Tier Counter Organiser – Transparent and Gold",
+          "name": "3-Tier Counter Organiser – Transparent and Gold",
+          "short_description": "An elegant 3-tier organiser with a modern, refined design, to store perfumes, cosmetics, accessories and office supplies."
+        },
+        "fr": {
+          "description": "Optimisez votre espace avec élégance grâce à cet organisateur 3 niveaux au design moderne et raffiné. Idéal pour ranger parfums, cosmétiques, accessoires, bijoux ou fournitures de bureau, il apporte une touche luxueuse à votre salle de bain, coiffeuse ou bureau. Sa structure dorée robuste et ses plateaux transparents offrent un rangement pratique tout en gardant vos objets visibles et accessibles.\n\nCaractéristiques :\n- Type : organisateur de comptoir\n- Nombre de niveaux : 3\n- Matière : plastique transparent + métal\n- Couleur : transparent et doré\n- Utilisation : cosmétiques, parfums, accessoires, bureau\n- Style : moderne et minimaliste",
+          "meta_description": "Organisateur de comptoir 3 niveaux, transparent et doré, structure métallique robuste et plateaux transparents, pour parfums, cosmétiques, accessoires et bureau.",
+          "meta_keywords": "organisateur comptoir, organisateur cosmétiques, organisateur 3 niveaux, organisateur transparent doré, rangement bureau",
+          "meta_title": "Organisateur de Comptoir 3 Niveaux – Transparent et Doré",
+          "name": "Organisateur de Comptoir 3 Niveaux – Transparent et Doré",
+          "short_description": "Un organisateur 3 niveaux élégant au design moderne et raffiné, pour ranger parfums, cosmétiques, accessoires et fournitures de bureau."
+        }
+      },
+      "sku": "doshift-79435"
+    },
+    {
+      "doshift_id": 79426,
+      "locales": {
+        "ar": {
+          "description": "نظم مساحتك بسهولة مع سلة الغسيل العملية والأنيقة هذه. تصميمها القابل للطي يتيح تخزينا بسيطا عندما لا تكون قيد الاستعمال، بينما تسهل مقابضها الجانبية نقل الغسيل. داخلها الفاتح وشكلها المفتوح يوفران استعمالا مريحا كل يوم في غرفة النوم أو الحمام أو غرفة الغسيل.\n\nالمواصفات:\n- نوع المنتج: سلة غسيل قابلة للطي\n- الاستعمال: تخزين الغسيل والملابس والمنسوجات\n- التصميم: أسطواني، عصري وزخرفي\n- اللون: أسود مع داخل فاتح\n- المقابض: مقبضان جانبيان بنيان لسهولة النقل\n- الميزة: قابلة للطي، خفيفة وعملية في النقل\n- المكان المثالي: غرفة النوم، الحمام، غرفة الغسيل، غرفة الملابس\n- التنظيف: تنظيف بسيط بقطعة قماش مبللة",
+          "meta_description": "سلة غسيل قابلة للطي بمقابض جانبية، أسود مع داخل فاتح، خفيفة وعملية، لغرفة النوم والحمام وغرفة الغسيل وغرفة الملابس.",
+          "meta_keywords": "سلة غسيل, سلة غسيل قابلة للطي, سلة غسيل بمقابض, تنظيم الغسيل, سلة سوداء",
+          "meta_title": "سلة غسيل قابلة للطي بمقابض – أسود",
+          "name": "سلة غسيل قابلة للطي بمقابض – أسود",
+          "short_description": "سلة غسيل عملية وأنيقة قابلة للطي، بمقبضين جانبيين لسهولة النقل وتخزين بسيط عندما لا تكون قيد الاستعمال."
+        },
+        "en": {
+          "description": "Organise your space easily with this practical, elegant laundry basket. Its foldable design allows simple storage when it is not in use, while its two side handles make carrying the laundry easy. Its light-coloured interior and open format offer comfortable everyday use in the bedroom, bathroom or laundry room.\n\nSpecifications:\n- Product type: foldable laundry basket\n- Use: laundry, clothes and textile storage\n- Design: cylindrical, modern and decorative\n- Colour: black with a light interior\n- Handles: two brown side handles for easy carrying\n- Benefit: foldable, lightweight and easy to move\n- Ideal placement: bedroom, bathroom, laundry room, dressing room\n- Cleaning: simple wipe with a damp cloth",
+          "meta_description": "Foldable laundry basket with side handles, black with a light interior, lightweight and practical, for bedroom, bathroom, laundry room and dressing room.",
+          "meta_keywords": "laundry basket, foldable laundry basket, laundry basket with handles, laundry organisation, black basket",
+          "meta_title": "Foldable Laundry Basket with Handles – Black",
+          "name": "Foldable Laundry Basket with Handles – Black",
+          "short_description": "A practical, elegant foldable laundry basket with two side handles for easy carrying and simple storage when not in use."
+        },
+        "fr": {
+          "description": "Organisez votre espace facilement avec ce panier à linge pratique et élégant. Son design pliable permet un rangement simple lorsqu'il n'est pas utilisé, tandis que ses deux poignées latérales facilitent le transport du linge. Son intérieur clair et son format ouvert offrent une utilisation confortable au quotidien dans la chambre, la salle de bain ou la buanderie.\n\nCaractéristiques :\n- Type de produit : panier à linge pliable\n- Utilisation : rangement du linge, vêtements et textiles\n- Design : cylindrique, moderne et décoratif\n- Couleur : noir avec intérieur clair\n- Poignées : deux poignées latérales marron pour un transport facile\n- Avantage : pliable, léger et pratique à déplacer\n- Emplacement idéal : chambre, salle de bain, buanderie, dressing\n- Entretien : nettoyage simple avec un chiffon humide",
+          "meta_description": "Panier à linge pliable avec poignées latérales, noir avec intérieur clair, léger et pratique, pour chambre, salle de bain, buanderie et dressing.",
+          "meta_keywords": "panier à linge, panier à linge pliable, panier à linge poignées, rangement linge, panier noir",
+          "meta_title": "Panier à Linge Pliable avec Poignées – Noir",
+          "name": "Panier à Linge Pliable avec Poignées – Noir",
+          "short_description": "Un panier à linge pratique et élégant au design pliable, avec deux poignées latérales pour un transport facile et un rangement simple quand il n'est pas utilisé."
+        }
+      },
+      "sku": "doshift-79426"
+    },
+    {
+      "doshift_id": 79378,
+      "locales": {
+        "ar": {
+          "description": "استمتعوا بدفء سريع ومريح مع سخان الهواء RAF المدمج والعصري. تصميمه الأنيق يندمج تماما في الصالون أو غرفة النوم أو المكتب أو المطبخ. بفضل قوته 2000W ومنظم الحرارة القابل للضبط، يسخن مساحتكم بفعالية مع بقائه هادئا وسهل الاستعمال.\n\nمثالي للأيام الباردة، يوفر هذا السخان الصغير توزيعا متجانسا للحرارة مع عدة مستويات للضبط لراحة مخصصة.\n\nالمواصفات:\n- النوع: سخان هواء\n- العلامة: RAF\n- القوة: 2000W\n- مستويات الحرارة: مستويان\n- منظم الحرارة: نعم\n- الحماية من السخونة الزائدة: نعم\n- اللون: أبيض وأسود\n- الاستعمال: البيت، المكتب، غرفة النوم\n- المرجع: AA18BB099",
+          "meta_description": "سخان هواء RAF 2000W مدمج، منظم حرارة قابل للضبط، مستويان للحرارة، حماية من السخونة الزائدة، أبيض وأسود.",
+          "meta_keywords": "سخان, سخان هواء, سخان كهربائي, RAF, تدفئة",
+          "meta_title": "سخان هواء RAF 2000W مدمج",
+          "name": "سخان هواء RAF 2000W مدمج",
+          "short_description": "استمتعوا بدفء سريع ومريح مع سخان الهواء RAF المدمج والعصري. تصميمه الأنيق يندمج تماما في الصالون أو غرفة النوم أو المكتب أو المطبخ."
+        },
+        "en": {
+          "description": "Enjoy fast, comfortable warmth with this compact, modern RAF fan heater. Its elegant design fits perfectly in your living room, bedroom, office or kitchen. With its 2000W power and adjustable thermostat, it heats your space effectively while staying quiet and easy to use.\n\nIdeal for cold days, this mini heater offers even heat distribution with several adjustment levels for personalised comfort.\n\nSpecifications:\n- Type: fan heater\n- Brand: RAF\n- Power: 2000W\n- Heat settings: 2 levels\n- Thermostat: yes\n- Overheat protection: yes\n- Colour: white and black\n- Use: home, office, bedroom\n- Reference: AA18BB099",
+          "meta_description": "Compact RAF 2000W fan heater, adjustable thermostat, 2 heat levels, overheat protection, white and black.",
+          "meta_keywords": "heater, fan heater, electric heater, RAF, heating",
+          "meta_title": "Compact RAF 2000W Fan Heater",
+          "name": "Compact RAF 2000W Fan Heater",
+          "short_description": "Enjoy fast, comfortable warmth with this compact, modern RAF fan heater. Its elegant design fits perfectly in your living room, bedroom, office or kitchen."
+        },
+        "fr": {
+          "description": "Profitez d’une chaleur rapide et confortable avec ce chauffage soufflant RAF compact et moderne. Son design élégant s’intègre parfaitement dans votre salon, chambre, bureau ou cuisine. Grâce à sa puissance de 2000W et son thermostat réglable, il chauffe efficacement votre espace tout en restant silencieux et facile à utiliser.\n\nIdéal pour les journées froides, ce mini chauffage offre une diffusion homogène de la chaleur avec plusieurs niveaux de réglage pour un confort personnalisé.\n\nCaractéristiques :\n- Type : chauffage soufflant\n- Marque : RAF\n- Puissance : 2000W\n- Réglages chaleur : 2 niveaux\n- Thermostat : oui\n- Protection surchauffe : oui\n- Couleur : blanc et noir\n- Utilisation : maison, bureau, chambre\n- Référence : AA18BB099",
+          "meta_description": "Chauffage soufflant RAF 2000W compact, thermostat réglable, 2 niveaux de chaleur, protection surchauffe, blanc et noir.",
+          "meta_keywords": "chauffage, chauffage soufflant, radiateur électrique, RAF, chauffage maison",
+          "meta_title": "Chauffage Soufflant RAF 2000W Compact",
+          "name": "Chauffage Soufflant RAF 2000W Compact",
+          "short_description": "Profitez d’une chaleur rapide et confortable avec ce chauffage soufflant RAF compact et moderne. Son design élégant s’intègre parfaitement dans votre salon, chambre, bureau ou cuisine."
+        }
+      },
+      "sku": "doshift-79378"
+    },
+    {
+      "doshift_id": 79359,
+      "locales": {
+        "ar": {
+          "description": "حضر بسهولة السموذي والعصائر ومشروبات البروتين مع الخلاط المحمول RAF R.397B. مدمج وقوي وعملي، مثالي للبيت أو المكتب أو الرياضة أو التنقل. محركه عالي السرعة 23000 دورة في الدقيقة وشفراته الأربع من الستانلس ستيل يضمنان خلطا سريعا ومتجانسا لفواكهك ومكوناتك المفضلة.\n\nبفضل القارورة المحمولة المرفقة، خذ مشروباتك معك أينما ذهبت. تصميمه العصري واستعماله البسيط يجعلان منه جهازا لا غنى عنه كل يوم.\n\nالمواصفات:\n- القدرة: 300 واط\n- سرعة المحرك: 23000 دورة في الدقيقة\n- السعة: 600 مل\n- عدد الشفرات: 4 شفرات ستانلس ستيل\n- الاستعمال: سموذي، عصائر، مشروبات بروتين\n- اللون: أزرق\n- التغذية: كهربائية\n- الوظيفة: خلط سريع\n- التنظيف: سهل",
+          "meta_description": "خلاط محمول RAF R.397B بقدرة 300 واط، سرعة 23000 دورة في الدقيقة، سعة 600 مل، 4 شفرات ستانلس ستيل، أزرق، للسموذي والعصائر.",
+          "meta_keywords": "خلاط محمول, خلاط RAF, R.397B, خلاط سموذي, خلاط 600 مل",
+          "meta_title": "خلاط محمول RAF R.397B – 600 مل – 300 واط",
+          "name": "خلاط محمول RAF R.397B – 600 مل – 300 واط",
+          "short_description": "خلاط محمول RAF R.397B مدمج وقوي وعملي لتحضير السموذي والعصائر ومشروبات البروتين في ثوان، للبيت أو المكتب أو الرياضة أو التنقل."
+        },
+        "en": {
+          "description": "Easily prepare smoothies, juices and protein drinks with the RAF R.397B portable blender. Compact, powerful and practical, it is ideal for home, the office, sport or travel. Its high-speed 23000 RPM motor and 4 stainless steel blades ensure fast, even blending of your favourite fruit and ingredients.\n\nThanks to the included portable bottle, take your drinks with you everywhere. Its modern design and simple use make it an indispensable everyday appliance.\n\nSpecifications:\n- Power: 300W\n- Motor speed: 23000 RPM\n- Capacity: 600 ml\n- Number of blades: 4 stainless steel blades\n- Use: smoothies, juices, shakes\n- Colour: blue\n- Power supply: electric\n- Function: fast blending\n- Cleaning: easy",
+          "meta_description": "RAF R.397B portable blender, 300W, 23000 RPM, 600 ml capacity, 4 stainless steel blades, blue, for smoothies and juices.",
+          "meta_keywords": "portable blender, RAF blender, R.397B, smoothie blender, 600 ml blender",
+          "meta_title": "RAF R.397B Portable Blender – 600 ml – 300W",
+          "name": "RAF R.397B Portable Blender – 600 ml – 300W",
+          "short_description": "A compact, powerful and practical RAF R.397B portable blender to prepare smoothies, juices and protein drinks in seconds, at home, in the office, for sport or on the go."
+        },
+        "fr": {
+          "description": "Préparez facilement vos smoothies, jus et boissons protéinées avec le blender portable RAF R.397B. Compact, puissant et pratique, il est idéal pour la maison, le bureau, le sport ou les déplacements. Son moteur haute vitesse de 23000 RPM et ses 4 lames en acier inoxydable assurent un mixage rapide et homogène de vos fruits et ingrédients préférés.\n\nGrâce à sa bouteille portable incluse, emportez vos boissons partout avec vous. Son design moderne et son utilisation simple en font un appareil indispensable au quotidien.\n\nCaractéristiques :\n- Puissance : 300 W\n- Vitesse moteur : 23000 RPM\n- Capacité : 600 ml\n- Nombre de lames : 4 lames inox\n- Utilisation : smoothies, jus, shakes\n- Couleur : bleu\n- Alimentation : électrique\n- Fonction : mixage rapide\n- Nettoyage : facile",
+          "meta_description": "Blender portable RAF R.397B, 300 W, 23000 RPM, capacité 600 ml, 4 lames inox, bleu, pour smoothies et jus.",
+          "meta_keywords": "blender portable, blender RAF, R.397B, blender smoothie, blender 600 ml",
+          "meta_title": "Blender Portable RAF R.397B – 600 ml – 300 W",
+          "name": "Blender Portable RAF R.397B – 600 ml – 300 W",
+          "short_description": "Un blender portable RAF R.397B compact, puissant et pratique pour préparer smoothies, jus et boissons protéinées en quelques secondes, à la maison, au bureau, au sport ou en déplacement."
+        }
+      },
+      "sku": "doshift-79359"
+    },
+    {
+      "doshift_id": 79141,
+      "locales": {
+        "ar": {
+          "description": "شجع تعلم الأطفال مع هذه اللعبة الكاملة 4 في 1 حول موضوع المحيط. تجمع بين البازل ولعبة الذاكرة والدومينو والبطاقات التعليمية لتنمية المنطق والذاكرة والملاحظة والمفردات أثناء اللعب والمرح.\n\nالمواصفات:\n- النوع: لعبة تعليمية 4 في 1\n- الموضوع: المحيط\n- المحتوى: بازل، لعبة ذاكرة، دومينو، بطاقات تعليمية\n- العدد الإجمالي: 124 قطعة\n- العمر الموصى به: 3 سنوات فما فوق\n- الفوائد: الذاكرة، المنطق، التركيز، التعلم\n- الاستعمال: البيت، المدرسة، أنشطة الأطفال",
+          "meta_description": "لعبة تعليمية 4 في 1 حول المحيط: بازل ولعبة ذاكرة ودومينو وبطاقات تعليمية، 124 قطعة، من عمر 3 سنوات فما فوق، لتنمية الذاكرة والمنطق والتركيز.",
+          "meta_keywords": "لعبة تعليمية, لعبة محيط, بازل أطفال, لعبة ذاكرة, دومينو أطفال",
+          "meta_title": "لعبة تعليمية 4 في 1 – عالم المحيط – 124 قطعة",
+          "name": "لعبة تعليمية 4 في 1 – عالم المحيط – 124 قطعة",
+          "short_description": "لعبة تعليمية كاملة 4 في 1 حول موضوع المحيط لتنمية المنطق والذاكرة والملاحظة والمفردات لدى الأطفال أثناء اللعب."
+        },
+        "en": {
+          "description": "Stimulate children's learning with this complete 4-in-1 ocean-themed game. It combines a puzzle, memory game, dominoes and flash cards to develop logic, memory, observation and vocabulary while having fun.\n\nSpecifications:\n- Type: 4-in-1 educational game\n- Theme: ocean\n- Contents: puzzle, memory game, dominoes, flash cards\n- Total number: 124 pieces\n- Recommended age: 3 years and over\n- Benefits: memory, logic, concentration, learning\n- Use: home, school, children's activities",
+          "meta_description": "4-in-1 educational ocean game: puzzle, memory game, dominoes and flash cards, 124 pieces, ages 3 and over, for memory, logic and concentration.",
+          "meta_keywords": "educational game, ocean game, children's puzzle, memory game, children's dominoes",
+          "meta_title": "4-in-1 Educational Ocean Game – 124 Pieces",
+          "name": "4-in-1 Educational Ocean Game – 124 Pieces",
+          "short_description": "A complete 4-in-1 ocean-themed educational game to develop children's logic, memory, observation and vocabulary while they play."
+        },
+        "fr": {
+          "description": "Stimulez l'apprentissage des enfants avec ce jeu complet 4 en 1 sur le thème de l'océan. Il combine puzzle, memory game, domino et flash cards pour développer la logique, la mémoire, l'observation et le vocabulaire tout en s'amusant.\n\nCaractéristiques :\n- Type : jeu éducatif 4 en 1\n- Thème : océan\n- Contenu : puzzle, memory game, domino, flash cards\n- Nombre total : 124 pièces\n- Âge recommandé : 3 ans et plus\n- Bénéfices : mémoire, logique, concentration, apprentissage\n- Utilisation : maison, école, activités enfants",
+          "meta_description": "Jeu éducatif 4 en 1 sur le thème de l'océan : puzzle, memory game, domino et flash cards, 124 pièces, dès 3 ans, pour mémoire, logique et concentration.",
+          "meta_keywords": "jeu éducatif, jeu océan, puzzle enfants, memory game, domino enfants",
+          "meta_title": "Jeu Éducatif 4 en 1 Océan – Puzzle, Memory, Domino et Cartes – 124 Pièces",
+          "name": "Jeu Éducatif 4 en 1 Océan – Puzzle, Memory, Domino et Cartes – 124 Pièces",
+          "short_description": "Un jeu éducatif complet 4 en 1 sur le thème de l'océan pour développer la logique, la mémoire, l'observation et le vocabulaire des enfants en s'amusant."
+        }
+      },
+      "sku": "doshift-79141"
+    },
+    {
+      "doshift_id": 79128,
+      "locales": {
+        "ar": {
+          "description": "نمّي الملاحظة والتفكير والتعبير لدى الأطفال مع هذه اللعبة التعليمية الممتعة. يرتدي اللاعبون عصابة رأس تحمل بطاقة، وعليهم تخمين الصورة من خلال تلميحات اللاعبين الآخرين، ليتعلموا أثناء اللعب مع العائلة.\n\nلعبة تفاعلية تنشط الذاكرة والملاحظة واللغة والتواصل، مثالية لأوقات اللعب العائلية أو مع الأصدقاء.\n\nالمواصفات:\n- النوع: لعبة تعليمية تفاعلية\n- العمر الموصى به: 3 سنوات فما فوق\n- المحتوى: عصابات رأس، بطاقات مصورة، قلم قابل للمسح\n- عدد البطاقات: 108 بطاقات\n- الاستعمال: تخمين، مطابقة وتعبير\n- المزايا: تنشط الذاكرة والملاحظة واللغة والتفاعل",
+          "meta_description": "لعبة التخمين التعليمية Guessing Game بوكر مطابقة 2 في 1 مع 108 بطاقات وعصابات رأس وقلم قابل للمسح، لتنمية الملاحظة والتفكير والتعبير، من عمر 3 سنوات.",
+          "meta_keywords": "لعبة تخمين, لعبة تعليمية, بوكر مطابقة, لعبة عائلية, لعبة أطفال",
+          "meta_title": "لعبة التخمين Guessing Game – بوكر مطابقة 2 في 1 – 108 بطاقات",
+          "name": "لعبة التخمين Guessing Game – بوكر مطابقة 2 في 1",
+          "short_description": "لعبة تعليمية ممتعة تنمي الملاحظة والتفكير والتعبير لدى الأطفال، للعب العائلي الممتع."
+        },
+        "en": {
+          "description": "Develop children's observation, thinking and self-expression with this fun educational game. Players wear a headband holding a card and must guess the picture from the other players' clues, learning while playing together as a family.\n\nAn interactive game that stimulates memory, observation, language and interaction, ideal for family play or with friends.\n\nSpecifications:\n- Type: interactive educational game\n- Recommended age: 3 years and up\n- Contents: headbands, illustrated cards, erasable marker\n- Number of cards: 108 cards\n- Use: guessing, matching and expression\n- Benefits: stimulates memory, observation, language and interaction",
+          "meta_description": "Guessing Game Poker Matching 2 in 1 educational game with 108 cards, headbands and an erasable marker, to develop observation, thinking and expression, ages 3 and up.",
+          "meta_keywords": "guessing game, educational game, poker matching game, family game, kids game",
+          "meta_title": "Guessing Game – Poker Matching 2 in 1 – 108 Cards",
+          "name": "Guessing Game – Poker Matching 2 in 1",
+          "short_description": "A fun educational game that develops children's observation, thinking and self-expression, for enjoyable family play."
+        },
+        "fr": {
+          "description": "Développez l'observation, la réflexion et l'expression des enfants avec ce jeu éducatif amusant. Les joueurs portent un bandeau avec une carte et doivent deviner l'image grâce aux indices des autres, pour apprendre en jouant en famille.\n\nUn jeu interactif qui stimule la mémoire, l'observation, le langage et l'échange, idéal pour des moments de jeu en famille ou entre amis.\n\nCaractéristiques :\n- Type : jeu éducatif interactif\n- Âge recommandé : 3 ans et plus\n- Contenu : bandeaux, cartes illustrées, marqueur effaçable\n- Nombre de cartes : 108 cartes\n- Utilisation : devinettes, association et expression\n- Avantages : stimule la mémoire, l'observation, le langage et l'interaction",
+          "meta_description": "Jeu éducatif Guessing Game Poker Matching 2 en 1 avec 108 cartes, bandeaux et marqueur effaçable, pour développer observation, réflexion et expression, dès 3 ans.",
+          "meta_keywords": "jeu guessing game, jeu éducatif, poker matching, jeu de devinettes, jeu famille",
+          "meta_title": "Jeu Guessing Game – Poker Matching 2 en 1 – 108 Cartes",
+          "name": "Jeu Guessing Game – Poker Matching 2 en 1",
+          "short_description": "Un jeu éducatif amusant pour développer l'observation, la réflexion et l'expression des enfants, à jouer en famille."
+        }
+      },
+      "sku": "doshift-79128"
+    },
+    {
+      "doshift_id": 79039,
+      "locales": {
+        "ar": {
+          "description": "خففوا عن عضلاتكم وحسنوا أداءكم مع شريط الحركة الاحترافي هذا. مصمم للرياضيين والأنشطة اليومية، ويوفر دعما ممتازا للعضلات والمفاصل مع الحفاظ على حرية حركة كبيرة. مادته المرنة والقابلة للتنفس تضمن راحة مثالية أثناء التدريب أو الاستشفاء أو إعادة التأهيل.\n\nمثالي لكمال الأجسام والجري واللياقة وركوب الدراجة واليوغا والعديد من الأنشطة الرياضية الأخرى.\n\nالمواصفات:\n- النوع: شريط حركة\n- الاستعمال: الرياضة والعلاج\n- اللون: أصفر\n- الأبعاد: 5 سم × 5 م\n- المادة: قماش مرن قابل للتنفس\n- الخصائص: مرن ومريح ومقاوم\n- مقاومة الماء: نعم\n- الاستعمال المثالي: العضلات والكتفان والظهر والركبتان\n- المرجع: AA2BB599",
+          "meta_description": "شريط حركة رياضي وعلاجي أصفر 5 سم × 5 م، قماش مرن قابل للتنفس، مقاوم للماء، للعضلات والكتفين والظهر والركبتين.",
+          "meta_keywords": "شريط حركة, شريط رياضي, شريط لاصق رياضي, دعم العضلات, إكسسوارات رياضية",
+          "meta_title": "شريط حركة رياضي وعلاجي أصفر 5 سم × 5 م",
+          "name": "شريط حركة رياضي وعلاجي أصفر 5 سم × 5 م",
+          "short_description": "خففوا عن عضلاتكم وحسنوا أداءكم مع شريط الحركة الاحترافي هذا."
+        },
+        "en": {
+          "description": "Ease your muscles and improve your performance with this professional kinesiology tape. Designed for athletes and everyday activities, it offers excellent muscle and joint support while keeping great freedom of movement. Its stretchy, breathable material ensures optimal comfort during training, recovery or rehabilitation.\n\nPerfect for bodybuilding, running, fitness, cycling, yoga and many other sports activities.\n\nSpecifications:\n- Type: kinesiology tape\n- Use: sport and therapy\n- Colour: yellow\n- Dimensions: 5 cm x 5 m\n- Material: stretchy breathable fabric\n- Properties: flexible, comfortable, resistant\n- Water resistance: yes\n- Ideal use: muscles, shoulders, back, knees\n- Reference: AA2BB599",
+          "meta_description": "Yellow sport and therapy kinesiology tape 5 cm x 5 m, stretchy breathable fabric, water resistant, for muscles, shoulders, back and knees.",
+          "meta_keywords": "kinesiology tape, sports tape, athletic tape, muscle support, sports accessories",
+          "meta_title": "Yellow Sport and Therapy Kinesiology Tape 5 cm x 5 m",
+          "name": "Yellow Sport and Therapy Kinesiology Tape 5 cm x 5 m",
+          "short_description": "Ease your muscles and improve your performance with this professional kinesiology tape."
+        },
+        "fr": {
+          "description": "Soulagez vos muscles et améliorez vos performances avec ce kinesiology tape professionnel. Conçu pour les sportifs et les activités quotidiennes, il offre un excellent maintien musculaire et articulaire tout en gardant une grande liberté de mouvement. Sa matière extensible et respirante assure un confort optimal pendant l’entraînement, la récupération ou la rééducation.\n\nParfait pour la musculation, le running, le fitness, le cyclisme, le yoga et plusieurs autres activités sportives.\n\nCaractéristiques :\n- Type : kinesiology tape\n- Utilisation : sport & thérapie\n- Couleur : jaune\n- Dimensions : 5 cm x 5 m\n- Matière : tissu extensible respirant\n- Propriétés : flexible, confortable, résistant\n- Résistance à l’eau : oui\n- Utilisation idéale : muscles, épaules, dos, genoux\n- Référence : AA2BB599",
+          "meta_description": "Kinesiology tape sport et thérapie jaune 5 cm x 5 m, tissu extensible respirant, résistant à l’eau, pour muscles, épaules, dos et genoux.",
+          "meta_keywords": "kinesiology tape, bande sport, bande adhésive sport, maintien musculaire, accessoires sport",
+          "meta_title": "Kinesiology Tape Sport & Therapy Jaune 5cm x 5m",
+          "name": "Kinesiology Tape Sport & Therapy Jaune 5cm x 5m",
+          "short_description": "Soulagez vos muscles et améliorez vos performances avec ce kinesiology tape professionnel."
+        }
+      },
+      "sku": "doshift-79039"
+    },
+    {
+      "doshift_id": 78761,
+      "locales": {
+        "ar": {
+          "description": "استمتع بأوقات ممتعة مع العائلة مع هذه اللعبة الملونة الجذابة للتوازن. رتب المكعبات بدقة، ارمِ النرد، وحاول الحفاظ على البرج ثابتا لأطول مدة ممكنة. لعبة مثالية لتنمية التركيز والتنسيق والصبر لدى الأطفال والكبار على حد سواء.\n\nالمواصفات:\n- النوع: لعبة توازن\n- المحتوى: مكعبات ملونة، قاعدة، نرد، قطع\n- المادة: بلاستيك\n- الألوان: متعددة الألوان\n- الاستعمال: لعبة عائلية وتعليمية\n- العمر الموصى به: أطفال وكبار",
+          "meta_description": "لعبة التوازن Balance The Block الملونة، مكعبات ونرد وقطع، لتنمية التركيز والتنسيق والصبر، للأطفال والكبار.",
+          "meta_keywords": "لعبة توازن, Balance The Block, لعبة مكعبات, لعبة عائلية, لعبة أطفال",
+          "meta_title": "لعبة التوازن Balance The Block – لعبة عائلية ملونة",
+          "name": "لعبة التوازن Balance The Block",
+          "short_description": "لعبة توازن ملونة وجذابة لأوقات ممتعة مع العائلة: رتب المكعبات بدقة وحافظ على البرج ثابتا لأطول مدة ممكنة."
+        },
+        "en": {
+          "description": "Enjoy fun family moments with this colourful, captivating balance game. Stack the blocks precisely, roll the dice and try to keep the tower standing for as long as possible. An ideal game for developing concentration, coordination and patience in children and adults alike.\n\nSpecifications:\n- Type: balance game\n- Contents: coloured blocks, stand, dice, tokens\n- Material: plastic\n- Colours: multicolour\n- Use: family and educational game\n- Recommended age: children and adults",
+          "meta_description": "Balance The Block colourful balance game, blocks, dice and tokens, to develop concentration, coordination and patience, for children and adults.",
+          "meta_keywords": "balance game, Balance The Block, stacking blocks game, family game, kids game",
+          "meta_title": "Balance The Block Balance Game – Colourful Family Game",
+          "name": "Balance The Block Balance Game",
+          "short_description": "A colourful, captivating balance game for fun family moments: stack the blocks precisely and keep the tower standing as long as possible."
+        },
+        "fr": {
+          "description": "Profitez de moments amusants en famille avec ce jeu d'équilibre coloré et captivant. Empilez les blocs avec précision, lancez les dés et tentez de garder la tour stable le plus longtemps possible. Un jeu idéal pour développer la concentration, la coordination et la patience chez les enfants comme chez les adultes.\n\nCaractéristiques :\n- Type : jeu d'équilibre\n- Contenu : blocs colorés, support, dés, jetons\n- Matière : plastique\n- Couleurs : multicolore\n- Utilisation : jeu familial et éducatif\n- Âge recommandé : enfants et adultes",
+          "meta_description": "Jeu d'équilibre Balance The Block coloré, blocs, dés et jetons, pour développer concentration, coordination et patience, enfants et adultes.",
+          "meta_keywords": "jeu d'équilibre, Balance The Block, jeu de blocs, jeu familial, jeu enfants",
+          "meta_title": "Jeu d'Équilibre Balance The Block – Jeu Familial Coloré",
+          "name": "Jeu d'Équilibre Balance The Block",
+          "short_description": "Un jeu d'équilibre coloré et captivant pour des moments amusants en famille : empilez les blocs avec précision et gardez la tour stable le plus longtemps possible."
+        }
+      },
+      "sku": "doshift-78761"
+    },
+    {
+      "doshift_id": 78753,
+      "locales": {
+        "ar": {
+          "description": "نمّي إبداع طفلك مع هذه اللعبة الملونة من المكعبات على شكل بطة، مثالية لإنشاء أنماط ممتعة مع تنمية المنطق والتركيز وتنسيق اليدين.\n\nالمواصفات:\n- المنتج: لعبة مكعبات تعليمية\n- التصميم: على شكل بطة\n- الاستعمال: إنشاء أنماط بمكعبات ملونة\n- المزايا: إبداع، منطق، تركيز، تنسيق\n- العمر الموصى به: أطفال\n- المادة: بلاستيك\n- الألوان: أصفر، أحمر، أزرق",
+          "meta_description": "لعبة مكعبات إبداعية على شكل بطة للأطفال، مكعبات ملونة لتنمية الإبداع والمنطق والتركيز والتنسيق.",
+          "meta_keywords": "لعبة مكعبات, لعبة بطة, لعبة تعليمية, لعبة إبداعية, لعبة أطفال",
+          "meta_title": "لعبة مكعبات بطة إبداعية للأطفال – مكعبات ملونة",
+          "name": "لعبة مكعبات بطة إبداعية للأطفال",
+          "short_description": "لعبة مكعبات ملونة على شكل بطة لتنمية إبداع طفلك، مثالية لإنشاء أنماط ممتعة مع تنمية المنطق والتركيز والتنسيق."
+        },
+        "en": {
+          "description": "Stimulate your child's creativity with this colourful duck-shaped block game, ideal for creating fun patterns while developing logic, concentration and hand coordination.\n\nSpecifications:\n- Product: educational block game\n- Design: duck shape\n- Use: creating patterns with coloured blocks\n- Benefits: creativity, logic, concentration, coordination\n- Recommended age: children\n- Material: plastic\n- Colours: yellow, red, blue",
+          "meta_description": "Creative duck-shaped block game for children, colourful blocks to develop creativity, logic, concentration and coordination.",
+          "meta_keywords": "block game, duck block game, educational game, creative game, kids game",
+          "meta_title": "Creative Duck Block Game for Children – Colourful Blocks",
+          "name": "Creative Duck Block Game for Children",
+          "short_description": "A colourful duck-shaped block game to spark your child's creativity, ideal for creating fun patterns while developing logic, concentration and coordination."
+        },
+        "fr": {
+          "description": "Stimulez la créativité de votre enfant avec ce jeu de blocs coloré en forme de canard, idéal pour créer des motifs amusants tout en développant la logique, la concentration et la coordination des mains.\n\nCaractéristiques :\n- Produit : jeu de blocs éducatif\n- Design : forme canard\n- Utilisation : création de motifs avec blocs colorés\n- Avantages : créativité, logique, concentration, coordination\n- Âge recommandé : enfants\n- Matière : plastique\n- Couleurs : jaune, rouge, bleu",
+          "meta_description": "Jeu de blocs créatif en forme de canard pour enfants, blocs colorés pour développer créativité, logique, concentration et coordination.",
+          "meta_keywords": "jeu de blocs, jeu canard, jeu éducatif, jeu créatif, jeu enfants",
+          "meta_title": "Jeu de Blocs Canard Créatif pour Enfants – Blocs Colorés",
+          "name": "Jeu de Blocs Canard Créatif pour Enfants",
+          "short_description": "Un jeu de blocs coloré en forme de canard pour créer des motifs amusants tout en développant la logique, la concentration et la coordination des mains."
+        }
+      },
+      "sku": "doshift-78753"
+    },
+    {
+      "doshift_id": 78741,
+      "locales": {
+        "ar": {
+          "description": "أمتع أطفالك مع هذه اللعبة الملونة التفاعلية للرمي 3 في 1، مثالية لتنمية التنسيق والدقة والتركيز أثناء اللعب. مصممة للاستعمال في الداخل والخارج، وتوفر عدة طرق للعب بمفردك أو مع الأصدقاء أو العائلة. خفيفة وسهلة التركيب ومقاومة، مثالية للأنشطة الممتعة في البيت أو الحديقة أو الحفلات.\n\nالمواصفات:\n- النوع: لعبة رمي 3 في 1\n- الاستعمال: داخل وخارج المنزل\n- العمر الموصى به: 3 سنوات فما فوق\n- عدد اللاعبين: 1 إلى 4 لاعبين\n- المادة: بلاستيك مقاوم\n- الألوان: متعددة الألوان\n- المحتوى: أهداف وكرات",
+          "meta_description": "لعبة الرمي 3 في 1 للأطفال، للاستعمال الداخلي والخارجي، من 1 إلى 4 لاعبين، لتنمية التنسيق والدقة والتركيز.",
+          "meta_keywords": "لعبة رمي, لعبة 3 في 1, لعبة أطفال, لعبة عائلية, لعبة خارجية",
+          "meta_title": "لعبة الرمي 3 في 1 للأطفال – داخلية وخارجية",
+          "name": "لعبة الرمي 3 في 1 للأطفال",
+          "short_description": "لعبة رمي ملونة وتفاعلية 3 في 1 لتنمية التنسيق والدقة والتركيز لدى الأطفال أثناء اللعب، في الداخل والخارج."
+        },
+        "en": {
+          "description": "Entertain your children with this colourful, interactive 3 in 1 toss game, ideal for developing coordination, precision and concentration while having fun. Designed for indoor and outdoor use, it offers several ways to play alone, with friends or as a family. Lightweight, easy to set up and resistant, it is perfect for fun activities at home, in the garden or at parties.\n\nSpecifications:\n- Type: 3 in 1 toss game\n- Use: indoor and outdoor\n- Recommended age: 3 years and up\n- Number of players: 1 to 4 players\n- Material: resistant plastic\n- Colours: multicolour\n- Contents: targets and balls",
+          "meta_description": "3 in 1 toss game for children, indoor and outdoor, 1 to 4 players, to develop coordination, precision and concentration.",
+          "meta_keywords": "toss game, 3 in 1 game, kids game, family game, outdoor game",
+          "meta_title": "3 in 1 Toss Game for Children – Indoor and Outdoor",
+          "name": "3 in 1 Toss Game for Children",
+          "short_description": "A colourful, interactive 3 in 1 toss game to develop children's coordination, precision and concentration while having fun, indoors and outdoors."
+        },
+        "fr": {
+          "description": "Amusez vos enfants avec ce jeu de lancer 3 en 1 coloré et interactif, idéal pour développer la coordination, la précision et la concentration tout en s'amusant. Conçu pour une utilisation intérieure et extérieure, ce jeu offre plusieurs façons de jouer seul, entre amis ou en famille. Léger, facile à installer et résistant, il est parfait pour les activités ludiques à la maison, au jardin ou lors des fêtes.\n\nCaractéristiques :\n- Type : jeu de lancer 3 en 1\n- Utilisation : intérieur et extérieur\n- Âge recommandé : 3 ans et plus\n- Nombre de joueurs : 1 à 4 joueurs\n- Matière : plastique résistant\n- Couleurs : multicolore\n- Contenu : cibles et balles",
+          "meta_description": "Jeu de lancer 3 en 1 pour enfants, intérieur et extérieur, 1 à 4 joueurs, pour développer coordination, précision et concentration.",
+          "meta_keywords": "jeu de lancer, jeu 3 en 1, jeu enfants, jeu familial, jeu extérieur",
+          "meta_title": "Jeu de Lancer 3 en 1 pour Enfants – Intérieur et Extérieur",
+          "name": "Jeu de Lancer 3 en 1 pour Enfants",
+          "short_description": "Un jeu de lancer 3 en 1 coloré et interactif pour développer la coordination, la précision et la concentration tout en s'amusant, à l'intérieur comme à l'extérieur."
+        }
+      },
+      "sku": "doshift-78741"
+    },
+    {
+      "doshift_id": 78713,
+      "locales": {
+        "ar": {
+          "description": "استمتع بأوقات ممتعة مع العائلة مع هذه اللعبة الإلكترونية واليدوية Tic Tac Toe. نمّي التفكير والتركيز والاستراتيجية بفضل وضعي اللعب التفاعليين. مدمجة وقابلة للشحن عبر USB، مثالية للأطفال والكبار في البيت أو أثناء السفر.\n\nالمواصفات:\n- النوع: لعبة Tic Tac Toe إلكترونية\n- أوضاع اللعب: إلكتروني ويدوي\n- الطاقة: قابلة للشحن عبر USB\n- اللون: أصفر، أسود، أحمر وأبيض\n- الاستعمال: أطفال وكبار\n- المحتوى: وحدة اللعب، قطع، شبكة، كابل USB\n- الشكل: مدمج ومحمول",
+          "meta_description": "لعبة Tic Tac Toe إلكترونية قابلة للشحن عبر USB، وضعان للعب إلكتروني ويدوي، مدمجة ومحمولة للأطفال والكبار.",
+          "meta_keywords": "Tic Tac Toe, لعبة إلكترونية, لعبة X O, لعبة عائلية, لعبة محمولة",
+          "meta_title": "لعبة Tic Tac Toe إلكترونية قابلة للشحن – وضعان للعب",
+          "name": "لعبة Tic Tac Toe إلكترونية قابلة للشحن",
+          "short_description": "لعبة Tic Tac Toe إلكترونية ويدوية مع وضعين تفاعليين لتنمية التفكير والتركيز والاستراتيجية، للعائلة أو السفر."
+        },
+        "en": {
+          "description": "Enjoy fun family moments with this electronic and manual Tic Tac Toe game. Stimulate thinking, concentration and strategy with its two interactive play modes. Compact and rechargeable via USB, it is ideal for children and adults alike, at home or while travelling.\n\nSpecifications:\n- Type: electronic Tic Tac Toe game\n- Play modes: electronic and manual\n- Power: rechargeable via USB\n- Colour: yellow, black, red and white\n- Use: children and adults\n- Contents: console, pieces, grid, USB cable\n- Format: compact and portable",
+          "meta_description": "Rechargeable electronic Tic Tac Toe game via USB, two electronic and manual play modes, compact and portable for children and adults.",
+          "meta_keywords": "Tic Tac Toe, electronic game, noughts and crosses game, family game, portable game",
+          "meta_title": "Rechargeable Electronic Tic Tac Toe Game – Two Play Modes",
+          "name": "Rechargeable Electronic Tic Tac Toe Game",
+          "short_description": "An electronic and manual Tic Tac Toe game with two interactive play modes to stimulate thinking, concentration and strategy, for family or travel."
+        },
+        "fr": {
+          "description": "Profitez de moments amusants en famille avec ce jeu Tic Tac Toe électronique et manuel. Stimulez la réflexion, la concentration et la stratégie grâce à ses deux modes de jeu interactifs. Compact et rechargeable par USB, il est idéal pour les enfants comme pour les adultes à la maison ou en voyage.\n\nCaractéristiques :\n- Type : jeu Tic Tac Toe électronique\n- Modes de jeu : électronique et manuel\n- Alimentation : rechargeable USB\n- Couleur : jaune, noir, rouge et blanc\n- Utilisation : enfants et adultes\n- Contenu : console, pions, grille, câble USB\n- Format : compact et portable",
+          "meta_description": "Jeu Tic Tac Toe électronique rechargeable par USB, deux modes de jeu électronique et manuel, compact et portable pour enfants et adultes.",
+          "meta_keywords": "Tic Tac Toe, jeu électronique, jeu de morpion, jeu familial, jeu portable",
+          "meta_title": "Jeu Tic Tac Toe Électronique Rechargeable – Deux Modes de Jeu",
+          "name": "Jeu Tic Tac Toe Électronique Rechargeable",
+          "short_description": "Un jeu Tic Tac Toe électronique et manuel avec deux modes de jeu interactifs pour stimuler la réflexion, la concentration et la stratégie, en famille ou en voyage."
+        }
+      },
+      "sku": "doshift-78713"
+    },
+    {
+      "doshift_id": 78657,
+      "locales": {
+        "ar": {
+          "description": "أضئ صورك وفيديوهاتك ومساحاتك مع هذا الكشاف الاحترافي RGB LED الذي يوفر عدة ألوان ودرجات حرارة إضاءة قابلة للتعديل. مثالي للبث المباشر والتصوير الفوتوغرافي وتصوير الفيديو والفعاليات والديكور المضيء.\n\nالمواصفات:\n- النوع: كشاف RGB LED\n- الموديل: FSD-168\n- درجة حرارة اللون: 3200K – 6500K\n- الألوان: RGB متعددة الألوان\n- الطاقة: DC 12V\n- التحكم: جهاز تحكم عن بعد لاسلكي\n- الاستعمال: تصوير، فيديو، بث مباشر، ديكور\n- الحامل: قابل للتعديل",
+          "meta_description": "كشاف RGB LED FSD-168 بجهاز تحكم عن بعد، درجة حرارة لون 3200K إلى 6500K، للتصوير والفيديو والبث المباشر والديكور.",
+          "meta_keywords": "كشاف RGB, إضاءة LED, FSD-168, إضاءة تصوير, إضاءة بث",
+          "meta_title": "كشاف RGB LED FSD-168 بجهاز تحكم عن بعد – إضاءة تصوير",
+          "name": "كشاف RGB LED FSD-168 بجهاز تحكم عن بعد",
+          "short_description": "كشاف RGB احترافي بعدة ألوان ودرجات حرارة إضاءة قابلة للتعديل، مثالي للتصوير والفيديو والبث المباشر والديكور."
+        },
+        "en": {
+          "description": "Light up your photos, videos and spaces with this professional RGB spotlight offering several colours and adjustable light temperatures. Ideal for streaming, photography, video shoots, events and light decoration.\n\nSpecifications:\n- Type: RGB LED spotlight\n- Model: FSD-168\n- Colour temperature: 3200K – 6500K\n- Colours: multicolour RGB\n- Power supply: DC 12V\n- Control: wireless remote control\n- Use: photo, video, streaming, decoration\n- Stand: adjustable",
+          "meta_description": "FSD-168 RGB LED spotlight with remote control, colour temperature 3200K to 6500K, for photo, video, streaming and decoration.",
+          "meta_keywords": "RGB spotlight, LED light, FSD-168, photography light, streaming light",
+          "meta_title": "FSD-168 RGB LED Spotlight with Remote Control – Photo Light",
+          "name": "FSD-168 RGB LED Spotlight with Remote Control",
+          "short_description": "A professional RGB spotlight with several colours and adjustable light temperatures, ideal for photo, video, streaming and decoration."
+        },
+        "fr": {
+          "description": "Illuminez vos photos, vidéos et espaces avec ce spotlight RGB professionnel offrant plusieurs couleurs et températures de lumière réglables. Idéal pour le streaming, la photographie, les tournages vidéo, les événements et la décoration lumineuse.\n\nCaractéristiques :\n- Type : spotlight RGB LED\n- Modèle : FSD-168\n- Température de couleur : 3200K – 6500K\n- Couleurs : RGB multicolore\n- Alimentation : DC 12V\n- Contrôle : télécommande sans fil\n- Utilisation : photo, vidéo, streaming, décoration\n- Support : réglable",
+          "meta_description": "Spotlight RGB LED FSD-168 avec télécommande, température de couleur 3200K à 6500K, pour photo, vidéo, streaming et décoration.",
+          "meta_keywords": "spotlight RGB, éclairage LED, FSD-168, lumière photo, lumière streaming",
+          "meta_title": "Spotlight RGB LED FSD-168 Télécommandé – Éclairage Photo",
+          "name": "Spotlight RGB LED FSD-168 Télécommandé",
+          "short_description": "Un spotlight RGB professionnel avec plusieurs couleurs et températures de lumière réglables, idéal pour la photo, la vidéo, le streaming et la décoration."
+        }
+      },
+      "sku": "doshift-78657"
+    },
+    {
+      "doshift_id": 78461,
+      "locales": {
+        "ar": {
+          "description": "أضف لمسة رقيقة ومهدئة إلى هاتفك مع هذا الجراب بلون اللافندر بتصميم عصري وبسيط.\n\nالمواصفات:\n- التوافق: آيفون 17 إير\n- اللون: لافندر أنيق\n- الخامة: سيليكون ناعم\n- الحماية: ضد الصدمات\n- البنية: رفيعة وخفيفة\n- الفتحات: مضبوطة بدقة",
+          "meta_description": "جراب متوافق مع آيفون 17 إير بلون اللافندر، سيليكون ناعم، رفيع وخفيف، حماية ضد الصدمات، فتحات مضبوطة بدقة.",
+          "meta_keywords": "جراب آيفون 17 إير, جراب لافندر, جراب سيليكون, حماية هاتف, جراب رفيع",
+          "meta_title": "جراب آيفون 17 إير – لافندر – سيليكون ناعم",
+          "name": "جراب متوافق مع آيفون 17 إير – لافندر",
+          "short_description": "جراب بلون اللافندر بتصميم عصري وبسيط يضفي لمسة رقيقة ومهدئة على هاتفك."
+        },
+        "en": {
+          "description": "Bring a delicate, soothing touch to your phone with this lavender case in a modern, minimalist design.\n\nSpecifications:\n- Compatibility: iPhone 17 Air\n- Colour: elegant lavender\n- Texture: smooth silicone\n- Protection: against shocks\n- Structure: slim and lightweight\n- Cut-outs: precisely adjusted",
+          "meta_description": "Case compatible with iPhone 17 Air in lavender, smooth silicone, slim and lightweight, shock protection, precisely adjusted cut-outs.",
+          "meta_keywords": "iPhone 17 Air case, lavender case, silicone case, phone protection, slim case",
+          "meta_title": "iPhone 17 Air Case – Lavender – Smooth Silicone",
+          "name": "Case Compatible with iPhone 17 Air – Lavender",
+          "short_description": "A lavender case with a modern, minimalist design that brings a delicate, soothing touch to your phone."
+        },
+        "fr": {
+          "description": "Apportez une touche délicate et apaisante à votre téléphone avec cette pochette lavande au design moderne et minimaliste.\n\nCaractéristiques :\n- Compatibilité : iPhone 17 Air\n- Couleur : lavande élégante\n- Texture : silicone lisse\n- Protection : contre les chocs\n- Structure : fine et légère\n- Découpes : ajustées avec précision",
+          "meta_description": "Pochette compatible iPhone 17 Air en lavande, silicone lisse, fine et légère, protection contre les chocs, découpes ajustées avec précision.",
+          "meta_keywords": "pochette iPhone 17 Air, pochette lavande, pochette silicone, protection téléphone, pochette fine",
+          "meta_title": "Pochette iPhone 17 Air – Lavande – Silicone Lisse",
+          "name": "Pochette Compatible iPhone 17 Air – Lavande",
+          "short_description": "Une pochette lavande au design moderne et minimaliste, qui apporte une touche délicate et apaisante à votre téléphone."
+        }
+      },
+      "sku": "doshift-78461"
+    },
+    {
+      "doshift_id": 78456,
+      "locales": {
+        "ar": {
+          "description": "أبرز جمال آيفونك مع هذا الجراب بلون البيج النود بأسلوب ناعم وطبيعي، مثالي للاستعمال اليومي الأنيق.\n\nالمواصفات:\n- التوافق: آيفون 17 إير\n- المادة: سيليكون ناعم فاخر\n- الحماية: خفيفة ضد الصدمات\n- اللون: نود رائج\n- التصميم: بسيط وعصري\n- الراحة: قبضة مثالية",
+          "meta_description": "جراب متوافق مع آيفون 17 إير بلون البيج النود، سيليكون ناعم فاخر، حماية خفيفة ضد الصدمات، تصميم بسيط وعصري.",
+          "meta_keywords": "جراب آيفون 17 إير, جراب بيج نود, جراب سيليكون, حماية هاتف, جراب أنيق",
+          "meta_title": "جراب آيفون 17 إير – بيج نود – سيليكون ناعم فاخر",
+          "name": "جراب متوافق مع آيفون 17 إير – بيج نود",
+          "short_description": "جراب بلون البيج النود بأسلوب ناعم وطبيعي، مثالي للاستعمال اليومي الأنيق."
+        },
+        "en": {
+          "description": "Show off your iPhone with this beige nude case in a soft, natural style, perfect for elegant everyday use.\n\nSpecifications:\n- Compatibility: iPhone 17 Air\n- Material: premium soft silicone\n- Protection: light shock protection\n- Colour: trendy nude\n- Design: clean and modern\n- Comfort: optimal grip",
+          "meta_description": "Case compatible with iPhone 17 Air in beige nude, premium soft silicone, light shock protection, clean modern design.",
+          "meta_keywords": "iPhone 17 Air case, beige nude case, silicone case, phone protection, elegant case",
+          "meta_title": "iPhone 17 Air Case – Beige Nude – Premium Soft Silicone",
+          "name": "Case Compatible with iPhone 17 Air – Beige Nude",
+          "short_description": "A beige nude case in a soft, natural style, perfect for elegant everyday use."
+        },
+        "fr": {
+          "description": "Sublimez votre iPhone avec cette pochette beige nude au style doux et naturel, parfaite pour un usage quotidien élégant.\n\nCaractéristiques :\n- Compatibilité : iPhone 17 Air\n- Matériau : silicone doux premium\n- Protection : légère antichoc\n- Couleur : nude tendance\n- Design : épuré moderne\n- Confort : prise en main optimale",
+          "meta_description": "Pochette compatible iPhone 17 Air en beige nude, silicone doux premium, protection légère antichoc, design épuré moderne.",
+          "meta_keywords": "pochette iPhone 17 Air, pochette beige nude, pochette silicone, protection téléphone, pochette élégante",
+          "meta_title": "Pochette iPhone 17 Air – Beige Nude – Silicone Doux Premium",
+          "name": "Pochette Compatible iPhone 17 Air – Beige Nude",
+          "short_description": "Une pochette beige nude au style doux et naturel, parfaite pour un usage quotidien élégant."
+        }
+      },
+      "sku": "doshift-78456"
+    },
+    {
+      "doshift_id": 78450,
+      "locales": {
+        "ar": {
+          "description": "احمِ آيفونك مع هذا الجراب باللون الأسود غير اللامع بأسلوب فاخر، مصمم لإطلالة رصينة وأنيقة.\n\nالمواصفات:\n- التوافق: آيفون 17 إير\n- اللمسة النهائية: غير لامعة وأنيقة\n- الحماية: ضد الخدوش\n- التصميم: بسيط وعصري\n- الملمس: ناعم ومضاد للانزلاق\n- الفتحات: دقيقة",
+          "meta_description": "جراب متوافق مع آيفون 17 إير باللون الأسود غير اللامع، حماية ضد الخدوش، ملمس ناعم مضاد للانزلاق، تصميم بسيط وعصري.",
+          "meta_keywords": "جراب آيفون 17 إير, جراب أسود غير لامع, جراب سيليكون, حماية هاتف, جراب أنيق",
+          "meta_title": "جراب آيفون 17 إير – أسود غير لامع – حماية ضد الخدوش",
+          "name": "جراب متوافق مع آيفون 17 إير – أسود غير لامع",
+          "short_description": "جراب باللون الأسود غير اللامع بأسلوب فاخر، مصمم لإطلالة رصينة وأنيقة مع حماية ضد الخدوش."
+        },
+        "en": {
+          "description": "Protect your iPhone with this matte black case in a premium style, designed for a sober, elegant look.\n\nSpecifications:\n- Compatibility: iPhone 17 Air\n- Finish: elegant matte\n- Protection: against scratches\n- Design: minimalist and modern\n- Feel: soft and non-slip\n- Cut-outs: precise",
+          "meta_description": "Case compatible with iPhone 17 Air in matte black, scratch protection, soft non-slip feel, minimalist modern design.",
+          "meta_keywords": "iPhone 17 Air case, matte black case, silicone case, phone protection, elegant case",
+          "meta_title": "iPhone 17 Air Case – Matte Black – Scratch Protection",
+          "name": "Case Compatible with iPhone 17 Air – Matte Black",
+          "short_description": "A matte black case in a premium style, designed for a sober, elegant look with scratch protection."
+        },
+        "fr": {
+          "description": "Sécurisez votre iPhone avec cette pochette noir mat au style premium, pensée pour un look sobre et élégant.\n\nCaractéristiques :\n- Compatibilité : iPhone 17 Air\n- Finition : mate élégante\n- Protection : contre les rayures\n- Design : minimaliste moderne\n- Toucher : doux et antiglisse\n- Découpes : précises",
+          "meta_description": "Pochette compatible iPhone 17 Air en noir mat, protection contre les rayures, toucher doux et antiglisse, design minimaliste moderne.",
+          "meta_keywords": "pochette iPhone 17 Air, pochette noir mat, pochette silicone, protection téléphone, pochette élégante",
+          "meta_title": "Pochette iPhone 17 Air – Noir Mat – Protection Anti-Rayures",
+          "name": "Pochette Compatible iPhone 17 Air – Noir Mat",
+          "short_description": "Une pochette noir mat au style premium, pensée pour un look sobre et élégant, avec protection contre les rayures."
+        }
+      },
+      "sku": "doshift-78450"
+    }
+  ]
+}

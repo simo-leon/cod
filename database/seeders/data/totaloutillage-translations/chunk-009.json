@@ -1,0 +1,1513 @@
+{
+  "chunk": 9,
+  "source_batches": [
+    "bulk-041",
+    "bulk-042",
+    "bulk-043",
+    "bulk-044",
+    "bulk-045"
+  ],
+  "count": 50,
+  "products": [
+    {
+      "locales": {
+        "ar": {
+          "description": "منشار ترددي TOTAL بقوة 750 واط (TS100806)، أداة الهدم والقطع الصعبة: تقطيع الجدران، وقص الأنابيب والعوارض الخشبية والمنصات والأغصان والصفائح المعدنية، حتى في الأماكن التي يصعب الوصول إليها. شفرته الطويلة تتحرك ذهابا وإيابا بسرعة كبيرة، مثل منشار يدوي بمحرك.\n\nبقوة 750 واط وسرعة تصل إلى 3300 ضربة في الدقيقة، يقطع المنشار TOTAL TS100806 الخشب حتى عمق 115 مم والفولاذ حتى 8 مم.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TS100806\n- القوة: 750 واط\n- السرعة: 3300 ضربة في الدقيقة\n- القطع في الخشب: 115 مم\n- القطع في الفولاذ: 8 مم\n- التغذية: 240 فولط، 60 هرتز\n\nنصيحة: اضغط قاعدة المنشار على القطعة لتقليل الاهتزاز، واختر شفرة مناسبة للمادة (خشب أو معدن أو خشب فيه مسامير).",
+          "meta_description": "منشار ترددي TOTAL TS100806 بقوة 750 واط، يقطع الخشب حتى 115 مم والفولاذ حتى 8 مم، بسرعة 3300 ضربة في الدقيقة.",
+          "meta_keywords": "منشار ترددي, منشار ترددي 750 واط, TS100806, منشار TOTAL, منشار هدم",
+          "meta_title": "منشار ترددي TOTAL بقوة 750 واط TS100806",
+          "name": "منشار ترددي TOTAL بقوة 750 واط TS100806",
+          "short_description": "منشار ترددي TOTAL بقوة 750 واط لأعمال الهدم والقطع الصعبة: يقطع الخشب حتى 115 مم والفولاذ حتى 8 مم، بسرعة 3300 ضربة في الدقيقة."
+        },
+        "en": {
+          "description": "The TOTAL 750 W reciprocating saw (TS100806) is the tool for demolition and difficult cuts: cutting through partitions, sawing pipes, rafters, pallets, branches or sheet metal, even in hard-to-reach places. Its long blade moves back and forth at high speed, like a motorised hand saw.\n\nWith 750 W and up to 3300 strokes per minute, the TOTAL TS100806 cuts up to 115 mm in wood and 8 mm in steel.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TS100806\n- Power: 750 W\n- Speed: 3300 strokes per minute\n- Cutting capacity in wood: 115 mm\n- Cutting capacity in steel: 8 mm\n- Power supply: 240 V, 60 Hz\n\nTip: press the shoe against the workpiece to limit vibration, and choose a blade suited to the material (wood, metal, or wood with nails).",
+          "meta_description": "TOTAL TS100806 reciprocating saw, 750 W, cuts wood up to 115 mm and steel up to 8 mm, at 3300 strokes per minute.",
+          "meta_keywords": "reciprocating saw, 750 W reciprocating saw, TS100806, TOTAL reciprocating saw, demolition saw",
+          "meta_title": "TOTAL Reciprocating Saw 750 W TS100806",
+          "name": "TOTAL Reciprocating Saw 750 W TS100806",
+          "short_description": "TOTAL 750 W reciprocating saw for demolition and difficult cuts: wood up to 115 mm and steel up to 8 mm, at 3300 strokes per minute."
+        },
+        "fr": {
+          "description": "La scie sabre TOTAL 750 W (TS100806) est l'outil de la démolition et des coupes difficiles : découper une cloison, scier des tuyaux, des chevrons, des palettes, des branches ou des tôles, même dans les endroits peu accessibles. Sa lame longue avance et recule à grande vitesse, comme une scie à main motorisée.\n\nAvec 750 W et jusqu'à 3300 coups par minute, la TOTAL TS100806 coupe jusqu'à 115 mm dans le bois et 8 mm dans l'acier.\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : TS100806\n- Puissance : 750 W\n- Cadence : 3300 coups par minute\n- Coupe dans le bois : 115 mm\n- Coupe dans l'acier : 8 mm\n- Alimentation : 240 V, 60 Hz\n\nConseil : appuyez le sabot contre la pièce pour limiter les vibrations et choisissez une lame adaptée au matériau (bois, métal ou bois avec clous).",
+          "meta_description": "Scie sabre TOTAL TS100806 750 W, coupe le bois jusqu'à 115 mm et l'acier jusqu'à 8 mm, à 3300 coups par minute.",
+          "meta_keywords": "scie sabre, scie sabre 750 W, TS100806, scie sabre TOTAL, scie de démolition",
+          "meta_title": "Scie sabre TOTAL 750 W TS100806",
+          "name": "Scie sabre TOTAL 750 W TS100806",
+          "short_description": "Scie sabre TOTAL 750 W pour la démolition et les coupes difficiles : bois jusqu'à 115 mm et acier jusqu'à 8 mm, à 3300 coups par minute."
+        }
+      },
+      "sku": "totaloutillage-19782",
+      "totaloutillage_id": 19782
+    },
+    {
+      "sku": "totaloutillage-19777",
+      "totaloutillage_id": 19777,
+      "locales": {
+        "ar": {
+          "name": "صنفرة مدارية 320 واط 125 مم",
+          "short_description": "الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 320 واط. السرعة بدون حمل: 12000 دورة في الدقيقة. قطر قاعدة الصنفرة: 125 مم. تأتي مع 5 قطع من ورق الصنفرة وطقم فحمات.",
+          "description": "صنفرة مدارية 320 واط لصنفرة الأسطح وتنعيمها. قاعدتها بقطر 125 مم وسرعتها 12000 دورة في الدقيقة بدون حمل تتيح صنفرة سريعة ومنتظمة. الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 320 واط. قطر قاعدة الصنفرة: 125 مم. تأتي مع 5 قطع من ورق الصنفرة وطقم فحمات.",
+          "meta_title": "صنفرة مدارية 320 واط 125 مم",
+          "meta_description": "الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 320 واط. السرعة بدون حمل: 12000 دورة في الدقيقة. قطر قاعدة الصنفرة: 125 مم. تأتي مع 5 قطع من ورق الصنفرة وطقم فحمات.",
+          "meta_keywords": "صنفرة, مدارية, 320, واط, 125, مم"
+        },
+        "en": {
+          "name": "320 W Random Orbital Sander, 125 mm",
+          "short_description": "Voltage: 220-240 V, 50/60 Hz. Input power: 320 W. No-load speed: 12000 rpm. Sanding pad diameter: 125 mm. Supplied with 5 pieces of sandpaper and 1 set of carbon brushes.",
+          "description": "320 W orbital sander for sanding and smoothing surfaces. Its 125 mm pad and 12000 rpm no-load speed allow fast, even sanding. Voltage: 220-240 V, 50/60 Hz. Input power: 320 W. Sanding pad diameter: 125 mm. Supplied with 5 pieces of sandpaper and 1 set of carbon brushes.",
+          "meta_title": "320 W Random Orbital Sander, 125 mm",
+          "meta_description": "Voltage: 220-240 V, 50/60 Hz. Input power: 320 W. No-load speed: 12000 rpm. Sanding pad diameter: 125 mm. Supplied with 5 pieces of sandpaper and 1 set of carbon brushes.",
+          "meta_keywords": "320, Random, Orbital, Sander, 125, mm"
+        },
+        "fr": {
+          "name": "Ponceuse orbitale 320 W 125 mm",
+          "short_description": "Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 320 W. Vitesse à vide : 12000 tr/min. Diamètre du patin de ponçage : 125 mm. Livrée avec 5 pièces de papier de verre et 1 jeu de balais de charbon.",
+          "description": "Ponceuse orbitale 320 W pour poncer et lisser les surfaces. Son patin de 125 mm et sa vitesse à vide de 12000 tr/min permettent un ponçage rapide et régulier. Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 320 W. Diamètre du patin de ponçage : 125 mm. Livrée avec 5 pièces de papier de verre et 1 jeu de balais de charbon.",
+          "meta_title": "Ponceuse orbitale 320 W 125 mm",
+          "meta_description": "Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 320 W. Vitesse à vide : 12000 tr/min. Diamètre du patin de ponçage : 125 mm. Livrée avec 5 pièces de papier de verre et 1 jeu de balais de charbon.",
+          "meta_keywords": "Ponceuse, orbitale, 320, 125, mm"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "آلة صنفرة اهتزازية TOTAL بقوة 320 واط (TF1301836)، تحضر الأسطح قبل الطلاء أو الورنيش أو الصباغة: صنفرة الأبواب والأثاث والنوافذ والأخشاب والجبس والطلاء. قاعدتها المستطيلة تصل جيدا إلى الزوايا والحواف.\n\nمحركها بقوة 320 واط يدور بسرعة 14000 دورة في الدقيقة، وقاعدتها المصنوعة من الألمنيوم بمقاس 180 × 90 مم متينة وتدوم طويلا.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TF1301836\n- القوة: 320 واط\n- السرعة بدون حمل: 14000 دورة في الدقيقة\n- القاعدة: 180 × 90 مم، ألمنيوم\n- التغذية: 220-240 فولط، 50/60 هرتز\n\nابدأ بورق خشن ثم انتقل إلى ورق أنعم للتشطيب، وارتد قناعا ضد الغبار.",
+          "meta_description": "آلة صنفرة اهتزازية TOTAL TF1301836 بقوة 320 واط، بسرعة 14000 دورة في الدقيقة، وقاعدة ألمنيوم 180 × 90 مم.",
+          "meta_keywords": "آلة صنفرة اهتزازية, صنفرة 320 واط, TF1301836, آلة صنفرة TOTAL, صنفرة أبواب وأثاث",
+          "meta_title": "آلة صنفرة اهتزازية TOTAL بقوة 320 واط TF1301836",
+          "name": "آلة صنفرة اهتزازية TOTAL بقوة 320 واط TF1301836",
+          "short_description": "آلة صنفرة اهتزازية TOTAL بقوة 320 واط، بسرعة 14000 دورة في الدقيقة، وقاعدة ألمنيوم متينة 180 × 90 مم تصل إلى الزوايا والحواف."
+        },
+        "en": {
+          "description": "The TOTAL 320 W vibrating sander (TF1301836) prepares surfaces before painting, varnishing or staining: sanding doors, furniture, shutters, woodwork, plaster or render. Its rectangular base reaches well into corners and along edges.\n\nIts 320 W motor runs at 14000 rpm, and its aluminium base of 180 x 90 mm is durable and long-lasting.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TF1301836\n- Power: 320 W\n- No-load speed: 14000 rpm\n- Base: 180 x 90 mm, aluminium\n- Power supply: 220-240 V, 50/60 Hz\n\nStart with a coarse grit and move to a finer grit for the finish, and wear a dust mask.",
+          "meta_description": "TOTAL TF1301836 vibrating sander, 320 W, 14000 rpm, durable aluminium base 180 x 90 mm.",
+          "meta_keywords": "vibrating sander, 320 W sander, TF1301836, TOTAL sander, door and furniture sander",
+          "meta_title": "TOTAL Vibrating Sander 320 W TF1301836",
+          "name": "TOTAL Vibrating Sander 320 W TF1301836",
+          "short_description": "TOTAL 320 W vibrating sander, 14000 rpm, with a durable aluminium base of 180 x 90 mm that reaches corners and edges."
+        },
+        "fr": {
+          "description": "La ponceuse vibrante TOTAL 320 W (TF1301836) prépare les surfaces avant la peinture, le vernis ou la lasure : ponçage de portes, de meubles, de volets, de boiseries, de plâtre ou d'enduit. Sa semelle rectangulaire atteint bien les angles et les bords.\n\nSon moteur de 320 W tourne à 14000 tr/min, et sa semelle en aluminium de 180 x 90 mm est durable.\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : TF1301836\n- Puissance : 320 W\n- Vitesse à vide : 14000 tr/min\n- Semelle : 180 x 90 mm, aluminium\n- Alimentation : 220-240 V, 50/60 Hz\n\nCommencez avec un grain gros puis passez à un grain plus fin pour la finition, et portez un masque anti-poussière.",
+          "meta_description": "Ponceuse vibrante TOTAL TF1301836 320 W, 14000 tr/min, semelle durable en aluminium 180 x 90 mm.",
+          "meta_keywords": "ponceuse vibrante, ponceuse 320 W, TF1301836, ponceuse TOTAL, ponceuse portes meubles",
+          "meta_title": "Ponceuse vibrante TOTAL 320 W TF1301836",
+          "name": "Ponceuse vibrante TOTAL 320 W TF1301836",
+          "short_description": "Ponceuse vibrante TOTAL 320 W, 14000 tr/min, semelle durable en aluminium 180 x 90 mm qui atteint les angles et les bords."
+        }
+      },
+      "sku": "totaloutillage-19772",
+      "totaloutillage_id": 19772
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "منشار دائري TOTAL بقوة 1600 واط وشفرة 185 مم (TS1161856)، يقطع بسرعة وباستقامة الخشب الصلب والخشب الرقائقي و MDF والألواح المضغوطة: تقطيع الألواح، وقص أسطح العمل، والقوالب الخشبية والهياكل والشرفات.\n\nبقوة 1600 واط وشفرة 185 مم، يقطع حتى عمق 65 مم بزاوية 90 درجة. وقاعدته تميل للقطع المائل حتى 45 درجة، بعمق 44 مم.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TS1161856\n- القوة: 1600 واط\n- السرعة بدون حمل: 5000 دورة في الدقيقة\n- الشفرة: 185 × 20 مم، شفرة واحدة مرفقة\n- عمق القطع عند 90 درجة: 65 مم\n- عمق القطع عند 45 درجة: 44 مم\n- التغذية: 220-240 فولط، 50/60 هرتز\n\nاضبط العمق بحيث تتجاوز الشفرة القطعة بحوالي 5 مم من الأسفل، وثبت القطعة جيدا، واترك الشفرة تصل إلى سرعتها قبل البدء في القطع.",
+          "meta_description": "منشار دائري TOTAL TS1161856 بقوة 1600 واط وشفرة 185 مم، يقطع حتى 65 مم عند 90 درجة و44 مم عند 45 درجة.",
+          "meta_keywords": "منشار دائري, منشار دائري 1600 واط, TS1161856, منشار TOTAL, منشار خشب 185 مم",
+          "meta_title": "منشار دائري TOTAL بقوة 1600 واط 185 مم TS1161856",
+          "name": "منشار دائري TOTAL بقوة 1600 واط 185 مم TS1161856",
+          "short_description": "منشار دائري TOTAL بقوة 1600 واط وشفرة 185 مم، يقطع حتى 65 مم عند 90 درجة و44 مم عند 45 درجة، بسرعة 5000 دورة في الدقيقة."
+        },
+        "en": {
+          "description": "The TOTAL 1600 W 185 mm circular saw (TS1161856) cuts solid wood, plywood, MDF, chipboard and panels quickly and straight: ripping boards, cutting worktops, formwork, framing and decking.\n\nWith 1600 W and a 185 mm blade, it cuts up to 65 mm deep at 90 degrees. Its base tilts for bevel cuts up to 45 degrees, with 44 mm of depth.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TS1161856\n- Power: 1600 W\n- No-load speed: 5000 rpm\n- Blade: 185 x 20 mm, 1 blade supplied\n- Cutting depth at 90 degrees: 65 mm\n- Cutting depth at 45 degrees: 44 mm\n- Power supply: 220-240 V, 50/60 Hz\n\nSet the depth so the blade sticks out about 5 mm below the workpiece, clamp the workpiece firmly, and let the blade reach full speed before cutting.",
+          "meta_description": "TOTAL TS1161856 circular saw, 1600 W, 185 mm blade, cuts up to 65 mm at 90 degrees and 44 mm at 45 degrees.",
+          "meta_keywords": "circular saw, 1600 W circular saw, TS1161856, TOTAL circular saw, 185 mm wood saw",
+          "meta_title": "TOTAL Circular Saw 1600 W 185 mm TS1161856",
+          "name": "TOTAL Circular Saw 1600 W 185 mm TS1161856",
+          "short_description": "TOTAL 1600 W 185 mm circular saw, cuts up to 65 mm at 90 degrees and 44 mm at 45 degrees, at 5000 rpm."
+        },
+        "fr": {
+          "description": "La scie circulaire TOTAL 1600 W 185 mm (TS1161856) coupe vite et droit le bois massif, le contreplaqué, le MDF, l'aggloméré et les panneaux : débit de planches, découpe de plans de travail, coffrages, charpente et terrasses.\n\nAvec 1600 W et une lame de 185 mm, elle coupe jusqu'à 65 mm d'épaisseur à 90 degrés. Sa semelle s'incline pour les coupes en biseau jusqu'à 45 degrés, avec 44 mm de profondeur.\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : TS1161856\n- Puissance : 1600 W\n- Vitesse à vide : 5000 tr/min\n- Lame : 185 x 20 mm, 1 lame fournie\n- Profondeur de coupe à 90 degrés : 65 mm\n- Profondeur de coupe à 45 degrés : 44 mm\n- Alimentation : 220-240 V, 50/60 Hz\n\nRéglez la profondeur pour que la lame dépasse d'environ 5 mm sous la pièce, maintenez la pièce bien calée et laissez la lame atteindre sa vitesse avant d'attaquer.",
+          "meta_description": "Scie circulaire TOTAL TS1161856 1600 W, lame 185 mm, coupe jusqu'à 65 mm à 90 degrés et 44 mm à 45 degrés.",
+          "meta_keywords": "scie circulaire, scie circulaire 1600 W, TS1161856, scie circulaire TOTAL, scie bois 185 mm",
+          "meta_title": "Scie circulaire TOTAL 1600 W 185 mm TS1161856",
+          "name": "Scie circulaire TOTAL 1600 W 185 mm TS1161856",
+          "short_description": "Scie circulaire TOTAL 1600 W, lame 185 mm, coupe jusqu'à 65 mm à 90 degrés et 44 mm à 45 degrés, à 5000 tr/min."
+        }
+      },
+      "sku": "totaloutillage-19765",
+      "totaloutillage_id": 19765
+    },
+    {
+      "sku": "totaloutillage-19757",
+      "totaloutillage_id": 19757,
+      "locales": {
+        "ar": {
+          "name": "منشار دائري 1400 واط",
+          "short_description": "الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 1400 واط. السرعة بدون حمل: 4800 دورة في الدقيقة. قطر الشفرة: 185 × 20 م. قدرة القطع: 44 مم عند 45 درجة، 65 مم عند 90 درجة. عمق قطع قابل للتعديل. قطع مائل قابل للتعديل. يأتي مع شفرة واحدة 185 مم. معبأ في علبة ملونة.",
+          "description": "منشار دائري 1400 واط لقطع مستقيم ودقيق. الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 1400 واط. السرعة بدون حمل: 4800 دورة في الدقيقة. قطر الشفرة: 185 × 20 م. قدرة القطع: 44 مم عند 45 درجة، 65 مم عند 90 درجة. عمق قطع قابل للتعديل. قطع مائل قابل للتعديل. يأتي مع شفرة واحدة 185 مم. معبأ في علبة ملونة.",
+          "meta_title": "منشار دائري 1400 واط",
+          "meta_description": "الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 1400 واط. السرعة بدون حمل: 4800 دورة في الدقيقة. قطر الشفرة: 185 × 20 م. قدرة القطع: 44 مم عند 45 درجة، 65 مم عند 90 درجة. عمق قطع قابل للتعديل. قطع مائل قابل للتعديل. يأتي مع شفرة واحدة 185 مم. معبأ في علبة ملونة.",
+          "meta_keywords": "منشار, دائري, 1400, واط"
+        },
+        "en": {
+          "name": "1400 W Circular Saw",
+          "short_description": "Voltage: 220-240 V, 50/60 Hz. Input power: 1400 W. No-load speed: 4800 rpm. Blade diameter: 185 x 20 m. Cutting capacity: 44 mm at 45 degrees, 65 mm at 90 degrees. Adjustable cutting depth. Adjustable bevel cut. Supplied with 1 blade of 185 mm. Packed in a colour box.",
+          "description": "1400 W circular saw for straight, accurate cuts. Voltage: 220-240 V, 50/60 Hz. Input power: 1400 W. No-load speed: 4800 rpm. Blade diameter: 185 x 20 m. Cutting capacity: 44 mm at 45 degrees, 65 mm at 90 degrees. Adjustable cutting depth. Adjustable bevel cut. Supplied with 1 blade of 185 mm. Packed in a colour box.",
+          "meta_title": "1400 W Circular Saw",
+          "meta_description": "Voltage: 220-240 V, 50/60 Hz. Input power: 1400 W. No-load speed: 4800 rpm. Blade diameter: 185 x 20 m. Cutting capacity: 44 mm at 45 degrees, 65 mm at 90 degrees. Adjustable cutting depth. Adjustable bevel cut. Supplied with 1 blade of 185 mm. Packed in a colour box.",
+          "meta_keywords": "1400, Circular, Saw"
+        },
+        "fr": {
+          "name": "Scie circulaire 1400 W",
+          "short_description": "Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 1400 W. Vitesse à vide : 4800 tr/min. Diamètre de la lame : 185 x 20 m. Capacité de coupe : 44 mm à 45 degrés, 65 mm à 90 degrés. Profondeur de coupe réglable. Coupe en biseau réglable. Livrée avec 1 lame de 185 mm. Emballée en boîte de couleur.",
+          "description": "Scie circulaire 1400 W pour des coupes droites et précises. Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 1400 W. Vitesse à vide : 4800 tr/min. Diamètre de la lame : 185 x 20 m. Capacité de coupe : 44 mm à 45 degrés, 65 mm à 90 degrés. Profondeur de coupe réglable. Coupe en biseau réglable. Livrée avec 1 lame de 185 mm. Emballée en boîte de couleur.",
+          "meta_title": "Scie circulaire 1400 W",
+          "meta_description": "Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 1400 W. Vitesse à vide : 4800 tr/min. Diamètre de la lame : 185 x 20 m. Capacité de coupe : 44 mm à 45 degrés, 65 mm à 90 degrés. Profondeur de coupe réglable. Coupe en biseau réglable. Livrée avec 1 lame de 185 mm. Emballée en boîte de couleur.",
+          "meta_keywords": "Scie, circulaire, 1400"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "منشار شريطي TOTAL بقوة 350 واط، دقة عالية وقوة مثالية لمشاريع القطع في الورشة: قص الخشب والألواح والقطع المنحنية والمستقيمة بدقة.\n\nبقوة 350 واط وسرعة شريط تصل إلى 11.6 متر في الثانية، يقطع حتى عمق 80 مم وعرض 230 مم. طول الشريط 1511 مم، وعرضه 6.35 مم، بسمك 0.3 مم و6 أسنان في البوصة.\n\nالمواصفات:\n- العلامة: TOTAL\n- القوة: 350 واط\n- سرعة الشريط: 11.6 متر في الثانية كحد أقصى\n- عمق القطع: 80 مم كحد أقصى\n- عرض القطع: 230 مم\n- طول الشريط: 1511 مم\n- عرض الشريط: 6.35 مم\n- سمك الشريط: 0.3 مم\n- الأسنان: 6 في البوصة\n- التغذية: 220-240 فولط، 50 هرتز\n\nثبت القطعة جيدا أثناء القطع، واختر سرعة مناسبة للمادة، واترك الشريط يصل إلى سرعته قبل البدء.",
+          "meta_description": "منشار شريطي TOTAL بقوة 350 واط، عمق قطع 80 مم وعرض 230 مم، سرعة شريط 11.6 متر في الثانية.",
+          "meta_keywords": "منشار شريطي, منشار شريطي 350 واط, منشار TOTAL, منشار ورشة, منشار قطع خشب",
+          "meta_title": "منشار شريطي TOTAL بقوة 350 واط",
+          "name": "منشار شريطي TOTAL بقوة 350 واط",
+          "short_description": "منشار شريطي TOTAL بقوة 350 واط، دقة عالية لقطع الخشب: عمق 80 مم وعرض 230 مم، وسرعة شريط 11.6 متر في الثانية."
+        },
+        "en": {
+          "description": "The TOTAL 350 W band saw offers high precision and ideal power for workshop cutting projects: cutting wood and panels, curved and straight cuts, with accuracy.\n\nWith 350 W and a blade speed of up to 11.6 m/s, it cuts up to 80 mm deep and 230 mm wide. The blade is 1511 mm long, 6.35 mm wide, 0.3 mm thick, with 6 teeth per inch.\n\nSpecifications:\n- Brand: TOTAL\n- Power: 350 W\n- Blade speed: 11.6 m/s max.\n- Cutting depth: 80 mm max.\n- Cutting width: 230 mm\n- Blade length: 1511 mm\n- Blade width: 6.35 mm\n- Blade thickness: 0.3 mm\n- Teeth: 6 TPI\n- Power supply: 220-240 V, 50 Hz\n\nHold the workpiece firmly while cutting, choose a suitable speed for the material, and let the blade reach full speed before starting.",
+          "meta_description": "TOTAL 350 W band saw, 80 mm cutting depth and 230 mm width, blade speed 11.6 m/s.",
+          "meta_keywords": "band saw, 350 W band saw, TOTAL band saw, workshop saw, wood cutting saw",
+          "meta_title": "TOTAL Band Saw 350 W",
+          "name": "TOTAL Band Saw 350 W",
+          "short_description": "TOTAL 350 W band saw, high precision for cutting wood: 80 mm depth and 230 mm width, blade speed 11.6 m/s."
+        },
+        "fr": {
+          "description": "La scie à ruban TOTAL 350 W offre une précision extrême et une puissance optimale pour vos projets de découpe à l'atelier : couper le bois et les panneaux, en coupes droites ou courbes, avec précision.\n\nAvec 350 W et une vitesse de lame de 11,6 m/s maximum, elle coupe jusqu'à 80 mm de profondeur et 230 mm de largeur. La lame mesure 1511 mm de long, 6,35 mm de large, 0,3 mm d'épaisseur, avec 6 dents par pouce.\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Puissance : 350 W\n- Vitesse de la lame : 11,6 m/s max.\n- Profondeur de coupe : 80 mm max.\n- Largeur de coupe : 230 mm\n- Longueur de la lame : 1511 mm\n- Largeur de la lame : 6,35 mm\n- Épaisseur de la lame : 0,3 mm\n- Dents : 6 TPI\n- Alimentation : 220-240 V, 50 Hz\n\nMaintenez bien la pièce pendant la coupe, choisissez une vitesse adaptée au matériau, et laissez la lame atteindre sa vitesse avant de commencer.",
+          "meta_description": "Scie à ruban TOTAL 350 W, profondeur de coupe 80 mm et largeur 230 mm, vitesse de lame 11,6 m/s.",
+          "meta_keywords": "scie à ruban, scie à ruban 350 W, scie à ruban TOTAL, scie atelier, scie découpe bois",
+          "meta_title": "Scie à ruban TOTAL 350 W",
+          "name": "Scie à ruban TOTAL 350 W",
+          "short_description": "Scie à ruban TOTAL 350 W, précision extrême pour couper le bois : 80 mm de profondeur et 230 mm de largeur, vitesse de lame 11,6 m/s."
+        }
+      },
+      "sku": "totaloutillage-19751",
+      "totaloutillage_id": 19751
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "منشار طاولة TOTAL بقوة 1500 واط (TS5152542)، يقطع الألواح والقوالب الخشبية والخشب الرقائقي و MDF في قطع مستقيمة ومتكررة: التشريح، والقطع حسب الطول، وقص الخشب الرقائقي و MDF. آلة أساسية لورشة النجارة.\n\nمحركه بقوة 1500 واط يدور بسرعة 4500 دورة في الدقيقة. يقطع حتى 80 مم عند 90 درجة و55 مم عند 45 درجة، ومحدداته الموجبة عند 90 درجة و45 درجة تسمح بالعودة إلى هاتين الزاويتين بسرعة.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TS5152542\n- القوة: 1500 واط\n- السرعة بدون حمل: 4500 دورة في الدقيقة\n- أقصى قطع عند 90 درجة: 80 مم\n- أقصى قطع عند 45 درجة: 55 مم\n- المحددات: موجبة عند 90 درجة و45 درجة\n\nاستعمل دائما أداة الدفع للقطع الضيقة.",
+          "meta_description": "منشار طاولة TOTAL TS5152542 بقوة 1500 واط، يقطع حتى 80 مم عند 90 درجة و55 مم عند 45 درجة.",
+          "meta_keywords": "منشار طاولة, منشار طاولة 1500 واط, TS5152542, منشار TOTAL, منشار ورشة نجارة",
+          "meta_title": "منشار طاولة TOTAL بقوة 1500 واط TS5152542",
+          "name": "منشار طاولة TOTAL بقوة 1500 واط TS5152542",
+          "short_description": "منشار طاولة TOTAL بقوة 1500 واط، يقطع حتى 80 مم عند 90 درجة و55 مم عند 45 درجة، مع محددات موجبة للزاويتين."
+        },
+        "en": {
+          "description": "The TOTAL 1500 W table saw (TS5152542) rips boards, battens and panels in straight, repeatable cuts: ripping, cutting to length, cutting plywood and MDF. It is a basic machine for the woodworking workshop.\n\nIts 1500 W motor runs at 4500 rpm. It cuts up to 80 mm at 90 degrees and 55 mm at 45 degrees, and its positive stops at 90 degrees and 45 degrees let you return to those angles quickly.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TS5152542\n- Power: 1500 W\n- No-load speed: 4500 rpm\n- Maximum cut at 90 degrees: 80 mm\n- Maximum cut at 45 degrees: 55 mm\n- Stops: positive stops at 90 degrees and 45 degrees\n\nAlways use the push stick for narrow pieces.",
+          "meta_description": "TOTAL TS5152542 table saw, 1500 W, cuts up to 80 mm at 90 degrees and 55 mm at 45 degrees.",
+          "meta_keywords": "table saw, 1500 W table saw, TS5152542, TOTAL table saw, woodworking workshop saw",
+          "meta_title": "TOTAL Table Saw 1500 W TS5152542",
+          "name": "TOTAL Table Saw 1500 W TS5152542",
+          "short_description": "TOTAL 1500 W table saw, cuts up to 80 mm at 90 degrees and 55 mm at 45 degrees, with positive stops for both angles."
+        },
+        "fr": {
+          "description": "La scie sur table TOTAL 1500 W (TS5152542), aussi appelée banc de scie, débite planches, tasseaux et panneaux en coupes droites et répétables : refente, mise à longueur, découpe de contreplaqué et de MDF. C'est une machine de base pour l'atelier de menuiserie.\n\nSon moteur de 1500 W tourne à 4500 tr/min. Elle coupe jusqu'à 80 mm à 90 degrés et 55 mm à 45 degrés, et ses butées positives à 90 degrés et 45 degrés permettent de retrouver ces angles rapidement.\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : TS5152542\n- Puissance : 1500 W\n- Vitesse à vide : 4500 tr/min\n- Coupe maximale à 90 degrés : 80 mm\n- Coupe maximale à 45 degrés : 55 mm\n- Butées : positives à 90 degrés et 45 degrés\n\nUtilisez toujours le poussoir pour les pièces étroites.",
+          "meta_description": "Scie sur table TOTAL TS5152542 1500 W, coupe jusqu'à 80 mm à 90 degrés et 55 mm à 45 degrés.",
+          "meta_keywords": "scie sur table, banc de scie, scie 1500 W, TS5152542, scie sur table TOTAL, scie menuiserie",
+          "meta_title": "Scie sur table TOTAL 1500 W TS5152542",
+          "name": "Banc de scie TOTAL 1500 W TS5152542",
+          "short_description": "Scie sur table TOTAL 1500 W, coupe jusqu'à 80 mm à 90 degrés et 55 mm à 45 degrés, avec butées positives aux deux angles."
+        }
+      },
+      "sku": "totaloutillage-19743",
+      "totaloutillage_id": 19743
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "منشار قطع المعادن TOTAL بقوة 2350 واط (TS92035526)، المعروف أيضا بمنشار الزاوية للمعادن أو المنشار القرصي على قاعدة، يقطع بسرعة ونظافة الأنابيب والمقاطع المعدنية والزوايا الحديدية وحديد التسليح والقضبان. يوضع على الأرض أو على طاولة العمل، ويضمن قطعا مستقيمة ومتكررة: أداة لا غنى عنها للحدادين واللحامين وورشات البناء المعدني.\n\nمحركه بقوة 2350 واط يدير قرصا كاشطا بقطر 355 مم بسرعة 3800 دورة في الدقيقة.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TS92035526\n- القوة: 2350 واط\n- السرعة بدون حمل: 3800 دورة في الدقيقة\n- القرص: 355 × 25.4 × 3 مم\n- التغذية: 220-240 فولط، 50/60 هرتز\n\nنصائح السلامة: ثبت القطعة بقوة في الملزمة قبل القطع، واترك القرص يصل إلى سرعته الكاملة، وارتد النظارات والقفازات وحماية السمع. الشرر كثير: اعمل بعيدا عن أي منتج قابل للاشتعال.",
+          "meta_description": "منشار قطع معادن TOTAL TS92035526 بقوة 2350 واط، قرص 355 مم، بسرعة 3800 دورة في الدقيقة، لقطع الأنابيب والمقاطع المعدنية.",
+          "meta_keywords": "منشار قطع معادن, منشار زاوية معادن, TS92035526, منشار TOTAL, منشار حدادين 2350 واط",
+          "meta_title": "منشار قطع معادن TOTAL بقوة 2350 واط TS92035526",
+          "name": "منشار قطع معادن TOTAL بقوة 2350 واط 355 مم TS92035526",
+          "short_description": "منشار قطع معادن TOTAL بقوة 2350 واط وقرص 355 مم، بسرعة 3800 دورة في الدقيقة، لقطع الأنابيب والمقاطع والقضبان المعدنية."
+        },
+        "en": {
+          "description": "The TOTAL 2350 W metal cut-off saw (TS92035526), also called a mitre saw for metal or a chop saw on a stand, cuts tubes, profiles, angles, reinforcing bars and rods quickly and cleanly. Placed on the floor or on a workbench, it delivers straight, repeatable cuts: the essential tool for metalworkers, welders and metal construction workshops.\n\nIts 2350 W motor drives a 355 mm abrasive disc at 3800 rpm.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TS92035526\n- Power: 2350 W\n- No-load speed: 3800 rpm\n- Disc: 355 x 25.4 x 3 mm\n- Power supply: 220-240 V, 50/60 Hz\n\nSafety: clamp the workpiece firmly in the vice before cutting, let the disc reach full speed, and wear goggles, gloves and hearing protection. Sparks are plentiful: work far from any flammable product.",
+          "meta_description": "TOTAL TS92035526 metal cut-off saw, 2350 W, 355 mm disc, 3800 rpm, for cutting tubes and metal profiles.",
+          "meta_keywords": "metal cut-off saw, metal mitre saw, TS92035526, TOTAL cut-off saw, metalworker saw 2350 W",
+          "meta_title": "TOTAL Metal Cut-Off Saw 2350 W TS92035526",
+          "name": "TOTAL Metal Cut-Off Saw 2350 W 355 mm TS92035526",
+          "short_description": "TOTAL 2350 W metal cut-off saw, 355 mm disc, 3800 rpm, for cutting tubes, profiles and metal bars."
+        },
+        "fr": {
+          "description": "La tronçonneuse à métaux TOTAL 2350 W (TS92035526), aussi appelée scie à onglet pour métal ou disqueuse sur pied, coupe rapidement et proprement les tubes, profilés, cornières, fers à béton et barres. Posée au sol ou sur un établi, elle assure des coupes droites et répétables : l'outil indispensable des ferronniers, soudeurs et ateliers de construction métallique.\n\nSon moteur de 2350 W entraîne un disque abrasif de 355 mm à 3800 tr/min.\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : TS92035526\n- Puissance : 2350 W\n- Vitesse à vide : 3800 tr/min\n- Disque : 355 x 25,4 x 3 mm\n- Alimentation : 220-240 V, 50/60 Hz\n\nSécurité : serrez fermement la pièce dans l'étau avant de couper, laissez le disque atteindre sa pleine vitesse et portez lunettes, gants et protection auditive. Les étincelles sont abondantes : travaillez loin de tout produit inflammable.",
+          "meta_description": "Tronçonneuse à métaux TOTAL TS92035526 2350 W, disque 355 mm, 3800 tr/min, pour couper tubes et profilés métalliques.",
+          "meta_keywords": "tronçonneuse à métaux, scie à onglet métal, TS92035526, tronçonneuse TOTAL, scie ferronnier 2350 W",
+          "meta_title": "Tronçonneuse à métaux TOTAL 2350 W TS92035526",
+          "name": "Tronçonneuse à métaux TOTAL 2350 W 355 mm TS92035526",
+          "short_description": "Tronçonneuse à métaux TOTAL 2350 W, disque 355 mm, 3800 tr/min, pour couper tubes, profilés et barres métalliques."
+        }
+      },
+      "sku": "totaloutillage-19721",
+      "totaloutillage_id": 19721
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "منشار زاوية TOTAL بقوة 1600 واط وشفرة 305 مم (TS42163051)، بشفرته الكبيرة يقطع بدقة الألواح الجانبية والقوالب والإطارات والعوارض والألواح العريضة، في قطع مستقيمة أو مائلة أو بزاوية.\n\nالطاولة تدور من 0 إلى 45 درجة يمينا ويسارا لقطع الزوايا، والرأس يميل حتى 45 درجة يسارا للقطع المائل. كيس الغبار يحافظ على نظافة مكان العمل.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TS42163051\n- القوة: 1600 واط\n- السرعة بدون حمل: 2800 دورة في الدقيقة\n- الشفرة: 305 × 30 مم، TCT، مرفقة\n- أقصى قدرة قطع: 60 × 185 مم\n- قطع الزاوية: من 0 إلى 45 درجة يمينا ويسارا\n- القطع المائل: حتى 45 درجة يسارا\n- التغذية: 220-240 فولط، 50 هرتز\n\nثبت القطعة على الدليل وانتظر توقف الشفرة الكامل قبل رفع الرأس.",
+          "meta_description": "منشار زاوية TOTAL TS42163051 بقوة 1600 واط وشفرة 305 مم، يقطع حتى 60 × 185 مم، زاوية من 0 إلى 45 درجة.",
+          "meta_keywords": "منشار زاوية, منشار زاوية 1600 واط, TS42163051, منشار TOTAL, منشار قوالب وإطارات",
+          "meta_title": "منشار زاوية TOTAL بقوة 1600 واط 305 مم TS42163051",
+          "name": "منشار زاوية TOTAL بقوة 1600 واط 305 مم TS42163051",
+          "short_description": "منشار زاوية TOTAL بقوة 1600 واط وشفرة 305 مم، يقطع حتى 60 × 185 مم، بزاوية من 0 إلى 45 درجة وقطع مائل حتى 45 درجة."
+        },
+        "en": {
+          "description": "The TOTAL 1600 W 305 mm mitre saw (TS42163051), with its large blade, cuts skirting boards, mouldings, frames, rafters and wide boards with precision, in straight, mitre or bevel cuts.\n\nThe table turns from 0 to 45 degrees left and right for mitre cuts, and the head tilts up to 45 degrees to the left for bevel cuts. The dust bag keeps the work area clean.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TS42163051\n- Power: 1600 W\n- No-load speed: 2800 rpm\n- Blade: 305 x 30 mm, TCT, included\n- Maximum cutting capacity: 60 x 185 mm\n- Mitre cut: 0 to 45 degrees left and right\n- Bevel cut: up to 45 degrees to the left\n- Power supply: 220-240 V, 50 Hz\n\nHold the workpiece against the fence and wait for the blade to stop completely before lifting the head.",
+          "meta_description": "TOTAL TS42163051 mitre saw, 1600 W, 305 mm blade, cuts up to 60 x 185 mm, mitre 0 to 45 degrees.",
+          "meta_keywords": "mitre saw, 1600 W mitre saw, TS42163051, TOTAL mitre saw, skirting and frame saw",
+          "meta_title": "TOTAL Mitre Saw 1600 W 305 mm TS42163051",
+          "name": "TOTAL Mitre Saw 1600 W 305 mm TS42163051",
+          "short_description": "TOTAL 1600 W 305 mm mitre saw, cuts up to 60 x 185 mm, mitre 0 to 45 degrees and bevel up to 45 degrees."
+        },
+        "fr": {
+          "description": "Avec sa grande lame de 305 mm, la scie à onglet TOTAL 1600 W (TS42163051) coupe les plinthes, moulures, cadres, chevrons et planches larges avec précision, en coupe droite, d'onglet ou en biseau.\n\nLa table tourne de 0 à 45 degrés à gauche et à droite pour les coupes d'onglet, et la tête s'incline jusqu'à 45 degrés à gauche pour les coupes en biseau. Le sac à poussière garde la zone de travail propre.\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : TS42163051\n- Puissance : 1600 W\n- Vitesse à vide : 2800 tr/min\n- Lame : 305 x 30 mm, TCT, incluse\n- Capacité de coupe maximale : 60 x 185 mm\n- Onglet : 0 à 45 degrés gauche et droite\n- Biseau : jusqu'à 45 degrés à gauche\n- Alimentation : 220-240 V, 50 Hz\n\nMaintenez la pièce contre le guide et attendez l'arrêt complet de la lame avant de relever la tête.",
+          "meta_description": "Scie à onglet TOTAL TS42163051 1600 W, lame 305 mm, coupe jusqu'à 60 x 185 mm, onglet de 0 à 45 degrés.",
+          "meta_keywords": "scie à onglet, scie à onglet 1600 W, TS42163051, scie à onglet TOTAL, scie plinthes cadres",
+          "meta_title": "Scie à onglet TOTAL 1600 W 305 mm TS42163051",
+          "name": "Scie à onglet TOTAL 1600 W 305 mm TS42163051",
+          "short_description": "Scie à onglet TOTAL 1600 W, lame 305 mm, coupe jusqu'à 60 x 185 mm, onglet de 0 à 45 degrés et biseau jusqu'à 45 degrés."
+        }
+      },
+      "sku": "totaloutillage-19681",
+      "totaloutillage_id": 19681
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "منشار زاوية TOTAL بقوة 1800 واط وشفرة 255 مم (TS42182552)، يقطع الخشب بدقة، بزاوية قائمة أو مائلة: الألواح الجانبية والقوالب والإطارات والعوارض والقضبان وألواح الباركيه والمقاطع. أداة النجارين والمركبين وهواة الأشغال اليدوية المتطلبين.\n\nبمحرك 1800 واط وشفرة 255 مم تدور بسرعة 5500 دورة في الدقيقة، يقطع المنشار TOTAL TS42182552 قطعا حتى 140 × 70 مم.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TS42182552\n- القوة: 1800 واط\n- السرعة بدون حمل: 5500 دورة في الدقيقة\n- الشفرة: 255 مم (10 بوصات)، فتحة 30 مم\n- أقصى قدرة قطع: 140 × 70 مم\n\nثبت القطعة على الدليل وانتظر توقف الشفرة الكامل قبل رفع الرأس.",
+          "meta_description": "منشار زاوية TOTAL TS42182552 بقوة 1800 واط وشفرة 255 مم، يقطع حتى 140 × 70 مم، بسرعة 5500 دورة في الدقيقة.",
+          "meta_keywords": "منشار زاوية, منشار زاوية 1800 واط, TS42182552, منشار TOTAL, منشار نجارين 255 مم",
+          "meta_title": "منشار زاوية TOTAL بقوة 1800 واط 255 مم TS42182552",
+          "name": "منشار زاوية TOTAL بقوة 1800 واط 255 مم TS42182552",
+          "short_description": "منشار زاوية TOTAL بقوة 1800 واط وشفرة 255 مم، يقطع حتى 140 × 70 مم، بسرعة 5500 دورة في الدقيقة."
+        },
+        "en": {
+          "description": "The TOTAL 1800 W 255 mm mitre saw (TS42182552) cuts wood with precision, at a right angle or at an angle: skirting boards, mouldings, frames, rafters, battens, parquet strips and profiles. It is the tool for joiners, fitters and demanding DIY users.\n\nWith its 1800 W motor and a 255 mm blade spinning at 5500 rpm, the TOTAL TS42182552 cuts pieces up to 140 x 70 mm.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TS42182552\n- Power: 1800 W\n- No-load speed: 5500 rpm\n- Blade: 255 mm (10 inches), 30 mm bore\n- Maximum cutting capacity: 140 x 70 mm\n\nHold the workpiece against the fence and wait for the blade to stop completely before lifting the head.",
+          "meta_description": "TOTAL TS42182552 mitre saw, 1800 W, 255 mm blade, cuts up to 140 x 70 mm, at 5500 rpm.",
+          "meta_keywords": "mitre saw, 1800 W mitre saw, TS42182552, TOTAL mitre saw, joiner saw 255 mm",
+          "meta_title": "TOTAL Mitre Saw 1800 W 255 mm TS42182552",
+          "name": "TOTAL Mitre Saw 1800 W 255 mm TS42182552",
+          "short_description": "TOTAL 1800 W 255 mm mitre saw, cuts up to 140 x 70 mm, at 5500 rpm."
+        },
+        "fr": {
+          "description": "La scie à onglet TOTAL 1800 W 255 mm (TS42182552) coupe le bois avec précision, à angle droit ou en biais : plinthes, moulures, cadres, chevrons, tasseaux, lames de parquet et profilés. C'est l'outil des menuisiers, poseurs et bricoleurs exigeants.\n\nAvec son moteur de 1800 W et une lame de 255 mm qui tourne à 5500 tr/min, la TOTAL TS42182552 coupe des pièces jusqu'à 140 x 70 mm.\n\nCaractéristiques techniques :\n- Marque : TOTAL\n- Référence : TS42182552\n- Puissance : 1800 W\n- Vitesse à vide : 5500 tr/min\n- Lame : 255 mm (10 pouces), alésage 30 mm\n- Capacité de coupe maximale : 140 x 70 mm\n\nMaintenez la pièce contre le guide et attendez l'arrêt complet de la lame avant de relever la tête.",
+          "meta_description": "Scie à onglet TOTAL TS42182552 1800 W, lame 255 mm, coupe jusqu'à 140 x 70 mm, à 5500 tr/min.",
+          "meta_keywords": "scie à onglet, scie à onglet 1800 W, TS42182552, scie à onglet TOTAL, scie menuisier 255 mm",
+          "meta_title": "Scie à onglet TOTAL 1800 W 255 mm TS42182552",
+          "name": "Scie à onglet TOTAL 1800 W 255 mm TS42182552",
+          "short_description": "Scie à onglet TOTAL 1800 W, lame 255 mm, coupe jusqu'à 140 x 70 mm, à 5500 tr/min."
+        }
+      },
+      "sku": "totaloutillage-19677",
+      "totaloutillage_id": 19677
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "منشار ميتري TOTAL بقوة 1400 واط وشفرة 210 مم (TS42142101)\n\nيقطع المنشار الميتري قطع الخشب بدقة بزاوية قائمة أو مائلة: الألواح الجانبية والقوالب والإطارات وألواح التكسية والقطع الخشبية الصغيرة. بفضل حجمه المدمج وشفرته البالغة 210 مم، يجد المنشار TOTAL TS42142101 مكانه على طاولة العمل، كما يسهل نقله من ورشة إلى أخرى.\n\nبقوة 1400 واط وسرعة 5000 دورة في الدقيقة، يحقق المنشار قطوعا نظيفة ومنتظمة في الخشب. وسعة القطع القصوى البالغة 55 × 120 مم تغطي معظم أعمال النجارة الشائعة.\n\nنصائح الاستعمال:\n- ثبت القطعة بقوة على الدليل قبل القطع.\n- اترك الشفرة تصل إلى سرعتها الكاملة قبل إنزالها.\n- أبعد يديك عن مسار الشفرة وارتد نظارات واقية.\n\nالمواصفات التقنية:\n- المرجع: TS42142101\n- القوة: 1400 واط\n- السرعة بدون حمل: 5000 دورة في الدقيقة\n- الشفرة: 210 × 25.4 مم\n- سعة القطع القصوى: 55 × 120 مم",
+          "meta_description": "منشار ميتري TOTAL TS42142101 بقوة 1400 واط وشفرة 210 مم وسرعة 5000 دورة في الدقيقة، لقطع الخشب بدقة بزاوية قائمة أو مائلة.",
+          "meta_keywords": "منشار ميتري, منشار ميتري 1400 واط, TS42142101, منشار 210 مم, منشار TOTAL",
+          "meta_title": "منشار ميتري 1400 واط 210 مم TOTAL TS42142101",
+          "name": "منشار ميتري 1400 واط 210 مم TOTAL TS42142101",
+          "short_description": "منشار ميتري TOTAL TS42142101 بقوة 1400 واط وشفرة 210 مم، لقطع الخشب بدقة بزاوية قائمة أو مائلة، بسعة قطع قصوى 55 × 120 مم."
+        },
+        "en": {
+          "description": "TOTAL 1400 W 210 mm mitre saw (TS42142101)\n\nThe mitre saw cuts pieces of wood precisely at right angles or at an angle: skirting boards, mouldings, frames, panelling, battens and small boards. Compact with its 210 mm blade, the TOTAL TS42142101 fits on a workbench and is easy to carry from one job site to another.\n\nWith 1400 W of power and a no-load speed of 5000 rpm, it makes clean, even cuts in wood. Its maximum cutting capacity of 55 x 120 mm covers most everyday joinery work.\n\nTips for use:\n- Hold the workpiece firmly against the fence before cutting.\n- Let the blade reach full speed before lowering it.\n- Keep your hands away from the blade path and wear safety glasses.\n\nTechnical specifications:\n- Reference: TS42142101\n- Power: 1400 W\n- No-load speed: 5000 rpm\n- Blade: 210 x 25.4 mm\n- Maximum cutting capacity: 55 x 120 mm",
+          "meta_description": "TOTAL TS42142101 mitre saw, 1400 W, 210 mm blade, 5000 rpm, for precise wood cuts at right angles or mitre angles.",
+          "meta_keywords": "mitre saw, 1400 W mitre saw, TS42142101, 210 mm mitre saw, TOTAL saw",
+          "meta_title": "Mitre Saw 1400 W 210 mm TOTAL TS42142101",
+          "name": "Mitre Saw 1400 W 210 mm TOTAL TS42142101",
+          "short_description": "TOTAL TS42142101 mitre saw, 1400 W with a 210 mm blade, for precise cuts in wood at right angles or mitre angles, with a maximum cutting capacity of 55 x 120 mm."
+        },
+        "fr": {
+          "description": "Scie à onglet TOTAL 1400 W 210 mm (TS42142101)\n\nLa scie à onglet coupe avec précision des pièces de bois à angle droit ou en biais : plinthes, moulures, cadres, lambris, tasseaux et petites planches. Compacte avec sa lame de 210 mm, la TOTAL TS42142101 trouve sa place sur un établi et se transporte facilement d'un chantier à l'autre.\n\nAvec sa puissance de 1400 W et sa vitesse à vide de 5000 tr/min, elle réalise des coupes nettes et régulières dans le bois. Sa capacité de coupe maximale de 55 x 120 mm couvre la plupart des travaux de menuiserie courante.\n\nConseils d'utilisation :\n- Plaquez fermement la pièce contre le guide avant de couper.\n- Laissez la lame atteindre sa pleine vitesse avant de descendre.\n- Gardez les mains loin de la trajectoire de la lame et portez des lunettes de protection.\n\nCaractéristiques techniques :\n- Référence : TS42142101\n- Puissance : 1400 W\n- Vitesse à vide : 5000 tr/min\n- Lame : 210 x 25,4 mm\n- Capacité de coupe maximale : 55 x 120 mm",
+          "meta_description": "Scie à onglet TOTAL TS42142101 de 1400 W, lame de 210 mm, vitesse de 5000 tr/min, pour couper le bois avec précision à angle droit ou en biais.",
+          "meta_keywords": "scie à onglet, scie à onglet 1400 W, TS42142101, scie à onglet 210 mm, scie TOTAL",
+          "meta_title": "Scie à onglet 1400 W 210 mm TOTAL TS42142101",
+          "name": "Scie à onglet 1400 W 210 mm TOTAL TS42142101",
+          "short_description": "Scie à onglet TOTAL TS42142101 de 1400 W avec lame de 210 mm, pour couper le bois avec précision à angle droit ou en biais, avec une capacité de coupe maximale de 55 x 120 mm."
+        }
+      },
+      "sku": "totaloutillage-19669",
+      "totaloutillage_id": 19669
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "جلاخة زاوية بقوة 1100 واط وقرص 125 مم\n\nجلاخة قوية بقوة 1100 واط وسرعة بدون حمل تصل إلى 12000 دورة في الدقيقة، مصممة لأعمال القطع والجلخ وإزالة النتوءات. قرصها بقطر 125 مم يناسب معظم أعمال الورشة والصيانة.\n\nتعمل بالتيار الكهربائي 220-240 فولط بتردد 50/60 هرتز، فتوفر أداء ثابتا أثناء العمل.\n\nالمواصفات التقنية:\n- القوة: 1100 واط\n- السرعة بدون حمل: 12000 دورة في الدقيقة\n- قطر القرص: 125 مم\n- التغذية: 220-240 فولط تيار متناوب 50/60 هرتز",
+          "meta_description": "جلاخة زاوية بقوة 1100 واط وقرص 125 مم وسرعة 12000 دورة في الدقيقة، للقطع والجلخ وإزالة النتوءات.",
+          "meta_keywords": "جلاخة زاوية, جلاخة 1100 واط, جلاخة 125 مم, جلاخة كهربائية",
+          "meta_title": "جلاخة زاوية 1100 واط 125 مم",
+          "name": "جلاخة زاوية 1100 واط 125 مم",
+          "short_description": "جلاخة بقوة 1100 واط وقرص 125 مم، وسرعة بدون حمل 12000 دورة في الدقيقة، وتغذية 220-240 فولط. للقطع والجلخ وإزالة النتوءات."
+        },
+        "en": {
+          "description": "1100 W 125 mm angle grinder\n\nA powerful 1100 W grinder with a no-load speed of up to 12000 rpm, built for cutting, grinding and deburring work. Its 125 mm disc suits most workshop and maintenance jobs.\n\nIt runs on 220-240 V AC at 50/60 Hz, giving steady performance while you work.\n\nTechnical specifications:\n- Power: 1100 W\n- No-load speed: 12000 rpm\n- Disc diameter: 125 mm\n- Power supply: 220-240 V AC 50/60 Hz",
+          "meta_description": "1100 W angle grinder with a 125 mm disc and 12000 rpm no-load speed, for cutting, grinding and deburring.",
+          "meta_keywords": "angle grinder, 1100 W grinder, 125 mm grinder, electric grinder",
+          "meta_title": "Angle Grinder 1100 W 125 mm",
+          "name": "Angle Grinder 1100 W 125 mm",
+          "short_description": "1100 W angle grinder with a 125 mm disc, no-load speed of 12000 rpm, 220-240 V power supply. For cutting, grinding and deburring."
+        },
+        "fr": {
+          "description": "Meuleuse 1100 W 125 mm\n\nMeuleuse puissante de 1100 W avec une vitesse à vide allant jusqu'à 12000 tr/min, conçue pour les travaux de coupe, de meulage et d'ébavurage. Son disque de 125 mm convient à la plupart des travaux d'atelier et de maintenance.\n\nElle fonctionne sur secteur 220-240 V en 50/60 Hz, pour une performance stable pendant le travail.\n\nCaractéristiques techniques :\n- Puissance : 1100 W\n- Vitesse à vide : 12000 tr/min\n- Diamètre du disque : 125 mm\n- Alimentation : 220-240 V AC 50/60 Hz",
+          "meta_description": "Meuleuse de 1100 W avec disque de 125 mm et vitesse à vide de 12000 tr/min, pour couper, meuler et ébavurer.",
+          "meta_keywords": "meuleuse, meuleuse 1100 W, meuleuse 125 mm, meuleuse électrique",
+          "meta_title": "Meuleuse 1100 W 125 mm",
+          "name": "Meuleuse 1100 W 125 mm",
+          "short_description": "Meuleuse de 1100 W avec disque de 125 mm, vitesse à vide de 12000 tr/min, alimentation 220-240 V. Pour couper, meuler et ébavurer."
+        }
+      },
+      "sku": "totaloutillage-19648",
+      "totaloutillage_id": 19648
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مقص عشب لاسلكي TOTAL TGTLI20301 20 فولط — دقة واستقلالية وراحة لصيانة حديقتك\n\nمقص العشب TOTAL TGTLI20301 20 فولط هو الأداة المثالية للتشطيبات والمناطق التي يصعب الوصول إليها بعد جز العشب. خفيف وبدون سلك وسهل التحكم، يسمح بالقص بدقة حول الحواف والأشجار والممرات وأحواض الزهور. يعمل ببطارية ليثيوم أيون 20 فولط من مجموعة TOTAL P20S، فيمنحك استقلالية جيدة وحرية حركة كاملة.\n\nمزايا مقص العشب TOTAL TGTLI20301:\n- بدون سلك: حرية حركة كاملة في الحديقة\n- مقبض قابل للتعديل ليناسب جميع المستخدمين\n- رأس قابل للتوجيه للقص العمودي أو في الأماكن الصعبة\n- خفيف ومريح، للاستعمال دون إرهاق\n- متوافق مع جميع أدوات مجموعة TOTAL P20S\n\nالاستعمالات الموصى بها:\n- قص حواف المروج\n- الصيانة حول الأشجار والجدران والممرات\n- التشطيبات بعد الجز في الأماكن الضيقة\n- الاستعمال المنزلي أو شبه المهني\n\nالمواصفات التقنية:\n- المرجع: TGTLI20301\n- الجهد: 20 فولط\n- السرعة بدون حمل: 8200 دورة في الدقيقة\n- قطر القطع: 300 مم\n- قطر الخيط: 1.6 مم ملتوية\n- طول الخيط: 5 م\n- يأتي مع بطارية واحدة وشاحن سريع ذكي\n- جهد الشحن: 220-240 فولط 50/60 هرتز",
+          "meta_description": "مقص عشب لاسلكي TOTAL TGTLI20301 20 فولط، قطر قطع 300 مم، مع بطارية وشاحن سريع، لتشطيب الحواف والأماكن الضيقة في الحديقة.",
+          "meta_keywords": "مقص عشب لاسلكي, مقص عشب 20 فولط, TGTLI20301, مقص حديقة TOTAL, أداة حديقة لاسلكية",
+          "meta_title": "مقص عشب لاسلكي 20 فولط TOTAL TGTLI20301",
+          "name": "مقص عشب لاسلكي 20 فولط TOTAL TGTLI20301",
+          "short_description": "مقص عشب لاسلكي TOTAL TGTLI20301 ببطارية 20 فولط، وقطر قطع 300 مم، وخيط 1.6 مم، مع بطارية وشاحن سريع. للتشطيبات الدقيقة حول الحواف والأشجار والممرات."
+        },
+        "en": {
+          "description": "TOTAL TGTLI20301 20 V cordless grass trimmer — precision, runtime and comfort for looking after your garden\n\nThe TOTAL TGTLI20301 20 V grass trimmer is the ideal tool for finishing and hard-to-reach areas after mowing. Light, cordless and easy to handle, it trims precisely around edges, trees, paths and flower beds. Powered by a 20 V Lithium-Ion battery from the TOTAL P20S range, it gives you good runtime and complete freedom of movement.\n\nAdvantages of the TOTAL TGTLI20301 grass trimmer:\n- Cordless: complete freedom of movement in the garden\n- Adjustable handle to suit every user\n- Pivoting head for vertical cuts or awkward spots\n- Light and ergonomic, for use without fatigue\n- Compatible with the whole TOTAL P20S range\n\nRecommended uses:\n- Trimming lawn edges\n- Tidying around trees, walls and paths\n- Finishing after mowing in narrow areas\n- Home or semi-professional use\n\nTechnical specifications:\n- Model: TGTLI20301\n- Voltage: 20 V\n- No-load speed: 8200 rpm\n- Cutting diameter: 300 mm\n- Line diameter: 1.6 mm twisted\n- Line length: 5 m\n- Supplied with 1 battery and 1 fast smart charger\n- Charging voltage: 220-240 V 50/60 Hz",
+          "meta_description": "TOTAL TGTLI20301 cordless grass trimmer, 20 V, 300 mm cutting diameter, with battery and fast charger, for edging and tight spots in the garden.",
+          "meta_keywords": "cordless grass trimmer, 20 V grass trimmer, TGTLI20301, TOTAL garden trimmer, cordless garden tool",
+          "meta_title": "Cordless Grass Trimmer 20 V TOTAL TGTLI20301",
+          "name": "Cordless Grass Trimmer 20 V TOTAL TGTLI20301",
+          "short_description": "TOTAL TGTLI20301 cordless grass trimmer, 20 V battery, 300 mm cutting diameter, 1.6 mm line, supplied with one battery and one fast charger. For precise finishing around edges, trees and paths."
+        },
+        "fr": {
+          "description": "Coupe-herbe sans fil TOTAL TGTLI20301 20 V — précision, autonomie et confort pour l'entretien de votre jardin\n\nLe coupe-herbe TOTAL TGTLI20301 20 V est l'outil idéal pour les finitions et les zones difficiles d'accès après la tonte. Léger, sans fil et facile à manier, il permet de tailler avec précision autour des bordures, arbres, allées ou massifs. Alimenté par une batterie 20 V Lithium-Ion de la gamme TOTAL P20S, il vous offre une bonne autonomie et une totale liberté de mouvement.\n\nAvantages du coupe-herbe TOTAL TGTLI20301 :\n- Sans fil : liberté totale de mouvement dans le jardin\n- Manche ajustable pour s'adapter à toutes les morphologies\n- Tête orientable pour les coupes verticales ou difficiles\n- Léger et ergonomique, utilisation sans fatigue\n- Compatible avec toute la gamme TOTAL P20S\n\nApplications recommandées :\n- Coupe des bordures de pelouses\n- Entretien autour des arbres, murets, allées\n- Finitions après tonte dans les zones étroites\n- Utilisation domestique ou semi-professionnelle\n\nCaractéristiques techniques :\n- Modèle : TGTLI20301\n- Tension : 20 V\n- Vitesse à vide : 8200 tr/min\n- Diamètre de coupe : 300 mm\n- Diamètre de la ligne : 1,6 mm torsadée\n- Longueur de ligne : 5 m\n- Livré avec 1 batterie et 1 chargeur intelligent rapide\n- Tension de charge : 220-240 V 50/60 Hz",
+          "meta_description": "Coupe-herbe sans fil TOTAL TGTLI20301 20 V, diamètre de coupe 300 mm, avec batterie et chargeur rapide, pour les bordures et les zones étroites du jardin.",
+          "meta_keywords": "coupe-herbe sans fil, coupe-herbe 20 V, TGTLI20301, coupe-bordure TOTAL, outil de jardin sans fil",
+          "meta_title": "Coupe-herbe sans fil 20 V TOTAL TGTLI20301",
+          "name": "Coupe-herbe sans fil 20 V TOTAL TGTLI20301",
+          "short_description": "Coupe-herbe sans fil TOTAL TGTLI20301 sur batterie 20 V, diamètre de coupe de 300 mm, ligne de 1,6 mm, livré avec 1 batterie et 1 chargeur rapide. Pour les finitions précises autour des bordures, arbres et allées."
+        }
+      },
+      "sku": "totaloutillage-19506",
+      "totaloutillage_id": 19506
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "جلاخة زاوية لاسلكية TOTAL 20 فولط: للقطع والجلخ بدون سلك\n\nتعمل الجلاخة TOTAL TAGLI201158 ببطارية 20 فولط. بدون سلك، تعمل حيث لا يوجد مقبس كهربائي: على سطح، أو في حديقة، أو في ورشة قيد الإنجاز، أو على مركبة.\n\nتستعمل أقراصا قياسية بقطر 115 مم مركبة على لولب M14. سرعتاها تتكيفان مع العمل: 3000 دورة في الدقيقة للصنفرة والفرشاة، و8500 دورة في الدقيقة للقطع والجلخ.\n\nالبطارية والشاحن غير مشمولين\n\nهذه الجلاخة تأتي وحدها بدون بطارية وشاحن. تعمل مع بطاريات وشواحن مجموعة TOTAL 20 فولط. إذا كان لديك مثقاب أو أداة أخرى TOTAL 20 فولط، يمكنك استعمال بطاريتها.\n\nالمواصفات التقنية:\n- المرجع: TAGLI201158\n- الجهد: 20 فولط\n- السرعة بدون حمل: 3000 / 8500 دورة في الدقيقة (سرعتان)\n- قطر القرص: 115 مم\n- لولب المغزل: M14\n- البطارية والشاحن: غير مشمولين",
+          "meta_description": "جلاخة زاوية لاسلكية TOTAL TAGLI201158 20 فولط، قرص 115 مم، سرعتان 3000 و8500 دورة في الدقيقة. البطارية والشاحن غير مشمولين.",
+          "meta_keywords": "جلاخة زاوية لاسلكية, جلاخة 20 فولط, TAGLI201158, جلاخة 115 مم, جلاخة TOTAL",
+          "meta_title": "جلاخة زاوية لاسلكية 20 فولط TOTAL TAGLI201158",
+          "name": "جلاخة زاوية لاسلكية 20 فولط TOTAL TAGLI201158",
+          "short_description": "جلاخة زاوية لاسلكية TOTAL TAGLI201158 20 فولط، قرص 115 مم، سرعتان 3000 و8500 دورة في الدقيقة، لولب M14. تأتي بدون بطارية وشاحن."
+        },
+        "en": {
+          "description": "TOTAL 20 V cordless angle grinder: cut and grind with no cable\n\nThe TOTAL TAGLI201158 grinder runs on a 20 V battery. With no cable, it works where there is no socket: on a roof, in a garden, on a job site in progress or on a vehicle.\n\nIt takes standard 115 mm discs mounted on an M14 spindle. Its two speeds suit the job: 3000 rpm for sanding and brushing, 8500 rpm for cutting and grinding.\n\nBattery and charger not included\n\nThis grinder is supplied on its own. It works with batteries and chargers from the TOTAL 20 V range. If you already own a TOTAL 20 V drill or another tool, you can use its battery.\n\nTechnical specifications:\n- Reference: TAGLI201158\n- Voltage: 20 V\n- No-load speed: 3000 / 8500 rpm (2 speeds)\n- Disc diameter: 115 mm\n- Spindle thread: M14\n- Battery and charger: not included",
+          "meta_description": "TOTAL TAGLI201158 cordless angle grinder, 20 V, 115 mm disc, two speeds 3000 and 8500 rpm. Battery and charger not included.",
+          "meta_keywords": "cordless angle grinder, 20 V grinder, TAGLI201158, 115 mm grinder, TOTAL grinder",
+          "meta_title": "Cordless Angle Grinder 20 V TOTAL TAGLI201158",
+          "name": "Cordless Angle Grinder 20 V TOTAL TAGLI201158",
+          "short_description": "TOTAL TAGLI201158 cordless angle grinder, 20 V, 115 mm disc, two speeds 3000 and 8500 rpm, M14 spindle thread. Supplied without battery and charger."
+        },
+        "fr": {
+          "description": "Meuleuse d'angle sans fil TOTAL 20 V : couper et meuler sans câble\n\nLa meuleuse TOTAL TAGLI201158 fonctionne sur batterie 20 V. Sans câble, elle travaille là où il n'y a pas de prise : sur un toit, dans un jardin, sur un chantier en cours ou sur un véhicule.\n\nElle utilise des disques standard de 115 mm, montés sur une broche M14. Ses deux vitesses s'adaptent au travail : 3000 tr/min pour le ponçage et la brosse, 8500 tr/min pour la coupe et le meulage.\n\nBatterie et chargeur non inclus\n\nCette meuleuse est livrée seule, sans batterie ni chargeur. Elle fonctionne avec les batteries et chargeurs de la gamme TOTAL 20 V. Si vous avez déjà une visseuse ou un autre outil TOTAL 20 V, vous pouvez utiliser sa batterie.\n\nCaractéristiques techniques :\n- Référence : TAGLI201158\n- Tension : 20 V\n- Vitesse à vide : 3000 / 8500 tr/min (2 vitesses)\n- Diamètre du disque : 115 mm\n- Filetage de la broche : M14\n- Batterie et chargeur : non inclus",
+          "meta_description": "Meuleuse d'angle sans fil TOTAL TAGLI201158 20 V, disque 115 mm, deux vitesses 3000 et 8500 tr/min. Batterie et chargeur non inclus.",
+          "meta_keywords": "meuleuse d'angle sans fil, meuleuse 20 V, TAGLI201158, meuleuse 115 mm, meuleuse TOTAL",
+          "meta_title": "Meuleuse d'angle 20 V TOTAL TAGLI201158",
+          "name": "Meuleuse d'angle 20 V TOTAL TAGLI201158",
+          "short_description": "Meuleuse d'angle sans fil TOTAL TAGLI201158 20 V, disque de 115 mm, deux vitesses 3000 et 8500 tr/min, filetage de broche M14. Livrée sans batterie ni chargeur."
+        }
+      },
+      "sku": "totaloutillage-19480",
+      "totaloutillage_id": 19480
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "منشار معادن 300 مم لقطع معدني دقيق\n\nمنشار معادن بإطار قابل للتعديل يسمح بتخصيص زاوية القطع لكل مشروع. مقبضه المريح يمنح قبضة آمنة ومريحة أثناء جلسات القطع الطويلة.\n\nمجهز بشفرة 65Mn عالية الجودة، يضمن المنشار قطوعا نظيفة ودقيقة في كل استعمال. يأتي معبأ في بطاقة ورقية لحمايته حتى يصبح جاهزا للاستعمال.\n\nالمواصفات:\n- طول الشفرة: 300 مم (12 بوصة)\n- الإطار: قابل للتعديل\n- المقبض: مريح بقبضة ناعمة\n- الشفرة: 65Mn",
+          "meta_description": "منشار معادن 300 مم بإطار قابل للتعديل ومقبض مريح، مع شفرة 65Mn لقطوع نظيفة ودقيقة في المعدن.",
+          "meta_keywords": "منشار معادن, منشار يدوي 300 مم, منشار بإطار قابل للتعديل, شفرة 65Mn",
+          "meta_title": "منشار معادن 300 مم بإطار قابل للتعديل",
+          "name": "منشار معادن 300 مم بإطار قابل للتعديل",
+          "short_description": "منشار معادن 300 مم (12 بوصة) بإطار قابل للتعديل ومقبض مريح، مع شفرة 65Mn لقطوع نظيفة ودقيقة في المعدن."
+        },
+        "en": {
+          "description": "Hacksaw for precise metal cutting\n\nA hacksaw with an adjustable frame that lets you set the cutting angle for each project. Its comfortable soft-grip handle gives a secure, comfortable hold during long cutting sessions.\n\nFitted with a high-quality 65Mn saw blade, the saw makes clean, precise cuts every time. It is packed in a paper card that protects it until it is ready to work.\n\nSpecifications:\n- Blade length: 300 mm (12 inch)\n- Frame: adjustable\n- Handle: soft grip\n- Blade: 65Mn",
+          "meta_description": "300 mm hacksaw with adjustable frame and soft-grip handle, fitted with a 65Mn blade for clean, precise cuts in metal.",
+          "meta_keywords": "hacksaw, 300 mm hacksaw, adjustable frame hacksaw, 65Mn blade",
+          "meta_title": "Hacksaw 300 mm with Adjustable Frame",
+          "name": "Hacksaw 300 mm with Adjustable Frame",
+          "short_description": "300 mm (12 inch) hacksaw with an adjustable frame and a comfortable soft-grip handle, fitted with a 65Mn blade for clean, precise cuts in metal."
+        },
+        "fr": {
+          "description": "Scie à métaux pour une découpe métallique de précision\n\nScie à métaux à cadre réglable, qui permet de personnaliser l'angle de coupe pour chaque projet. Sa poignée confortable avec revêtement souple garantit une prise sûre et agréable lors des sessions de coupe prolongées.\n\nÉquipée d'une lame 65Mn de qualité supérieure, la scie assure des coupes nettes et précises à chaque utilisation. Elle est emballée dans une carte papier qui la protège jusqu'à ce qu'elle soit prête à travailler.\n\nCaractéristiques :\n- Longueur de lame : 300 mm (12 pouces)\n- Cadre : réglable\n- Poignée : revêtement souple\n- Lame : 65Mn",
+          "meta_description": "Scie à métaux de 300 mm à cadre réglable et poignée confortable, avec lame 65Mn pour des coupes nettes et précises dans le métal.",
+          "meta_keywords": "scie à métaux, scie à métaux 300 mm, scie à cadre réglable, lame 65Mn",
+          "meta_title": "Scie à métaux 300 mm à cadre réglable",
+          "name": "Scie à métaux 300 mm à cadre réglable",
+          "short_description": "Scie à métaux de 300 mm (12 pouces) à cadre réglable et poignée confortable, livrée avec une lame 65Mn pour des coupes nettes et précises dans le métal."
+        }
+      },
+      "sku": "totaloutillage-19431",
+      "totaloutillage_id": 19431
+    },
+    {
+      "sku": "totaloutillage-19382",
+      "totaloutillage_id": 19382,
+      "locales": {
+        "ar": {
+          "name": "صندوق أدوات من 59 قطعة",
+          "short_description": "12 مفتاحا مختلطا من 8 مم إلى 22 مم. 8 مفكات براغي عالية الدقة و18 مقبسا سداسيا 1/2 إنش. مفتاح سقاطة 1/2 إنش، 45T. قضيبا تمديد 1/2 إنش ومقبسا شمعة احتراق 1/2 إنش Dr. وصلة عامة 1/2 إنش Dr ومقبض مرن 1/2 إنش Dr.",
+          "description": "صندوق أدوات من 59 قطعة لأعمال الميكانيك والأشغال اليدوية. يحتوي على 12 مفتاحا مختلطا من 8 مم إلى 22 مم، و8 مفكات براغي عالية الدقة و18 مقبسا سداسيا 1/2 إنش. ويحتوي أيضا على مفتاح سقاطة 1/2 إنش، 45T، وقضيبي تمديد 1/2 إنش، ومقبسَي شمعة احتراق 1/2 إنش Dr، ووصلة عامة 1/2 إنش Dr، ومقبض مرن 1/2 إنش Dr.",
+          "meta_title": "صندوق أدوات من 59 قطعة",
+          "meta_description": "12 مفتاحا مختلطا من 8 مم إلى 22 مم. 8 مفكات براغي عالية الدقة و18 مقبسا سداسيا 1/2 إنش. مفتاح سقاطة 1/2 إنش، 45T. قضيبا تمديد 1/2 إنش ومقبسا شمعة احتراق 1/2 إنش Dr. وصلة عامة 1/2 إنش Dr ومقبض مرن 1/2 إنش Dr.",
+          "meta_keywords": "صندوق, أدوات, من, 59, قطعة"
+        },
+        "en": {
+          "name": "59-Piece Tool Chest",
+          "short_description": "12 combination wrenches from 8 mm to 22 mm. 8 high-precision screwdrivers and 18 hexagonal sockets, 1/2 inch. 1 ratchet wrench, 1/2 inch, 45T. 2 extension bars, 1/2 inch, and 2 spark plug sockets, 1/2 inch Dr. 1 universal joint, 1/2 inch Dr, and 1 flexible handle, 1/2 inch Dr.",
+          "description": "59-piece tool chest for mechanical work and DIY. It contains 12 combination wrenches from 8 mm to 22 mm, 8 high-precision screwdrivers and 18 hexagonal sockets, 1/2 inch. It also contains 1 ratchet wrench, 1/2 inch, 45T, 2 extension bars, 1/2 inch, 2 spark plug sockets, 1/2 inch Dr, 1 universal joint, 1/2 inch Dr, and 1 flexible handle, 1/2 inch Dr.",
+          "meta_title": "59-Piece Tool Chest",
+          "meta_description": "12 combination wrenches from 8 mm to 22 mm. 8 high-precision screwdrivers and 18 hexagonal sockets, 1/2 inch. 1 ratchet wrench, 1/2 inch, 45T. 2 extension bars, 1/2 inch, and 2 spark plug sockets, 1/2 inch Dr. 1 universal joint, 1/2 inch Dr, and 1 flexible handle, 1/2 inch Dr.",
+          "meta_keywords": "59, Piece, Tool, Chest"
+        },
+        "fr": {
+          "name": "Coffres à outils de 59 pièces",
+          "short_description": "12 clés mixtes de 8 mm à 22 mm. 8 tournevis de haute précision et 18 douilles hexagonales de 1/2″. 1 clé à cliquet 1/2″, 45T. 2 barres d’extension de 1/2″ et 2 douilles de bougie 1/2″ Dr. 1 joint universel 1/2″ Dr et 1 poignée flexible 1/2″ Dr.",
+          "description": "Coffret à outils de 59 pièces pour les travaux de mécanique et de bricolage. Il contient 12 clés mixtes de 8 mm à 22 mm, 8 tournevis de haute précision et 18 douilles hexagonales de 1/2″. Il contient aussi 1 clé à cliquet 1/2″, 45T, 2 barres d’extension de 1/2″, 2 douilles de bougie 1/2″ Dr, 1 joint universel 1/2″ Dr et 1 poignée flexible 1/2″ Dr.",
+          "meta_title": "Coffres à outils de 59 pièces",
+          "meta_description": "12 clés mixtes de 8 mm à 22 mm. 8 tournevis de haute précision et 18 douilles hexagonales de 1/2″. 1 clé à cliquet 1/2″, 45T. 2 barres d’extension de 1/2″ et 2 douilles de bougie 1/2″ Dr. 1 joint universel 1/2″ Dr et 1 poignée flexible 1/2″ Dr.",
+          "meta_keywords": "Coffres, outils, de, 59, pièces"
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-19329",
+      "totaloutillage_id": 19329,
+      "locales": {
+        "ar": {
+          "name": "جزازة عشب بالبنزين 3.5 كيلوواط 510 مم",
+          "short_description": "محرك 4 أشواط. القدرة الاسمية: 3.5 كيلوواط (4.8 حصان). السرعة الاسمية: 3600 دورة في الدقيقة. 3 وظائف: Catcher، تفريغ جانبي، تغطية، تفريغ خلفي. حجم المجمع: 60 لتر.",
+          "description": "جزازة عشب بالبنزين 3.5 كيلوواط بعرض قطع 510 مم. محرك 4 أشواط. القدرة الاسمية: 3.5 كيلوواط (4.8 حصان). السرعة الاسمية: 3600 دورة في الدقيقة. 3 وظائف: Catcher، تفريغ جانبي، تغطية، تفريغ خلفي. حجم المجمع: 60 لتر.",
+          "meta_title": "جزازة عشب بالبنزين 3.5 كيلوواط 510 مم",
+          "meta_description": "محرك 4 أشواط. القدرة الاسمية: 3.5 كيلوواط (4.8 حصان). السرعة الاسمية: 3600 دورة في الدقيقة. 3 وظائف: Catcher، تفريغ جانبي، تغطية، تفريغ خلفي. حجم المجمع: 60 لتر.",
+          "meta_keywords": "جزازة, عشب, بالبنزين, كيلوواط, 510, مم"
+        },
+        "en": {
+          "name": "3.5 kW Petrol Lawn Mower, 510 mm",
+          "short_description": "4-stroke engine. Rated power: 3.5 kW (4.8 HP). Rated speed: 3600 rpm. 3 functions: Catcher, side discharge, mulching, rear discharge. Collector volume: 60 L.",
+          "description": "3.5 kW petrol lawn mower with a 510 mm cutting width. 4-stroke engine. Rated power: 3.5 kW (4.8 HP). Rated speed: 3600 rpm. 3 functions: Catcher, side discharge, mulching, rear discharge. Collector volume: 60 L.",
+          "meta_title": "3.5 kW Petrol Lawn Mower, 510 mm",
+          "meta_description": "4-stroke engine. Rated power: 3.5 kW (4.8 HP). Rated speed: 3600 rpm. 3 functions: Catcher, side discharge, mulching, rear discharge. Collector volume: 60 L.",
+          "meta_keywords": "kW, Petrol, Lawn, Mower, 510, mm"
+        },
+        "fr": {
+          "name": "Tondeuse essence 3,5 kW 510 mm",
+          "short_description": "Moteur 4 temps. Puissance nominale : 3,5 kW (4,8 HP). Vitesse nominale : 3600 tr/min. 3 fonctions : Catcher, décharge latérale, paillage, décharge arrière. Volume du capteur : 60 L.",
+          "description": "Tondeuse à essence 3,5 kW avec une largeur de coupe de 510 mm. Moteur 4 temps. Puissance nominale : 3,5 kW (4,8 HP). Vitesse nominale : 3600 tr/min. 3 fonctions : Catcher, décharge latérale, paillage, décharge arrière. Volume du capteur : 60 L.",
+          "meta_title": "Tondeuse essence 3,5 kW 510 mm",
+          "meta_description": "Moteur 4 temps. Puissance nominale : 3,5 kW (4,8 HP). Vitesse nominale : 3600 tr/min. 3 fonctions : Catcher, décharge latérale, paillage, décharge arrière. Volume du capteur : 60 L.",
+          "meta_keywords": "Tondeuse, essence, kW, 510, mm"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مثقاب طرقي TOTAL 850 واط (TG109136)\n\nالمثقاب الطرقي TOTAL 850 واط يثقب الخشب والمعدن، وبفضل وظيفة الطرق يثقب الطوب والخرسانة الخفيفة. أداة متعددة الاستعمالات للمنزل لتثبيت الرفوف والقضبان والمصابيح والحوامل.\n\nسرعته المتغيرة حتى 2700 دورة في الدقيقة تتكيف مع المادة، وعاكس الاتجاه الأمامي والخلفي يسمح أيضا بفك البراغي أو تحرير مثقاب عالق.\n\nالمواصفات التقنية:\n- المرجع: TG109136\n- القوة: 850 واط\n- السرعة بدون حمل: 0-2700 دورة في الدقيقة\n- سعة الثقب القصوى: 13 مم\n- الوظائف: سرعة متغيرة، عكس الاتجاه، وظيفة الطرق",
+          "meta_description": "مثقاب طرقي TOTAL TG109136 850 واط، ظرف 13 مم، سرعة متغيرة حتى 2700 دورة في الدقيقة، مع وظيفة الطرق وعكس الاتجاه.",
+          "meta_keywords": "مثقاب طرقي, مثقاب 850 واط, مثقاب 13 مم, TG109136, مثقاب TOTAL",
+          "meta_title": "مثقاب طرقي 13 مم 850 واط TOTAL TG109136",
+          "name": "مثقاب طرقي 13 مم 850 واط TOTAL TG109136",
+          "short_description": "مثقاب طرقي TOTAL TG109136 بقوة 850 واط وظرف 13 مم، وسرعة متغيرة حتى 2700 دورة في الدقيقة، مع وظيفة الطرق وعكس الاتجاه. للخشب والمعدن والطوب والخرسانة الخفيفة."
+        },
+        "en": {
+          "description": "TOTAL 850 W impact drill (TG109136)\n\nThe TOTAL 850 W impact drill drills wood and metal and, thanks to its hammer function, brick and light concrete. It is the versatile home tool for fixing shelves, curtain rods, lights or brackets.\n\nIts variable speed up to 2700 rpm adapts to the material, and the forward/reverse switch also lets you unscrew or free a stuck drill bit.\n\nTechnical specifications:\n- Reference: TG109136\n- Power: 850 W\n- No-load speed: 0-2700 rpm\n- Maximum drilling capacity: 13 mm\n- Functions: variable speed, reverse switch, hammer function",
+          "meta_description": "TOTAL TG109136 impact drill, 850 W, 13 mm chuck, variable speed up to 2700 rpm, with hammer function and forward/reverse switch.",
+          "meta_keywords": "impact drill, 850 W drill, 13 mm drill, TG109136, TOTAL drill",
+          "meta_title": "Impact Drill 13 mm 850 W TOTAL TG109136",
+          "name": "Impact Drill 13 mm 850 W TOTAL TG109136",
+          "short_description": "TOTAL TG109136 impact drill, 850 W with a 13 mm chuck, variable speed up to 2700 rpm, with hammer function and forward/reverse switch. For wood, metal, brick and light concrete."
+        },
+        "fr": {
+          "description": "Perceuse à percussion TOTAL 850 W (TG109136)\n\nLa perceuse à percussion TOTAL 850 W perce le bois, le métal et, grâce à sa fonction marteau, la brique et le béton léger. C'est l'outil polyvalent de la maison pour fixer des étagères, des tringles, des luminaires ou des supports.\n\nSa vitesse variable jusqu'à 2700 tr/min s'adapte au matériau, et son inverseur avant/arrière permet aussi de dévisser ou de dégager un foret coincé.\n\nCaractéristiques techniques :\n- Référence : TG109136\n- Puissance : 850 W\n- Vitesse à vide : 0-2700 tr/min\n- Capacité de perçage maximale : 13 mm\n- Fonctions : vitesse variable, inverseur, percussion",
+          "meta_description": "Perceuse à percussion TOTAL TG109136 850 W, mandrin 13 mm, vitesse variable jusqu'à 2700 tr/min, avec fonction marteau et inverseur avant/arrière.",
+          "meta_keywords": "perceuse à percussion, perceuse 850 W, perceuse 13 mm, TG109136, perceuse TOTAL",
+          "meta_title": "Perceuse à percussion 13 mm 850 W TOTAL TG109136",
+          "name": "Perceuse à percussion 13 mm 850 W TOTAL TG109136",
+          "short_description": "Perceuse à percussion TOTAL TG109136 de 850 W avec mandrin de 13 mm, vitesse variable jusqu'à 2700 tr/min, avec fonction marteau et inverseur avant/arrière. Pour le bois, le métal, la brique et le béton léger."
+        }
+      },
+      "sku": "totaloutillage-19280",
+      "totaloutillage_id": 19280
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مثقاب طرقي TOTAL 680 واط: مثقاب سلكي للمنزل\n\nالمثقاب TOTAL TG1061356 هو مثقاب طرقي سلكي بقوة 680 واط وظرف 13 مم. مع وظيفة الطرق، يثقب الطوب والطوب الإسمنتي والخرسانة لتثبيت المسامير والرفوف والقضبان أو المكيفات. بدون طرق، يثقب الخشب والمعدن والبلاستيك بنظافة.\n\nسرعته المتغيرة حتى 3000 دورة في الدقيقة تسمح بالبدء ببطء في الثقب، وعاكس الاتجاه يفيد في فك البراغي أو تحرير مثقاب عالق.\n\nنصائح:\n- للخرسانة والطوب، استعمل مثقاب خرسانة برأس كربيد وفعّل وظيفة الطرق. للخشب والمعدن، أوقف الطرق واختر المثقاب المناسب.\n\nالمواصفات التقنية:\n- المرجع: TG1061356\n- القوة: 680 واط\n- السرعة بدون حمل: 0-3000 دورة في الدقيقة\n- سعة الظرف: 13 مم\n- سرعة متغيرة: نعم\n- عاكس الاتجاه: نعم\n- وظيفة الطرق: نعم",
+          "meta_description": "مثقاب طرقي TOTAL TG1061356 680 واط، ظرف 13 مم، سرعة متغيرة حتى 3000 دورة في الدقيقة، مع وظيفة الطرق وعكس الاتجاه.",
+          "meta_keywords": "مثقاب طرقي, مثقاب 680 واط, مثقاب 13 مم, TG1061356, مثقاب TOTAL",
+          "meta_title": "مثقاب طرقي 13 مم 680 واط TOTAL TG1061356",
+          "name": "مثقاب طرقي 13 مم 680 واط TOTAL TG1061356",
+          "short_description": "مثقاب طرقي TOTAL TG1061356 بقوة 680 واط وظرف 13 مم، وسرعة متغيرة حتى 3000 دورة في الدقيقة، مع وظيفة الطرق وعكس الاتجاه. للخشب والمعدن والطوب والخرسانة."
+        },
+        "en": {
+          "description": "TOTAL 680 W impact drill: the corded drill for the home\n\nThe TOTAL TG1061356 is a 680 W corded impact drill with a 13 mm chuck. With the hammer function, it drills brick, block and concrete to fit wall plugs, shelves, curtain rods or air conditioners. Without hammer action, it drills wood, metal and plastic cleanly.\n\nIts variable speed up to 3000 rpm lets you start a hole gently, and the reverse switch is useful for unscrewing or freeing a stuck drill bit.\n\nTips:\n- For concrete and brick, use a carbide-tipped concrete bit and switch the hammer function on. For wood and metal, switch it off and use the right bit.\n\nTechnical specifications:\n- Reference: TG1061356\n- Power: 680 W\n- No-load speed: 0-3000 rpm\n- Chuck capacity: 13 mm\n- Variable speed: yes\n- Forward/reverse switch: yes\n- Hammer function: yes",
+          "meta_description": "TOTAL TG1061356 impact drill, 680 W, 13 mm chuck, variable speed up to 3000 rpm, with hammer function and forward/reverse switch.",
+          "meta_keywords": "impact drill, 680 W drill, 13 mm drill, TG1061356, TOTAL drill",
+          "meta_title": "Impact Drill 13 mm 680 W TOTAL TG1061356",
+          "name": "Impact Drill 13 mm 680 W TOTAL TG1061356",
+          "short_description": "TOTAL TG1061356 impact drill, 680 W with a 13 mm chuck, variable speed up to 3000 rpm, with hammer function and forward/reverse switch. For wood, metal, brick and concrete."
+        },
+        "fr": {
+          "description": "Perceuse à percussion TOTAL 680 W : la perceuse filaire pour la maison\n\nLa perceuse TOTAL TG1061356 est une perceuse à percussion filaire de 680 W avec un mandrin de 13 mm. Avec la fonction marteau, elle perce la brique, le parpaing et le béton pour poser chevilles, étagères, tringles ou climatiseurs. Sans percussion, elle perce proprement le bois, le métal et le plastique.\n\nSa vitesse variable jusqu'à 3000 tr/min permet de commencer doucement un trou, et l'inverseur de sens sert à dévisser ou à dégager un foret coincé.\n\nConseils :\n- Pour le béton et la brique, utilisez un foret béton à pointe carbure et activez la percussion. Pour le bois et le métal, désactivez-la et prenez le foret adapté.\n\nCaractéristiques techniques :\n- Référence : TG1061356\n- Puissance : 680 W\n- Vitesse à vide : 0-3000 tr/min\n- Capacité du mandrin : 13 mm\n- Vitesse variable : oui\n- Inverseur avant/arrière : oui\n- Fonction percussion : oui",
+          "meta_description": "Perceuse à percussion TOTAL TG1061356 680 W, mandrin 13 mm, vitesse variable jusqu'à 3000 tr/min, avec fonction marteau et inverseur avant/arrière.",
+          "meta_keywords": "perceuse à percussion, perceuse 680 W, perceuse 13 mm, TG1061356, perceuse TOTAL",
+          "meta_title": "Perceuse à percussion 13 mm 680 W TOTAL TG1061356",
+          "name": "Perceuse à percussion 13 mm 680 W TOTAL TG1061356",
+          "short_description": "Perceuse à percussion TOTAL TG1061356 de 680 W avec mandrin de 13 mm, vitesse variable jusqu'à 3000 tr/min, avec fonction marteau et inverseur avant/arrière. Pour le bois, le métal, la brique et le béton."
+        }
+      },
+      "sku": "totaloutillage-19250",
+      "totaloutillage_id": 19250
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "قاطع بلاط يدوي TOTAL 60 سم (THT576004)\n\nقاطع البلاط TOTAL يخدش البلاط ثم يكسره بنظافة، بدون كهرباء ولا غبار: مثالي لوضع البلاط على الأرضيات والجدران، في قص مستقيم.\n\nيقطع البلاط حتى طول 600 مم وسماكة 12 مم. يأتي مع عجلتين من كربيد التنغستن.\n\nالمواصفات:\n- المرجع: THT576004\n- طول القطع الأقصى: 600 مم\n- سماكة القطع القصوى: 12 مم\n- القاعدة: فولاذ بسماكة 2 مم\n- العجلات: 2 من كربيد التنغستن",
+          "meta_description": "قاطع بلاط يدوي TOTAL THT576004، طول قطع 600 مم، سماكة قصوى 12 مم، قاعدة فولاذية وعجلتان من كربيد التنغستن.",
+          "meta_keywords": "قاطع بلاط, قاطع بلاط 60 سم, THT576004, قاطع بلاط يدوي, أداة تبليط TOTAL",
+          "meta_title": "قاطع بلاط يدوي 60 سم TOTAL THT576004",
+          "name": "قاطع بلاط يدوي 60 سم TOTAL THT576004",
+          "short_description": "قاطع بلاط يدوي TOTAL THT576004 بطول قطع 600 مم وسماكة قصوى 12 مم، بقاعدة فولاذية وعجلتين من كربيد التنغستن. يقطع البلاط بدون كهرباء ولا غبار."
+        },
+        "en": {
+          "description": "TOTAL 60 cm manual tile cutter (THT576004)\n\nThe TOTAL tile cutter scores then breaks tiles cleanly, with no electricity and no dust: ideal for laying floor and wall tiles, in straight cuts.\n\nIt cuts tiles up to 600 mm long and 12 mm thick. It is supplied with 2 tungsten carbide wheels.\n\nSpecifications:\n- Reference: THT576004\n- Maximum cutting length: 600 mm\n- Maximum cutting thickness: 12 mm\n- Base: steel, 2 mm thick\n- Wheels: 2, tungsten carbide",
+          "meta_description": "TOTAL THT576004 manual tile cutter, 600 mm cutting length, 12 mm maximum thickness, steel base and 2 tungsten carbide wheels.",
+          "meta_keywords": "tile cutter, 60 cm tile cutter, THT576004, manual tile cutter, TOTAL tiling tool",
+          "meta_title": "Manual Tile Cutter 60 cm TOTAL THT576004",
+          "name": "Manual Tile Cutter 60 cm TOTAL THT576004",
+          "short_description": "TOTAL THT576004 manual tile cutter, 600 mm cutting length and 12 mm maximum thickness, with a steel base and 2 tungsten carbide wheels. Cuts tiles with no electricity and no dust."
+        },
+        "fr": {
+          "description": "Coupe-carreaux manuel TOTAL 60 cm (THT576004)\n\nLe coupe-carreaux TOTAL raye puis casse proprement les carreaux de faïence et de carrelage, sans électricité ni poussière : idéal pour la pose de sol et de murs, en coupe droite.\n\nIl coupe des carreaux jusqu'à 600 mm de long et 12 mm d'épaisseur. Il est livré avec 2 molettes en carbure de tungstène.\n\nCaractéristiques :\n- Référence : THT576004\n- Longueur de coupe maximale : 600 mm\n- Épaisseur de coupe maximale : 12 mm\n- Base : acier, épaisseur 2 mm\n- Molettes : 2, carbure de tungstène",
+          "meta_description": "Coupe-carreaux manuel TOTAL THT576004, longueur de coupe 600 mm, épaisseur maximale 12 mm, base en acier et 2 molettes en carbure de tungstène.",
+          "meta_keywords": "coupe-carreaux, coupe-carreaux 60 cm, THT576004, coupe-carreaux manuel, outil de carrelage TOTAL",
+          "meta_title": "Coupe-carreaux 60 cm TOTAL THT576004",
+          "name": "Coupe-carreaux 60 cm TOTAL THT576004",
+          "short_description": "Coupe-carreaux manuel TOTAL THT576004, longueur de coupe de 600 mm et épaisseur maximale de 12 mm, avec base en acier et 2 molettes en carbure de tungstène. Coupe sans électricité ni poussière."
+        }
+      },
+      "sku": "totaloutillage-19246",
+      "totaloutillage_id": 19246
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مضخة بئر عميقة TOTAL: 6 موديلات من 0.5 إلى 3 حصان\n\nمضخة البئر العميقة TOTAL مضخة غاطسة مصممة للنزول داخل البئر. ترفع الماء من أعماق كبيرة، حيث لا تستطيع مضخة السطح، المحدودة بسحب 8 أو 9 أمتار، فعل أي شيء. تناسب تزويد منزل أو مزرعة أو الري.\n\nاختيار القدرة المناسبة\n\nكلما زادت القدرة، زاد الارتفاع الذي تستطيع المضخة دفع الماء إليه:\n\n- 370 واط (0.5 حصان): حتى 48 مترا\n- 550 واط (0.75 حصان) TWP55501: حتى 64 مترا\n- 750 واط (1 حصان) TWP57501: حتى 80 مترا\n- 1100 واط (1.5 حصان) TWP511001: حتى 112 مترا\n- 1500 واط (2 حصان) TWP515001: حتى 135 مترا\n- 2200 واط (3 حصان) TWP522001: حتى 180 مترا\n\nللاختيار، اجمع عمق مستوى الماء في البئر، والارتفاع حتى نقطة الاستعمال (خزان على السطح، طابق)، وهامشا لفاقد الأنابيب. ينخفض التدفق كلما زاد الارتفاع.\n\nنصائح التركيب\n\nيجب أن تبقى المضخة مغمورة بالكامل وألا تعمل أبدا وهي جافة. علقها بكابل أمان، وليس بالأنبوب ولا بالكابل الكهربائي. صندوق حماية أو تحكم أوتوماتيكي في المضخة يحمي المحرك.",
+          "meta_description": "مضخة غاطسة TOTAL للآبار العميقة، في 6 موديلات من 0.5 إلى 3 حصان، بارتفاع ضخ يصل إلى 180 مترا للمنزل والمزرعة والري.",
+          "meta_keywords": "مضخة بئر عميقة, مضخة غاطسة, مضخة بئر, TOTAL, مضخة ماء",
+          "meta_title": "مضخة بئر عميقة TOTAL — 6 موديلات من 0.5 إلى 3 حصان",
+          "name": "مضخة بئر عميقة TOTAL — 6 موديلات من 0.5 إلى 3 حصان",
+          "short_description": "مضخة غاطسة TOTAL للآبار العميقة، متوفرة في 6 موديلات من 0.5 إلى 3 حصان. ترفع الماء من أعماق كبيرة لتزويد منزل أو مزرعة أو نظام ري، حيث لا تكفي مضخة السطح."
+        },
+        "en": {
+          "description": "TOTAL Deep Well Pump: 6 models from 0.5 to 3 HP\n\nThe TOTAL deep well pump is a submersible pump designed to go down into a borehole. It lifts water from great depths, where a surface pump, limited to 8 or 9 m of suction, can do nothing. It suits supplying a house, a farm or irrigation.\n\nChoosing the right power\n\nThe higher the power, the higher the pump can push the water:\n\n- 370 W (0.5 HP): up to 48 m\n- 550 W (0.75 HP) TWP55501: up to 64 m\n- 750 W (1 HP) TWP57501: up to 80 m\n- 1100 W (1.5 HP) TWP511001: up to 112 m\n- 1500 W (2 HP) TWP515001: up to 135 m\n- 2200 W (3 HP) TWP522001: up to 180 m\n\nTo choose, add the depth of the water level in the borehole, the height to the point of use (roof tank, floor) and a margin for pipe losses. Flow falls as height rises.\n\nInstallation tips\n\nThe pump must stay fully submerged and never run dry. Hang it with a safety cable, never with the hose or the power cable. A protection box or an automatic pump controller protects the motor.",
+          "meta_description": "TOTAL submersible deep well pump in 6 models from 0.5 to 3 HP, with a delivery head up to 180 m for the house, the farm and irrigation.",
+          "meta_keywords": "deep well pump, submersible pump, borehole pump, TOTAL, water pump",
+          "meta_title": "TOTAL Deep Well Pump — 6 Models from 0.5 to 3 HP",
+          "name": "TOTAL Deep Well Pump — 6 Models from 0.5 to 3 HP",
+          "short_description": "TOTAL submersible deep well pump, available in 6 models from 0.5 to 3 HP. It lifts water from great depths to supply a house, a farm or an irrigation system, where a surface pump can no longer reach."
+        },
+        "fr": {
+          "description": "Pompe de puits profond TOTAL : 6 modèles de 0,5 à 3 HP\n\nLa pompe de puits profond TOTAL est une pompe immergée conçue pour descendre dans un forage. Elle remonte l'eau depuis de grandes profondeurs, là où une pompe de surface, limitée à 8 ou 9 m d'aspiration, ne peut plus rien. Elle convient à l'alimentation d'une maison, d'une ferme ou à l'irrigation.\n\nChoisir la bonne puissance\n\nPlus la puissance est élevée, plus la pompe peut refouler l'eau haut :\n\n- 370 W (0,5 HP) : jusqu'à 48 m\n- 550 W (0,75 HP) TWP55501 : jusqu'à 64 m\n- 750 W (1 HP) TWP57501 : jusqu'à 80 m\n- 1100 W (1,5 HP) TWP511001 : jusqu'à 112 m\n- 1500 W (2 HP) TWP515001 : jusqu'à 135 m\n- 2200 W (3 HP) TWP522001 : jusqu'à 180 m\n\nPour choisir, additionnez la profondeur du niveau d'eau dans le forage, la hauteur jusqu'au point d'utilisation (réservoir sur le toit, étage) et une marge pour les pertes dans les tuyaux. Le débit diminue quand la hauteur augmente.\n\nConseils d'installation\n\nLa pompe doit rester entièrement immergée et ne jamais tourner à sec. Suspendez-la avec un câble de sécurité, jamais avec le tuyau ni avec le câble électrique. Un coffret de protection ou un contrôle automatique de pompe protège le moteur.",
+          "meta_description": "Pompe immergée TOTAL pour puits profond, en 6 modèles de 0,5 à 3 HP, avec une hauteur de refoulement jusqu'à 180 m pour la maison, la ferme et l'irrigation.",
+          "meta_keywords": "pompe de puits profond, pompe immergée, pompe de forage, TOTAL, pompe à eau",
+          "meta_title": "Pompe de puits profond TOTAL — 6 modèles de 0,5 à 3 HP",
+          "name": "Pompe de puits profond TOTAL — 6 modèles de 0,5 à 3 HP",
+          "short_description": "Pompe immergée TOTAL pour puits profond, disponible en 6 modèles de 0,5 à 3 HP. Elle remonte l'eau depuis de grandes profondeurs pour alimenter une maison, une ferme ou un système d'irrigation, là où une pompe de surface ne suffit plus."
+        }
+      },
+      "sku": "totaloutillage-19047",
+      "totaloutillage_id": 19047
+    },
+    {
+      "sku": "totaloutillage-19032",
+      "totaloutillage_id": 19032,
+      "locales": {
+        "ar": {
+          "name": "مطرقة دوارة 1800 واط SDS Plus",
+          "short_description": "قدرة الدخل: 1800 واط. السرعة بدون حمل: 850 دورة في الدقيقة. معدل الصدم: 4200 ضربة في الدقيقة. طاقة الصدم: 7.0 جول. خرسانة: 36 مم، فولاذ: 13 مم، خشب: 42 مم. نظام ظرف SDS Plus. تأتي مع 3 مثاقب و2 أزاميل. معبأة في BMC.",
+          "description": "مطرقة دوارة 1800 واط SDS Plus لثقب الخرسانة والفولاذ والخشب. قدرة الدخل: 1800 واط. السرعة بدون حمل: 850 دورة في الدقيقة. معدل الصدم: 4200 ضربة في الدقيقة. طاقة الصدم: 7.0 جول. خرسانة: 36 مم، فولاذ: 13 مم، خشب: 42 مم. نظام ظرف SDS Plus. تأتي مع 3 مثاقب و2 أزاميل. معبأة في BMC.",
+          "meta_title": "مطرقة دوارة 1800 واط SDS Plus",
+          "meta_description": "قدرة الدخل: 1800 واط. السرعة بدون حمل: 850 دورة في الدقيقة. معدل الصدم: 4200 ضربة في الدقيقة. طاقة الصدم: 7.0 جول. خرسانة: 36 مم، فولاذ: 13 مم، خشب: 42 مم. نظام ظرف SDS Plus. تأتي مع 3 مثاقب و2 أزاميل. معبأة في BMC.",
+          "meta_keywords": "مطرقة, دوارة, 1800, واط, SDS, Plus"
+        },
+        "en": {
+          "name": "1800 W Rotary Hammer SDS Plus",
+          "short_description": "Input power: 1800 W. No-load speed: 850 rpm. Impact rate: 4200 bpm. Impact energy: 7.0 J. Concrete: 36 mm, Steel: 13 mm, Wood: 42 mm. SDS Plus chuck system. Supplied with 3 drill bits and 2 chisels. Packed in BMC.",
+          "description": "1800 W SDS Plus rotary hammer for drilling concrete, steel and wood. Input power: 1800 W. No-load speed: 850 rpm. Impact rate: 4200 bpm. Impact energy: 7.0 J. Concrete: 36 mm, Steel: 13 mm, Wood: 42 mm. SDS Plus chuck system. Supplied with 3 drill bits and 2 chisels. Packed in BMC.",
+          "meta_title": "1800 W Rotary Hammer SDS Plus",
+          "meta_description": "Input power: 1800 W. No-load speed: 850 rpm. Impact rate: 4200 bpm. Impact energy: 7.0 J. Concrete: 36 mm, Steel: 13 mm, Wood: 42 mm. SDS Plus chuck system. Supplied with 3 drill bits and 2 chisels. Packed in BMC.",
+          "meta_keywords": "1800, Rotary, Hammer, SDS, Plus"
+        },
+        "fr": {
+          "name": "Marteau rotatif 1800 W SDS Plus",
+          "short_description": "Puissance d’entrée : 1800 W. Vitesse à vide : 850 tr/min. Taux d’impact : 4200 bpm. Énergie d’impact : 7,0 J. Béton : 36 mm, Acier : 13 mm, Bois : 42 mm. Système de mandrin SDS Plus. Livré avec 3 forets et 2 burins. Emballé par BMC.",
+          "description": "Marteau rotatif 1800 W SDS Plus pour percer le béton, l’acier et le bois. Puissance d’entrée : 1800 W. Vitesse à vide : 850 tr/min. Taux d’impact : 4200 bpm. Énergie d’impact : 7,0 J. Béton : 36 mm, Acier : 13 mm, Bois : 42 mm. Système de mandrin SDS Plus. Livré avec 3 forets et 2 burins. Emballé par BMC.",
+          "meta_title": "Marteau rotatif 1800 W SDS Plus",
+          "meta_description": "Puissance d’entrée : 1800 W. Vitesse à vide : 850 tr/min. Taux d’impact : 4200 bpm. Énergie d’impact : 7,0 J. Béton : 36 mm, Acier : 13 mm, Bois : 42 mm. Système de mandrin SDS Plus. Livré avec 3 forets et 2 burins. Emballé par BMC.",
+          "meta_keywords": "Marteau, rotatif, 1800, SDS, Plus"
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-19028",
+      "totaloutillage_id": 19028,
+      "locales": {
+        "ar": {
+          "name": "مطرقة ثاقبة دوارة 1500 واط SDS Plus",
+          "short_description": "الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 1500 واط. السرعة بدون حمل: 850 دورة في الدقيقة. معدل الصدم: 4400 ضربة في الدقيقة. طاقة الصدم: 5.5 جول.",
+          "description": "مطرقة ثاقبة دوارة 1500 واط SDS Plus لثقب المواد الصلبة. الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 1500 واط. السرعة بدون حمل: 850 دورة في الدقيقة. معدل الصدم: 4400 ضربة في الدقيقة. طاقة الصدم: 5.5 جول.",
+          "meta_title": "مطرقة ثاقبة دوارة 1500 واط SDS Plus",
+          "meta_description": "الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 1500 واط. السرعة بدون حمل: 850 دورة في الدقيقة. معدل الصدم: 4400 ضربة في الدقيقة. طاقة الصدم: 5.5 جول.",
+          "meta_keywords": "مطرقة, ثاقبة, دوارة, 1500, واط, SDS, Plus"
+        },
+        "en": {
+          "name": "1500 W SDS Plus Rotary Hammer Drill",
+          "short_description": "Voltage: 220-240 V, 50/60 Hz. Input power: 1500 W. No-load speed: 850 rpm. Impact rate: 4400 bpm. Impact energy: 5.5 J.",
+          "description": "1500 W SDS Plus rotary hammer drill for drilling hard materials. Voltage: 220-240 V, 50/60 Hz. Input power: 1500 W. No-load speed: 850 rpm. Impact rate: 4400 bpm. Impact energy: 5.5 J.",
+          "meta_title": "1500 W SDS Plus Rotary Hammer Drill",
+          "meta_description": "Voltage: 220-240 V, 50/60 Hz. Input power: 1500 W. No-load speed: 850 rpm. Impact rate: 4400 bpm. Impact energy: 5.5 J.",
+          "meta_keywords": "1500, SDS, Plus, Rotary, Hammer, Drill"
+        },
+        "fr": {
+          "name": "Marteau perforateur rotatif 1500 W SDS Plus",
+          "short_description": "Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 1500 W. Vitesse à vide : 850 tr/min. Taux d’impact : 4400 bpm. Énergie d’impact : 5,5 J.",
+          "description": "Marteau perforateur rotatif 1500 W SDS Plus pour percer les matériaux durs. Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 1500 W. Vitesse à vide : 850 tr/min. Taux d’impact : 4400 bpm. Énergie d’impact : 5,5 J.",
+          "meta_title": "Marteau perforateur rotatif 1500 W SDS Plus",
+          "meta_description": "Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 1500 W. Vitesse à vide : 850 tr/min. Taux d’impact : 4400 bpm. Énergie d’impact : 5,5 J.",
+          "meta_keywords": "Marteau, perforateur, rotatif, 1500, SDS, Plus"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "منفاخ ومكنسة شفط TOTAL 650 واط TB6036: صغير ومتعدد الاستعمالات\n\nجهاز TOTAL TB6036 ينفخ ويمتص الغبار بمحرك 650 واط. توربينه يدور حتى 16000 دورة في الدقيقة ويدفع حتى 3.5 متر مكعب من الهواء في الدقيقة، بسرعة قابلة للضبط حسب العمل. يأتي مع كيس غبار لوضع الشفط.\n\nيستعمل لإزالة الغبار من ورشة أو طاولة عمل أو آلات، ولتنظيف حاسوب أو لوحة كهربائية أو محرك، ولنفخ الغبار من مرآب أو شرفة.\n\nالمواصفات التقنية:\n- المرجع: TB6036\n- القدرة: 650 واط\n- التغذية: 220-240 فولط، 50/60 هرتز\n- السرعة بدون حمل: 0-16000 دورة في الدقيقة\n- أقصى تدفق هواء: 3.5 متر مكعب في الدقيقة\n- المرفقات: 1 كيس غبار",
+          "meta_description": "منفاخ ومكنسة شفط TOTAL TB6036 بقدرة 650 واط، حتى 16000 دورة في الدقيقة و3.5 متر مكعب في الدقيقة، بسرعة قابلة للضبط. يأتي مع كيس غبار.",
+          "meta_keywords": "منفاخ شفط, منفاخ 650 واط, TB6036, مكنسة شفط, TOTAL",
+          "meta_title": "منفاخ ومكنسة شفط 650 واط TOTAL TB6036",
+          "name": "منفاخ ومكنسة شفط 650 واط TOTAL TB6036",
+          "short_description": "منفاخ ومكنسة شفط TOTAL TB6036 بقدرة 650 واط: ينفخ ويمتص الغبار بتوربين يصل إلى 16000 دورة في الدقيقة وتدفق هواء حتى 3.5 متر مكعب في الدقيقة، بسرعة قابلة للضبط. يأتي مع كيس غبار."
+        },
+        "en": {
+          "description": "TOTAL TB6036 650 W Blower Vacuum: compact and versatile\n\nThe TOTAL TB6036 blows and vacuums dust with a 650 W motor. Its turbine spins up to 16,000 rpm and moves up to 3.5 m³ of air per minute, with adjustable speed to suit the job. It comes with a dust bag for vacuum mode.\n\nUse it to dust a workshop, a workbench or machines, to clean a computer, an electrical panel or an engine, and to blow dust out of a garage or a terrace.\n\nTechnical specifications:\n- Reference: TB6036\n- Power: 650 W\n- Power supply: 220-240 V, 50/60 Hz\n- No-load speed: 0-16,000 rpm\n- Max airflow: 3.5 m³/min\n- Supplied with: 1 dust bag",
+          "meta_description": "TOTAL TB6036 650 W blower vacuum, up to 16,000 rpm and 3.5 m³/min, adjustable speed. Supplied with a dust bag.",
+          "meta_keywords": "blower vacuum, 650 W blower, TB6036, dust blower, TOTAL",
+          "meta_title": "TOTAL TB6036 650 W Blower Vacuum",
+          "name": "TOTAL TB6036 650 W Blower Vacuum",
+          "short_description": "TOTAL TB6036 650 W blower vacuum: it blows and vacuums dust with a turbine up to 16,000 rpm and airflow up to 3.5 m³/min, at adjustable speed. Supplied with a dust bag."
+        },
+        "fr": {
+          "description": "Souffleur aspirateur TOTAL 650 W TB6036 : compact et polyvalent\n\nLe TOTAL TB6036 souffle et aspire la poussière avec un moteur de 650 W. Sa turbine tourne jusqu'à 16 000 tr/min et déplace jusqu'à 3,5 m³ d'air par minute, avec une vitesse réglable selon le travail. Il est livré avec un sac à poussière pour le mode aspiration.\n\nIl sert à dépoussiérer un atelier, un établi ou des machines, à nettoyer un ordinateur, un tableau électrique ou un moteur, et à souffler la poussière d'un garage ou d'une terrasse.\n\nCaractéristiques techniques :\n- Référence : TB6036\n- Puissance : 650 W\n- Alimentation : 220-240 V, 50/60 Hz\n- Vitesse à vide : 0-16 000 tr/min\n- Débit d'air max : 3,5 m³/min\n- Fourni avec : 1 sac à poussière",
+          "meta_description": "Souffleur aspirateur TOTAL TB6036 650 W, jusqu'à 16 000 tr/min et 3,5 m³/min, à vitesse réglable. Livré avec un sac à poussière.",
+          "meta_keywords": "souffleur aspirateur, souffleur 650 W, TB6036, aspirateur souffleur, TOTAL",
+          "meta_title": "Souffleur aspirateur 650 W TOTAL TB6036",
+          "name": "Souffleur aspirateur 650 W TOTAL TB6036",
+          "short_description": "Souffleur aspirateur TOTAL TB6036 de 650 W : il souffle et aspire la poussière avec une turbine jusqu'à 16 000 tr/min et un débit d'air jusqu'à 3,5 m³/min, à vitesse réglable. Livré avec un sac à poussière."
+        }
+      },
+      "sku": "totaloutillage-19019",
+      "totaloutillage_id": 19019
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "رافعة هيدروليكية بعجلات 2 طن TOTAL THT10821\n\nالرافعة TOTAL ترفع حتى 2 طن دون جهد بفضل أسطوانتها الهيدروليكية: يكفي الضخ بالرافعة. مركبة على عجلات، تنزلق بسهولة تحت السيارة لتغيير عجلة أو التدخل في الفرامل أو التعليق، في المرآب كما في المنزل.\n\nالمواصفات:\n- المرجع: THT10821\n- القدرة: 2 طن\n- الارتفاع الأدنى: 140 مم\n- الارتفاع الأقصى: 340 مم\n- شوط الرفع: 200 مم\n- الوزن الصافي: 8.5 كغ\n\nالسلامة\n\nضع الرافعة دائما تحت نقطة رفع يحددها الصانع، على أرض مسطحة وصلبة. لا تعمل أبدا تحت سيارة مدعومة بالرافعة وحدها: ضعها بعد ذلك على حوامل. لا تتجاوز قدرة 2 طن.",
+          "meta_description": "رافعة هيدروليكية بعجلات TOTAL THT10821، 2 طن، ارتفاع من 140 إلى 340 مم، شوط 200 مم، على عجلات. الوزن الصافي 8.5 كغ.",
+          "meta_keywords": "رافعة هيدروليكية, رافعة سيارة 2 طن, THT10821, رافعة بعجلات, TOTAL",
+          "meta_title": "رافعة هيدروليكية بعجلات 2 طن TOTAL THT10821",
+          "name": "رافعة هيدروليكية بعجلات 2 طن TOTAL THT10821",
+          "short_description": "رافعة هيدروليكية بعجلات TOTAL THT10821 بقدرة 2 طن: ترفع السيارة دون جهد بفضل أسطوانتها الهيدروليكية. ارتفاع من 140 إلى 340 مم، شوط رفع 200 مم، مركبة على عجلات. الوزن الصافي 8.5 كغ."
+        },
+        "en": {
+          "description": "TOTAL THT10821 2-Tonne Hydraulic Trolley Jack\n\nThe TOTAL trolley jack lifts up to 2 tonnes with ease thanks to its hydraulic ram: just pump the lever. Mounted on wheels, it slides easily under the vehicle to change a wheel, work on the brakes or the suspension, in the garage or at home.\n\nSpecifications:\n- Reference: THT10821\n- Capacity: 2 tonnes\n- Minimum height: 140 mm\n- Maximum height: 340 mm\n- Lifting stroke: 200 mm\n- Net weight: 8.5 kg\n\nSafety\n\nAlways place the jack under a lifting point specified by the manufacturer, on flat, hard ground. Never work under a vehicle supported only by the jack: rest it on axle stands afterwards. Never exceed the 2-tonne capacity.",
+          "meta_description": "TOTAL THT10821 2-tonne hydraulic trolley jack, height 140 to 340 mm, 200 mm stroke, on wheels. Net weight 8.5 kg.",
+          "meta_keywords": "hydraulic jack, 2 tonne trolley jack, THT10821, car jack, TOTAL",
+          "meta_title": "TOTAL THT10821 2-Tonne Hydraulic Trolley Jack",
+          "name": "TOTAL THT10821 2-Tonne Hydraulic Trolley Jack",
+          "short_description": "TOTAL THT10821 2-tonne hydraulic trolley jack: it lifts a vehicle with ease thanks to its hydraulic ram. Height from 140 to 340 mm, lifting stroke of 200 mm, mounted on wheels. Net weight 8.5 kg."
+        },
+        "fr": {
+          "description": "Cric hydraulique roulant 2 tonnes TOTAL THT10821\n\nLe cric rouleur TOTAL soulève jusqu'à 2 tonnes sans effort grâce à son vérin hydraulique : il suffit de pomper avec le levier. Monté sur roulettes, il se glisse facilement sous le véhicule pour changer une roue, intervenir sur les freins ou la suspension, au garage comme à la maison.\n\nCaractéristiques :\n- Référence : THT10821\n- Capacité : 2 tonnes\n- Hauteur minimale : 140 mm\n- Hauteur maximale : 340 mm\n- Course de levage : 200 mm\n- Poids net : 8,5 kg\n\nSécurité\n\nPlacez toujours le cric sous un point de levage prévu par le constructeur, sur un sol plat et dur. Ne travaillez jamais sous un véhicule soutenu uniquement par le cric : posez-le ensuite sur des chandelles. Ne dépassez pas la capacité de 2 tonnes.",
+          "meta_description": "Cric hydraulique roulant TOTAL THT10821, 2 tonnes, hauteur de 140 à 340 mm, course de 200 mm, sur roulettes. Poids net 8,5 kg.",
+          "meta_keywords": "cric hydraulique, cric rouleur 2 tonnes, THT10821, cric de voiture, TOTAL",
+          "meta_title": "Cric hydraulique roulant 2 tonnes TOTAL THT10821",
+          "name": "Cric hydraulique roulant 2 tonnes TOTAL THT10821",
+          "short_description": "Cric hydraulique roulant TOTAL THT10821 de 2 tonnes : il soulève un véhicule sans effort grâce à son vérin hydraulique. Hauteur de 140 à 340 mm, course de levage de 200 mm, monté sur roulettes. Poids net 8,5 kg."
+        }
+      },
+      "sku": "totaloutillage-18992",
+      "totaloutillage_id": 18992
+    },
+    {
+      "sku": "totaloutillage-18976",
+      "totaloutillage_id": 18976,
+      "locales": {
+        "ar": {
+          "name": "مطرقة تكسير 2200 واط 30 كغ",
+          "short_description": "الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 2200 واط. معدل الصدم: 950 في الدقيقة. طاقة الصدم: 75 جول. حجم الإزميل: 28 مم (قطر) × 530 مم (طول). تأتي مع رأسَي إزميل.",
+          "description": "مطرقة تكسير 2200 واط بوزن 30 كغ لأعمال الهدم. الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 2200 واط. معدل الصدم: 950 في الدقيقة. طاقة الصدم: 75 جول. حجم الإزميل: 28 مم (قطر) × 530 مم (طول). تأتي مع رأسَي إزميل.",
+          "meta_title": "مطرقة تكسير 2200 واط 30 كغ",
+          "meta_description": "الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 2200 واط. معدل الصدم: 950 في الدقيقة. طاقة الصدم: 75 جول. حجم الإزميل: 28 مم (قطر) × 530 مم (طول). تأتي مع رأسَي إزميل.",
+          "meta_keywords": "مطرقة, تكسير, 2200, واط, 30, كغ"
+        },
+        "en": {
+          "name": "2200 W Demolition Hammer, 30 kg",
+          "short_description": "Voltage: 220-240 V, 50/60 Hz. Input power: 2200 W. Impact rate: 950/min. Impact energy: 75 J. Chisel size: 28 mm (D) x 530 mm (L). Supplied with 2 chisel bits.",
+          "description": "2200 W, 30 kg demolition hammer for demolition work. Voltage: 220-240 V, 50/60 Hz. Input power: 2200 W. Impact rate: 950/min. Impact energy: 75 J. Chisel size: 28 mm (D) x 530 mm (L). Supplied with 2 chisel bits.",
+          "meta_title": "2200 W Demolition Hammer, 30 kg",
+          "meta_description": "Voltage: 220-240 V, 50/60 Hz. Input power: 2200 W. Impact rate: 950/min. Impact energy: 75 J. Chisel size: 28 mm (D) x 530 mm (L). Supplied with 2 chisel bits.",
+          "meta_keywords": "2200, Demolition, Hammer, 30, kg"
+        },
+        "fr": {
+          "name": "Marteau piqueur 2200 W 30 kg",
+          "short_description": "Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 2200 W. Taux d’impact : 950/min. Énergie d’impact : 75 J. Taille du burin : 28 mm (D) x 530 mm (L). Livré avec 2 embouts de ciseau.",
+          "description": "Marteau piqueur 2200 W de 30 kg pour les travaux de démolition. Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 2200 W. Taux d’impact : 950/min. Énergie d’impact : 75 J. Taille du burin : 28 mm (D) x 530 mm (L). Livré avec 2 embouts de ciseau.",
+          "meta_title": "Marteau piqueur 2200 W 30 kg",
+          "meta_description": "Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 2200 W. Taux d’impact : 950/min. Énergie d’impact : 75 J. Taille du burin : 28 mm (D) x 530 mm (L). Livré avec 2 embouts de ciseau.",
+          "meta_keywords": "Marteau, piqueur, 2200, 30, kg"
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-18949",
+      "totaloutillage_id": 18949,
+      "locales": {
+        "ar": {
+          "name": "مضخة غاطسة لمياه الصرف 13 م",
+          "short_description": "تأتي مع كابل بطول 9 م. جهد أحادي الطور 220-240 فولط، 50 هرتز. قدرة الدخل 750 واط (1.0 حصان). أقصى تدفق 21000 لتر في الدقيقة.",
+          "description": "مضخة غاطسة لمياه الصرف بارتفاع أقصى 13 م. تأتي مع كابل بطول 9 م. جهد أحادي الطور 220-240 فولط، 50 هرتز. قدرة الدخل 750 واط (1.0 حصان). أقصى تدفق 21000 لتر في الدقيقة. أقصى درجة حرارة للسائل: 45 درجة مئوية. درجة الحماية IPX8. أقصى ارتفاع 13 م. أقصى شفط 5 م. جسم المضخة من الفولاذ المقاوم للصدأ، وجسم المحرك من الحديد الزهر.",
+          "meta_title": "مضخة غاطسة لمياه الصرف 13 م",
+          "meta_description": "تأتي مع كابل بطول 9 م. جهد أحادي الطور 220-240 فولط، 50 هرتز. قدرة الدخل 750 واط (1.0 حصان). أقصى تدفق 21000 لتر في الدقيقة.",
+          "meta_keywords": "مضخة, غاطسة, لمياه, الصرف, 13"
+        },
+        "en": {
+          "name": "Submersible Sewage Pump, 13 m",
+          "short_description": "Supplied with a 9 m long cable. Single-phase voltage 220-240 V, 50 Hz. Input power 750 W (1.0 HP). Max. flow 21000 l/min.",
+          "description": "Submersible sewage pump with a max. head of 13 m. Supplied with a 9 m long cable. Single-phase voltage 220-240 V, 50 Hz. Input power 750 W (1.0 HP). Max. flow 21000 l/min. Max. liquid temperature: 45 °C. Protection rating IPX8. Max. head 13 m. Max. suction 5 m. Pump body in stainless steel, motor body in cast iron.",
+          "meta_title": "Submersible Sewage Pump, 13 m",
+          "meta_description": "Supplied with a 9 m long cable. Single-phase voltage 220-240 V, 50 Hz. Input power 750 W (1.0 HP). Max. flow 21000 l/min.",
+          "meta_keywords": "Submersible, Sewage, Pump, 13"
+        },
+        "fr": {
+          "name": "Pompe submersible pour eaux usées 13 m",
+          "short_description": "Livré avec un câble de 9 m de long. Tension monophasé 220-240 V, 50 Hz. Puissance d’entrée 750 W (1.0 HP). Débit max. 21000 l/min.",
+          "description": "Pompe submersible pour eaux usées avec une hauteur max. de 13 m. Livrée avec un câble de 9 m de long. Tension monophasé 220-240 V, 50 Hz. Puissance d’entrée 750 W (1.0 HP). Débit max. 21000 l/min. Température max. du liquide : 45 °C. Indice de protection IPX8. Hauteur max. 13 m. Aspiration max. 5 m. Corps de la pompe en acier inoxydable, corps du moteur en fonte.",
+          "meta_title": "Pompe submersible pour eaux usées 13 m",
+          "meta_description": "Livré avec un câble de 9 m de long. Tension monophasé 220-240 V, 50 Hz. Puissance d’entrée 750 W (1.0 HP). Débit max. 21000 l/min.",
+          "meta_keywords": "Pompe, submersible, pour, eaux, usées, 13"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مضخة غاطسة للمياه المستعملة 8 متر TOTAL TWP87501\n\nالمضخة الغاطسة TWP87501 تصرف الماء المتسخ من قبو أو حفرة أو ورشة. محركها 750 واط (1.0 حصان) يضخ الماء حتى ارتفاع 8 أمتار، بأقصى تدفق 216 لتر في الدقيقة.\n\nصغيرة الحجم، أبعادها 25 × 20 × 35 سم ووزنها 6 كغ، مع وصلة أنبوب 1 بوصة. تتحمل حرارة سائل حتى 45 درجة مئوية، مع حماية IPX8، وتسحب حتى عمق 7 أمتار.\n\nتأتي مع كابل بطول 9 أمتار، جاهزة للتوصيل.\n\nالمواصفات:\n- المرجع: TWP87501\n- الجهد: أحادي الطور 220-240 فولط، 50 هرتز\n- قدرة الدخل: 750 واط (1.0 حصان)\n- أقصى تدفق: 216 لتر في الدقيقة\n- أقصى ارتفاع: 8 أمتار\n- أقصى سحب: 7 أمتار\n- الأبعاد: 25 × 20 × 35 سم\n- قطر الأنبوب: 1 بوصة\n- أقصى حرارة للسائل: 45 درجة مئوية\n- درجة الحماية: IPX8\n- الوزن: 6 كغ\n- الكابل: 9 أمتار",
+          "meta_description": "مضخة غاطسة للمياه المستعملة TOTAL TWP87501، 750 واط، ارتفاع حتى 8 أمتار، تدفق 216 لتر في الدقيقة. تأتي مع كابل 9 أمتار.",
+          "meta_keywords": "مضخة غاطسة, مضخة مياه مستعملة, TWP87501, مضخة تصريف, TOTAL",
+          "meta_title": "مضخة غاطسة للمياه المستعملة 8 متر TOTAL TWP87501",
+          "name": "مضخة غاطسة للمياه المستعملة 8 متر TOTAL TWP87501",
+          "short_description": "مضخة غاطسة للمياه المستعملة TOTAL TWP87501 بقدرة 750 واط (1.0 حصان)، ارتفاع ضخ حتى 8 أمتار وأقصى تدفق 216 لتر في الدقيقة. تأتي مع كابل 9 أمتار."
+        },
+        "en": {
+          "description": "TOTAL TWP87501 Submersible Wastewater Pump 8 m\n\nThe TWP87501 submersible pump drains dirty water from a cellar, a sump or a building site. Its 750 W (1.0 HP) motor pushes water up to 8 m high, with a maximum flow of 216 l/min.\n\nCompact, it measures 25 x 20 x 35 cm and weighs 6 kg, with a 1-inch hose connection. It handles liquid temperatures up to 45 °C, with IPX8 protection, and draws from up to 7 m deep.\n\nIt comes with a 9 m cable, ready to plug in.\n\nSpecifications:\n- Reference: TWP87501\n- Voltage: single-phase 220-240 V, 50 Hz\n- Input power: 750 W (1.0 HP)\n- Maximum flow: 216 l/min\n- Maximum head: 8 m\n- Maximum suction: 7 m\n- Dimensions: 25 x 20 x 35 cm\n- Hose diameter: 1 inch\n- Maximum liquid temperature: 45 °C\n- Protection class: IPX8\n- Weight: 6 kg\n- Cable: 9 m",
+          "meta_description": "TOTAL TWP87501 submersible wastewater pump, 750 W, head up to 8 m, flow 216 l/min. Supplied with a 9 m cable.",
+          "meta_keywords": "submersible pump, wastewater pump, TWP87501, drainage pump, TOTAL",
+          "meta_title": "TOTAL TWP87501 Submersible Wastewater Pump 8 m",
+          "name": "TOTAL TWP87501 Submersible Wastewater Pump 8 m",
+          "short_description": "TOTAL TWP87501 submersible wastewater pump, 750 W (1.0 HP), delivery head up to 8 m and maximum flow of 216 l/min. Supplied with a 9 m cable."
+        },
+        "fr": {
+          "description": "Pompe submersible pour eaux usées 8 m TOTAL TWP87501\n\nLa pompe submersible TWP87501 évacue l'eau sale d'une cave, d'un puisard ou d'un chantier. Son moteur de 750 W (1,0 HP) refoule l'eau jusqu'à 8 m de hauteur, avec un débit maximal de 216 l/min.\n\nCompacte, elle mesure 25 x 20 x 35 cm pour 6 kg, avec un raccord de tuyau de 1 pouce. Elle supporte une température de liquide jusqu'à 45 °C, avec une protection IPX8, et aspire jusqu'à 7 m de profondeur.\n\nElle est livrée avec un câble de 9 m de long, prête à brancher.\n\nCaractéristiques :\n- Référence : TWP87501\n- Tension : monophasé 220-240 V, 50 Hz\n- Puissance d'entrée : 750 W (1,0 HP)\n- Débit maximal : 216 l/min\n- Hauteur maximale : 8 m\n- Aspiration maximale : 7 m\n- Dimensions : 25 x 20 x 35 cm\n- Diamètre du tuyau : 1 pouce\n- Température maximale du liquide : 45 °C\n- Indice de protection : IPX8\n- Poids : 6 kg\n- Câble : 9 m",
+          "meta_description": "Pompe submersible pour eaux usées TOTAL TWP87501, 750 W, hauteur jusqu'à 8 m, débit 216 l/min. Livrée avec un câble de 9 m.",
+          "meta_keywords": "pompe submersible, pompe eaux usées, TWP87501, pompe de vidange, TOTAL",
+          "meta_title": "Pompe submersible pour eaux usées 8 m TOTAL TWP87501",
+          "name": "Pompe submersible pour eaux usées 8 m TOTAL TWP87501",
+          "short_description": "Pompe submersible pour eaux usées TOTAL TWP87501, 750 W (1,0 HP), hauteur de refoulement jusqu'à 8 m et débit maximal de 216 l/min. Livrée avec un câble de 9 m."
+        }
+      },
+      "sku": "totaloutillage-18945",
+      "totaloutillage_id": 18945
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مضخة ماء محيطية TOTAL: ضغط للمنزل والحديقة\n\nالمضخة المحيطية تدفع الماء بفضل عجلة ريش تدور على حافة جسم المضخة. تعطي ضغطا قويا بتدفق معتدل. هي الخيار المناسب لإرسال الماء من صهريج أو خزان إلى صنبور بعيد أو دش أو طابق.\n\nالمضخة المحيطية TOTAL متوفرة بثلاث قدرات: 0.5 حصان (370 واط) و0.75 حصان و1 حصان.\n\nالاستعمالات الشائعة\n\nزيادة ضغط الماء في منزل أو شقة. رفع الماء من صهريج إلى الطابق أو السطح. سقي حديقة من خزان أو بئر ضحل. نقل ماء نظيف من خزان إلى آخر.\n\nأي قدرة تختار؟\n\nقدرة 0.5 حصان تناسب منزلا من طابق واحد أو سقيا بسيطا. اختر 0.75 حصان أو 1 حصان لرفع الماء إلى الطابق، أو تزويد عدة نقاط ماء في نفس الوقت، أو الضخ على مسافة أكبر.\n\nنصائح الاستعمال\n\nماء نظيف فقط: الرمل والحطام يتلفان العجلة. املأ جسم المضخة بالماء قبل التشغيل الأول ولا تشغلها أبدا وهي جافة. مثل كل مضخة سطحية، تسحب بحد أقصى حوالي 8 أمتار عمقا. بعد ذلك، تحتاج إلى مضخة غاطسة.\n\nمحيطية أم طاردة مركزية؟\n\nالمضخة المحيطية تفضل الضغط. المضخة الطاردة المركزية تفضل التدفق، لملء خزان بسرعة أو سقي مساحة كبيرة.",
+          "meta_description": "مضخة ماء محيطية TOTAL بقدرات 0.5 حصان (370 واط) و0.75 حصان و1 حصان: ضغط قوي للمنزل والطابق والحديقة.",
+          "meta_keywords": "مضخة محيطية, مضخة ماء, مضخة سطحية, TOTAL, مضخة ضغط",
+          "meta_title": "مضخة محيطية TOTAL — ضغط للمنزل والحديقة",
+          "name": "مضخة محيطية TOTAL",
+          "short_description": "مضخة ماء محيطية TOTAL: تعطي ضغطا قويا بتدفق معتدل، مثالية لإرسال الماء من صهريج أو خزان إلى صنبور بعيد أو دش أو طابق. متوفرة بقدرات 0.5 حصان (370 واط) و0.75 حصان و1 حصان."
+        },
+        "en": {
+          "description": "TOTAL Peripheral Water Pump: pressure for home and garden\n\nA peripheral pump pushes water with an impeller wheel spinning at the edge of the pump body. It gives strong pressure at a moderate flow. It is the right choice for sending water from a tank or reservoir to a distant tap, a shower or an upper floor.\n\nThe TOTAL peripheral pump comes in three powers: 0.5 HP (370 W), 0.75 HP and 1 HP.\n\nCommon uses\n\nRaising water pressure in a house or flat. Lifting water from a tank to an upper floor or terrace. Watering a garden from a reservoir or a shallow well. Moving clean water from one tank to another.\n\nWhich power to choose?\n\nThe 0.5 HP suits a single-storey house or simple watering. Take 0.75 HP or 1 HP to lift water to an upper floor, feed several water points at once or pump over a longer distance.\n\nTips for use\n\nClean water only: sand and debris damage the impeller. Fill the pump body with water before first start-up and never run it dry. Like any surface pump, it draws from a maximum of around 8 m deep. Beyond that, you need a submersible pump.\n\nPeripheral or centrifugal?\n\nThe peripheral pump favours pressure. The centrifugal pump favours flow, to fill a tank fast or water a large area.",
+          "meta_description": "TOTAL peripheral water pump in 0.5 HP (370 W), 0.75 HP and 1 HP: strong pressure for the home, upper floors and the garden.",
+          "meta_keywords": "peripheral pump, water pump, surface pump, TOTAL, pressure pump",
+          "meta_title": "TOTAL Peripheral Pump — Pressure for Home and Garden",
+          "name": "TOTAL Peripheral Pump",
+          "short_description": "TOTAL peripheral water pump: it delivers strong pressure at a moderate flow, ideal for sending water from a tank or reservoir to a distant tap, a shower or an upper floor. Available in 0.5 HP (370 W), 0.75 HP and 1 HP."
+        },
+        "fr": {
+          "description": "Pompe à eau périphérique TOTAL : de la pression pour la maison et le jardin\n\nUne pompe périphérique pousse l'eau grâce à une roue à aubes qui tourne au bord du corps de pompe. Elle donne une forte pression pour un débit modéré. C'est le bon choix pour envoyer l'eau d'une citerne ou d'un réservoir vers un robinet éloigné, une douche ou un étage.\n\nLa pompe périphérique TOTAL existe en trois puissances : 0,5 HP (370 W), 0,75 HP et 1 HP.\n\nUsages courants\n\nAugmenter la pression d'eau dans une maison ou un appartement. Monter l'eau d'une citerne vers l'étage ou la terrasse. Arroser un jardin à partir d'un réservoir ou d'un puits peu profond. Transférer de l'eau propre d'un réservoir à un autre.\n\nQuelle puissance choisir ?\n\nLa 0,5 HP convient à une maison de plain-pied ou à un arrosage simple. Prenez 0,75 HP ou 1 HP pour monter l'eau à l'étage, alimenter plusieurs points d'eau en même temps ou pomper sur une plus grande distance.\n\nConseils d'utilisation\n\nEau propre uniquement : le sable et les débris abîment la roue. Remplissez le corps de pompe d'eau avant le premier démarrage et ne la faites jamais tourner à sec. Comme toute pompe de surface, elle aspire au maximum autour de 8 m de profondeur. Au-delà, il faut une pompe immergée.\n\nPériphérique ou centrifuge ?\n\nLa pompe périphérique privilégie la pression. La pompe centrifuge privilégie le débit, pour remplir vite une citerne ou arroser une grande surface.",
+          "meta_description": "Pompe à eau périphérique TOTAL en 0,5 HP (370 W), 0,75 HP et 1 HP : forte pression pour la maison, l'étage et le jardin.",
+          "meta_keywords": "pompe périphérique, pompe à eau, pompe de surface, TOTAL, pompe de pression",
+          "meta_title": "Pompe périphérique TOTAL — pression pour la maison et le jardin",
+          "name": "Pompe périphérique TOTAL",
+          "short_description": "Pompe à eau périphérique TOTAL : elle donne une forte pression pour un débit modéré, idéale pour envoyer l'eau d'une citerne ou d'un réservoir vers un robinet éloigné, une douche ou un étage. Disponible en 0,5 HP (370 W), 0,75 HP et 1 HP."
+        }
+      },
+      "sku": "totaloutillage-18917",
+      "totaloutillage_id": 18917
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "قاطع بلاط كهربائي على طاولة TOTAL 800 واط TS6082001\n\nقاطع البلاط على طاولة TOTAL يقطع السيراميك والبورسلان بنظافة، مستقيما أو بزاوية. طاولته 890 × 394 مم تستقبل البلاط الكبير، وطول القطع يصل إلى 620 مم، بما في ذلك قطريا.\n\nمحركه التحريضي 800 واط يدير قرصا 200 مم بسرعة 2950 دورة في الدقيقة. الرأس يميل من 0 إلى 45 درجة لعمل قطع زاوية نظيفة، مثلا للحواف السفلية وأنوف الدرج.\n\nالمواصفات التقنية:\n- المرجع: TS6082001\n- القدرة: 800 واط، محرك تحريضي\n- السرعة: 2950 دورة في الدقيقة\n- القرص: 200 × 25.4 مم\n- أقصى طول قطع: 620 مم\n- عمق القطع: 36 مم عند 90 درجة، 29 مم عند 45 درجة\n- الميلان: 0 إلى 45 درجة\n- الطاولة: 890 × 394 مم\n- المواد: سيراميك، بورسلان\n\nنصائح\n\nاترك القرص يصل إلى سرعته الكاملة قبل إدخال البلاط. ادفع البلاط بلطف ودون ضغط ضد الدليل. ارتد نظارات وقفازات.",
+          "meta_description": "قاطع بلاط على طاولة TOTAL TS6082001، 800 واط، قرص 200 مم، قطع حتى 620 مم، زاوية 0 إلى 45 درجة. للسيراميك والبورسلان.",
+          "meta_keywords": "قاطع بلاط, قاطع بلاط على طاولة, TS6082001, قاطع بلاط كهربائي, TOTAL",
+          "meta_title": "قاطع بلاط كهربائي على طاولة 800 واط TOTAL TS6082001",
+          "name": "قاطع بلاط كهربائي على طاولة 800 واط TOTAL TS6082001",
+          "short_description": "قاطع بلاط كهربائي على طاولة TOTAL TS6082001 بقدرة 800 واط ومحرك تحريضي. يقطع السيراميك والبورسلان، مستقيما أو بزاوية حتى 45 درجة، بطول قطع 620 مم. طاولة 890 × 394 مم."
+        },
+        "en": {
+          "description": "TOTAL TS6082001 800 W Electric Table Tile Cutter\n\nThe TOTAL table tile cutter cuts ceramic and porcelain cleanly, straight or bevelled. Its 890 x 394 mm table takes large tiles, and its cutting length reaches 620 mm, including diagonally.\n\nIts 800 W induction motor drives a 200 mm disc at 2950 rpm. The head tilts from 0 to 45° for neat angle cuts, for example for skirting boards and stair nosings.\n\nTechnical specifications:\n- Reference: TS6082001\n- Power: 800 W, induction motor\n- Speed: 2950 rpm\n- Disc: 200 x 25.4 mm\n- Maximum cutting length: 620 mm\n- Cutting depth: 36 mm at 90°, 29 mm at 45°\n- Tilt: 0 to 45°\n- Table: 890 x 394 mm\n- Materials: ceramic, porcelain\n\nTips\n\nLet the disc reach full speed before engaging the tile. Push the tile gently and without forcing it against the guide. Wear glasses and gloves.",
+          "meta_description": "TOTAL TS6082001 table tile cutter, 800 W, 200 mm disc, cuts up to 620 mm, bevel 0 to 45°. For ceramic and porcelain.",
+          "meta_keywords": "tile cutter, table tile cutter, TS6082001, electric tile cutter, TOTAL",
+          "meta_title": "TOTAL TS6082001 800 W Electric Tile Cutter on Table",
+          "name": "TOTAL TS6082001 800 W Electric Tile Cutter on Table",
+          "short_description": "TOTAL TS6082001 800 W electric tile cutter on table with induction motor. It cuts ceramic and porcelain cleanly, straight or bevelled up to 45°, with a cutting length of 620 mm. Table 890 x 394 mm."
+        },
+        "fr": {
+          "description": "Coupe-carreaux électrique sur table TOTAL 800 W TS6082001\n\nLe coupe-carreaux sur table TOTAL coupe proprement la céramique et la porcelaine, droit ou en biseau. Son plateau de 890 x 394 mm accueille les grands carreaux, et sa longueur de coupe atteint 620 mm, y compris en diagonale.\n\nSon moteur à induction de 800 W entraîne un disque de 200 mm à 2950 tr/min. La tête s'incline de 0 à 45° pour réaliser des coupes d'angle nettes, par exemple pour les plinthes et les nez de marche.\n\nCaractéristiques techniques :\n- Référence : TS6082001\n- Puissance : 800 W, moteur à induction\n- Vitesse : 2950 tr/min\n- Disque : 200 x 25,4 mm\n- Longueur de coupe maximale : 620 mm\n- Profondeur de coupe : 36 mm à 90°, 29 mm à 45°\n- Inclinaison : 0 à 45°\n- Table : 890 x 394 mm\n- Matériaux : céramique, porcelaine\n\nConseils\n\nLaissez le disque atteindre sa pleine vitesse avant d'engager le carreau. Poussez le carreau doucement et sans forcer contre le guide. Portez des lunettes et des gants.",
+          "meta_description": "Coupe-carreaux sur table TOTAL TS6082001, 800 W, disque 200 mm, coupe jusqu'à 620 mm, biseau 0 à 45°. Pour céramique et porcelaine.",
+          "meta_keywords": "coupe-carreaux, coupe-carreaux sur table, TS6082001, coupe-carreaux électrique, TOTAL",
+          "meta_title": "Coupe-carreaux électrique sur table 800 W TOTAL TS6082001",
+          "name": "Coupe-carreaux électrique sur table 800 W TOTAL TS6082001",
+          "short_description": "Coupe-carreaux électrique sur table TOTAL TS6082001, 800 W à moteur à induction. Il coupe la céramique et la porcelaine, droit ou en biseau jusqu'à 45°, sur une longueur de coupe de 620 mm. Table de 890 x 394 mm."
+        }
+      },
+      "sku": "totaloutillage-18912",
+      "totaloutillage_id": 18912
+    },
+    {
+      "sku": "totaloutillage-18883",
+      "totaloutillage_id": 18883,
+      "locales": {
+        "ar": {
+          "name": "فريزة كهربائية 1600 واط 6 و8 و12 مم",
+          "short_description": "الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 1600 واط. السرعة بدون حمل: 22000 في الدقيقة. قطر الطوق: 6 مم، 8 مم، 12 مم، 1/4 إنش، 1/2 إنش. قدرة الغوص: 0-55 مم.",
+          "description": "فريزة كهربائية 1600 واط لأعمال تشكيل الخشب. الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 1600 واط. السرعة بدون حمل: 22000 في الدقيقة. قطر الطوق: 6 مم، 8 مم، 12 مم، 1/4 إنش، 1/2 إنش. قدرة الغوص: 0-55 مم.",
+          "meta_title": "فريزة كهربائية 1600 واط 6 و8 و12 مم",
+          "meta_description": "الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 1600 واط. السرعة بدون حمل: 22000 في الدقيقة. قطر الطوق: 6 مم، 8 مم، 12 مم، 1/4 إنش، 1/2 إنش. قدرة الغوص: 0-55 مم.",
+          "meta_keywords": "فريزة, كهربائية, 1600, واط, و8, و12, مم"
+        },
+        "en": {
+          "name": "1600 W Router, 6, 8, 12 mm",
+          "short_description": "Voltage: 220-240 V, 50/60 Hz. Input power: 1600 W. No-load speed: 22000/min. Collet diameter: 6 mm, 8 mm, 12 mm, 1/4 inch, 1/2 inch. Plunge capacity: 0-55 mm.",
+          "description": "1600 W router for wood routing work. Voltage: 220-240 V, 50/60 Hz. Input power: 1600 W. No-load speed: 22000/min. Collet diameter: 6 mm, 8 mm, 12 mm, 1/4 inch, 1/2 inch. Plunge capacity: 0-55 mm.",
+          "meta_title": "1600 W Router, 6, 8, 12 mm",
+          "meta_description": "Voltage: 220-240 V, 50/60 Hz. Input power: 1600 W. No-load speed: 22000/min. Collet diameter: 6 mm, 8 mm, 12 mm, 1/4 inch, 1/2 inch. Plunge capacity: 0-55 mm.",
+          "meta_keywords": "1600, Router, 12, mm"
+        },
+        "fr": {
+          "name": "Défonceuse 1600 W 6, 8, 12 mm",
+          "short_description": "Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 1600 W. Vitesse à vide : 22000/min. Diamètre du collet : 6 mm, 8 mm, 12 mm, 1/4″, 1/2″. Capacité de plongée : 0-55 mm.",
+          "description": "Défonceuse 1600 W pour les travaux de fraisage du bois. Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 1600 W. Vitesse à vide : 22000/min. Diamètre du collet : 6 mm, 8 mm, 12 mm, 1/4″, 1/2″. Capacité de plongée : 0-55 mm.",
+          "meta_title": "Défonceuse 1600 W 6, 8, 12 mm",
+          "meta_description": "Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 1600 W. Vitesse à vide : 22000/min. Diamètre du collet : 6 mm, 8 mm, 12 mm, 1/4″, 1/2″. Capacité de plongée : 0-55 mm.",
+          "meta_keywords": "Défonceuse, 1600, 12, mm"
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-18849",
+      "totaloutillage_id": 18849,
+      "locales": {
+        "ar": {
+          "name": "منشار دائري 2200 واط 235 مم",
+          "short_description": "الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 2200 واط. السرعة بدون حمل: 3800 دورة في الدقيقة. قطر الشفرة: 235 مم. قدرة القطع: 80 مم.",
+          "description": "منشار دائري 2200 واط لقطع مستقيم وقوي. الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 2200 واط. السرعة بدون حمل: 3800 دورة في الدقيقة. قطر الشفرة: 235 مم. قدرة القطع: 80 مم.",
+          "meta_title": "منشار دائري 2200 واط 235 مم",
+          "meta_description": "الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 2200 واط. السرعة بدون حمل: 3800 دورة في الدقيقة. قطر الشفرة: 235 مم. قدرة القطع: 80 مم.",
+          "meta_keywords": "منشار, دائري, 2200, واط, 235, مم"
+        },
+        "en": {
+          "name": "2200 W Circular Saw, 235 mm",
+          "short_description": "Voltage: 220-240 V, 50/60 Hz. Input power: 2200 W. No-load speed: 3800 rpm. Blade diameter: 235 mm. Cutting capacity: 80 mm.",
+          "description": "2200 W circular saw for straight, powerful cuts. Voltage: 220-240 V, 50/60 Hz. Input power: 2200 W. No-load speed: 3800 rpm. Blade diameter: 235 mm. Cutting capacity: 80 mm.",
+          "meta_title": "2200 W Circular Saw, 235 mm",
+          "meta_description": "Voltage: 220-240 V, 50/60 Hz. Input power: 2200 W. No-load speed: 3800 rpm. Blade diameter: 235 mm. Cutting capacity: 80 mm.",
+          "meta_keywords": "2200, Circular, Saw, 235, mm"
+        },
+        "fr": {
+          "name": "Scie circulaire 2200 W 235 mm",
+          "short_description": "Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 2200 W. Vitesse à vide : 3800 tr/min. Diamètre de lame : 235 mm. Capacité de coupe : 80 mm.",
+          "description": "Scie circulaire 2200 W pour des coupes droites et puissantes. Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 2200 W. Vitesse à vide : 3800 tr/min. Diamètre de lame : 235 mm. Capacité de coupe : 80 mm.",
+          "meta_title": "Scie circulaire 2200 W 235 mm",
+          "meta_description": "Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 2200 W. Vitesse à vide : 3800 tr/min. Diamètre de lame : 235 mm. Capacité de coupe : 80 mm.",
+          "meta_keywords": "Scie, circulaire, 2200, 235, mm"
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-18811",
+      "totaloutillage_id": 18811,
+      "locales": {
+        "ar": {
+          "name": "جلاخة زاوية 3000 واط 230 مم",
+          "short_description": "الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 3000 واط. السرعة بدون حمل: 6300 دورة في الدقيقة.",
+          "description": "جلاخة زاوية 3000 واط 230 مم للقطع والجلخ. الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 3000 واط. السرعة بدون حمل: 6300 دورة في الدقيقة.",
+          "meta_title": "جلاخة زاوية 3000 واط 230 مم",
+          "meta_description": "الجهد: 220-240 فولط، 50/60 هرتز. قدرة الدخل: 3000 واط. السرعة بدون حمل: 6300 دورة في الدقيقة.",
+          "meta_keywords": "جلاخة, زاوية, 3000, واط, 230, مم"
+        },
+        "en": {
+          "name": "3000 W Angle Grinder, 230 mm",
+          "short_description": "Voltage: 220-240 V, 50/60 Hz. Input power: 3000 W. No-load speed: 6300 rpm.",
+          "description": "3000 W, 230 mm angle grinder for cutting and grinding. Voltage: 220-240 V, 50/60 Hz. Input power: 3000 W. No-load speed: 6300 rpm.",
+          "meta_title": "3000 W Angle Grinder, 230 mm",
+          "meta_description": "Voltage: 220-240 V, 50/60 Hz. Input power: 3000 W. No-load speed: 6300 rpm.",
+          "meta_keywords": "3000, Angle, Grinder, 230, mm"
+        },
+        "fr": {
+          "name": "Meuleuse d’angle 3000 W 230 mm",
+          "short_description": "Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 3000 W. Vitesse à vide : 6300 tr/min.",
+          "description": "Meuleuse d’angle 3000 W de 230 mm pour le tronçonnage et le meulage. Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 3000 W. Vitesse à vide : 6300 tr/min.",
+          "meta_title": "Meuleuse d’angle 3000 W 230 mm",
+          "meta_description": "Tension : 220-240 V, 50/60 Hz. Puissance d’entrée : 3000 W. Vitesse à vide : 6300 tr/min.",
+          "meta_keywords": "Meuleuse, angle, 3000, 230, mm"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "جلاخة TOTAL 2400 واط مصنوعة للأعمال الكبيرة: قطع الخرسانة والحجر والرخام والمقاطع المعدنية السميكة، وجلخ اللحامات الكبيرة. قرصها 230 مم يسمح بقطع عميق في تمريرة واحدة.\n\nتأتي مع مقبض إضافي للإمساك بها بيدين بإحكام ومجموعة فرش كربون احتياطية.\n\nالمواصفات التقنية:\n- المرجع: TG1252306\n- التغذية: 220-240 فولط، 50-60 هرتز\n- القدرة: 2400 واط\n- السرعة بدون حمل: 6300 دورة في الدقيقة\n- قطر القرص: 230 مم\n- الملحقات: مقبض إضافي، فرش كربون\n\nالسلامة: استعمل دائما غطاء الحماية والمقبض الإضافي. اختر قرص 230 مم مناسبا للمادة ولسرعة الآلة. ارتد نظارات وقفازات وحماية للأذنين.",
+          "meta_description": "جلاخة زاوية TOTAL 2400 واط، قرص 230 مم، 6300 دورة في الدقيقة، مقبض إضافي وفرش كربون، لقطع الخرسانة والحجر والمعدن السميك.",
+          "meta_keywords": "جلاخة زاوية 2400 واط, جلاخة TOTAL 230 مم, TG1252306, ديسك 2400 واط, جلاخة خرسانة",
+          "meta_title": "جلاخة زاوية TOTAL 2400 واط بقرص 230 مم TG1252306",
+          "name": "جلاخة زاوية TOTAL 2400 واط بقرص 230 مم",
+          "short_description": "جلاخة زاوية TOTAL 2400 واط بقرص 230 مم، تأتي مع مقبض إضافي وفرش كربون احتياطية، لقطع الخرسانة والحجر والرخام والمقاطع المعدنية السميكة."
+        },
+        "en": {
+          "description": "The TOTAL 2400 W grinder is made for heavy work: cutting concrete, stone, marble and thick metal profiles, and grinding large welds. Its 230 mm disc makes deep cuts in a single pass.\n\nIt comes with an auxiliary handle for a firm two-handed grip and a spare set of carbon brushes.\n\nTechnical specifications:\n- Reference: TG1252306\n- Power supply: 220-240 V, 50-60 Hz\n- Power: 2400 W\n- No-load speed: 6,300 rpm\n- Disc diameter: 230 mm\n- Accessories: auxiliary handle, carbon brushes\n\nSafety: always use the protective guard and the auxiliary handle. Choose a 230 mm disc suited to the material and the speed of the machine. Wear safety glasses, gloves and hearing protection.",
+          "meta_description": "TOTAL 2400 W angle grinder, 230 mm disc, 6,300 rpm, auxiliary handle and carbon brushes, for cutting concrete, stone and thick metal.",
+          "meta_keywords": "2400W angle grinder, TOTAL grinder 230 mm, TG1252306, 2400 W grinder, concrete grinder",
+          "meta_title": "TOTAL 2400 W Angle Grinder, 230 mm Disc TG1252306",
+          "name": "TOTAL 2400 W Angle Grinder, 230 mm Disc",
+          "short_description": "TOTAL 2400 W angle grinder with a 230 mm disc, supplied with an auxiliary handle and spare carbon brushes, for cutting concrete, stone, marble and thick metal profiles."
+        },
+        "fr": {
+          "description": "La meuleuse TOTAL 2400 W est faite pour les gros travaux : coupe du béton, de la pierre, du marbre et des profilés métalliques épais, meulage de soudures importantes. Son disque de 230 mm permet des coupes profondes en un seul passage.\n\nElle est livrée avec une poignée auxiliaire pour bien la tenir à deux mains et un jeu de balais de charbon de rechange.\n\nCaractéristiques techniques :\n- Référence : TG1252306\n- Alimentation : 220-240 V, 50-60 Hz\n- Puissance : 2400 W\n- Vitesse à vide : 6 300 tr/min\n- Diamètre du disque : 230 mm\n- Accessoires : poignée auxiliaire, balais de charbon\n\nSécurité : utilisez toujours le carter de protection et la poignée auxiliaire. Choisissez un disque de 230 mm adapté au matériau et à la vitesse de la machine. Portez lunettes, gants et protection auditive.",
+          "meta_description": "Meuleuse d'angle TOTAL 2400 W, disque 230 mm, 6 300 tr/min, poignée auxiliaire et balais de charbon, pour couper béton, pierre et métal épais.",
+          "meta_keywords": "meuleuse d'angle 2400W, meuleuse TOTAL 230 mm, TG1252306, disqueuse 2400 W, meuleuse béton",
+          "meta_title": "Meuleuse d'angle TOTAL 2400 W, disque 230 mm TG1252306",
+          "name": "Meuleuse d'angle TOTAL 2400 W, disque 230 mm",
+          "short_description": "Meuleuse d'angle TOTAL 2400 W avec disque de 230 mm, livrée avec poignée auxiliaire et balais de charbon de rechange, pour couper le béton, la pierre, le marbre et les profilés métalliques épais."
+        }
+      },
+      "sku": "totaloutillage-18805",
+      "totaloutillage_id": 18805
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "بين الجلاخة الصغيرة 125 مم والكبيرة 230 مم، توفر جلاخة TOTAL 2000 واط بقرص 180 مم حلا وسطا جيدا: عمق قطع كاف للمقاطع والحجر والخرسانة، مع سهولة تحكم أكبر من 230 مم. إنها أداة يقدرها عمال المعادن والبناء والبلاط.\n\nمحركها بقوة 2000 واط يعمل بسرعة 8450 دورة في الدقيقة. تأتي مع مقبض إضافي ومفتاح ربط ومجموعة فرش كربون احتياطية.\n\nالمواصفات التقنية:\n- المرجع: TG12018026\n- التغذية: 220-240 فولط، 50/60 هرتز\n- القدرة: 2000 واط\n- السرعة بدون حمل: 8450 دورة في الدقيقة\n- قطر القرص: 180 مم (7 بوصات)\n- لولب المغزل: M14\n- في العلبة: الجلاخة، مقبض إضافي واحد، مفتاح ربط واحد، مجموعة فرش كربون واحدة\n\nاعمل دائما مع غطاء الحماية والمقبض الإضافي، وارتد نظارات وقفازات وحماية للأذنين.",
+          "meta_description": "جلاخة زاوية TOTAL 2000 واط، قرص 180 مم، 8450 دورة في الدقيقة، لولب M14، مقبض إضافي ومفتاح ربط.",
+          "meta_keywords": "جلاخة زاوية 2000 واط, جلاخة TOTAL 180 مم, TG12018026, ديسك 2000 واط, جلاخة 180 مم",
+          "meta_title": "جلاخة زاوية TOTAL 2000 واط بقرص 180 مم TG12018026",
+          "name": "جلاخة زاوية TOTAL 2000 واط بقرص 180 مم",
+          "short_description": "جلاخة زاوية TOTAL 2000 واط بقرص 180 مم، حل وسط جيد بين 125 مم و230 مم: عمق قطع كاف للمقاطع والحجر والخرسانة، مع سهولة تحكم أكبر من 230 مم."
+        },
+        "en": {
+          "description": "Between the small 125 mm grinder and the large 230 mm one, the TOTAL 2000 W 180 mm grinder offers a good compromise: enough cutting depth for profiles, stone and concrete, while staying easier to handle than a 230 mm. It is a tool valued by metalworkers, masons and tilers.\n\nIts 2000 W motor runs at 8,450 rpm. It comes with an auxiliary handle, a spanner and a spare set of carbon brushes.\n\nTechnical specifications:\n- Reference: TG12018026\n- Power supply: 220-240 V, 50/60 Hz\n- Power: 2000 W\n- No-load speed: 8,450 rpm\n- Disc diameter: 180 mm (7 inches)\n- Spindle thread: M14\n- In the box: grinder, 1 auxiliary handle, 1 spanner, 1 set of carbon brushes\n\nAlways work with the guard and the auxiliary handle, and wear safety glasses, gloves and hearing protection.",
+          "meta_description": "TOTAL 2000 W angle grinder, 180 mm disc, 8,450 rpm, M14 thread, auxiliary handle and spanner.",
+          "meta_keywords": "2000W angle grinder, TOTAL grinder 180 mm, TG12018026, 2000 W grinder, angle grinder 180 mm",
+          "meta_title": "TOTAL 2000 W Angle Grinder, 180 mm Disc TG12018026",
+          "name": "TOTAL 2000 W Angle Grinder, 180 mm Disc",
+          "short_description": "TOTAL 2000 W angle grinder with a 180 mm disc, a good compromise between the 125 mm and the 230 mm: enough cutting depth for profiles, stone and concrete, while staying easier to handle than a 230 mm."
+        },
+        "fr": {
+          "description": "Entre la petite meuleuse de 125 mm et la grosse de 230 mm, la meuleuse TOTAL 2000 W de 180 mm offre un bon compromis : assez de profondeur de coupe pour les profilés, la pierre et le béton, tout en restant plus maniable qu'une 230 mm. C'est un outil apprécié des métalliers, maçons et carreleurs.\n\nSon moteur de 2000 W tourne à 8 450 tr/min. Elle est livrée avec une poignée auxiliaire, une clé de serrage et un jeu de balais de charbon de rechange.\n\nCaractéristiques techniques :\n- Référence : TG12018026\n- Alimentation : 220-240 V, 50/60 Hz\n- Puissance : 2000 W\n- Vitesse à vide : 8 450 tr/min\n- Diamètre du disque : 180 mm (7 pouces)\n- Filetage de broche : M14\n- Dans la boîte : meuleuse, 1 poignée auxiliaire, 1 clé de serrage, 1 jeu de balais de charbon\n\nTravaillez toujours avec le carter et la poignée auxiliaire, et portez lunettes, gants et protection auditive.",
+          "meta_description": "Meuleuse d'angle TOTAL 2000 W, disque 180 mm, 8 450 tr/min, filetage M14, poignée auxiliaire et clé de serrage.",
+          "meta_keywords": "meuleuse d'angle 2000W, meuleuse TOTAL 180 mm, TG12018026, disqueuse 2000 W, meuleuse 180 mm",
+          "meta_title": "Meuleuse d'angle TOTAL 2000 W, disque 180 mm TG12018026",
+          "name": "Meuleuse d'angle TOTAL 2000 W, disque 180 mm",
+          "short_description": "Meuleuse d'angle TOTAL 2000 W avec disque de 180 mm, un bon compromis entre la 125 mm et la 230 mm : assez de profondeur de coupe pour les profilés, la pierre et le béton, tout en restant maniable."
+        }
+      },
+      "sku": "totaloutillage-18798",
+      "totaloutillage_id": 18798
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "جلاخة الزاوية 1500 واط تجمع بين القوة وسهولة التحكم: بقرصها 125 مم الذي يدور بسرعة 11000 دورة في الدقيقة، تقطع المعدن والبلاط والحجر، وتجلخ اللحامات أو تزيل زوائدها.\n\nتأتي مع مقبض إضافي للإمساك بها بيدين، ومجموعة فرش كربون احتياطية ومفتاح ربط.\n\nالمواصفات التقنية:\n- الجهد: 220-240 فولط، 50/60 هرتز\n- القدرة: 1500 واط\n- السرعة بدون حمل: 11000 دورة في الدقيقة\n- قطر القرص: 125 مم\n- لولب المغزل: M14\n- تأتي مع: مقبض إضافي واحد، مجموعة فرش كربون واحدة، مفتاح واحد",
+          "meta_description": "جلاخة زاوية 1500 واط، قرص 125 مم، 11000 دورة في الدقيقة، لولب M14، مقبض إضافي وفرش كربون.",
+          "meta_keywords": "جلاخة زاوية 1500 واط, جلاخة 125 مم, ديسك 1500 واط, جلاخة معدن",
+          "meta_title": "جلاخة زاوية 1500 واط بقرص 125 مم",
+          "name": "جلاخة زاوية 1500 واط بقرص 125 مم",
+          "short_description": "جلاخة زاوية 1500 واط بقرص 125 مم وسرعة بدون حمل 11000 دورة في الدقيقة، لقطع وجلخ المعدن والبلاط والحجر."
+        },
+        "en": {
+          "description": "The 1500 W angle grinder combines power and handling: with its 125 mm disc running at 11,000 rpm, it cuts metal, tile and stone, and grinds or deburrs welds.\n\nIt comes with an auxiliary handle for a two-handed grip, a spare set of carbon brushes and a spanner.\n\nTechnical specifications:\n- Voltage: 220-240 V, 50/60 Hz\n- Power: 1,500 W\n- No-load speed: 11,000 rpm\n- Disc diameter: 125 mm\n- Spindle thread: M14\n- Supplied with: 1 auxiliary handle, 1 set of carbon brushes, 1 spanner",
+          "meta_description": "1500 W angle grinder, 125 mm disc, 11,000 rpm, M14 thread, auxiliary handle and carbon brushes.",
+          "meta_keywords": "1500W angle grinder, angle grinder 125 mm, 1500 W grinder, metal grinder",
+          "meta_title": "1500 W Angle Grinder, 125 mm Disc",
+          "name": "1500 W Angle Grinder, 125 mm Disc",
+          "short_description": "1500 W angle grinder with a 125 mm disc and a no-load speed of 11,000 rpm, for cutting and grinding metal, tile and stone."
+        },
+        "fr": {
+          "description": "La meuleuse d'angle 1500 W associe puissance et maniabilité : avec son disque de 125 mm qui tourne à 11 000 tr/min, elle coupe le métal, le carrelage et la pierre, et elle meule ou ébarbe les soudures.\n\nElle est livrée avec une poignée auxiliaire pour la tenir à deux mains, un jeu de balais de charbon de rechange et une clé de serrage.\n\nCaractéristiques techniques :\n- Tension : 220-240 V, 50/60 Hz\n- Puissance : 1 500 W\n- Vitesse à vide : 11 000 tr/min\n- Diamètre du disque : 125 mm\n- Filetage de broche : M14\n- Fourni avec : 1 poignée auxiliaire, 1 jeu de balais de charbon, 1 clé",
+          "meta_description": "Meuleuse d'angle 1500 W, disque 125 mm, 11 000 tr/min, filetage M14, poignée auxiliaire et balais de charbon.",
+          "meta_keywords": "meuleuse d'angle 1500W, meuleuse 125 mm, disqueuse 1500 W, meuleuse métal",
+          "meta_title": "Meuleuse d'angle 1500 W, disque 125 mm",
+          "name": "Meuleuse d'angle 1500 W, disque 125 mm",
+          "short_description": "Meuleuse d'angle 1500 W avec disque de 125 mm et une vitesse à vide de 11 000 tr/min, pour couper et meuler le métal, le carrelage et la pierre."
+        }
+      },
+      "sku": "totaloutillage-18793",
+      "totaloutillage_id": 18793
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "جلاخة الزاوية TOTAL TG10711536 تجمع محركا بقوة 710 واط مع قرص 115 مم يدور بسرعة 11000 دورة في الدقيقة. صغيرة وخفيفة في اليد، تناسب الأشغال اليدوية كما تناسب أعمال الورشة الصغيرة.\n\nمع القرص المناسب، تقطع المعدن والبلاط أو الحجر، وتجلخ اللحامات أو تزيل زوائدها. المقبض الإضافي المرفق يسمح بالإمساك بها بيدين لتحكم أكبر.\n\nاستعمالات شائعة: قطع الأنابيب وحديد التسليح والمقاطع المعدنية؛ قطع البلاط والحجر بقرص ماسي؛ جلخ اللحامات وإزالة زوائدها؛ إزالة الصدأ أو الطلاء بفرشاة أو قرص ريش.\n\nالمواصفات التقنية:\n- المرجع: TG10711536\n- القدرة: 710 واط\n- التغذية: 220-240 فولط، 50/60 هرتز\n- السرعة بدون حمل: 11000 دورة في الدقيقة\n- قطر القرص: 115 مم\n- تأتي مع: مقبض إضافي واحد\n\nالسلامة: حافظ دائما على غطاء الحماية، وارتد نظارات وقفازات، واستعمل قرصا مناسبا للمادة.",
+          "meta_description": "جلاخة زاوية TOTAL 710 واط، قرص 115 مم، 11000 دورة في الدقيقة، صغيرة وخفيفة، للأشغال اليدوية والأعمال الصغيرة.",
+          "meta_keywords": "جلاخة زاوية 710 واط, جلاخة TOTAL 115 مم, TG10711536, ديسك 710 واط, جلاخة صغيرة",
+          "meta_title": "جلاخة زاوية TOTAL 710 واط بقرص 115 مم TG10711536",
+          "name": "جلاخة زاوية TOTAL 710 واط بقرص 115 مم",
+          "short_description": "جلاخة زاوية TOTAL 710 واط بقرص 115 مم، صغيرة وخفيفة في اليد، للأشغال اليدوية وأعمال الورشة الصغيرة."
+        },
+        "en": {
+          "description": "The TOTAL TG10711536 angle grinder pairs a 710 W motor with a 115 mm disc running at 11,000 rpm. Compact and light in hand, it suits DIY work as well as small site jobs.\n\nWith the right disc, it cuts metal, tile or stone, and grinds or deburrs welds. The supplied auxiliary handle lets you hold it with two hands for more control.\n\nCommon uses: cutting tubes, reinforcing bars and metal profiles; cutting tile and stone with a diamond disc; grinding and deburring welds; removing rust or paint with a brush or flap disc.\n\nTechnical specifications:\n- Reference: TG10711536\n- Power: 710 W\n- Power supply: 220-240 V, 50/60 Hz\n- No-load speed: 11,000 rpm\n- Disc diameter: 115 mm\n- Supplied with: 1 auxiliary handle\n\nSafety: always keep the protective guard on, wear safety glasses and gloves, and use a disc suited to the material.",
+          "meta_description": "TOTAL 710 W angle grinder, 115 mm disc, 11,000 rpm, compact and light, for DIY work and small jobs.",
+          "meta_keywords": "710W angle grinder, TOTAL grinder 115 mm, TG10711536, 710 W grinder, small angle grinder",
+          "meta_title": "TOTAL 710 W Angle Grinder, 115 mm Disc TG10711536",
+          "name": "TOTAL 710 W Angle Grinder, 115 mm Disc",
+          "short_description": "TOTAL 710 W angle grinder with a 115 mm disc, compact and light in hand, for DIY work and small site jobs."
+        },
+        "fr": {
+          "description": "La meuleuse d'angle TOTAL TG10711536 associe un moteur de 710 W à un disque de 115 mm qui tourne à 11 000 tr/min. Compacte et légère en main, elle convient au bricolage comme aux petits travaux de chantier.\n\nAvec le bon disque, elle coupe le métal, le carrelage ou la pierre, et elle meule ou ébarbe les soudures. La poignée auxiliaire fournie permet de la tenir à deux mains pour plus de contrôle.\n\nUsages courants : couper des tubes, fers à béton et profilés métalliques ; couper du carrelage et de la pierre avec un disque diamant ; meuler et ébarber les soudures ; enlever la rouille ou la peinture avec une brosse ou un disque à lamelles.\n\nCaractéristiques techniques :\n- Référence : TG10711536\n- Puissance : 710 W\n- Alimentation : 220-240 V, 50/60 Hz\n- Vitesse à vide : 11 000 tr/min\n- Diamètre du disque : 115 mm\n- Fourni avec : 1 poignée auxiliaire\n\nSécurité : gardez toujours le carter de protection, portez lunettes et gants, et utilisez un disque adapté au matériau.",
+          "meta_description": "Meuleuse d'angle TOTAL 710 W, disque 115 mm, 11 000 tr/min, compacte et légère, pour le bricolage et les petits travaux.",
+          "meta_keywords": "meuleuse d'angle 710W, meuleuse TOTAL 115 mm, TG10711536, disqueuse 710 W, petite meuleuse",
+          "meta_title": "Meuleuse d'angle TOTAL 710 W, disque 115 mm TG10711536",
+          "name": "Meuleuse d'angle TOTAL 710 W, disque 115 mm",
+          "short_description": "Meuleuse d'angle TOTAL 710 W avec disque de 115 mm, compacte et légère en main, pour le bricolage comme pour les petits travaux de chantier."
+        }
+      },
+      "sku": "totaloutillage-18679",
+      "totaloutillage_id": 18679
+    },
+    {
+      "sku": "totaloutillage-18668",
+      "totaloutillage_id": 18668,
+      "locales": {
+        "ar": {
+          "name": "مفك لاسلكي ببطارية واحدة 12 فولط 1.5 أمبير ساعة",
+          "short_description": "الجهد: 12 فولط. السرعة بدون حمل: 0-750 دورة في الدقيقة. أقصى عزم: 20 نيوتن متر. سعة الظرف: 0.8-10 مم. ضوء عمل مدمج. يأتي مع بطارية واحدة 1.5 أمبير ساعة وشاحن واحد. يأتي مع رأس واحد 65 مم من Cr-V.",
+          "description": "مفك لاسلكي 12 فولط يأتي مع بطارية واحدة 1.5 أمبير ساعة وشاحن واحد. الجهد: 12 فولط. السرعة بدون حمل: 0-750 دورة في الدقيقة. أقصى عزم: 20 نيوتن متر. سعة الظرف: 0.8-10 مم. ضوء عمل مدمج. يأتي مع رأس واحد 65 مم من Cr-V.",
+          "meta_title": "مفك لاسلكي ببطارية واحدة 12 فولط 1.5 أمبير ساعة",
+          "meta_description": "الجهد: 12 فولط. السرعة بدون حمل: 0-750 دورة في الدقيقة. أقصى عزم: 20 نيوتن متر. سعة الظرف: 0.8-10 مم. ضوء عمل مدمج. يأتي مع بطارية واحدة 1.5 أمبير ساعة وشاحن واحد. يأتي مع رأس واحد 65 مم من Cr-V.",
+          "meta_keywords": "مفك, لاسلكي, ببطارية, واحدة, 12, فولط, أمبير, ساعة"
+        },
+        "en": {
+          "name": "12 V Cordless Drill Driver with 1 Battery, 1.5 Ah",
+          "short_description": "Voltage: 12 V. No-load speed: 0-750 rpm. Max. torque: 20 Nm. Chuck capacity: 0.8-10 mm. Built-in work light. Supplied with 1 battery of 1.5 Ah and 1 charger. Supplied with 1 bit of 65 mm in Cr-V.",
+          "description": "12 V cordless drill driver supplied with 1 battery of 1.5 Ah and 1 charger. Voltage: 12 V. No-load speed: 0-750 rpm. Max. torque: 20 Nm. Chuck capacity: 0.8-10 mm. Built-in work light. Supplied with 1 bit of 65 mm in Cr-V.",
+          "meta_title": "12 V Cordless Drill Driver with 1 Battery, 1.5 Ah",
+          "meta_description": "Voltage: 12 V. No-load speed: 0-750 rpm. Max. torque: 20 Nm. Chuck capacity: 0.8-10 mm. Built-in work light. Supplied with 1 battery of 1.5 Ah and 1 charger. Supplied with 1 bit of 65 mm in Cr-V.",
+          "meta_keywords": "12, Cordless, Drill, Driver, with, Battery, Ah"
+        },
+        "fr": {
+          "name": "Visseuse sans fil 1 batterie 12 V 1,5 Ah",
+          "short_description": "Tension : 12 V. Vitesse à vide : 0-750 tr/min. Couple maximal : 20 Nm. Capacité du mandrin : 0,8-10 mm. Lumière de travail intégrée. Livrée avec 1 batterie de 1,5 Ah et 1 chargeur. Livrée avec 1 embout de 65 mm en Cr-V.",
+          "description": "Visseuse sans fil 12 V livrée avec 1 batterie de 1,5 Ah et 1 chargeur. Tension : 12 V. Vitesse à vide : 0-750 tr/min. Couple maximal : 20 Nm. Capacité du mandrin : 0,8-10 mm. Lumière de travail intégrée. Livrée avec 1 embout de 65 mm en Cr-V.",
+          "meta_title": "Visseuse sans fil 1 batterie 12 V 1,5 Ah",
+          "meta_description": "Tension : 12 V. Vitesse à vide : 0-750 tr/min. Couple maximal : 20 Nm. Capacité du mandrin : 0,8-10 mm. Lumière de travail intégrée. Livrée avec 1 batterie de 1,5 Ah et 1 chargeur. Livrée avec 1 embout de 65 mm en Cr-V.",
+          "meta_keywords": "Visseuse, sans, fil, batterie, 12, Ah"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مثقاب المفك TOTAL TDLI20011 يربط البراغي ويفكها ويثقب دون سلك بفضل بطارية ليثيوم أيون 20 فولط. بعزم 45 نيوتن متر، يركب الأثاث ويثبت الرفوف ويثقب الخشب أو المعدن الخفيف أو البلاستيك.\n\nسرعتاه تتكيفان مع العمل: الأولى (0-400 دورة في الدقيقة) للربط بتحكم، والثانية (0-1500 دورة في الدقيقة) للثقب. يأتي جاهزا للاستعمال، مع بطارية وشاحن سريع.\n\nالمواصفات التقنية:\n- المرجع: TDLI20011\n- الجهد: 20 فولط ليثيوم أيون\n- السرعة بدون حمل: 0-400 / 0-1500 دورة في الدقيقة\n- العزم الأقصى: 45 نيوتن متر\n- سعة الظرف: 0.8 إلى 10 مم\n- يأتي مع: بطارية واحدة 1.5 أمبير، شاحن سريع واحد",
+          "meta_description": "مثقاب مفك لاسلكي TOTAL 20 فولط، بطارية واحدة 1.5 أمبير وشاحن سريع، عزم 45 نيوتن متر، ظرف 0.8-10 مم.",
+          "meta_keywords": "مثقاب مفك لاسلكي 20 فولط, مثقاب TOTAL 20 فولط, TDLI20011, مثقاب لاسلكي 20 فولط, مثقاب 1.5 أمبير",
+          "meta_title": "مثقاب مفك لاسلكي TOTAL 20 فولط ببطارية واحدة 1.5 أمبير TDLI20011",
+          "name": "مثقاب مفك لاسلكي TOTAL 20 فولط ببطارية واحدة 1.5 أمبير",
+          "short_description": "مثقاب مفك لاسلكي TOTAL 20 فولط مع بطارية واحدة 1.5 أمبير وشاحن سريع، عزم 45 نيوتن متر وسرعتان، لربط البراغي وفكها والثقب دون سلك."
+        },
+        "en": {
+          "description": "The TOTAL TDLI20011 drill driver drives, removes and drills screws cordlessly thanks to its 20 V lithium-ion battery. With 45 Nm of torque, it builds furniture, fixes shelves and drills wood, light metal or plastic.\n\nIts two speeds suit the job: the first (0-400 rpm) for driving screws with control, the second (0-1500 rpm) for drilling. It comes ready to use, with a battery and a fast charger.\n\nTechnical specifications:\n- Reference: TDLI20011\n- Voltage: 20 V lithium-ion\n- No-load speed: 0-400 / 0-1500 rpm\n- Maximum torque: 45 Nm\n- Chuck capacity: 0.8 to 10 mm\n- Supplied with: 1 battery 1.5 Ah, 1 fast charger",
+          "meta_description": "TOTAL 20 V cordless drill driver, 1 battery 1.5 Ah and fast charger, 45 Nm torque, 0.8-10 mm chuck.",
+          "meta_keywords": "20V cordless drill driver, TOTAL drill driver 20 V, TDLI20011, cordless drill 20 V, drill driver 1.5 Ah",
+          "meta_title": "TOTAL 20 V Cordless Drill Driver, 1 Battery 1.5 Ah TDLI20011",
+          "name": "TOTAL 20 V Cordless Drill Driver, 1 Battery 1.5 Ah",
+          "short_description": "TOTAL 20 V cordless drill driver with 1 battery of 1.5 Ah and fast charger, 45 Nm of torque and two speeds, for driving, removing and drilling screws without a cord."
+        },
+        "fr": {
+          "description": "La visseuse TOTAL TDLI20011 visse, dévisse et perce sans fil grâce à sa batterie lithium-ion 20 V. Avec 45 Nm de couple, elle monte des meubles, fixe des étagères et perce le bois, le métal léger ou le plastique.\n\nSes deux vitesses s'adaptent au travail : la première (0-400 tr/min) pour visser avec contrôle, la seconde (0-1500 tr/min) pour percer. Elle est livrée prête à l'emploi, avec une batterie et un chargeur rapide.\n\nCaractéristiques techniques :\n- Référence : TDLI20011\n- Tension : 20 V lithium-ion\n- Vitesse à vide : 0-400 / 0-1500 tr/min\n- Couple max : 45 Nm\n- Capacité du mandrin : 0,8 à 10 mm\n- Fourni avec : 1 batterie 1,5 Ah, 1 chargeur rapide",
+          "meta_description": "Visseuse perceuse sans fil TOTAL 20 V, 1 batterie 1,5 Ah et chargeur rapide, couple 45 Nm, mandrin 0,8-10 mm.",
+          "meta_keywords": "visseuse sans fil 20V, visseuse TOTAL 20 V, TDLI20011, perceuse visseuse 20 V, visseuse 1,5 Ah",
+          "meta_title": "Visseuse perceuse sans fil TOTAL 20 V, 1 batterie 1,5 Ah TDLI20011",
+          "name": "Visseuse perceuse sans fil TOTAL 20 V, 1 batterie 1,5 Ah",
+          "short_description": "Visseuse perceuse sans fil TOTAL 20 V avec 1 batterie 1,5 Ah et chargeur rapide, un couple de 45 Nm et deux vitesses, pour visser, dévisser et percer sans fil."
+        }
+      },
+      "sku": "totaloutillage-18505",
+      "totaloutillage_id": 18505
+    },
+    {
+      "sku": "totaloutillage-18500",
+      "totaloutillage_id": 18500,
+      "locales": {
+        "ar": {
+          "name": "مطرقة ثاقبة 800 واط بظرفين",
+          "short_description": "قدرة الدخل: 800 واط. السرعة بدون حمل: 0-1100 دورة في الدقيقة. معدل الصدم: 0-4000 ضربة في الدقيقة. طاقة الصدم: 2.5 جول. خرسانة: 26 مم، فولاذ: 13 مم، خشب: 30 مم. ظرف SDS Plus. تأتي مع 3 مثاقب و2 أزاميل.",
+          "description": "مطرقة ثاقبة 800 واط بظرفين لثقب الخرسانة والفولاذ والخشب. قدرة الدخل: 800 واط. السرعة بدون حمل: 0-1100 دورة في الدقيقة. معدل الصدم: 0-4000 ضربة في الدقيقة. طاقة الصدم: 2.5 جول. خرسانة: 26 مم، فولاذ: 13 مم، خشب: 30 مم. ظرف SDS Plus. تأتي مع 3 مثاقب و2 أزاميل.",
+          "meta_title": "مطرقة ثاقبة 800 واط بظرفين",
+          "meta_description": "قدرة الدخل: 800 واط. السرعة بدون حمل: 0-1100 دورة في الدقيقة. معدل الصدم: 0-4000 ضربة في الدقيقة. طاقة الصدم: 2.5 جول. خرسانة: 26 مم، فولاذ: 13 مم، خشب: 30 مم. ظرف SDS Plus. تأتي مع 3 مثاقب و2 أزاميل.",
+          "meta_keywords": "مطرقة, ثاقبة, 800, واط, بظرفين"
+        },
+        "en": {
+          "name": "800 W Rotary Hammer with 2 Chucks",
+          "short_description": "Input power: 800 W. No-load speed: 0-1100 rpm. Impact rate: 0-4000 bpm. Impact energy: 2.5 J. Concrete: 26 mm, Steel: 13 mm, Wood: 30 mm. SDS Plus chuck. Supplied with 3 drill bits and 2 chisels.",
+          "description": "800 W rotary hammer with 2 chucks for drilling concrete, steel and wood. Input power: 800 W. No-load speed: 0-1100 rpm. Impact rate: 0-4000 bpm. Impact energy: 2.5 J. Concrete: 26 mm, Steel: 13 mm, Wood: 30 mm. SDS Plus chuck. Supplied with 3 drill bits and 2 chisels.",
+          "meta_title": "800 W Rotary Hammer with 2 Chucks",
+          "meta_description": "Input power: 800 W. No-load speed: 0-1100 rpm. Impact rate: 0-4000 bpm. Impact energy: 2.5 J. Concrete: 26 mm, Steel: 13 mm, Wood: 30 mm. SDS Plus chuck. Supplied with 3 drill bits and 2 chisels.",
+          "meta_keywords": "800, Rotary, Hammer, with, Chucks"
+        },
+        "fr": {
+          "name": "Marteau perforateur 800 W 2 mandrins",
+          "short_description": "Puissance d’entrée : 800 W. Vitesse à vide : 0-1100 tr/min. Taux d’impact : 0-4000 bpm. Énergie d’impact : 2,5 J. Béton : 26 mm, Acier : 13 mm, Bois : 30 mm. Mandrin SDS Plus. Livré avec 3 forets et 2 burins.",
+          "description": "Marteau perforateur 800 W à 2 mandrins pour percer le béton, l’acier et le bois. Puissance d’entrée : 800 W. Vitesse à vide : 0-1100 tr/min. Taux d’impact : 0-4000 bpm. Énergie d’impact : 2,5 J. Béton : 26 mm, Acier : 13 mm, Bois : 30 mm. Mandrin SDS Plus. Livré avec 3 forets et 2 burins.",
+          "meta_title": "Marteau perforateur 800 W 2 mandrins",
+          "meta_description": "Puissance d’entrée : 800 W. Vitesse à vide : 0-1100 tr/min. Taux d’impact : 0-4000 bpm. Énergie d’impact : 2,5 J. Béton : 26 mm, Acier : 13 mm, Bois : 30 mm. Mandrin SDS Plus. Livré avec 3 forets et 2 burins.",
+          "meta_keywords": "Marteau, perforateur, 800, mandrins"
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-64132",
+      "totaloutillage_id": 64132,
+      "locales": {
+        "ar": {
+          "name": "ملتيميتر رقمي 1000 فولط",
+          "short_description": "ملتيميتر رقمي 1000 فولط للقياسات والفحوصات الكهربائية.",
+          "description": "ملتيميتر رقمي 1000 فولط، أداة قياس للفحوصات الكهربائية الشائعة. مناسب لقياس الجهد حتى 1000 فولط.",
+          "meta_title": "ملتيميتر رقمي 1000 فولط",
+          "meta_description": "ملتيميتر رقمي 1000 فولط للقياسات والفحوصات الكهربائية.",
+          "meta_keywords": "ملتيميتر, رقمي, 1000, فولط"
+        },
+        "en": {
+          "name": "1000 V Digital Multimeter",
+          "short_description": "1000 V digital multimeter for electrical measurements and checks.",
+          "description": "1000 V digital multimeter, a measuring tool for common electrical checks. It is suited to voltage measurements up to 1000 V.",
+          "meta_title": "1000 V Digital Multimeter",
+          "meta_description": "1000 V digital multimeter for electrical measurements and checks.",
+          "meta_keywords": "1000, Digital, Multimeter"
+        },
+        "fr": {
+          "name": "Multimètre numérique 1000 V",
+          "short_description": "Multimètre numérique 1000 V pour les mesures et les contrôles électriques.",
+          "description": "Multimètre numérique 1000 V, outil de mesure pour les contrôles électriques courants. Il convient aux mesures de tension jusqu’à 1000 V.",
+          "meta_title": "Multimètre numérique 1000 V",
+          "meta_description": "Multimètre numérique 1000 V pour les mesures et les contrôles électriques.",
+          "meta_keywords": "Multimètre, numérique, 1000"
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-64126",
+      "totaloutillage_id": 64126,
+      "locales": {
+        "ar": {
+          "name": "قاطع براغي",
+          "short_description": "قاطع براغي لقطع البراغي والقضبان والأسلاك المعدنية.",
+          "description": "قاطع براغي متين لقطع البراغي والقضبان والأسلاك المعدنية في الورشة وموقع العمل.",
+          "meta_title": "قاطع براغي",
+          "meta_description": "قاطع براغي لقطع البراغي والقضبان والأسلاك المعدنية.",
+          "meta_keywords": "قاطع, براغي"
+        },
+        "en": {
+          "name": "Bolt Cutter",
+          "short_description": "Bolt cutter for cutting bolts, rods and metal wires.",
+          "description": "Sturdy bolt cutter for cutting bolts, rods and metal wires on site and in the workshop.",
+          "meta_title": "Bolt Cutter",
+          "meta_description": "Bolt cutter for cutting bolts, rods and metal wires.",
+          "meta_keywords": "Bolt, Cutter"
+        },
+        "fr": {
+          "name": "Coupe-boulons",
+          "short_description": "Coupe-boulons pour couper les boulons, les tiges et les fils métalliques.",
+          "description": "Coupe-boulons robuste pour couper les boulons, les tiges et les fils métalliques lors des travaux de chantier et d’atelier.",
+          "meta_title": "Coupe-boulons",
+          "meta_description": "Coupe-boulons pour couper les boulons, les tiges et les fils métalliques.",
+          "meta_keywords": "Coupe, boulons"
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-64120",
+      "totaloutillage_id": 64120,
+      "locales": {
+        "ar": {
+          "name": "واقيات ركبة 215 × 180 مم Total Protection Confort THKPT0201",
+          "short_description": "واقيات ركبة للحماية 215 × 180 مم، موديل THKPT0201، لحماية الركبتين أثناء العمل على الأرض.",
+          "description": "واقيات ركبة Total Protection Confort THKPT0201 بمقاس 215 × 180 مم. تحمي الركبتين أثناء العمل على الأرض وتمنح دعما مريحا لأعمال التركيب والأشغال اليدوية.",
+          "meta_title": "واقيات ركبة 215 × 180 مم Total Protection Confort THKPT0201",
+          "meta_description": "واقيات ركبة للحماية 215 × 180 مم، موديل THKPT0201، لحماية الركبتين أثناء العمل على الأرض.",
+          "meta_keywords": "واقيات, ركبة, 215, 180, مم, Total, Protection, Confort, THKPT0201"
+        },
+        "en": {
+          "name": "215 x 180 mm Knee Pads, Total Protection Comfort THKPT0201",
+          "short_description": "Protective knee pads, 215 x 180 mm, model THKPT0201, to protect the knees while working on the floor.",
+          "description": "Total Protection Comfort knee pads THKPT0201, 215 x 180 mm. They protect the knees during floor work and give comfortable support for fitting and DIY work.",
+          "meta_title": "215 x 180 mm Knee Pads, Total Protection Comfort THKPT0201",
+          "meta_description": "Protective knee pads, 215 x 180 mm, model THKPT0201, to protect the knees while working on the floor.",
+          "meta_keywords": "215, 180, mm, Knee, Pads, Total, Protection, Comfort, THKPT0201"
+        },
+        "fr": {
+          "name": "Genouillères 215 x 180 mm Total Protection Confort THKPT0201",
+          "short_description": "Genouillères de protection 215 x 180 mm, modèle THKPT0201, pour protéger les genoux pendant le travail au sol.",
+          "description": "Genouillères Total Protection Confort THKPT0201 de 215 x 180 mm. Elles protègent les genoux pendant les travaux au sol et offrent un appui confortable pour les travaux de pose et de bricolage.",
+          "meta_title": "Genouillères 215 x 180 mm Total Protection Confort THKPT0201",
+          "meta_description": "Genouillères de protection 215 x 180 mm, modèle THKPT0201, pour protéger les genoux pendant le travail au sol.",
+          "meta_keywords": "Genouillères, 215, 180, mm, Total, Protection, Confort, THKPT0201"
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-64114",
+      "totaloutillage_id": 64114,
+      "locales": {
+        "ar": {
+          "name": "كماشة قياس تيار رقمية AC TMT762001",
+          "short_description": "كماشة قياس تيار رقمية AC TMT762001 لقياس التيار دون قطع الدائرة.",
+          "description": "كماشة قياس تيار رقمية AC TMT762001، أداة لقياس التيار للفحوصات الكهربائية. تتيح قياس التيار دون قطع الدائرة.",
+          "meta_title": "كماشة قياس تيار رقمية AC TMT762001",
+          "meta_description": "كماشة قياس تيار رقمية AC TMT762001 لقياس التيار دون قطع الدائرة.",
+          "meta_keywords": "كماشة, قياس, تيار, رقمية, AC, TMT762001"
+        },
+        "en": {
+          "name": "AC Digital Clamp Meter TMT762001",
+          "short_description": "AC digital clamp meter TMT762001 for measuring current without breaking the circuit.",
+          "description": "AC digital clamp meter TMT762001, a current measuring tool for electrical checks. It measures current without breaking the circuit.",
+          "meta_title": "AC Digital Clamp Meter TMT762001",
+          "meta_description": "AC digital clamp meter TMT762001 for measuring current without breaking the circuit.",
+          "meta_keywords": "AC, Digital, Clamp, Meter, TMT762001"
+        },
+        "fr": {
+          "name": "Pince ampèremétrique numérique AC TMT762001",
+          "short_description": "Pince ampèremétrique numérique AC TMT762001 pour mesurer le courant sans couper le circuit.",
+          "description": "Pince ampèremétrique numérique AC TMT762001, outil de mesure du courant pour les contrôles électriques. Elle permet de mesurer le courant sans couper le circuit.",
+          "meta_title": "Pince ampèremétrique numérique AC TMT762001",
+          "meta_description": "Pince ampèremétrique numérique AC TMT762001 pour mesurer le courant sans couper le circuit.",
+          "meta_keywords": "Pince, ampèremétrique, numérique, AC, TMT762001"
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-64106",
+      "totaloutillage_id": 64106,
+      "locales": {
+        "ar": {
+          "name": "قرص قطع معدني كاشط 115 × 1.6 مم TOTAL TAC2211153",
+          "short_description": "قرص قطع معدني كاشط 115 × 1.6 مم، مرجع TAC2211153، لقطع المعدن.",
+          "description": "قرص قطع معدني كاشط TOTAL TAC2211153 بمقاس 115 × 1.6 مم. يستعمل لقطع المعدن بجلاخة الزاوية.",
+          "meta_title": "قرص قطع معدني كاشط 115 × 1.6 مم TOTAL TAC2211153",
+          "meta_description": "قرص قطع معدني كاشط 115 × 1.6 مم، مرجع TAC2211153، لقطع المعدن.",
+          "meta_keywords": "قرص, قطع, معدني, كاشط, 115, مم, TOTAL, TAC2211153"
+        },
+        "en": {
+          "name": "115 x 1.6 mm Abrasive Metal Cutting Disc TOTAL TAC2211153",
+          "short_description": "Abrasive metal cutting disc, 115 x 1.6 mm, reference TAC2211153, for cutting metal.",
+          "description": "TOTAL TAC2211153 abrasive metal cutting disc, 115 x 1.6 mm. It is used to cut metal with an angle grinder.",
+          "meta_title": "115 x 1.6 mm Abrasive Metal Cutting Disc TOTAL TAC2211153",
+          "meta_description": "Abrasive metal cutting disc, 115 x 1.6 mm, reference TAC2211153, for cutting metal.",
+          "meta_keywords": "115, mm, Abrasive, Metal, Cutting, Disc, TOTAL, TAC2211153"
+        },
+        "fr": {
+          "name": "Disque à tronçonner en métal abrasif 115 x 1,6 mm TOTAL TAC2211153",
+          "short_description": "Disque à tronçonner en métal abrasif 115 x 1,6 mm, référence TAC2211153, pour la découpe du métal.",
+          "description": "Disque à tronçonner en métal abrasif TOTAL TAC2211153 de 115 x 1,6 mm. Il sert à découper le métal avec une meuleuse d’angle.",
+          "meta_title": "Disque à tronçonner en métal abrasif 115 x 1,6 mm TOTAL TAC2211153",
+          "meta_description": "Disque à tronçonner en métal abrasif 115 x 1,6 mm, référence TAC2211153, pour la découpe du métal.",
+          "meta_keywords": "Disque, tronçonner, en, métal, abrasif, 115, mm, TOTAL, TAC2211153"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "حذاء السلامة TOTAL TSP206SB.41 مقاس 41 هو حذاء عمل احترافي مصمم لحماية القدمين أثناء الأعمال الصناعية وأعمال البناء والصيانة. يتوفر على مقدمة فولاذية للحماية، وجزء علوي من نسيج Flyknit يسمح بمرور الهواء، ونعل خارجي من EVA والمطاط يمنح التصاقا جيدا.\n\nبفضل تصميمه المريح، يجمع هذا الحذاء بين الحماية والراحة طوال يوم العمل، حتى أثناء ساعات الوقوف والمشي الطويلة.\n\nمناسب للورش والمواقع الصناعية وكل الأعمال التي تتطلب حماية موثوقة للقدمين.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TSP206SB.41\n- النوع: حذاء سلامة\n- المقاس: 41\n- فئة السلامة: SB\n- المقدمة: فولاذ\n- الجزء العلوي: نسيج Flyknit يسمح بمرور الهواء\n- النعل: EVA ومطاط",
+          "meta_description": "حذاء سلامة TOTAL TSP206SB.41 مقاس 41، بمقدمة فولاذية ونسيج Flyknit يسمح بمرور الهواء ونعل EVA ومطاط.",
+          "meta_keywords": "حذاء سلامة, حذاء عمل, TSP206SB.41, حذاء سلامة TOTAL, حذاء بمقدمة فولاذية",
+          "meta_title": "حذاء سلامة TOTAL TSP206SB.41 – مقاس 41",
+          "name": "حذاء سلامة TOTAL TSP206SB.41 – مقاس 41",
+          "short_description": "حذاء سلامة TOTAL TSP206SB.41 مقاس 41، بمقدمة فولاذية ونسيج Flyknit يسمح بمرور الهواء، لحماية موثوقة أثناء العمل."
+        },
+        "en": {
+          "description": "The TOTAL TSP206SB.41 safety shoes in size 41 are professional work shoes designed to protect your feet during industrial, construction and maintenance work. They feature a steel protective toe cap, a breathable Flyknit textile upper and an EVA and rubber outsole that offers good grip.\n\nThanks to their comfortable design, these shoes combine protection and comfort throughout the working day, even during long hours of standing and walking.\n\nSuitable for workshops, industrial sites and any job that requires reliable foot protection.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TSP206SB.41\n- Type: safety shoes\n- Size: 41\n- Safety class: SB\n- Toe cap: steel\n- Upper: breathable Flyknit textile\n- Sole: EVA and rubber",
+          "meta_description": "TOTAL TSP206SB.41 safety shoes in size 41, with a steel toe cap, breathable Flyknit upper and EVA and rubber sole.",
+          "meta_keywords": "safety shoes, work shoes, TSP206SB.41, TOTAL safety shoes, steel toe shoes",
+          "meta_title": "TOTAL Safety Shoes TSP206SB.41 – Size 41",
+          "name": "TOTAL Safety Shoes TSP206SB.41 – Size 41",
+          "short_description": "TOTAL TSP206SB.41 safety shoes in size 41, with a steel toe cap and breathable Flyknit upper, for reliable protection at work."
+        },
+        "fr": {
+          "description": "Les chaussures de sécurité TOTAL TSP206SB.41 en taille 41 sont des chaussures de travail professionnelles conçues pour protéger les pieds lors des travaux industriels, de chantier et de maintenance. Elles disposent d'une coque de protection en acier, d'une tige textile respirante de type Flyknit et d'une semelle extérieure en EVA et caoutchouc offrant une bonne adhérence.\n\nGrâce à leur conception confortable, ces chaussures allient protection et confort tout au long de la journée de travail, même pendant les longues'heures debout et en marche.\n\nElles conviennent aux ateliers, aux sites industriels et à tous les travaux qui demandent une protection fiable des pieds.\n\nSpécifications:\n- Marque : TOTAL\n- Modèle : TSP206SB.41\n- Type : chaussures de sécurité\n- Pointure : 41\n- Classe de sécurité : SB\n- Embout : acier\n- Tige : textile respirant Flyknit\n- Semelle : EVA et caoutchouc",
+          "meta_description": "Chaussures de sécurité TOTAL TSP206SB.41 en taille 41, avec embout en acier, tige textile respirante Flyknit et semelle EVA et caoutchouc.",
+          "meta_keywords": "chaussures de sécurité, chaussures de travail, TSP206SB.41, chaussures de sécurité TOTAL, chaussures embout acier",
+          "meta_title": "Chaussures de sécurité TOTAL TSP206SB.41 – Taille 41",
+          "name": "Chaussures de sécurité TOTAL TSP206SB.41 – Taille 41",
+          "short_description": "Chaussures de sécurité TOTAL TSP206SB.41 en taille 41, avec embout en acier et tige textile respirante Flyknit, pour une protection fiable au travail."
+        }
+      },
+      "sku": "totaloutillage-62995",
+      "totaloutillage_id": 62995
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "حذاء السلامة TOTAL TSP206SB.40 مقاس 40 هو حذاء عمل احترافي مصمم ليمنح حماية موثوقة وراحة جيدة أثناء الأعمال المهنية. يتوفر على مقدمة أمان فولاذية، وجزء علوي من نسيج Flyknit يسمح بمرور الهواء، ونعل من EVA والمطاط مقاوم للتحلل المائي.\n\nبفضل تصميمه المريح، يجمع هذا الحذاء بين الحماية والراحة طوال يوم العمل، حتى أثناء ساعات الوقوف والمشي الطويلة.\n\nمناسب للورش والمواقع الصناعية وكل الأعمال التي تتطلب حماية موثوقة للقدمين.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TSP206SB.40\n- النوع: حذاء سلامة\n- المقاس: 40\n- فئة السلامة: SB\n- المقدمة: فولاذ\n- الجزء العلوي: نسيج Flyknit يسمح بمرور الهواء\n- النعل: EVA ومطاط مقاوم للتحلل المائي",
+          "meta_description": "حذاء سلامة TOTAL TSP206SB.40 مقاس 40، بمقدمة أمان فولاذية ونسيج Flyknit يسمح بمرور الهواء ونعل مقاوم للتحلل المائي.",
+          "meta_keywords": "حذاء سلامة, حذاء عمل, TSP206SB.40, حذاء سلامة TOTAL, حذاء بمقدمة فولاذية",
+          "meta_title": "حذاء سلامة TOTAL TSP206SB.40 – مقاس 40",
+          "name": "حذاء سلامة TOTAL TSP206SB.40 – مقاس 40",
+          "short_description": "حذاء سلامة TOTAL TSP206SB.40 مقاس 40، بمقدمة أمان فولاذية ونسيج Flyknit يسمح بمرور الهواء، لحماية موثوقة وراحة جيدة."
+        },
+        "en": {
+          "description": "The TOTAL TSP206SB.40 safety shoes in size 40 are designed to offer reliable protection and good comfort during professional work. They feature a steel safety toe cap, a breathable Flyknit textile upper and an EVA and rubber sole resistant to hydrolysis.\n\nThanks to their comfortable design, these shoes combine protection and comfort throughout the working day, even during long hours of standing and walking.\n\nSuitable for workshops, industrial sites and any job that requires reliable foot protection.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TSP206SB.40\n- Type: safety shoes\n- Size: 40\n- Safety class: SB\n- Toe cap: steel\n- Upper: breathable Flyknit textile\n- Sole: EVA and rubber, hydrolysis resistant",
+          "meta_description": "TOTAL TSP206SB.40 safety shoes in size 40, with a steel safety toe cap, breathable Flyknit upper and hydrolysis-resistant sole.",
+          "meta_keywords": "safety shoes, work shoes, TSP206SB.40, TOTAL safety shoes, steel toe shoes",
+          "meta_title": "TOTAL Safety Shoes TSP206SB.40 – Size 40",
+          "name": "TOTAL Safety Shoes TSP206SB.40 – Size 40",
+          "short_description": "TOTAL TSP206SB.40 safety shoes in size 40, with a steel safety toe cap and breathable Flyknit upper, for reliable protection and good comfort."
+        },
+        "fr": {
+          "description": "Les chaussures de sécurité TOTAL TSP206SB.40 en pointure 40 sont conçues pour offrir une protection fiable et un bon confort lors des travaux professionnels. Elles disposent d'une coque de sécurité en acier, d'une tige textile Flyknit respirante et d'une semelle en EVA et caoutchouc résistante à l'hydrolyse.\n\nGrâce à leur conception confortable, ces chaussures allient protection et confort tout au long de la journée de travail, même pendant les longues'heures debout et en marche.\n\nElles conviennent aux ateliers, aux sites industriels et à tous les travaux qui demandent une protection fiable des pieds.\n\nSpécifications:\n- Marque : TOTAL\n- Modèle : TSP206SB.40\n- Type : chaussures de sécurité\n- Pointure : 40\n- Classe de sécurité : SB\n- Embout : acier\n- Tige : textile Flyknit respirant\n- Semelle : EVA et caoutchouc, résistante à l'hydrolyse",
+          "meta_description": "Chaussures de sécurité TOTAL TSP206SB.40 en pointure 40, avec coque de sécurité en acier, tige Flyknit respirante et semelle résistante à l'hydrolyse.",
+          "meta_keywords": "chaussures de sécurité, chaussures de travail, TSP206SB.40, chaussures de sécurité TOTAL, chaussures embout acier",
+          "meta_title": "Chaussures de sécurité TOTAL TSP206SB.40 – Taille 40",
+          "name": "Chaussures de sécurité TOTAL TSP206SB.40 – Taille 40",
+          "short_description": "Chaussures de sécurité TOTAL TSP206SB.40 en pointure 40, avec coque de sécurité en acier et tige Flyknit respirante, pour une protection fiable et un bon confort."
+        }
+      },
+      "sku": "totaloutillage-62941",
+      "totaloutillage_id": 62941
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مجرفة الحديقة الصغيرة TOTAL THFTT858 أداة عملية وخفيفة، مصممة لأعمال الزراعة وإعادة الزراعة في الأصص وتهوية التربة وصيانتها. تتوفر على شفرة من الفولاذ الكربوني بطول 340 مم وعرض 85 مم وسمك 1.5 مم.\n\nمقبضها بتصميم حاصل على براءة اختراع يمنح قبضة مريحة وتحكما جيدا أثناء الاستعمال، حتى في الأعمال الدقيقة.\n\nمثالية للبستنة المنزلية والعناية بالنباتات، صغيرة الحجم وسهلة التخزين والنقل.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: THFTT858\n- النوع: مجرفة حديقة صغيرة\n- الطول: 340 مم\n- العرض: 85 مم\n- السمك: 1.5 مم\n- المادة: فولاذ كربوني\n- المقبض: تصميم حاصل على براءة اختراع",
+          "meta_description": "مجرفة حديقة صغيرة TOTAL THFTT858، شفرة فولاذ كربوني 340 × 85 مم، للزراعة وإعادة الزراعة في الأصص وصيانة التربة.",
+          "meta_keywords": "مجرفة حديقة, مجرفة صغيرة, THFTT858, أدوات بستنة TOTAL, مجرفة زراعة",
+          "meta_title": "مجرفة حديقة صغيرة TOTAL THFTT858",
+          "name": "مجرفة حديقة صغيرة TOTAL THFTT858",
+          "short_description": "مجرفة حديقة صغيرة TOTAL THFTT858، شفرة فولاذ كربوني بطول 340 مم وعرض 85 مم، للزراعة وإعادة الزراعة وصيانة التربة."
+        },
+        "en": {
+          "description": "The TOTAL THFTT858 small garden trowel is a practical and lightweight tool, designed for planting, repotting, loosening and caring for soil. It has a carbon steel blade 340 mm long and 85 mm wide, with a thickness of 1.5 mm.\n\nIts patented-design handle ensures a comfortable grip and good control during use, even for precise work.\n\nIdeal for home gardening and plant care, it is compact and easy to store and carry.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: THFTT858\n- Type: small garden trowel\n- Length: 340 mm\n- Width: 85 mm\n- Thickness: 1.5 mm\n- Material: carbon steel\n- Handle: patented design",
+          "meta_description": "TOTAL THFTT858 small garden trowel, carbon steel blade 340 x 85 mm, for planting, repotting and soil care.",
+          "meta_keywords": "garden trowel, small garden trowel, THFTT858, TOTAL garden tools, planting trowel",
+          "meta_title": "TOTAL Small Garden Trowel THFTT858",
+          "name": "TOTAL Small Garden Trowel THFTT858",
+          "short_description": "TOTAL THFTT858 small garden trowel, carbon steel blade 340 x 85 mm, for planting, repotting and soil care."
+        },
+        "fr": {
+          "description": "La petite pelle de jardin TOTAL THFTT858 est un outil pratique et léger, conçu pour les travaux de plantation, de rempotage, d'ameublissement et d'entretien du sol. Elle possède une lame en acier au carbone de 340 mm de longueur et 85 mm de largeur, avec une épaisseur de 1,5 mm.\n\nSon manche au design breveté assure une prise en main confortable et un bon contrôle pendant l'utilisation, même pour les travaux précis.\n\nIdéale pour le jardinage à la maison et le soin des plantes, elle est compacte et facile à ranger et à transporter.\n\nSpécifications:\n- Marque : TOTAL\n- Référence : THFTT858\n- Type : petite pelle / truelle de jardin\n- Longueur : 340 mm\n- Largeur : 85 mm\n- Épaisseur : 1,5 mm\n- Matière : acier au carbone\n- Manche : design breveté",
+          "meta_description": "Petite pelle de jardin TOTAL THFTT858, lame en acier au carbone 340 x 85 mm, pour planter, rempoter et entretenir le sol.",
+          "meta_keywords": "petite pelle de jardin, truelle de jardin, THFTT858, outils de jardin TOTAL, pelle de plantation",
+          "meta_title": "Petite pelle de jardin TOTAL THFTT858",
+          "name": "Petite pelle de jardin TOTAL THFTT858",
+          "short_description": "Petite pelle de jardin TOTAL THFTT858, lame en acier au carbone de 340 x 85 mm, pour planter, rempoter et entretenir le sol."
+        }
+      },
+      "sku": "totaloutillage-62915",
+      "totaloutillage_id": 62915
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "المنفاخ اليدوي TOTAL TMPP3811 منفاخ يدوي عالي الضغط، مصمم لنفخ إطارات السيارات والدراجات النارية والدراجات الهوائية، إضافة إلى المعدات الأخرى القابلة للنفخ. يتوفر على مقياس ضغط بقطر 50 مم يقرأ بالبار و PSI، وخرطوم عالي الضغط متين، ورأس متوافق مع صمامات Schrader و Presta و Dunlop.\n\nعملي وسهل الاستعمال، يتيح نفخ الإطارات بسرعة في المنزل كما على الطريق، دون الحاجة إلى كهرباء أو بطارية.\n\nصغير الحجم وسهل الحمل والتخزين، يبقى دائما جاهزا عند الحاجة.\n\nالمواصفات:\n- الموديل: TMPP3811\n- النوع: منفاخ يدوي\n- الضغط الأقصى: 160 PSI / 11 بار\n- الأبعاد: Ø38 × 500 مم\n- قطر مقياس الضغط: 50 مم\n- وحدات القياس: بار و PSI\n- الصمامات: Schrader و Presta و Dunlop\n- الخرطوم: عالي الضغط",
+          "meta_description": "منفاخ يدوي TOTAL TMPP3811، ضغط أقصى 160 PSI، مع مقياس 50 مم، لإطارات السيارات والدراجات النارية والدراجات الهوائية.",
+          "meta_keywords": "منفاخ يدوي, منفاخ إطارات, TMPP3811, مضخة يدوية, منفاخ TOTAL",
+          "meta_title": "منفاخ يدوي 160 PSI TOTAL TMPP3811",
+          "name": "منفاخ يدوي 160 PSI TOTAL TMPP3811",
+          "short_description": "منفاخ يدوي TOTAL TMPP3811، ضغط أقصى 160 PSI، مع مقياس 50 مم، لإطارات السيارات والدراجات النارية والدراجات الهوائية."
+        },
+        "en": {
+          "description": "The TOTAL TMPP3811 is a high-pressure manual inflator designed for inflating car, motorcycle and bicycle tyres, as well as other inflatable equipment. It features a 50 mm gauge reading in Bar and PSI, a durable high-pressure hose and a head compatible with Schrader, Presta and Dunlop valves.\n\nPractical and easy to use, it lets you inflate tyres quickly at home or on the road, with no electricity or battery needed.\n\nCompact and easy to carry and store, it is always ready when you need it.\n\nSpecifications:\n- Model: TMPP3811\n- Type: manual inflator\n- Maximum pressure: 160 PSI / 11 bar\n- Dimensions: Ø38 × 500 mm\n- Gauge diameter: 50 mm\n- Measuring units: Bar and PSI\n- Valves: Schrader, Presta and Dunlop\n- Hose: high pressure",
+          "meta_description": "TOTAL TMPP3811 manual inflator, 160 PSI maximum, with a 50 mm gauge, for car, motorcycle and bicycle tyres.",
+          "meta_keywords": "manual inflator, tyre inflator, TMPP3811, hand pump, TOTAL inflator",
+          "meta_title": "TOTAL Manual Inflator Pump 160 PSI TMPP3811",
+          "name": "TOTAL Manual Inflator Pump 160 PSI TMPP3811",
+          "short_description": "TOTAL TMPP3811 manual inflator, 160 PSI maximum, with a 50 mm gauge, for car, motorcycle and bicycle tyres."
+        },
+        "fr": {
+          "description": "Le gonfleur manuel TOTAL TMPP3811 est un gonfleur manuel haute pression conçu pour le gonflage des pneus de voitures, motos et vélos ainsi que d'autres équipements gonflables. Il dispose d'un manomètre de 50 mm avec lecture en Bar et PSI, d'un tuyau haute pression durable et d'une tête compatible avec les valves Schrader, Presta et Dunlop.\n\nPratique et simple à utiliser, il permet de gonfler les pneus rapidement à la maison comme sur la route, sans électricité ni batterie.\n\nCompact et facile à transporter et à ranger, il reste toujours prêt quand on en a besoin.\n\nSpécifications:\n- Modèle : TMPP3811\n- Type : gonfleur manuel\n- Pression maximale : 160 PSI / 11 bar\n- Dimensions : Ø38 × 500 mm\n- Diamètre du manomètre : 50 mm\n- Unités de mesure : Bar et PSI\n- Valves : Schrader, Presta et Dunlop\n- Tuyau : haute pression",
+          "meta_description": "Gonfleur manuel TOTAL TMPP3811, 160 PSI maximum, avec manomètre 50 mm, pour pneus de voiture, moto et vélo.",
+          "meta_keywords": "gonfleur manuel, gonfleur pneus, TMPP3811, pompe à main, gonfleur TOTAL",
+          "meta_title": "Gonfleur manuel 160 PSI TOTAL TMPP3811",
+          "name": "Gonfleur manuel 160 PSI TOTAL TMPP3811",
+          "short_description": "Gonfleur manuel TOTAL TMPP3811, 160 PSI maximum, avec manomètre 50 mm, pour pneus de voiture, moto et vélo."
+        }
+      },
+      "sku": "totaloutillage-62899",
+      "totaloutillage_id": 62899
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مضخة المياه للتدوير TOTAL TSCM120 مضخة مياه مدمجة بقدرة 120 واط، مصممة لتدوير المياه ونقلها. توفر تدفقا يصل إلى 23 لترا في الدقيقة وارتفاع ضخ أقصى يبلغ 8 أمتار.\n\nبفضل محركها ذي اللفائف النحاسية وتصميمها المدمج، تناسب الاستعمالات المنزلية وأنظمة تدوير المياه ورفع الضغط.\n\nعملية وموثوقة، حل مناسب لتدوير المياه في المنزل بكفاءة.\n\nالمواصفات:\n- الموديل: TSCM120\n- القدرة: 120 واط\n- الجهد: 220–240 فولط ~ 50 هرتز\n- التدفق الأقصى: 23 لترا في الدقيقة\n- الارتفاع الأقصى: 8 أمتار\n- المحرك: لفائف نحاسية\n- العجلة: نحاس أصفر",
+          "meta_description": "مضخة مياه للتدوير TOTAL TSCM120، قدرة 120 واط، تدفق حتى 23 لترا في الدقيقة وارتفاع ضخ حتى 8 أمتار.",
+          "meta_keywords": "مضخة مياه, مضخة تدوير, TSCM120, مضخة 120 واط, مضخة TOTAL",
+          "meta_title": "مضخة مياه للتدوير 120 واط TOTAL TSCM120",
+          "name": "مضخة مياه للتدوير 120 واط TOTAL TSCM120",
+          "short_description": "مضخة مياه للتدوير TOTAL TSCM120، قدرة 120 واط، تدفق حتى 23 لترا في الدقيقة وارتفاع ضخ حتى 8 أمتار."
+        },
+        "en": {
+          "description": "The TOTAL TSCM120 is a compact 120 W water pump, designed for water circulation and transfer. It delivers a flow rate of up to 23 L/min and a maximum head of 8 m.\n\nWith its copper-wound motor and compact design, it is suitable for domestic use, water circulation systems and pressure boosting.\n\nPractical and reliable, it is a good solution for circulating water efficiently at home.\n\nSpecifications:\n- Model: TSCM120\n- Power: 120 W\n- Voltage: 220–240 V ~ 50 Hz\n- Maximum flow rate: 23 L/min\n- Maximum head: 8 m\n- Motor: copper winding\n- Impeller: brass",
+          "meta_description": "TOTAL TSCM120 circulation water pump, 120 W, flow up to 23 L/min and maximum head of 8 m.",
+          "meta_keywords": "water pump, circulation pump, TSCM120, 120 W pump, TOTAL water pump",
+          "meta_title": "TOTAL Circulation Water Pump 120 W TSCM120",
+          "name": "TOTAL Circulation Water Pump 120 W TSCM120",
+          "short_description": "TOTAL TSCM120 circulation water pump, 120 W, flow up to 23 L/min and maximum head of 8 m."
+        },
+        "fr": {
+          "description": "La pompe à eau de circulation TOTAL TSCM120 est une pompe à eau compacte de 120 W, conçue pour la circulation et le transfert de l'eau. Elle offre un débit pouvant atteindre 23 L/min et une hauteur de refoulement maximale de 8 m.\n\nGrâce à son moteur à bobinage en cuivre et à sa conception compacte, elle convient aux applications domestiques, aux systèmes de circulation d'eau et à l'augmentation de pression.\n\nPratique et fiable, c'est une bonne solution pour faire circuler l'eau efficacement à la maison.\n\nSpécifications:\n- Modèle : TSCM120\n- Puissance : 120 W\n- Tension : 220–240 V ~ 50 Hz\n- Débit maximal : 23 L/min\n- Hauteur maximale : 8 m\n- Moteur : bobinage en cuivre\n- Roue : laiton",
+          "meta_description": "Pompe à eau de circulation TOTAL TSCM120, 120 W, débit jusqu'à 23 L/min et hauteur de refoulement de 8 m.",
+          "meta_keywords": "pompe à eau, pompe de circulation, TSCM120, pompe 120 W, pompe à eau TOTAL",
+          "meta_title": "Pompe à eau de circulation 120 W TOTAL TSCM120",
+          "name": "Pompe à eau de circulation 120 W TOTAL TSCM120",
+          "short_description": "Pompe à eau de circulation TOTAL TSCM120, 120 W, débit jusqu'à 23 L/min et hauteur de refoulement de 8 m."
+        }
+      },
+      "sku": "totaloutillage-62893",
+      "totaloutillage_id": 62893
+    }
+  ]
+}

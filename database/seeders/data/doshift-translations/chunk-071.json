@@ -1,0 +1,1483 @@
+{
+ "chunk": 71,
+ "source_batches": [
+  "bulk-351",
+  "bulk-352",
+  "bulk-353",
+  "bulk-354",
+  "bulk-355"
+ ],
+ "count": 49,
+ "products": [
+  {
+   "doshift_id": 16763,
+   "locales": {
+    "ar": {
+     "description": "يساعدك حامل أدوات المائدة المصنوع من الخيزران، بأقسامه الثلاثة، على ترتيب أدوات المائدة والأواني وإبقائها في متناول اليد.\n\nتتيح لك أقسامه الثلاثة فرز الشوك والسكاكين والملاعق وأدوات المطبخ، لدرج أو سطح عمل مرتب.\n\nبفضل الخيزران الطبيعي، يضفي لمسة دافئة على مطبخك، كما يسهل نقله وتخزينه.\n\nإكسسوار بسيط وعملي للاستعمال اليومي، في المنزل أو في المكتب.",
+     "meta_description": "حامل أدوات مائدة من الخيزران بثلاثة أقسام لترتيب أدوات المائدة وأواني المطبخ يوميا.",
+     "meta_keywords": "حامل أدوات مائدة, خيزران, تنظيم المطبخ, أدوات مطبخ, 3 أقسام",
+     "meta_title": "حامل أدوات المائدة من الخيزران – 3 أقسام",
+     "name": "حامل أدوات المائدة من الخيزران – 3 أقسام",
+     "short_description": "نظّم أدوات المائدة والأواني مع حامل الخيزران ذي الأقسام الثلاثة، عملي وأنيق للاستعمال اليومي في المطبخ."
+    },
+    "en": {
+     "description": "This bamboo cutlery holder with 3 compartments helps you keep your cutlery and utensils tidy and always within reach.\n\nIts 3 compartments let you sort forks, knives, spoons and kitchen utensils, for a tidy drawer or worktop.\n\nMade from natural bamboo, it brings a warm touch to your kitchen while staying easy to move and store.\n\nA simple, practical accessory for everyday use, at home or in the office.",
+     "meta_description": "Bamboo cutlery holder with 3 compartments to organise cutlery and kitchen utensils every day.",
+     "meta_keywords": "cutlery holder, bamboo, kitchen storage, utensils, 3 compartments",
+     "meta_title": "Bamboo Cutlery Holder – 3 Compartments",
+     "name": "Bamboo Cutlery and Utensil Holder – 3 Compartments",
+     "short_description": "Keep your cutlery and utensils organised with this bamboo holder with 3 compartments, practical and elegant for everyday use in the kitchen."
+    },
+    "fr": {
+     "description": "Ce porte-couverts en bambou à 3 compartiments vous aide à garder vos couverts et ustensiles bien rangés et toujours à portée de main.\n\nSes 3 compartiments permettent de trier fourchettes, couteaux, cuillères et ustensiles de cuisine, pour un tiroir ou un plan de travail bien organisé.\n\nEn bambou naturel, il apporte une touche chaleureuse à votre cuisine tout en restant facile à déplacer et à ranger.\n\nUn accessoire simple et pratique pour le quotidien, à la maison comme au bureau.",
+     "meta_description": "Porte-couverts en bambou à 3 compartiments pour ranger couverts et ustensiles de cuisine au quotidien.",
+     "meta_keywords": "porte-couverts, bambou, rangement cuisine, ustensiles, 3 compartiments",
+     "meta_title": "Porte-Couverts en Bambou – 3 Compartiments",
+     "name": "Porte-Couverts et Ustensiles en Bambou – 3 Compartiments",
+     "short_description": "Organisez vos couverts et ustensiles avec ce porte-couverts en bambou à 3 compartiments, pratique et élégant pour la cuisine au quotidien."
+    }
+   },
+   "sku": "doshift-16763"
+  },
+  {
+   "doshift_id": 14265,
+   "locales": {
+    "ar": {
+     "description": "يعد هذا المحول من USB Type-C إلى جاك 3.5 مم الحل المثالي لمواصلة استعمال سماعاتك السلكية الكلاسيكية على الهواتف الذكية والأجهزة اللوحية الحديثة التي لا تتوفر على منفذ جاك.\n\nبفضل نقل الصوت عالي الدقة ومقاومته القوية للتداخل وتصميمه المدمج للغاية بطول يقارب 10 سم، فهو عملي ومتين وسهل الحمل يوميا.\n\nصمم من مواد عالية الجودة ليمنحك جودة صوت ممتازة دون فقدان. يوصل موصل USB-C 3.1 الذكري بالجهاز، بينما يستقبل منفذ جاك 3.5 مم الأنثوي سماعاتك.\n\nمتوافق مع Xiaomi وSamsung وiPad وHuawei Mate 20 وP20 Pro وXiaomi Mi 6 و8 و9 وSE، للموديلات بدون منفذ جاك مدمج. المحول فقط، الهاتف والسماعات غير مشمولين.",
+     "meta_description": "محول صوت USB Type-C إلى جاك 3.5 مم، مدمج بطول يقارب 10 سم، لسماعات سلكية على الهواتف بدون منفذ جاك.",
+     "meta_keywords": "محول USB-C, جاك 3.5 مم, صوت عالي الدقة, سماعات سلكية, USB Type-C",
+     "meta_title": "محول USB Type-C إلى جاك 3.5 مم – صوت عالي الدقة",
+     "name": "محول صوت USB Type-C إلى جاك 3.5 مم – مدمج وجودة عالية",
+     "short_description": "واصل استعمال سماعاتك السلكية الكلاسيكية على الهواتف الذكية والأجهزة اللوحية الحديثة بدون منفذ جاك، مع هذا المحول من USB Type-C إلى جاك 3.5 مم."
+    },
+    "en": {
+     "description": "This USB Type-C to 3.5 mm Jack adapter is the ideal solution for continuing to use your classic wired earphones on recent smartphones and tablets without a jack port.\n\nWith HD audio transmission, strong interference resistance and an ultra-compact format of about 10 cm, it is practical, durable and easy to carry every day.\n\nMade from superior quality materials, it delivers excellent sound quality without loss. Its male USB-C 3.1 connector plugs into your device, and its female 3.5 mm Jack socket takes your earphones.\n\nCompatible with Xiaomi, Samsung, iPad, Huawei Mate 20, P20 Pro and Xiaomi Mi 6, 8, 9 and SE, for models without a built-in jack port. Adapter only; phone and earphones not included.",
+     "meta_description": "USB Type-C to 3.5 mm Jack audio adapter, compact, about 10 cm, for wired earphones on phones without a jack port.",
+     "meta_keywords": "USB-C adapter, 3.5 mm Jack, HD audio, wired earphones, USB Type-C",
+     "meta_title": "USB Type-C to 3.5 mm Jack Audio Adapter – HD Audio",
+     "name": "USB Type-C to 3.5 mm Jack Audio Adapter – Compact, High Quality",
+     "short_description": "Keep using your classic wired earphones on recent smartphones and tablets without a jack port, with this USB Type-C to 3.5 mm Jack adapter."
+    },
+    "fr": {
+     "description": "Cet adaptateur USB Type-C vers Jack 3,5 mm est la solution idéale pour continuer à utiliser vos écouteurs filaires classiques sur les smartphones et tablettes récents dépourvus de prise jack.\n\nGrâce à sa transmission audio HD, sa forte résistance aux interférences et son format ultra-compact d’environ 10 cm, il est pratique, durable et facile à transporter au quotidien.\n\nConçu avec des matériaux de qualité supérieure, il offre une excellente qualité sonore sans perte. Son connecteur USB-C 3.1 mâle se branche côté appareil, et sa prise Jack 3,5 mm femelle accueille vos écouteurs.\n\nCompatible avec Xiaomi, Samsung, iPad, Huawei Mate 20, P20 Pro et Xiaomi Mi 6, 8, 9 et SE, pour les modèles sans prise jack intégrée. Adaptateur uniquement, téléphone et écouteurs non inclus.",
+     "meta_description": "Adaptateur audio USB Type-C vers Jack 3,5 mm, compact, environ 10 cm, pour écouteurs filaires sur smartphones sans prise jack.",
+     "meta_keywords": "adaptateur USB-C, Jack 3,5 mm, audio HD, écouteurs filaires, USB Type-C",
+     "meta_title": "Adaptateur USB Type-C vers Jack 3,5 mm – Audio HD",
+     "name": "Adaptateur Audio USB Type-C vers Jack 3,5 mm – Compact et Haute Qualité",
+     "short_description": "Continuez à utiliser vos écouteurs filaires classiques sur les smartphones et tablettes récents sans prise jack, grâce à cet adaptateur USB Type-C vers Jack 3,5 mm."
+    }
+   },
+   "sku": "doshift-14265"
+  },
+  {
+   "doshift_id": 14090,
+   "locales": {
+    "ar": {
+     "description": "يعد طقم 3 مصابيح LED اللاسلكية مع جهاز التحكم عن بعد الحل المثالي لإضاءة إضافية سريعة وعملية دون تركيب كهربائي.\n\nتثبت هذه المصابيح الصغيرة بسهولة بفضل ظهرها اللاصق، وهي مثالية للخزائن والسلالم والمطابخ والمرائب أو التخييم.\n\nيمكن تشغيل كل مصباح أو إطفاؤه بالضغط باللمس أو عن بعد عبر جهاز التحكم المرفق، حتى مسافة 6 أمتار. ويمكنك أيضا ضبط السطوع وبرمجة إيقاف تلقائي بعد 15 أو 30 دقيقة لتوفير الطاقة.\n\nتعمل بالبطاريات، فهي محمولة تماما وبدون أسلاك، وتبث ضوءا أبيض ناعما. يعمل كل مصباح مع 3 بطاريات AAA، وجهاز التحكم مع بطاريتين AAA، والبطاريات غير مشمولة.",
+     "meta_description": "طقم 3 مصابيح LED لاسلكية مع جهاز تحكم، مؤقت 15 أو 30 دقيقة، حتى 6 أمتار، للخزائن والسلالم.",
+     "meta_keywords": "مصابيح LED, لاسلكية, جهاز تحكم, إضاءة إضافية, لاصقة",
+     "meta_title": "طقم 3 مصابيح LED لاسلكية مع جهاز تحكم",
+     "name": "طقم 3 مصابيح LED لاسلكية مع جهاز تحكم عن بعد",
+     "short_description": "أضئ الخزائن والسلالم والأركان المظلمة في لحظة مع طقم 3 مصابيح LED لاسلكية، تعمل باللمس أو بجهاز التحكم عن بعد."
+    },
+    "en": {
+     "description": "This set of 3 wireless LED lamps with remote control is the perfect solution for quick, practical extra lighting with no electrical installation.\n\nThese mini LED lamps install easily thanks to their self-adhesive backs, ideal for cupboards, stairs, kitchens, garages or camping.\n\nEach lamp switches on or off by touch or remotely with the supplied remote, up to 6 metres away. You can also adjust the brightness and set an automatic switch-off after 15 or 30 minutes to save energy.\n\nBattery powered, these lamps are fully portable, with no cables, and give off a soft white light. Each lamp takes 3 AAA batteries, and the remote takes 2 AAA batteries; batteries not included.",
+     "meta_description": "Set of 3 wireless LED lamps with remote control, 15 or 30 minute timer, range up to 6 metres, for cupboards and stairs.",
+     "meta_keywords": "LED lamps, wireless, remote control, extra lighting, self-adhesive",
+     "meta_title": "Set of 3 Wireless LED Lamps with Remote Control",
+     "name": "Set of 3 Wireless LED Lamps with Remote Control",
+     "short_description": "Light up cupboards, stairs and dark corners in an instant with this set of 3 wireless LED lamps, controlled by touch or remote."
+    },
+    "fr": {
+     "description": "Ce kit de 3 lampes LED sans fil avec télécommande est la solution parfaite pour un éclairage d’appoint rapide, pratique et sans installation électrique.\n\nCes mini-lampes LED s’installent facilement grâce à leur dos autocollant, idéales pour les placards, escaliers, cuisines, garages ou le camping.\n\nChaque lampe s’allume ou s’éteint par pression tactile ou à distance via la télécommande fournie, jusqu’à 6 mètres de portée. Vous pouvez aussi régler la luminosité et programmer un arrêt automatique après 15 ou 30 minutes pour économiser l’énergie.\n\nAlimentées par piles, ces lampes sont totalement portables, sans câbles, et diffusent une lumière blanche douce. Chaque lampe fonctionne avec 3 piles AAA, et la télécommande avec 2 piles AAA, piles non incluses.",
+     "meta_description": "Kit de 3 lampes LED sans fil avec télécommande, minuterie 15 ou 30 minutes, portée jusqu’à 6 mètres, pour placards et escaliers.",
+     "meta_keywords": "lampes LED, sans fil, télécommande, éclairage d’appoint, autocollant",
+     "meta_title": "Kit de 3 Lampes LED sans Fil avec Télécommande",
+     "name": "Kit de 3 Lampes LED sans Fil avec Télécommande",
+     "short_description": "Éclairez placards, escaliers et coins sombres en un instant avec ce kit de 3 lampes LED sans fil, commandées au toucher ou par télécommande."
+    }
+   },
+   "sku": "doshift-14090"
+  },
+  {
+   "doshift_id": 13918,
+   "locales": {
+    "ar": {
+     "description": "يعد الحامل المتحرك القابل للتمديد MEZON للأجهزة المنزلية إكسسوارا عمليا وعصريا، مصمما لتلبية احتياجاتك اليومية.\n\nيساعدك تصميمه القابل للتمديد والمتحرك على تثبيت أجهزتك ونقلها بسهولة أكبر في المنزل أو المكتب.\n\nيجمع تصميمه البسيط بين الأناقة والفعالية، لاستعمال سريع وبديهي كل يوم.\n\nخيار آمن لمن يبحث عن العملية والموثوقية لأجهزته المنزلية.",
+     "meta_description": "حامل متحرك قابل للتمديد MEZON للأجهزة المنزلية، عملي وعصري لتثبيت أجهزتك ونقلها يوميا.",
+     "meta_keywords": "حامل متحرك, قابل للتمديد, MEZON, أجهزة منزلية, حامل أجهزة",
+     "meta_title": "حامل متحرك قابل للتمديد MEZON للأجهزة المنزلية",
+     "name": "حامل متحرك قابل للتمديد MEZON للأجهزة المنزلية",
+     "short_description": "انقل أجهزتك المنزلية وثبتها بسهولة مع حامل MEZON المتحرك القابل للتمديد، عملي وعصري للاستعمال اليومي."
+    },
+    "en": {
+     "description": "The MEZON extendable mobile stand for home appliances is a practical, modern accessory designed for your everyday needs.\n\nIts extendable, mobile design helps you set up your appliances and move them more easily at home or in the office.\n\nIts simple design combines style and efficiency, for quick, intuitive use every day.\n\nA safe choice for anyone looking for functionality and reliability for their home appliances.",
+     "meta_description": "MEZON extendable mobile stand for home appliances, practical and modern for setting up and moving your appliances every day.",
+     "meta_keywords": "mobile stand, extendable, MEZON, home appliances, appliance stand",
+     "meta_title": "MEZON Extendable Mobile Stand for Home Appliances",
+     "name": "MEZON Extendable Mobile Stand for Home Appliances",
+     "short_description": "Move and set up your home appliances easily with this MEZON extendable mobile stand, practical and modern for everyday use."
+    },
+    "fr": {
+     "description": "Le support mobile extensible MEZON pour électroménagers est un accessoire pratique et moderne, conçu pour répondre à vos besoins quotidiens.\n\nSon format extensible et mobile vous aide à installer vos appareils et à les déplacer plus facilement à la maison ou au bureau.\n\nSa conception simple allie design et efficacité, pour une utilisation rapide et intuitive au quotidien.\n\nUn choix sûr pour ceux qui recherchent fonctionnalité et fiabilité pour leurs électroménagers.",
+     "meta_description": "Support mobile extensible MEZON pour électroménagers, pratique et moderne pour installer et déplacer vos appareils au quotidien.",
+     "meta_keywords": "support mobile, extensible, MEZON, électroménagers, support appareils",
+     "meta_title": "Support Mobile Extensible MEZON pour Électroménagers",
+     "name": "Support Mobile Extensible MEZON pour Électroménagers",
+     "short_description": "Déplacez et installez facilement vos électroménagers avec ce support mobile extensible MEZON, pratique et moderne pour le quotidien."
+    }
+   },
+   "sku": "doshift-13918"
+  },
+  {
+   "doshift_id": 13707,
+   "locales": {
+    "ar": {
+     "description": "جهز نفسك كالمحترفين مع قفازات أصابع الألعاب هذه، المصممة لمنحك تجربة لعب على الهاتف سلسة وبدون انزلاق.\n\nمصنوعة من قماش موصل وضد التعرق، تمنحك دقة عالية وتمنع أخطاء اللمس بسبب العرق.\n\nخفيفة للغاية ومرنة وتسمح بالتهوية، تتكيف مع جميع مقاسات الأصابع وتتوافق مع جميع الشاشات التي تعمل باللمس. يمنحك تصميمها الرفيع إحساسا طبيعيا مع زيادة سرعة الاستجابة على الشاشة.\n\nمثالية للعبة PUBG Mobile وFree Fire وCall of Duty Mobile، وهي الإكسسوار الضروري لكل لاعب هاتف جاد. المحتوى: قطعتان، أي زوج واحد، بمقاس موحد.",
+     "meta_description": "قفازات أصابع للألعاب ضد التعرق من قماش موصل، متوافقة مع الشاشات اللمسية، لببجي وFree Fire وCall of Duty Mobile.",
+     "meta_keywords": "قفازات ألعاب, أصابع, ضد التعرق, ببجي, ألعاب الهاتف",
+     "meta_title": "قفازات أصابع للألعاب ضد التعرق – ببجي وألعاب الهاتف",
+     "name": "قفازات أصابع للألعاب ضد التعرق – لببجي وألعاب الهاتف",
+     "short_description": "العب بدقة وبدون انزلاق مع قفازات الأصابع هذه المصنوعة من قماش موصل وضد التعرق، لببجي وألعاب الهاتف."
+    },
+    "en": {
+     "description": "Gear up like a pro with these gaming finger gloves, designed for a smooth, slip-free mobile gaming experience.\n\nMade from conductive, anti-sweat fabric, they deliver extreme precision and prevent touch errors caused by sweat.\n\nUltra-light, stretchy and breathable, they fit all finger sizes and work with all touchscreens. Their slim design feels natural while increasing on-screen response speed.\n\nPerfect for PUBG Mobile, Free Fire and Call of Duty Mobile, these gloves are an essential accessory for any serious mobile gamer. Contents: 2 pieces, that is 1 pair, universal size.",
+     "meta_description": "Anti-sweat gaming finger gloves in conductive fabric, touchscreen compatible, for PUBG, Free Fire and Call of Duty Mobile.",
+     "meta_keywords": "gaming gloves, finger gloves, anti-sweat, PUBG, mobile games",
+     "meta_title": "Anti-Sweat Gaming Finger Gloves – PUBG and Mobile Games",
+     "name": "Anti-Sweat Gaming Finger Gloves – For PUBG and Mobile Games",
+     "short_description": "Play with precision and no slipping thanks to these gaming finger gloves in conductive, anti-sweat fabric, for PUBG and mobile games."
+    },
+    "fr": {
+     "description": "Équipez-vous comme un pro avec ces gants de doigts gaming, conçus pour offrir une expérience de jeu mobile fluide et sans glissement.\n\nFabriqués en tissu conducteur et antitranspiration, ils permettent une précision extrême et évitent les erreurs de toucher dues à la sueur.\n\nUltra légers, élastiques et respirants, ils s’adaptent à toutes les tailles de doigts et sont compatibles avec tous les écrans tactiles. Leur conception fine offre une sensation naturelle tout en augmentant la vitesse de réponse à l’écran.\n\nParfaits pour PUBG Mobile, Free Fire et Call of Duty Mobile, ces gants sont l’accessoire indispensable pour tout joueur mobile sérieux. Contenu : 2 pièces, soit 1 paire, taille universelle.",
+     "meta_description": "Gants de doigts gaming antitranspiration en tissu conducteur, compatibles écrans tactiles, pour PUBG, Free Fire et Call of Duty Mobile.",
+     "meta_keywords": "gants gaming, doigts, antitranspiration, PUBG, jeux mobiles",
+     "meta_title": "Gants de Doigts Gaming Antitranspiration – PUBG et Jeux Mobiles",
+     "name": "Gants de Doigts Gaming Antitranspiration – Pour PUBG et Jeux Mobiles",
+     "short_description": "Jouez avec précision et sans glissement grâce à ces gants de doigts gaming en tissu conducteur et antitranspiration, pour PUBG et jeux mobiles."
+    }
+   },
+   "sku": "doshift-13707"
+  },
+  {
+   "doshift_id": 13595,
+   "locales": {
+    "ar": {
+     "description": "يعد الميكروفون اللاسلكي K-35 المكثف إكسسوارا عمليا وعصريا، مصمما لتلبية احتياجاتك اليومية.\n\nيأتي مع ميكروفونين واتصال جاك، ليسمح لك بتسجيل صوتك وبثه بوضوح، لفيديوهاتك ومكالماتك وعروضك.\n\nيمنحك تصميمه اللاسلكي حرية حركة كبيرة، بينما يجعل استعماله البسيط والبديهي مناسبا للاستعمال اليومي السريع.\n\nخيار آمن لمن يبحث عن العملية والموثوقية في تسجيل الصوت.",
+     "meta_description": "ميكروفون لاسلكي K-35 مكثف، ميكروفونان مع اتصال جاك، لتسجيل صوتك بوضوح.",
+     "meta_keywords": "ميكروفون لاسلكي, K-35, مكثف, ميكروفونان, جاك",
+     "meta_title": "ميكروفون لاسلكي K-35 مكثف – ميكروفونان مع جاك",
+     "name": "ميكروفون لاسلكي K-35 مكثف – ميكروفونان مع جاك",
+     "short_description": "سجل صوتك بوضوح مع الميكروفون اللاسلكي K-35 المكثف، مع ميكروفونين واتصال جاك."
+    },
+    "en": {
+     "description": "The K-35 wireless condenser microphone is a practical, modern accessory designed for your everyday needs.\n\nSupplied with 2 microphones and a Jack connection, it lets you record and share your voice clearly, for your videos, calls or presentations.\n\nIts wireless design gives you great freedom of movement, while its simple, intuitive handling suits quick everyday use.\n\nA safe choice for anyone looking for functionality and reliability for voice recording.",
+     "meta_description": "K-35 wireless condenser microphone, 2 microphones with Jack connection, for clear voice recording.",
+     "meta_keywords": "wireless microphone, K-35, condenser, 2 microphones, Jack",
+     "meta_title": "K-35 Wireless Condenser Microphone – 2 Microphones Jack",
+     "name": "K-35 Wireless Condenser Microphone – 2 Microphones with Jack",
+     "short_description": "Record your voice clearly with the K-35 wireless condenser microphone, supplied with 2 microphones and a Jack connection."
+    },
+    "fr": {
+     "description": "Le microphone sans fil K-35 à condensateur est un accessoire pratique et moderne, conçu pour répondre à vos besoins quotidiens.\n\nLivré avec 2 microphones et une connexion Jack, il vous permet d’enregistrer et de diffuser votre voix avec clarté, pour vos vidéos, vos appels ou vos présentations.\n\nSa conception sans fil offre une grande liberté de mouvement, tandis que sa prise en main simple et intuitive convient à un usage rapide au quotidien.\n\nUn choix sûr pour ceux qui recherchent fonctionnalité et fiabilité pour l’enregistrement vocal.",
+     "meta_description": "Microphone sans fil K-35 à condensateur, 2 microphones avec connexion Jack, pour enregistrer votre voix avec clarté.",
+     "meta_keywords": "microphone sans fil, K-35, condensateur, 2 microphones, Jack",
+     "meta_title": "Microphone sans Fil K-35 à Condensateur – 2 Microphones Jack",
+     "name": "Microphone sans Fil K-35 à Condensateur – 2 Microphones avec Jack",
+     "short_description": "Enregistrez votre voix avec clarté grâce au microphone sans fil K-35 à condensateur, livré avec 2 microphones et une connexion Jack."
+    }
+   },
+   "sku": "doshift-13595"
+  },
+  {
+   "doshift_id": 13565,
+   "locales": {
+    "ar": {
+     "description": "يقدم مكبر الصوت أورايمو بوم بلوتوث قوة صوتية 30 واط، مثالية لإحياء حفلاتك أو الاستمتاع بموسيقاك بقوة.\n\nبفضل مكبري صوت ديناميكيين ونظام تعزيز الجهير، يمنحك صوتا غامرا واضحا وعميقا.\n\nمزود بتقنية بلوتوث 5.0، يضمن اتصالا سريعا ومستقرا بأجهزتك: الهواتف الذكية والأجهزة اللوحية أو الحواسيب. كما يتوفر على مدخل AUX ومنفذ USB وقارئ بطاقة TF، لتشغيل موسيقاك مباشرة من مفتاح USB أو بطاقة ذاكرة.\n\nبتصميمه المتين ومقاومته للماء IPX5، يرافقك في كل مكان، في المنزل أو على الشاطئ أو في الهواء الطلق. توفر بطاريته عالية السعة حتى 6 إلى 8 ساعات من التشغيل حسب مستوى الصوت، ويصل مدى البلوتوث إلى 10 أمتار.",
+     "meta_description": "مكبر صوت بلوتوث أورايمو بوم 30 واط، بلوتوث 5.0، AUX وUSB وبطاقة TF، مقاوم للماء IPX5، حتى 6 إلى 8 ساعات تشغيل.",
+     "meta_keywords": "أورايمو بوم, مكبر صوت بلوتوث, 30 واط, OBS-75D, IPX5",
+     "meta_title": "أورايمو بوم – مكبر صوت بلوتوث 30 واط OBS-75D",
+     "name": "مكبر الصوت اللاسلكي أورايمو بوم بلوتوث 30 واط OBS-75D",
+     "short_description": "أضف الحيوية لحفلاتك مع مكبر الصوت أورايمو بوم بلوتوث بقوة 30 واط، صوت غامر واضح وعميق، مع بلوتوث 5.0 ومقاومة IPX5."
+    },
+    "en": {
+     "description": "The Oraimo Boom Bluetooth speaker delivers 30W of sound power, ideal for livening up your parties or enjoying your music with intensity.\n\nWith its two dynamic speakers and bass boost system, it offers immersive, clear and deep sound.\n\nEquipped with Bluetooth 5.0 technology, it guarantees a fast, stable connection with your devices: smartphones, tablets or computers. It also has an AUX input, a USB port and a TF card reader, to play your music directly from a USB stick or memory card.\n\nWith its rugged design and IPX5 water resistance, it goes with you everywhere, at home, at the beach or outdoors. Its high-capacity battery offers up to 6 to 8 hours of playtime depending on volume, and its Bluetooth range reaches 10 metres.",
+     "meta_description": "Oraimo Boom 30W Bluetooth speaker, Bluetooth 5.0, AUX, USB and TF card, IPX5 water resistant, up to 6 to 8 hours of playtime.",
+     "meta_keywords": "Oraimo Boom, Bluetooth speaker, 30W, OBS-75D, IPX5",
+     "meta_title": "Oraimo Boom Wireless Bluetooth Speaker 30W OBS-75D",
+     "name": "Oraimo Boom Wireless Bluetooth Speaker 30W OBS-75D",
+     "short_description": "Liven up your parties with the Oraimo Boom 30W Bluetooth speaker, with immersive, clear and deep sound, Bluetooth 5.0 and IPX5 water resistance."
+    },
+    "fr": {
+     "description": "Le haut-parleur Bluetooth Oraimo Boom délivre une puissance sonore de 30W, idéale pour animer vos fêtes ou profiter de votre musique avec intensité.\n\nGrâce à ses deux haut-parleurs dynamiques et son système de renforcement des basses, il offre un son immersif, clair et profond.\n\nÉquipé de la technologie Bluetooth 5.0, il garantit une connexion rapide et stable avec vos appareils : smartphones, tablettes ou ordinateurs. Il dispose aussi d’une entrée AUX, d’un port USB et d’un lecteur de carte TF, pour lire votre musique directement depuis une clé ou une carte mémoire.\n\nAvec son design robuste et résistant à l’eau IPX5, il vous accompagne partout, à la maison, à la plage ou en plein air. Sa batterie haute capacité offre jusqu’à 6 à 8 heures d’autonomie selon le volume, et sa portée Bluetooth atteint 10 mètres.",
+     "meta_description": "Haut-parleur Bluetooth Oraimo Boom 30W, Bluetooth 5.0, AUX, USB et carte TF, résistant à l’eau IPX5, jusqu’à 6 à 8 heures d’autonomie.",
+     "meta_keywords": "Oraimo Boom, haut-parleur Bluetooth, 30W, OBS-75D, IPX5",
+     "meta_title": "Oraimo Boom – Haut-Parleur Bluetooth 30W OBS-75D",
+     "name": "Oraimo Boom – Haut-Parleur sans Fil Bluetooth 30W OBS-75D",
+     "short_description": "Animez vos fêtes avec le haut-parleur Bluetooth Oraimo Boom 30W, au son immersif, clair et profond, avec Bluetooth 5.0 et résistance IPX5."
+    }
+   },
+   "sku": "doshift-13565"
+  },
+  {
+   "doshift_id": 7364,
+   "locales": {
+    "ar": {
+     "description": "ماكينة كيمي KM-1949 الاحترافية مصممة لقص دقيق ونظيف وبدون جهد.\n\nمصنوعة بجسم معدني بالكامل، تجمع بين المتانة والأناقة والأداء. سواء كنت حلاقا أو مصفف شعر أو مستعملا يطلب الجودة، فهذه الماكينة تلبي جميع توقعاتك.\n\nمزودة بشفرات فولاذية عالية الجودة، تضمن قصا سلسا ومنتظما حتى على الشعر الكثيف. يضمن محركها القوي والهادئ أداء ثابتا، بينما تتيح عجلة الضبط التحكم الدقيق في ارتفاع القص.\n\nتعمل بدون سلك، فتمنحك حرية حركة كبيرة مع مدة تشغيل طويلة. يضمن تصميمها الكلاسيكي والمريح قبضة مريحة حتى عند الاستعمال المطول. وهي مناسبة للشعر واللحية.",
+     "meta_description": "ماكينة حلاقة احترافية كيمي KM-1949 بجسم معدني وشفرات فولاذية عالية الدقة، لاسلكية، للشعر واللحية.",
+     "meta_keywords": "ماكينة حلاقة احترافية, كيمي KM-1949, معدن, شفرات فولاذية, شعر ولحية",
+     "meta_title": "ماكينة حلاقة احترافية كيمي KM-1949 – معدن ودقة عالية",
+     "name": "ماكينة حلاقة احترافية كيمي KM-1949 – معدن ودقة عالية",
+     "short_description": "احلق بدقة وبدون جهد مع ماكينة الحلاقة الاحترافية كيمي KM-1949 بجسم معدني بالكامل وشفرات فولاذية."
+    },
+    "en": {
+     "description": "The Kemei KM-1949 is a professional trimmer designed for precise, clean cuts with no effort.\n\nMade with a fully metal body, it combines sturdiness, elegance and performance. Whether you are a hairdresser, barber or a demanding home user, this trimmer meets all your expectations.\n\nFitted with high-quality steel blades, it ensures a smooth, even cut, even on thick hair. Its powerful, quiet motor guarantees steady performance, while the adjustment wheel gives precise control over cutting height.\n\nWorking cordlessly, it offers great freedom of movement with long-lasting battery life. Its vintage, ergonomic design ensures a comfortable grip, even during long use. It suits hair and beard.",
+     "meta_description": "Kemei KM-1949 professional trimmer with metal body, high-precision steel blades, cordless, for hair and beard.",
+     "meta_keywords": "professional trimmer, Kemei KM-1949, metal, steel blades, hair and beard",
+     "meta_title": "Kemei KM-1949 Professional Trimmer – Metal and High Precision",
+     "name": "Kemei KM-1949 Professional Trimmer – Metal and High Precision",
+     "short_description": "Cut with precision and no effort thanks to the Kemei KM-1949 professional trimmer, with a full metal body and steel blades."
+    },
+    "fr": {
+     "description": "La Kemei KM-1949 est une tondeuse professionnelle conçue pour les coupes précises, nettes et sans effort.\n\nFabriquée avec un corps entièrement en métal, elle allie robustesse, élégance et performance. Que vous soyez coiffeur, barbier ou particulier exigeant, cette tondeuse répondra à toutes vos attentes.\n\nÉquipée de lames en acier de haute qualité, elle assure une coupe fluide et régulière, même sur les cheveux épais. Son moteur puissant et silencieux garantit une performance constante, tandis que la molette de réglage permet un contrôle précis de la hauteur de coupe.\n\nFonctionnant sans fil, elle offre une grande liberté de mouvement avec une autonomie longue durée. Son design vintage et ergonomique assure une prise en main confortable, même lors d’une utilisation prolongée. Elle convient pour les cheveux et la barbe.",
+     "meta_description": "Tondeuse professionnelle Kemei KM-1949 au corps en métal, lames en acier haute précision, sans fil, pour cheveux et barbe.",
+     "meta_keywords": "tondeuse professionnelle, Kemei KM-1949, métal, lames acier, cheveux et barbe",
+     "meta_title": "Tondeuse Professionnelle Kemei KM-1949 – Métal et Haute Précision",
+     "name": "Tondeuse Professionnelle Kemei KM-1949 – Métal et Haute Précision",
+     "short_description": "Coupez avec précision, sans effort, grâce à la tondeuse professionnelle Kemei KM-1949 au corps entièrement en métal et aux lames en acier."
+    }
+   },
+   "sku": "doshift-7364"
+  },
+  {
+   "doshift_id": 7259,
+   "locales": {
+    "ar": {
+     "description": "استمتع بموسيقاك في كل مكان مع مكبر الصوت بلوتوث المحمول FACEPHONE B25، موديل عملي ومدمج مصمم للاستعمال اليومي.\n\nبفضل اتصال بلوتوث المستقر، يتصل بسهولة بهاتفك الذكي أو جهازك اللوحي أو حاسوبك لبث أغانيك وبرامجك الصوتية أو مكالماتك بكل بساطة.\n\nيقبل أيضا مداخل USB وبطاقة TF وAUX، بمدى لاسلكي حتى 10 أمتار ومدة تشغيل تقارب 3 إلى 5 ساعات حسب مستوى الصوت. وتشحن بطاريته عبر كابل USB.\n\nمدمج ومحمول، يرافقك في المنزل أو المكتب أو في الخارج أو في السفر، ويسمح ميكروفونه المدمج بإجراء مكالمات بدون استخدام اليدين.",
+     "meta_description": "مكبر صوت بلوتوث محمول FACEPHONE B25، بلوتوث 4.2، USB وبطاقة TF وAUX، مدى 10 أمتار، تشغيل 3 إلى 5 ساعات.",
+     "meta_keywords": "مكبر صوت بلوتوث, FACEPHONE B25, محمول, مدمج, مكالمات بدون يدين",
+     "meta_title": "مكبر صوت بلوتوث محمول FACEPHONE B25 – صوت واضح ومدمج",
+     "name": "مكبر صوت بلوتوث محمول FACEPHONE B25 – صوت واضح وتصميم مدمج",
+     "short_description": "استمتع بموسيقاك في كل مكان مع مكبر الصوت بلوتوث المحمول FACEPHONE B25، عملي ومدمج، مصمم للاستعمال اليومي."
+    },
+    "en": {
+     "description": "Enjoy your music everywhere with the FACEPHONE B25 portable Bluetooth speaker, a practical, compact model made for everyday use.\n\nThanks to its stable Bluetooth connection, it connects easily to your smartphone, tablet or computer to play your songs, podcasts or calls with total simplicity.\n\nIt also accepts USB, TF card and AUX inputs, with a wireless range of up to 10 metres and about 3 to 5 hours of playtime depending on volume. Its battery recharges via USB cable.\n\nCompact and portable, it follows you at home, in the office, outdoors or when travelling, and its built-in microphone lets you take hands-free calls.",
+     "meta_description": "FACEPHONE B25 portable Bluetooth speaker, Bluetooth 4.2, USB, TF card and AUX, 10 metre range, 3 to 5 hours of playtime.",
+     "meta_keywords": "Bluetooth speaker, FACEPHONE B25, portable, compact, hands-free calls",
+     "meta_title": "FACEPHONE B25 Portable Bluetooth Speaker – Clear Sound, Compact",
+     "name": "FACEPHONE B25 Portable Bluetooth Speaker – Clear Sound, Compact Format",
+     "short_description": "Enjoy your music everywhere with the FACEPHONE B25 portable Bluetooth speaker, practical and compact, made for everyday use."
+    },
+    "fr": {
+     "description": "Profitez de votre musique partout avec l’enceinte Bluetooth portable FACEPHONE B25, un modèle pratique et compact conçu pour un usage quotidien.\n\nGrâce à sa connexion Bluetooth stable, elle se connecte facilement à votre smartphone, tablette ou ordinateur pour diffuser vos chansons, podcasts ou appels en toute simplicité.\n\nElle accepte aussi les entrées USB, carte TF et AUX, avec une portée sans fil jusqu’à 10 mètres et une autonomie d’environ 3 à 5 heures selon le volume. Sa batterie se recharge via câble USB.\n\nCompacte et portable, elle vous suit à la maison, au bureau, en extérieur ou en voyage, et son microphone intégré permet de passer des appels mains libres.",
+     "meta_description": "Enceinte Bluetooth portable FACEPHONE B25, Bluetooth 4.2, USB, carte TF et AUX, portée 10 mètres, autonomie 3 à 5 heures.",
+     "meta_keywords": "enceinte Bluetooth, FACEPHONE B25, portable, compacte, appels mains libres",
+     "meta_title": "Enceinte Bluetooth Portable FACEPHONE B25 – Son Clair et Compact",
+     "name": "Enceinte Bluetooth Portable FACEPHONE B25 – Son Clair et Format Compact",
+     "short_description": "Profitez de votre musique partout avec l’enceinte Bluetooth portable FACEPHONE B25, pratique et compacte, conçue pour un usage quotidien."
+    }
+   },
+   "sku": "doshift-7259"
+  },
+  {
+   "doshift_id": 105070,
+   "locales": {
+    "ar": {
+     "description": "أظهر أسلوبك في كل مكان مع حقيبة الظهر هذه المزودة بشاشة LED قابلة للتخصيص.\n\nبفضل تطبيق هاتف متوافق، يمكنك تغيير المحتوى المعروض على الواجهة الأمامية للحقيبة بسهولة حسب رغبتك.\n\nنص مخصص أو صورة GIF متحركة أو رسم بأسلوب الغرافيتي أو صورة: غيّر عرضك في لحظات واصنع حقيبة فريدة تلفت الأنظار فورا.\n\nيتناسب تصميمها الأسود العصري مع التنقلات اليومية كما مع الخروج والسفر والدراسة أو الترفيه، وتحوّل شاشة LED المدمجة الحقيبة إلى مساحة حقيقية للتعبير البصري.",
+     "meta_description": "حقيبة ظهر LED قابلة للتخصيص عبر تطبيق، نص وصور GIF ورسوم، بتصميم أسود عصري للاستعمال اليومي والسفر.",
+     "meta_keywords": "حقيبة ظهر LED, قابلة للتخصيص, تطبيق, شاشة LED, تصميم عصري",
+     "meta_title": "حقيبة ظهر LED قابلة للتخصيص مع تطبيق",
+     "name": "حقيبة ظهر LED قابلة للتخصيص مع تطبيق",
+     "short_description": "أظهر أسلوبك في كل مكان مع حقيبة الظهر هذه المزودة بشاشة LED قابلة للتخصيص عبر تطبيق الهاتف."
+    },
+    "en": {
+     "description": "Show off your style everywhere with this backpack fitted with a customisable LED screen.\n\nThanks to a compatible mobile app, you can easily change what is displayed on the front of the bag to suit your mood.\n\nCustom text, animated GIF, graffiti-style drawing or image: change your display in moments and create a unique bag that grabs attention straight away.\n\nIts modern black design suits everyday travel as well as outings, trips, study or leisure, and the built-in LED screen turns the bag into a real space for visual expression.",
+     "meta_description": "Customisable LED backpack controlled by app, text, GIFs and drawings, modern black design for everyday use and travel.",
+     "meta_keywords": "LED backpack, customisable, app, LED screen, modern design",
+     "meta_title": "Customisable LED Backpack with App",
+     "name": "Customisable LED Backpack with App",
+     "short_description": "Show off your style everywhere with this backpack fitted with a customisable LED screen."
+    },
+    "fr": {
+     "description": "Affichez votre style partout avec ce sac à dos équipé d’un écran LED personnalisable.\n\nGrâce à une application mobile compatible, vous pouvez modifier facilement le contenu affiché sur la face avant du sac selon vos envies.\n\nTexte personnalisé, GIF animé, dessin type graffiti ou image : changez votre affichage en quelques instants et créez un sac unique qui attire immédiatement l’attention.\n\nSon design noir moderne s’adapte aussi bien aux déplacements quotidiens qu’aux sorties, voyages, études ou loisirs. L’écran LED intégré permet de transformer le sac en véritable espace d’expression visuelle.",
+     "meta_description": "Sac à dos LED personnalisable avec application, texte, GIF et dessins, design noir moderne pour le quotidien et les voyages.",
+     "meta_keywords": "sac à dos LED, personnalisable, application, écran LED, design moderne",
+     "meta_title": "Sac à Dos LED Personnalisable avec Application",
+     "name": "Sac à Dos LED Personnalisable avec Application",
+     "short_description": "Affichez votre style partout avec ce sac à dos équipé d’un écran LED personnalisable, contrôlé par application."
+    }
+   },
+   "sku": "doshift-105070"
+  },
+  {
+   "doshift_id": 44863,
+   "locales": {
+    "ar": {
+     "description": "يعد منظم الصندوق القابل للطي مثاليا لترتيب مشترياتك ومنعها من التدحرج داخل الصندوق.\n\nسهل الطي والاستعمال، وعملي للحفاظ على نظافة السيارة.\n\nمصنوع بإتقان، بدرزات متينة وسهل التنظيف.\n\nيناسب أنواعا مختلفة من المركبات ويوفر سعة تخزين كبيرة.\n\nيمكن استعماله أيضا كسلة تخزين في المنزل، أو كمعدات صيد أو كدلو.\n\nمصنوع من مواد عالية الجودة، بمقابض معززة لتحمل الأشياء الثقيلة وقاعدة مانعة للانزلاق.\n\nمزود بغطاء لمنع الانسكاب، وتصميمه القابل للطي يسهل نقله. وزنه 0.3 كغ، لونه أسود، ومادته الأساسية البلاستيك.",
+     "meta_description": "صندوق قابل للطي لتنظيم صندوق السيارة، سعة كبيرة، مقابض معززة وغطاء، يستعمل أيضا للصيد أو في المنزل.",
+     "meta_keywords": "منظم صندوق, قابل للطي, سيارة, تخزين, صيد",
+     "meta_title": "صندوق قابل للطي للسيارة والصيد – منظم صندوق",
+     "name": "صندوق قابل للطي للسيارة والصيد – منظم صندوق",
+     "short_description": "منظم صندوق قابل للطي مثالي لترتيب المشتريات ومنعها من التدحرج داخل الصندوق."
+    },
+    "en": {
+     "description": "The foldable boot organiser is ideal for organising your shopping and stopping it rolling around in the boot.\n\nIt is easy to fold and use, and practical for keeping the car clean.\n\nIt is well made, with strong stitching and easy to clean.\n\nIt suits a variety of vehicles and offers a large storage capacity.\n\nIt can also be used as a storage basket at home, or as fishing gear or a bucket.\n\nMade from high-quality materials, it has reinforced handles to carry heavy items and a non-slip base.\n\nIt comes with a lid to prevent spills, and its foldable design makes it easy to carry. It weighs 0.3 kg, is black, and its main material is plastic.",
+     "meta_description": "Foldable boot organiser, large capacity, reinforced handles and lid, also usable for fishing or at home.",
+     "meta_keywords": "boot organiser, foldable, car, storage, fishing",
+     "meta_title": "Foldable Car and Fishing Bin – Boot Organiser",
+     "name": "Foldable Portable Fishing Bin – Car Boot Organiser",
+     "short_description": "The foldable boot organiser is ideal for organising your shopping and stopping it rolling around in the boot."
+    },
+    "fr": {
+     "description": "L’organisateur de coffre pliable est idéal pour organiser les courses et éviter qu’elles ne roulent dans le coffre.\n\nIl est facile à plier et à utiliser, pratique pour garder la voiture propre.\n\nIl est bien fait, avec des coutures solides et facile à nettoyer.\n\nIl est adapté à une variété de véhicules et offre une grande capacité de stockage.\n\nIl peut également servir de panier de rangement à la maison, ou de matériel de pêche ou de seau.\n\nFabriqué avec des matériaux de haute qualité, il dispose de poignées renforcées pour supporter des objets lourds et d’un fond antidérapant.\n\nIl est doté d’un couvercle pour éviter les déversements et sa conception pliable facilite son transport. Poids : 0.3 kg, couleur : noir, matière principale : plastique.",
+     "meta_description": "Organisateur de coffre pliable, grande capacité, poignées renforcées et couvercle, utilisable aussi pour la pêche ou à la maison.",
+     "meta_keywords": "organisateur de coffre, pliable, voiture, rangement, pêche",
+     "meta_title": "Poubelle Pliante Portable pour Voiture et Pêche – Organisateur de Coffre",
+     "name": "Poubelle de Pêche Pliante Portable – Organisateur de Coffre",
+     "short_description": "L’organisateur de coffre pliable est idéal pour organiser les courses et éviter qu’elles ne roulent dans le coffre."
+    }
+   },
+   "sku": "doshift-44863"
+  },
+  {
+   "doshift_id": 43145,
+   "locales": {
+    "ar": {
+     "description": "عدسة مكبرة مثالية لقراءة الكتب والصحف والمجلات بأقل حركة يدوية ولفترة قراءة طويلة. خفيفة ومحمولة لتسهيل التنقل.\n\nتحتاج إلى بطاريات لتشغيل مصباح LED. البطاريات غير مشمولة.\n\nمفيدة أيضا لفحص بشرة الوجه والمسام، وفي مجال التجميل والعناية بالأظافر، وفي فحص الأذن، وفي النحت وتقدير الأعمال الفنية، وفي فحص الكاميرات والساعات وغيرها من أعمال الإصلاح.\n\nمناسبة لكبار السن والطلاب للقراءة في الضوء الخافت، ولأطباء الأسنان والخياطين وأعمال التطريز، ولجمع الطوابع والمجوهرات والطباعة والزراعة.",
+     "meta_description": "عدسة مكبرة دائرية محمولة مع إضاءة LED، مثالية للقراءة وفحص التفاصيل الدقيقة.",
+     "meta_keywords": "عدسة مكبرة, قراءة, إضاءة LED, محمولة, فحص",
+     "meta_title": "عدسة مكبرة للقراءة مع إضاءة LED",
+     "name": "عدسة مكبرة دائرية محمولة للقراءة مع إضاءة LED",
+     "short_description": "عدسة مكبرة مثالية لقراءة الكتب والصحف والمجلات بأقل حركة يدوية ولفترة قراءة طويلة."
+    },
+    "en": {
+     "description": "An ideal magnifier for reading books, newspapers and magazines with minimal hand movement and long reading sessions. Light and portable for easy carrying.\n\nIt needs batteries to power the LED. Batteries are not included.\n\nIt is also useful for examining facial skin and pores, in the beauty industry, manicure, ear inspection, sculpture and art appreciation, and for inspecting cameras, watches and other repair work.\n\nIt suits older people and students reading in dim light, dentists, tailors and embroidery work, and philately, jewellery, printing and farming.",
+     "meta_description": "Portable circular reading magnifier with LED light, ideal for reading and inspecting fine details.",
+     "meta_keywords": "magnifier, reading, LED light, portable, inspection",
+     "meta_title": "Circular Reading Magnifier with LED Light",
+     "name": "Portable Circular Reading Magnifier with LED Light",
+     "short_description": "An ideal magnifier for reading books, newspapers and magazines with minimal hand movement and long reading sessions."
+    },
+    "fr": {
+     "description": "Loupe idéale pour la lecture de livres, journaux et magazines avec un minimum de mouvement manuel et un long temps de lecture. Légère et portable pour faciliter les déplacements.\n\nElle a besoin de piles pour alimenter la LED. Les piles ne sont pas incluses.\n\nElle est aussi utile pour observer la peau du visage et les pores, dans l’industrie de la beauté, la manucure, l’examen des oreilles, les sculptures et l’appréciation des œuvres d’art, ainsi que pour l’inspection et la réparation des caméras, montres et autres objets.\n\nElle convient aux personnes âgées et aux étudiants qui lisent dans la pénombre, aux dentistes, tailleurs et travaux de broderie, ainsi qu’à la philatélie, aux bijoux, à l’impression et à l’agriculture.",
+     "meta_description": "Loupe de lecture circulaire portative avec éclairage LED, idéale pour la lecture et l’inspection des détails.",
+     "meta_keywords": "loupe, lecture, éclairage LED, portative, inspection",
+     "meta_title": "Loupe de Lecture Circulaire avec Éclairage LED",
+     "name": "Loupe de Lecture Circulaire Portative avec Éclairage LED",
+     "short_description": "Loupe idéale pour la lecture de livres, journaux et magazines avec un minimum de mouvement manuel et un long temps de lecture."
+    }
+   },
+   "sku": "doshift-43145"
+  },
+  {
+   "doshift_id": 121377,
+   "locales": {
+    "ar": {
+     "description": "صمم لحماية طاولاتك الخشبية وأغطية المائدة وأسطح العمل من حرارة الأطباق الخارجة من الفرن، يجمع مفرش الأطباق هذا بين الحرفية التقليدية وسطح استخدام كبير.\n\nمصنوع من حبات خيزران طبيعي مكربن منسوجة على شكل وريدات، بخيط نايلون عالي المقاومة، ويتكون من 15 وريدة زهرية بشبكة مرنة مفصلية، أي 3 في 5 أزهار من 6 بتلات.\n\nأبعاده 42 سم طولا في 27 سم عرضا وسمكه 0.8 سم، ويكفي لطبقين. يطوى بسهولة ويوضع كوحدة فردية.",
+     "meta_description": "مفرش أطباق مستطيل من الخيزران 42 في 27 سم، 15 وريدة زهرية، لحماية الطاولات من حرارة الأطباق.",
+     "meta_keywords": "مفرش أطباق, خيزران, مستطيل, حماية الطاولة, وريدات",
+     "meta_title": "مفرش أطباق مستطيل من الخيزران – 42 في 27 سم",
+     "name": "مفرش أطباق مستطيل من الخيزران المفرغ – 42 في 27 سم",
+     "short_description": "مفرش أطباق مستطيل كبير 42 في 27 سم من حبات خيزران منسوجة على شكل وريدات."
+    },
+    "en": {
+     "description": "Designed to protect your wooden tables, tablecloths and worktops from the intense heat of dishes coming out of the oven, this placemat combines traditional craftsmanship with a large useful surface.\n\nMade from natural carbonised bamboo shuttle beads woven into rosettes, with high-strength nylon thread, it is formed of 15 floral rosettes in a flexible jointed mesh, that is 3 by 5 flowers of 6 petals each.\n\nIt measures 42 cm long by 27 cm wide and 0.8 cm thick, and covers 2 dishes. It folds easily and comes as a single unit.",
+     "meta_description": "Rectangular bamboo placemat 42 by 27 cm, 15 floral rosettes, to protect tables from hot dishes.",
+     "meta_keywords": "placemat, bamboo, rectangular, table protection, rosettes",
+     "meta_title": "Rectangular Bamboo Placemat – 42 by 27 cm",
+     "name": "Rectangular Openwork Bamboo Placemat – 42 by 27 cm",
+     "short_description": "Large rectangular placemat 42 by 27 cm in woven bamboo shuttle beads arranged as rosettes."
+    },
+    "fr": {
+     "description": "Conçu pour protéger vos tables en bois, nappes et plans de travail de la chaleur intense des plats sortant du four, ce tapis dessous de plat allie artisanat traditionnel et grande surface utile.\n\nIl est fait de perles navettes en bambou naturel carbonisé tressées en rosaces, avec un fil nylon haute résistance, et se compose de 15 rosaces florales en maillage articulé souple, soit 3 par 5 fleurs de 6 pétales.\n\nSes dimensions sont de 42 cm de longueur sur 27 cm de largeur et 0,8 cm d’épaisseur, et il couvre 2 plats. Il se plie facilement et se présente en unité individuelle.",
+     "meta_description": "Grand dessous de plat rectangulaire en bambou 42 par 27 cm, 15 rosaces florales, pour protéger les tables de la chaleur des plats.",
+     "meta_keywords": "dessous de plat, bambou, rectangulaire, protection table, rosaces",
+     "meta_title": "Tapis Dessous de Plat Rectangulaire en Bambou – 42 par 27 cm",
+     "name": "Tapis Dessous de Plat Rectangulaire en Bambou Ajouré",
+     "short_description": "Grand dessous de plat rectangulaire 42 par 27 cm en perles navettes de bambou tressées en rosaces."
+    }
+   },
+   "sku": "doshift-121377"
+  },
+  {
+   "doshift_id": 121149,
+   "locales": {
+    "ar": {
+     "description": "صممت لتقديم صوت قوي في الداخل كما في الهواء الطلق، تنشر مكبرة الصوت اللاسلكية HM HM-945 قوة صوتية 30 واط مع جهير سخي وأصوات واضحة.\n\nيجمع هيكلها المتين ثنائي اللون الأسود والبرتقالي بين مقبض كبير مريح لسهولة النقل أثناء جميع أنشطتك.\n\nتتصل عبر البلوتوث اللاسلكي، وتتوفر على منفذ USB وقارئ بطاقة TF ومدخل مساعد، وتعمل ببطارية ليثيوم عالية السعة قابلة لإعادة الشحن عبر منفذ USB.",
+     "meta_description": "مكبرة صوت لاسلكية محمولة HM HM-945 بقوة 30 واط، سوداء وبرتقالية، بمقبض كبير وبطارية قابلة لإعادة الشحن.",
+     "meta_keywords": "مكبرة صوت لاسلكية, HM HM-945, 30 واط, محمولة, بلوتوث",
+     "meta_title": "مكبرة صوت لاسلكية HM HM-945 بقوة 30 واط",
+     "name": "مكبرة صوت لاسلكية محمولة HM HM-945 بقوة 30 واط",
+     "short_description": "مكبرة صوت بلوتوث متنقلة 30 واط سوداء وبرتقالية بمقبض كبير وبطارية قابلة لإعادة الشحن."
+    },
+    "en": {
+     "description": "Made to deliver powerful sound indoors and outdoors, the HM HM-945 wireless speaker puts out 30W of acoustic power with generous bass and crystal-clear voices.\n\nIts sturdy two-tone black and orange body includes a large ergonomic handle for easy carrying during all your activities.\n\nIt connects over wireless Bluetooth, and offers a USB port, a TF card reader and an auxiliary input, powered by a high-capacity rechargeable lithium battery via USB port.",
+     "meta_description": "HM HM-945 portable wireless speaker 30W, black and orange, with large handle and rechargeable battery.",
+     "meta_keywords": "wireless speaker, HM HM-945, 30W, portable, Bluetooth",
+     "meta_title": "HM HM-945 Portable Wireless Speaker 30W",
+     "name": "HM HM-945 Portable Wireless Speaker 30W",
+     "short_description": "Nomadic 30W Bluetooth speaker, black and orange, with large handle and rechargeable battery."
+    },
+    "fr": {
+     "description": "Conçue pour délivrer un son percutant en intérieur comme en plein air, l’enceinte sans fil HM HM-945 déploie une puissance acoustique de 30W offrant des basses généreuses et des voix cristallines.\n\nSa structure robuste bicolore noire et orange intègre une grande anse ergonomique pour un transport aisé lors de toutes vos activités.\n\nElle se connecte en Bluetooth sans fil et propose un port clé USB, un lecteur de carte TF et une entrée auxiliaire, alimentée par une batterie lithium haute capacité rechargeable via port USB.",
+     "meta_description": "Enceinte sans fil portable HM HM-945 30W, noire et orange, avec grande anse et batterie rechargeable.",
+     "meta_keywords": "enceinte sans fil, HM HM-945, 30W, portable, Bluetooth",
+     "meta_title": "Enceinte sans Fil Portable HM HM-945 30W",
+     "name": "Enceinte sans Fil Portable HM HM-945 30W",
+     "short_description": "Enceinte Bluetooth nomade 30W noire et orange avec grande anse et batterie rechargeable."
+    }
+   },
+   "sku": "doshift-121149"
+  },
+  {
+   "doshift_id": 120700,
+   "locales": {
+    "ar": {
+     "description": "بجماليتها السوداء غير اللامعة وشاشتها الغامرة، صممت ساعة Dinex DWS-30 Series 10 السوداء المتصلة لإدارة أيامك بكل سلاسة.\n\nتمنحك شاشتها اللمسية عالية الدقة بمقاس 2.3 بوصة وبدون حواف، مع زجاج منحني 2.5D من الحافة إلى الحافة، وضوحا مثاليا لقراءة إشعاراتك وإدارة موسيقاك ومتابعة مؤشراتك في لمحة.\n\nمزودة بميكروفون ومكبر صوت مدمجين، تدعم المكالمات عبر بلوتوث 5.2 مباشرة من معصمك دون إخراج هاتفك.\n\nتتابع معدل ضربات القلب والأكسجين في الدم SpO2 وعدد الخطوات والنوم، مع أوضاع رياضية متعددة. هيكلها مقاس 46 مم من سبيكة معدنية سوداء غير لامعة، مع سوار رياضي قابل للتبديل من السيليكون الأسود.",
+     "meta_description": "ساعة Dinex DWS-30 Series 10 سوداء متصلة، شاشة 2.3 بوصة، مكالمات بلوتوث، تتبع القلب وSpO2 والنوم.",
+     "meta_keywords": "ساعة متصلة, Dinex DWS-30, Series 10, بلوتوث, شاشة لمسية",
+     "meta_title": "ساعة متصلة Dinex DWS-30 Series 10 – إصدار أسود",
+     "name": "ساعة متصلة Dinex DWS-30 Series 10 – إصدار أسود",
+     "short_description": "ساعة ذكية Dinex DWS-30 Series 10 سوداء بشاشة كبيرة 2.3 بوصة ومكالمات بلوتوث."
+    },
+    "en": {
+     "description": "Combining a stealth matte black look with an immersive display, the black Dinex DWS-30 Series 10 connected watch is made to run your days smoothly.\n\nIts large 2.3-inch HD touchscreen with no bezels offers ideal clarity for reading your notifications, managing your music and checking your readings at a glance. Its edge-to-edge 2.5D curved glass completes the display.\n\nFitted with a built-in microphone and speaker, it supports Bluetooth 5.2 calls directly from your wrist without taking out your phone.\n\nIt tracks heart rate, blood oxygen SpO2, steps and sleep, with multi-sport modes. Its 46 mm case is in matte black metal alloy, with an interchangeable black silicone sports strap.",
+     "meta_description": "Black Dinex DWS-30 Series 10 connected watch, 2.3-inch screen, Bluetooth calls, heart rate, SpO2 and sleep tracking.",
+     "meta_keywords": "connected watch, Dinex DWS-30, Series 10, Bluetooth, touchscreen",
+     "meta_title": "Dinex DWS-30 Series 10 Connected Watch – Black Edition",
+     "name": "Dinex DWS-30 Series 10 Connected Watch – Black Edition",
+     "short_description": "Black Dinex DWS-30 Series 10 smartwatch with large 2.3-inch screen and Bluetooth calls."
+    },
+    "fr": {
+     "description": "Alliant une esthétique furtive noir mat et un affichage immersif, la montre connectée Dinex DWS-30 Series 10 Noire est conçue pour piloter vos journées en toute fluidité.\n\nSon grand écran tactile haute définition de 2,3 pouces sans bordures offre une clarté optimale pour lire vos notifications, gérer votre musique et suivre vos constantes en un coup d’œil. Son verre incurvé 2.5D bord à bord complète l’affichage.\n\nDotée d’un micro et d’un haut-parleur intégrés, elle prend en charge les appels Bluetooth 5.2 directement depuis votre poignet sans avoir à sortir votre téléphone.\n\nElle suit la fréquence cardiaque, l’oxygène sanguin SpO2, les pas et le sommeil, avec des modes multisports. Son boîtier de 46 mm est en alliage métallique noir mat, avec un bracelet sport interchangeable en silicone noir.",
+     "meta_description": "Montre connectée Dinex DWS-30 Series 10 noire, grand écran 2,3 pouces, appels Bluetooth, suivi du cœur, SpO2 et du sommeil.",
+     "meta_keywords": "montre connectée, Dinex DWS-30, Series 10, Bluetooth, écran tactile",
+     "meta_title": "Montre Connectée Dinex DWS-30 Series 10 – Édition Noire",
+     "name": "Montre Connectée Dinex DWS-30 Series 10 – Édition Noire",
+     "short_description": "Smartwatch Dinex DWS-30 Series 10 noire avec grand écran 2,3 pouces et appels Bluetooth."
+    }
+   },
+   "sku": "doshift-120700"
+  },
+  {
+   "doshift_id": 119748,
+   "locales": {
+    "ar": {
+     "description": "تجمع بين الأداء الحراري والعملية، تعد هذه القارورة المعزولة سعة 800 مل من الفولاذ المقاوم للصدأ عالي الجودة الرفيق المثالي للأيام النشطة.\n\nيحافظ تصميمها مزدوج الجدار المعزول بالفراغ على درجة حرارة مشروباتك المفضلة لمدة طويلة، سواء كانت قهوة ساخنة أو ماء مثلجا منعشا.\n\nغطاؤها اللولبي المحكم مزود بمقبض حلقي يتحول إلى حامل للهاتف الذكي، وبلمسة نهائية لامعة كالمرآة، وهي مناسبة لجلسات الرياضة والمكتب والسفر.",
+     "meta_description": "قارورة معزولة 800 مل من الستانلس ستيل بلمسة مرآة، جدار مزدوج، غطاء محكم مع حامل هاتف.",
+     "meta_keywords": "قارورة معزولة, 800 مل, ستانلس ستيل, حامل هاتف, جدار مزدوج",
+     "meta_title": "قارورة معزولة 800 مل مع غطاء حامل هاتف",
+     "name": "قارورة معزولة من الستانلس ستيل 800 مل مع غطاء حامل هاتف",
+     "short_description": "قارورة معزولة 800 مل من الستانلس ستيل بلمسة مرآة مع غطاء محكم يتحول إلى حامل هاتف ذكي."
+    },
+    "en": {
+     "description": "Combining thermal performance with practicality, this 800 ml bottle in high-quality stainless steel is the ideal companion for active days.\n\nIts vacuum-insulated double-wall design preserves the temperature of your favourite drinks for a long time, whether a steaming coffee or refreshingly iced water.\n\nIts sealed screw cap comes with a ring handle that converts into a smartphone holder, and its mirror finish suits gym sessions, the office and travel.",
+     "meta_description": "800 ml stainless steel isothermal bottle with mirror finish, double wall, sealed cap with phone holder.",
+     "meta_keywords": "isothermal bottle, 800 ml, stainless steel, phone holder, double wall",
+     "meta_title": "800 ml Stainless Steel Isothermal Bottle with Phone Holder Cap",
+     "name": "800 ml Stainless Steel Isothermal Bottle with Phone Holder Cap",
+     "short_description": "800 ml stainless steel isothermal bottle with mirror finish and sealed cap that converts into a smartphone holder."
+    },
+    "fr": {
+     "description": "Alliant performance thermique et praticité connectée, cette bouteille isotherme de 800 ml en acier inoxydable haute qualité est le compagnon idéal des journées actives.\n\nSa conception à double paroi isolée sous vide préserve durablement la température de vos boissons préférées, qu’il s’agisse d’un café fumant ou d’une eau glacée rafraîchissante.\n\nSon bouchon vissé étanche est doté d’une poignée anneau qui se convertit en support smartphone, et sa finition miroir convient aux séances de sport, au bureau et aux voyages.",
+     "meta_description": "Bouteille isotherme 800 ml en inox miroir, double paroi, bouchon étanche avec support téléphone.",
+     "meta_keywords": "bouteille isotherme, 800 ml, inox, support téléphone, double paroi",
+     "meta_title": "Bouteille Isotherme Inox 800 ml avec Bouchon Support Téléphone",
+     "name": "Bouteille Isotherme Inox 800 ml avec Bouchon Support Téléphone",
+     "short_description": "Bouteille isotherme 800 ml en inox miroir avec bouchon étanche convertible en support smartphone."
+    }
+   },
+   "sku": "doshift-119748"
+  },
+  {
+   "doshift_id": 119711,
+   "locales": {
+    "ar": {
+     "description": "تدمج ماكينة القص الاحترافية VGR V-270 محركا دوارا مغناطيسيا يدفع الشفرة بسرعة قياسية تبلغ 9000 دورة في الدقيقة، لقص متدرج ونظيف دون أي شد.\n\nيضمن جسمها المعدني بالكامل ثباتا مثاليا وتبديدا ممتازا للحرارة، بينما تضمن شفرتها المتحركة المصنوعة من السيراميك قصا دقيقا للغاية مع تسخين ضئيل أثناء الجلسات الطويلة.\n\nتعمل ببطارية ليثيوم أيون 2500 مللي أمبير: 250 دقيقة تشغيل مقابل 3 ساعات شحن. وتشير شاشة LED المدمجة إلى نسبة البطارية والسرعة، مع ذراع ضبط لشفرة القطع.",
+     "meta_description": "ماكينة قص احترافية VGR V-270 معدنية 9000 دورة في الدقيقة، شفرة سيراميك، شاشة LED، بطارية 2500 مللي أمبير.",
+     "meta_keywords": "ماكينة قص احترافية, VGR V-270, 9000 دورة, سيراميك, شاشة LED",
+     "meta_title": "ماكينة قص احترافية VGR V-270 – سرعة عالية",
+     "name": "ماكينة قص احترافية عالية السرعة VGR V-270",
+     "short_description": "ماكينة قص معدنية 9000 دورة في الدقيقة بشفرة سيراميك وشاشة LED وبطارية 2500 مللي أمبير."
+    },
+    "en": {
+     "description": "The VGR V-270 professional cutting trimmer has a magnetic rotary motor driving the blade at a record speed of 9,000 revolutions per minute, for clean fades and cuts with no pulling.\n\nIts fully metal body ensures exemplary stability and excellent heat dissipation, while its moving ceramic blade guarantees ultra-precise cutting with minimal heating during long sessions.\n\nIt runs on a 2,500 mAh lithium-ion battery: 250 minutes of use for 3 hours of charging. Its built-in LED display shows the battery percentage and speed, with an adjustment lever for the cutting head.",
+     "meta_description": "VGR V-270 professional metal trimmer, 9,000 rpm, ceramic blade, LED display, 2,500 mAh battery.",
+     "meta_keywords": "professional trimmer, VGR V-270, 9000 rpm, ceramic blade, LED display",
+     "meta_title": "VGR V-270 Professional High-Speed Trimmer",
+     "name": "VGR V-270 Professional High-Speed Trimmer",
+     "short_description": "Metal cutting trimmer, 9,000 rpm, ceramic blade, LED display and 2,500 mAh battery."
+    },
+    "fr": {
+     "description": "La tondeuse de coupe professionnelle VGR V-270 intègre un moteur rotatif magnétique propulsant la lame à une vitesse record de 9 000 tours par minute pour des dégradés et coupes nettes sans aucun tiraillement.\n\nSon corps entièrement métallique assure une stabilité exemplaire et une excellente dissipation thermique, tandis que sa lame mobile en céramique garantit une coupe ultra-précise et un échauffement minimal lors des sessions prolongées.\n\nElle fonctionne avec une batterie lithium-ion de 2 500 mAh : 250 min d’autonomie pour 3 h de charge. Son écran LED intégré indique le pourcentage de batterie et la vitesse, avec un levier d’ajustement pour la tête de coupe.",
+     "meta_description": "Tondeuse professionnelle VGR V-270 métallique 9 000 tr/min, lame céramique, écran LED, batterie 2 500 mAh.",
+     "meta_keywords": "tondeuse professionnelle, VGR V-270, 9000 tr/min, lame céramique, écran LED",
+     "meta_title": "Tondeuse Professionnelle Haute Vitesse VGR V-270",
+     "name": "Tondeuse Professionnelle Haute Vitesse VGR V-270",
+     "short_description": "Tondeuse de coupe métallique 9 000 tr/min avec lame céramique, écran LED et batterie 2 500 mAh."
+    }
+   },
+   "sku": "doshift-119711"
+  },
+  {
+   "doshift_id": 119274,
+   "locales": {
+    "ar": {
+     "description": "صمم مسدس التدليك Fascia Gun Light Age لتخفيف توتر العضلات ومرافقة التعافي بعد الرياضة، بتدليك موضعي عميق بالطرق.\n\nمزود برأس مبتكر ثلاثي الكرات ومحرك بست سرعات قابلة للضبط، يساعد على إرخاء العضلات بسرعة.\n\nتتراوح سرعاته الست بين 1800 و3200 دورة في الدقيقة، مع رؤوس قابلة للتبديل ومحرك هادئ عالي التردد.\n\nيعمل ببطارية ليثيوم أيون قابلة لإعادة الشحن تدوم طويلا عبر منفذ USB، وهيكله من ABS رمادي اللون.",
+     "meta_description": "مسدس تدليك عضلي Fascia Gun Light Age بست سرعات، رأس ثلاثي الكرات، قابل لإعادة الشحن عبر USB.",
+     "meta_keywords": "مسدس تدليك, عضلات, 6 سرعات, Fascia Gun, USB",
+     "meta_title": "مسدس تدليك عضلي Fascia Gun Light Age – 6 سرعات",
+     "name": "مسدس تدليك عضلي Fascia Gun Light Age – 6 سرعات",
+     "short_description": "مسدس تدليك بست سرعات من ABS رمادي مع رأس مبتكر ثلاثي الكرات وشحن USB."
+    },
+    "en": {
+     "description": "Made to ease muscle tension and support recovery after sport, the Fascia Gun Light Age massage gun offers targeted, deep percussion massage.\n\nFitted with an innovative triple-sphere striking head and a motor with 6 adjustable speeds, it helps relax muscles quickly.\n\nIts 6 speeds range from 1,800 to 3,200 rpm, with interchangeable heads and a quiet, high-frequency motor.\n\nIt runs on a long-lasting rechargeable Li-ion battery via USB port, in a grey ABS body.",
+     "meta_description": "Fascia Gun Light Age muscle massage gun, 6 speeds, triple-sphere head, rechargeable via USB.",
+     "meta_keywords": "massage gun, muscles, 6 speeds, Fascia Gun, USB",
+     "meta_title": "Fascia Gun Light Age Muscle Massage Gun – 6 Speeds",
+     "name": "Fascia Gun Light Age Muscle Massage Gun – 6 Speeds",
+     "short_description": "6-speed massage gun in grey ABS with innovative triple-sphere head and USB charging."
+    },
+    "fr": {
+     "description": "Conçu pour soulager les tensions musculaires du quotidien et accompagner la récupération des sportifs, le pistolet de massage Fascia Gun Light Age offre un massage par percussion ciblé et profond.\n\nÉquipé d’une tête innovante à triple sphère de frappe et d’un moteur à 6 vitesses réglables, il aide à détendre rapidement les muscles.\n\nSes 6 vitesses vont de 1 800 à 3 200 tr/min, avec des têtes interchangeables et un moteur haute fréquence silencieux.\n\nIl fonctionne avec une batterie Li-ion rechargeable longue durée via port USB, dans un corps en ABS gris.",
+     "meta_description": "Pistolet de massage musculaire Fascia Gun Light Age 6 vitesses, tête triple sphère, rechargeable via USB.",
+     "meta_keywords": "pistolet de massage, musculaire, 6 vitesses, Fascia Gun, USB",
+     "meta_title": "Pistolet de Massage Musculaire Fascia Gun Light Age – 6 Vitesses",
+     "name": "Pistolet de Massage Musculaire Fascia Gun Light Age – 6 Vitesses",
+     "short_description": "Pistolet de massage 6 vitesses en ABS gris avec tête innovante à triple sphère et recharge USB."
+    }
+   },
+   "sku": "doshift-119274"
+  },
+  {
+   "doshift_id": 119226,
+   "locales": {
+    "ar": {
+     "description": "يجمع هذا الدرون الذي يعمل بجهاز تحكم عن بعد بين شكل طائرة مقاتلة وبنية بأربع مراوح مدمجة.\n\nيحيط هيكله الأسود ذو النقوش الزرقاء بالمراوح داخل أربع فتحات دائرية، بينما يمنحه الأنف الطويل والأجنحة الواسعة مظهرا مميزا.\n\nيتم التحكم فيه عن بعد، وتظهر وحدة التحكم عن بعد على العلبة. هيكله الأسود ذو سطح محبب، مع صندوق مركزي مستطيل.",
+     "meta_description": "درون بجهاز تحكم عن بعد بشكل طائرة مقاتلة، أسود وأزرق، بأربع مراوح مدمجة في الهيكل.",
+     "meta_keywords": "درون, جهاز تحكم عن بعد, طائرة مقاتلة, 4 مراوح, أسود وأزرق",
+     "meta_title": "درون بجهاز تحكم عن بعد بشكل طائرة مقاتلة – أسود وأزرق",
+     "name": "درون بجهاز تحكم عن بعد «طائرة مقاتلة» أسود وأزرق",
+     "short_description": "درون بجهاز تحكم عن بعد أسود وأزرق بشكل طائرة مقاتلة، بأربع مراوح مدمجة في الهيكل."
+    },
+    "en": {
+     "description": "This remote-controlled drone combines a fighter aircraft silhouette with four rotors built into the frame.\n\nIts black frame with blue patterns encloses the propellers in four circular openings, while the long nose and wide wings give it a distinctive look.\n\nIt is piloted remotely, and the remote control is shown on the box. Its black frame has a textured surface, with a rectangular central housing.",
+     "meta_description": "Remote-controlled drone with fighter aircraft silhouette, black and blue, with four rotors built into the frame.",
+     "meta_keywords": "drone, remote control, fighter aircraft, 4 rotors, black and blue",
+     "meta_title": "Remote-Controlled Fighter Aircraft Drone – Black and Blue",
+     "name": "Remote-Controlled Fighter Aircraft Drone – Black and Blue",
+     "short_description": "Black and blue remote-controlled drone with a fighter aircraft silhouette and four rotors built into the frame."
+    },
+    "fr": {
+     "description": "Ce drone radiocommandé associe une silhouette d’avion de chasse à une architecture à quatre rotors intégrés.\n\nSon châssis noir aux motifs bleus entoure les hélices dans quatre ouvertures circulaires, tandis que le nez allongé et les ailes larges lui donnent une apparence distincte.\n\nIl se pilote à distance, et la radiocommande est illustrée sur la boîte. Son châssis noir présente une surface texturée, avec un boîtier central rectangulaire.",
+     "meta_description": "Drone radiocommandé à silhouette d’avion de chasse, noir et bleu, avec quatre rotors intégrés dans le châssis.",
+     "meta_keywords": "drone, radiocommandé, avion de chasse, 4 rotors, noir et bleu",
+     "meta_title": "Drone Radiocommandé Avion de Chasse – Noir et Bleu",
+     "name": "Drone Radiocommandé « Fighter Aircraft » Noir et Bleu",
+     "short_description": "Drone radiocommandé noir et bleu à silhouette d’avion de chasse, avec quatre rotors intégrés dans le châssis."
+    }
+   },
+   "sku": "doshift-119226"
+  },
+  {
+   "doshift_id": 119136,
+   "locales": {
+    "ar": {
+     "description": "احمِ داخل سيارتك من الحرارة الشديدة وأظهر ألوان بلدك بفخر مع واقي الشمس القابل للطي للزجاج الأمامي «أحب المغرب». مصنوع من طبقة ألمنيوم عازلة للحرارة مع فقاعات هواء مزدوجة، يعمل كحاجز يعكس أشعة الشمس ويحمي لوحة القيادة والمقود والمقاعد من الحرارة وتغير اللون.\n\nيتميز بتصميم أسود الأطلس بأقمصة المنتخب المغربي، ويُطوى على شكل أكورديون لسهولة التخزين. مزود بفتحة علوية لمرآة الرؤية الخلفية وشريط مطاطي للتثبيت أثناء التخزين. مقاسه 130 × 70 سم، مناسب للزجاج الأمامي.",
+     "meta_description": "واقي شمس قابل للطي للزجاج الأمامي من الألمنيوم العازل للحرارة بتصميم أسود الأطلس وعبارة «أحب المغرب»، مقاس 130 × 70 سم.",
+     "meta_keywords": "واقي شمس السيارة، واقي الزجاج الأمامي، أحب المغرب، أسود الأطلس، حماية من الشمس، إكسسوارات السيارة",
+     "meta_title": "واقي شمس للزجاج الأمامي «أحب المغرب» — أسود الأطلس 130 × 70 سم",
+     "name": "واقي شمس قابل للطي للزجاج الأمامي «أحب المغرب» — أسود الأطلس، 130 × 70 سم",
+     "short_description": "واقي شمس أكورديون للزجاج الأمامي بقياس 130 × 70 سم، من الألمنيوم العازل للحرارة، بتصميم أسود الأطلس وعبارة «أحب المغرب»."
+    },
+    "en": {
+     "description": "Protect your car interior from stifling heat while proudly showing the national colours with this “I Love Morocco” windshield sun shade. Made from a multi-layer aluminium bubble insulating material, it acts as a reflective shield against infrared and UV rays, helping preserve your dashboard, steering wheel and seats from heat damage and sun fading.\n\nIt features a pair of Atlas Lions in Morocco shirts with the “I Love Morocco” wording, and folds accordion-style for easy storage. A top notch fits around the rear-view mirror, and an elastic strap keeps it rolled up when stored. Size 130 × 70 cm, made for the front windshield.",
+     "meta_description": "Accordion windshield sun shade in heat-insulating thermal aluminium with an Atlas Lions “I Love Morocco” design, 130 × 70 cm.",
+     "meta_keywords": "car sun shade, windshield sun shade, I Love Morocco, Atlas Lions, UV protection, car accessories",
+     "meta_title": "Folding Windshield Sun Shade “I Love Morocco” — Atlas Lions 130 × 70 cm",
+     "name": "Folding Windshield Sun Shade “I Love Morocco” — Atlas Lions, 130 × 70 cm",
+     "short_description": "Accordion-fold windshield sun shade, 130 × 70 cm, in heat-insulating thermal aluminium with an Atlas Lions “I Love Morocco” design."
+    },
+    "fr": {
+     "description": "Protégez l’habitacle de votre véhicule contre la chaleur étouffante tout en affichant fièrement les couleurs nationales avec ce pare-soleil pour pare-brise « J’aime mon Maroc ». Conçu à partir d’un matériau isolant thermique à bulles d’aluminium multicouche, il agit comme un véritable bouclier qui réfléchit les rayons infrarouges et UV et préserve votre tableau de bord, votre volant et vos sièges de la chaleur et de la décoloration solaire.\n\nIl présente un couple de Lions de l’Atlas en maillots du Maroc avec l’inscription « J’aime mon Maroc », et se plie en accordéon pour un rangement facile. Une encoche supérieure accueille le rétroviseur et un élastique maintient le pare-soleil enroulé une fois rangé. Dimensions : 130 × 70 cm, pour le pare-brise avant.",
+     "meta_description": "Pare-soleil accordéon pour pare-brise en aluminium thermique isolant, motif Lions de l’Atlas « J’aime mon Maroc », 130 × 70 cm.",
+     "meta_keywords": "pare-soleil voiture, pare-soleil pare-brise, J’aime mon Maroc, Lions de l’Atlas, protection UV, accessoires auto",
+     "meta_title": "Pare-soleil pare-brise « J’aime mon Maroc » — Lions de l’Atlas 130 × 70 cm",
+     "name": "Pare-soleil pliable pour pare-brise « J’aime mon Maroc » — Lions de l’Atlas, 130 × 70 cm",
+     "short_description": "Pare-soleil accordéon pour pare-brise 130 × 70 cm en aluminium thermique isolant, au motif Lions de l’Atlas « J’aime mon Maroc »."
+    }
+   },
+   "sku": "doshift-119136"
+  },
+  {
+   "doshift_id": 118993,
+   "locales": {
+    "ar": {
+     "description": "أضف طبقة من الراحة بينك وبين مقعدك مع هذه الوسادة السوداء. سطحها محدد الشكل بحواف مستديرة وفتحة مفتوحة على شكل حرف U، وتوضع على أي مقعد لتوفير دعم إضافي أثناء الجلوس.\n\nحسب ما هو مذكور على العبوة، الحشوة من إسفنج الذاكرة. الغطاء الظاهر من قماش أسود بمظهر مخملي، مع خياطة تتبع محيط الوسادة. لونها أسود، وتصميمها العملي يناسب الكرسي أو مقعد السيارة أو أي مقعد تحتاج فيه إلى راحة أكثر.",
+     "meta_description": "وسادة جلوس سوداء بإسفنج الذاكرة، سطح محدد وحواف مستديرة وفتحة على شكل حرف U، بغطاء قماشي بمظهر مخملي.",
+     "meta_keywords": "وسادة جلوس، إسفنج الذاكرة، وسادة مقعد، راحة الجلوس، وسادة سوداء",
+     "meta_title": "وسادة جلوس سوداء بإسفنج الذاكرة مع فتحة U",
+     "name": "وسادة جلوس سوداء بإسفنج الذاكرة مع فتحة على شكل حرف U",
+     "short_description": "وسادة جلوس سوداء بسطح محدد وحواف مستديرة وفتحة مفتوحة على شكل حرف U، لراحة إضافية أثناء الجلوس."
+    },
+    "en": {
+     "description": "Add a layer of comfort between you and your seat with this black seat cushion. Its contoured surface has rounded edges and an open U-shaped cut-out, and it sits on any seat to add extra padding while you sit.\n\nThe packaging states a memory foam filling. The visible cover is a black textile with a velvety look, with stitching that follows the cushion outline. Black in colour, its practical shape suits a chair, a car seat or any seat where you want a little more comfort.",
+     "meta_description": "Black memory foam seat cushion with a contoured surface, rounded edges and an open U-shaped cut-out, with a velvety-look fabric cover.",
+     "meta_keywords": "seat cushion, memory foam cushion, chair cushion, sitting comfort, black cushion",
+     "meta_title": "Black Memory Foam Seat Cushion with U-Shaped Cut-Out",
+     "name": "Black Memory Foam Seat Cushion with U-Shaped Cut-Out",
+     "short_description": "Black seat cushion with a contoured surface, rounded edges and an open U-shaped cut-out for extra sitting comfort."
+    },
+    "fr": {
+     "description": "Ajoutez une couche de confort entre vous et votre siège avec ce coussin d’assise noir. Sa surface profilée présente des contours arrondis et une découpe ouverte en U, et il se pose sur une assise pour ajouter du rembourrage pendant que vous êtes assis.\n\nL’emballage indique un garnissage en mousse à mémoire de forme. Le revêtement visible est un textile noir à l’aspect velouté, avec une couture qui suit le contour du coussin. De couleur noire, sa forme pratique convient à une chaise, à un siège de voiture ou à toute assise où vous souhaitez plus de confort.",
+     "meta_description": "Coussin d’assise noir à mémoire de forme, surface profilée, contours arrondis et découpe en U, revêtement textile à l’aspect velouté.",
+     "meta_keywords": "coussin d’assise, mousse à mémoire de forme, coussin de chaise, confort d’assise, coussin noir",
+     "meta_title": "Coussin d’assise noir à mémoire de forme avec découpe en U",
+     "name": "Coussin d’assise noir à mémoire de forme avec découpe en U",
+     "short_description": "Coussin d’assise noir à surface profilée, contours arrondis et découpe ouverte en U, pour un confort d’assise supplémentaire."
+    }
+   },
+   "sku": "doshift-118993"
+  },
+  {
+   "doshift_id": 118961,
+   "locales": {
+    "ar": {
+     "description": "حسّن الرؤية والسلامة ليلاً ونهاراً مع شريط السلامة العاكس SG-88138. يعتمد على تقنية المنشورات الدقيقة عالية الأداء بهيكل خلايا النحل، فيلتقط ضوء المصابيح ويعيده من مسافة بعيدة ومن زوايا متعددة.\n\nالشريط مزين بأسهم اتجاهية زرقاء ملكية على خلفية بيضاء فضية، ويستخدم للتأشير والإرشاد والسلامة. عرضه 5 سم في لفة مدمجة، ولاصقه أكريليكي دائم حساس للضغط وعالي الالتصاق. مناسب للمركبات والمعدات والأماكن التي تحتاج إلى إشارة واضحة.",
+     "meta_description": "شريط لاصق عاكس للسلامة بعرض 5 سم، بأسهم زرقاء وبيضاء وتقنية المنشورات الدقيقة بهيكل خلايا النحل، لرؤية عالية ليلاً ونهاراً.",
+     "meta_keywords": "شريط عاكس، شريط سلامة، شريط تحذيري، أسهم عاكسة، رؤية ليلية",
+     "meta_title": "شريط عاكس للسلامة بأسهم أبيض وأزرق SG-88138 — 5 سم",
+     "name": "شريط عاكس للسلامة بأسهم أبيض وأزرق SG-88138 (5 سم)",
+     "short_description": "شريط لاصق عاكس للضوء بعرض 5 سم، بأسهم زرقاء وبيضاء وهيكل خلايا نحل لرؤية عالية ليلاً ونهاراً."
+    },
+    "en": {
+     "description": "Improve visual signalling and help prevent collisions day and night with the SG-88138 reflective safety tape roll. Its high-performance microprismatic technology with a honeycomb structure catches headlight beams and reflects them back from a long distance and at many angles of incidence.\n\nThe tape shows directional chevron arrows in royal blue on a silvery white background, for safety marking and guidance. The roll is a compact 5 cm wide, with a permanent pressure-sensitive acrylic adhesive with strong grip. Suitable for vehicles, equipment and places that need a clear, visible marking.",
+     "meta_description": "Reflective adhesive safety tape, 5 cm wide, with blue and white chevron arrows and microprismatic honeycomb technology for high visibility.",
+     "meta_keywords": "reflective tape, safety tape, warning tape, chevron tape, night visibility",
+     "meta_title": "Reflective Safety Tape Blue and White Arrows SG-88138 — 5 cm",
+     "name": "Reflective Safety Tape with Blue and White Arrows SG-88138 (5 cm)",
+     "short_description": "Reflective adhesive tape, 5 cm wide, with blue and white chevron arrows and a honeycomb structure for high visibility day and night."
+    },
+    "fr": {
+     "description": "Assurez une signalisation visuelle maximale et prévenez les risques de collision de jour comme de nuit grâce au rouleau de bande réfléchissante SG-88138. Doté d’une technologie microprismatique haute performance à structure en nid d’abeille, ce ruban de sécurité capte et renvoie la lumière des projecteurs à grande distance, sous de multiples angles d’incidence.\n\nLe ruban présente des chevrons directionnels en flèche bleu royal sur fond blanc argenté, pour le balisage et la signalisation de sécurité. Largeur de bande de 5 cm en format rouleau compact, avec une colle acrylique permanente sensible à la pression et à haute adhérence. Il convient aux véhicules, aux équipements et aux endroits qui demandent un marquage bien visible.",
+     "meta_description": "Ruban adhésif rétroréfléchissant de 5 cm à chevrons bleu et blanc, technologie microprismatique en nid d’abeille, haute visibilité jour et nuit.",
+     "meta_keywords": "bande réfléchissante, ruban de sécurité, ruban de balisage, chevrons réfléchissants, visibilité nocturne",
+     "meta_title": "Bande réfléchissante de sécurité à flèches blanc et bleu SG-88138 — 5 cm",
+     "name": "Bande réfléchissante de sécurité à flèches blanc et bleu SG-88138 (5 cm)",
+     "short_description": "Ruban adhésif rétroréfléchissant de 5 cm à chevrons bleu et blanc et structure alvéolée, pour une haute visibilité de jour comme de nuit."
+    }
+   },
+   "sku": "doshift-118961"
+  },
+  {
+   "doshift_id": 118912,
+   "locales": {
+    "ar": {
+     "description": "منشار يدوي عملي للقطع اليدوي، بطول معلن 450 مم (18 بوصة). شفرته سوداء مسننة على حافة واحدة، ومقبضه المغلق أصفر برتقالي مع مناطق قبض سوداء تسهل الإمساك أثناء النشر.\n\nتثبيت المقبض بالشفرة يتم بالبراغي، مما يمنح الأداة تماسكاً جيداً أثناء العمل. مناسب لأعمال النجارة والقطع اليدوي في الورشة أو المنزل. المرجع: 71916.",
+     "meta_description": "منشار يدوي بطول 450 مم، شفرة سوداء مسننة ومقبض مغلق أصفر برتقالي بمناطق قبض سوداء وتثبيت بالبراغي.",
+     "meta_keywords": "منشار يدوي، منشار نجارة، أدوات يدوية، منشار 450 مم، أدوات الورشة",
+     "meta_title": "منشار يدوي 450 مم بمقبض مانع للانزلاق",
+     "name": "منشار يدوي 450 مم بمقبض مانع للانزلاق",
+     "short_description": "منشار يدوي بطول 450 مم، بشفرة سوداء مسننة ومقبض مغلق أصفر برتقالي بمناطق قبض سوداء."
+    },
+    "en": {
+     "description": "A practical hand saw for manual cutting, with a stated length of 450 mm (18 inches). Its black blade is toothed along one edge, and its closed yellow-orange handle has black grip zones that make it easier to hold while sawing.\n\nThe handle is screwed to the blade, giving the tool a solid hold in use. Suitable for woodwork and manual cutting jobs in the workshop or at home. Reference: 71916.",
+     "meta_description": "450 mm hand saw with a black toothed blade and a closed yellow-orange handle with black grip zones and a screwed fixing.",
+     "meta_keywords": "hand saw, wood saw, hand tools, 450 mm saw, workshop tools",
+     "meta_title": "450 mm Hand Saw with Non-Slip Handle",
+     "name": "450 mm Hand Saw with Non-Slip Handle",
+     "short_description": "450 mm hand saw with a black toothed blade and a closed yellow-orange handle with black grip zones."
+    },
+    "fr": {
+     "description": "Une scie à main pratique pour le sciage manuel, d’une longueur annoncée de 450 mm (18 pouces). Sa lame noire est dentée sur un bord, et sa poignée fermée jaune-orangé comporte des zones de préhension noires qui facilitent la tenue pendant le sciage.\n\nLa fixation de la poignée à la lame est vissée, ce qui donne à l’outil une bonne tenue en cours d’utilisation. Elle convient aux travaux de menuiserie et de découpe manuelle, à l’atelier ou à la maison. Référence : 71916.",
+     "meta_description": "Scie à main de 450 mm, lame noire dentée et poignée fermée jaune-orangé à zones de préhension noires, fixation vissée.",
+     "meta_keywords": "scie à main, scie à bois, outils à main, scie 450 mm, outils d’atelier",
+     "meta_title": "Scie à main 450 mm avec poignée antidérapante",
+     "name": "Scie à main 450 mm avec poignée antidérapante",
+     "short_description": "Scie à main de 450 mm avec lame noire dentée et poignée fermée jaune-orangé à zones de préhension noires."
+    }
+   },
+   "sku": "doshift-118912"
+  },
+  {
+   "doshift_id": 118651,
+   "locales": {
+    "ar": {
+     "description": "جففي وصففي شعرك وأضيفي إليه حجماً في خطوة واحدة مع فرشاة الهواء الساخن SOKANY SK-15055 بقدرة 1260 واط. تجمع بين نفخ مجفف الشعر ودقة فرشاة حرارية بيضاوية، لتجفيف الشعر وتمشيطه وتنعيمه ومنحه حجماً.\n\nالأنبوب الحراري البيضاوي من سيراميك التورمالين الأيوني مع أسنان مختلطة لفك التشابك وتقليل التجعد. حلقة دوارة سفلية بثلاثة مستويات لحرارة وسرعة تدفق الهواء (منخفض / متوسط / عالٍ). جسم أسود غير لامع مع حلقات ذهبية وردية، وسلك دوار 360 درجة وطرف عازل بارد. تعمل على 220-240 فولط، 50/60 هرتز.",
+     "meta_description": "فرشاة هواء ساخن 1260 واط من سيراميك التورمالين مع أسنان مختلطة مضادة للتجعد، 3 مستويات حرارة وسرعة، وسلك دوار 360 درجة.",
+     "meta_keywords": "فرشاة هواء ساخن، فرشاة تجفيف الشعر، تكثيف الشعر، SOKANY، تصفيف الشعر",
+     "meta_title": "فرشاة هواء ساخن SOKANY SK-15055 — 1260 واط للتكثيف",
+     "name": "فرشاة هواء ساخن للتكثيف 1260 واط SOKANY SK-15055",
+     "short_description": "فرشاة هواء ساخن 1260 واط من السيراميك التورمالين مع أسنان مختلطة مضادة للتجعد و3 مستويات حرارة وسرعة."
+    },
+    "en": {
+     "description": "Dry, detangle, smooth and add volume to your hair in a single step with the SOKANY 1260W volumising hot air brush (SK-15055). It combines the powerful airflow of a hair dryer with the precision of an oval thermal brush, for drying and styling in one gesture.\n\nThe oval thermal barrel is in ionic tourmaline ceramic with mixed detangling bristles that help reduce frizz. A lower rotating ring offers 3 levels of temperature and airflow speed (Low / Middle / High). Matte black body with rose gold rings, a 360-degree rotating cord and a cool insulating tip. Runs on 220-240V, 50/60 Hz.",
+     "meta_description": "1260W volumising hot air brush in ionic tourmaline ceramic with mixed anti-frizz bristles, 3 heat and speed settings and a 360-degree rotating cord.",
+     "meta_keywords": "hot air brush, hair dryer brush, volumising brush, SOKANY, hair styling",
+     "meta_title": "1260W Hot Air Volumising Brush SOKANY SK-15055",
+     "name": "1260W Hot Air Volumising Brush SOKANY SK-15055",
+     "short_description": "1260W volumising hot air brush in ionic tourmaline ceramic with mixed anti-frizz bristles and 3 adjustable heat and speed settings."
+    },
+    "fr": {
+     "description": "Séchez, démêlez, lissez et donnez du volume à votre chevelure en un seul geste avec la brosse soufflante volumatrice SOKANY 1260W (SK-15055). Elle combine le souffle d’un sèche-cheveux et la précision d’une brosse thermique ovale, pour sécher et coiffer en même temps.\n\nLe tube thermique ovale est en céramique tourmaline ionique avec des picots mixtes démêlants qui aident à limiter les frisottis. Une bague rotative inférieure propose 3 niveaux de température et de vitesse du flux d’air (Low / Middle / High). Corps noir mat et anneaux or rose, cordon rotatif à 360° et embout isolant froid. Alimentation 220-240V, 50/60 Hz.",
+     "meta_description": "Brosse soufflante volumatrice 1260W en céramique tourmaline, picots mixtes anti-frisottis, 3 réglages de température et de vitesse, cordon rotatif 360°.",
+     "meta_keywords": "brosse soufflante, brosse séchante, brosse volumatrice, SOKANY, coiffure",
+     "meta_title": "Brosse soufflante 1260W SOKANY SK-15055 — volume et lissage",
+     "name": "Brosse soufflante et chauffante 1260W SOKANY SK-15055",
+     "short_description": "Brosse soufflante volumatrice 1260W en céramique tourmaline avec picots mixtes anti-frisottis et 3 vitesses réglables."
+    }
+   },
+   "sku": "doshift-118651"
+  },
+  {
+   "doshift_id": 116982,
+   "locales": {
+    "ar": {
+     "description": "أضف لمسة مضيئة إلى منزلك مع هذه الكرة الزخرفية بتأثير الكريستال. سطحها متعدد الأوجه يضاعف الضوء الدافئ ويرسم انعكاسات على الأثاث الذي توضع عليه.\n\nغطاؤها العلوي وقاعدتها المتقاطعة بمظهر الخشب يكملان شكلها الدائري، لتزيين وحدة التحكم أو طاولة السرير أو زاوية في غرفة المعيشة. الكرة شفافة متعددة الأوجه مع وصلة أفقية في الوسط، وزر دائري ظاهر على الغطاء. قطعة زخرفية بسيطة تضفي دفئاً على المكان.",
+     "meta_description": "كرة مضيئة زخرفية بتأثير الكريستال، سطح متعدد الأوجه بضوء دافئ وقاعدة متقاطعة بمظهر الخشب.",
+     "meta_keywords": "كرة مضيئة، ديكور مضيء، تأثير الكريستال، إضاءة زخرفية، ديكور المنزل",
+     "meta_title": "كرة مضيئة بتأثير الكريستال على قاعدة بمظهر الخشب",
+     "name": "كرة مضيئة بتأثير الكريستال على قاعدة بمظهر الخشب",
+     "short_description": "كرة مضيئة مزخرفة بأسطح متعددة وقاعدة بمظهر الخشب، تخلق انعكاسات دافئة في منزلك."
+    },
+    "en": {
+     "description": "Bring a touch of light to your home with this crystal-effect decorative ball. Its faceted surface multiplies the warm light and draws reflections across the furniture it sits on.\n\nIts cap and crossed wood-look stand complete its rounded shape, dressing up a console, a bedside table or a corner of the living room. The sphere is transparent and faceted with a central horizontal join, and a round button is visible on the cap. A simple decorative piece that adds warmth to a room.",
+     "meta_description": "Decorative crystal-effect light ball with a faceted surface and warm light, on a crossed wood-look stand.",
+     "meta_keywords": "light ball, decorative light, crystal effect, decorative lighting, home decor",
+     "meta_title": "Crystal-Effect Light Ball on Wood-Look Stand",
+     "name": "Crystal-Effect Light Ball on a Wood-Look Stand",
+     "short_description": "A faceted crystal-effect light ball on a wood-look stand, creating warm reflections in your home."
+    },
+    "fr": {
+     "description": "Apportez une touche lumineuse à votre intérieur avec cette boule décorative effet cristal. Sa surface à facettes démultiplie la lumière chaude et dessine des reflets sur le meuble qui l’accueille.\n\nSon capot et son support entrecroisé aspect bois complètent sa silhouette arrondie, pour habiller une console, une table de chevet ou un coin du salon. La sphère est transparente et à facettes, avec une jonction horizontale centrale, et un bouton circulaire est visible sur le capot. Une pièce décorative simple qui réchauffe l’ambiance d’une pièce.",
+     "meta_description": "Boule lumineuse décorative effet cristal, surface à facettes et lumière chaude, sur support entrecroisé aspect bois.",
+     "meta_keywords": "boule lumineuse, lumière décorative, effet cristal, éclairage décoratif, décoration intérieure",
+     "meta_title": "Boule lumineuse effet cristal sur support aspect bois",
+     "name": "Boule lumineuse effet cristal sur support aspect bois",
+     "short_description": "Boule lumineuse à facettes sur support aspect bois, pour créer des reflets chaleureux dans votre intérieur."
+    }
+   },
+   "sku": "doshift-116982"
+  },
+  {
+   "doshift_id": 116625,
+   "locales": {
+    "ar": {
+     "description": "حوّل خرطوم حديقتك العادي إلى أداة تنظيف وسقي متعددة الاستعمالات مع مدفع الماء BZ JBT. رأسه الدوار يوفر 8 أنماط رش مختلفة (نفث مباشر، رذاذ ناعم، مراوح شطف، مطر خفيف وغيرها)، لإزالة الأوساخ العنيدة أو سقي النباتات بلطف.\n\nمزود بخزان صابون شفاف مدمج مع صمام ثلاثي الاتجاهات (صابون، شطف بالماء النظيف، إيقاف). رافعة علوية للتحكم المستمر في تدفق الماء دون الحاجة للضغط على الزناد باستمرار، مما يريح اليد أثناء الاستعمال الطويل. وصلة سريعة عالمية لخرطوم السقي القياسي، وتتحمل ضغطاً حتى 120 PSI.",
+     "meta_description": "مسدس مدفع ماء 8 في 1 مع خزان صابون مدمج وصمام ثلاثي الاتجاهات وفوهة دوارة بثمانية أنماط رش، يتحمل حتى 120 PSI.",
+     "meta_keywords": "مسدس سقي، مدفع ماء، رشاش حديقة، تنظيف الحديقة، سقي النباتات",
+     "meta_title": "مدفع ماء ومسدس سقي 8 في 1 مع موزع صابون مدمج",
+     "name": "مدفع ماء ومسدس سقي 8 في 1 BZ JBT مع موزع صابون مدمج",
+     "short_description": "مسدس مدفع ماء 8 في 1 مع خزان صابون مدمج وفوهة دوارة، لتنظيف وسقي الحديقة دون جهد."
+    },
+    "en": {
+     "description": "Turn an ordinary garden hose into a multi-purpose cleaning and watering tool with the BZ JBT Water Cannon. Its rotating head offers 8 spray patterns (direct jet, fine mist, rinse fans, gentle rain and more), for shifting stubborn dirt or watering plants gently.\n\nIt has a built-in transparent soap tank with a 3-way valve (soap, clean-water rinse, off). A top lever gives continuous control of the water flow without holding a trigger, which is easier on the hand during longer use. Universal quick connector for a standard garden hose, rated up to 120 PSI.",
+     "meta_description": "8-in-1 water cannon spray gun with a built-in soap tank, 3-way valve and rotating nozzle with eight spray patterns, rated up to 120 PSI.",
+     "meta_keywords": "spray gun, water cannon, garden sprayer, garden cleaning, plant watering",
+     "meta_title": "8-in-1 Water Cannon Spray Gun with Built-In Soap Dispenser",
+     "name": "8-in-1 Water Cannon and Spray Gun BZ JBT with Built-In Soap Dispenser",
+     "short_description": "8-in-1 water cannon spray gun with a built-in soap tank and rotating nozzle, for effortless cleaning and watering."
+    },
+    "fr": {
+     "description": "Transformez votre simple tuyau d’arrosage de jardin en un outil de nettoyage et d’arrosage multifonction avec le canon à eau BZ JBT. Sa tête rotative propose 8 jets spécialisés (jet droit, brume fine, éventails de rinçage, pluie douce et autres), pour déloger les saletés tenaces ou arroser le potager en douceur.\n\nIl dispose d’un réservoir de savon transparent intégré avec une vanne 3 voies (savon, rinçage à l’eau claire, arrêt). Un levier supérieur permet de contrôler le flux d’eau en continu sans maintenir de gâchette, ce qui repose la main lors d’une utilisation prolongée. Raccord rapide universel pour tuyau d’arrosage standard, résistant jusqu’à 120 PSI.",
+     "meta_description": "Pistolet canon à eau 8-en-1 avec réservoir de savon intégré, vanne 3 voies et buse rotative à 8 jets, résistant jusqu’à 120 PSI.",
+     "meta_keywords": "pistolet d’arrosage, canon à eau, arroseur de jardin, nettoyage jardin, arrosage plantes",
+     "meta_title": "Canon à eau et pistolet d’arrosage 8-en-1 avec distributeur de savon",
+     "name": "Canon à eau et pistolet d’arrosage 8-en-1 BZ JBT avec distributeur de savon intégré",
+     "short_description": "Pistolet canon à eau 8-en-1 avec réservoir de savon intégré et buse rotative, pour nettoyer et arroser sans effort."
+    }
+   },
+   "sku": "doshift-116625"
+  },
+  {
+   "doshift_id": 116533,
+   "locales": {
+    "ar": {
+     "description": "اقطع بسرعة وحافظ على راحة يديك مع المقص الكهربائي اللاسلكي FS-101. صُمم لعشاق الخياطة والتطريز والأعمال اليدوية، فيقص بدقة ودون جهد مجموعة واسعة من الأقمشة، من القطن الرقيق إلى الأقمشة السميكة، إضافة إلى الورق والكرتون الخفيف.\n\nشفراته المزودة بمحرك من الفولاذ عالي الدقة، مع قاعدة توجيه مسطحة تنزلق على الطاولة لقطع مستقيم. يعمل لاسلكياً ببطاريتين قياسيتين AA 1.5 فولط، لحرية حركة كاملة. مقبض مغلق على شكل D مع زر علوي حلقي يقلل الجهد وتعب اليد، وهيكل من بلاستيك ABS المقاوم مع قاعدة سفلية مسطحة.",
+     "meta_description": "مقص كهربائي لاسلكي يعمل ببطاريتين AA، شفرات فولاذية دقيقة وقاعدة توجيه مسطحة، لقص الأقمشة والورق والكرتون دون جهد.",
+     "meta_keywords": "مقص كهربائي، مقص خياطة، قص الأقمشة، أدوات الخياطة، مقص لاسلكي",
+     "meta_title": "مقص كهربائي لاسلكي FS-101 للخياطة والقص",
+     "name": "مقص كهربائي لاسلكي محمول FS-101 للخياطة والقص",
+     "short_description": "مقص كهربائي لاسلكي يعمل بالبطاريات، مع قاعدة توجيه مسطحة، لقص الأقمشة والورق دون جهد أو تعب."
+    },
+    "en": {
+     "description": "Cut faster and spare your joints with the FS-101 cordless electric scissors. Made for sewing, modelling, patchwork and crafts lovers, they cut cleanly and effortlessly a wide range of textiles, from the finest cotton to thicker fabrics, as well as paper and light cardboard.\n\nMotorised high-precision steel blades with a flat guide sole that glides across the table for straight cuts. They run cordlessly on 2 standard AA 1.5V batteries, giving complete freedom of movement. A closed D-grip handle with a top ring trigger reduces effort and hand fatigue, and the one-piece chassis is in tough ABS plastic with a flat lower pad.",
+     "meta_description": "Cordless electric scissors running on 2 AA batteries, with high-precision steel blades and a flat guide sole, for fabrics, paper and light cardboard.",
+     "meta_keywords": "electric scissors, sewing scissors, fabric cutting, sewing tools, cordless scissors",
+     "meta_title": "Cordless Electric Scissors FS-101 for Sewing and Cutting",
+     "name": "Cordless Electric Scissors FS-101 for Sewing and Cutting",
+     "short_description": "Battery-powered cordless electric scissors with a flat guide sole, for cutting fabrics and paper without effort or hand fatigue."
+    },
+    "fr": {
+     "description": "Gagnez en rapidité et préservez vos articulations avec les ciseaux électriques sans fil FS-101. Spécialement conçus pour les passionnés de couture, de modélisme, de patchwork et de loisirs créatifs, ils coupent avec netteté et sans effort une large variété de textiles, du coton le plus fin aux toiles plus épaisses, ainsi que le papier et le carton léger.\n\nLeurs lames motorisées en acier haute précision sont associées à un sabot de guidage plat qui glisse sur la table pour une découpe rectiligne. Ils fonctionnent sans fil sur 2 piles standard AA 1,5V, pour une liberté totale de mouvement. La poignée fermée D-grip avec gâchette supérieure à anneau réduit l’effort et la fatigue manuelle, et le châssis monobloc est en plastique ABS résistant avec un patin inférieur plat.",
+     "meta_description": "Ciseaux électriques sans fil à piles AA, lames en acier haute précision et semelle de guidage plate, pour tissus, papier et carton léger.",
+     "meta_keywords": "ciseaux électriques, ciseaux de couture, découpe tissu, outils de couture, ciseaux sans fil",
+     "meta_title": "Ciseaux électriques sans fil FS-101 — couture et découpe",
+     "name": "Ciseaux électriques sans fil portables FS-101 pour couture et découpe",
+     "short_description": "Ciseaux électriques sans fil à piles, avec semelle de guidage plate, pour couper des tissus et des papiers sans effort ni fatigue."
+    }
+   },
+   "sku": "doshift-116533"
+  },
+  {
+   "doshift_id": 116525,
+   "locales": {
+    "ar": {
+     "description": "اجمع بين الحداثة والسرعة والأناقة في مطبخك مع الغلاية الكهربائية Lamacom Electro سعة 1.7 لتر (المرجع B00108). بقدرة 2200 واط، تسخن حتى 1.7 لتر من الماء حتى الغليان في حوالي 3 دقائق، لتحضير الشاي بالنعناع والقهوة والمشروبات الساخنة والوجبات السريعة.\n\nمؤشر مستوى ماء شفاف مضاء بضوء LED أزرق، وإيقاف تلقائي عند الغليان مع حماية من السخونة الزائدة عند التشغيل بدون ماء. فتح سهل للغطاء بزر على المقبض، وقاعدة دوارة 360 درجة، وفلتر مضاد للكلس قابل للإزالة لسهولة التنظيف.",
+     "meta_description": "غلاية كهربائية لاسلكية سعة 1.7 لتر بقدرة 2200 واط، تغلي في حوالي 3 دقائق، مع مؤشر LED أزرق وإيقاف تلقائي وقاعدة 360 درجة.",
+     "meta_keywords": "غلاية كهربائية، غلاية ماء، Lamacom، غلاية 1.7 لتر، أدوات المطبخ",
+     "meta_title": "غلاية كهربائية Lamacom Electro 1.7 لتر — 2200 واط",
+     "name": "غلاية كهربائية Lamacom Electro سعة 1.7 لتر (2200 واط)",
+     "short_description": "غلاية كهربائية لاسلكية سعة 1.7 لتر بقدرة 2200 واط، مع مؤشر مستوى الماء بإضاءة LED زرقاء وقاعدة دوارة 360 درجة."
+    },
+    "en": {
+     "description": "Combine modern style, speed and elegance in your kitchen with the Lamacom Electro electric kettle, 1.7 L (Ref. B00108). With a high power of 2200 watts, it brings up to 1.7 litres of water to the boil in about 3 minutes, for mint tea, coffee, hot chocolate and instant meals.\n\nIt has a transparent water gauge lit by a blue LED, automatic switch-off at boiling point and dry-boil overheating protection. The lid opens easily with a button on the handle, the base rotates 360 degrees, and a removable anti-limescale filter makes cleaning easy.",
+     "meta_description": "Cordless electric kettle, 1.7 L, 2200W, boils in about 3 minutes, with a blue LED water indicator, auto shut-off and a 360-degree base.",
+     "meta_keywords": "electric kettle, water kettle, Lamacom, 1.7 litre kettle, kitchen appliances",
+     "meta_title": "Lamacom Electro Electric Kettle 1.7 L — 2200W",
+     "name": "Lamacom Electro Electric Kettle 1.7 L (2200W)",
+     "short_description": "Cordless electric kettle, 1.7 L, 2200W, with a blue LED-lit water level indicator and a 360-degree base."
+    },
+    "fr": {
+     "description": "Alliez modernité, rapidité et élégance au quotidien avec la bouilloire électrique Lamacom Electro 1,7 L (Réf. B00108). Dotée d’une puissance élevée de 2200 Watts, elle porte rapidement à ébullition jusqu’à 1,7 litre d’eau en environ 3 minutes, pour préparer vos thés à la menthe, cafés, chocolats chauds et repas instantanés.\n\nElle dispose d’une jauge d’eau transparente rétroéclairée par une LED bleue, d’un arrêt automatique dès l’ébullition et d’une protection contre la surchauffe à sec. L’ouverture du couvercle se fait facilement par un bouton sur l’anse, le socle pivote à 360° et le filtre anticalcaire amovible facilite l’entretien.",
+     "meta_description": "Bouilloire électrique sans fil 1,7 L de 2200W, ébullition en environ 3 minutes, indicateur LED bleu, arrêt automatique et socle 360°.",
+     "meta_keywords": "bouilloire électrique, bouilloire, Lamacom, bouilloire 1,7 L, petit électroménager",
+     "meta_title": "Bouilloire électrique Lamacom Electro 1,7 L — 2200W",
+     "name": "Bouilloire électrique Lamacom Electro 1,7 L (2200W)",
+     "short_description": "Bouilloire électrique sans fil 1,7 L de 2200W avec indicateur de niveau d’eau à éclairage LED bleu et socle 360°."
+    }
+   },
+   "sku": "doshift-116525"
+  },
+  {
+   "doshift_id": 115127,
+   "locales": {
+    "ar": {
+     "description": "لوحة الإضاءة Plokama U480 هي لوحة LED إضافية مدمجة وقوية بقدرة 20 واط، مصممة خصيصاً للتصوير الفوتوغرافي وتصوير الفيديو والبث المباشر وصناعة المحتوى على تيك توك ويوتيوب. مزودة بمصفوفة كثيفة من مصابيح LED ثنائية اللون بدرجة حرارة لون قابلة للتعديل من 2700K إلى 5700K، من الضوء الدافئ إلى الأبيض البارد مروراً بالضوء الطبيعي.\n\nسطوع قوي ومتجانس 5000 لوكس دون وميض. بطارية قابلة للشحن سعة 5000 مللي أمبير مدمجة عبر منفذ USB-C، تدوم حتى 90 دقيقة. رأس دوار بزاوية 270 درجة مع تثبيت قياسي 1/4 بوصة، متوافق مع الحوامل الثلاثية والكاميرات.",
+     "meta_description": "لوحة LED احترافية للتصوير والفيديو بقدرة 20 واط، 5000 لوكس، لون قابل للتعديل 2700-5700K، بطارية 5000 مللي أمبير ورأس دوار 270 درجة.",
+     "meta_keywords": "لوحة LED، إضاءة تصوير، إضاءة فيديو، Plokama، إضاءة بث مباشر",
+     "meta_title": "لوحة إضاءة LED احترافية Plokama U480 — 20 واط",
+     "name": "لوحة إضاءة LED احترافية Plokama U480 (20 واط — 2700-5700K)",
+     "short_description": "لوحة LED للتصوير والفيديو بقدرة 20 واط، لونين 2700-5700K، بطارية 5000 مللي أمبير مدمجة ورأس قابل للدوران 270 درجة."
+    },
+    "en": {
+     "description": "The Plokama U480 is a compact and powerful 20W LED fill light panel, made for photography, video shooting, streaming and content creation on TikTok and YouTube. Its dense matrix of bi-colour LEDs offers an adjustable colour temperature from 2700K to 5700K, from warm light through natural light to cool white.\n\nIt delivers a powerful, even 5000 LUX output without flicker. A built-in rechargeable 5000 mAh battery charges via USB-C and lasts up to 90 minutes. The head rotates 270 degrees with a standard 1/4-inch mount, compatible with tripods and cameras.",
+     "meta_description": "Professional 20W LED panel for photo and video, 5000 LUX, adjustable colour temperature 2700-5700K, 5000 mAh battery and 270-degree rotating head.",
+     "meta_keywords": "LED panel, photo lighting, video lighting, Plokama, streaming light",
+     "meta_title": "Plokama U480 Professional LED Light Panel — 20W",
+     "name": "Plokama U480 Professional LED Light Panel (20W — 2700-5700K)",
+     "short_description": "20W LED panel for photo and video, bi-colour 2700-5700K, built-in 5000 mAh battery and a 270-degree tilting head."
+    },
+    "fr": {
+     "description": "Le Plokama U480 est un panneau d’éclairage LED d’appoint compact et puissant de 20 W, spécialement conçu pour la photographie, les tournages vidéo, le streaming et la création de contenu sur TikTok et YouTube. Doté d’une matrice dense de LED bicolores, il offre une température de couleur réglable de 2700K à 5700K, de la lumière chaude à la lumière blanche froide en passant par la lumière naturelle.\n\nIl diffuse un flux lumineux puissant et homogène de 5000 LUX, sans scintillement. Sa batterie rechargeable intégrée de 5000 mAh se charge par port USB-C et tient jusqu’à 90 minutes. Sa tête rotative à 270° est équipée d’une fixation standard 1/4″, compatible avec les trépieds et les appareils photo.",
+     "meta_description": "Panneau LED professionnel photo et vidéo 20W, 5000 LUX, température de couleur réglable 2700-5700K, batterie 5000 mAh et tête rotative 270°.",
+     "meta_keywords": "panneau LED, éclairage photo, éclairage vidéo, Plokama, lumière streaming",
+     "meta_title": "Panneau lumineux LED professionnel Plokama U480 — 20W",
+     "name": "Panneau lumineux LED professionnel Plokama U480 (20W – 2700-5700K)",
+     "short_description": "Panneau LED photo/vidéo 20W, bicolore 2700-5700K, batterie 5000 mAh intégrée et rotule orientable à 270°."
+    }
+   },
+   "sku": "doshift-115127"
+  },
+  {
+   "doshift_id": 96383,
+   "locales": {
+    "ar": {
+     "description": "احصلي على مانيكير نظيف ومرتب مع مقص البشرة ميرفي. رأسه الدقيق يزيل بدقة البشرة الزائدة والجلد الميت حول الأظافر.\n\nمصنوع من الستانلس ستيل، يقاوم الاستعمال اليومي ويسهل تنظيفه. تصميمه المريح يمنح قبضة مريحة، والنابض المدمج يسهل فتح المقص بعد كل ضغطة.\n\nمثالي للاستعمال في المنزل أو في صالون التجميل، ويناسب العناية بأظافر اليدين والقدمين.\n\nالمواصفات:\n- المنتج: مقص بشرة الأظافر\n- العلامة: ميرفي\n- الكمية: قطعة واحدة\n- المادة: ستانلس ستيل\n- الاستعمال: إزالة البشرة والجلد الزائد حول الأظافر\n- مناطق الاستعمال: اليدان والقدمان\n- الآلية: نابض مدمج\n- القبضة: مقابض مريحة\n- العناية: ينظف ويعقم بعد كل استعمال\n- تنبيه: أداة حادة، تحفظ بعيدا عن متناول الأطفال",
+     "meta_description": "مقص بشرة الأظافر ميرفي من الستانلس ستيل برأس دقيق ونابض مدمج، لمانيكير وباديكير نظيف ومرتب في المنزل أو الصالون.",
+     "meta_keywords": "مقص بشرة, مانيكير, باديكير, ستانلس ستيل, ميرفي, العناية بالأظافر",
+     "meta_title": "مقص بشرة الأظافر ستانلس ستيل – ميرفي",
+     "name": "مقص بشرة الأظافر من الستانلس ستيل – ميرفي",
+     "short_description": "احصلي على مانيكير نظيف ومرتب مع مقص البشرة ميرفي. رأسه الدقيق يزيل بدقة البشرة الزائدة والجلد الميت حول الأظافر."
+    },
+    "en": {
+     "description": "Get a clean, tidy manicure with this Merfy cuticle nipper. Its fine tip removes small cuticles and dead skin around the nails with precision.\n\nMade from stainless steel, it stands up well to regular use and is easy to clean. Its ergonomic shape gives a comfortable grip, while the built-in spring makes the nipper open easily after every squeeze.\n\nIdeal for use at home or in a beauty salon, it suits both manicure and pedicure.\n\nSpecifications:\n- Product: cuticle nipper\n- Brand: Merfy\n- Quantity: 1 piece\n- Material: stainless steel\n- Use: removing cuticles and small dead skin around the nails\n- Areas of use: hands and feet\n- Mechanism: built-in return spring\n- Grip: ergonomic handles\n- Care: clean and disinfect after each use\n- Caution: sharp tool, keep out of reach of children",
+     "meta_description": "Merfy stainless steel cuticle nipper with a fine tip and built-in spring, for a clean, tidy manicure and pedicure at home or in the salon.",
+     "meta_keywords": "cuticle nipper, manicure, pedicure, stainless steel, Merfy, nail care",
+     "meta_title": "Stainless Steel Cuticle Nipper – Merfy",
+     "name": "Stainless Steel Cuticle Nipper – Merfy",
+     "short_description": "Get a clean, tidy manicure with this Merfy cuticle nipper. Its fine tip removes small cuticles and dead skin around the nails with precision."
+    },
+    "fr": {
+     "description": "Obtenez une manucure propre et soignée avec cette pince à cuticules Merfy. Sa pointe fine retire avec précision les petites cuticules et les peaux mortes autour des ongles.\n\nFabriquée en acier inoxydable, elle résiste bien à l'usage et se nettoie facilement. Sa forme ergonomique assure une prise en main confortable, tandis que le ressort intégré facilite l'ouverture de la pince après chaque pression.\n\nIdéale pour une utilisation à domicile ou dans un salon de beauté, elle convient aussi bien à la manucure qu'à la pédicure.\n\nCaractéristiques :\n- Produit : pince à cuticules\n- Marque : Merfy\n- Quantité : 1 pièce\n- Matière : acier inoxydable\n- Utilisation : retrait des cuticules et petites peaux autour des ongles\n- Zones d'utilisation : mains et pieds\n- Mécanisme : ressort de rappel intégré\n- Prise en main : poignées ergonomiques\n- Entretien : nettoyer et désinfecter après chaque utilisation\n- Précaution : outil tranchant, à tenir hors de portée des enfants",
+     "meta_description": "Pince à cuticules Merfy en acier inoxydable, à pointe fine et ressort intégré, pour une manucure et une pédicure propres et soignées à la maison ou en salon.",
+     "meta_keywords": "pince à cuticules, manucure, pédicure, acier inoxydable, Merfy, soin des ongles",
+     "meta_title": "Pince à Cuticules en Acier Inoxydable – Merfy",
+     "name": "Pince à Cuticules en Acier Inoxydable – Merfy",
+     "short_description": "Obtenez une manucure propre et soignée avec cette pince à cuticules Merfy. Sa pointe fine retire avec précision les petites cuticules et les peaux mortes autour des ongles."
+    }
+   },
+   "sku": "doshift-96383"
+  },
+  {
+   "doshift_id": 88514,
+   "locales": {
+    "ar": {
+     "description": "استمتعي بنسيم منعش في أي وقت مع هذه المروحة الصغيرة المحمولة القابلة للشحن. خفيفة وهادئة وصغيرة، ومثالية للمكتب والمنزل والسفر والمواصلات والأنشطة الخارجية. قاعدتها المدمجة تتيح استعمالها باليد أو وضعها على الطاولة.\n\nالمواصفات:\n- النوع: مروحة صغيرة محمولة\n- الطاقة: بطارية قابلة للشحن عبر USB\n- السرعات: 3 مستويات للتهوية\n- الاستعمال: باليد أو على القاعدة\n- القاعدة: قاعدة مدمجة\n- اللون: أبيض وأخضر نعناعي\n- الاستعمال الموصى به: المكتب، المنزل، السفر، الخارج",
+     "meta_description": "مروحة صغيرة محمولة قابلة للشحن عبر USB بثلاث سرعات وقاعدة مدمجة، خفيفة وهادئة للمكتب والمنزل والسفر.",
+     "meta_keywords": "مروحة صغيرة, مروحة محمولة, مروحة قابلة للشحن, USB, مروحة مكتب, مروحة سفر",
+     "meta_title": "مروحة صغيرة محمولة قابلة للشحن مع قاعدة",
+     "name": "مروحة صغيرة محمولة قابلة للشحن مع قاعدة",
+     "short_description": "استمتعي بنسيم منعش في أي وقت مع هذه المروحة الصغيرة المحمولة القابلة للشحن. خفيفة وهادئة وصغيرة، ومثالية للمكتب والمنزل والسفر."
+    },
+    "en": {
+     "description": "Enjoy a refreshing breeze anytime with this mini portable rechargeable fan. Light, quiet and compact, it is ideal for the office, home, travel, transport or outdoor activities. Its built-in stand lets you use it in hand or set it on a table.\n\nSpecifications:\n- Type: mini portable fan\n- Power: rechargeable USB battery\n- Speeds: 3 ventilation levels\n- Use: handheld or on stand\n- Stand: built-in base\n- Colour: white and mint green\n- Recommended use: office, home, travel, outdoors",
+     "meta_description": "Mini portable rechargeable USB fan with 3 speed levels and a built-in stand, light and quiet for the office, home and travel.",
+     "meta_keywords": "mini fan, portable fan, rechargeable fan, USB fan, desk fan, travel fan",
+     "meta_title": "Mini Portable Rechargeable Fan with Stand",
+     "name": "Mini Portable Rechargeable Fan with Stand",
+     "short_description": "Enjoy a refreshing breeze anytime with this mini portable rechargeable fan. Light, quiet and compact, it is ideal for the office, home, travel and outdoor use."
+    },
+    "fr": {
+     "description": "Profitez d'une brise rafraîchissante à tout moment grâce à ce mini ventilateur portable rechargeable. Léger, silencieux et compact, il est idéal pour le bureau, la maison, les voyages, les transports ou les activités en extérieur. Son support intégré permet une utilisation aussi bien à la main que posé sur une table.\n\nCaractéristiques :\n- Type : mini ventilateur portable\n- Alimentation : batterie rechargeable USB\n- Vitesses : 3 niveaux de ventilation\n- Utilisation : à main ou sur support\n- Support : base intégrée\n- Couleur : blanc et vert menthe\n- Utilisation recommandée : bureau, maison, voyage, extérieur",
+     "meta_description": "Mini ventilateur portable rechargeable USB avec 3 vitesses et support intégré, léger et silencieux pour le bureau, la maison et les voyages.",
+     "meta_keywords": "mini ventilateur, ventilateur portable, ventilateur rechargeable, ventilateur USB, ventilateur de bureau, ventilateur de voyage",
+     "meta_title": "Mini Ventilateur Portable Rechargeable avec Support",
+     "name": "Mini Ventilateur Portable Rechargeable avec Support",
+     "short_description": "Profitez d'une brise rafraîchissante à tout moment grâce à ce mini ventilateur portable rechargeable. Léger, silencieux et compact, il est idéal pour le bureau, la maison et les voyages."
+    }
+   },
+   "sku": "doshift-88514"
+  },
+  {
+   "doshift_id": 88494,
+   "locales": {
+    "ar": {
+     "description": "أضيفي لمسة انتعاش في كل مكان مع هذه المروحة المحمولة بتصميم فراولة لطيف. صغيرة وخفيفة وسهلة الاستعمال، مثالية للمكتب والمنزل والخرجات والسفر والأيام الحارة.\n\nزر بسيط يشغل المروحة ويوقفها بسهولة. بفضل بطاريتها القابلة للشحن عبر USB، يمكن استعمالها بلا سلك بعد الشحن. كما تأتي مع قاعدة قابلة للفصل، عملية لوضعها على الطاولة أو المكتب.\n\nالمواصفات:\n- نوع المنتج: مروحة محمولة\n- التصميم: فراولة\n- اللون: وردي وأبيض\n- الطاقة: بطارية قابلة للشحن\n- الشحن: USB\n- الزر: تشغيل وإيقاف بسيط\n- القاعدة: قابلة للفصل وثابتة\n- الاستعمال: باليد أو موضوعة على الطاولة\n- تناسب: المكتب، المنزل، السفر، الخرجات\n- ملاحظة: غير مناسبة للأطفال دون 3 سنوات",
+     "meta_description": "مروحة محمولة بتصميم فراولة وردي، بطارية قابلة للشحن عبر USB وقاعدة قابلة للفصل، للاستعمال باليد أو على الطاولة.",
+     "meta_keywords": "مروحة محمولة, مروحة فراولة, مروحة قابلة للشحن, USB, مروحة وردية, مروحة مكتب",
+     "meta_title": "مروحة محمولة قابلة للشحن USB – تصميم فراولة وردي",
+     "name": "مروحة محمولة قابلة للشحن USB – تصميم فراولة وردي",
+     "short_description": "أضيفي لمسة انتعاش في كل مكان مع هذه المروحة المحمولة بتصميم فراولة لطيف. صغيرة وخفيفة وسهلة الاستعمال، مثالية للمكتب والمنزل والخرجات والسفر."
+    },
+    "en": {
+     "description": "Bring a touch of freshness everywhere with this portable fan in a cute strawberry design. Compact, light and easy to use, it is ideal for the office, home, outings, travel or hot days.\n\nIts simple button switches the fan on and off easily. Thanks to its USB rechargeable battery, it can be used cord-free after charging. It also comes with a removable base, handy for setting it on a table or desk.\n\nSpecifications:\n- Product type: portable fan\n- Design: strawberry\n- Colour: pink and white\n- Power: rechargeable battery\n- Charging: USB\n- Button: simple on/off\n- Base: removable and stable\n- Use: handheld or set on a table\n- Suitable for: office, home, travel, outings\n- Note: not suitable for children under 3 years old",
+     "meta_description": "Portable fan in a cute pink strawberry design, USB rechargeable battery and removable base, for handheld or tabletop use.",
+     "meta_keywords": "portable fan, strawberry fan, rechargeable fan, USB fan, pink fan, desk fan",
+     "meta_title": "Portable Rechargeable USB Fan – Pink Strawberry Design",
+     "name": "Portable Rechargeable USB Fan – Pink Strawberry Design",
+     "short_description": "Bring a touch of freshness everywhere with this portable fan in a cute strawberry design. Compact, light and easy to use, it is ideal for the office, home, outings and travel."
+    },
+    "fr": {
+     "description": "Apportez une touche de fraîcheur partout avec ce ventilateur portable au design adorable en forme de fraise. Compact, léger et facile à utiliser, il est idéal pour le bureau, la maison, les sorties, les voyages ou les journées chaudes.\n\nSon bouton simple permet d'allumer et d'éteindre le ventilateur facilement. Grâce à sa batterie rechargeable par USB, il peut être utilisé sans câble après chargement. Il est également fourni avec une base amovible, pratique pour le poser sur une table ou un bureau.\n\nCaractéristiques :\n- Type de produit : ventilateur portable\n- Design : fraise\n- Couleur : rose et blanc\n- Alimentation : batterie rechargeable\n- Recharge : USB\n- Bouton : marche / arrêt simple\n- Base : amovible et stable\n- Utilisation : à la main ou posé sur une table\n- Convient pour : bureau, maison, voyage, sorties\n- Remarque : ne convient pas aux enfants de moins de 3 ans",
+     "meta_description": "Ventilateur portable au design fraise rose, batterie rechargeable USB et base amovible, à utiliser à la main ou posé sur une table.",
+     "meta_keywords": "ventilateur portable, ventilateur fraise, ventilateur rechargeable, ventilateur USB, ventilateur rose, ventilateur de bureau",
+     "meta_title": "Ventilateur Portable Rechargeable USB – Design Fraise Rose",
+     "name": "Ventilateur Portable Rechargeable USB – Design Fraise Rose",
+     "short_description": "Apportez une touche de fraîcheur partout avec ce ventilateur portable au design adorable en forme de fraise. Compact, léger et facile à utiliser, il est idéal pour le bureau, la maison, les sorties et les voyages."
+    }
+   },
+   "sku": "doshift-88494"
+  },
+  {
+   "doshift_id": 88485,
+   "locales": {
+    "ar": {
+     "description": "انتعشي في كل مكان مع هذه المروحة الصغيرة المحمولة بتصميم صغير وعملي. خفيفة وسهلة الاستعمال، ويمكن حملها باليد أو وضعها على المكتب بفضل قاعدتها الثابتة. مثالية للمنزل والمدرسة والمكتب والتنقل.\n\nالمواصفات:\n- المنتج: مروحة صغيرة محمولة\n- النوع: مروحة لليد والمكتب\n- اللون: أزرق فاتح\n- الاستعمال: المنزل، المكتب، المدرسة، السفر\n- التصميم: صغير مع قاعدة دعم\n- التحكم: زر تشغيل وإيقاف",
+     "meta_description": "مروحة صغيرة محمولة بلون أزرق فاتح، تستعمل باليد أو على المكتب بفضل قاعدتها الثابتة، للمنزل والمدرسة والمكتب والسفر.",
+     "meta_keywords": "مروحة صغيرة, مروحة محمولة, مروحة مكتب, مروحة يد, مروحة سفر",
+     "meta_title": "مروحة صغيرة محمولة – لليد والمكتب",
+     "name": "مروحة صغيرة محمولة – لليد والمكتب",
+     "short_description": "انتعشي في كل مكان مع هذه المروحة الصغيرة المحمولة بتصميم صغير وعملي. خفيفة وسهلة الاستعمال، ويمكن حملها باليد أو وضعها على المكتب بفضل قاعدتها الثابتة."
+    },
+    "en": {
+     "description": "Stay cool everywhere with this mini portable fan in a compact, practical design. Light and easy to use, it can be held in hand or set on a desk thanks to its stable base. Ideal for home, school, the office or travel.\n\nSpecifications:\n- Product: mini portable fan\n- Type: handheld and desk fan\n- Colour: pastel blue\n- Use: home, office, school, travel\n- Design: compact with support base\n- Control: on/off button",
+     "meta_description": "Mini portable fan in pastel blue, for handheld or desk use thanks to its stable base, for home, school, office and travel.",
+     "meta_keywords": "mini fan, portable fan, desk fan, handheld fan, travel fan",
+     "meta_title": "Mini Portable Fan – Handheld and Desk",
+     "name": "Mini Portable Fan – Handheld and Desk",
+     "short_description": "Stay cool everywhere with this mini portable fan in a compact, practical design. Light and easy to use, it can be held in hand or set on a desk thanks to its stable base."
+    },
+    "fr": {
+     "description": "Rafraîchissez-vous partout avec ce mini ventilateur portable au design compact et pratique. Léger et facile à utiliser, il peut être tenu à la main ou posé sur un bureau grâce à sa base stable. Idéal pour la maison, l'école, le bureau ou les déplacements.\n\nCaractéristiques :\n- Produit : mini ventilateur portable\n- Type : ventilateur main et bureau\n- Couleur : bleu pastel\n- Utilisation : maison, bureau, école, voyage\n- Design : compact avec base de support\n- Commande : bouton marche/arrêt",
+     "meta_description": "Mini ventilateur portable bleu pastel, à tenir à la main ou à poser sur un bureau grâce à sa base stable, pour la maison, l'école, le bureau et les voyages.",
+     "meta_keywords": "mini ventilateur, ventilateur portable, ventilateur de bureau, ventilateur à main, ventilateur de voyage",
+     "meta_title": "Mini Ventilateur Portable – Main et Bureau",
+     "name": "Mini Ventilateur Portable – Main et Bureau",
+     "short_description": "Rafraîchissez-vous partout avec ce mini ventilateur portable au design compact et pratique. Léger et facile à utiliser, il peut être tenu à la main ou posé sur un bureau grâce à sa base stable."
+    }
+   },
+   "sku": "doshift-88485"
+  },
+  {
+   "doshift_id": 88426,
+   "locales": {
+    "ar": {
+     "description": "حافظ على البرودة في كل مكان مع هذه المروحة الصغيرة المحمولة، الخفيفة والعملية. حجمها الصغير يسهل استعمالها في المنزل والمكتب والسفر وفي الأيام الحارة. بفضل قاعدتها الثابتة، يمكن وضعها على الطاولة أو المكتب أو طاولة السرير للاستمتاع بهواء منعش في أي وقت.\n\nقابلة للشحن عبر USB، سهلة الاستعمال اليومي وتحمل بسهولة في الحقيبة.\n\nالمواصفات:\n- المنتج: مروحة صغيرة محمولة\n- النوع: مروحة قابلة للشحن\n- الطاقة: شحن USB\n- الاستعمال: المكتب، المنزل، السفر، الخارج\n- التصميم: صغير مع قاعدة دعم\n- اللون: أزرق وبنفسجي\n- الميزة: خفيفة ومحمولة وعملية",
+     "meta_description": "مروحة صغيرة محمولة قابلة للشحن عبر USB بقاعدة ثابتة، خفيفة وعملية للمنزل والمكتب والسفر.",
+     "meta_keywords": "مروحة صغيرة, مروحة محمولة, مروحة قابلة للشحن, USB, مروحة مكتب, مروحة سفر",
+     "meta_title": "مروحة صغيرة محمولة قابلة للشحن USB",
+     "name": "مروحة صغيرة محمولة قابلة للشحن USB",
+     "short_description": "حافظ على البرودة في كل مكان مع هذه المروحة الصغيرة المحمولة، الخفيفة والعملية. حجمها الصغير يسهل استعمالها في المنزل والمكتب والسفر وفي الأيام الحارة."
+    },
+    "en": {
+     "description": "Stay cool everywhere with this mini portable fan, light and practical. Its compact size makes it easy to use at home, in the office, while travelling or on hot days. Thanks to its stable base, it can be set on a table, a desk or a bedside table to enjoy fresh air at any time.\n\nUSB rechargeable, it is simple to use every day and easy to carry in a bag.\n\nSpecifications:\n- Product: mini portable fan\n- Type: rechargeable fan\n- Power: USB charging\n- Use: office, home, travel, outdoors\n- Design: compact with support base\n- Colour: blue / violet\n- Advantage: light, portable and practical",
+     "meta_description": "Mini portable USB rechargeable fan with a stable base, light and practical for home, office and travel.",
+     "meta_keywords": "mini fan, portable fan, rechargeable fan, USB fan, desk fan, travel fan",
+     "meta_title": "Mini Portable Rechargeable USB Fan",
+     "name": "Mini Portable Rechargeable USB Fan",
+     "short_description": "Stay cool everywhere with this mini portable fan, light and practical. Its compact size makes it easy to use at home, in the office, while travelling or on hot days."
+    },
+    "fr": {
+     "description": "Restez au frais partout avec ce mini ventilateur portable, léger et pratique. Son format compact permet de l'utiliser facilement à la maison, au bureau, en voyage ou pendant les journées chaudes. Grâce à sa base stable, il peut être posé sur une table, un bureau ou une table de chevet pour profiter d'un air frais à tout moment.\n\nRechargeable par USB, il est simple à utiliser au quotidien et se transporte facilement dans un sac.\n\nCaractéristiques :\n- Produit : mini ventilateur portable\n- Type : ventilateur rechargeable\n- Alimentation : recharge USB\n- Utilisation : bureau, maison, voyage, extérieur\n- Design : compact avec base de support\n- Couleur : bleu / violet\n- Avantage : léger, portable et pratique",
+     "meta_description": "Mini ventilateur portable rechargeable USB avec base stable, léger et pratique pour la maison, le bureau et les voyages.",
+     "meta_keywords": "mini ventilateur, ventilateur portable, ventilateur rechargeable, ventilateur USB, ventilateur de bureau, ventilateur de voyage",
+     "meta_title": "Mini Ventilateur Portable Rechargeable USB",
+     "name": "Mini Ventilateur Portable Rechargeable USB",
+     "short_description": "Restez au frais partout avec ce mini ventilateur portable, léger et pratique. Son format compact permet de l'utiliser facilement à la maison, au bureau, en voyage ou pendant les journées chaudes."
+    }
+   },
+   "sku": "doshift-88426"
+  },
+  {
+   "doshift_id": 83552,
+   "locales": {
+    "ar": {
+     "description": "نظمي مساحتك مع هذا المنظم الجداري الأنيق والعملي. صمم ليحافظ على حمامك مرتبا تماما، ويجمع حامل فرش الأسنان وموزع معجون الأسنان التلقائي ومساحة تخزين علوية وحامل هاتف في قطعة واحدة عصرية. تركيبه بدون حفر يتيح تثبيتا سريعا ومتينا على الأسطح الملساء.\n\nمثالي لكل العائلة، يحمي فرش الأسنان من الغبار، ويسهل الاستعمال اليومي لمعجون الأسنان، ويوفر مساحة تخزين إضافية لمنتجات العناية والإكسسوارات.\n\nالمواصفات:\n- النوع: منظم جداري متعدد الوظائف\n- الوظيفة: حامل فرش، موزع معجون، تخزين وحامل هاتف\n- التركيب: لاصق جداري بدون حفر\n- السعة: حتى 4 فرش أسنان\n- تخزين علوي: نعم\n- درج تخزين: نعم\n- حامل هاتف: نعم\n- المادة: بلاستيك ABS متين\n- الأبعاد: 46 × 10 × 6,7 سم\n- الاستعمال: حمام عائلي\n- المزايا: توفير المساحة، صحي وعملي",
+     "meta_description": "منظم حمام جداري 4 في 1: حامل فرش أسنان، موزع معجون تلقائي، تخزين وحامل هاتف، بتركيب لاصق بدون حفر.",
+     "meta_keywords": "منظم حمام, حامل فرش أسنان, موزع معجون, تخزين حمام, منظم جداري, إكسسوارات حمام",
+     "meta_title": "منظم حمام جداري متعدد الوظائف 4 في 1",
+     "name": "منظم حمام جداري متعدد الوظائف 4 في 1",
+     "short_description": "نظمي مساحتك مع هذا المنظم الجداري الأنيق والعملي. صمم ليحافظ على حمامك مرتبا تماما، ويجمع حامل فرش الأسنان وموزع معجون الأسنان التلقائي ومساحة تخزين وحامل هاتف في قطعة واحدة عصرية."
+    },
+    "en": {
+     "description": "Make the most of your space with this elegant, practical wall organizer. Designed to keep your bathroom perfectly tidy, it combines a toothbrush holder, an automatic toothpaste dispenser, top storage and a phone holder in one modern accessory. Its no-drill installation allows quick, solid fixing on smooth surfaces.\n\nIdeal for the whole family, it protects toothbrushes from dust, makes daily toothpaste use easier, and offers extra storage space for your care products and accessories.\n\nSpecifications:\n- Type: multifunction wall organizer\n- Functions: toothbrush holder, toothpaste dispenser, storage and phone holder\n- Installation: wall adhesive, no drilling\n- Capacity: up to 4 toothbrushes\n- Top storage: yes\n- Storage drawer: yes\n- Phone holder: yes\n- Material: sturdy ABS plastic\n- Dimensions: 46 x 10 x 6.7 cm\n- Use: family bathroom\n- Benefits: space-saving, hygienic and practical",
+     "meta_description": "4-in-1 wall bathroom organizer: toothbrush holder, automatic toothpaste dispenser, storage and phone holder, with no-drill adhesive fixing.",
+     "meta_keywords": "bathroom organizer, toothbrush holder, toothpaste dispenser, bathroom storage, wall organizer, bathroom accessories",
+     "meta_title": "4-in-1 Multifunction Wall Bathroom Organizer",
+     "name": "4-in-1 Multifunction Wall Bathroom Organizer",
+     "short_description": "Make the most of your space with this elegant, practical wall organizer. Designed to keep your bathroom perfectly tidy, it combines a toothbrush holder, an automatic toothpaste dispenser, top storage and a phone holder in one modern accessory."
+    },
+    "fr": {
+     "description": "Optimisez votre espace avec cet organisateur mural élégant et pratique. Conçu pour garder votre salle de bain parfaitement rangée, il combine porte-brosses à dents, distributeur de dentifrice automatique, rangement supérieur et support téléphone dans un seul accessoire moderne. Son installation sans perçage permet une fixation rapide et solide sur les surfaces lisses.\n\nIdéal pour toute la famille, il protège les brosses à dents de la poussière, facilite l'utilisation quotidienne du dentifrice et offre un espace de rangement supplémentaire pour vos produits de soin et accessoires.\n\nCaractéristiques :\n- Type : organisateur mural multifonction\n- Fonction : porte-brosses, distributeur de dentifrice, rangement et support téléphone\n- Installation : adhésif mural sans perçage\n- Capacité : jusqu'à 4 brosses à dents\n- Rangement supérieur : oui\n- Tiroir de rangement : oui\n- Support téléphone : oui\n- Matériau : plastique ABS robuste\n- Dimensions : 46 x 10 x 6,7 cm\n- Utilisation : salle de bain familiale\n- Avantages : gain de place, hygiénique et pratique",
+     "meta_description": "Organisateur mural salle de bain 4 en 1 : porte-brosses à dents, distributeur de dentifrice automatique, rangement et support téléphone, fixation adhésive sans perçage.",
+     "meta_keywords": "organisateur salle de bain, porte-brosses à dents, distributeur de dentifrice, rangement salle de bain, organisateur mural, accessoires salle de bain",
+     "meta_title": "Organisateur Mural Salle de Bain Multifonction 4 en 1",
+     "name": "Organisateur Mural Salle de Bain Multifonction 4 en 1",
+     "short_description": "Optimisez votre espace avec cet organisateur mural élégant et pratique. Conçu pour garder votre salle de bain parfaitement rangée, il combine porte-brosses à dents, distributeur de dentifrice automatique, rangement supérieur et support téléphone dans un seul accessoire moderne."
+    }
+   },
+   "sku": "doshift-83552"
+  },
+  {
+   "doshift_id": 77714,
+   "locales": {
+    "ar": {
+     "description": "حسّن إضاءة سيارتك مع طقم مصابيح LED F10 Super Focusing، المصمم ليمنح ضوءا قويا وثابتا ودقيقا على الطريق. مثالي لتحسين الرؤية ليلا، ويجمع بين الأداء وتوفير الطاقة وتبديد الحرارة الفعال.\n\nالمواصفات:\n- المنتج: مصابيح LED لمصابيح السيارة الأمامية\n- الموديل: F10 LED Super Focusing\n- نوع الإضاءة: LED بإضاءة عالية\n- الاستعمال: مصابيح السيارة الأمامية\n- المزايا: شعاع مركز، رؤية أفضل\n- التبريد: نظام تهوية وتبديد حرارة\n- توفير الطاقة: نعم\n- التركيب: متوافق حسب حامل السيارة",
+     "meta_description": "طقم مصابيح LED F10 Super Focusing لمصابيح السيارة الأمامية: ضوء قوي وثابت ودقيق، رؤية ليلية أفضل وتوفير للطاقة.",
+     "meta_keywords": "مصابيح LED سيارة, مصابيح أمامية, F10, إضاءة سيارة, LED, رؤية ليلية",
+     "meta_title": "مصابيح LED F10 لمصابيح السيارة الأمامية – إضاءة قوية",
+     "name": "مصابيح LED F10 لمصابيح السيارة الأمامية – إضاءة قوية ومدى بعيد",
+     "short_description": "حسّن إضاءة سيارتك مع طقم مصابيح LED F10 Super Focusing، المصمم ليمنح ضوءا قويا وثابتا ودقيقا على الطريق. مثالي لتحسين الرؤية ليلا."
+    },
+    "en": {
+     "description": "Upgrade your car's lighting with this F10 Super Focusing LED bulb kit, designed to give a powerful, stable and precise light on the road. Ideal for better visibility at night, it combines performance, energy saving and effective heat dissipation.\n\nSpecifications:\n- Product: LED bulbs for car headlights\n- Model: F10 LED Super Focusing\n- Lighting type: high-brightness LED\n- Use: car headlights\n- Benefits: focused beam, better visibility\n- Cooling: ventilated system / heat dissipation\n- Energy saving: yes\n- Installation: compatible depending on the vehicle fitting",
+     "meta_description": "F10 Super Focusing LED car headlight bulb kit: powerful, stable and precise light, better night visibility and energy saving.",
+     "meta_keywords": "LED car bulbs, car headlights, F10, car lighting, LED, night visibility",
+     "meta_title": "F10 Super Focusing LED Car Headlight Bulbs – High Brightness",
+     "name": "F10 Super Focusing LED Car Headlight Bulbs – High Brightness and Long Range",
+     "short_description": "Upgrade your car's lighting with this F10 Super Focusing LED bulb kit, designed to give a powerful, stable and precise light on the road. Ideal for better visibility at night."
+    },
+    "fr": {
+     "description": "Optimisez l'éclairage de votre voiture avec ce kit d'ampoules LED F10 Super Focusing, conçu pour offrir une lumière puissante, stable et précise sur la route. Idéal pour améliorer la visibilité de nuit, il combine performance, économie d'énergie et dissipation thermique efficace.\n\nCaractéristiques :\n- Produit : ampoules LED pour phares auto\n- Modèle : F10 LED Super Focusing\n- Type d'éclairage : LED haute luminosité\n- Utilisation : phares de voiture\n- Avantages : faisceau concentré, meilleure visibilité\n- Refroidissement : système ventilé / dissipation thermique\n- Économie d'énergie : oui\n- Installation : compatible selon support du véhicule",
+     "meta_description": "Kit d'ampoules LED F10 Super Focusing pour phares auto : lumière puissante, stable et précise, meilleure visibilité de nuit et économie d'énergie.",
+     "meta_keywords": "ampoules LED auto, phares auto, F10, éclairage voiture, LED, visibilité de nuit",
+     "meta_title": "Ampoules LED F10 Super Focusing pour Phares Auto – Haute Luminosité",
+     "name": "Ampoules LED F10 Super Focusing pour Phares Auto – Haute Luminosité et Longue Portée",
+     "short_description": "Optimisez l'éclairage de votre voiture avec ce kit d'ampoules LED F10 Super Focusing, conçu pour offrir une lumière puissante, stable et précise sur la route. Idéal pour améliorer la visibilité de nuit."
+    }
+   },
+   "sku": "doshift-77714"
+  },
+  {
+   "doshift_id": 72937,
+   "locales": {
+    "ar": {
+     "description": "أضيفي لمسة أنيقة وطبيعية لإطلالاتك الصيفية مع هذا الطقم المكون من قبعة وحقيبة متناسقة من القش المنسوج. خفيف ومريح، والقبعة تحمي من الشمس بفعالية بينما تبرز أناقتك بعقدتها الكبيرة من الدانتيل الرقيق.\n\nالمواصفات:\n- المنتج: طقم قبعة وحقيبة\n- المادة: قش ودانتيل\n- مقاس القبعة: 32 سم\n- أبعاد الحقيبة: 15 × 13 سم\n- الستايل: صيفي وأنيق",
+     "meta_description": "طقم قبعة وحقيبة من القش المنسوج مع عقدة دانتيل، خفيف ومريح للصيف، القبعة 32 سم والحقيبة 15 × 13 سم.",
+     "meta_keywords": "قبعة قش, حقيبة قش, طقم صيفي, دانتيل, إكسسوارات صيف, قبعة شمس",
+     "meta_title": "طقم قبعة وحقيبة من القش مع عقدة دانتيل – ستايل صيفي",
+     "name": "طقم قبعة وحقيبة من القش مع عقدة دانتيل – ستايل صيفي أنيق",
+     "short_description": "أضيفي لمسة أنيقة وطبيعية لإطلالاتك الصيفية مع هذا الطقم المكون من قبعة وحقيبة متناسقة من القش المنسوج. خفيف ومريح، والقبعة تحمي من الشمس بفعالية."
+    },
+    "en": {
+     "description": "Add a chic, natural touch to your summer outfits with this matching set of a woven straw hat and bag. Light and comfortable, the hat protects effectively from the sun while enhancing your style with its large, delicate lace bow.\n\nSpecifications:\n- Product: hat and bag set\n- Material: straw and lace\n- Hat size: 32 cm\n- Bag dimensions: 15 x 13 cm\n- Style: summery / elegant",
+     "meta_description": "Matching woven straw hat and bag set with a lace bow, light and comfortable for summer; hat 32 cm, bag 15 x 13 cm.",
+     "meta_keywords": "straw hat, straw bag, summer set, lace, summer accessories, sun hat",
+     "meta_title": "Straw Hat and Bag Set with Lace Bow – Elegant Summer Style",
+     "name": "Straw Hat and Bag Set with Lace Bow – Elegant Summer Style",
+     "short_description": "Add a chic, natural touch to your summer outfits with this matching set of a woven straw hat and bag. Light and comfortable, the hat protects effectively from the sun."
+    },
+    "fr": {
+     "description": "Apportez une touche chic et naturelle à vos tenues estivales avec cet ensemble composé d'un chapeau et d'un sac assorti en paille tressée. Léger et confortable, le chapeau protège efficacement du soleil tout en sublimant votre style grâce à son grand nœud en dentelle délicate.\n\nCaractéristiques :\n- Produit : ensemble chapeau et sac\n- Matière : paille et dentelle\n- Taille chapeau : 32 cm\n- Dimensions sac : 15 x 13 cm\n- Style : estival / élégant",
+     "meta_description": "Ensemble chapeau et sac assorti en paille tressée avec nœud en dentelle, léger et confortable pour l'été ; chapeau 32 cm, sac 15 x 13 cm.",
+     "meta_keywords": "chapeau de paille, sac en paille, ensemble été, dentelle, accessoires été, chapeau de soleil",
+     "meta_title": "Ensemble Chapeau et Sac en Paille avec Nœud Dentelle – Style Été Élégant",
+     "name": "Ensemble Chapeau et Sac en Paille avec Nœud Dentelle – Style Été Élégant",
+     "short_description": "Apportez une touche chic et naturelle à vos tenues estivales avec cet ensemble composé d'un chapeau et d'un sac assorti en paille tressée. Léger et confortable, le chapeau protège efficacement du soleil."
+    }
+   },
+   "sku": "doshift-72937"
+  },
+  {
+   "doshift_id": 72475,
+   "locales": {
+    "ar": {
+     "description": "استمتعي بلحظات الاسترخاء في الخارج مع هذا الكرسي القابل للطي، المثالي للشاطئ والتخييم والنزهات والخرجات في الهواء الطلق. صمم بهيكل معدني متين ومقعد من قماش مقاوم مخطط بالأزرق والأبيض، ليمنح الثبات والراحة وسهولة النقل.\n\nالمواصفات:\n- نوع المنتج: كرسي قابل للطي محمول\n- الاستعمال: الشاطئ، التخييم، النزهة، الخارج\n- الهيكل: معدن مطلي مضاد للصدأ\n- المقعد: قماش مقوى مقاوم\n- اللون: أبيض وأزرق مخطط\n- الأبعاد: 42 × 38 × 37 سم\n- الوظيفة: قابل للطي، خفيف، قابل للنقل\n- العناية: تنظيف سهل",
+     "meta_description": "كرسي شاطئ قابل للطي بهيكل معدني ومقعد قماش مخطط بالأزرق والأبيض، خفيف وسهل النقل للشاطئ والتخييم والنزهات.",
+     "meta_keywords": "كرسي شاطئ, كرسي قابل للطي, كرسي تخييم, كرسي نزهة, كرسي محمول",
+     "meta_title": "كرسي شاطئ قابل للطي محمول – خفيف وعملي",
+     "name": "كرسي شاطئ قابل للطي محمول – خفيف وعملي",
+     "short_description": "استمتعي بلحظات الاسترخاء في الخارج مع هذا الكرسي القابل للطي، المثالي للشاطئ والتخييم والنزهات والخرجات في الهواء الطلق."
+    },
+    "en": {
+     "description": "Enjoy your relaxing moments outdoors with this portable folding stool, ideal for the beach, camping, picnics or outdoor outings. Designed with a sturdy metal frame and a seat in hard-wearing blue and white striped fabric, it offers stability, comfort and easy transport.\n\nSpecifications:\n- Product type: portable folding stool\n- Use: beach, camping, picnic, outdoors\n- Frame: painted anti-corrosion metal\n- Seat: reinforced hard-wearing fabric\n- Colour: white and blue striped\n- Dimensions: 42 x 38 x 37 cm\n- Function: foldable, light, transportable\n- Care: easy to clean",
+     "meta_description": "Portable folding beach stool with a metal frame and blue and white striped fabric seat, light and easy to carry for the beach, camping and picnics.",
+     "meta_keywords": "beach stool, folding stool, camping stool, picnic stool, portable stool",
+     "meta_title": "Portable Folding Beach Stool – Light and Practical",
+     "name": "Portable Folding Beach Stool – Light and Practical",
+     "short_description": "Enjoy your relaxing moments outdoors with this portable folding stool, ideal for the beach, camping, picnics or outdoor outings."
+    },
+    "fr": {
+     "description": "Profitez de vos moments de détente en extérieur avec ce tabouret pliant portable, idéal pour la plage, le camping, les pique-niques ou les sorties en plein air. Conçu avec une structure métallique robuste et une assise en tissu résistant à rayures bleues et blanches, il offre à la fois stabilité, confort et facilité de transport.\n\nCaractéristiques :\n- Type de produit : tabouret pliant portable\n- Utilisation : plage, camping, pique-nique, extérieur\n- Structure : métal peint anti-corrosion\n- Assise : tissu renforcé résistant\n- Couleur : blanc et bleu rayé\n- Dimensions : 42 × 38 × 37 cm\n- Fonction : pliable, léger, transportable\n- Entretien : nettoyage facile",
+     "meta_description": "Tabouret pliant de plage portable à structure métallique et assise en tissu rayé bleu et blanc, léger et facile à transporter pour la plage, le camping et les pique-niques.",
+     "meta_keywords": "tabouret de plage, tabouret pliant, tabouret de camping, tabouret de pique-nique, tabouret portable",
+     "meta_title": "Tabouret Pliant de Plage Portable – Léger et Pratique",
+     "name": "Tabouret Pliant de Plage Portable – Léger et Pratique",
+     "short_description": "Profitez de vos moments de détente en extérieur avec ce tabouret pliant portable, idéal pour la plage, le camping, les pique-niques ou les sorties en plein air."
+    }
+   },
+   "sku": "doshift-72475"
+  },
+  {
+   "doshift_id": 71200,
+   "locales": {
+    "ar": {
+     "description": "أضيفي لمسة راقية لحمامك مع هذا الطقم الكامل بتصميم عصري ونقي. صمم ليجمع بين الجمال والعملية، ويحول مساحتك إلى بيئة متناسقة ومنظمة.\n\nمصنوع من مواد جيدة، كل قطعة تتميز بتشطيب أنيق ولمسات طبيعية تضفي سحرا على ديكورك. مثالي للاستعمال اليومي، وهو رائع لإبقاء أساسياتك في متناول اليد مع تجميل منزلك.\n\nالمواصفات:\n- النوع: طقم إكسسوارات حمام\n- عدد القطع: 4 قطع\n- المادة: سيراميك وخشب طبيعي\n- الاستعمال: الحمام والمغسلة\n- العناية: تنظيف سهل\n- الستايل: عصري وبسيط",
+     "meta_description": "طقم إكسسوارات حمام من 4 قطع من السيراميك والخشب الطبيعي بتصميم عصري وبسيط، عملي وأنيق للاستعمال اليومي.",
+     "meta_keywords": "طقم حمام, إكسسوارات حمام, سيراميك, خشب طبيعي, ديكور حمام, طقم مغسلة",
+     "meta_title": "طقم إكسسوارات حمام 4 قطع – تصميم أنيق وعصري",
+     "name": "طقم إكسسوارات حمام 4 قطع – تصميم أنيق وعصري",
+     "short_description": "أضيفي لمسة راقية لحمامك مع هذا الطقم الكامل بتصميم عصري ونقي. صمم ليجمع بين الجمال والعملية، ويحول مساحتك إلى بيئة متناسقة ومنظمة."
+    },
+    "en": {
+     "description": "Bring a refined touch to your bathroom with this complete set in a modern, clean design. Made to combine beauty and practicality, it turns your space into a harmonious, organized environment.\n\nMade from quality materials, each piece has an elegant textured finish and natural details that add charm to your decor. Ideal for daily use, this set is perfect for keeping your essentials within reach while beautifying your home.\n\nSpecifications:\n- Type: bathroom accessories set\n- Number of pieces: 4 pieces\n- Material: ceramic and natural wood\n- Use: bathroom / washbasin\n- Care: easy to clean\n- Style: modern and minimalist",
+     "meta_description": "4-piece bathroom accessories set in ceramic and natural wood with a modern, minimalist design, practical and elegant for daily use.",
+     "meta_keywords": "bathroom set, bathroom accessories, ceramic, natural wood, bathroom decor, washbasin set",
+     "meta_title": "4-Piece Bathroom Accessories Set – Elegant and Modern Design",
+     "name": "4-Piece Bathroom Accessories Set – Elegant and Modern Design",
+     "short_description": "Bring a refined touch to your bathroom with this complete set in a modern, clean design. Made to combine beauty and practicality, it turns your space into a harmonious, organized environment."
+    },
+    "fr": {
+     "description": "Apportez une touche raffinée à votre salle de bain avec cet ensemble complet au design moderne et épuré. Conçu pour allier esthétique et praticité, il transforme votre espace en un environnement harmonieux et organisé.\n\nFabriqué avec des matériaux de qualité, chaque élément présente une finition texturée élégante et des détails naturels qui ajoutent du charme à votre décoration. Idéal pour un usage quotidien, cet ensemble est parfait pour garder vos essentiels à portée de main tout en embellissant votre intérieur.\n\nCaractéristiques :\n- Type : ensemble accessoires salle de bain\n- Nombre de pièces : 4 pièces\n- Matériau : céramique et bois naturel\n- Utilisation : salle de bain / lavabo\n- Entretien : nettoyage facile\n- Style : moderne et minimaliste",
+     "meta_description": "Ensemble d'accessoires de salle de bain 4 pièces en céramique et bois naturel, au design moderne et minimaliste, pratique et élégant pour un usage quotidien.",
+     "meta_keywords": "ensemble salle de bain, accessoires salle de bain, céramique, bois naturel, décoration salle de bain, ensemble lavabo",
+     "meta_title": "Ensemble d'Accessoires de Salle de Bain 4 Pièces – Design Élégant et Moderne",
+     "name": "Ensemble d'Accessoires de Salle de Bain 4 Pièces – Design Élégant et Moderne",
+     "short_description": "Apportez une touche raffinée à votre salle de bain avec cet ensemble complet au design moderne et épuré. Conçu pour allier esthétique et praticité, il transforme votre espace en un environnement harmonieux et organisé."
+    }
+   },
+   "sku": "doshift-71200"
+  },
+  {
+   "doshift_id": 69971,
+   "locales": {
+    "ar": {
+     "description": "اختر اتصالاً موثوقاً وعملياً مع كابل الطاقة IEC C13 إلى C14 بطول 3 أمتار. مثالي لتوصيل مختلف الأجهزة الإلكترونية وأجهزة الكمبيوتر، ويمنحك طولاً مريحاً يسهل تركيب الأجهزة في المكتب أو المنزل أو أماكن العمل.\n\nتصميمه المتين يتحمل الاستخدام اليومي، وموصلاته الآمنة تضمن نقلاً مستقراً للطاقة. مثالي لأجهزة الكمبيوتر والشاشات وأجهزة الحماية من انقطاع التيار والطابعات وغيرها من الأجهزة المتوافقة.\n\nبطول 3 أمتار، يمنحك حرية أكبر في ترتيب أجهزتك دون التأثير على جودة الاتصال. كابل عملي يجمع بين الأمان والمتانة وسهولة الاستخدام.",
+     "meta_description": "كابل طاقة IEC C13 إلى C14 بطول 3 أمتار، أسود، اتصال مستقر وآمن للكمبيوتر والشاشات والطابعات والأجهزة المتوافقة.",
+     "meta_keywords": "كابل طاقة, IEC C13, IEC C14, كابل كمبيوتر, كابل شاشة, كابل 3 أمتار",
+     "meta_title": "كابل طاقة IEC C13 إلى C14 – 3 أمتار – أسود",
+     "name": "كابل طاقة IEC C13 إلى C14 – طول 3 أمتار – أسود",
+     "short_description": "كابل طاقة IEC C13 إلى C14 بطول 3 أمتار، يوفر اتصالاً موثوقاً وعملياً لأجهزتك الإلكترونية."
+    },
+    "en": {
+     "description": "Choose a reliable and practical connection with this IEC C13 to C14 power cable, 3 metres long. Ideal for connecting computers, monitors, UPS units, printers and other compatible devices, its comfortable length makes installation easy at home, in the office or in professional spaces.\n\nIts sturdy design stands up to daily use, while its secure connectors ensure stable power delivery. The 3-metre length gives you more freedom to arrange your equipment without compromising connection quality.\n\nA practical cable that combines safety, durability and ease of use.",
+     "meta_description": "IEC C13 to C14 power cable, 3 metres long, black. Stable and secure power connection for computers, monitors, printers and compatible devices.",
+     "meta_keywords": "power cable, IEC C13, IEC C14, computer cable, monitor cable, 3 metre cable",
+     "meta_title": "IEC C13 to C14 Power Cable – 3 Metres – Black",
+     "name": "IEC C13 to C14 Power Cable – 3 Metres Long – Black",
+     "short_description": "A reliable and practical IEC C13 to C14 power cable, 3 metres long, for your electronic devices."
+    },
+    "fr": {
+     "description": "Optez pour une connexion fiable et pratique avec ce câble d'alimentation IEC C13 vers C14 de 3 mètres. Idéal pour brancher différents équipements électroniques et informatiques, il offre une longueur confortable qui facilite l'installation au bureau, à la maison ou dans les espaces professionnels.\n\nSa conception robuste résiste bien à l'usage quotidien, tandis que ses connecteurs sécurisés garantissent une transmission stable de l'alimentation. Parfait pour les ordinateurs, les écrans, les onduleurs, les imprimantes ou tout autre appareil compatible, ce câble est pensé pour offrir sécurité, durabilité et simplicité d'utilisation.\n\nSa longueur de 3 mètres vous donne plus de liberté dans l'agencement de vos équipements, sans compromettre la qualité de la connexion.",
+     "meta_description": "Câble d'alimentation IEC C13 vers C14 de 3 mètres, noir. Connexion stable et sécurisée pour ordinateurs, écrans, onduleurs, imprimantes et appareils compatibles.",
+     "meta_keywords": "câble d'alimentation, IEC C13, IEC C14, câble ordinateur, câble écran, câble 3 mètres",
+     "meta_title": "Câble d'Alimentation IEC C13 vers C14 – 3 Mètres – Noir",
+     "name": "Câble d'Alimentation IEC C13 vers C14 – Longueur 3 Mètres – Noir",
+     "short_description": "Un câble d'alimentation IEC C13 vers C14 de 3 mètres, pour une connexion fiable et pratique de vos appareils électroniques."
+    }
+   },
+   "sku": "doshift-69971"
+  },
+  {
+   "doshift_id": 69643,
+   "locales": {
+    "ar": {
+     "description": "حامل Jmary MT-20 الثلاثي الصغير للطاولة مدمج وعملي، صُمم ليمنح لقطاتك ثباتاً موثوقاً في الاستخدام اليومي. مثالي للهواتف الذكية والكاميرات الصغيرة والملحقات المتوافقة، ويناسب التصوير الفوتوغرافي والفيديو والبث المباشر ومكالمات الفيديو وإنشاء المحتوى.\n\nبفضل رأسه البانورامي الدوار 360 درجة، يمكنك ضبط زاوية التصوير بسهولة للحصول على تأطير دقيق وثابت. حجمه الخفيف والمحمول يجعله سهل الحمل في الحقيبة، بينما تضمن أرجله المتينة ثباتاً جيداً على المكتب أو الطاولة أو أي سطح مستوٍ.\n\nمتعدد الاستخدامات وسهل الاستعمال، وهو ملحق عملي لصناع المحتوى والطلاب والمهنيين وكل من يريد تحسين ثبات هاتفه أو كاميرته في الداخل وأثناء التنقل.",
+     "meta_description": "حامل ثلاثي صغير للطاولة Jmary MT-20 محمول مع رأس بانورامي 360 درجة، متوافق مع الهواتف الذكية والكاميرات الصغيرة.",
+     "meta_keywords": "حامل ثلاثي صغير, Jmary MT-20, حامل هاتف, حامل كاميرا, رأس دوار 360 درجة, تصوير",
+     "meta_title": "حامل ثلاثي صغير Jmary MT-20 – رأس دوار 360 درجة – للهاتف والكاميرا",
+     "name": "حامل ثلاثي صغير للطاولة Jmary MT-20 محمول مع رأس دوار 360 درجة – متوافق مع الهاتف والكاميرا",
+     "short_description": "حامل ثلاثي صغير للطاولة Jmary MT-20، مدمج وعملي، يمنح صورك وفيديوهاتك ثباتاً موثوقاً كل يوم."
+    },
+    "en": {
+     "description": "The Jmary MT-20 is a compact and practical mini table tripod, designed to give your shots reliable stability in everyday use. Ideal for smartphones, small cameras and compatible accessories, it suits photography, video, streaming, video calls and content creation.\n\nThanks to its 360° panoramic head, you can easily adjust the shooting angle for precise, stable framing. Its lightweight, portable format slips easily into a bag, while its sturdy legs hold firmly on a desk, table or any flat surface.\n\nVersatile and simple to use, the Jmary MT-20 is a practical accessory for creators, students, professionals and anyone who wants steadier shots from a smartphone or camera, indoors or on the go.",
+     "meta_description": "Jmary MT-20 portable mini table tripod with 360° panoramic head, compatible with smartphones and small cameras. Stable, compact and easy to carry.",
+     "meta_keywords": "mini tripod, Jmary MT-20, phone tripod, camera tripod, 360 panoramic head, table tripod",
+     "meta_title": "Jmary MT-20 Mini Table Tripod – 360° Panoramic Head – Smartphone and Camera",
+     "name": "Jmary MT-20 Portable Mini Table Tripod with 360° Panoramic Head – Compatible with Smartphones and Cameras",
+     "short_description": "The Jmary MT-20 is a compact, practical mini table tripod that gives your photos and videos reliable stability every day."
+    },
+    "fr": {
+     "description": "Le Jmary MT-20 est un mini trépied de table compact et pratique, conçu pour offrir une stabilité fiable à vos prises de vue au quotidien. Idéal pour les smartphones, les petits appareils photo et les accessoires compatibles, il convient parfaitement à la photo, à la vidéo, au streaming, aux appels vidéo ou à la création de contenu.\n\nGrâce à sa tête panoramique 360°, ce mini trépied permet d'ajuster facilement l'angle de prise de vue pour obtenir un cadrage précis et stable. Son format léger et portable le rend facile à transporter dans un sac, tandis que ses pieds robustes assurent une bonne tenue sur un bureau, une table ou toute surface plane.\n\nPolyvalent et simple à utiliser, le Jmary MT-20 est un accessoire pratique pour les créateurs, les étudiants, les professionnels ou toute personne souhaitant améliorer la stabilité de son smartphone ou de son appareil photo, en intérieur comme en déplacement.",
+     "meta_description": "Jmary MT-20, mini trépied de table portable avec tête panoramique 360°, compatible smartphone et petit appareil photo. Stable, compact et facile à transporter.",
+     "meta_keywords": "mini trépied, Jmary MT-20, trépied smartphone, trépied appareil photo, tête panoramique 360, trépied de table",
+     "meta_title": "Jmary Mini Trépied de Table MT-20 – Tête Panoramique 360° – Smartphone et Appareil Photo",
+     "name": "Jmary Mini Trépied de Table MT-20 Portable avec Tête Panoramique 360° – Compatible Smartphone et Appareil Photo",
+     "short_description": "Le Jmary MT-20 est un mini trépied de table compact et pratique, conçu pour offrir une stabilité fiable à vos prises de vue au quotidien."
+    }
+   },
+   "sku": "doshift-69643"
+  },
+  {
+   "doshift_id": 67279,
+   "locales": {
+    "ar": {
+     "description": "أضف لمسة أنيقة إلى منزلك مع هذا الإطار الزخرفي بمقاس 13 × 18 سم (5 × 7 بوصة). مثالي لعرض صورك أو رسوماتك أو اقتباساتك الملهمة، ويندمج بسهولة في غرفة المعيشة أو غرفة النوم أو المكتب أو الممر.\n\nتصميمه العصري والأنيق يبرز صورك ويتناسب مع مختلف أساليب الديكور. حجمه العملي مثالي لإنشاء معرض جداري أو لتزيين رف بذكرياتك المفضلة.\n\nسهل الاستخدام: يمكنك إدخال صورة بمقاس 13 × 18 سم بسرعة للحصول على عرض نظيف وجميل، كما يحمي صورك ويبرزها في الوقت نفسه.\n\nمثالي للديكور الداخلي وصور العائلة والملصقات الزخرفية والاقتباسات الملهمة. اللون يُرسل حسب التوفر.",
+     "meta_description": "إطار صور زخرفي بمقاس 13 × 18 سم (5 × 7 بوصة)، تصميم عصري وأنيق لعرض الصور وتزيين الجدران أو الرفوف.",
+     "meta_keywords": "إطار صور, إطار زخرفي, إطار 13 × 18, ديكور جداري, إطار صور عائلة",
+     "meta_title": "إطار صور زخرفي 13 × 18 سم – تصميم عصري – لتزيين الجدران",
+     "name": "إطار صور زخرفي 13 × 18 سم (5 × 7 بوصة) – تصميم عصري لتزيين الجدران – اللون حسب التوفر",
+     "short_description": "أضف لمسة أنيقة إلى منزلك مع هذا الإطار الزخرفي بمقاس 13 × 18 سم (5 × 7 بوصة)."
+    },
+    "en": {
+     "description": "Add an elegant touch to your home with this decorative photo frame in 13 × 18 cm (5 × 7 in) format. Ideal for showcasing your photos, illustrations or inspiring quotes, it fits perfectly in a living room, bedroom, office or hallway.\n\nIts modern, clean design highlights your images while suiting many decorating styles. Its practical size is perfect for creating a wall gallery or decorating a shelf with your favourite memories.\n\nEasy to use: a 13 × 18 cm photo slips in quickly for a neat, attractive display, and the frame protects your images while showing them off.\n\nPerfect for home decoration, family photos, decorative posters or inspiring quotes. Colour supplied as available.",
+     "meta_description": "Decorative photo frame 13 × 18 cm (5 × 7 in), modern and elegant design for displaying photos on walls or shelves.",
+     "meta_keywords": "photo frame, decorative frame, 13 x 18 frame, wall decoration, family photo frame",
+     "meta_title": "Decorative Photo Frame 13 × 18 cm – Modern Design – Wall Decoration",
+     "name": "Decorative Photo Frame 13 × 18 cm (5 × 7 in) – Modern Design for Wall Decoration – Colour as Available",
+     "short_description": "Add an elegant touch to your home with this decorative photo frame in 13 × 18 cm (5 × 7 in) format."
+    },
+    "fr": {
+     "description": "Apportez une touche élégante à votre intérieur avec ce cadre photo décoratif au format 13 × 18 cm (5 × 7 pouces). Idéal pour mettre en valeur vos photos, illustrations ou citations inspirantes, il s'intègre parfaitement dans un salon, une chambre, un bureau ou un couloir.\n\nSon design moderne et épuré met en valeur vos images tout en s'adaptant à différents styles de décoration. Grâce à sa taille pratique, il est parfait pour créer une galerie murale ou décorer une étagère avec vos souvenirs préférés.\n\nFacile à utiliser, ce cadre permet d'insérer rapidement une photo de 13 × 18 cm pour un rendu propre et esthétique. Il protège également vos images tout en les mettant en avant.\n\nParfait pour la décoration intérieure, les photos de famille, les affiches décoratives ou les citations inspirantes. Couleur livrée selon disponibilité.",
+     "meta_description": "Cadre photo décoratif 13 × 18 cm (5 × 7 pouces), design moderne et élégant pour mettre en valeur vos photos sur un mur ou une étagère.",
+     "meta_keywords": "cadre photo, cadre décoratif, cadre 13 x 18, décoration murale, cadre photo famille",
+     "meta_title": "Cadre Photo Décoratif 13 × 18 cm – Design Moderne – Décoration Murale",
+     "name": "Cadre Photo Décoratif 13 × 18 cm (5 × 7″) – Design Moderne pour Décoration Murale – Couleur Aléatoire",
+     "short_description": "Apportez une touche élégante à votre intérieur avec ce cadre photo décoratif au format 13 × 18 cm (5 × 7 pouces)."
+    }
+   },
+   "sku": "doshift-67279"
+  },
+  {
+   "doshift_id": 65119,
+   "locales": {
+    "ar": {
+     "description": "مطحنة كهربائية عملية لطحن حبوب القهوة والتوابل في المنزل. تصميمها الكهربائي يجعل استخدامها سهلاً ومريحاً، وهي صغيرة الحجم وسهلة الحمل والتخزين.\n\nمصنوعة من الستانلس ستيل المتين ببنية صلبة، ومصممة بسطح أملس وعناية بالتفاصيل لاستخدام آمن في الاستعمال اليومي. أداة عملية لطحن القهوة والتوابل الطازجة في البيت، كلما احتجت إليها.",
+     "meta_description": "مطحنة كهربائية محمولة للقهوة والتوابل من الستانلس ستيل، سهلة الاستخدام ومتينة للاستعمال المنزلي اليومي.",
+     "meta_keywords": "مطحنة قهوة, مطحنة توابل, مطحنة كهربائية, مطحنة ستانلس ستيل, مطحنة محمولة",
+     "meta_title": "مطحنة كهربائية للقهوة والتوابل – ستانلس ستيل – محمولة",
+     "name": "مطحنة كهربائية محمولة للقهوة والتوابل – من الستانلس ستيل",
+     "short_description": "مطحنة كهربائية محمولة للقهوة والتوابل، مصنوعة من الستانلس ستيل المتين، سهلة الاستخدام في المنزل."
+    },
+    "en": {
+     "description": "A practical electric grinder for coffee beans and spices at home. Its electric design makes it easy and convenient to use, and its small size makes it easy to carry and store.\n\nMade of sturdy stainless steel with a solid build, it is designed with a smooth finish and attention to detail for safe daily use. A handy tool for grinding fresh coffee and spices at home whenever you need them.",
+     "meta_description": "Portable electric coffee and spice grinder in stainless steel, easy to use and sturdy for everyday home use.",
+     "meta_keywords": "coffee grinder, spice grinder, electric grinder, stainless steel grinder, portable grinder",
+     "meta_title": "Electric Coffee and Spice Grinder – Stainless Steel – Portable",
+     "name": "Portable Electric Coffee and Spice Grinder – Stainless Steel",
+     "short_description": "A portable electric grinder for coffee beans and spices, made of sturdy stainless steel and easy to use at home."
+    },
+    "fr": {
+     "description": "Un moulin électrique pratique pour moudre les grains de café et les épices à la maison. Sa conception électrique le rend facile et agréable à utiliser, et son petit format le rend facile à transporter et à ranger.\n\nFabriqué en acier inoxydable robuste, avec une structure solide, il est conçu avec une surface lisse et un grand soin du détail, pour une utilisation sûre au quotidien. Un outil pratique pour moudre du café et des épices frais à la maison, quand vous en avez besoin.",
+     "meta_description": "Moulin électrique portable à café et épices en acier inoxydable, facile à utiliser et robuste pour un usage domestique quotidien.",
+     "meta_keywords": "moulin à café, moulin à épices, moulin électrique, moulin acier inoxydable, moulin portable",
+     "meta_title": "Moulin Électrique à Café et Épices – Acier Inoxydable – Portable",
+     "name": "Moulin Électrique Portable à Café et Épices – En Acier Inoxydable",
+     "short_description": "Un moulin électrique portable pour le café et les épices, en acier inoxydable robuste, facile à utiliser à la maison."
+    }
+   },
+   "sku": "doshift-65119"
+  },
+  {
+   "doshift_id": 65115,
+   "locales": {
+    "ar": {
+     "description": "نظم منزلك مع سلة الغسيل المستطيلة المعدنية بتصميم عصري وأنيق. بنيتها المتينة تضمن ثباتاً ممتازاً، مع سعة تخزين كبيرة لملابسك ومناشفك وغسيل المنزل.\n\nقطعة عملية وأنيقة في الوقت نفسه، تناسب غرفة الغسيل أو الحمام أو غرفة النوم، وتساعدك على إبقاء الغسيل مرتباً وفي متناول اليد.",
+     "meta_description": "سلة غسيل مستطيلة من المعدن بتصميم عصري وأنيق، بنية متينة وسعة تخزين كبيرة للملابس والمناشف وغسيل المنزل.",
+     "meta_keywords": "سلة غسيل, سلة معدنية, سلة غسيل مستطيلة, تنظيم المنزل, تخزين الغسيل",
+     "meta_title": "سلة غسيل مستطيلة من المعدن – تصميم عصري ومتين",
+     "name": "سلة غسيل مستطيلة من المعدن – تصميم عصري ومتين",
+     "short_description": "نظم منزلك مع سلة الغسيل المستطيلة المعدنية بتصميم عصري وأنيق وقدرة تخزين كبيرة."
+    },
+    "en": {
+     "description": "Organise your home with this rectangular metal laundry basket, with a modern and elegant design. Its sturdy structure ensures excellent stability while offering generous storage capacity for your clothes, towels and household laundry.\n\nPractical and stylish at the same time, it suits a laundry room, bathroom or bedroom, and helps keep your laundry tidy and within reach.",
+     "meta_description": "Rectangular metal laundry basket with a modern, elegant design, sturdy structure and large storage capacity for clothes, towels and household laundry.",
+     "meta_keywords": "laundry basket, metal basket, rectangular laundry basket, home organisation, laundry storage",
+     "meta_title": "Rectangular Metal Laundry Basket – Modern and Sturdy Design",
+     "name": "Rectangular Metal Laundry Basket – Modern and Sturdy Design",
+     "short_description": "Organise your home with this rectangular metal laundry basket, with a modern, elegant design and generous storage capacity."
+    },
+    "fr": {
+     "description": "Optimisez l'organisation de votre intérieur avec ce panier à linge rectangulaire en métal au design moderne et élégant. Sa structure robuste assure une excellente stabilité tout en offrant une grande capacité de rangement pour vos vêtements, serviettes ou linge de maison.\n\nPratique et élégant à la fois, il convient à une buanderie, une salle de bain ou une chambre, et vous aide à garder votre linge bien rangé et à portée de main.",
+     "meta_description": "Panier à linge rectangulaire en métal au design moderne et élégant, structure robuste et grande capacité de rangement pour vêtements, serviettes et linge de maison.",
+     "meta_keywords": "panier à linge, panier en métal, panier à linge rectangulaire, organisation maison, rangement linge",
+     "meta_title": "Panier à Linge Rectangulaire en Métal – Design Moderne et Résistant",
+     "name": "Panier à Linge Rectangulaire en Métal – Design Moderne et Résistant",
+     "short_description": "Optimisez l'organisation de votre intérieur avec ce panier à linge rectangulaire en métal au design moderne et élégant."
+    }
+   },
+   "sku": "doshift-65115"
+  },
+  {
+   "doshift_id": 65094,
+   "locales": {
+    "ar": {
+     "description": "أضف لمسة من الأناقة إلى تقديم الشاي مع هذا الإبريق بتصميمه الراقي. مصنوع من الستانلس ستيل مع لمسات ذهبية جميلة، يجمع بين الجمال التقليدي والعملية اليومية.\n\nفوهته الطويلة تسمح بصب دقيق، بينما يمنح مقبضه المريح قبضة مريحة في اليد. مثالي لتقديم الشاي في المنزل أو في المناسبات، أو لإكمال طاولة بطابع شرقي وأنيق، ويلفت الأنظار بلمعانه وتفاصيله الزخرفية الدقيقة.\n\nبنيته المعدنية المتينة تضمن متانة جيدة وسهولة في التنظيف. بسعة 1 لتر، يخدم بسهولة العائلة والضيوف، كما أن مظهره الأنيق يجعله قطعة عرض جميلة في المطبخ أو غرفة الطعام.",
+     "meta_description": "إبريق شاي من الستانلس ستيل بلمسات ذهبية، سعة 1 لتر، فوهة طويلة للصب الدقيق ومقبض مريح، تصميم أنيق وتقليدي.",
+     "meta_keywords": "إبريق شاي, إبريق ستانلس ستيل, إبريق ذهبي, تقديم الشاي, إبريق 1 لتر",
+     "meta_title": "إبريق شاي ستانلس ستيل بلمسات ذهبية – 1 لتر – تصميم أنيق",
+     "name": "إبريق شاي من الستانلس ستيل بلمسات ذهبية – تصميم أنيق وخدمة راقية",
+     "short_description": "أضف لمسة من الأناقة إلى تقديم الشاي مع هذا الإبريق المصنوع من الستانلس ستيل بلمسات ذهبية جميلة."
+    },
+    "en": {
+     "description": "Add a touch of elegance to your tea service with this refined teapot. Made of stainless steel with beautiful gold finishes, it combines traditional beauty with everyday practicality.\n\nIts long spout allows precise pouring, while its ergonomic handle offers a comfortable grip. Ideal for serving tea at home, at gatherings, or to complete an oriental and chic table setting, it charms with its bright shine and carefully crafted decorative details.\n\nIts sturdy metal structure ensures good durability and easy cleaning. With a 1-litre capacity, it easily serves family and guests, and its sophisticated look also makes it a beautiful display piece for the kitchen or dining room.",
+     "meta_description": "Stainless steel teapot with gold finish, 1 litre capacity, long spout for precise pouring and ergonomic handle. Elegant, traditional design.",
+     "meta_keywords": "teapot, stainless steel teapot, gold teapot, tea serving, 1 litre teapot",
+     "meta_title": "Stainless Steel Teapot with Gold Finish – 1 Litre – Elegant Design",
+     "name": "Stainless Steel Teapot with Gold Finish – Elegant Design and Refined Serving",
+     "short_description": "Add a touch of elegance to your tea service with this refined teapot in stainless steel with beautiful gold finishes."
+    },
+    "fr": {
+     "description": "Apportez une touche d'élégance à votre service du thé avec cette théière au design raffiné. Conçue en acier inoxydable avec de superbes finitions dorées, elle allie esthétique traditionnelle et praticité au quotidien.\n\nSon bec verseur allongé permet un service précis, tandis que sa poignée ergonomique offre une prise en main confortable. Idéale pour servir le thé à la maison, lors de réceptions ou pour compléter une table au style oriental et chic, cette théière séduit par son aspect brillant et ses détails décoratifs soignés.\n\nSa structure en métal résistant assure une bonne durabilité et un entretien facile. Avec sa capacité de 1 litre, elle sert facilement la famille et les invités, et son look sophistiqué en fait également un bel objet de présentation pour la cuisine ou la salle à manger.",
+     "meta_description": "Théière en acier inoxydable avec finition dorée, capacité 1 litre, bec verseur long et précis et poignée ergonomique. Design élégant et traditionnel.",
+     "meta_keywords": "théière, théière inox, théière dorée, service du thé, théière 1 litre",
+     "meta_title": "Théière Inox avec Finition Dorée – 1 Litre – Design Élégant",
+     "name": "Théière Inox avec Finition Dorée – Design Élégant et Service Raffiné",
+     "short_description": "Apportez une touche d'élégance à votre service du thé avec cette théière au design raffiné, en acier inoxydable avec de superbes finitions dorées."
+    }
+   },
+   "sku": "doshift-65094"
+  },
+  {
+   "doshift_id": 58137,
+   "locales": {
+    "ar": {
+     "description": "محول يحول إشارات الصوت الرقمية المحورية أو البصرية Toslink القادمة من الكمبيوتر أو وحدة تحكم الألعاب أو التلفاز أو جهاز الاستقبال إلى صوت تناظري.\n\nالمدخل: صوت رقمي محوري أو بصري. المخرج: صوت تناظري R/L عبر موصلين RCA (يمين ويسار). يدعم إخراج الصوت الرقمي LPCM غير المضغوط بقناتين، ويدعم معدلات أخذ عينات 32 و44.1 و48 و96 و192 كيلوهرتز، مع تدفق بتات S/PDIF بدقة 24 بت على قناتي R/L.\n\nيوفر نقلاً خالياً من التداخل الكهرومغناطيسي، وسهل التركيب والاستخدام. يأتي مع كابل RCA.\n\nالأبعاد: 51 × 41 × 26 مم. الوزن الصافي: 68 غراماً.",
+     "meta_description": "محول صوت رقمي بصري ومحوري إلى تناظري RCA، يدعم LPCM بقناتين ومعدلات عينة حتى 192 كيلوهرتز، مع كابل RCA.",
+     "meta_keywords": "محول صوت, محول بصري إلى تناظري, Toslink, S/PDIF, RCA, محول صوت رقمي",
+     "meta_title": "محول صوت رقمي بصري إلى تناظري + كابل RCA",
+     "name": "محول صوت رقمي بصري إلى تناظري + كابل RCA",
+     "short_description": "يحول إشارات الصوت الرقمية المحورية أو البصرية Toslink من الكمبيوتر أو وحدة الألعاب أو التلفاز إلى صوت تناظري."
+    },
+    "en": {
+     "description": "A converter that turns digital coaxial or Toslink audio signals from a computer, game console, television or satellite receiver into analog audio.\n\nInput: coaxial or optical digital audio. Output: R/L analog audio through 2x RCA connectors (right and left). It supports uncompressed 2-channel LPCM digital audio output and sample rates of 32, 44.1, 48, 96 and 192 kHz, with a 24-bit S/PDIF bitstream on the R/L channels.\n\nIt provides transmission free of electromagnetic interference and is easy to install and simple to use. Supplied with an RCA cable.\n\nSize: 51 x 41 x 26 mm. Net weight: 68 g.",
+     "meta_description": "Digital optical and coaxial to analog audio converter with RCA output, supports 2-channel LPCM and sample rates up to 192 kHz. Includes RCA cable.",
+     "meta_keywords": "audio converter, optical to analog converter, Toslink, S/PDIF, RCA converter, digital audio converter",
+     "meta_title": "Digital Optical to Analog Audio Converter + RCA Cable",
+     "name": "Digital Optical Audio to Analog Converter + RCA Cable",
+     "short_description": "Converts digital coaxial or Toslink audio signals from a computer, game console, TV or satellite receiver into analog audio."
+    },
+    "fr": {
+     "description": "Un convertisseur qui transforme les signaux audio numériques coaxiaux ou Toslink provenant d'un ordinateur, d'une console de jeu, d'un téléviseur ou d'un démodulateur satellite en audio analogique.\n\nEntrée : audio numérique coaxiale ou optique. Sortie : audio analogique R/L via 2 connecteurs RCA (droite et gauche). Il prend en charge la sortie audio numérique LPCM 2 canaux non compressée et les taux d'échantillonnage de 32, 44,1, 48, 96 et 192 kHz, avec un flux de bits S/PDIF de 24 bits sur les canaux R/L.\n\nIl fournit une transmission sans bruit électromagnétique, et il est facile à installer et simple à utiliser. Livré avec un câble RCA.\n\nTaille : 51 x 41 x 26 mm. Poids net : 68 g.",
+     "meta_description": "Convertisseur audio optique et coaxial numérique vers analogique RCA, compatible LPCM 2 canaux et taux d'échantillonnage jusqu'à 192 kHz. Câble RCA inclus.",
+     "meta_keywords": "convertisseur audio, convertisseur optique analogique, Toslink, S/PDIF, convertisseur RCA, audio numérique",
+     "meta_title": "Convertisseur Audio Optique Numérique vers Analogique + Câble RCA",
+     "name": "Convertisseur Adaptateur Audio Optique Numérique vers Analogique + Câble RCA",
+     "short_description": "Convertit les signaux audio numériques coaxiaux ou Toslink provenant d'un ordinateur, d'une console de jeu, d'un téléviseur ou d'un démodulateur satellite."
+    }
+   },
+   "sku": "doshift-58137"
+  },
+  {
+   "doshift_id": 58011,
+   "locales": {
+    "ar": {
+     "description": "فرشاة الاستحمام هذه للكلاب والقطط تجمع بين مشط مطاطي وقفاز تدليك لتوفير عناية لطيفة وفعالة بالجلد والفراء. مثالية للاستحمام أو التنظيف الجاف، وتساعد على إزالة الشعر الميت والتنظيف العميق وتحفيز الدورة الدموية بفضل تأثيرها المدلك.\n\nمريحة في الاستخدام، تتكيف بسهولة مع اليد، وتناسب الكلاب والقطط حتى ذات البشرة الحساسة. منتج جديد جاهز للاستخدام. اللون يُرسل حسب التوفر.",
+     "meta_description": "فرشاة استحمام للكلاب والقطط بمشط مطاطي وقفاز تدليك، تزيل الشعر الميت وتنظف بعمق وتناسب البشرة الحساسة.",
+     "meta_keywords": "فرشاة استحمام, فرشاة كلاب, فرشاة قطط, مشط مطاطي, قفاز تدليك, عناية بالحيوانات",
+     "meta_title": "فرشاة استحمام للكلاب والقطط – مشط مطاطي وقفاز تدليك",
+     "name": "فرشاة استحمام للكلاب والقطط – مشط مطاطي وقفاز تدليك – اللون حسب التوفر",
+     "short_description": "فرشاة استحمام للكلاب والقطط تجمع بين مشط مطاطي وقفاز تدليك لعناية لطيفة وفعالة بالجلد والفراء."
+    },
+    "en": {
+     "description": "This bath brush for dogs and cats combines a rubber comb and a massage glove to give gentle, effective care to the skin and coat. Ideal for bathing or dry grooming, it helps remove dead hair, clean deeply and stimulate blood circulation thanks to its massaging effect.\n\nComfortable to use, it fits the hand easily and suits dogs and cats alike, even those with sensitive skin. A new product, ready to use. Colour supplied as available.",
+     "meta_description": "Bath brush for dogs and cats with a rubber comb and massage glove. Removes dead hair, cleans deeply and suits sensitive skin.",
+     "meta_keywords": "pet bath brush, dog brush, cat brush, rubber comb, massage glove, pet grooming",
+     "meta_title": "Pet Bath Brush for Dogs and Cats – Rubber Comb and Massage Glove",
+     "name": "Pet Bath Brush for Dogs and Cats – Rubber Comb and Massage Glove – Colour as Available",
+     "short_description": "A bath brush for dogs and cats that combines a rubber comb and a massage glove for gentle, effective care of skin and coat."
+    },
+    "fr": {
+     "description": "Cette brosse de bain pour chiens et chats combine un peigne en caoutchouc et un gant de massage pour offrir un soin doux et efficace de la peau et du pelage. Idéale pour le bain ou le toilettage à sec, elle aide à éliminer les poils morts, nettoyer en profondeur et stimuler la circulation sanguine grâce à son effet massant.\n\nConfortable à utiliser, elle s'adapte facilement à la main et convient aux chiens comme aux chats, même à la peau sensible. Produit neuf, prêt à l'emploi. Couleur livrée selon disponibilité.",
+     "meta_description": "Brosse de bain pour chiens et chats avec peigne en caoutchouc et gant de massage. Élimine les poils morts, nettoie en profondeur et convient aux peaux sensibles.",
+     "meta_keywords": "brosse de bain, brosse chien, brosse chat, peigne en caoutchouc, gant de massage, toilettage",
+     "meta_title": "Brosse de Bain pour Chiens et Chats – Peigne en Caoutchouc et Gant de Massage",
+     "name": "Brosse de Bain pour Chiens et Chats – Peigne en Caoutchouc et Gant de Massage – Couleur selon disponibilité",
+     "short_description": "Cette brosse de bain pour chiens et chats combine un peigne en caoutchouc et un gant de massage pour offrir un soin doux et efficace de la peau et du pelage."
+    }
+   },
+   "sku": "doshift-58011"
+  },
+  {
+   "doshift_id": 57821,
+   "locales": {
+    "ar": {
+     "description": "صندوق التلفاز الذكي AZASAT Azatech Z1 هو الحل المثالي لتحويل تلفازك إلى تلفاز ذكي سريع وسهل الاستخدام. مزود بذاكرة تخزين داخلية 16 جيجابايت وذاكرة وصول عشوائي 2 جيجابايت، ويضمن تصفحاً سلساً وبث محتواك المفضل وتثبيت التطبيقات الأساسية دون صعوبة.\n\nبفضل نظام أندرويد، يتيح لك الوصول إلى مجموعة واسعة من التطبيقات والأفلام والمسلسلات ومنصات البث. مدمج وعملي وسهل التركيب، ويناسب الاستخدام المنزلي أو في المكتب أو أثناء التنقل. اللون يُرسل حسب التوفر.",
+     "meta_description": "صندوق تلفاز ذكي AZASAT Azatech Z1 بنظام أندرويد، 16 جيجا تخزين و2 جيجا رام، تصفح سلس وبث التطبيقات والأفلام والمسلسلات.",
+     "meta_keywords": "صندوق تلفاز ذكي, AZASAT Z1, Azatech Z1, TV Box, أندرويد TV, بث",
+     "meta_title": "صندوق تلفاز ذكي AZASAT Azatech Z1 – 16 جيجا / 2 جيجا رام",
+     "name": "صندوق تلفاز ذكي AZASAT Azatech Z1 – 16 جيجا تخزين / 2 جيجا رام – اللون حسب التوفر",
+     "short_description": "صندوق التلفاز الذكي AZASAT Azatech Z1 هو الحل المثالي لتحويل تلفازك إلى تلفاز ذكي سريع وسهل الاستخدام."
+    },
+    "en": {
+     "description": "The AZASAT Azatech Z1 Smart TV Box is the ideal solution to turn your television into a fast, easy-to-use Smart TV. With 16 GB of internal storage and 2 GB of RAM, it ensures smooth navigation, streaming of your favourite content and easy installation of essential apps.\n\nThanks to its Android system, this TV Box gives you access to a wide choice of apps, films, series and streaming platforms. Compact, practical and simple to install, the AZASAT Azatech Z1 suits home use, the office or travel. Colour supplied as available.",
+     "meta_description": "AZASAT Azatech Z1 Smart TV Box on Android, 16 GB storage and 2 GB RAM, smooth navigation and streaming of apps, films and series.",
+     "meta_keywords": "smart TV box, AZASAT Z1, Azatech Z1, TV box, Android TV, streaming",
+     "meta_title": "AZASAT Azatech Z1 Smart TV Box – 16 GB / 2 GB RAM – Android",
+     "name": "AZASAT Azatech Z1 Smart TV Box – 16 GB / 2 GB RAM – Colour as Available",
+     "short_description": "The AZASAT Azatech Z1 Smart TV Box is the ideal solution to turn your television into a fast, easy-to-use Smart TV."
+    },
+    "fr": {
+     "description": "La Smart TV Box AZASAT Azatech Z1 est la solution idéale pour transformer votre téléviseur en Smart TV performante et facile à utiliser. Équipée de 16 Go de stockage interne et de 2 Go de mémoire RAM, elle assure une navigation fluide, le streaming de vos contenus préférés et l'installation des applications essentielles sans difficulté.\n\nGrâce à son système Android, cette TV Box vous permet d'accéder à un large choix d'applications, de films, de séries et de plateformes de streaming. Compacte, pratique et simple à installer, la AZASAT Azatech Z1 convient parfaitement à un usage domestique, au bureau ou en déplacement. Couleur livrée selon disponibilité.",
+     "meta_description": "Smart TV Box AZASAT Azatech Z1 sous Android, 16 Go de stockage et 2 Go de RAM, navigation fluide et streaming d'applications, films et séries.",
+     "meta_keywords": "smart TV box, AZASAT Z1, Azatech Z1, TV box, Android TV, streaming",
+     "meta_title": "Smart TV Box AZASAT Azatech Z1 – 16 Go / 2 Go RAM – Android",
+     "name": "Smart TV Box AZASAT Azatech Z1 – 16 Go / 2 Go RAM – Couleur selon disponibilité",
+     "short_description": "La Smart TV Box AZASAT Azatech Z1 est la solution idéale pour transformer votre téléviseur en Smart TV performante et facile à utiliser."
+    }
+   },
+   "sku": "doshift-57821"
+  },
+  {
+   "doshift_id": 57579,
+   "locales": {
+    "ar": {
+     "description": "طاولة قهوة منخفضة خفيفة وسهلة النقل، مع صينية قابلة للإزالة عملية جداً لتقديم المشروبات. يمكنك شراء عدة طاولات لتسهيل كل مساحة جلوس.\n\nالصينية القابلة للإزالة مزودة بحواف تسهل حملها وتمنع انزلاق الأواني. تصميمها يسمح بإعادة وضع الصينية بسهولة، إذ يكفي وضعها دون الحاجة إلى إدخالها في ثقوب.\n\nسطحها الصلب من الفولاذ المطلي بالإيبوكسي سهل التنظيف، بلمسة نهائية ناعمة ساتانية تعكس لمعاناً خفيفاً وأنيقاً. أبعاد الصينية والأرجل والدعامة المتقاطعة متناسقة، وتخلق تبايناً جميلاً بين سماكة الأرجل وسماكة الصينية.\n\nالطاولة سهلة الرفع والنقل، قرب الأريكة أو الكرسي مثلاً. مصنوعة من مواد متينة لجودة تدوم وثبات مثالي.",
+     "meta_description": "طاولة قهوة منخفضة خفيفة وسهلة النقل مع صينية قابلة للإزالة، سطح فولاذ مطلي بالإيبوكسي سهل التنظيف، مثالية بجانب الأريكة.",
+     "meta_keywords": "طاولة قهوة, طاولة منخفضة, طاولة بصينية, صينية قابلة للإزالة, طاولة سوداء, أثاث",
+     "meta_title": "طاولة قهوة منخفضة مع صينية قابلة للإزالة – سوداء",
+     "name": "طاولة قهوة منخفضة مع صينية قابلة للإزالة – سوداء",
+     "short_description": "طاولة قهوة منخفضة خفيفة وسهلة النقل، مع صينية قابلة للإزالة عملية جداً لتقديم المشروبات."
+    },
+    "en": {
+     "description": "A light, easy-to-move low coffee table with a removable tray that is very practical for serving drinks. You can buy several to make every seating area more convenient.\n\nThe removable tray can be used for serving. It has raised edges that make it easy to grip and stop dishes from sliding. The design makes it easy to put the tray back in place: there is no need to fit it into holes, you simply set it down.\n\nThe solid epoxy-painted steel surface is easy to clean and has a smooth satin finish for a subtle, elegant sheen. The harmonious proportions of the tray, legs and crossbar create a pleasing contrast between the thickness of the legs and that of the tray.\n\nThe table is easy to lift and move, next to your sofa or armchair, for example. Made of sturdy materials for lasting quality and optimal stability.",
+     "meta_description": "Light, easy-to-move low coffee table with a removable tray, easy-to-clean epoxy-painted steel surface, ideal next to the sofa.",
+     "meta_keywords": "coffee table, low table, tray table, removable tray, black table, furniture",
+     "meta_title": "Low Coffee Table with Removable Tray – Black",
+     "name": "Low Coffee Table with Removable Tray – Black",
+     "short_description": "A light, easy-to-move low coffee table with a practical removable tray, perfect for serving drinks."
+    },
+    "fr": {
+     "description": "Légère et facile à déplacer, cette table basse avec plateau amovible est très pratique pour servir des boissons. Vous pouvez en acheter plusieurs pour rendre plus pratique chaque espace avec sièges.\n\nCe plateau amovible peut s'utiliser pour le service. Le plateau est doté de bords pour faciliter la prise en main et éviter que la vaisselle ne glisse.\n\nLe design permet de facilement remettre en place le plateau puisqu'il n'y a pas besoin de le rentrer dans des trous, il suffit de le poser.\n\nLa surface solide en acier peint époxy est facile à nettoyer et présente une finition lisse satinée pour un reflet subtil et élégant.\n\nLes proportions harmonieuses du plateau, des pieds et du croisillon créent un joli contraste entre l'épaisseur des pieds et celle du plateau.\n\nLa table est facile à soulever et déplacer, près de votre canapé ou fauteuil par exemple. Fabriquée dans des matériaux robustes pour une qualité qui dure et une stabilité optimale.",
+     "meta_description": "Table basse légère et facile à déplacer avec plateau amovible, surface en acier peint époxy facile à nettoyer, idéale près du canapé.",
+     "meta_keywords": "table basse, table avec plateau, plateau amovible, table noire, meuble salon, table d'appoint",
+     "meta_title": "Table Basse avec Plateau Amovible – Noire",
+     "name": "Table Basse avec Plateau Amovible – Noire",
+     "short_description": "Légère et facile à déplacer, cette table basse avec plateau amovible est très pratique pour servir des boissons."
+    }
+   },
+   "sku": "doshift-57579"
+  }
+ ]
+}

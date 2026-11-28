@@ -1,0 +1,1513 @@
+{
+ "chunk": 34,
+ "source_batches": [
+  "bulk-166",
+  "bulk-167",
+  "bulk-168",
+  "bulk-169",
+  "bulk-170"
+ ],
+ "count": 50,
+ "products": [
+  {
+   "bricolya_id": 75992,
+   "locales": {
+    "ar": {
+     "description": "صندوق أدوات من PVC مقاس 20 بوصة بمفصلات معدنية، عملي ومتين لتنظيم أدواتك في الورشة أو موقع العمل. مصنوع من بلاستيك PP مقاوم، يتحمل الاستعمال اليومي، مع مفصلات معدنية لفتح وإغلاق سلس ومقبض متين مريح للنقل حتى وهو ممتلئ. أبعاده 508 × 296 × 261 مم، ويتحمل حمولة قصوى 20 كغ، مع غطاء علوي فيه ثلاث مناطق تخزين وصينية بلاستيكية داخلية قابلة للإزالة لتنظيم الأدوات حسب حاجتك: مفكات، كماشات، مطارق ومفاتيح. حل تخزين واسع ومتعدد الاستعمالات يبقي أدواتك مرتبة وفي متناول اليد في كل وقت.",
+     "meta_description": "صندوق أدوات PVC مقاس 20 بوصة بمفصلات معدنية، أبعاد 508 × 296 × 261 مم، حمولة حتى 20 كغ، مع صينية داخلية وغطاء بثلاث مناطق تخزين.",
+     "meta_keywords": "صندوق أدوات، صندوق أدوات PVC، صندوق أدوات 20 بوصة، تخزين أدوات، مفصلات معدنية",
+     "meta_title": "صندوق أدوات PVC بمفصلات معدنية 20 بوصة",
+     "name": "صندوق أدوات PVC بمفصلات معدنية 20 بوصة",
+     "short_description": "صندوق أدوات PVC مقاس 20 بوصة بمفصلات معدنية ومقبض متين، حمولة حتى 20 كغ، مع صينية داخلية قابلة للإزالة."
+    },
+    "en": {
+     "description": "20-inch PVC tool box with metal hinges, practical and durable for keeping your tools organised in the workshop or on site. Made from tough PP plastic, it stands up to daily use, with metal hinges for smooth opening and closing and a very sturdy handle for comfortable carrying, even when full. It measures 508 × 296 × 261 mm, carries a maximum load of 20 kg, and its top lid offers three storage zones, with a removable plastic tray to organise your tools to suit your needs: screwdrivers, pliers, hammers and wrenches. A generous, versatile storage solution that keeps your tools tidy and within reach at all times.",
+     "meta_description": "20-inch PVC tool box with metal hinges, 508 × 296 × 261 mm, maximum load 20 kg, removable tray and top lid with three storage zones.",
+     "meta_keywords": "tool box, PVC tool box, 20 inch tool box, tool storage, metal hinges",
+     "meta_title": "PVC Tool Box with Metal Hinges 20 inch",
+     "name": "PVC Tool Box with Metal Hinges 20 inch",
+     "short_description": "20-inch PVC tool box with metal hinges, maximum load 20 kg, removable tray and sturdy handle."
+    },
+    "fr": {
+     "description": "Boîte à outils en PVC de 20 pouces avec charnières métalliques, pratique et robuste pour ranger vos outils à l’atelier ou sur le chantier. Fabriquée en plastique PP résistant, elle supporte l’usage quotidien, avec des charnières métalliques pour une ouverture et une fermeture en douceur et une poignée très résistante pour un transport confortable, même pleine. Ses dimensions sont de 508 × 296 × 261 mm, sa charge maximale est de 20 kg, et son couvercle supérieur offre trois zones de rangement, avec un plateau en plastique amovible pour organiser vos outils selon vos besoins : tournevis, pinces, marteaux et clés. Une solution de rangement généreuse et polyvalente pour garder vos outils organisés et à portée de main.",
+     "meta_description": "Boîte à outils en PVC 20 pouces à charnières métalliques, 508 × 296 × 261 mm, charge maximale 20 kg, plateau amovible et couvercle à trois zones de rangement.",
+     "meta_keywords": "boîte à outils, boîte à outils PVC, boîte à outils 20 pouces, rangement outils, charnières métal",
+     "meta_title": "Boîte à outils PVC charnières métal 20 pouces",
+     "name": "Boîte à outils PVC charnières métal 20 pouces",
+     "short_description": "Boîte à outils en PVC de 20 pouces à charnières métalliques, charge maximale 20 kg, avec plateau amovible et poignée résistante."
+    }
+   },
+   "sku": "bricolya-75992"
+  },
+  {
+   "bricolya_id": 76880,
+   "locales": {
+    "ar": {
+     "description": "فحمات (فرش كربون) بديلة لمفك البراغي Bosch GSR 180-Li وGSR 140-Li. قطعة غيار أصلية النوع مخصصة لهذين الموديلين، تعيد للمفك أداءه الطبيعي عند تآكل الفحمات القديمة. سهلة التركيب وتطيل عمر أداتك دون الحاجة لاستبدالها.",
+     "meta_description": "فحمات بديلة لمفك Bosch GSR 180-Li وGSR 140-Li، قطعة غيار مخصصة لهذين الموديلين.",
+     "meta_keywords": "فحمات، فرش كربون، Bosch GSR 180-Li، Bosch GSR 140-Li، قطع غيار",
+     "meta_title": "فحمات لمفك Bosch GSR 180-Li وGSR 140-Li",
+     "name": "فحمات لمفك Bosch GSR 180-Li وGSR 140-Li",
+     "short_description": "فحمات بديلة لمفك البراغي Bosch GSR 180-Li وGSR 140-Li."
+    },
+    "en": {
+     "description": "Replacement carbon brushes for Bosch GSR 180-Li and GSR 140-Li screwdrivers. A spare part made for these two models, they restore your screwdriver's original performance when the old brushes wear out. Easy to fit, they extend the life of your tool without replacing it.",
+     "meta_description": "Replacement carbon brushes for Bosch GSR 180-Li and GSR 140-Li screwdrivers, a spare part made for these two models.",
+     "meta_keywords": "carbon brushes, Bosch GSR 180-Li, Bosch GSR 140-Li, spare part, screwdriver brushes",
+     "meta_title": "Carbon Brushes for Bosch GSR 180-Li and GSR 140-Li Screwdriver",
+     "name": "Carbon Brushes for Bosch GSR 180-Li and GSR 140-Li Screwdriver",
+     "short_description": "Replacement carbon brushes for Bosch GSR 180-Li and GSR 140-Li screwdrivers."
+    },
+    "fr": {
+     "description": "Balais de charbon de rechange pour les visseuses Bosch GSR 180-Li et GSR 140-Li. Pièce de rechange dédiée à ces deux modèles, ils redonnent à votre visseuse ses performances d’origine lorsque les anciens charbons sont usés. Faciles à installer, ils prolongent la durée de vie de votre outil sans avoir à le remplacer.",
+     "meta_description": "Balais de charbon de rechange pour visseuses Bosch GSR 180-Li et GSR 140-Li, pièce de rechange dédiée à ces deux modèles.",
+     "meta_keywords": "charbon, balais de charbon, Bosch GSR 180-Li, Bosch GSR 140-Li, pièce de rechange",
+     "meta_title": "Charbon pour visseuse Bosch GSR 180-Li et GSR 140-Li",
+     "name": "Charbon pour visseuse Bosch GSR 180-Li et GSR 140-Li",
+     "short_description": "Balais de charbon de rechange pour visseuses Bosch GSR 180-Li et GSR 140-Li."
+    }
+   },
+   "sku": "bricolya-76880"
+  },
+  {
+   "bricolya_id": 76886,
+   "locales": {
+    "ar": {
+     "description": "طقم من 10 فحمات (فرش كربون) بديلة لجلاخات الزاوية Bosch GWS 22-230H وGWS 23-230H وGWS 24-230H وGWS 26-230H. قطع غيار مخصصة لهذه الموديلات، تعيد للجلاخة أداءها الطبيعي عند تآكل الفحمات القديمة. عملية واقتصادية: عشر قطع تكفي لعدة عمليات استبدال وتبقي أداتك شغالة لمدة أطول.",
+     "meta_description": "طقم 10 فحمات بديلة لجلاخات Bosch GWS 22-230H و23-230H و24-230H و26-230H.",
+     "meta_keywords": "فحمات، فرش كربون، جلاخة Bosch، GWS 22-230H، قطع غيار",
+     "meta_title": "طقم 10 فحمات لجلاخات Bosch GWS 22-230H و23-230H و24-230H و26-230H",
+     "name": "طقم 10 فحمات لجلاخات Bosch GWS 22-230H و23-230H و24-230H و26-230H",
+     "short_description": "طقم من 10 فحمات بديلة لجلاخات الزاوية Bosch GWS 22-230H و23-230H و24-230H و26-230H."
+    },
+    "en": {
+     "description": "Set of 10 replacement carbon brushes for Bosch angle grinders GWS 22-230H, GWS 23-230H, GWS 24-230H and GWS 26-230H. Spare parts made for these models, they restore your grinder's original performance when the old brushes wear out. Practical and economical: ten pieces cover several replacements and keep your tool working for longer.",
+     "meta_description": "Set of 10 replacement carbon brushes for Bosch grinders GWS 22-230H, 23-230H, 24-230H and 26-230H.",
+     "meta_keywords": "carbon brushes, Bosch grinder, GWS 22-230H, spare part, angle grinder brushes",
+     "meta_title": "Set of 10 Carbon Brushes for Bosch GWS 22-230H, 23-230H, 24-230H, 26-230H Grinders",
+     "name": "Set of 10 Carbon Brushes for Bosch GWS 22-230H, 23-230H, 24-230H, 26-230H Grinders",
+     "short_description": "Set of 10 replacement carbon brushes for Bosch angle grinders GWS 22-230H, 23-230H, 24-230H and 26-230H."
+    },
+    "fr": {
+     "description": "Jeu de 10 balais de charbon de rechange pour les meuleuses d’angle Bosch GWS 22-230H, GWS 23-230H, GWS 24-230H et GWS 26-230H. Pièces de rechange dédiées à ces modèles, ils redonnent à votre meuleuse ses performances d’origine lorsque les anciens charbons sont usés. Pratique et économique : dix pièces pour plusieurs remplacements, afin de garder votre outil en service plus longtemps.",
+     "meta_description": "Jeu de 10 balais de charbon de rechange pour meuleuses Bosch GWS 22-230H, 23-230H, 24-230H et 26-230H.",
+     "meta_keywords": "charbon, balais de charbon, meuleuse Bosch, GWS 22-230H, pièce de rechange",
+     "meta_title": "Jeu de 10 charbons pour meuleuses Bosch GWS 22-230H, 23-230H, 24-230H, 26-230H",
+     "name": "Jeu de 10 charbons pour meuleuses Bosch GWS 22-230H, 23-230H, 24-230H, 26-230H",
+     "short_description": "Jeu de 10 balais de charbon de rechange pour meuleuses Bosch GWS 22-230H, 23-230H, 24-230H et 26-230H."
+    }
+   },
+   "sku": "bricolya-76886"
+  },
+  {
+   "bricolya_id": 77454,
+   "locales": {
+    "ar": {
+     "description": "مفك براغي لاسلكي INGCO ببطارية ليثيوم أيون 4 فولت، مع طقم من 46 قطعة، عملي للبراغي وأعمال التركيب في البيت والورشة. تصميم مدمج وخفيف سهل الاستعمال والحمل، مع بطارية 4 فولت تعطي قوة ثابتة. سرعة بلا حمل 240 دورة في الدقيقة وعزم أقصى 4 نيوتن متر، مع مصباح عمل مدمج ومؤشر مستوى الشحن. يأتي مع 40 لقمة Cr-V بطول 25 مم وحامل، ولقمة Cr-V بطول 50 مم وحامل، و5 حوامل لقم مغناطيسية، لتتكيف مع مختلف أنواع البراغي وأحجامها. المرجع: CSDLI0403.",
+     "meta_description": "مفك براغي لاسلكي INGCO ببطارية ليثيوم أيون 4 فولت مع 46 قطعة، عزم 4 نيوتن متر، سرعة 240 دورة في الدقيقة، مصباح عمل ومؤشر شحن.",
+     "meta_keywords": "مفك براغي لاسلكي، INGCO، بطارية ليثيوم 4 فولت، طقم 46 قطعة، CSDLI0403",
+     "meta_title": "مفك براغي لاسلكي INGCO ببطارية ليثيوم أيون 4 فولت 46 قطعة CSDLI0403",
+     "name": "مفك براغي لاسلكي INGCO ببطارية ليثيوم أيون 4 فولت 46 قطعة CSDLI0403",
+     "short_description": "مفك براغي لاسلكي INGCO ببطارية 4 فولت مع 46 قطعة، عزم 4 نيوتن متر ومصباح عمل مدمج."
+    },
+    "en": {
+     "description": "INGCO cordless screwdriver with a 4 V Li-ion battery and a 46-piece set, handy for screwing and assembly jobs at home and on site. Compact and lightweight, it is easy to use and carry, with a 4 V battery delivering steady power. No-load speed of 240 rpm and maximum torque of 4 N.m, with a built-in work light and charge level indicator. Supplied with 40 Cr-V bits of 25 mm plus holder, 1 Cr-V bit of 50 mm plus holder, and 5 magnetic bit holders, to fit a wide variety of screws and sizes. Reference: CSDLI0403.",
+     "meta_description": "INGCO cordless screwdriver with 4 V Li-ion battery, 46 pieces, 4 N.m torque, 240 rpm speed, work light and charge indicator.",
+     "meta_keywords": "cordless screwdriver, INGCO, 4V Li-ion battery, 46 piece set, CSDLI0403",
+     "meta_title": "INGCO Cordless Screwdriver Li-ion 4V 46 Pieces CSDLI0403",
+     "name": "INGCO Cordless Screwdriver Li-ion 4V 46 Pieces CSDLI0403",
+     "short_description": "INGCO cordless screwdriver with 4 V Li-ion battery and 46 pieces, 4 N.m torque and built-in work light."
+    },
+    "fr": {
+     "description": "Visseuse sans fil INGCO à batterie Li-ion 4 V, avec un jeu de 46 pièces, pratique pour le vissage et le montage à la maison comme sur le chantier. Compacte et légère, elle est facile à utiliser et à transporter, avec une batterie 4 V qui offre une puissance constante. Vitesse à vide de 240 tr/min et couple maximal de 4 N.m, avec lampe de travail intégrée et indicateur de niveau de charge. Livrée avec 40 embouts Cr-V de 25 mm et support, 1 embout Cr-V de 50 mm et support, et 5 porte-embouts magnétiques, pour s’adapter à une grande variété de vis et de tailles. Référence : CSDLI0403.",
+     "meta_description": "Visseuse sans fil INGCO à batterie Li-ion 4 V, 46 pièces, couple 4 N.m, vitesse 240 tr/min, lampe de travail et indicateur de charge.",
+     "meta_keywords": "visseuse sans fil, INGCO, batterie Li-ion 4V, jeu 46 pièces, CSDLI0403",
+     "meta_title": "Visseuse sans fil INGCO Li-ion 4V 46 pièces CSDLI0403",
+     "name": "Visseuse sans fil INGCO à batterie Li-ion 4V 46 pièces CSDLI0403",
+     "short_description": "Visseuse sans fil INGCO à batterie Li-ion 4 V avec 46 pièces, couple 4 N.m et lampe de travail intégrée."
+    }
+   },
+   "sku": "bricolya-77454"
+  },
+  {
+   "bricolya_id": 78135,
+   "locales": {
+    "ar": {
+     "description": "ضاغط هواء صامت بدون زيت NUAIR SILTEK TB 24L، بقدرة 1.5 حصان (محرك 1.1 كيلوواط) وخزان 24 لتراً، مصمم لمن يحتاج مستوى ضوضاء منخفضاً. يعمل بسرعة منخفضة 1450 دورة في الدقيقة ومستوى صوت 59 ديسيبل فقط، مع ضغط تشغيل أقصى 8 بار وقدرة شفط 160 لتراً في الدقيقة. عناصر التحكم مجمعة في لوحة واحدة، مع مقياسَي ضغط كبيرين لقراءة أسهل، ومقبض طويل وعجلات كبيرة لنقل سهل، وأرجل أمامية مزدوجة لثبات أكبر. يعمل بالكهرباء 230 فولت و50 هرتز، وزنه 24 كغ وأبعاده 60.5 × 29 × 62 سم. بدون زيت وبدون صيانة. المرجع: B2CC304NUA.",
+     "meta_description": "ضاغط هواء صامت بدون زيت NUAIR SILTEK TB 24L بقدرة 1.5 حصان، خزان 24 لتراً، مستوى صوت 59 ديسيبل، ضغط أقصى 8 بار.",
+     "meta_keywords": "ضاغط هواء، ضاغط صامت، NUAIR SILTEK، ضاغط 24 لتر، بدون زيت",
+     "meta_title": "ضاغط هواء صامت بدون زيت NUAIR SILTEK TB 24L بقدرة 1.5 حصان 59 ديسيبل",
+     "name": "ضاغط هواء صامت بدون زيت NUAIR SILTEK TB 24L بقدرة 1.5 حصان 59 ديسيبل",
+     "short_description": "ضاغط هواء صامت بدون زيت NUAIR SILTEK TB 24L بقدرة 1.5 حصان، مستوى صوت 59 ديسيبل وخزان 24 لتراً."
+    },
+    "en": {
+     "description": "NUAIR SILTEK TB 24L silent oil-free air compressor, 1.5 HP (1.1 kW motor) with a 24-litre tank, designed for those who need a low noise level. It runs at low speed, 1450 rpm, with a noise level of only 59 dB, a maximum working pressure of 8 bar and an intake capacity of 160 l/min. All controls are grouped on a single panel, with large gauges for easier reading, a long practical handle and large wheels for easy transport, plus double front feet for extra stability. It runs on 230 V and 50 Hz, weighs 24 kg and measures 60.5 × 29 × 62 cm. Grease-free and maintenance-free. Reference: B2CC304NUA.",
+     "meta_description": "NUAIR SILTEK TB 24L silent oil-free air compressor, 1.5 HP, 24 L tank, 59 dB noise level, maximum pressure 8 bar.",
+     "meta_keywords": "air compressor, silent compressor, NUAIR SILTEK, 24L compressor, oil-free",
+     "meta_title": "NUAIR SILTEK TB 24L Silent Oil-Free Air Compressor 1.5 HP 59 dB",
+     "name": "NUAIR SILTEK TB 24L Silent Oil-Free Air Compressor 1.5 HP 59 dB",
+     "short_description": "NUAIR SILTEK TB 24L silent oil-free air compressor, 1.5 HP, 59 dB noise level and 24-litre tank."
+    },
+    "fr": {
+     "description": "Compresseur d’air silencieux et sans huile NUAIR SILTEK TB 24L, 1,5 HP (moteur 1,1 kW) avec réservoir de 24 litres, conçu pour ceux qui ont besoin d’un faible niveau sonore. Il fonctionne à basse vitesse, 1450 tr/min, avec un niveau sonore de seulement 59 dB, une pression de service maximale de 8 bars et une puissance d’aspiration de 160 l/min. Les éléments de commande sont regroupés sur un seul panneau, avec de grands manomètres pour une lecture plus facile, une longue poignée pratique et de grandes roues pour un transport facile, ainsi que des pieds avant doubles pour plus de stabilité. Il fonctionne en 230 V et 50 Hz, pèse 24 kg et mesure 60,5 × 29 × 62 cm. Sans graisse et sans entretien. Référence : B2CC304NUA.",
+     "meta_description": "Compresseur d’air silencieux sans huile NUAIR SILTEK TB 24L, 1,5 HP, réservoir 24 L, niveau sonore 59 dB, pression maximale 8 bars.",
+     "meta_keywords": "compresseur d’air, compresseur silencieux, NUAIR SILTEK, compresseur 24L, sans huile",
+     "meta_title": "Compresseur d’air silencieux sans huile NUAIR SILTEK TB 24L 1,5 HP 59 dB",
+     "name": "Compresseur d’air silencieux sans huile NUAIR SILTEK TB 24L 1,5 HP 59 dB",
+     "short_description": "Compresseur d’air silencieux sans huile NUAIR SILTEK TB 24L, 1,5 HP, niveau sonore 59 dB et réservoir de 24 litres."
+    }
+   },
+   "sku": "bricolya-78135"
+  },
+  {
+   "bricolya_id": 94614,
+   "locales": {
+    "ar": {
+     "description": "طقم يجمع منظف الضغط العالي Power بقدرة 1800 واط وضغط أقصى 150 بار (2200 PSI) مع خرطوم Gardena Classic بطول 20 متراً وحامل خرطوم جداري. المنظف يعمل بجهد 220 فولت و50 هرتز، بتدفق اسمي 6 لترات في الدقيقة وحماية IPX5 ضد رذاذ الماء، مثالي لتنظيف الشرفة والسيارة والمساحات الخارجية وإزالة الأوساخ العنيدة. الخرطوم قطره 13 مم ومصنوع من مواد عالية الجودة لمتانة ومرونة، والحامل الجداري يبقيه مرتباً وعملياً عند عدم الاستعمال. طقم كامل للتنظيف الخارجي والسقي في الحديقة.",
+     "meta_description": "منظف ضغط عال Power بقدرة 1800 واط وضغط 150 بار مع خرطوم Gardena Classic بطول 20 متراً وحامل خرطوم جداري.",
+     "meta_keywords": "منظف ضغط عال، Power 1800W، خرطوم Gardena، خرطوم 20 متر، حامل خرطوم",
+     "meta_title": "منظف ضغط عال Power بقدرة 1800 واط وضغط 150 بار مع خرطوم Gardena بطول 20 متراً وحامل جداري",
+     "name": "منظف ضغط عال Power بقدرة 1800 واط وضغط 150 بار مع خرطوم Gardena بطول 20 متراً وحامل خرطوم جداري",
+     "short_description": "منظف ضغط عال Power بقدرة 1800 واط وضغط 150 بار، مع خرطوم Gardena بطول 20 متراً وحامل جداري."
+    },
+    "en": {
+     "description": "A set combining a Power high-pressure cleaner of 1800 W with a maximum pressure of 150 bar (2200 Psi), a 20-metre Gardena Classic hose and a wall-mounted hose holder. The cleaner runs on 220 V and 50 Hz, with a nominal flow of 6 l/min and IPX5 protection against water jets, ideal for cleaning the terrace, the car and outdoor areas and removing stubborn dirt. The hose, 13 mm in diameter, is made from high-quality materials for durability and flexibility, and the wall holder keeps it tidy and handy when not in use. A complete set for outdoor cleaning and garden watering.",
+     "meta_description": "Power 1800 W high-pressure cleaner, 150 bar, with 20 m Gardena Classic hose and wall hose holder.",
+     "meta_keywords": "high pressure cleaner, Power 1800W, Gardena hose, 20 m hose, hose holder",
+     "meta_title": "Power 1800W High-Pressure Cleaner 150 Bar with 20 m Gardena Hose and Wall Holder",
+     "name": "Power 1800W High-Pressure Cleaner 150 Bar with 20 m Gardena Classic Hose and Wall Hose Holder",
+     "short_description": "Power 1800 W high-pressure cleaner, 150 bar, with 20 m Gardena Classic hose and wall hose holder."
+    },
+    "fr": {
+     "description": "Ensemble combinant un nettoyeur haute pression Power de 1800 W avec une pression maximale de 150 bars (2200 Psi), un tuyau Gardena Classic de 20 mètres et un porte-tuyau mural. Le nettoyeur fonctionne en 220 V et 50 Hz, avec un débit nominal de 6 l/min et un degré d’étanchéité IPX5 contre les projections d’eau, idéal pour nettoyer la terrasse, la voiture et les espaces extérieurs et éliminer les saletés les plus tenaces. Le tuyau, de 13 mm de diamètre, est fabriqué dans des matériaux de haute qualité pour une durabilité et une flexibilité optimales, et le porte-tuyau mural le range de manière ordonnée et pratique lorsqu’il n’est pas utilisé. Un ensemble complet pour le nettoyage extérieur et l’arrosage du jardin.",
+     "meta_description": "Nettoyeur haute pression Power 1800 W, 150 bars, avec tuyau Gardena Classic 20 m et porte-tuyau mural.",
+     "meta_keywords": "nettoyeur haute pression, Power 1800W, tuyau Gardena, tuyau 20 m, porte-tuyau",
+     "meta_title": "Nettoyeur haute pression Power 1800W 150 bars avec tuyau Gardena 20 m et porte-tuyau mural",
+     "name": "Nettoyeur haute pression Power 1800W 150 bars avec tuyau Gardena Classic 20 m et porte-tuyau mural",
+     "short_description": "Nettoyeur haute pression Power 1800 W, 150 bars, avec tuyau Gardena Classic de 20 m et porte-tuyau mural."
+    }
+   },
+   "sku": "bricolya-94614"
+  },
+  {
+   "bricolya_id": 99413,
+   "locales": {
+    "ar": {
+     "description": "طقم من شفرتين لمنشار الفوم Bosch GSG 300، بطول 300 مم لكل شفرة، للقطع في مواد بسماكة حتى 300 مم حسب جدول المواصفات. إكسسوار أصلي من Bosch Professional، يأتي في علبة تحتوي على شفرتين. الوزن الإجمالي 0.055 كغ. المرجع: 2607018012. ملاحظة: المصدر يذكر أيضاً المرجع 2607018011 وسماكة مادة حتى 200 مم في نص الوصف، بينما جدول المواصفات يذكر 300 مم — اعتمدنا بيانات جدول المواصفات.",
+     "meta_description": "طقم شفرتين لمنشار الفوم Bosch GSG 300، شفرات بطول 300 مم، إكسسوار Bosch Professional.",
+     "meta_keywords": "شفرات منشار فوم، Bosch GSG 300، شفرة 300 مم، إكسسوار Bosch، 2607018012",
+     "meta_title": "طقم شفرتين لمنشار الفوم Bosch GSG 300 بطول 300 مم 2607018012",
+     "name": "طقم شفرتين لمنشار الفوم Bosch GSG 300 بطول 300 مم 2607018012",
+     "short_description": "طقم من شفرتين لمنشار الفوم Bosch GSG 300، بطول 300 مم لكل شفرة."
+    },
+    "en": {
+     "description": "Set of 2 saw blades for the Bosch GSG 300 foam saw, 300 mm each, for cutting materials up to 300 mm thick according to the specification table. A genuine Bosch Professional accessory, supplied in a case containing 2 blades. Gross weight: 0.055 kg. Reference: 2607018012. Note: the source also mentions reference 2607018011 and a material thickness of up to 200 mm in the description text, while the specification table states 300 mm — we have used the specification table figures.",
+     "meta_description": "Set of 2 saw blades for Bosch GSG 300 foam saw, 300 mm blades, Bosch Professional accessory.",
+     "meta_keywords": "foam saw blades, Bosch GSG 300, 300 mm blade, Bosch accessory, 2607018012",
+     "meta_title": "Set of 2 Saw Blades for Bosch GSG 300 Foam Saw 300 mm 2607018012",
+     "name": "Set of 2 Saw Blades for Bosch GSG 300 Foam Saw 300 mm 2607018012",
+     "short_description": "Set of 2 saw blades for the Bosch GSG 300 foam saw, 300 mm each."
+    },
+    "fr": {
+     "description": "Set de 2 lames de scie pour scie à mousse Bosch GSG 300, de 300 mm chacune, pour couper des matériaux jusqu’à 300 mm d’épaisseur selon le tableau des caractéristiques. Accessoire d’origine Bosch Professional, livré dans un coffret contenant 2 lames. Poids brut : 0,055 kg. Référence : 2607018012. Note : la source mentionne aussi la référence 2607018011 et une épaisseur de matériau jusqu’à 200 mm dans le texte de description, alors que le tableau des caractéristiques indique 300 mm — nous avons retenu les données du tableau des caractéristiques.",
+     "meta_description": "Set de 2 lames de scie pour scie à mousse Bosch GSG 300, lames de 300 mm, accessoire Bosch Professional.",
+     "meta_keywords": "lames scie mousse, Bosch GSG 300, lame 300 mm, accessoire Bosch, 2607018012",
+     "meta_title": "Set de 2 lames de scie pour scie à mousse Bosch GSG 300 300 mm 2607018012",
+     "name": "Set de 2 lames de scie pour scie à mousse Bosch GSG 300 300 mm 2607018012",
+     "short_description": "Set de 2 lames de scie pour scie à mousse Bosch GSG 300, de 300 mm chacune."
+    }
+   },
+   "sku": "bricolya-99413"
+  },
+  {
+   "bricolya_id": 101175,
+   "locales": {
+    "ar": {
+     "description": "مطرقة ثاقبة متعددة الوظائف Milwaukee K750S بنظام SDS Max، للثقب في الخرسانة والبناء والمواد الصلبة وأعمال النحت. قدرة ممتصة 1550 واط، وقوة ضرب 11.9 جول، وسرعة ضرب 2740 ضربة في الدقيقة في الحمل الكامل، وسرعة بلا حمل 300 دورة في الدقيقة. أقصى ثقب صلب 50 مم، وأقصى تاج ثقب 150 مم (وتاج توربو 80 مم). نظام SDS Max يسمح بتغيير سريع للمثاقب والأزاميل، وتقنية AVS المضادة للاهتزاز تقلل التعب أثناء العمل الطويل. تأتي مع كابل بطول 6 أمتار، ومقبض جانبي AVS، وشحم، وحقيبة. الوزن 8.2 كغ. المرجع: 4933398600.",
+     "meta_description": "مطرقة ثاقبة Milwaukee K750S SDS Max بقدرة 1550 واط وقوة ضرب 11.9 جول، أقصى ثقب 50 مم، مع تقنية AVS المضادة للاهتزاز.",
+     "meta_keywords": "مطرقة ثاقبة، Milwaukee K750S، SDS Max، ثقب خرسانة، AVS",
+     "meta_title": "مطرقة ثاقبة متعددة الوظائف Milwaukee K750S SDS Max بقدرة 1550 واط",
+     "name": "مطرقة ثاقبة متعددة الوظائف Milwaukee K750S SDS Max",
+     "short_description": "مطرقة ثاقبة Milwaukee K750S SDS Max بقدرة 1550 واط وقوة ضرب 11.9 جول، مع تقنية AVS."
+    },
+    "en": {
+     "description": "Milwaukee K750S SDS Max multifunction rotary hammer, for drilling in concrete, masonry and hard materials and for chiselling work. 1550 W input power, 11.9 J impact force, 2740 blows per minute at full load and 300 rpm no-load speed. Maximum drilling in hard material 50 mm, maximum core cutter 150 mm (turbo core cutter 80 mm). The SDS Max system allows fast changing of drill bits and chisels, and Milwaukee's AVS anti-vibration technology reduces fatigue during long jobs. Supplied with a 6 m cable, AVS side handle, grease and a case. Weight: 8.2 kg. Product reference: 4933398600.",
+     "meta_description": "Milwaukee K750S SDS Max rotary hammer, 1550 W, 11.9 J impact force, maximum drilling 50 mm, AVS anti-vibration technology.",
+     "meta_keywords": "rotary hammer, Milwaukee K750S, SDS Max, concrete drilling, AVS",
+     "meta_title": "Milwaukee K750S SDS Max Multifunction Rotary Hammer 1550 W",
+     "name": "Milwaukee K750S SDS Max Multifunction Rotary Hammer",
+     "short_description": "Milwaukee K750S SDS Max rotary hammer, 1550 W, 11.9 J impact force, with AVS technology."
+    },
+    "fr": {
+     "description": "Marteau perforateur multifonction Milwaukee K750S SDS Max, pour percer dans le béton, la maçonnerie et les matériaux durs et pour les travaux de burinage. Puissance absorbée de 1550 W, force de frappe de 11,9 J, cadence de frappe de 2740 coups/min en pleine charge et vitesse à vide de 300 tr/min. Perçage dur maximal de 50 mm, trépan maximal de 150 mm (trépan turbo de 80 mm). Le système SDS Max permet un changement rapide des forets et des burins, et la technologie anti-vibration AVS réduit la fatigue lors des travaux prolongés. Livré avec un câble de 6 m, une poignée latérale AVS, de la graisse et un coffret. Poids : 8,2 kg. Référence produit : 4933398600.",
+     "meta_description": "Marteau perforateur Milwaukee K750S SDS Max, 1550 W, force de frappe 11,9 J, perçage maximal 50 mm, technologie anti-vibration AVS.",
+     "meta_keywords": "marteau perforateur, Milwaukee K750S, SDS Max, perçage béton, AVS",
+     "meta_title": "Marteau perforateur multifonction Milwaukee K750S SDS Max 1550 W",
+     "name": "Marteau perforateur multifonction Milwaukee K750S SDS Max",
+     "short_description": "Marteau perforateur Milwaukee K750S SDS Max, 1550 W, force de frappe 11,9 J, avec technologie AVS."
+    }
+   },
+   "sku": "bricolya-101175"
+  },
+  {
+   "bricolya_id": 101193,
+   "locales": {
+    "ar": {
+     "description": "جلاخة زاوية Milwaukee AG10-115 بمحرك قوي بقدرة 1000 واط وسرعة بلا حمل 11000 دورة في الدقيقة، للطحن والقطع والصنفرة على المعدن والخرسانة والحجر والبلاط والمواد الصلبة الأخرى. قطر القرص 115 مم، وأقصى عمق قطع 28 مم، ولولب المحور M14. تصميم مدمج بمقبض مريح لتحكم دقيق، وهيكل مقاوم للصدمات لمتانة أكبر، مع نظام تغيير سريع للأقراص بدون أدوات إضافية. الوزن 2.1 كغ.",
+     "meta_description": "جلاخة زاوية Milwaukee AG10-115 بقدرة 1000 واط، قرص 115 مم، سرعة 11000 دورة في الدقيقة، عمق قطع أقصى 28 مم.",
+     "meta_keywords": "جلاخة زاوية، Milwaukee AG10-115، جلاخة 115 مم، طحن وقطع، 1000 واط",
+     "meta_title": "جلاخة زاوية Milwaukee AG10-115 بقدرة 1000 واط وقرص 115 مم",
+     "name": "جلاخة زاوية Milwaukee AG10-115",
+     "short_description": "جلاخة زاوية Milwaukee AG10-115 بقدرة 1000 واط وقرص 115 مم وسرعة 11000 دورة في الدقيقة."
+    },
+    "en": {
+     "description": "Milwaukee AG10-115 angle grinder with a powerful 1000 W motor and 11,000 rpm no-load speed, for grinding, cutting and sanding metal, concrete, stone, tiles and other hard materials. 115 mm disc diameter, maximum cutting depth 28 mm and M14 spindle thread. Compact design with an ergonomic handle for precise control, shock-resistant housing for extra durability, and a quick disc-change system with no extra tools needed. Weight: 2.1 kg.",
+     "meta_description": "Milwaukee AG10-115 angle grinder, 1000 W, 115 mm disc, 11,000 rpm speed, maximum cutting depth 28 mm.",
+     "meta_keywords": "angle grinder, Milwaukee AG10-115, 115 mm grinder, grinding cutting, 1000 W",
+     "meta_title": "Milwaukee AG10-115 Angle Grinder 1000 W 115 mm Disc",
+     "name": "Milwaukee AG10-115 Angle Grinder",
+     "short_description": "Milwaukee AG10-115 angle grinder, 1000 W, 115 mm disc and 11,000 rpm speed."
+    },
+    "fr": {
+     "description": "Meuleuse d’angle Milwaukee AG10-115 avec un moteur puissant de 1000 W et une vitesse à vide de 11 000 tr/min, pour le meulage, la découpe et le ponçage du métal, du béton, de la pierre, des carreaux et d’autres matériaux solides. Diamètre du disque de 115 mm, profondeur de coupe maximale de 28 mm et filetage d’arbre M14. Format compact avec poignée ergonomique pour un contrôle précis, boîtier résistant aux chocs pour une durabilité accrue, et système de changement rapide des disques sans outils supplémentaires. Poids : 2,1 kg.",
+     "meta_description": "Meuleuse d’angle Milwaukee AG10-115, 1000 W, disque 115 mm, vitesse 11 000 tr/min, profondeur de coupe maximale 28 mm.",
+     "meta_keywords": "meuleuse d’angle, Milwaukee AG10-115, meuleuse 115 mm, meulage découpe, 1000 W",
+     "meta_title": "Meuleuse d’angle Milwaukee AG10-115 1000 W disque 115 mm",
+     "name": "Meuleuse d’angle Milwaukee AG10-115",
+     "short_description": "Meuleuse d’angle Milwaukee AG10-115, 1000 W, disque 115 mm et vitesse 11 000 tr/min."
+    }
+   },
+   "sku": "bricolya-101193"
+  },
+  {
+   "bricolya_id": 101209,
+   "locales": {
+    "ar": {
+     "description": "منشار دائري للخشب Milwaukee CS60 بقدرة ممتصة 1600 واط وسرعة بلا حمل 5800 دورة في الدقيقة، لقص سريع ودقيق في الخشب والألواح. شفرة بقطر 184 مم، وأقصى عمق قطع 61 مم بزاوية 90 درجة و49 مم بزاوية 45 درجة، وزاوية ميل من 0 إلى 56 درجة. مزود بدليل ليزر مدمج لاتباع خط القص، وحماية للشفرة، ومفتاح قفل، ومقبض مريح بطلاء Softgrip، ونظام تفريغ الغبار للحفاظ على مساحة العمل نظيفة. يأتي مع شفرة 24 سناً، ومفتاح شد، وحقيبة Contractor. الوزن 4.8 كغ. المرجع: 4933419225.",
+     "meta_description": "منشار دائري للخشب Milwaukee CS60 بقدرة 1600 واط، شفرة 184 مم، عمق قطع أقصى 61 مم، مع دليل ليزر مدمج.",
+     "meta_keywords": "منشار دائري، Milwaukee CS60، منشار خشب، شفرة 184 مم، دليل ليزر",
+     "meta_title": "منشار دائري للخشب Milwaukee CS60 بقدرة 1600 واط وشفرة 184 مم",
+     "name": "منشار دائري للخشب Milwaukee CS60",
+     "short_description": "منشار دائري للخشب Milwaukee CS60 بقدرة 1600 واط وشفرة 184 مم، مع دليل ليزر مدمج."
+    },
+    "en": {
+     "description": "Milwaukee CS60 circular saw for wood, 1600 W input power and 5800 rpm no-load speed, for fast, precise cuts in timber and boards. 184 mm blade diameter, maximum cutting depth 61 mm at 90 degrees and 49 mm at 45 degrees, bevel range 0 to 56 degrees. Fitted with an integrated laser guide to follow the cutting line, a blade guard, a lock-off switch, an ergonomic Softgrip handle and a dust extraction system to keep the workspace clean. Supplied with a 24-tooth blade, a tightening wrench and a Contractor Bag. Weight: 4.8 kg. Product reference: 4933419225.",
+     "meta_description": "Milwaukee CS60 circular saw for wood, 1600 W, 184 mm blade, maximum cutting depth 61 mm, integrated laser guide.",
+     "meta_keywords": "circular saw, Milwaukee CS60, wood saw, 184 mm blade, laser guide",
+     "meta_title": "Milwaukee CS60 Circular Saw for Wood 1600 W 184 mm Blade",
+     "name": "Milwaukee CS60 Circular Saw for Wood",
+     "short_description": "Milwaukee CS60 circular saw for wood, 1600 W, 184 mm blade, with integrated laser guide."
+    },
+    "fr": {
+     "description": "Scie circulaire pour bois Milwaukee CS60, puissance absorbée de 1600 W et vitesse à vide de 5800 tr/min, pour des coupes rapides et précises dans le bois et les panneaux. Lame de 184 mm de diamètre, profondeur de coupe maximale de 61 mm à 90 degrés et de 49 mm à 45 degrés, coupe biaise de 0 à 56 degrés. Équipée d’un guide laser intégré pour suivre la ligne de coupe, d’un protège-lame, d’un interrupteur de verrouillage, d’une poignée ergonomique avec revêtement Softgrip et d’un système d’évacuation des poussières pour garder l’espace de travail propre. Livrée avec une lame de 24 dents, une clé de serrage et un Contractor Bag. Poids : 4,8 kg. Référence produit : 4933419225.",
+     "meta_description": "Scie circulaire pour bois Milwaukee CS60, 1600 W, lame 184 mm, profondeur de coupe maximale 61 mm, guide laser intégré.",
+     "meta_keywords": "scie circulaire, Milwaukee CS60, scie bois, lame 184 mm, guide laser",
+     "meta_title": "Scie circulaire pour bois Milwaukee CS60 1600 W lame 184 mm",
+     "name": "Scie circulaire pour bois Milwaukee CS60",
+     "short_description": "Scie circulaire pour bois Milwaukee CS60, 1600 W, lame 184 mm, avec guide laser intégré."
+    }
+   },
+   "sku": "bricolya-101209"
+  },
+  {
+   "bricolya_id": 101211,
+   "locales": {
+    "ar": {
+     "description": "منشار دائري للخشب Milwaukee SCS65Q بقدرة ممتصة 1900 واط وسرعة بلا حمل 5800 دورة في الدقيقة، لقص الألواح والعوارض والكونتربلاك بسهولة. شفرة بقطر 190 مم، وأقصى عمق قطع 65 مم بزاوية 90 درجة و52 مم بزاوية 45 درجة، وزاوية ميل من 0 إلى 45 درجة. مقبض مطاطي مريح يقلل التعب، ونظام تقليل الاهتزاز لتشغيل أكثر سلاسة، ودليل ليزر مدمج لاتباع خط القص بدقة، مع قفل أمان ضد التشغيل العرضي وهيكل متين يحمي من الحطام المتطاير. يأتي مع حقيبة نقل، وشفرة منشار دائري، ومفتاح شد، وكابل QUIK-LOK. الوزن 5.5 كغ. المرجع: 638051.",
+     "meta_description": "منشار دائري للخشب Milwaukee SCS65Q بقدرة 1900 واط، شفرة 190 مم، عمق قطع أقصى 65 مم، مع دليل ليزر مدمج.",
+     "meta_keywords": "منشار دائري، Milwaukee SCS65Q، منشار خشب، شفرة 190 مم، دليل ليزر",
+     "meta_title": "منشار دائري للخشب Milwaukee SCS65Q بقدرة 1900 واط وشفرة 190 مم",
+     "name": "منشار دائري للخشب Milwaukee SCS65Q",
+     "short_description": "منشار دائري للخشب Milwaukee SCS65Q بقدرة 1900 واط وشفرة 190 مم، مع دليل ليزر مدمج."
+    },
+    "en": {
+     "description": "Milwaukee SCS65Q circular saw for wood, 1900 W input power and 5800 rpm no-load speed, for cutting boards, beams and plywood with ease. 190 mm blade diameter, maximum cutting depth 65 mm at 90 degrees and 52 mm at 45 degrees, bevel range 0 to 45 degrees. Comfortable rubber-overmoulded handle to reduce fatigue, integrated vibration reduction for smoother running, built-in laser guide to follow the cutting line precisely, safety lock to prevent accidental start-up, and a robust housing that protects against flying debris. Supplied with a transport case, circular saw blade, tightening wrench and QUIK-LOK cable. Weight: 5.5 kg. Product reference: 638051.",
+     "meta_description": "Milwaukee SCS65Q circular saw for wood, 1900 W, 190 mm blade, maximum cutting depth 65 mm, integrated laser guide.",
+     "meta_keywords": "circular saw, Milwaukee SCS65Q, wood saw, 190 mm blade, laser guide",
+     "meta_title": "Milwaukee SCS65Q Circular Saw for Wood 1900 W 190 mm Blade",
+     "name": "Milwaukee SCS65Q Circular Saw for Wood",
+     "short_description": "Milwaukee SCS65Q circular saw for wood, 1900 W, 190 mm blade, with integrated laser guide."
+    },
+    "fr": {
+     "description": "Scie circulaire pour bois Milwaukee SCS65Q, puissance absorbée de 1900 W et vitesse à vide de 5800 tr/min, pour couper aisément planches, poutres et panneaux de contreplaqué. Lame de 190 mm de diamètre, profondeur de coupe maximale de 65 mm à 90 degrés et de 52 mm à 45 degrés, coupe biaise de 0 à 45 degrés. Poignée en caoutchouc surmoulée confortable qui réduit la fatigue, système de réduction des vibrations pour un fonctionnement plus fluide, guide laser intégré pour suivre la ligne de coupe avec précision, verrouillage de sécurité contre les mises en marche accidentelles et boîtier robuste qui protège des débris volants. Livrée avec une mallette de transport, une lame pour scie circulaire, une clé de serrage et un câble QUIK-LOK. Poids : 5,5 kg. Référence produit : 638051.",
+     "meta_description": "Scie circulaire pour bois Milwaukee SCS65Q, 1900 W, lame 190 mm, profondeur de coupe maximale 65 mm, guide laser intégré.",
+     "meta_keywords": "scie circulaire, Milwaukee SCS65Q, scie bois, lame 190 mm, guide laser",
+     "meta_title": "Scie circulaire pour bois Milwaukee SCS65Q 1900 W lame 190 mm",
+     "name": "Scie circulaire pour bois Milwaukee SCS65Q",
+     "short_description": "Scie circulaire pour bois Milwaukee SCS65Q, 1900 W, lame 190 mm, avec guide laser intégré."
+    }
+   },
+   "sku": "bricolya-101211"
+  },
+  {
+   "bricolya_id": 101255,
+   "locales": {
+    "ar": {
+     "description": "مثقاب ومفك زاوية Milwaukee C18RAD-0 ببطارية 18 فولت (تباع بدون بطاريات)، مصمم للثقب والبراغي في الأماكن الضيقة صعبة الوصول. عزم أقصى 20 نيوتن متر، وسرعة بلا حمل من 0 إلى 1500 دورة في الدقيقة، وقدرة ظرف 10 مم. سعة الثقب في الفولاذ 10 مم وفي الخشب 28 مم. زناد بسرعة متغيرة وفرامل إلكترونية لتحكم دقيق، ومصباح LED مدمج لإضاءة منطقة العمل. يعمل مع بطاريات Milwaukee M18 ليثيوم أيون (غير مرفقة ولا شاحن). الوزن 1.2 كغ (1.9 كغ مع بطارية M18 B5). مثالي لتركيب الأثاث والإصلاحات والتجميع في المساحات الضيقة. المرجع: 4933427189.",
+     "meta_description": "مثقاب ومفك زاوية Milwaukee C18RAD-0 ببطارية 18 فولت بدون بطاريات، عزم 20 نيوتن متر، سرعة حتى 1500 دورة في الدقيقة، للأماكن الضيقة.",
+     "meta_keywords": "مثقاب زاوية، Milwaukee C18RAD-0، مفك زاوية، بطارية 18 فولت، M18",
+     "meta_title": "مثقاب ومفك زاوية Milwaukee C18RAD-0 ببطارية 18 فولت بدون بطاريات",
+     "name": "مثقاب ومفك زاوية Milwaukee C18RAD-0 ببطارية 18 فولت بدون بطاريات",
+     "short_description": "مثقاب ومفك زاوية Milwaukee C18RAD-0 ببطارية 18 فولت بدون بطاريات، عزم 20 نيوتن متر، للأماكن الضيقة."
+    },
+    "en": {
+     "description": "Milwaukee C18RAD-0 angle drill and screwdriver, 18 V battery (sold without batteries), designed for drilling and screwing in tight, hard-to-reach spaces. Maximum torque 20 N.m, no-load speed 0 to 1500 rpm and 10 mm chuck capacity. Drilling capacity 10 mm in steel and 28 mm in wood. Variable-speed trigger and electronic brake for precise control, plus a built-in LED light to illuminate the work area. Works with Milwaukee M18 Li-ion batteries (not included, no charger). Weight: 1.2 kg (1.9 kg with M18 B5 battery). Ideal for furniture assembly, repairs and fitting work in confined spaces. Product reference: 4933427189.",
+     "meta_description": "Milwaukee C18RAD-0 angle drill and screwdriver, 18 V, sold without batteries, 20 N.m torque, speed up to 1500 rpm, for tight spaces.",
+     "meta_keywords": "angle drill, Milwaukee C18RAD-0, angle screwdriver, 18V battery, M18",
+     "meta_title": "Milwaukee C18RAD-0 Angle Drill and Screwdriver 18V Without Batteries",
+     "name": "Milwaukee C18RAD-0 Angle Drill and Screwdriver 18V Without Batteries",
+     "short_description": "Milwaukee C18RAD-0 angle drill and screwdriver, 18 V, sold without batteries, 20 N.m torque, for tight spaces."
+    },
+    "fr": {
+     "description": "Visseuse et perceuse d’angle Milwaukee C18RAD-0, batterie 18 V (vendue sans batteries), conçue pour le perçage et le vissage dans les espaces restreints et difficiles d’accès. Couple maximal de 20 N.m, vitesse à vide de 0 à 1500 tr/min et capacité de mandrin de 10 mm. Capacité de perçage de 10 mm dans l’acier et de 28 mm dans le bois. Gâchette à vitesse variable et frein électronique pour un contrôle précis, ainsi qu’une lumière LED intégrée pour éclairer la zone de travail. Fonctionne avec les batteries Milwaukee M18 Li-ion (non fournies, sans chargeur). Poids : 1,2 kg (1,9 kg avec batterie M18 B5). Idéale pour le montage de meubles, les réparations et l’assemblage dans les espaces confinés. Référence produit : 4933427189.",
+     "meta_description": "Visseuse et perceuse d’angle Milwaukee C18RAD-0, 18 V, vendue sans batteries, couple 20 N.m, vitesse jusqu’à 1500 tr/min, pour les espaces restreints.",
+     "meta_keywords": "perceuse d’angle, Milwaukee C18RAD-0, visseuse d’angle, batterie 18V, M18",
+     "meta_title": "Visseuse et perceuse d’angle Milwaukee C18RAD-0 18V sans batteries",
+     "name": "Visseuse et perceuse d’angle Milwaukee C18RAD-0 18V sans batteries",
+     "short_description": "Visseuse et perceuse d’angle Milwaukee C18RAD-0, 18 V, vendue sans batteries, couple 20 N.m, pour les espaces restreints."
+    }
+   },
+   "sku": "bricolya-101255"
+  },
+  {
+   "bricolya_id": 101257,
+   "locales": {
+    "ar": {
+     "description": "مفك زاوية صدمي Milwaukee M18BRAID-0 ببطارية 18 فولت (يباع بدون بطاريات)، لتبسيط البراغي في الأماكن صعبة الوصول. عزم أقصى 41 / 81 نيوتن متر، وسرعة ضرب 2400 / 3400 ضربة في الدقيقة، وسرعة بلا حمل 1500 / 2250 دورة في الدقيقة، مع استقبال سداسي 1/4 بوصة وأقصى برغي M14. زناد بسرعة متغيرة وفرامل إلكترونية لتحكم دقيق، ومقبض مريح ومصباح LED مدمج لإضاءة منطقة العمل. يعمل مع بطاريات Milwaukee M18 ليثيوم أيون (غير مرفقة ولا شاحن). الوزن مع البطارية 1.8 كغ (M18 B5). مثالي لأعمال البناء وتركيب الأثاث والإصلاح في المساحات الضيقة. المرجع: 4933447891.",
+     "meta_description": "مفك زاوية صدمي Milwaukee M18BRAID-0 ببطارية 18 فولت بدون بطاريات، عزم حتى 81 نيوتن متر، للأماكن صعبة الوصول.",
+     "meta_keywords": "مفك زاوية صدمي، Milwaukee M18BRAID-0، مفك زاوية، بطارية 18 فولت، M18",
+     "meta_title": "مفك زاوية صدمي Milwaukee M18BRAID-0 ببطارية 18 فولت بدون بطاريات",
+     "name": "مفك زاوية صدمي Milwaukee M18BRAID-0 ببطارية 18 فولت بدون بطاريات",
+     "short_description": "مفك زاوية صدمي Milwaukee M18BRAID-0 ببطارية 18 فولت بدون بطاريات، عزم حتى 81 نيوتن متر."
+    },
+    "en": {
+     "description": "Milwaukee M18BRAID-0 right-angle impact driver, 18 V battery (sold without batteries), to simplify screwing in hard-to-reach places. Maximum torque 41 / 81 N.m, impact rate 2400 / 3400 ipm, no-load speed 1500 / 2250 rpm, with 1/4 inch hex reception and maximum bolt M14. Variable-speed trigger and electronic brake for precise control, ergonomic handle and built-in LED light to illuminate the work area. Works with Milwaukee M18 Li-ion batteries (not included, no charger). Weight with battery: 1.8 kg (M18 B5). Ideal for construction, furniture assembly and repairs in tight spaces. Product reference: 4933447891.",
+     "meta_description": "Milwaukee M18BRAID-0 right-angle impact driver, 18 V, sold without batteries, torque up to 81 N.m, for hard-to-reach places.",
+     "meta_keywords": "right-angle impact driver, Milwaukee M18BRAID-0, angle driver, 18V battery, M18",
+     "meta_title": "Milwaukee M18BRAID-0 Right-Angle Impact Driver 18V Without Batteries",
+     "name": "Milwaukee M18BRAID-0 Right-Angle Impact Driver 18V Without Batteries",
+     "short_description": "Milwaukee M18BRAID-0 right-angle impact driver, 18 V, sold without batteries, torque up to 81 N.m."
+    },
+    "fr": {
+     "description": "Visseuse d’angle à choc Milwaukee M18BRAID-0, batterie 18 V (vendue sans batteries), pour simplifier le vissage dans les endroits difficiles d’accès. Couple maximal de 41 / 81 N.m, cadence de frappe de 2400 / 3400 coups/min, vitesse à vide de 1500 / 2250 tr/min, avec réception Hex 1/4 pouce et boulon maximal M14. Gâchette à vitesse variable et frein électronique pour un contrôle précis, poignée ergonomique et lumière LED intégrée pour éclairer la zone de travail. Fonctionne avec les batteries Milwaukee M18 Li-ion (non fournies, sans chargeur). Poids avec batterie : 1,8 kg (M18 B5). Idéale pour les travaux de construction, l’assemblage de meubles et les réparations dans les espaces restreints. Référence produit : 4933447891.",
+     "meta_description": "Visseuse d’angle à choc Milwaukee M18BRAID-0, 18 V, vendue sans batteries, couple jusqu’à 81 N.m, pour les endroits difficiles d’accès.",
+     "meta_keywords": "visseuse d’angle à choc, Milwaukee M18BRAID-0, visseuse d’angle, batterie 18V, M18",
+     "meta_title": "Visseuse d’angle à choc Milwaukee M18BRAID-0 18V sans batteries",
+     "name": "Visseuse d’angle à choc Milwaukee M18BRAID-0 18V sans batteries",
+     "short_description": "Visseuse d’angle à choc Milwaukee M18BRAID-0, 18 V, vendue sans batteries, couple jusqu’à 81 N.m."
+    }
+   },
+   "sku": "bricolya-101257"
+  },
+  {
+   "bricolya_id": 101261,
+   "locales": {
+    "ar": {
+     "description": "مثقاب ومفك Milwaukee M18FPD2-502X ببطارية 18 فولت، للثقب والبراغي في الخشب والمعدن والبناء. عزم 135 نيوتن متر، وسرعة حتى 2000 دورة في الدقيقة، مع ناقل سرعة من سرعتين وتصميم مريح وإضاءة LED مدمجة. يأتي الطقم مع بطاريتين M18 ليثيوم أيون بسعة 5.0 أمبير ساعة، وشاحن سريع، ومشبك حزام، وخطاف حزام، وحقيبة نقل متينة. الأبعاد 22 × 19 × 6 سم والوزن 1.5 كغ. المرجع: 4933464264.",
+     "meta_description": "مثقاب ومفك Milwaukee M18FPD2-502X ببطارية 18 فولت، عزم 135 نيوتن متر، سرعة حتى 2000 دورة في الدقيقة، مع بطاريتين 5.0 أمبير ساعة.",
+     "meta_keywords": "مثقاب ومفك، Milwaukee M18FPD2-502X، مثقاب بطارية 18 فولت، عزم 135، M18",
+     "meta_title": "مثقاب ومفك Milwaukee M18FPD2-502X ببطارية 18 فولت مع بطاريتين 5.0 أمبير ساعة",
+     "name": "مثقاب ومفك Milwaukee M18FPD2-502X ببطارية 18 فولت",
+     "short_description": "مثقاب ومفك Milwaukee M18FPD2-502X ببطارية 18 فولت، عزم 135 نيوتن متر، مع بطاريتين 5.0 أمبير ساعة وشاحن سريع."
+    },
+    "en": {
+     "description": "Milwaukee M18FPD2-502X drill and screwdriver, 18 V battery, for drilling and screwing in wood, metal and masonry. 135 N.m torque, speed up to 2000 rpm, with a 2-speed transmission, ergonomic design and built-in LED lighting. The kit includes two M18 Li-ion 5.0 Ah batteries, a fast charger, a belt clip, a belt hook and a sturdy transport case. Dimensions 22 × 19 × 6 cm, weight 1.5 kg. Product reference: 4933464264.",
+     "meta_description": "Milwaukee M18FPD2-502X drill and screwdriver, 18 V, 135 N.m torque, speed up to 2000 rpm, with two 5.0 Ah batteries.",
+     "meta_keywords": "drill driver, Milwaukee M18FPD2-502X, 18V cordless drill, 135 torque, M18",
+     "meta_title": "Milwaukee M18FPD2-502X Drill and Screwdriver 18V with Two 5.0 Ah Batteries",
+     "name": "Milwaukee M18FPD2-502X Drill and Screwdriver 18V",
+     "short_description": "Milwaukee M18FPD2-502X drill and screwdriver, 18 V, 135 N.m torque, with two 5.0 Ah batteries and fast charger."
+    },
+    "fr": {
+     "description": "Perceuse et visseuse Milwaukee M18FPD2-502X, batterie 18 V, pour percer et visser dans le bois, le métal et la maçonnerie. Couple de 135 N.m, vitesse jusqu’à 2000 tr/min, avec transmission à 2 vitesses, design ergonomique et éclairage LED intégré. Le kit comprend deux batteries M18 Li-ion 5,0 Ah, un chargeur rapide, un clip ceinture, un crochet de ceinture et un solide étui de transport. Dimensions 22 × 19 × 6 cm, poids 1,5 kg. Référence produit : 4933464264.",
+     "meta_description": "Perceuse et visseuse Milwaukee M18FPD2-502X, 18 V, couple 135 N.m, vitesse jusqu’à 2000 tr/min, avec deux batteries 5,0 Ah.",
+     "meta_keywords": "perceuse visseuse, Milwaukee M18FPD2-502X, perceuse sans fil 18V, couple 135, M18",
+     "meta_title": "Perceuse et visseuse Milwaukee M18FPD2-502X 18V avec deux batteries 5,0 Ah",
+     "name": "Perceuse et visseuse Milwaukee M18FPD2-502X 18V",
+     "short_description": "Perceuse et visseuse Milwaukee M18FPD2-502X, 18 V, couple 135 N.m, avec deux batteries 5,0 Ah et chargeur rapide."
+    }
+   },
+   "sku": "bricolya-101261"
+  },
+  {
+   "bricolya_id": 101262,
+   "locales": {
+    "ar": {
+     "description": "مثقاب ومفك Milwaukee M12FDDXKIT-202X بأربعة أظرف قابلة للتبديل: ظرف معدني 10 مم، ومحول زاوية، ومحول إزاحة، ومحول سداسي 1/4 بوصة، ليتكيف مع مختلف مهام الثقب والبراغي. عزم أقصى 34 نيوتن متر، وسرعتان بلا حمل: 0–400 و0–1600 دورة في الدقيقة. سعة الثقب في الفولاذ 10 مم وفي الخشب 28 مم، وبراغي خشب حتى 10 مم. يعمل ببطارية ليثيوم أيون 12 فولت، ويأتي مع بطاريتين M12 B2 بسعة 2.0 أمبير ساعة وشاحن C12 C وحقيبة HD Box. مقبض مريح وإضاءة LED مدمجة. الوزن مع البطارية 0.90 كغ. المرجع: 4933464979.",
+     "meta_description": "مثقاب ومفك Milwaukee M12FDDXKIT-202X بأربعة أظرف قابلة للتبديل، بطارية 12 فولت، عزم 34 نيوتن متر، مع بطاريتين 2.0 أمبير ساعة.",
+     "meta_keywords": "مثقاب ومفك، Milwaukee M12FDDXKIT-202X، أربعة أظرف، بطارية 12 فولت، M12",
+     "meta_title": "مثقاب ومفك Milwaukee M12FDDXKIT-202X بأربعة أظرف قابلة للتبديل 12 فولت",
+     "name": "مثقاب ومفك Milwaukee M12FDDXKIT-202X بأربعة أظرف قابلة للتبديل 12 فولت",
+     "short_description": "مثقاب ومفك Milwaukee M12FDDXKIT-202X بأربعة أظرف قابلة للتبديل، بطارية 12 فولت وعزم 34 نيوتن متر."
+    },
+    "en": {
+     "description": "Milwaukee M12FDDXKIT-202X drill and screwdriver with four interchangeable chucks: a 10 mm metal chuck, a right-angle attachment, an offset attachment and a 1/4 inch hex attachment, to adapt to many drilling and screwing tasks. Maximum torque 34 N.m, two no-load speeds: 0–400 and 0–1600 rpm. Drilling capacity 10 mm in steel and 28 mm in wood, wood screws up to 10 mm. Powered by a 12 V Li-ion battery, supplied with two M12 B2 2.0 Ah batteries, a C12 C charger and an HD Box. Ergonomic handle and built-in LED lighting. Weight with battery: 0.90 kg. Product reference: 4933464979.",
+     "meta_description": "Milwaukee M12FDDXKIT-202X drill and screwdriver with four interchangeable chucks, 12 V battery, 34 N.m torque, two 2.0 Ah batteries.",
+     "meta_keywords": "drill driver, Milwaukee M12FDDXKIT-202X, four chucks, 12V battery, M12",
+     "meta_title": "Milwaukee M12FDDXKIT-202X Drill and Screwdriver with 4 Interchangeable Chucks 12V",
+     "name": "Milwaukee M12FDDXKIT-202X Drill and Screwdriver with 4 Interchangeable Chucks 12V",
+     "short_description": "Milwaukee M12FDDXKIT-202X drill and screwdriver with four interchangeable chucks, 12 V battery and 34 N.m torque."
+    },
+    "fr": {
+     "description": "Perceuse et visseuse Milwaukee M12FDDXKIT-202X à quatre mandrins interchangeables : mandrin métal de 10 mm, renvoi d’angle, déporté et Hex 1/4 pouce, pour s’adapter à de nombreuses tâches de perçage et de vissage. Couple maximal de 34 N.m, deux vitesses à vide : 0–400 et 0–1600 tr/min. Capacité de perçage de 10 mm dans l’acier et de 28 mm dans le bois, vis à bois jusqu’à 10 mm. Alimentée par une batterie Li-ion 12 V, livrée avec deux batteries M12 B2 de 2,0 Ah, un chargeur C12 C et une HD Box. Poignée ergonomique et éclairage LED intégré. Poids avec batterie : 0,90 kg. Référence produit : 4933464979.",
+     "meta_description": "Perceuse et visseuse Milwaukee M12FDDXKIT-202X à quatre mandrins interchangeables, batterie 12 V, couple 34 N.m, deux batteries 2,0 Ah.",
+     "meta_keywords": "perceuse visseuse, Milwaukee M12FDDXKIT-202X, quatre mandrins, batterie 12V, M12",
+     "meta_title": "Perceuse et visseuse Milwaukee M12FDDXKIT-202X à 4 mandrins interchangeables 12V",
+     "name": "Perceuse et visseuse Milwaukee M12FDDXKIT-202X à 4 mandrins interchangeables 12V",
+     "short_description": "Perceuse et visseuse Milwaukee M12FDDXKIT-202X à quatre mandrins interchangeables, batterie 12 V et couple 34 N.m."
+    }
+   },
+   "sku": "bricolya-101262"
+  },
+  {
+   "bricolya_id": 101264,
+   "locales": {
+    "ar": {
+     "description": "مفك ومثقاب طرقي Milwaukee M18CBLPD-422C بمحرك بدون فحمات وبطارية 18 فولت، للثقب في الخشب والمعدن والبناء. عزم أقصى 60 نيوتن متر، وسرعتان بلا حمل: 0–500 و0–1800 دورة في الدقيقة، ومعدل طرق أقصى 0–27000 ضربة في الدقيقة. سعة الثقب في الفولاذ 13 مم، وفي الخشب 52 مم، وفي الحجر 16 مم، وظرف 13 مم. تقنية REDLINK تحمي الأداة من الحمل الزائد والسخونة والتفريغ المفرط للبطارية، ومقبض Softgrip مريح وإضاءة LED مدمجة. يأتي مع بطاريتين (M18 B4 سعة 4.0 أمبير ساعة وM18 B2 سعة 2.0 أمبير ساعة) وشاحن M12-18 C وحقيبة. الوزن مع البطارية 1.8 كغ. المرجع: 4933472116.",
+     "meta_description": "مفك ومثقاب طرقي Milwaukee M18CBLPD-422C بمحرك بدون فحمات وبطارية 18 فولت، عزم 60 نيوتن متر، مع بطاريتين وحقيبة.",
+     "meta_keywords": "مفك طرقي، Milwaukee M18CBLPD-422C، مثقاب طرقي، محرك بدون فحمات، M18",
+     "meta_title": "مفك ومثقاب طرقي Milwaukee M18CBLPD-422C بمحرك بدون فحمات 18 فولت",
+     "name": "مفك ومثقاب طرقي Milwaukee M18CBLPD-422C بمحرك بدون فحمات 18 فولت",
+     "short_description": "مفك ومثقاب طرقي Milwaukee M18CBLPD-422C بمحرك بدون فحمات وبطارية 18 فولت، عزم 60 نيوتن متر."
+    },
+    "en": {
+     "description": "Milwaukee M18CBLPD-422C percussion drill and screwdriver with a brushless motor and 18 V battery, for drilling in wood, metal and masonry. Maximum torque 60 N.m, two no-load speeds: 0–500 and 0–1800 rpm, maximum impact rate 0–27,000 ipm. Drilling capacity 13 mm in steel, 52 mm in wood and 16 mm in stone, 13 mm chuck. REDLINK technology protects the tool against overload, overheating and excessive battery discharge, with a comfortable Softgrip handle and built-in LED lighting. Supplied with two batteries (M18 B4 4.0 Ah and M18 B2 2.0 Ah), an M12-18 C charger and a case. Weight with battery: 1.8 kg. Product reference: 4933472116.",
+     "meta_description": "Milwaukee M18CBLPD-422C percussion drill and screwdriver, brushless motor, 18 V battery, 60 N.m torque, two batteries and case.",
+     "meta_keywords": "percussion drill, Milwaukee M18CBLPD-422C, drill driver, brushless motor, M18",
+     "meta_title": "Milwaukee M18CBLPD-422C Percussion Drill and Screwdriver Brushless 18V",
+     "name": "Milwaukee M18CBLPD-422C Percussion Drill and Screwdriver Brushless 18V",
+     "short_description": "Milwaukee M18CBLPD-422C percussion drill and screwdriver, brushless motor, 18 V battery, 60 N.m torque."
+    },
+    "fr": {
+     "description": "Visseuse et perceuse à percussion Milwaukee M18CBLPD-422C à moteur sans balais et batterie 18 V, pour percer dans le bois, le métal et la maçonnerie. Couple maximal de 60 N.m, deux vitesses à vide : 0–500 et 0–1800 tr/min, cadence de frappe maximale de 0 à 27 000 coups/min. Capacité de perçage de 13 mm dans l’acier, 52 mm dans le bois et 16 mm dans la pierre, mandrin de 13 mm. La technologie REDLINK protège l’outil contre les surcharges, les surchauffes et les décharges excessives de la batterie, avec une poignée Softgrip confortable et un éclairage LED intégré. Livrée avec deux batteries (M18 B4 de 4,0 Ah et M18 B2 de 2,0 Ah), un chargeur M12-18 C et un coffret. Poids avec batterie : 1,8 kg. Référence produit : 4933472116.",
+     "meta_description": "Visseuse et perceuse à percussion Milwaukee M18CBLPD-422C, moteur sans balais, batterie 18 V, couple 60 N.m, deux batteries et coffret.",
+     "meta_keywords": "perceuse à percussion, Milwaukee M18CBLPD-422C, visseuse perceuse, moteur sans balais, M18",
+     "meta_title": "Visseuse et perceuse à percussion Milwaukee M18CBLPD-422C sans balais 18V",
+     "name": "Visseuse et perceuse à percussion Milwaukee M18CBLPD-422C sans balais 18V",
+     "short_description": "Visseuse et perceuse à percussion Milwaukee M18CBLPD-422C, moteur sans balais, batterie 18 V, couple 60 N.m."
+    }
+   },
+   "sku": "bricolya-101264"
+  },
+  {
+   "bricolya_id": 101274,
+   "locales": {
+    "ar": {
+     "description": "منشار أركت (جيغسو) لاسلكي Milwaukee M18FBJS-502X FUEL بمحرك بدون فحمات وبطارية 18 فولت، لقص دقيق في الخشب والمعادن والبلاستيك. سرعة بلا حمل 800–3500 حركة في الدقيقة، وشوط 25 مم، ووضع بندولي بأربع درجات. سعة قص قصوى: خشب 100 مم، وألمنيوم 19 مم، وفولاذ 10 مم، وزاوية ميل حتى 45 درجة. نظام تثبيت سريع للشفرة لتغيير سهل، ومقبض مضاد للانزلاق لراحة وتحكم أفضل. يأتي مع بطاريتين M18 B5 بسعة 5.0 أمبير ساعة وشاحن M12-18 FC وحقيبة HD Box، مع شفرة ومحول للمكنسة الكهربائية وواقي ضد التفتت وقاعدة. الوزن مع البطارية 2.8 كغ. المرجع: 4933464800.",
+     "meta_description": "منشار أركت لاسلكي Milwaukee M18FBJS-502X FUEL ببطارية 18 فولت ومحرك بدون فحمات، قص خشب حتى 100 مم، مع بطاريتين 5.0 أمبير ساعة.",
+     "meta_keywords": "منشار أركت، Milwaukee M18FBJS-502X، جيغسو لاسلكي، FUEL، بطارية 18 فولت",
+     "meta_title": "منشار أركت لاسلكي Milwaukee M18FBJS-502X FUEL ببطارية 18 فولت",
+     "name": "منشار أركت لاسلكي Milwaukee M18FBJS-502X FUEL ببطارية 18 فولت",
+     "short_description": "منشار أركت لاسلكي Milwaukee M18FBJS-502X FUEL ببطارية 18 فولت، قص خشب حتى 100 مم، مع بطاريتين 5.0 أمبير ساعة."
+    },
+    "en": {
+     "description": "Milwaukee M18FBJS-502X FUEL cordless jigsaw with a brushless motor and 18 V battery, for precise cuts in wood, metal and plastic. No-load speed 800–3500 strokes per minute, 25 mm stroke and a 4-setting pendulum mode. Maximum cutting capacity: 100 mm in wood, 19 mm in aluminium and 10 mm in steel, bevel up to 45 degrees. Quick blade-fixation system for easy blade changes, and a non-slip handle for comfort and better control. Supplied with two M18 B5 5.0 Ah batteries, an M12-18 FC charger and an HD Box, with one blade, a vacuum adapter, a splinter guard and a base plate. Weight with battery: 2.8 kg. Product reference: 4933464800.",
+     "meta_description": "Milwaukee M18FBJS-502X FUEL cordless jigsaw, 18 V battery, brushless motor, cuts wood up to 100 mm, two 5.0 Ah batteries.",
+     "meta_keywords": "jigsaw, Milwaukee M18FBJS-502X, cordless jigsaw, FUEL, 18V battery",
+     "meta_title": "Milwaukee M18FBJS-502X FUEL Cordless Jigsaw 18V",
+     "name": "Milwaukee M18FBJS-502X FUEL Cordless Jigsaw 18V",
+     "short_description": "Milwaukee M18FBJS-502X FUEL cordless jigsaw, 18 V battery, cuts wood up to 100 mm, two 5.0 Ah batteries."
+    },
+    "fr": {
+     "description": "Scie sauteuse sans fil Milwaukee M18FBJS-502X FUEL à moteur sans balais et batterie 18 V, pour des coupes précises dans le bois, les métaux et le plastique. Vitesse à vide de 800 à 3500 coups/min, course de 25 mm et mode pendulaire à 4 réglages. Capacité de coupe maximale : 100 mm dans le bois, 19 mm dans l’aluminium et 10 mm dans l’acier, coupe biaise jusqu’à 45 degrés. Système de fixation rapide de la lame pour un changement facile, et poignée antidérapante pour plus de confort et de maîtrise. Livrée avec deux batteries M18 B5 de 5,0 Ah, un chargeur M12-18 FC et une HD Box, avec une lame, un adaptateur pour aspirateur, un pare-éclats et une semelle. Poids avec batterie : 2,8 kg. Référence produit : 4933464800.",
+     "meta_description": "Scie sauteuse sans fil Milwaukee M18FBJS-502X FUEL, batterie 18 V, moteur sans balais, coupe le bois jusqu’à 100 mm, deux batteries 5,0 Ah.",
+     "meta_keywords": "scie sauteuse, Milwaukee M18FBJS-502X, scie sauteuse sans fil, FUEL, batterie 18V",
+     "meta_title": "Scie sauteuse sans fil Milwaukee M18FBJS-502X FUEL 18V",
+     "name": "Scie sauteuse sans fil Milwaukee M18FBJS-502X FUEL 18V",
+     "short_description": "Scie sauteuse sans fil Milwaukee M18FBJS-502X FUEL, batterie 18 V, coupe le bois jusqu’à 100 mm, deux batteries 5,0 Ah."
+    }
+   },
+   "sku": "bricolya-101274"
+  },
+  {
+   "bricolya_id": 101282,
+   "locales": {
+    "ar": {
+     "description": "قاطع كابلات لاسلكي Milwaukee M12CC-0 ببطارية 12 فولت (يباع بدون بطاريات)، لقطع سريع وفعال لمختلف أنواع الكابلات: الكهربائية والمحورية والشبكات وغيرها. قوة قطع 32 كيلو نيوتن، وأقصى قطر 32 مم، مع سرعتين. مفتاح قفل ضد التشغيل العرضي ومقبض مريح لتحكم أفضل وراحة أثناء القطع. بناء متين مقاوم للصدمات يتحمل الاستعمال اليومي في مواقع العمل. يعمل مع بطاريات Milwaukee M12 ليثيوم أيون (غير مرفقة ولا شاحن). الوزن 2.8 كغ (3.0 كغ مع بطارية M12 B2). مثالي للكهربائيين والسباكين ومحترفي البناء. المرجع: 4933431600.",
+     "meta_description": "قاطع كابلات لاسلكي Milwaukee M12CC-0 ببطارية 12 فولت بدون بطاريات، قوة قطع 32 كيلو نيوتن، أقصى قطر 32 مم.",
+     "meta_keywords": "قاطع كابلات، Milwaukee M12CC-0، قاطع لاسلكي، بطارية 12 فولت، M12",
+     "meta_title": "قاطع كابلات لاسلكي Milwaukee M12CC-0 ببطارية 12 فولت بدون بطاريات",
+     "name": "قاطع كابلات لاسلكي Milwaukee M12CC-0 ببطارية 12 فولت بدون بطاريات",
+     "short_description": "قاطع كابلات لاسلكي Milwaukee M12CC-0 ببطارية 12 فولت بدون بطاريات، قوة قطع 32 كيلو نيوتن."
+    },
+    "en": {
+     "description": "Milwaukee M12CC-0 cordless cable cutter, 12 V battery (sold without batteries), for fast, effective cutting of many cable types: electrical, coaxial, network and more. 32 kN cutting force, maximum diameter 32 mm, with two speed settings. Lock-off switch to prevent accidental triggering and an ergonomic handle for better control and comfort during cutting. Durable, shock-resistant construction that stands up to daily use on site. Works with Milwaukee M12 Li-ion batteries (not included, no charger). Weight: 2.8 kg (3.0 kg with M12 B2 battery). Ideal for electricians, plumbers and construction professionals. Product reference: 4933431600.",
+     "meta_description": "Milwaukee M12CC-0 cordless cable cutter, 12 V battery, sold without batteries, 32 kN cutting force, maximum diameter 32 mm.",
+     "meta_keywords": "cable cutter, Milwaukee M12CC-0, cordless cutter, 12V battery, M12",
+     "meta_title": "Milwaukee M12CC-0 Cordless Cable Cutter 12V Without Batteries",
+     "name": "Milwaukee M12CC-0 Cordless Cable Cutter 12V Without Batteries",
+     "short_description": "Milwaukee M12CC-0 cordless cable cutter, 12 V battery, sold without batteries, 32 kN cutting force."
+    },
+    "fr": {
+     "description": "Coupe-câble sans fil Milwaukee M12CC-0, batterie 12 V (vendu sans batteries), pour couper rapidement et efficacement de nombreux types de câbles : électriques, coaxiaux, réseau et plus encore. Force de coupe de 32 kN, diamètre maximal de 32 mm, avec deux réglages de vitesse. Interrupteur de verrouillage contre les déclenchements accidentels et poignée ergonomique pour un meilleur contrôle et plus de confort pendant la coupe. Construction durable et résistante aux chocs, capable de supporter l’usage quotidien sur les chantiers. Fonctionne avec les batteries Milwaukee M12 Li-ion (non fournies, sans chargeur). Poids : 2,8 kg (3,0 kg avec batterie M12 B2). Idéal pour les électriciens, les plombiers et les professionnels de la construction. Référence produit : 4933431600.",
+     "meta_description": "Coupe-câble sans fil Milwaukee M12CC-0, batterie 12 V, vendu sans batteries, force de coupe 32 kN, diamètre maximal 32 mm.",
+     "meta_keywords": "coupe-câble, Milwaukee M12CC-0, coupe-câble sans fil, batterie 12V, M12",
+     "meta_title": "Coupe-câble sans fil Milwaukee M12CC-0 12V sans batteries",
+     "name": "Coupe-câble sans fil Milwaukee M12CC-0 12V sans batteries",
+     "short_description": "Coupe-câble sans fil Milwaukee M12CC-0, batterie 12 V, vendu sans batteries, force de coupe 32 kN."
+    }
+   },
+   "sku": "bricolya-101282"
+  },
+  {
+   "bricolya_id": 101288,
+   "locales": {
+    "ar": {
+     "description": "مسدس سيليكون لاسلكي Milwaukee M18PCG/600T-201B ببطارية 18 فولت، لتطبيق منتظم ودقيق للسيليكون والمواد اللاصقة ومواد العزل. قوة دفع قصوى 4500 نيوتن، مع زناد بسرعة متغيرة بست درجات لضبط التدفق حسب الحاجة. يأتي مع أنبوب ألمنيوم سعة 600 مل، وبطارية M18 B2 بسعة 2.0 أمبير ساعة، وشاحن M12-18 C، وحقيبة نقل. تصميم مريح بمقبض مضاد للانزلاق ووزن متوازن لاستعمال مريح حتى أثناء الأعمال الطويلة. الوزن مع البطارية 2.3 كغ. المرجع: 4933441808.",
+     "meta_description": "مسدس سيليكون لاسلكي Milwaukee M18PCG/600T-201B ببطارية 18 فولت، قوة دفع 4500 نيوتن، أنبوب 600 مل، مع بطارية وشاحن.",
+     "meta_keywords": "مسدس سيليكون، Milwaukee M18PCG، مسدس لاصق لاسلكي، بطارية 18 فولت، M18",
+     "meta_title": "مسدس سيليكون لاسلكي Milwaukee M18PCG/600T-201B ببطارية 18 فولت",
+     "name": "مسدس سيليكون لاسلكي Milwaukee M18PCG/600T-201B ببطارية 18 فولت",
+     "short_description": "مسدس سيليكون لاسلكي Milwaukee M18PCG/600T-201B ببطارية 18 فولت، قوة دفع 4500 نيوتن وأنبوب 600 مل."
+    },
+    "en": {
+     "description": "Milwaukee M18PCG/600T-201B cordless caulking gun, 18 V battery, for even, precise application of silicone, adhesive and sealant products. Maximum push force 4500 N, with a variable-speed trigger in six settings to adjust the flow to your needs. Supplied with a 600 ml aluminium tube, an M18 B2 2.0 Ah battery, an M12-18 C charger and a transport bag. Ergonomic design with a non-slip handle and balanced weight for comfortable use even during long jobs. Weight with battery: 2.3 kg. Product reference: 4933441808.",
+     "meta_description": "Milwaukee M18PCG/600T-201B cordless caulking gun, 18 V battery, 4500 N push force, 600 ml tube, battery and charger included.",
+     "meta_keywords": "caulking gun, Milwaukee M18PCG, cordless sealant gun, 18V battery, M18",
+     "meta_title": "Milwaukee M18PCG/600T-201B Cordless Caulking Gun 18V",
+     "name": "Milwaukee M18PCG/600T-201B Cordless Caulking Gun 18V",
+     "short_description": "Milwaukee M18PCG/600T-201B cordless caulking gun, 18 V battery, 4500 N push force and 600 ml tube."
+    },
+    "fr": {
+     "description": "Pistolet à silicone sans fil Milwaukee M18PCG/600T-201B, batterie 18 V, pour une application régulière et précise de silicone, de mastic et de produits d’étanchéité. Force de poussée maximale de 4500 N, avec une gâchette à vitesse variable à six réglages pour ajuster le débit selon vos besoins. Livré avec un tube en aluminium de 600 ml, une batterie M18 B2 de 2,0 Ah, un chargeur M12-18 C et un sac de transport. Design ergonomique avec poignée antidérapante et poids équilibré pour une utilisation confortable, même lors de travaux prolongés. Poids avec batterie : 2,3 kg. Référence produit : 4933441808.",
+     "meta_description": "Pistolet à silicone sans fil Milwaukee M18PCG/600T-201B, batterie 18 V, force de poussée 4500 N, tube 600 ml, batterie et chargeur inclus.",
+     "meta_keywords": "pistolet à silicone, Milwaukee M18PCG, pistolet à mastic sans fil, batterie 18V, M18",
+     "meta_title": "Pistolet à silicone sans fil Milwaukee M18PCG/600T-201B 18V",
+     "name": "Pistolet à silicone sans fil Milwaukee M18PCG/600T-201B 18V",
+     "short_description": "Pistolet à silicone sans fil Milwaukee M18PCG/600T-201B, batterie 18 V, force de poussée 4500 N et tube 600 ml."
+    }
+   },
+   "sku": "bricolya-101288"
+  },
+  {
+   "bricolya_id": 101294,
+   "locales": {
+    "ar": {
+     "description": "مكبر صوت لاسلكي للورشة Milwaukee M12JSSP-0 يعمل بالبلوتوث وببطارية 12 فولت (يباع بدون بطاريات)، ليجلب الموسيقى إلى موقع العمل أو الورشة أو الأنشطة الخارجية. صوت واضح وقوي بقدرة 5 واط مع مضخم رقمي مدمج، ومقاوم لرذاذ الماء والغبار والصدمات. اتصال بلوتوث سهل بالهاتف الذكي أو اللوحي، ومنفذ USB لشحن الأجهزة المحمولة، ومقبض نقل مدمج، وأزرار تحكم سهلة للصوت وتغيير المقطوعة وإدارة المكالمات. الأبعاد 105.5 × 153 مم والوزن 0.5 كغ (0.70 كغ مع بطارية M12 B2). يعمل مع بطاريات Milwaukee M12 (غير مرفقة ولا شاحن). المرجع: 4933448380.",
+     "meta_description": "مكبر صوت لاسلكي للورشة Milwaukee M12JSSP-0 يعمل بالبلوتوث وببطارية 12 فولت بدون بطاريات، قدرة 5 واط، مقاوم للماء والغبار والصدمات.",
+     "meta_keywords": "مكبر صوت ورشة، Milwaukee M12JSSP-0، مكبر بلوتوث، بطارية 12 فولت، M12",
+     "meta_title": "مكبر صوت لاسلكي للورشة Milwaukee M12JSSP-0 يعمل بالبلوتوث 12 فولت بدون بطاريات",
+     "name": "مكبر صوت لاسلكي للورشة Milwaukee M12JSSP-0 يعمل بالبلوتوث 12 فولت بدون بطاريات",
+     "short_description": "مكبر صوت لاسلكي للورشة Milwaukee M12JSSP-0 يعمل بالبلوتوث وببطارية 12 فولت بدون بطاريات، قدرة 5 واط."
+    },
+    "en": {
+     "description": "Milwaukee M12JSSP-0 cordless jobsite Bluetooth speaker, 12 V battery (sold without batteries), to bring music to the jobsite, the workshop or outdoor activities. Clear, powerful sound with 5 W power and a built-in digital amplifier, resistant to water splashes, dust and shocks. Easy Bluetooth connection to a smartphone or tablet, a USB port for charging mobile devices, an integrated carry handle, and easy-access controls for volume, track change and call management. Dimensions 105.5 × 153 mm, weight 0.5 kg (0.70 kg with M12 B2 battery). Works with Milwaukee M12 batteries (not included, no charger). Product reference: 4933448380.",
+     "meta_description": "Milwaukee M12JSSP-0 cordless jobsite Bluetooth speaker, 12 V battery, sold without batteries, 5 W power, resistant to water, dust and shocks.",
+     "meta_keywords": "jobsite speaker, Milwaukee M12JSSP-0, Bluetooth speaker, 12V battery, M12",
+     "meta_title": "Milwaukee M12JSSP-0 Cordless Jobsite Bluetooth Speaker 12V Without Batteries",
+     "name": "Milwaukee M12JSSP-0 Cordless Jobsite Bluetooth Speaker 12V Without Batteries",
+     "short_description": "Milwaukee M12JSSP-0 cordless jobsite Bluetooth speaker, 12 V battery, sold without batteries, 5 W power."
+    },
+    "fr": {
+     "description": "Enceinte de chantier Bluetooth sans fil Milwaukee M12JSSP-0, batterie 12 V (vendue sans batteries), pour apporter de la musique sur le chantier, à l’atelier ou lors des activités de plein air. Son clair et puissant de 5 W avec amplificateur numérique intégré, résistante aux éclaboussures, à la poussière et aux chocs. Connexion Bluetooth facile à un smartphone ou à une tablette, port USB pour charger les appareils mobiles, poignée de transport intégrée et commandes faciles d’accès pour le volume, le changement de piste et la gestion des appels. Dimensions 105,5 × 153 mm, poids 0,5 kg (0,70 kg avec batterie M12 B2). Fonctionne avec les batteries Milwaukee M12 (non fournies, sans chargeur). Référence produit : 4933448380.",
+     "meta_description": "Enceinte de chantier Bluetooth sans fil Milwaukee M12JSSP-0, batterie 12 V, vendue sans batteries, puissance 5 W, résistante à l’eau, à la poussière et aux chocs.",
+     "meta_keywords": "enceinte de chantier, Milwaukee M12JSSP-0, enceinte Bluetooth, batterie 12V, M12",
+     "meta_title": "Enceinte de chantier Bluetooth sans fil Milwaukee M12JSSP-0 12V sans batteries",
+     "name": "Enceinte de chantier Bluetooth sans fil Milwaukee M12JSSP-0 12V sans batteries",
+     "short_description": "Enceinte de chantier Bluetooth sans fil Milwaukee M12JSSP-0, batterie 12 V, vendue sans batteries, puissance 5 W."
+    }
+   },
+   "sku": "bricolya-101294"
+  },
+  {
+   "bricolya_id": 101296,
+   "locales": {
+    "ar": {
+     "description": "منشار دائري للخشب لاسلكي Milwaukee M18CCS55-0X ببطارية 18 فولت (يباع بدون بطاريات)، لقص الخشب الصلب والكونتربلاك بدقة. شفرة بقطر 165 مم، وأقصى عمق قطع 55 مم بزاوية 90 درجة و41 مم بزاوية 45 درجة، وسرعة بلا حمل 5000 دورة في الدقيقة. دليل ليزر مدمج لاتباع خط القص بدقة، وعمق قطع قابل للتعديل، وتصميم مريح متوازن يقلل التعب. يأتي مع شفرة بقطر 165 مم ودليل جانبي وحقيبة HD Box. يعمل مع بطاريات Milwaukee M18 ليثيوم أيون (غير مرفقة ولا شاحن). المرجع: 4933451429.",
+     "meta_description": "منشار دائري للخشب لاسلكي Milwaukee M18CCS55-0X ببطارية 18 فولت بدون بطاريات، شفرة 165 مم، عمق قطع أقصى 55 مم، مع دليل ليزر.",
+     "meta_keywords": "منشار دائري لاسلكي، Milwaukee M18CCS55-0X، منشار خشب، شفرة 165 مم، بطارية 18 فولت",
+     "meta_title": "منشار دائري للخشب لاسلكي Milwaukee M18CCS55-0X ببطارية 18 فولت بدون بطاريات",
+     "name": "منشار دائري للخشب لاسلكي Milwaukee M18CCS55-0X ببطارية 18 فولت بدون بطاريات",
+     "short_description": "منشار دائري للخشب لاسلكي Milwaukee M18CCS55-0X ببطارية 18 فولت بدون بطاريات، شفرة 165 مم وعمق قطع 55 مم."
+    },
+    "en": {
+     "description": "Milwaukee M18CCS55-0X cordless circular saw for wood, 18 V battery (sold without batteries), for precise cuts in hardwood and plywood. 165 mm blade diameter, maximum cutting depth 55 mm at 90 degrees and 41 mm at 45 degrees, no-load speed 5000 rpm. Integrated laser guide to follow the cutting line precisely, adjustable cutting depth, and a comfortable, well-balanced design that reduces fatigue. Supplied with a 165 mm blade, a side guide and an HD Box. Works with Milwaukee M18 Li-ion batteries (not included, no charger). Product reference: 4933451429.",
+     "meta_description": "Milwaukee M18CCS55-0X cordless circular saw for wood, 18 V battery, sold without batteries, 165 mm blade, maximum cutting depth 55 mm, laser guide.",
+     "meta_keywords": "cordless circular saw, Milwaukee M18CCS55-0X, wood saw, 165 mm blade, 18V battery",
+     "meta_title": "Milwaukee M18CCS55-0X Cordless Circular Saw for Wood 18V Without Batteries",
+     "name": "Milwaukee M18CCS55-0X Cordless Circular Saw for Wood 18V Without Batteries",
+     "short_description": "Milwaukee M18CCS55-0X cordless circular saw for wood, 18 V battery, sold without batteries, 165 mm blade and 55 mm cutting depth."
+    },
+    "fr": {
+     "description": "Scie circulaire sans fil pour bois Milwaukee M18CCS55-0X, batterie 18 V (vendue sans batteries), pour des coupes précises dans le bois dur et le contreplaqué. Lame de 165 mm de diamètre, profondeur de coupe maximale de 55 mm à 90 degrés et de 41 mm à 45 degrés, vitesse à vide de 5000 tr/min. Guide laser intégré pour suivre la ligne de coupe avec précision, profondeur de coupe réglable, et design ergonomique et bien équilibré qui réduit la fatigue. Livrée avec une lame de 165 mm, un guide latéral et une HD Box. Fonctionne avec les batteries Milwaukee M18 Li-ion (non fournies, sans chargeur). Référence produit : 4933451429.",
+     "meta_description": "Scie circulaire sans fil pour bois Milwaukee M18CCS55-0X, batterie 18 V, vendue sans batteries, lame 165 mm, profondeur de coupe maximale 55 mm, guide laser.",
+     "meta_keywords": "scie circulaire sans fil, Milwaukee M18CCS55-0X, scie bois, lame 165 mm, batterie 18V",
+     "meta_title": "Scie circulaire sans fil pour bois Milwaukee M18CCS55-0X 18V sans batteries",
+     "name": "Scie circulaire sans fil pour bois Milwaukee M18CCS55-0X 18V sans batteries",
+     "short_description": "Scie circulaire sans fil pour bois Milwaukee M18CCS55-0X, batterie 18 V, vendue sans batteries, lame 165 mm et profondeur de coupe 55 mm."
+    }
+   },
+   "sku": "bricolya-101296"
+  },
+  {
+   "bricolya_id": 101306,
+   "locales": {
+    "ar": {
+     "description": "مفتاح ربط بسقاطة رقمي لعزم الدوران Milwaukee M12ONEFTR12-201C ببطارية 12 فولت، لربط دقيق ومتحكم فيه. نطاق عزم من 16.9 إلى 203.4 نيوتن متر، وعزم أقصى 203.4 نيوتن متر، بدقة في اتجاه الشد ±2 بالمئة وعكس الشد ±3 بالمئة، مع شاشة رقمية لضبط عزم الربط المطلوب. استقبال مربع 1/2 بوصة، وسرعة بلا حمل من 0 إلى 100 دورة في الدقيقة، وطول 596.9 مم، مع وظيفة عكسية لفك البراغي بسرعة ومصباح LED مدمج لإضاءة منطقة العمل. يأتي مع بطارية M12 B2 بسعة 2.0 أمبير ساعة وشاحن C12 C وحقيبة. الوزن مع البطارية 2.6 كغ. المرجع: 4933464970.",
+     "meta_description": "مفتاح ربط بسقاطة رقمي لعزم الدوران Milwaukee M12ONEFTR12-201C ببطارية 12 فولت، نطاق عزم 16.9–203.4 نيوتن متر، مع شاشة رقمية.",
+     "meta_keywords": "مفتاح عزم دوران، Milwaukee M12ONEFTR12-201C، مفتاح سقاطة رقمي، بطارية 12 فولت، M12",
+     "meta_title": "مفتاح ربط بسقاطة رقمي لعزم الدوران Milwaukee M12ONEFTR12-201C ببطارية 12 فولت",
+     "name": "مفتاح ربط بسقاطة رقمي لعزم الدوران Milwaukee M12ONEFTR12-201C ببطارية 12 فولت",
+     "short_description": "مفتاح ربط بسقاطة رقمي لعزم الدوران Milwaukee M12ONEFTR12-201C ببطارية 12 فولت، نطاق عزم 16.9–203.4 نيوتن متر."
+    },
+    "en": {
+     "description": "Milwaukee M12ONEFTR12-201C digital battery torque ratchet wrench, 12 V battery, for precise, controlled tightening. Torque range from 16.9 to 203.4 N.m, maximum torque 203.4 N.m, accuracy plus or minus 2 percent clockwise and plus or minus 3 percent counter-clockwise, with a digital display to set the required tightening torque. 1/2 inch square drive, no-load speed 0 to 100 rpm and 596.9 mm length, with a reverse function to loosen bolts quickly and a built-in LED light to illuminate the work area. Supplied with an M12 B2 2.0 Ah battery, a C12 C charger and a case. Weight with battery: 2.6 kg. Product reference: 4933464970.",
+     "meta_description": "Milwaukee M12ONEFTR12-201C digital battery torque ratchet wrench, 12 V battery, torque range 16.9–203.4 N.m, digital display.",
+     "meta_keywords": "torque wrench, Milwaukee M12ONEFTR12-201C, digital ratchet wrench, 12V battery, M12",
+     "meta_title": "Milwaukee M12ONEFTR12-201C Digital Battery Torque Ratchet Wrench 12V",
+     "name": "Milwaukee M12ONEFTR12-201C Digital Battery Torque Ratchet Wrench 12V",
+     "short_description": "Milwaukee M12ONEFTR12-201C digital battery torque ratchet wrench, 12 V battery, torque range 16.9–203.4 N.m."
+    },
+    "fr": {
+     "description": "Clé à cliquet dynamométrique numérique à batterie Milwaukee M12ONEFTR12-201C, batterie 12 V, pour des serrages précis et contrôlés. Plage de couple de 16,9 à 203,4 N.m, couple maximal de 203,4 N.m, précision de plus ou moins 2 pour cent dans le sens horaire et plus ou moins 3 pour cent dans le sens anti-horaire, avec écran numérique pour définir le couple de serrage nécessaire. Réception carrée de 1/2 pouce, vitesse à vide de 0 à 100 tr/min et longueur de 596,9 mm, avec fonction de réversibilité pour desserrer rapidement les boulons et lumière LED intégrée pour éclairer la zone de travail. Livrée avec une batterie M12 B2 de 2,0 Ah, un chargeur C12 C et un coffret. Poids avec batterie : 2,6 kg. Référence produit : 4933464970.",
+     "meta_description": "Clé à cliquet dynamométrique numérique à batterie Milwaukee M12ONEFTR12-201C, batterie 12 V, plage de couple 16,9–203,4 N.m, écran numérique.",
+     "meta_keywords": "clé dynamométrique, Milwaukee M12ONEFTR12-201C, clé à cliquet numérique, batterie 12V, M12",
+     "meta_title": "Clé à cliquet dynamométrique numérique à batterie Milwaukee M12ONEFTR12-201C 12V",
+     "name": "Clé à cliquet dynamométrique numérique à batterie Milwaukee M12ONEFTR12-201C 12V",
+     "short_description": "Clé à cliquet dynamométrique numérique à batterie Milwaukee M12ONEFTR12-201C, batterie 12 V, plage de couple 16,9–203,4 N.m."
+    }
+   },
+   "sku": "bricolya-101306"
+  },
+  {
+   "bricolya_id": 101310,
+   "locales": {
+    "ar": {
+     "description": "ساحب أسلاك لاسلكي Milwaukee M18 FPFT-202 ببطارية 18 فولت، أساسي للكهربائيين لسحب الكابلات وتركيبها بكفاءة. يسحب الكابلات على مسافة حتى 36 متراً، مع زناد بسرعة متغيرة لتحكم دقيق في شد الكابل وشاشة رقمية تعرض بيانات الشد في الوقت الحقيقي. يأتي مع بكرة شريط فولاذي بطول 36 متراً وبسماكة 3 مم، وبطاريتين M18 B2 بسعة 2.0 أمبير ساعة وشاحن M12-18 FC. تصميم متين يتحمل ظروف العمل الصعبة، وحرية لاسلكية للوصول إلى الأماكن الضيقة دون إعاقة. المرجع: 4933471953.",
+     "meta_description": "ساحب أسلاك لاسلكي Milwaukee M18 FPFT-202 ببطارية 18 فولت، سحب حتى 36 متراً، شاشة رقمية، مع بطاريتين 2.0 أمبير ساعة.",
+     "meta_keywords": "ساحب أسلاك، Milwaukee M18 FPFT-202، سحب كابلات، بطارية 18 فولت، M18",
+     "meta_title": "ساحب أسلاك لاسلكي Milwaukee M18 FPFT-202 بطول 36 متراً ببطارية 18 فولت",
+     "name": "ساحب أسلاك لاسلكي Milwaukee M18 FPFT-202 بطول 36 متراً",
+     "short_description": "ساحب أسلاك لاسلكي Milwaukee M18 FPFT-202 ببطارية 18 فولت، سحب حتى 36 متراً مع شاشة رقمية."
+    },
+    "en": {
+     "description": "Milwaukee M18 FPFT-202 cordless cable puller, 18 V battery, essential for electricians to pull and install cables efficiently. It pulls cables over a distance of up to 36 metres, with a variable-speed trigger for precise control of cable tension and a digital display showing tension data in real time. Supplied with a 36 m steel tape drum, 3 mm thick, two M18 B2 2.0 Ah batteries and an M12-18 FC charger. Robust design that stands up to tough working conditions, and cordless freedom to reach tight areas without obstruction. Product reference: 4933471953.",
+     "meta_description": "Milwaukee M18 FPFT-202 cordless cable puller, 18 V battery, pulls up to 36 m, digital display, two 2.0 Ah batteries.",
+     "meta_keywords": "cable puller, Milwaukee M18 FPFT-202, cable pulling, 18V battery, M18",
+     "meta_title": "Milwaukee M18 FPFT-202 Cordless Cable Puller 36 m 18V",
+     "name": "Milwaukee M18 FPFT-202 Cordless Cable Puller 36 m",
+     "short_description": "Milwaukee M18 FPFT-202 cordless cable puller, 18 V battery, pulls up to 36 m with a digital display."
+    },
+    "fr": {
+     "description": "Tire-fil sans fil Milwaukee M18 FPFT-202, batterie 18 V, essentiel pour les électriciens pour tirer et installer les câbles efficacement. Il tire les câbles sur une distance allant jusqu’à 36 mètres, avec une gâchette de commande à vitesse variable pour un contrôle précis de la tension du câble et un écran numérique affichant les données de tension en temps réel. Livré avec un tambour de ruban en acier de 36 m et de 3 mm, deux batteries M18 B2 de 2,0 Ah et un chargeur M12-18 FC. Conception robuste qui résiste aux conditions de travail les plus exigeantes, et liberté sans fil pour accéder aux zones difficiles d’accès sans encombrement. Référence produit : 4933471953.",
+     "meta_description": "Tire-fil sans fil Milwaukee M18 FPFT-202, batterie 18 V, tirage jusqu’à 36 m, écran numérique, deux batteries 2,0 Ah.",
+     "meta_keywords": "tire-fil, Milwaukee M18 FPFT-202, tirage de câbles, batterie 18V, M18",
+     "meta_title": "Tire-fil sans fil Milwaukee M18 FPFT-202 36 m 18V",
+     "name": "Tire-fil sans fil Milwaukee M18 FPFT-202 36 m",
+     "short_description": "Tire-fil sans fil Milwaukee M18 FPFT-202, batterie 18 V, tirage jusqu’à 36 m avec écran numérique."
+    }
+   },
+   "sku": "bricolya-101310"
+  },
+  {
+   "bricolya_id": 101591,
+   "locales": {
+    "ar": {
+     "description": "مضخة نقل وقود كهربائية ذاتية التحضير، متوفرة بثلاث نسخ: 220 فولت و12 فولت و24 فولت، للديزل والكيروسين والبنزين، مع عداد وقود مدمج. نسخة 220 فولت: قدرة 550 واط وتدفق 60 لتراً في الدقيقة وضغط عمل أقصى 50 PSI أي 3 بار. نسخة 12 فولت: قدرة 150 واط وتدفق 40 لتراً في الدقيقة وضغط عمل أقصى 30 PSI أي 2 بار. نسخة 24 فولت: قدرة 200 واط وتدفق 60 لتراً في الدقيقة وضغط عمل أقصى 40 PSI أي 2.8 بار. كل النسخ تأتي بخرطوم شفط بطول مترين وخرطوم خروج بطول 4 أمتار وكابل طاقة بطول مترين، مع عداد يعرض المجموع الفرعي بأربعة أرقام والمجموع الكلي بثمانية أرقام، ومحرك بحماية IP55 مع مفتاح تشغيل وإيقاف محكم ونظام تجاوز مدمج. الجسم من البولي بروبيلين، والوصلات من الفيتون، والأجزاء المعدنية الداخلية من الفولاذ المقاوم للصدأ. مثالية للمركبات والمستودعات ومواقع البناء والأعمال الزراعية. ملاحظة: المصدر يذكر ضغطاً أقصى 3.5 بار في موضع واحد من قسم نسخة 220 فولت، بينما يذكر 3 بار في موضع آخر — اعتمدنا 3 بار.",
+     "meta_description": "مضخة نقل وقود كهربائية ذاتية التحضير 12 فولت و24 فولت و220 فولت، مع عداد وقود، تدفق حتى 60 لتراً في الدقيقة.",
+     "meta_keywords": "مضخة وقود، مضخة نقل ديزل، مضخة 220 فولت، مضخة 12 فولت، عداد وقود",
+     "meta_title": "مضخة نقل وقود كهربائية 12 فولت و24 فولت و220 فولت مع عداد",
+     "name": "مضخة نقل وقود كهربائية 12 فولت و24 فولت و220 فولت",
+     "short_description": "مضخة نقل وقود كهربائية ذاتية التحضير 12 فولت و24 فولت و220 فولت، مع عداد وقود وتدفق حتى 60 لتراً في الدقيقة."
+    },
+    "en": {
+     "description": "Self-priming electric fuel transfer pump, available in three versions: 220 V, 12 V and 24 V, for diesel, kerosene and petrol, with a built-in fuel meter. 220 V version: 550 W power, 60 litres per minute flow and maximum working pressure 50 psi, that is 3 bar. 12 V version: 150 W power, 40 litres per minute flow and maximum working pressure 30 psi, that is 2 bar. 24 V version: 200 W power, 60 litres per minute flow and maximum working pressure 40 psi, that is 2.8 bar. All versions come with a 2 m suction hose, a 4 m outlet hose and a 2 m power cable, with a meter showing a 4-digit subtotal and an 8-digit total, an IP55 motor with a sealed on and off switch and an integrated bypass system. Body in polypropylene, Viton seals and stainless steel internal metal parts. Ideal for vehicles, depots, construction sites and farm work. Note: the source states a maximum pressure of 3.5 bar in one place in the 220 V section, and 3 bar in another — we have used 3 bar.",
+     "meta_description": "Self-priming electric fuel transfer pump 12V, 24V and 220V, with fuel meter, flow up to 60 litres per minute.",
+     "meta_keywords": "fuel pump, diesel transfer pump, 220V pump, 12V pump, fuel meter",
+     "meta_title": "Electric Fuel Transfer Pump 12V, 24V and 220V with Meter",
+     "name": "Electric Fuel Transfer Pump 12V, 24V and 220V",
+     "short_description": "Self-priming electric fuel transfer pump, 12 V, 24 V and 220 V, with fuel meter and flow up to 60 litres per minute."
+    },
+    "fr": {
+     "description": "Pompe de transfert de carburant électrique auto-amorçante, disponible en trois versions : 220 V, 12 V et 24 V, pour le diesel, le kérosène et l’essence, avec compteur de carburant intégré. Version 220 V : puissance de 550 W, débit de 60 litres par minute et pression de travail maximale de 50 psi, soit 3 bars. Version 12 V : puissance de 150 W, débit de 40 litres par minute et pression de travail maximale de 30 psi, soit 2 bars. Version 24 V : puissance de 200 W, débit de 60 litres par minute et pression de travail maximale de 40 psi, soit 2,8 bars. Toutes les versions sont livrées avec un tuyau d’aspiration de 2 m, un tuyau de sortie de 4 m et un câble d’alimentation de 2 m, avec un compteur affichant un sous-total à 4 chiffres et un total à 8 chiffres, un moteur IP55 avec interrupteur marche et arrêt scellé et un système de by-pass intégré. Corps en polypropylène, joints en Viton et pièces métalliques internes en acier inoxydable. Idéale pour les véhicules, les entrepôts, les chantiers de construction et les travaux agricoles. Note : la source indique une pression maximale de 3,5 bars à un endroit de la section 220 V, et 3 bars à un autre — nous avons retenu 3 bars.",
+     "meta_description": "Pompe de transfert de carburant électrique auto-amorçante 12V, 24V et 220V, avec compteur de carburant, débit jusqu’à 60 litres par minute.",
+     "meta_keywords": "pompe à carburant, pompe de transfert diesel, pompe 220V, pompe 12V, compteur de carburant",
+     "meta_title": "Pompe de transfert de carburant électrique 12V, 24V et 220V avec compteur",
+     "name": "Pompe de transfert de carburant électrique 12V, 24V et 220V",
+     "short_description": "Pompe de transfert de carburant électrique auto-amorçante 12 V, 24 V et 220 V, avec compteur de carburant et débit jusqu’à 60 litres par minute."
+    }
+   },
+   "sku": "bricolya-101591"
+  },
+  {
+   "bricolya_id": 102700,
+   "locales": {
+    "ar": {
+     "description": "مسدس غراء ساخن بقدرة 40 واط، عملي لأعمال اللصق والإصلاح والتزيين في البيت والورشة. يسخن بسرعة ويلصق مختلف المواد بغراء ساخن قوي، بتصميم مريح وسهل الاستعمال. أداة أساسية للأشغال اليدوية والهوايات والتصليحات السريعة.",
+     "meta_description": "مسدس غراء ساخن بقدرة 40 واط، عملي للصق والإصلاح والتزيين في البيت والورشة.",
+     "meta_keywords": "مسدس غراء، مسدس غراء ساخن، 40 واط، لصق، أشغال يدوية",
+     "meta_title": "مسدس غراء ساخن 40 واط",
+     "name": "مسدس غراء ساخن 40 واط",
+     "short_description": "مسدس غراء ساخن بقدرة 40 واط لأعمال اللصق والإصلاح والتزيين."
+    },
+    "en": {
+     "description": "40 W hot glue gun, handy for gluing, repair and decoration work at home and in the workshop. It heats up quickly and bonds many materials with strong hot glue, in a comfortable, easy-to-use design. An essential tool for crafts, hobbies and quick repairs.",
+     "meta_description": "40 W hot glue gun, handy for gluing, repair and decoration work at home and in the workshop.",
+     "meta_keywords": "glue gun, hot glue gun, 40W, gluing, crafts",
+     "meta_title": "40W Hot Glue Gun",
+     "name": "40W Hot Glue Gun",
+     "short_description": "40 W hot glue gun for gluing, repair and decoration work."
+    },
+    "fr": {
+     "description": "Pistolet à colle chaude de 40 W, pratique pour les travaux de collage, de réparation et de décoration à la maison et à l’atelier. Il chauffe rapidement et colle de nombreux matériaux avec une colle chaude résistante, dans un design confortable et facile à utiliser. Un outil essentiel pour les loisirs créatifs, les hobbies et les réparations rapides.",
+     "meta_description": "Pistolet à colle chaude de 40 W, pratique pour le collage, la réparation et la décoration à la maison et à l’atelier.",
+     "meta_keywords": "pistolet à colle, pistolet à colle chaude, 40W, collage, loisirs créatifs",
+     "meta_title": "Pistolet à colle chaude 40W",
+     "name": "Pistolet à colle chaude 40W",
+     "short_description": "Pistolet à colle chaude de 40 W pour le collage, la réparation et la décoration."
+    }
+   },
+   "sku": "bricolya-102700"
+  },
+  {
+   "bricolya_id": 102701,
+   "locales": {
+    "ar": {
+     "description": "مسدس غراء ساخن بقدرة 80 واط، عملي لأعمال اللصق والإصلاح والتزيين في البيت والورشة. قدرة أعلى من نسخة 40 واط لتسخين أسرع وتدفق غراء أكبر في الأعمال المكثفة، ويلصق مختلف المواد بغراء ساخن قوي، بتصميم مريح وسهل الاستعمال. أداة أساسية للأشغال اليدوية والهوايات والتصليحات السريعة.",
+     "meta_description": "مسدس غراء ساخن بقدرة 80 واط، عملي للصق والإصلاح والتزيين في البيت والورشة.",
+     "meta_keywords": "مسدس غراء، مسدس غراء ساخن، 80 واط، لصق، أشغال يدوية",
+     "meta_title": "مسدس غراء ساخن 80 واط",
+     "name": "مسدس غراء ساخن 80 واط",
+     "short_description": "مسدس غراء ساخن بقدرة 80 واط لأعمال اللصق والإصلاح والتزيين."
+    },
+    "en": {
+     "description": "80 W hot glue gun, handy for gluing, repair and decoration work at home and in the workshop. Higher power than the 40 W version for faster heating and more glue flow in intensive work, bonding many materials with strong hot glue, in a comfortable, easy-to-use design. An essential tool for crafts, hobbies and quick repairs.",
+     "meta_description": "80 W hot glue gun, handy for gluing, repair and decoration work at home and in the workshop.",
+     "meta_keywords": "glue gun, hot glue gun, 80W, gluing, crafts",
+     "meta_title": "80W Hot Glue Gun",
+     "name": "80W Hot Glue Gun",
+     "short_description": "80 W hot glue gun for gluing, repair and decoration work."
+    },
+    "fr": {
+     "description": "Pistolet à colle chaude de 80 W, pratique pour les travaux de collage, de réparation et de décoration à la maison et à l’atelier. Puissance supérieure à la version 40 W pour un chauffage plus rapide et un débit de colle plus important dans les travaux intensifs, il colle de nombreux matériaux avec une colle chaude résistante, dans un design confortable et facile à utiliser. Un outil essentiel pour les loisirs créatifs, les hobbies et les réparations rapides.",
+     "meta_description": "Pistolet à colle chaude de 80 W, pratique pour le collage, la réparation et la décoration à la maison et à l’atelier.",
+     "meta_keywords": "pistolet à colle, pistolet à colle chaude, 80W, collage, loisirs créatifs",
+     "meta_title": "Pistolet à colle chaude 80W",
+     "name": "Pistolet à colle chaude 80W",
+     "short_description": "Pistolet à colle chaude de 80 W pour le collage, la réparation et la décoration."
+    }
+   },
+   "sku": "bricolya-102701"
+  },
+  {
+   "bricolya_id": 102711,
+   "locales": {
+    "ar": {
+     "description": "قفل فولاذي بأسطوانة مقاس 50 مم، قوي ومتين لحماية الأبواب والخزائن والصناديق والشبكات. جسم من الفولاذ يقاوم القطع والصدمات، مع آلية قفل موثوقة وسهلة الاستعمال. حل أمان عملي للاستعمال اليومي في البيت والورشة والمستودع.",
+     "meta_description": "قفل فولاذي بأسطوانة مقاس 50 مم، قوي ومتين لحماية الأبواب والخزائن والصناديق.",
+     "meta_keywords": "قفل، قفل فولاذي، قفل 50 مم، أمان، قفل أسطوانة",
+     "meta_title": "قفل فولاذي بأسطوانة 50 مم",
+     "name": "قفل فولاذي بأسطوانة 50 مم",
+     "short_description": "قفل فولاذي بأسطوانة مقاس 50 مم لحماية الأبواب والخزائن والصناديق."
+    },
+    "en": {
+     "description": "Steel barrel padlock, 50 mm, strong and durable to protect doors, lockers, boxes and gates. A steel body that resists cutting and shocks, with a reliable, easy-to-use locking mechanism. A practical security solution for everyday use at home, in the workshop and in the warehouse.",
+     "meta_description": "Steel barrel padlock 50 mm, strong and durable to protect doors, lockers and boxes.",
+     "meta_keywords": "padlock, steel padlock, 50 mm padlock, security, barrel padlock",
+     "meta_title": "Steel Barrel Padlock 50 mm",
+     "name": "Steel Barrel Padlock 50 mm",
+     "short_description": "Steel barrel padlock, 50 mm, to protect doors, lockers and boxes."
+    },
+    "fr": {
+     "description": "Cadenas à canon en acier de 50 mm, solide et durable pour protéger portes, casiers, coffres et grilles. Corps en acier qui résiste à la coupe et aux chocs, avec un mécanisme de fermeture fiable et facile à utiliser. Une solution de sécurité pratique pour un usage quotidien à la maison, à l’atelier et à l’entrepôt.",
+     "meta_description": "Cadenas à canon en acier de 50 mm, solide et durable pour protéger portes, casiers et coffres.",
+     "meta_keywords": "cadenas, cadenas en acier, cadenas 50 mm, sécurité, cadenas à canon",
+     "meta_title": "Cadenas à canon en acier 50 mm",
+     "name": "Cadenas à canon en acier 50 mm",
+     "short_description": "Cadenas à canon en acier de 50 mm pour protéger portes, casiers et coffres."
+    }
+   },
+   "sku": "bricolya-102711"
+  },
+  {
+   "bricolya_id": 102712,
+   "locales": {
+    "ar": {
+     "description": "قفل فولاذي بأسطوانة مقاس 63 مم، قوي ومتين لحماية الأبواب والخزائن والصناديق والشبكات. جسم من الفولاذ يقاوم القطع والصدمات، مع آلية قفل موثوقة وسهلة الاستعمال. حجم أكبر من نسخة 50 مم لأمان أقوى في الاستعمالات التي تتطلب حماية أكبر. حل أمان عملي للاستعمال اليومي في البيت والورشة والمستودع.",
+     "meta_description": "قفل فولاذي بأسطوانة مقاس 63 مم، قوي ومتين لحماية الأبواب والخزائن والصناديق.",
+     "meta_keywords": "قفل، قفل فولاذي، قفل 63 مم، أمان، قفل أسطوانة",
+     "meta_title": "قفل فولاذي بأسطوانة 63 مم",
+     "name": "قفل فولاذي بأسطوانة 63 مم",
+     "short_description": "قفل فولاذي بأسطوانة مقاس 63 مم لحماية الأبواب والخزائن والصناديق."
+    },
+    "en": {
+     "description": "Steel barrel padlock, 63 mm, strong and durable to protect doors, lockers, boxes and gates. A steel body that resists cutting and shocks, with a reliable, easy-to-use locking mechanism. Larger than the 50 mm version for stronger security where more protection is needed. A practical security solution for everyday use at home, in the workshop and in the warehouse.",
+     "meta_description": "Steel barrel padlock 63 mm, strong and durable to protect doors, lockers and boxes.",
+     "meta_keywords": "padlock, steel padlock, 63 mm padlock, security, barrel padlock",
+     "meta_title": "Steel Barrel Padlock 63 mm",
+     "name": "Steel Barrel Padlock 63 mm",
+     "short_description": "Steel barrel padlock, 63 mm, to protect doors, lockers and boxes."
+    },
+    "fr": {
+     "description": "Cadenas à canon en acier de 63 mm, solide et durable pour protéger portes, casiers, coffres et grilles. Corps en acier qui résiste à la coupe et aux chocs, avec un mécanisme de fermeture fiable et facile à utiliser. Plus grand que la version 50 mm pour une sécurité renforcée là où une protection plus importante est nécessaire. Une solution de sécurité pratique pour un usage quotidien à la maison, à l’atelier et à l’entrepôt.",
+     "meta_description": "Cadenas à canon en acier de 63 mm, solide et durable pour protéger portes, casiers et coffres.",
+     "meta_keywords": "cadenas, cadenas en acier, cadenas 63 mm, sécurité, cadenas à canon",
+     "meta_title": "Cadenas à canon en acier 63 mm",
+     "name": "Cadenas à canon en acier 63 mm",
+     "short_description": "Cadenas à canon en acier de 63 mm pour protéger portes, casiers et coffres."
+    }
+   },
+   "sku": "bricolya-102712"
+  },
+  {
+   "bricolya_id": 102713,
+   "locales": {
+    "ar": {
+     "description": "قفل فولاذي بأسطوانة مقاس 75 مم، قوي ومتين لحماية الأبواب والخزائن والصناديق والشبكات. جسم من الفولاذ يقاوم القطع والصدمات، مع آلية قفل موثوقة وسهلة الاستعمال. أكبر حجم في السلسلة لأمان أقوى في الاستعمالات التي تتطلب حماية أكبر. حل أمان عملي للاستعمال اليومي في البيت والورشة والمستودع.",
+     "meta_description": "قفل فولاذي بأسطوانة مقاس 75 مم، قوي ومتين لحماية الأبواب والخزائن والصناديق.",
+     "meta_keywords": "قفل، قفل فولاذي، قفل 75 مم، أمان، قفل أسطوانة",
+     "meta_title": "قفل فولاذي بأسطوانة 75 مم",
+     "name": "قفل فولاذي بأسطوانة 75 مم",
+     "short_description": "قفل فولاذي بأسطوانة مقاس 75 مم لحماية الأبواب والخزائن والصناديق."
+    },
+    "en": {
+     "description": "Steel barrel padlock, 75 mm, strong and durable to protect doors, lockers, boxes and gates. A steel body that resists cutting and shocks, with a reliable, easy-to-use locking mechanism. The largest size in the range for stronger security where more protection is needed. A practical security solution for everyday use at home, in the workshop and in the warehouse.",
+     "meta_description": "Steel barrel padlock 75 mm, strong and durable to protect doors, lockers and boxes.",
+     "meta_keywords": "padlock, steel padlock, 75 mm padlock, security, barrel padlock",
+     "meta_title": "Steel Barrel Padlock 75 mm",
+     "name": "Steel Barrel Padlock 75 mm",
+     "short_description": "Steel barrel padlock, 75 mm, to protect doors, lockers and boxes."
+    },
+    "fr": {
+     "description": "Cadenas à canon en acier de 75 mm, solide et durable pour protéger portes, casiers, coffres et grilles. Corps en acier qui résiste à la coupe et aux chocs, avec un mécanisme de fermeture fiable et facile à utiliser. La plus grande taille de la gamme pour une sécurité renforcée là où une protection plus importante est nécessaire. Une solution de sécurité pratique pour un usage quotidien à la maison, à l’atelier et à l’entrepôt.",
+     "meta_description": "Cadenas à canon en acier de 75 mm, solide et durable pour protéger portes, casiers et coffres.",
+     "meta_keywords": "cadenas, cadenas en acier, cadenas 75 mm, sécurité, cadenas à canon",
+     "meta_title": "Cadenas à canon en acier 75 mm",
+     "name": "Cadenas à canon en acier 75 mm",
+     "short_description": "Cadenas à canon en acier de 75 mm pour protéger portes, casiers et coffres."
+    }
+   },
+   "sku": "bricolya-102713"
+  },
+  {
+   "bricolya_id": 102730,
+   "locales": {
+    "ar": {
+     "description": "جهاز تحكم عن بعد لجهاز EcoFlow DELTA Pro (المرجع 5004901001)، مريح وبديهي للتحكم الدقيق في وظائف جهازك عن بعد. أزرار بديهية تتيح الوصول السهل لمختلف الوظائف، مع مدى واسع للتحكم العملي حتى من بعيد، وشاشة LCD مدمجة تعرض بوضوح المعلومات والإعدادات المختارة. تصميم مريح يضمن إمساكاً مريحاً للاستعمال الطويل، ومتوافق مع عدة موديلات من أجهزة DELTA Pro. مصنوع من مواد عالية الجودة ليتحمل الاستعمال اليومي بمتانة وموثوقية. الإكسسوار المثالي لتعظيم كفاءة جهاز DELTA Pro وسهولة إدارته في البيت أو العمل.",
+     "meta_description": "جهاز تحكم عن بعد لجهاز EcoFlow DELTA Pro، المرجع 5004901001، مع شاشة LCD ومدى واسع وتصميم مريح.",
+     "meta_keywords": "جهاز تحكم عن بعد، EcoFlow DELTA Pro، تحكم DELTA Pro، 5004901001، إكسسوار EcoFlow",
+     "meta_title": "جهاز تحكم عن بعد لجهاز EcoFlow DELTA Pro 5004901001",
+     "name": "جهاز تحكم عن بعد لجهاز EcoFlow DELTA Pro 5004901001",
+     "short_description": "جهاز تحكم عن بعد لجهاز EcoFlow DELTA Pro، مع شاشة LCD ومدى واسع وتصميم مريح."
+    },
+    "en": {
+     "description": "Remote control for the EcoFlow DELTA Pro (reference 5004901001), ergonomic and intuitive for precise, practical control of your DELTA Pro functions from a distance. Intuitive controls give easy access to the various functions, with an extended range for practical control even from far away, and a built-in LCD screen that clearly displays the relevant information and selected settings. Ergonomic design for a comfortable grip during long use, and compatible with several DELTA Pro models. Made from high-quality materials to withstand daily use with durability and reliability. The ideal accessory to maximise the efficiency of your DELTA Pro and make it easier to manage at home or at work.",
+     "meta_description": "Remote control for EcoFlow DELTA Pro, reference 5004901001, with LCD screen, extended range and ergonomic design.",
+     "meta_keywords": "remote control, EcoFlow DELTA Pro, DELTA Pro remote, 5004901001, EcoFlow accessory",
+     "meta_title": "Remote Control for EcoFlow DELTA Pro 5004901001",
+     "name": "Remote Control for EcoFlow DELTA Pro 5004901001",
+     "short_description": "Remote control for EcoFlow DELTA Pro, with LCD screen, extended range and ergonomic design."
+    },
+    "fr": {
+     "description": "Télécommande pour EcoFlow DELTA Pro (référence 5004901001), ergonomique et intuitive pour un contrôle précis et pratique des fonctions de votre appareil à distance. Commandes intuitives offrant un accès facile aux différentes fonctionnalités, avec une portée étendue pour un contrôle pratique même à distance, et un écran LCD intégré qui affiche clairement les informations pertinentes et les réglages sélectionnés. Design ergonomique pour une prise en main confortable lors d’une utilisation prolongée, et compatible avec plusieurs modèles d’appareils DELTA Pro. Fabriquée avec des matériaux de haute qualité pour résister à une utilisation quotidienne avec durabilité et fiabilité. L’accessoire idéal pour maximiser l’efficacité de votre DELTA Pro et faciliter sa gestion à la maison ou au travail.",
+     "meta_description": "Télécommande pour EcoFlow DELTA Pro, référence 5004901001, avec écran LCD, portée étendue et design ergonomique.",
+     "meta_keywords": "télécommande, EcoFlow DELTA Pro, télécommande DELTA Pro, 5004901001, accessoire EcoFlow",
+     "meta_title": "Télécommande pour EcoFlow DELTA Pro 5004901001",
+     "name": "Télécommande pour EcoFlow DELTA Pro 5004901001",
+     "short_description": "Télécommande pour EcoFlow DELTA Pro, avec écran LCD, portée étendue et design ergonomique."
+    }
+   },
+   "sku": "bricolya-102730"
+  },
+  {
+   "bricolya_id": 102741,
+   "locales": {
+    "ar": {
+     "description": "كابل بطارية لنظام EcoFlow PowerKit، يضمن اتصالاً موثوقاً بين البطارية وPowerKit لنقل طاقة مستقر ومستمر. مصنوع من مواد عالية الجودة تقاوم التآكل اليومي والظروف البيئية المختلفة، وخفيف ومرن لتركيب سهل وسريع. نوع الكابل XT150 وطوله 0.50 متر، ومتوافق مع محطة DELTA Pro. عنصر أساسي لضمان تغذية كهربائية موثوقة في الاستعمالات المنزلية والصناعية والطارئة. المرجع: 5008004007. ملاحظة: عنوان الوصف في المصدر يذكر المرجع 5000078004، بينما الاسم يذكر 5008004007 — اعتمدنا مرجع الاسم.",
+     "meta_description": "كابل بطارية EcoFlow PowerKit نوع XT150 بطول 0.50 متر، متوافق مع محطة DELTA Pro، لاتصال موثوق بين البطارية وPowerKit.",
+     "meta_keywords": "كابل بطارية، EcoFlow PowerKit، كابل XT150، DELTA Pro، إكسسوار EcoFlow",
+     "meta_title": "كابل بطارية لنظام EcoFlow PowerKit 5008004007",
+     "name": "كابل بطارية لنظام EcoFlow PowerKit 5008004007",
+     "short_description": "كابل بطارية لنظام EcoFlow PowerKit، نوع XT150 بطول 0.50 متر، متوافق مع محطة DELTA Pro."
+    },
+    "en": {
+     "description": "Battery cable for the EcoFlow PowerKit system, ensuring a reliable connection between the battery and the PowerKit for stable, continuous power transmission. Made from high-quality materials that resist daily wear and varied environmental conditions, light and flexible for easy, quick installation. Cable type XT150, length 0.50 m, compatible with the DELTA Pro power station. An essential component for reliable power supply in domestic, industrial and emergency applications. Reference: 5008004007. Note: the description header in the source mentions reference 5000078004, while the name mentions 5008004007 — we have used the name reference.",
+     "meta_description": "EcoFlow PowerKit battery cable, XT150 type, 0.50 m long, compatible with the DELTA Pro power station, for a reliable battery to PowerKit connection.",
+     "meta_keywords": "battery cable, EcoFlow PowerKit, XT150 cable, DELTA Pro, EcoFlow accessory",
+     "meta_title": "Battery Cable for EcoFlow PowerKit 5008004007",
+     "name": "Battery Cable for EcoFlow PowerKit 5008004007",
+     "short_description": "Battery cable for the EcoFlow PowerKit system, XT150 type, 0.50 m long, compatible with the DELTA Pro station."
+    },
+    "fr": {
+     "description": "Câble de batterie pour le système EcoFlow PowerKit, assurant une connexion fiable entre la batterie et le PowerKit pour une transmission d’énergie stable et continue. Fabriqué à partir de matériaux de haute qualité qui résistent à l’usure quotidienne et aux conditions environnementales variées, léger et flexible pour une installation facile et rapide. Type de câble XT150, longueur de 0,50 m, compatible avec la station électrique DELTA Pro. Un composant essentiel pour garantir une alimentation électrique fiable dans les applications domestiques, industrielles ou de secours. Référence : 5008004007. Note : l’en-tête de la description dans la source mentionne la référence 5000078004, alors que le nom mentionne 5008004007 — nous avons retenu la référence du nom.",
+     "meta_description": "Câble de batterie EcoFlow PowerKit, type XT150, longueur 0,50 m, compatible avec la station DELTA Pro, pour une connexion fiable entre batterie et PowerKit.",
+     "meta_keywords": "câble de batterie, EcoFlow PowerKit, câble XT150, DELTA Pro, accessoire EcoFlow",
+     "meta_title": "Câble de batterie pour EcoFlow PowerKit 5008004007",
+     "name": "Câble de batterie pour EcoFlow PowerKit 5008004007",
+     "short_description": "Câble de batterie pour le système EcoFlow PowerKit, type XT150, longueur 0,50 m, compatible avec la station DELTA Pro."
+    }
+   },
+   "sku": "bricolya-102741"
+  },
+  {
+   "bricolya_id": 102743,
+   "locales": {
+    "ar": {
+     "description": "كابل شمسي لنظام EcoFlow Power Hub (المرجع 5008004052)، يضمن اتصالاً موثوقاً وفعالاً بين Power Hub والألواح الشمسية لتحسين جمع الطاقة الشمسية ونقلها. مصنوع من مواد عالية الجودة مقاومة للعوامل الجوية والأشعة فوق البنفسجية ودرجات الحرارة القصوى، مع موصلات محكمة تمنع تسرب الماء وتحمي نظامك حتى في الأحوال الجوية الصعبة. خفيف ومرن وسهل التركيب، ومتوافق مع مجموعة من الألواح الشمسية وأجهزة Power Hub، لدمج سهل في مختلف تركيبات الأنظمة الكهروضوئية. عنصر أساسي لأداء موثوق ومستمر لنظامك الشمسي في البيت أو العمل.",
+     "meta_description": "كابل شمسي لنظام EcoFlow Power Hub، المرجع 5008004052، موصلات محكمة ومقاوم للعوامل الجوية والأشعة فوق البنفسجية.",
+     "meta_keywords": "كابل شمسي، EcoFlow Power Hub، كابل ألواح شمسية، 5008004052، إكسسوار EcoFlow",
+     "meta_title": "كابل شمسي لنظام EcoFlow Power Hub 5008004052",
+     "name": "كابل شمسي لنظام EcoFlow Power Hub 5008004052",
+     "short_description": "كابل شمسي لنظام EcoFlow Power Hub، موصلات محكمة ومقاوم للعوامل الجوية والأشعة فوق البنفسجية."
+    },
+    "en": {
+     "description": "Solar cable for the EcoFlow Power Hub system (reference 5008004052), ensuring a reliable, efficient connection between the Power Hub and the solar panels to optimise the collection and transmission of solar energy. Made from high-quality materials resistant to weather, UV rays and extreme temperatures, with sealed connectors that prevent water ingress and protect your system even in difficult weather conditions. Light, flexible and easy to install, and compatible with a range of solar panels and Power Hub devices, for easy integration into many photovoltaic system configurations. An essential component for reliable, lasting performance of your solar system at home or at work.",
+     "meta_description": "Solar cable for EcoFlow Power Hub system, reference 5008004052, sealed connectors, resistant to weather and UV rays.",
+     "meta_keywords": "solar cable, EcoFlow Power Hub, solar panel cable, 5008004052, EcoFlow accessory",
+     "meta_title": "Solar Cable for EcoFlow Power Hub 5008004052",
+     "name": "Solar Cable for EcoFlow Power Hub 5008004052",
+     "short_description": "Solar cable for the EcoFlow Power Hub system, sealed connectors, resistant to weather and UV rays."
+    },
+    "fr": {
+     "description": "Câble solaire pour le système EcoFlow Power Hub (référence 5008004052), assurant une connexion fiable et efficace entre le Power Hub et les panneaux solaires pour optimiser la collecte et la transmission de l’énergie solaire. Fabriqué avec des matériaux de haute qualité résistants aux intempéries, aux UV et aux températures extrêmes, avec des connecteurs étanches qui empêchent les infiltrations d’eau et protègent votre système même dans des conditions météorologiques difficiles. Léger, souple et facile à installer, et compatible avec une gamme de panneaux solaires et de dispositifs Power Hub, pour une intégration facile dans de nombreuses configurations de systèmes photovoltaïques. Un composant essentiel pour une performance fiable et durable de votre système solaire à la maison ou au travail.",
+     "meta_description": "Câble solaire pour le système EcoFlow Power Hub, référence 5008004052, connecteurs étanches, résistant aux intempéries et aux UV.",
+     "meta_keywords": "câble solaire, EcoFlow Power Hub, câble panneaux solaires, 5008004052, accessoire EcoFlow",
+     "meta_title": "Câble solaire pour EcoFlow Power Hub 5008004052",
+     "name": "Câble solaire pour EcoFlow Power Hub 5008004052",
+     "short_description": "Câble solaire pour le système EcoFlow Power Hub, connecteurs étanches, résistant aux intempéries et aux UV."
+    }
+   },
+   "sku": "bricolya-102743"
+  },
+  {
+   "bricolya_id": 102745,
+   "locales": {
+    "ar": {
+     "description": "كابل Infinity من EcoFlow يربط Power Hub بلوحة المنزل الذكي Smart Home Panel (المرجع 5008004055)، لاتصال مستقر وآمن بين جهاز إدارة الطاقة المركزي ولوحة التحكم في المنزل الذكي. يضمن نقل بيانات سريعاً وفعالاً للتحكم في الوقت الحقيقي والاستجابة السريعة للأوامر، مع حماية ضد الارتفاعات المفاجئة للجهد والدوائر القصيرة. حسب المصدر، يربط أيضاً DELTA Pro ثانية بلوحة المنزل الذكي، ويدعم التحكم المتقدم عبر تطبيق EcoFlow، مع شحن سريع بدخل 3400 واط وتغذية خارج الشبكة. خفيف ومرن وسهل التركيب، ومصنوع من مواد عالية الجودة لمتانة طويلة الأمد. عنصر أساسي لأتمتة الإضاءة والتدفئة والأمان وغيرها من وظائف المنزل الذكي.",
+     "meta_description": "كابل Infinity من EcoFlow يربط Power Hub بلوحة المنزل الذكي Smart Home Panel، المرجع 5008004055، مع تحكم عبر تطبيق EcoFlow.",
+     "meta_keywords": "كابل Infinity، EcoFlow Power Hub، Smart Home Panel، منزل ذكي، 5008004055",
+     "meta_title": "كابل Infinity من EcoFlow يربط Power Hub بلوحة المنزل الذكي Smart Home Panel 5008004055",
+     "name": "كابل Infinity من EcoFlow يربط Power Hub بلوحة المنزل الذكي Smart Home Panel 5008004055",
+     "short_description": "كابل Infinity من EcoFlow يربط Power Hub بلوحة المنزل الذكي Smart Home Panel، مع تحكم عبر تطبيق EcoFlow."
+    },
+    "en": {
+     "description": "EcoFlow Infinity cable connecting the Power Hub to the Smart Home Panel (reference 5008004055), for a stable, secure connection between the central energy management device and the smart home control panel. It ensures fast, efficient data transmission for real-time control and quick responses to commands, with protection against voltage surges and short circuits. According to the source, it also connects a second DELTA Pro to the Smart Home Panel, supports advanced control via the EcoFlow app, with fast charging at a 3400 W input and off-grid power. Light, flexible and easy to install, made from high-quality materials for long-lasting durability. An essential component for automating lighting, heating, security and other smart home functions.",
+     "meta_description": "EcoFlow Infinity cable connecting the Power Hub to the Smart Home Panel, reference 5008004055, with control via the EcoFlow app.",
+     "meta_keywords": "Infinity cable, EcoFlow Power Hub, Smart Home Panel, smart home, 5008004055",
+     "meta_title": "EcoFlow Infinity Cable from Power Hub to Smart Home Panel 5008004055",
+     "name": "EcoFlow Infinity Cable from Power Hub to Smart Home Panel 5008004055",
+     "short_description": "EcoFlow Infinity cable connecting the Power Hub to the Smart Home Panel, with control via the EcoFlow app."
+    },
+    "fr": {
+     "description": "Câble Infinity d’EcoFlow reliant le Power Hub au Smart Home Panel (référence 5008004055), pour une connexion stable et sécurisée entre le dispositif central de gestion de l’énergie et le panneau de contrôle de la maison intelligente. Il assure une transmission de données rapide et efficace pour un contrôle en temps réel et des réponses rapides aux commandes, avec une protection contre les surtensions et les courts-circuits. Selon la source, il relie aussi une deuxième DELTA Pro au Smart Home Panel, prend en charge le contrôle avancé via l’application EcoFlow, avec une recharge rapide à une entrée de 3400 W et une alimentation hors réseau. Léger, flexible et facile à installer, fabriqué avec des matériaux de haute qualité pour une durabilité à long terme. Un composant essentiel pour automatiser l’éclairage, le chauffage, la sécurité et d’autres fonctions de la maison intelligente.",
+     "meta_description": "Câble Infinity d’EcoFlow reliant le Power Hub au Smart Home Panel, référence 5008004055, avec contrôle via l’application EcoFlow.",
+     "meta_keywords": "câble Infinity, EcoFlow Power Hub, Smart Home Panel, maison intelligente, 5008004055",
+     "meta_title": "Câble Infinity EcoFlow du Power Hub vers le Smart Home Panel 5008004055",
+     "name": "Câble Infinity EcoFlow du Power Hub vers le Smart Home Panel 5008004055",
+     "short_description": "Câble Infinity d’EcoFlow reliant le Power Hub au Smart Home Panel, avec contrôle via l’application EcoFlow."
+    }
+   },
+   "sku": "bricolya-102745"
+  },
+  {
+   "bricolya_id": 102749,
+   "locales": {
+    "ar": {
+     "description": "كابل تمديد شمسي بطول 3 أمتار بموصلات MC4 قياسية (المرجع 5008004038)، لتمديد الوصلات بين الألواح الشمسية ومنظمات الشحن والمحولات والبطاريات. يأتي بكابل موجب (أحمر) وسالب (أسود)، ويتصل بالكابل المرفق مع بطارية EcoFlow بطول 3.5 أمتار ليصبح الطول الإجمالي 6.5 أمتار. موصلات MC4 آمنة ومحكمة تحمي النظام من تسرب الماء والدوائر القصيرة، والكابل مصنوع من مواد متينة مقاومة للأشعة فوق البنفسجية والرطوبة ودرجات الحرارة القصوى. خفيف ومرن وسهل التركيب، ومتوافق مع جميع بطاريات EcoFlow وجميع الألواح الشمسية، ومناسب للتركيبات السكنية والتجارية والصناعية.",
+     "meta_description": "كابل تمديد شمسي بطول 3 أمتار بموصلات MC4، المرجع 5008004038، متوافق مع جميع بطاريات EcoFlow والألواح الشمسية.",
+     "meta_keywords": "كابل تمديد شمسي، كابل MC4، كابل 3 متر، EcoFlow، 5008004038",
+     "meta_title": "كابل تمديد شمسي 3 أمتار MC4 من EcoFlow 5008004038",
+     "name": "كابل تمديد شمسي 3 أمتار MC4 من EcoFlow 5008004038",
+     "short_description": "كابل تمديد شمسي بطول 3 أمتار بموصلات MC4، متوافق مع جميع بطاريات EcoFlow والألواح الشمسية."
+    },
+    "en": {
+     "description": "3-metre solar extension cable with standard MC4 connectors (reference 5008004038), to extend connections between solar panels, charge controllers, inverters and batteries. It comes with a positive (red) and a negative (black) cable, and connects to the 3.5 m cable supplied with the EcoFlow battery, making a total length of 6.5 metres. Secure, sealed MC4 connectors protect the system against water ingress and short circuits, and the cable is made from durable materials resistant to UV rays, humidity and extreme temperatures. Light, flexible and easy to install, compatible with all EcoFlow batteries and all solar panels, and suitable for residential, commercial and industrial installations.",
+     "meta_description": "3 m solar extension cable with MC4 connectors, reference 5008004038, compatible with all EcoFlow batteries and solar panels.",
+     "meta_keywords": "solar extension cable, MC4 cable, 3 m cable, EcoFlow, 5008004038",
+     "meta_title": "EcoFlow 3 m Solar Extension Cable MC4 5008004038",
+     "name": "EcoFlow 3 m Solar Extension Cable MC4 5008004038",
+     "short_description": "3-metre solar extension cable with MC4 connectors, compatible with all EcoFlow batteries and solar panels."
+    },
+    "fr": {
+     "description": "Câble d’extension solaire de 3 mètres avec connecteurs MC4 standard (référence 5008004038), pour étendre les connexions entre les panneaux solaires, les régulateurs de charge, les onduleurs et les batteries. Il comprend un câble positif (rouge) et négatif (noir), et se branche sur le câble de 3,5 m fourni avec la batterie EcoFlow, pour une longueur totale de 6,5 mètres. Des connecteurs MC4 sécurisés et étanches protègent le système contre les infiltrations d’eau et les courts-circuits, et le câble est fabriqué dans des matériaux durables résistants aux UV, à l’humidité et aux températures extrêmes. Léger et souple, facile à installer, compatible avec toutes les batteries EcoFlow et tous les panneaux solaires, et adapté aux installations résidentielles, commerciales et industrielles.",
+     "meta_description": "Câble d’extension solaire de 3 m avec connecteurs MC4, référence 5008004038, compatible avec toutes les batteries EcoFlow et les panneaux solaires.",
+     "meta_keywords": "câble d’extension solaire, câble MC4, câble 3 m, EcoFlow, 5008004038",
+     "meta_title": "Câble d’extension solaire EcoFlow 3 m MC4 5008004038",
+     "name": "Câble d’extension solaire EcoFlow 3 m MC4 5008004038",
+     "short_description": "Câble d’extension solaire de 3 m avec connecteurs MC4, compatible avec toutes les batteries EcoFlow et les panneaux solaires."
+    }
+   },
+   "sku": "bricolya-102749"
+  },
+  {
+   "bricolya_id": 102752,
+   "locales": {
+    "ar": {
+     "description": "كابل بطول 3.5 أمتار من MC4 إلى XT60 (المرجع 5008004042)، لربط الألواح الشمسية المزودة بموصلات MC4 بأنظمة تخزين الطاقة أو الأجهزة التي تستخدم موصلات XT60. موصلات MC4 وXT60 معايير صناعية معروفة بموثوقيتها وسهولة استعمالها، وتضمن اتصالاً مستقراً وآمناً لنقل طاقة فعال. مصنوع من مواد عالية الجودة لموصلية كهربائية مثالية ومتانة طويلة الأمد، ومصمم لمقاومة العوامل الجوية والظروف البيئية الصعبة، مما يجعله مناسباً للتركيبات الخارجية. تصميم توصيل مباشر لتركيب بسيط وسريع، ومناسب للاستعمال المنزلي والمهني لدمج الألواح الشمسية في مختلف الأنظمة الكهربائية.",
+     "meta_description": "كابل بطول 3.5 أمتار من MC4 إلى XT60، المرجع 5008004042، لربط الألواح الشمسية بأنظمة تخزين الطاقة والأجهزة.",
+     "meta_keywords": "كابل MC4 إلى XT60، كابل شمسي 3.5 متر، EcoFlow، 5008004042، كابل ألواح شمسية",
+     "meta_title": "كابل 3.5 أمتار MC4 إلى XT60 من EcoFlow 5008004042",
+     "name": "كابل 3.5 أمتار MC4 إلى XT60 من EcoFlow 5008004042",
+     "short_description": "كابل بطول 3.5 أمتار من MC4 إلى XT60 لربط الألواح الشمسية بأنظمة تخزين الطاقة والأجهزة."
+    },
+    "en": {
+     "description": "3.5-metre cable from MC4 to XT60 (reference 5008004042), to connect solar panels fitted with MC4 connectors to energy storage systems or devices using XT60 connectors. MC4 and XT60 connectors are industry standards known for their reliability and ease of use, ensuring a stable, secure connection for efficient power transmission. Made from high-quality materials for optimal electrical conductivity and long-lasting durability, and designed to withstand weather and harsh environmental conditions, making it ideal for outdoor installations. Plug-and-play design for simple, quick installation, suitable for domestic and professional use to integrate solar panels into many electrical systems.",
+     "meta_description": "3.5 m cable from MC4 to XT60, reference 5008004042, to connect solar panels to energy storage systems and devices.",
+     "meta_keywords": "MC4 to XT60 cable, 3.5 m solar cable, EcoFlow, 5008004042, solar panel cable",
+     "meta_title": "EcoFlow 3.5 m Cable MC4 to XT60 5008004042",
+     "name": "EcoFlow 3.5 m Cable MC4 to XT60 5008004042",
+     "short_description": "3.5-metre cable from MC4 to XT60 to connect solar panels to energy storage systems and devices."
+    },
+    "fr": {
+     "description": "Câble de 3,5 mètres de MC4 vers XT60 (référence 5008004042), pour relier les panneaux solaires équipés de connecteurs MC4 aux systèmes de stockage d’énergie ou aux appareils utilisant des connecteurs XT60. Les connecteurs MC4 et XT60 sont des normes de l’industrie connues pour leur fiabilité et leur facilité d’utilisation, assurant une connexion stable et sécurisée pour une transmission d’énergie efficace. Fabriqué avec des matériaux de haute qualité pour une conductivité électrique optimale et une durabilité à long terme, et conçu pour résister aux intempéries et aux conditions environnementales difficiles, ce qui en fait un choix idéal pour les installations en extérieur. Conception plug-and-play pour une installation simple et rapide, adapté à un usage domestique ou professionnel pour intégrer les panneaux solaires dans de nombreux systèmes électriques.",
+     "meta_description": "Câble de 3,5 m de MC4 vers XT60, référence 5008004042, pour relier les panneaux solaires aux systèmes de stockage d’énergie et aux appareils.",
+     "meta_keywords": "câble MC4 vers XT60, câble solaire 3,5 m, EcoFlow, 5008004042, câble panneaux solaires",
+     "meta_title": "Câble EcoFlow 3,5 m MC4 vers XT60 5008004042",
+     "name": "Câble EcoFlow 3,5 m MC4 vers XT60 5008004042",
+     "short_description": "Câble de 3,5 m de MC4 vers XT60 pour relier les panneaux solaires aux systèmes de stockage d’énergie et aux appareils."
+    }
+   },
+   "sku": "bricolya-102752"
+  },
+  {
+   "bricolya_id": 102904,
+   "locales": {
+    "ar": {
+     "description": "ضاغط هواء صامت POWER موديل 13605 بقدرة محرك 4.6 حصان وخزان سعة 100 لتر، لمهام هواء مضغوط مكثفة في الاستعمالات الصناعية والمنزلية. يعمل بجهد 220–240 فولت وتردد 50/60 هرتز، وبسرعة بلا حمل 2800 دورة في الدقيقة، وضغط أقصى 8 بار، مناسب لنفخ الإطارات وأعمال الطلاء والتسمير وغيرها. تصميمه الصامت يقلل الإزعاج الصوتي لبيئة عمل أكثر راحة، مع سعة خزان كبيرة توفر احتياطي هواء وفيراً. يأتي مع ضمان 6 أشهر.",
+     "meta_description": "ضاغط هواء صامت POWER موديل 13605 بقدرة 4.6 حصان وخزان 100 لتر، ضغط أقصى 8 بار، ضمان 6 أشهر.",
+     "meta_keywords": "ضاغط هواء صامت، POWER 13605، ضاغط 100 لتر، 4.6 حصان، ضاغط هواء",
+     "meta_title": "ضاغط هواء صامت POWER موديل 13605 بقدرة 4.6 حصان وخزان 100 لتر",
+     "name": "ضاغط هواء صامت POWER موديل 13605 بقدرة 4.6 حصان وخزان 100 لتر",
+     "short_description": "ضاغط هواء صامت POWER موديل 13605 بقدرة 4.6 حصان وخزان 100 لتر، ضغط أقصى 8 بار."
+    },
+    "en": {
+     "description": "POWER 13605 silent air compressor with a 4.6 HP motor and a 100-litre tank, for intensive compressed-air tasks in industrial and domestic use. It runs on 220–240 V and 50/60 Hz, with a no-load speed of 2800 rpm and a maximum pressure of 8 bar, suitable for inflating tyres, painting, nailing and more. Its silent design reduces noise disturbance for a more comfortable working environment, with a large tank capacity providing a generous air reserve. Supplied with a 6-month warranty.",
+     "meta_description": "POWER 13605 silent air compressor, 4.6 HP motor, 100 L tank, maximum pressure 8 bar, 6-month warranty.",
+     "meta_keywords": "silent air compressor, POWER 13605, 100L compressor, 4.6 HP, air compressor",
+     "meta_title": "POWER 13605 Silent Air Compressor 4.6 HP 100 L Tank",
+     "name": "POWER 13605 Silent Air Compressor 4.6 HP 100 L Tank",
+     "short_description": "POWER 13605 silent air compressor, 4.6 HP motor and 100-litre tank, maximum pressure 8 bar."
+    },
+    "fr": {
+     "description": "Compresseur d’air silencieux POWER modèle 13605 avec un moteur de 4,6 HP et un réservoir de 100 litres, pour des tâches d’air comprimé intensives en usage industriel et domestique. Il fonctionne en 220–240 V et 50/60 Hz, avec une vitesse à vide de 2800 tr/min et une pression maximale de 8 bars, adapté au gonflage des pneus, aux travaux de peinture, au clouage et plus encore. Sa conception silencieuse réduit les nuisances sonores pour un environnement de travail plus agréable, avec une grande capacité de réservoir offrant une réserve d’air généreuse. Livré avec une garantie de 6 mois.",
+     "meta_description": "Compresseur d’air silencieux POWER modèle 13605, moteur 4,6 HP, réservoir 100 L, pression maximale 8 bars, garantie 6 mois.",
+     "meta_keywords": "compresseur d’air silencieux, POWER 13605, compresseur 100L, 4,6 HP, compresseur d’air",
+     "meta_title": "Compresseur d’air silencieux POWER 13605 4,6 HP réservoir 100 L",
+     "name": "Compresseur d’air silencieux POWER 13605 4,6 HP réservoir 100 L",
+     "short_description": "Compresseur d’air silencieux POWER 13605, moteur 4,6 HP et réservoir de 100 litres, pression maximale 8 bars."
+    }
+   },
+   "sku": "bricolya-102904"
+  },
+  {
+   "bricolya_id": 103018,
+   "locales": {
+    "ar": {
+     "description": "بطارية إضافية ذكية EcoFlow لمحطة DELTA Pro، تضاعف أو تضاعف ثلاث مرات سعة DELTA Pro لتصل إلى 7.2 كيلوواط ساعة أو 10.8 كيلوواط ساعة، لتوفير عدة أيام من الاستقلالية لأجهزتك الأساسية. تستفيد من جميع طرق شحن DELTA Pro، بما في ذلك الشحن المتعدد MultiCharge بقدرة 6500 واط، فتشحن في أي وقت وأي مكان ما دامت متصلة بـ DELTA Pro، وتشحن وتفرغ معها بتناغم مع الحفاظ على نفس مستوى البطارية في الوحدتين. شاشة LCD مضيئة في الواجهة تعرض الإخراج والدخل والشحن المتبقي والوقت المتبقي، ويمكن متابعة كل هذه المعلومات أيضاً عبر تطبيق EcoFlow. ملاحظة: قائمة محتويات العلبة في المصدر فارغة.",
+     "meta_description": "بطارية إضافية ذكية EcoFlow لمحطة DELTA Pro، ترفع السعة إلى 7.2 أو 10.8 كيلوواط ساعة، شحن متعدد 6500 واط وشاشة LCD.",
+     "meta_keywords": "بطارية إضافية، EcoFlow DELTA Pro، بطارية DELTA Pro، Smart Extra Battery، بطارية محطة طاقة",
+     "meta_title": "بطارية إضافية ذكية EcoFlow لمحطة DELTA Pro",
+     "name": "بطارية إضافية ذكية EcoFlow لمحطة DELTA Pro",
+     "short_description": "بطارية إضافية ذكية EcoFlow لمحطة DELTA Pro، ترفع السعة إلى 7.2 أو 10.8 كيلوواط ساعة، مع شاشة LCD."
+    },
+    "en": {
+     "description": "EcoFlow Smart Extra Battery for the DELTA Pro power station, doubling or tripling the DELTA Pro capacity to reach 7.2 kWh or 10.8 kWh, giving several days of autonomy for your essential devices. It benefits from all DELTA Pro charging methods, including 6500 W MultiCharge, so you can charge at any time and anywhere as long as the extra battery is connected to the DELTA Pro, and the two charge and discharge in unison, keeping the same battery level on both units. A bright LCD screen on the front shows output, input, remaining charge and remaining time, and the EcoFlow app can also give you all this information and more. Note: the box contents list in the source is empty.",
+     "meta_description": "EcoFlow Smart Extra Battery for DELTA Pro station, raises capacity to 7.2 or 10.8 kWh, 6500 W MultiCharge, LCD screen.",
+     "meta_keywords": "extra battery, EcoFlow DELTA Pro, DELTA Pro battery, Smart Extra Battery, power station battery",
+     "meta_title": "EcoFlow Smart Extra Battery for DELTA Pro",
+     "name": "EcoFlow Smart Extra Battery for DELTA Pro",
+     "short_description": "EcoFlow Smart Extra Battery for DELTA Pro, raises capacity to 7.2 or 10.8 kWh, with LCD screen."
+    },
+    "fr": {
+     "description": "Batterie supplémentaire intelligente EcoFlow pour la station DELTA Pro, doublant ou triplant la capacité de la DELTA Pro pour atteindre 7,2 kWh ou 10,8 kWh, offrant plusieurs jours d’autonomie pour vos appareils essentiels. Elle bénéficie de toutes les méthodes de charge de la DELTA Pro, y compris la MultiCharge de 6500 W, pour charger à tout moment et en tout lieu tant que la batterie supplémentaire est connectée à la DELTA Pro, et les deux se chargent et se déchargent à l’unisson, en conservant le même niveau de batterie sur les deux unités. Un écran LCD lumineux sur le devant de l’appareil affiche la sortie, l’entrée, la charge restante et le temps restant, et l’application EcoFlow peut aussi vous donner toutes ces informations et bien plus encore. Note : la liste du contenu de la boîte dans la source est vide.",
+     "meta_description": "Batterie supplémentaire intelligente EcoFlow pour la station DELTA Pro, capacité jusqu’à 7,2 ou 10,8 kWh, MultiCharge 6500 W, écran LCD.",
+     "meta_keywords": "batterie supplémentaire, EcoFlow DELTA Pro, batterie DELTA Pro, Smart Extra Battery, batterie station électrique",
+     "meta_title": "Batterie supplémentaire intelligente EcoFlow pour DELTA Pro",
+     "name": "Batterie supplémentaire intelligente EcoFlow pour DELTA Pro",
+     "short_description": "Batterie supplémentaire intelligente EcoFlow pour DELTA Pro, capacité jusqu’à 7,2 ou 10,8 kWh, avec écran LCD."
+    }
+   },
+   "sku": "bricolya-103018"
+  },
+  {
+   "bricolya_id": 103066,
+   "locales": {
+    "ar": {
+     "description": "لوح شمسي محمول قابل للطي من EcoFlow بقدرة 400 واط، مثالي للبيت والتخييم والحياة خارج الشبكة. خلايا سيليكون أحادية البلورة بكفاءة تحويل 23 بالمئة، لشحن محطتك الكهربائية المحمولة أسرع. حقيبة الحماية تطوى لتصبح حاملاً ثابتاً قابلاً للتعديل من 40 إلى 80 درجة لالتقاط أكبر قدر من أشعة الشمس. مصنوع من طبقات EVA قابلة للطي وألياف زجاجية متينة، ويزن 16 كغ فقط مع حزام حمل مدمج. كل خلية مغطاة بطبقة ETFE تحمي من الحطام والغبار والماء، مع حماية IP68 للاستعمال الآمن في جميع الأحوال الجوية. يأتي مع حقيبة الحماية والحامل، واللوح الشمسي، و4 مشابك، ودليل الاستعمال وبطاقة الضمان، وكابل شحن شمسي. ملاحظة: جدول المواصفات في المصدر فارغ.",
+     "meta_description": "لوح شمسي محمول قابل للطي EcoFlow بقدرة 400 واط، كفاءة 23 بالمئة، وزن 16 كغ، حماية IP68، مع حقيبة وحامل.",
+     "meta_keywords": "لوح شمسي محمول، EcoFlow 400W، لوح شمسي قابل للطي، طاقة شمسية، IP68",
+     "meta_title": "لوح شمسي محمول قابل للطي EcoFlow بقدرة 400 واط",
+     "name": "لوح شمسي محمول قابل للطي EcoFlow بقدرة 400 واط",
+     "short_description": "لوح شمسي محمول قابل للطي EcoFlow بقدرة 400 واط، كفاءة 23 بالمئة، وزن 16 كغ وحماية IP68."
+    },
+    "en": {
+     "description": "EcoFlow 400 W foldable portable solar panel, perfect for home, camping and off-grid life. Monocrystalline silicon cells with 23 percent conversion efficiency, to recharge your portable power station even faster. The protective case folds into a stable stand adjustable from 40 to 80 degrees, letting the panel capture the most sunlight. Made from foldable EVA layers and durable fibreglass, weighing only 16 kg with an integrated carry strap. Each cell is covered with an ETFE film protecting against debris, dirt and water, with IP68 protection for safe use in all weather. Supplied with the protective case and stand, the solar panel, 4 carabiners, a user manual and warranty card, and a solar charging cable. Note: the specification table in the source is empty.",
+     "meta_description": "EcoFlow 400 W foldable portable solar panel, 23 percent efficiency, 16 kg weight, IP68 protection, with case and stand.",
+     "meta_keywords": "portable solar panel, EcoFlow 400W, foldable solar panel, solar energy, IP68",
+     "meta_title": "EcoFlow 400W Foldable Portable Solar Panel",
+     "name": "EcoFlow 400W Foldable Portable Solar Panel",
+     "short_description": "EcoFlow 400 W foldable portable solar panel, 23 percent efficiency, 16 kg weight and IP68 protection."
+    },
+    "fr": {
+     "description": "Panneau solaire portable pliable EcoFlow de 400 W, parfait pour la maison, le camping et la vie hors réseau. Cellules en silicium monocristallin avec un taux d’efficacité de conversion de 23 pour cent, pour recharger votre station électrique portable encore plus rapidement. L’étui de protection se replie en un support stable réglable de 40 à 80 degrés, permettant au panneau de capter le plus de rayons. Fabriqué à partir de couches d’EVA pliable et de fibre de verre durable, il ne pèse que 16 kg avec une bandoulière intégrée. Chaque cellule est recouverte d’un film ETFE protégeant contre les débris, la saleté et l’eau, avec un indice d’étanchéité IP68 pour une utilisation en toute sécurité par tous les temps. Livré avec l’étui de protection et le support, le panneau solaire, 4 mousquetons, un manuel d’utilisation et une carte de garantie, et un câble de charge solaire. Note : le tableau des spécifications dans la source est vide.",
+     "meta_description": "Panneau solaire portable pliable EcoFlow 400 W, efficacité 23 pour cent, poids 16 kg, protection IP68, avec étui et support.",
+     "meta_keywords": "panneau solaire portable, EcoFlow 400W, panneau solaire pliable, énergie solaire, IP68",
+     "meta_title": "Panneau solaire portable pliable EcoFlow 400W",
+     "name": "Panneau solaire portable pliable EcoFlow 400W",
+     "short_description": "Panneau solaire portable pliable EcoFlow 400 W, efficacité 23 pour cent, poids 16 kg et protection IP68."
+    }
+   },
+   "sku": "bricolya-103066"
+  },
+  {
+   "bricolya_id": 103067,
+   "locales": {
+    "ar": {
+     "description": "لوح شمسي محمول مزدوج الوجه من EcoFlow بقدرة 220 واط، بتصميم اثنين في واحد: وجه رئيسي بقدرة 220 واط ووجه خلفي بقدرة 155 واط للضوء المحيط، لالتقاط حتى ربع إضافي من الطاقة الشمسية وشحن محطتك الكهربائية المحمولة أسرع. سطح زجاج مقوى عاكس يمكن أن يزيد مكسب الطاقة أكثر، وتصميم زجاج مقوى رقيق يجعله أقوى بخمس مرات من الألواح المقارنة ويتحمل حرارة حتى 149 درجة مئوية. أصغر بحوالي عُشر من الألواح المقارنة بقدرة 220 واط، ومدمج ومحمول مع حقيبة نقل خاصة تتحول إلى حامل عند الوصول للحصول على تعريض مثالي للشمس. مقاوم تماماً للماء والغبار بمعيار IP68 للحماية في جميع الأحوال الجوية، وتبديد حراري جانبي خلفي أكبر بأربع مرات من الألواح القياسية. يأتي مع حقيبة الحماية والحامل، واللوح الشمسي، و4 مشابك، ودليل الاستعمال وبطاقة الضمان، وكابل شحن شمسي، ووحدة تحكم إخراج MC4.",
+     "meta_description": "لوح شمسي محمول مزدوج الوجه EcoFlow بقدرة 220 واط، وجه خلفي 155 واط، زجاج مقوى، حماية IP68، مع حقيبة وحامل.",
+     "meta_keywords": "لوح شمسي محمول، EcoFlow 220W، لوح شمسي مزدوج الوجه، طاقة شمسية، IP68",
+     "meta_title": "لوح شمسي محمول مزدوج الوجه EcoFlow بقدرة 220 واط",
+     "name": "لوح شمسي محمول مزدوج الوجه EcoFlow بقدرة 220 واط",
+     "short_description": "لوح شمسي محمول مزدوج الوجه EcoFlow بقدرة 220 واط، مع وجه خلفي 155 واط وزجاج مقوى وحماية IP68."
+    },
+    "en": {
+     "description": "EcoFlow 220 W bifacial portable solar panel, two-in-one design: a 220 W main side and a 155 W rear side for ambient light, capturing up to a quarter more solar energy and charging your portable power station even faster. A reflective tempered glass surface can increase the energy gain further, and the thin tempered glass design makes it five times more resistant than comparable panels and able to withstand heat up to 149 degrees C. About a tenth smaller than comparable 220 W panels, compact and portable with its own carry case that unfolds into a stand on arrival for perfect sun exposure. Completely waterproof and dustproof with IP68 protection for all weather, and four times more rear-side heat dissipation than standard panels. Supplied with the protective case and stand, the solar panel, 4 carabiners, a user manual and warranty card, a solar charging cable and an MC4 output controller.",
+     "meta_description": "EcoFlow 220 W bifacial portable solar panel, 155 W rear side, tempered glass, IP68 protection, with case and stand.",
+     "meta_keywords": "portable solar panel, EcoFlow 220W, bifacial solar panel, solar energy, IP68",
+     "meta_title": "EcoFlow 220W Bifacial Portable Solar Panel",
+     "name": "EcoFlow 220W Bifacial Portable Solar Panel",
+     "short_description": "EcoFlow 220 W bifacial portable solar panel, 155 W rear side, tempered glass and IP68 protection."
+    },
+    "fr": {
+     "description": "Panneau solaire portable bifacial EcoFlow de 220 W, conception deux en un : un côté principal de 220 W et un côté arrière de 155 W pour la lumière ambiante, pour capturer jusqu’à un quart d’énergie solaire supplémentaire et charger votre station électrique portable encore plus rapidement. Une surface en verre trempé réfléchissante peut encore augmenter le gain d’énergie, et sa conception fine en verre trempé le rend cinq fois plus résistant que les panneaux comparables et capable de supporter une chaleur jusqu’à 149 degrés C. Environ un dixième plus petit que les panneaux comparables de 220 W, compact et portable avec son propre étui de transport qui se déplie en support à l’arrivée pour une exposition parfaite au soleil. Complètement étanche à l’eau et à la poussière avec un indice IP68 pour tous les temps, et une dissipation thermique latérale arrière quatre fois supérieure à celle des panneaux standards. Livré avec l’étui de protection et le support, le panneau solaire, 4 mousquetons, un manuel d’utilisation et une carte de garantie, un câble de charge solaire et un contrôleur de sortie MC4.",
+     "meta_description": "Panneau solaire portable bifacial EcoFlow 220 W, côté arrière 155 W, verre trempé, protection IP68, avec étui et support.",
+     "meta_keywords": "panneau solaire portable, EcoFlow 220W, panneau solaire bifacial, énergie solaire, IP68",
+     "meta_title": "Panneau solaire portable bifacial EcoFlow 220W",
+     "name": "Panneau solaire portable bifacial EcoFlow 220W",
+     "short_description": "Panneau solaire portable bifacial EcoFlow 220 W, côté arrière 155 W, verre trempé et protection IP68."
+    }
+   },
+   "sku": "bricolya-103067"
+  },
+  {
+   "bricolya_id": 103069,
+   "locales": {
+    "ar": {
+     "description": "لوح شمسي محمول من EcoFlow بقدرة 110 واط، خفيف وأصغر بحوالي عُشر من الألواح المحمولة المماثلة، مع معدل تحويل 22–23 بالمئة لشحن أسرع أينما كنت. خلايا سيليكون أحادية البلورة، وجهد دائرة مفتوحة 21.8 فولت (جهد عند أقصى قدرة 18.4 فولت)، وتيار قصر 6.5 أمبير (تيار عند أقصى قدرة 6.0 أمبير). حقيبة تتحول إلى حامل لفتح اللوح وضبطه على الزاوية الصحيحة لأقصى تغطية شمسية. مقاوم للماء والغبار بمعيار IP68، مختبر في ظروف مخبرية خاضعة للرقابة حتى عمق متر واحد لمدة 72 ساعة كحد أقصى، ومصنوع من مركب عالي المقاومة يتحمل الصدمات. الأبعاد مفتوحاً 178.5 × 42.0 × 2.5 سم، ومطوياً 42.0 × 48.0 × 2.5 سم، والوزن 4 كغ، ودرجة حرارة التشغيل والتخزين من -20 إلى 85 درجة مئوية. يأتي مع اللوح الشمسي 110 واط، وحقيبة اللوح، وكابل شحن شمسي إلى XT60، ودليل الاستعمال.",
+     "meta_description": "لوح شمسي محمول EcoFlow بقدرة 110 واط، كفاءة 22–23 بالمئة، وزن 4 كغ، حماية IP68، مع حقيبة وحامل وكابل XT60.",
+     "meta_keywords": "لوح شمسي محمول، EcoFlow 110W، لوح شمسي قابل للطي، طاقة شمسية، IP68",
+     "meta_title": "لوح شمسي محمول EcoFlow بقدرة 110 واط",
+     "name": "لوح شمسي محمول EcoFlow بقدرة 110 واط",
+     "short_description": "لوح شمسي محمول EcoFlow بقدرة 110 واط، كفاءة 22–23 بالمئة، وزن 4 كغ وحماية IP68."
+    },
+    "en": {
+     "description": "EcoFlow 110 W portable solar panel, light and about a tenth smaller than similar portable panels, with a 22–23 percent conversion rate for faster charging wherever you are. Monocrystalline silicon cells, open circuit voltage 21.8 V (voltage at maximum power 18.4 V), short-circuit current 6.5 A (current at maximum power 6.0 A). A case that doubles as a stand to open the panel and adjust it to the right angle for maximum sun coverage. Waterproof and dustproof with IP68 protection, tested in controlled laboratory conditions down to a maximum depth of 1 metre for up to 72 hours, and built from a high-strength composite that takes knocks. Dimensions unfolded 178.5 × 42.0 × 2.5 cm, folded 42.0 × 48.0 × 2.5 cm, weight 4 kg, operating and storage temperature from -20 to 85 degrees C. Supplied with the 110 W solar panel, a panel bag, a solar charging cable to XT60 and a user manual.",
+     "meta_description": "EcoFlow 110 W portable solar panel, 22–23 percent efficiency, 4 kg weight, IP68 protection, with bag, stand and XT60 cable.",
+     "meta_keywords": "portable solar panel, EcoFlow 110W, foldable solar panel, solar energy, IP68",
+     "meta_title": "EcoFlow 110W Portable Solar Panel",
+     "name": "EcoFlow 110W Portable Solar Panel",
+     "short_description": "EcoFlow 110 W portable solar panel, 22–23 percent efficiency, 4 kg weight and IP68 protection."
+    },
+    "fr": {
+     "description": "Panneau solaire portable EcoFlow de 110 W, léger et environ un dixième plus petit que les panneaux portables similaires, avec un taux de conversion de 22 à 23 pour cent pour une charge plus rapide où que vous soyez. Cellules en silicium monocristallin, tension de circuit ouvert de 21,8 V (tension au point de puissance maximale de 18,4 V), intensité en court-circuit de 6,5 A (intensité au point de puissance maximale de 6,0 A). Un étui qui sert aussi de support pour ouvrir le panneau et l’ajuster au bon angle pour une couverture solaire maximale. Imperméable et résistant avec une certification IP68, testé dans des conditions de laboratoire contrôlées jusqu’à une profondeur maximale de 1 mètre pendant 72 heures maximum, et construit avec un composite à haute résistance qui supporte les chocs. Dimensions déplié 178,5 × 42,0 × 2,5 cm, plié 42,0 × 48,0 × 2,5 cm, poids 4 kg, température de fonctionnement et de stockage de -20 à 85 degrés C. Livré avec le panneau solaire 110 W, un sac pour panneau solaire, un câble de charge solaire vers XT60 et un manuel d’utilisation.",
+     "meta_description": "Panneau solaire portable EcoFlow 110 W, rendement 22–23 pour cent, poids 4 kg, protection IP68, avec sac, support et câble XT60.",
+     "meta_keywords": "panneau solaire portable, EcoFlow 110W, panneau solaire pliable, énergie solaire, IP68",
+     "meta_title": "Panneau solaire portable EcoFlow 110W",
+     "name": "Panneau solaire portable EcoFlow 110W",
+     "short_description": "Panneau solaire portable EcoFlow 110 W, rendement 22–23 pour cent, poids 4 kg et protection IP68."
+    }
+   },
+   "sku": "bricolya-103069"
+  },
+  {
+   "bricolya_id": 103095,
+   "locales": {
+    "ar": {
+     "description": "لوح شمسي محمول من EcoFlow بقدرة 160 واط، قابل للطي ومدمج، بوزن 7 كغ فقط. افتح اللوح وابدأ التقاط الطاقة الشمسية في ثوانٍ، في التخييم أو الأنشطة الخارجية. خلايا سيليكون أحادية البلورة بكفاءة تحويل 21–22 بالمئة، مع خوارزمية MPPT في محطة EcoFlow الكهربائية لأداء أفضل في الطقس البارد والغائم. مقاوم للغبار والماء بمعيار IP68 بفضل تصميم أحادي الكتلة، مع طبقة ETFE تحمي من الأشعة فوق البنفسجية وتطيل عمر المنتج. حقيبة النقل تحمي اللوح أثناء النقل وتتحول إلى حامل لتوجيهه حسب الشمس، ويمكن توصيل عدة ألواح معاً على التوالي أو التوازي لشحن أسرع. يأتي مع حقيبة الحماية والحامل، واللوح الشمسي، و4 مشابك، ودليل الاستعمال وبطاقة الضمان، وكابل شحن شمسي، ووحدة تحكم إخراج MC4.",
+     "meta_description": "لوح شمسي محمول EcoFlow بقدرة 160 واط، قابل للطي، وزن 7 كغ، كفاءة 21–22 بالمئة، حماية IP68، مع حقيبة وحامل.",
+     "meta_keywords": "لوح شمسي محمول، EcoFlow 160W، لوح شمسي قابل للطي، طاقة شمسية، IP68",
+     "meta_title": "لوح شمسي محمول EcoFlow بقدرة 160 واط",
+     "name": "لوح شمسي محمول EcoFlow بقدرة 160 واط",
+     "short_description": "لوح شمسي محمول EcoFlow بقدرة 160 واط، قابل للطي، وزن 7 كغ وكفاءة 21–22 بالمئة."
+    },
+    "en": {
+     "description": "EcoFlow 160 W portable solar panel, foldable and compact, weighing only 7 kg. Whether camping or enjoying outdoor activities, unfold the panel and start capturing solar energy in seconds. Premium monocrystalline silicon cells with 21–22 percent conversion efficiency, and the EcoFlow power station MPPT algorithm for better performance in cold and cloudy weather. Dust and water resistant with IP68 protection thanks to its one-piece design, with an ETFE film that protects against UV rays and extends the product's life. The carry case protects the panel during transport and doubles as a stand to angle it towards the sun, and several panels can be connected in series or in parallel for faster charging. Supplied with the protective case and stand, the solar panel, 4 carabiners, a user manual and warranty card, a solar charging cable and an MC4 output controller.",
+     "meta_description": "EcoFlow 160 W portable solar panel, foldable, 7 kg weight, 21–22 percent efficiency, IP68 protection, with case and stand.",
+     "meta_keywords": "portable solar panel, EcoFlow 160W, foldable solar panel, solar energy, IP68",
+     "meta_title": "EcoFlow 160W Portable Solar Panel",
+     "name": "EcoFlow 160W Portable Solar Panel",
+     "short_description": "EcoFlow 160 W portable solar panel, foldable, 7 kg weight and 21–22 percent efficiency."
+    },
+    "fr": {
+     "description": "Panneau solaire portable EcoFlow de 160 W, pliable et compact, pour un poids de seulement 7 kg. Que ce soit en camping ou pendant vos activités en plein air, dépliez le panneau solaire et commencez à capter l’énergie solaire en quelques secondes. Cellules en silicium monocristallin de qualité supérieure avec un rendement de conversion de 21 à 22 pour cent, et l’algorithme MPPT de la station électrique EcoFlow pour de meilleures performances par temps froid et nuageux. Résistant à la poussière et à l’eau avec un indice IP68, grâce à sa conception monobloc homogène, avec un film ETFE qui offre une protection contre les rayons ultraviolets et prolonge la durée de vie du produit. La mallette de transport protège le panneau pendant le transport et sert aussi de support pour l’orienter selon l’ensoleillement, et plusieurs panneaux peuvent être reliés en série ou en parallèle pour une recharge plus rapide. Livré avec la mallette de protection et le support, le panneau solaire, 4 mousquetons, un manuel d’utilisation et une carte de garantie, un câble de charge solaire et un contrôleur de sortie MC4.",
+     "meta_description": "Panneau solaire portable EcoFlow 160 W, pliable, poids 7 kg, rendement 21–22 pour cent, protection IP68, avec mallette et support.",
+     "meta_keywords": "panneau solaire portable, EcoFlow 160W, panneau solaire pliable, énergie solaire, IP68",
+     "meta_title": "Panneau solaire portable EcoFlow 160W",
+     "name": "Panneau solaire portable EcoFlow 160W",
+     "short_description": "Panneau solaire portable EcoFlow 160 W, pliable, poids 7 kg et rendement 21–22 pour cent."
+    }
+   },
+   "sku": "bricolya-103095"
+  },
+  {
+   "bricolya_id": 103141,
+   "locales": {
+    "ar": {
+     "description": "لوح شمسي صلب من EcoFlow بقدرة 400 واط، بخلايا سيليكون أحادية البلورة بكفاءة 23 بالمئة لشحن أسرع من الألواح المماثلة، مع خوارزمية MPPT مدمجة تحسن إنتاجك الشمسي. مصمم للخارج: حماية IP68 وإطار ألمنيوم متين مقاوم للتآكل، يتحمل رياحاً حتى 209 كم في الساعة وثلجاً حتى 551 كغ للمتر المربع. مناسب للتركيبات خارج الشبكة وعلى الشبكة: يخزن الطاقة تحسباً للانقطاعات، ويقلل فواتير الكهرباء، ويغذي منزلاً خارج الشبكة. متوافق عالمياً مع موصل شمسي شامل، ويمكن استعماله حتى مع نظام طاقة 48 فولت الحالي، ويتضمن كابل شحن بطول 300 مم لتثبيت عدة ألواح معاً وتعظيم الإدخال الشمسي. يأتي مع اللوح الشمسي الصلب 400 واط ودليل الاستعمال وبطاقة الضمان.",
+     "meta_description": "لوح شمسي صلب EcoFlow بقدرة 400 واط، كفاءة 23 بالمئة، حماية IP68، إطار ألمنيوم، يتحمل رياحاً حتى 209 كم في الساعة.",
+     "meta_keywords": "لوح شمسي صلب، EcoFlow 400W، لوح شمسي 400 واط، طاقة شمسية، IP68",
+     "meta_title": "لوح شمسي صلب EcoFlow بقدرة 400 واط",
+     "name": "لوح شمسي صلب EcoFlow بقدرة 400 واط",
+     "short_description": "لوح شمسي صلب EcoFlow بقدرة 400 واط، كفاءة 23 بالمئة وحماية IP68 وإطار ألمنيوم متين."
+    },
+    "en": {
+     "description": "EcoFlow 400 W rigid solar panel, made from highly efficient monocrystalline silicon cells with 23 percent efficiency for faster charging than similar panels, with an integrated MPPT algorithm that optimises your solar production. Built for outdoors: IP68 protection and a robust anti-corrosion aluminium frame, it can withstand winds up to 209 km/h and up to 551 kg of snow per square metre. Useful for off-grid and on-grid installations alike: it stores energy in case of outages, reduces electricity bills and powers an off-grid home. Universally compatible with an all-in-one solar connector, you can even use it with your existing 48 V power system, and the 400 W panel includes a 300 mm charging cable giving enough space to mount several panels and maximise solar input. Supplied with the 400 W rigid solar panel, a user manual and a warranty card.",
+     "meta_description": "EcoFlow 400 W rigid solar panel, 23 percent efficiency, IP68 protection, aluminium frame, withstands winds up to 209 km/h.",
+     "meta_keywords": "rigid solar panel, EcoFlow 400W, 400W solar panel, solar energy, IP68",
+     "meta_title": "EcoFlow 400W Rigid Solar Panel",
+     "name": "EcoFlow 400W Rigid Solar Panel",
+     "short_description": "EcoFlow 400 W rigid solar panel, 23 percent efficiency, IP68 protection and robust aluminium frame."
+    },
+    "fr": {
+     "description": "Panneau solaire rigide EcoFlow de 400 W, fabriqué à partir de cellules en silicium monocristallin extrêmement efficaces avec un rendement de 23 pour cent pour un chargement plus rapide que les panneaux similaires, avec un algorithme MPPT intégré qui optimise votre production solaire. Conçu pour l’extérieur : indice d’étanchéité IP68 et cadre en aluminium robuste anti-corrosion, il peut résister à un vent atteignant 209 km/h et à jusqu’à 551 kg de neige par mètre carré. Utile aussi bien pour les installations hors réseau que sur réseau : il permet de stocker de l’énergie en prévision des pannes, de réduire les factures d’électricité et d’alimenter un foyer hors du réseau. Compatibilité universelle avec un connecteur solaire tout compris, vous pouvez même l’utiliser avec votre système d’alimentation 48 V existant, et le panneau de 400 W comprend un câble de charge de 300 mm qui vous offre suffisamment d’espace pour monter plusieurs panneaux et maximiser l’apport solaire. Livré avec un panneau solaire rigide 400 W, un manuel d’utilisation et une carte de garantie.",
+     "meta_description": "Panneau solaire rigide EcoFlow 400 W, rendement 23 pour cent, protection IP68, cadre en aluminium, résiste à un vent de 209 km/h.",
+     "meta_keywords": "panneau solaire rigide, EcoFlow 400W, panneau solaire 400W, énergie solaire, IP68",
+     "meta_title": "Panneau solaire rigide EcoFlow 400W",
+     "name": "Panneau solaire rigide EcoFlow 400W",
+     "short_description": "Panneau solaire rigide EcoFlow 400 W, rendement 23 pour cent, protection IP68 et cadre en aluminium robuste."
+    }
+   },
+   "sku": "bricolya-103141"
+  },
+  {
+   "bricolya_id": 103142,
+   "locales": {
+    "ar": {
+     "description": "مكيف وهواء تدفئة محمول EcoFlow WAVE 2 مع بطارية إضافية، مدمج وقوي، يثبت في كل مكان: فان، سيارة، خيمة، كرفان أو غرفة، بدون تركيب. يوفر 5100 وحدة حرارية بريطانية للتبريد و6100 وحدة حرارية بريطانية للتدفئة، لراحة سريعة في مساحة 10 أمتار مكعبة. يعمل بصوت هادئ يصل إلى 44 ديسيبل في وضع النوم، وحتى 8 ساعات في وضع Eco، ويتحكم فيه عبر الواي فاي والبلوتوث من تطبيق EcoFlow. مصنوع بمبرد طبيعي نظيف R290 صديق للبيئة. أربع طرق للتغذية: التيار الكهربائي، وولاعة السيارة، ولوح شمسي EcoFlow، أو بطارية مخصصة قابلة للاستبدال يمكن شحنها عبر محطات DELTA. التصريف ضروري فقط في وضع التدفئة، أو في وضع التبريد عندما تتجاوز الرطوبة 70 بالمئة. ملاحظة: المصدر يذكر تغييراً في درجة الحرارة قدره 10 درجات مئوية في 5 دقائق في موضع، و20 درجة للتبريد و30 درجة للتدفئة في 5 دقائق في موضع آخر — لم نعتمد أياً من الرقمين المتناقضين.",
+     "meta_description": "مكيف وهواء تدفئة محمول EcoFlow WAVE 2 مع بطارية إضافية، 5100 وحدة تبريد و6100 وحدة تدفئة، صوت هادئ 44 ديسيبل، تحكم عبر التطبيق.",
+     "meta_keywords": "مكيف محمول، EcoFlow WAVE 2، تدفئة محمولة، مكيف تخييم، R290",
+     "meta_title": "مكيف وهواء تدفئة محمول EcoFlow WAVE 2 مع بطارية إضافية",
+     "name": "مكيف وهواء تدفئة محمول EcoFlow WAVE 2 مع بطارية إضافية",
+     "short_description": "مكيف وهواء تدفئة محمول EcoFlow WAVE 2 مع بطارية إضافية، 5100 وحدة تبريد و6100 وحدة تدفئة، صوت هادئ 44 ديسيبل."
+    },
+    "en": {
+     "description": "EcoFlow WAVE 2 portable air conditioner and heater with an extra battery, compact and powerful, installable anywhere: van, car, tent, camper or bedroom, with no installation needed. It delivers 5100 BTU of cooling and 6100 BTU of heating, for fast comfort in a 10 cubic metre space. Quiet operation down to 44 dB in sleep mode, up to 8 hours in Eco mode, controlled via WiFi and Bluetooth from the EcoFlow app. Built with R290, a clean, green natural refrigerant. Four power options: mains power, car cigarette lighter, EcoFlow solar panel, or a dedicated replaceable battery that can be recharged via DELTA stations. Drainage is needed only in heating mode, or in cooling mode when humidity is above 70 percent. Note: the source states a temperature change of 10 degrees C in 5 minutes in one place, and a 20 degree cooling drop and 30 degree heating rise in 5 minutes in another — we have used neither of the contradictory figures.",
+     "meta_description": "EcoFlow WAVE 2 portable air conditioner and heater with extra battery, 5100 BTU cooling and 6100 BTU heating, quiet 44 dB, app control.",
+     "meta_keywords": "portable air conditioner, EcoFlow WAVE 2, portable heater, camping air conditioner, R290",
+     "meta_title": "EcoFlow WAVE 2 Portable Air Conditioner and Heater with Extra Battery",
+     "name": "EcoFlow WAVE 2 Portable Air Conditioner and Heater with Extra Battery",
+     "short_description": "EcoFlow WAVE 2 portable air conditioner and heater with extra battery, 5100 BTU cooling and 6100 BTU heating, quiet 44 dB."
+    },
+    "fr": {
+     "description": "Climatiseur et chauffage portable EcoFlow WAVE 2 avec batterie supplémentaire, compact et puissant, installable partout : van, voiture, tente, camping-car ou chambre, sans aucune installation. Il fournit 5100 BTU de refroidissement et 6100 BTU de chauffage, pour un confort rapide dans un espace de 10 mètres cubes. Fonctionnement silencieux jusqu’à 44 dB en mode veille, jusqu’à 8 heures en mode Eco, contrôlé via WiFi et Bluetooth depuis l’application EcoFlow. Conçu avec du R290, un réfrigérant naturel propre et vert. Quatre possibilités d’alimentation : secteur, allume-cigare, panneau solaire EcoFlow ou batterie dédiée remplaçable, rechargeable via les stations DELTA. La vidange est nécessaire uniquement en mode chauffage, ou en mode refroidissement lorsque l’humidité est supérieure à 70 pour cent. Note : la source indique un changement de température de 10 degrés C en 5 minutes à un endroit, et une baisse de 20 degrés pour le refroidissement et une hausse de 30 degrés pour le chauffage en 5 minutes à un autre — nous n’avons retenu aucun des deux chiffres contradictoires.",
+     "meta_description": "Climatiseur et chauffage portable EcoFlow WAVE 2 avec batterie supplémentaire, 5100 BTU de refroidissement et 6100 BTU de chauffage, silencieux 44 dB, contrôle par application.",
+     "meta_keywords": "climatiseur portable, EcoFlow WAVE 2, chauffage portable, climatiseur camping, R290",
+     "meta_title": "Climatiseur et chauffage portable EcoFlow WAVE 2 avec batterie supplémentaire",
+     "name": "Climatiseur et chauffage portable EcoFlow WAVE 2 avec batterie supplémentaire",
+     "short_description": "Climatiseur et chauffage portable EcoFlow WAVE 2 avec batterie supplémentaire, 5100 BTU de refroidissement et 6100 BTU de chauffage, silencieux 44 dB."
+    }
+   },
+   "sku": "bricolya-103142"
+  },
+  {
+   "bricolya_id": 103143,
+   "locales": {
+    "ar": {
+     "description": "محطة شحن كهربائية EcoFlow بقدرة 7.4 كيلوواط تيار متردد EVSE مع موصلين، لشحن سريع وآمن للسيارات الكهربائية في البيت أو العمل أو الأماكن العامة. الموصلان يسمحان بشحن سيارتين في نفس الوقت، مع موصلات Type 2 وكابل بطول 5 أمتار. قدرة الشحن حتى 7.4 كيلوواط، وتيار شحن أقصى 32 أمبير قابل للبرمجة من 6 إلى 32 أمبير، مع برنامج قابل للبرمجة عن بعد وديناميكياً. تصميم متين مقاوم للعوامل الجوية للتركيب الخارجي: حماية IP54 ضد الغبار ورذاذ الماء، ومقاومة صدمات IK10، ودرجة حرارة تشغيل من -25 إلى 55 درجة مئوية. تثبت على الحائط أو على عمود، بأبعاد 19 × 19 × 8.8 سم ووزن 5 كغ، مع كابل مرفق وواجهة سهلة بمؤشرات واضحة لمتابعة حالة الشحن. متوافقة مع مجموعة واسعة من السيارات الكهربائية.",
+     "meta_description": "محطة شحن كهربائية EcoFlow بقدرة 7.4 كيلوواط تيار متردد EVSE مع موصلين Type 2، كابل 5 أمتار، تيار حتى 32 أمبير، حماية IP54.",
+     "meta_keywords": "محطة شحن كهربائية، شاحن سيارة كهربائية، EVSE 7.4kW، Type 2، EcoFlow",
+     "meta_title": "محطة شحن كهربائية EcoFlow بقدرة 7.4 كيلوواط تيار متردد EVSE مع موصلين",
+     "name": "محطة شحن كهربائية EcoFlow بقدرة 7.4 كيلوواط تيار متردد EVSE مع موصلين",
+     "short_description": "محطة شحن كهربائية EcoFlow بقدرة 7.4 كيلوواط تيار متردد EVSE مع موصلين Type 2 وكابل بطول 5 أمتار."
+    },
+    "en": {
+     "description": "EcoFlow 7.4 kW AC EVSE electric vehicle charging station with 2 connectors, for fast, safe charging of electric vehicles at home, at work or in public places. The two connectors allow two vehicles to be charged at the same time, with Type 2 connectors and a 5 m cable. Charging power up to 7.4 kW, maximum charging current 32 A programmable from 6 to 32 A, with remotely and dynamically programmable software. Robust, weather-resistant design for outdoor installation: IP54 protection against dust and water splashes, IK10 impact resistance, and operating temperature from -25 to 55 degrees C. Wall or pillar mounted, dimensions 19 × 19 × 8.8 cm and weight 5 kg, with cable included and a user-friendly interface with clear indicators to monitor the charging status. Compatible with a wide range of electric vehicles.",
+     "meta_description": "EcoFlow 7.4 kW AC EVSE electric vehicle charging station with 2 Type 2 connectors, 5 m cable, current up to 32 A, IP54 protection.",
+     "meta_keywords": "EV charging station, electric car charger, EVSE 7.4kW, Type 2, EcoFlow",
+     "meta_title": "EcoFlow 7.4 kW AC EVSE Electric Vehicle Charging Station with 2 Connectors",
+     "name": "EcoFlow 7.4 kW AC EVSE Electric Vehicle Charging Station with 2 Connectors",
+     "short_description": "EcoFlow 7.4 kW AC EVSE electric vehicle charging station with 2 Type 2 connectors and a 5 m cable."
+    },
+    "fr": {
+     "description": "Borne de recharge électrique EcoFlow 7,4 kW AC EVSE avec 2 connecteurs, pour une recharge rapide et sûre des véhicules électriques à la maison, au travail ou dans les lieux publics. Les 2 connecteurs permettent la recharge simultanée de deux véhicules, avec des connecteurs Type 2 et un câble de 5 m. Puissance de charge jusqu’à 7,4 kW, courant de charge maximal de 32 A programmable de 6 à 32 A, avec un logiciel programmable à distance et dynamiquement. Conception robuste et résistante aux intempéries pour une installation en extérieur : protection IP54 contre la poussière et les projections d’eau, résistance aux chocs IK10, et température de fonctionnement de -25 à 55 degrés C. Montage sur mur ou sur pilier, dimensions 19 × 19 × 8,8 cm et poids 5 kg, avec câble inclus et une interface conviviale avec des indicateurs clairs pour surveiller le statut de la recharge. Compatible avec une grande variété de véhicules électriques.",
+     "meta_description": "Borne de recharge électrique EcoFlow 7,4 kW AC EVSE avec 2 connecteurs Type 2, câble 5 m, courant jusqu’à 32 A, protection IP54.",
+     "meta_keywords": "borne de recharge électrique, chargeur voiture électrique, EVSE 7,4kW, Type 2, EcoFlow",
+     "meta_title": "Borne de recharge électrique EcoFlow 7,4 kW AC EVSE avec 2 connecteurs",
+     "name": "Borne de recharge électrique EcoFlow 7,4 kW AC EVSE avec 2 connecteurs",
+     "short_description": "Borne de recharge électrique EcoFlow 7,4 kW AC EVSE avec 2 connecteurs Type 2 et un câble de 5 m."
+    }
+   },
+   "sku": "bricolya-103143"
+  },
+  {
+   "bricolya_id": 103144,
+   "locales": {
+    "ar": {
+     "description": "محطة شحن كهربائية قياسية EcoFlow بقدرة 7.4 كيلوواط تيار متردد EVSE مع موصلين، لشحن سريع وآمن للسيارات الكهربائية في البيت أو العمل أو الأماكن العامة. الموصلان يسمحان بشحن سيارتين في نفس الوقت، مع موصلات Type 2 وكابل بطول 5 أمتار. قدرة الشحن حتى 7.4 كيلوواط، وتيار شحن أقصى 32 أمبير. تصميم متين مقاوم للعوامل الجوية للتركيب الخارجي: حماية IP54 ضد الغبار ورذاذ الماء، ومقاومة صدمات IK10، ودرجة حرارة تشغيل من -25 إلى 55 درجة مئوية. تثبت على الحائط أو على عمود، بأبعاد 19 × 19 × 8.8 سم ووزن 5 كغ، مع كابل مرفق. متوافقة مع مجموعة واسعة من السيارات الكهربائية. ملاحظة: وصف المصدر لهذا المنتج فارغ؛ المواصفات مأخوذة من النموذج الشقيق غير القياسي 103143 ويجب تأكيدها.",
+     "meta_description": "محطة شحن كهربائية قياسية EcoFlow بقدرة 7.4 كيلوواط تيار متردد EVSE مع موصلين Type 2، كابل 5 أمتار، تيار حتى 32 أمبير.",
+     "meta_keywords": "محطة شحن كهربائية، شاحن سيارة كهربائية، EVSE 7.4kW، Type 2، EcoFlow",
+     "meta_title": "محطة شحن كهربائية قياسية EcoFlow بقدرة 7.4 كيلوواط تيار متردد EVSE مع موصلين",
+     "name": "محطة شحن كهربائية قياسية EcoFlow بقدرة 7.4 كيلوواط تيار متردد EVSE مع موصلين",
+     "short_description": "محطة شحن كهربائية قياسية EcoFlow بقدرة 7.4 كيلوواط تيار متردد EVSE مع موصلين Type 2 وكابل بطول 5 أمتار."
+    },
+    "en": {
+     "description": "EcoFlow standard 7.4 kW AC EVSE electric vehicle charging station with 2 connectors, for fast, safe charging of electric vehicles at home, at work or in public places. The two connectors allow two vehicles to be charged at the same time, with Type 2 connectors and a 5 m cable. Charging power up to 7.4 kW, maximum charging current 32 A. Robust, weather-resistant design for outdoor installation: IP54 protection against dust and water splashes, IK10 impact resistance, and operating temperature from -25 to 55 degrees C. Wall or pillar mounted, dimensions 19 × 19 × 8.8 cm and weight 5 kg, with cable included. Compatible with a wide range of electric vehicles. Note: the source description for this product is empty; the specifications were taken from the sibling non-standard model 103143 and should be confirmed.",
+     "meta_description": "EcoFlow standard 7.4 kW AC EVSE electric vehicle charging station with 2 Type 2 connectors, 5 m cable, current up to 32 A.",
+     "meta_keywords": "EV charging station, electric car charger, EVSE 7.4kW, Type 2, EcoFlow",
+     "meta_title": "EcoFlow Standard 7.4 kW AC EVSE Electric Vehicle Charging Station with 2 Connectors",
+     "name": "EcoFlow Standard 7.4 kW AC EVSE Electric Vehicle Charging Station with 2 Connectors",
+     "short_description": "EcoFlow standard 7.4 kW AC EVSE electric vehicle charging station with 2 Type 2 connectors and a 5 m cable."
+    },
+    "fr": {
+     "description": "Borne de recharge électrique standard EcoFlow 7,4 kW AC EVSE avec 2 connecteurs, pour une recharge rapide et sûre des véhicules électriques à la maison, au travail ou dans les lieux publics. Les 2 connecteurs permettent la recharge simultanée de deux véhicules, avec des connecteurs Type 2 et un câble de 5 m. Puissance de charge jusqu’à 7,4 kW, courant de charge maximal de 32 A. Conception robuste et résistante aux intempéries pour une installation en extérieur : protection IP54 contre la poussière et les projections d’eau, résistance aux chocs IK10, et température de fonctionnement de -25 à 55 degrés C. Montage sur mur ou sur pilier, dimensions 19 × 19 × 8,8 cm et poids 5 kg, avec câble inclus. Compatible avec une grande variété de véhicules électriques. Note : la description source de ce produit est vide ; les spécifications ont été reprises du modèle frère non standard 103143 et doivent être confirmées.",
+     "meta_description": "Borne de recharge électrique standard EcoFlow 7,4 kW AC EVSE avec 2 connecteurs Type 2, câble 5 m, courant jusqu’à 32 A.",
+     "meta_keywords": "borne de recharge électrique, chargeur voiture électrique, EVSE 7,4kW, Type 2, EcoFlow",
+     "meta_title": "Borne de recharge électrique standard EcoFlow 7,4 kW AC EVSE avec 2 connecteurs",
+     "name": "Borne de recharge électrique standard EcoFlow 7,4 kW AC EVSE avec 2 connecteurs",
+     "short_description": "Borne de recharge électrique standard EcoFlow 7,4 kW AC EVSE avec 2 connecteurs Type 2 et un câble de 5 m."
+    }
+   },
+   "sku": "bricolya-103144"
+  },
+  {
+   "bricolya_id": 103145,
+   "locales": {
+    "ar": {
+     "description": "كابل EcoFlow يربط Power Hub بلوحة المنزل الذكي Smart Home Panel، لاتصال موثوق بين جهاز إدارة الطاقة المركزي ولوحة التحكم في المنزل الذكي. يضمن اتصالاً مستقراً وآمناً ونقل بيانات فعالاً للتحكم في الوقت الحقيقي والاستجابة السريعة للأوامر، مع حماية للنظام ضد الارتفاعات المفاجئة للجهد والدوائر القصيرة. خفيف ومرن وسهل التركيب، ومصنوع من مواد عالية الجودة لمتانة طويلة الأمد. عنصر أساسي لأتمتة الإضاءة والتدفئة والأمان وغيرها من وظائف المنزل الذكي. ملاحظة: وصف المصدر لهذا المنتج فارغ؛ الصياغة عامة بناءً على الاسم فقط.",
+     "meta_description": "كابل EcoFlow يربط Power Hub بلوحة المنزل الذكي Smart Home Panel، لاتصال موثوق ومستقر بين جهاز إدارة الطاقة ولوحة التحكم.",
+     "meta_keywords": "كابل Power Hub، EcoFlow، Smart Home Panel، منزل ذكي، كابل لوحة ذكية",
+     "meta_title": "كابل EcoFlow يربط Power Hub بلوحة المنزل الذكي Smart Home Panel",
+     "name": "كابل EcoFlow يربط Power Hub بلوحة المنزل الذكي Smart Home Panel",
+     "short_description": "كابل EcoFlow يربط Power Hub بلوحة المنزل الذكي Smart Home Panel، لاتصال موثوق ومستقر."
+    },
+    "en": {
+     "description": "EcoFlow cable connecting the Power Hub to the Smart Home Panel, for a reliable connection between the central energy management device and the smart home control panel. It ensures a stable, secure connection and efficient data transmission for real-time control and quick responses to commands, with protection for the system against voltage surges and short circuits. Light, flexible and easy to install, made from high-quality materials for long-lasting durability. An essential component for automating lighting, heating, security and other smart home functions. Note: the source description for this product is empty; the copy is generic, based on the name only.",
+     "meta_description": "EcoFlow cable connecting the Power Hub to the Smart Home Panel, for a reliable, stable connection between the energy management device and the control panel.",
+     "meta_keywords": "Power Hub cable, EcoFlow, Smart Home Panel, smart home, smart panel cable",
+     "meta_title": "EcoFlow Cable from Power Hub to Smart Home Panel",
+     "name": "EcoFlow Cable from Power Hub to Smart Home Panel",
+     "short_description": "EcoFlow cable connecting the Power Hub to the Smart Home Panel, for a reliable, stable connection."
+    },
+    "fr": {
+     "description": "Câble EcoFlow reliant le Power Hub au Smart Home Panel, pour une connexion fiable entre le dispositif central de gestion de l’énergie et le panneau de contrôle de la maison intelligente. Il assure une connexion stable et sécurisée et une transmission de données efficace pour un contrôle en temps réel et des réponses rapides aux commandes, avec une protection du système contre les surtensions et les courts-circuits. Léger, flexible et facile à installer, fabriqué avec des matériaux de haute qualité pour une durabilité à long terme. Un composant essentiel pour automatiser l’éclairage, le chauffage, la sécurité et d’autres fonctions de la maison intelligente. Note : la description source de ce produit est vide ; le texte est générique, basé sur le nom uniquement.",
+     "meta_description": "Câble EcoFlow reliant le Power Hub au Smart Home Panel, pour une connexion fiable et stable entre le dispositif de gestion de l’énergie et le panneau de contrôle.",
+     "meta_keywords": "câble Power Hub, EcoFlow, Smart Home Panel, maison intelligente, câble panneau intelligent",
+     "meta_title": "Câble EcoFlow du Power Hub vers le Smart Home Panel",
+     "name": "Câble EcoFlow du Power Hub vers le Smart Home Panel",
+     "short_description": "Câble EcoFlow reliant le Power Hub au Smart Home Panel, pour une connexion fiable et stable."
+    }
+   },
+   "sku": "bricolya-103145"
+  },
+  {
+   "bricolya_id": 103190,
+   "locales": {
+    "ar": {
+     "description": "لوح شمسي صلب من EcoFlow بقدرة 100 واط، بخلايا أحادية البلورة عالية الكفاءة بمعدل 23 بالمئة لشحن أسرع، مع خوارزمية MPPT مدمجة تحسن الشحن الشمسي عند دمجه مع مجموعات الطاقة أو محطة كهربائية محمولة EcoFlow. جاهز للتركيب: ثقوب مثقوبة مسبقاً لتثبيت آمن على الفان أو أي بناء خارج الشبكة، مع أرجل تثبيت لتثبيته على أي سطح بأمان. حماية IP68 ضد الغبار ورذاذ الماء منخفض الضغط، ويتحمل رياحاً قصوى حتى 210 كم في الساعة وثلوجاً كثيفة. إطار ألمنيوم متين مقاوم للتآكل، وخلايا مغطاة بطبقة حماية عالية وزجاج مقوى لأداء ومتانة طويلة الأمد. موصل شمسي شامل لاتصال سريع بجميع أنظمة الطاقة الشمسية الحالية، ويمكن شحن أنظمة 48 فولت والمحطات الكهربائية المحمولة بلوح واحد أو أكثر.",
+     "meta_description": "لوح شمسي صلب EcoFlow بقدرة 100 واط، كفاءة 23 بالمئة، حماية IP68، ثقوب مثقوبة مسبقاً، إطار ألمنيوم متين.",
+     "meta_keywords": "لوح شمسي صلب، EcoFlow 100W، لوح شمسي 100 واط، طاقة شمسية، IP68",
+     "meta_title": "لوح شمسي صلب EcoFlow بقدرة 100 واط",
+     "name": "لوح شمسي صلب EcoFlow بقدرة 100 واط",
+     "short_description": "لوح شمسي صلب EcoFlow بقدرة 100 واط، كفاءة 23 بالمئة وحماية IP68 وثقوب مثقوبة مسبقاً."
+    },
+    "en": {
+     "description": "EcoFlow 100 W rigid solar panel, with high-efficiency monocrystalline cells at 23 percent efficiency for faster charging, and an integrated MPPT algorithm that optimises solar charging when combined with Energy Kits or an EcoFlow portable power station. Ready to install: pre-drilled holes for secure mounting on your van or any off-grid construction, with mounting feet to fix it safely to any surface. IP68 protection against dust and low-pressure water jets, withstanding extreme winds up to 210 km/h and heavy snowfall. Robust, anti-corrosion aluminium frame, cells covered with a highly protective laminate and tempered glass for long-term performance and durability. An all-in-one solar connector for quick connection to all your existing solar power systems, and one or more panels can charge 48 V systems and portable power stations.",
+     "meta_description": "EcoFlow 100 W rigid solar panel, 23 percent efficiency, IP68 protection, pre-drilled holes, robust aluminium frame.",
+     "meta_keywords": "rigid solar panel, EcoFlow 100W, 100W solar panel, solar energy, IP68",
+     "meta_title": "EcoFlow 100W Rigid Solar Panel",
+     "name": "EcoFlow 100W Rigid Solar Panel",
+     "short_description": "EcoFlow 100 W rigid solar panel, 23 percent efficiency, IP68 protection and pre-drilled holes."
+    },
+    "fr": {
+     "description": "Panneau solaire rigide EcoFlow de 100 W, avec des cellules monocristallines à haut rendement de 23 pour cent pour une charge plus rapide, et un algorithme MPPT intégré qui optimise le chargement solaire lorsqu’il est combiné à des Kits Énergie ou à une station électrique portable EcoFlow. Prêt à être installé : trous prépercés pour un montage sécurisé sur votre van ou votre construction hors réseau, avec des pieds de montage pour le fixer à n’importe quelle surface en toute sécurité. Indice d’étanchéité IP68 contre la poussière et les jets d’eau basse pression, résistant aux vents extrêmes atteignant 210 km/h et même aux fortes chutes de neige. Cadre en aluminium robuste et anti-corrosion, cellules recouvertes d’un laminage hautement protecteur et de verre trempé pour des performances et une durabilité sur le long terme. Connecteur solaire tout compris pour un raccordement facile avec tous vos systèmes électriques solaires existants, et avec un ou plusieurs panneaux, vous pouvez charger des systèmes électriques 48 V et des stations électriques portables.",
+     "meta_description": "Panneau solaire rigide EcoFlow 100 W, rendement 23 pour cent, protection IP68, trous prépercés, cadre en aluminium robuste.",
+     "meta_keywords": "panneau solaire rigide, EcoFlow 100W, panneau solaire 100W, énergie solaire, IP68",
+     "meta_title": "Panneau solaire rigide EcoFlow 100W",
+     "name": "Panneau solaire rigide EcoFlow 100W",
+     "short_description": "Panneau solaire rigide EcoFlow 100 W, rendement 23 pour cent, protection IP68 et trous prépercés."
+    }
+   },
+   "sku": "bricolya-103190"
+  },
+  {
+   "bricolya_id": 103323,
+   "locales": {
+    "ar": {
+     "description": "منشار أركت (جيغسو) كهربائي Caterpillar DX54 بقدرة 750 واط، يجمع القوة والتنوع والدقة للأعمال الصعبة. سرعة بلا حمل 800–3000 دورة في الدقيقة مع تحكم بسرعة متغيرة لضبط سرعة القص حسب المادة، لقص نظيف ودقيق في كل مرة. سعة قص قصوى: خشب 180 مم، ومعدن 10 مم، وألمنيوم 20 مم، وزاوية ميل حتى 45 درجة في الاتجاهين. نظام تغيير سريع للشفرة للتكيف السهل مع مختلف متطلبات القص، وتصميم مريح يقلل التعب أثناء جلسات العمل الطويلة. يأتي مع شفرة للخشب وشفرة للمعدن ودليل متوازي وغطاء قاعدة. الوزن 2.3 كغ. مثالي للحرفيين والنجارين والمحترفين الباحثين عن أداة قوية ومتينة لقص دقيق وفعال.",
+     "meta_description": "منشار أركت كهربائي Caterpillar DX54 بقدرة 750 واط، قص خشب حتى 180 مم، سرعة متغيرة 800–3000 دورة في الدقيقة، زاوية ميل حتى 45 درجة.",
+     "meta_keywords": "منشار أركت، Caterpillar DX54، جيغسو 750 واط، منشار كهربائي، قص خشب",
+     "meta_title": "منشار أركت كهربائي Caterpillar DX54 بقدرة 750 واط",
+     "name": "منشار أركت كهربائي Caterpillar DX54 بقدرة 750 واط",
+     "short_description": "منشار أركت كهربائي Caterpillar DX54 بقدرة 750 واط، قص خشب حتى 180 مم وسرعة متغيرة."
+    },
+    "en": {
+     "description": "Caterpillar DX54 electric jigsaw, 750 W, combining power, versatility and precision for demanding work. No-load speed 800–3000 rpm with variable speed control to adjust the cutting speed to the material, for clean, precise cuts every time. Maximum cutting capacity: 180 mm in wood, 10 mm in metal and 20 mm in aluminium, bevel up to 45 degrees in both directions. Quick blade-change system for easy adaptation to different cutting needs, and an ergonomic design that reduces fatigue during long working sessions. Supplied with a wood blade, a metal blade, a parallel guide and a base cover. Weight: 2.3 kg. Ideal for craftsmen, joiners and professionals looking for a powerful, robust tool for precise, effective cuts.",
+     "meta_description": "Caterpillar DX54 electric jigsaw, 750 W, cuts wood up to 180 mm, variable speed 800–3000 rpm, bevel up to 45 degrees.",
+     "meta_keywords": "jigsaw, Caterpillar DX54, 750W jigsaw, electric saw, wood cutting",
+     "meta_title": "Caterpillar DX54 Electric Jigsaw 750W",
+     "name": "Caterpillar DX54 Electric Jigsaw 750W",
+     "short_description": "Caterpillar DX54 electric jigsaw, 750 W, cuts wood up to 180 mm with variable speed."
+    },
+    "fr": {
+     "description": "Scie sauteuse électrique Caterpillar DX54 de 750 W, alliant puissance, polyvalence et précision pour les travaux exigeants. Régime à vide de 800 à 3000 tr/min avec contrôle de vitesse variable pour ajuster la vitesse de coupe en fonction du matériau, assurant des découpes nettes et précises à tout moment. Capacité de coupe maximale : bois 180 mm, métal 10 mm, aluminium 20 mm, biseau jusqu’à 45 degrés dans les deux sens. Système de changement de lame rapide pour une adaptation aisée aux différentes exigences de coupe, et ergonomie avancée pour une prise en main confortable et une manipulation précise, réduisant la fatigue lors des longues séances de travail. Livrée avec une lame pour bois, une lame pour métal, un guide parallèle et un couvre-base. Poids : 2,3 kg. Idéale pour les artisans, les menuisiers et les professionnels cherchant un outil performant et robuste pour des coupes précises et efficaces.",
+     "meta_description": "Scie sauteuse électrique Caterpillar DX54 750 W, coupe le bois jusqu’à 180 mm, vitesse variable 800–3000 tr/min, biseau jusqu’à 45 degrés.",
+     "meta_keywords": "scie sauteuse, Caterpillar DX54, scie sauteuse 750W, scie électrique, coupe bois",
+     "meta_title": "Scie sauteuse électrique Caterpillar DX54 750W",
+     "name": "Scie sauteuse électrique Caterpillar DX54 750W",
+     "short_description": "Scie sauteuse électrique Caterpillar DX54 750 W, coupe le bois jusqu’à 180 mm et vitesse variable."
+    }
+   },
+   "sku": "bricolya-103323"
+  },
+  {
+   "bricolya_id": 103378,
+   "locales": {
+    "ar": {
+     "description": "قفل برونزي Power مقاس 40 مم موديل HD2360-40، بأسطوانة نحاسية عالية الجودة لمقاومة فائقة، ويأتي مع 3 مفاتيح خاصة مسطحة. جسم برونزي متين مقاوم للصدأ والعوامل الجوية، مثالي للاستعمال الخارجي، مع مقاومة عالية للفتح بالتلاعب والحفر وآلية إغلاق سلسة وآمنة. مناسب للأبواب والخزائن والصناديق والشبكات وغيرها من الاستعمالات، لحماية ممتلكاتك الشخصية والمهنية. تصميم مدمج وأنيق، خفيف لكن متين وسهل النقل. يأتي مع القفل و3 مفاتيح خاصة مسطحة.",
+     "meta_description": "قفل برونزي Power مقاس 40 مم HD2360-40، أسطوانة نحاسية، مع 3 مفاتيح خاصة مسطحة، مقاوم للصدأ والعوامل الجوية.",
+     "meta_keywords": "قفل برونزي، Power HD2360-40، قفل 40 مم، أسطوانة نحاسية، قفل أمان",
+     "meta_title": "قفل برونزي Power مقاس 40 مم HD2360-40 مع 3 مفاتيح",
+     "name": "قفل برونزي Power مقاس 40 مم HD2360-40 مع 3 مفاتيح",
+     "short_description": "قفل برونزي Power مقاس 40 مم HD2360-40، أسطوانة نحاسية ومع 3 مفاتيح خاصة مسطحة."
+    },
+    "en": {
+     "description": "Power bronze padlock, 40 mm, model HD2360-40, with a high-quality copper cylinder for superior resistance, supplied with 3 special flat keys. Robust bronze body resistant to rust and weather, ideal for outdoor use, with high resistance to picking and drilling and a smooth, secure locking mechanism. Suitable for doors, lockers, boxes, gates and other uses, to protect your personal and professional belongings. Compact, elegant design, light yet robust and easy to carry. Supplied with the padlock and 3 special flat keys.",
+     "meta_description": "Power bronze padlock 40 mm HD2360-40, copper cylinder, 3 special flat keys, rust and weather resistant.",
+     "meta_keywords": "bronze padlock, Power HD2360-40, 40 mm padlock, copper cylinder, security padlock",
+     "meta_title": "Power Bronze Padlock 40 mm HD2360-40 with 3 Keys",
+     "name": "Power Bronze Padlock 40 mm HD2360-40 with 3 Keys",
+     "short_description": "Power bronze padlock, 40 mm, HD2360-40, copper cylinder and 3 special flat keys."
+    },
+    "fr": {
+     "description": "Cadenas en bronze Power de 40 mm, modèle HD2360-40, avec cylindre en cuivre de haute qualité pour une résistance supérieure, livré avec 3 clefs spéciales plates. Corps en bronze robuste, résistant à la rouille et aux intempéries, idéal pour une utilisation en extérieur, avec une haute résistance au crochetage et au perçage et un mécanisme de fermeture fluide et sécurisé. Adapté aux portes, casiers, coffres, grilles et autres usages, pour sécuriser vos biens personnels et professionnels. Design compact et élégant, léger mais robuste, facile à transporter. Livré avec le cadenas et 3 clefs spéciales plates.",
+     "meta_description": "Cadenas en bronze Power 40 mm HD2360-40, cylindre en cuivre, 3 clefs spéciales plates, résistant à la rouille et aux intempéries.",
+     "meta_keywords": "cadenas bronze, Power HD2360-40, cadenas 40 mm, cylindre en cuivre, cadenas de sécurité",
+     "meta_title": "Cadenas en bronze Power 40 mm HD2360-40 avec 3 clefs",
+     "name": "Cadenas en bronze Power 40 mm HD2360-40 avec 3 clefs",
+     "short_description": "Cadenas en bronze Power 40 mm HD2360-40, cylindre en cuivre et 3 clefs spéciales plates."
+    }
+   },
+   "sku": "bricolya-103378"
+  },
+  {
+   "bricolya_id": 103380,
+   "locales": {
+    "ar": {
+     "description": "قفل برونزي Power مقاس 60 مم موديل HD2360-60، بأسطوانة نحاسية متينة، ويأتي مع 3 مفاتيح خاصة مسطحة. جسم برونزي عالي الجودة مقاوم للعوامل الجوية والتآكل، مثالي للاستعمال الخارجي، مع مقاومة عالية للفتح بالتلاعب والصدمات ومحاولات الحفر وآلية قفل سلسة. متعدد الاستعمالات للأبواب والمرائب والمستودعات والشبكات وغيرها من المعدات التي تتطلب أماناً معززاً، لحماية ممتلكاتك الشخصية والمهنية. متين وقوي وسهل النقل مع أمان مثالي. يأتي مع القفل و3 مفاتيح خاصة مسطحة.",
+     "meta_description": "قفل برونزي Power مقاس 60 مم HD2360-60، أسطوانة نحاسية، مع 3 مفاتيح خاصة مسطحة، مقاوم للعوامل الجوية والتآكل.",
+     "meta_keywords": "قفل برونزي، Power HD2360-60، قفل 60 مم، أسطوانة نحاسية، قفل أمان",
+     "meta_title": "قفل برونزي Power مقاس 60 مم HD2360-60 مع 3 مفاتيح",
+     "name": "قفل برونزي Power مقاس 60 مم HD2360-60 مع 3 مفاتيح",
+     "short_description": "قفل برونزي Power مقاس 60 مم HD2360-60، أسطوانة نحاسية ومع 3 مفاتيح خاصة مسطحة."
+    },
+    "en": {
+     "description": "Power bronze padlock, 60 mm, model HD2360-60, with a robust copper cylinder, supplied with 3 special flat keys. High-quality bronze body resistant to weather and corrosion, ideal for outdoor use, with high resistance to picking, shocks and drilling attempts and a smooth locking mechanism. Versatile for doors, garages, warehouses, gates and other equipment needing reinforced security, to protect your personal and professional belongings. Solid, durable and easy to carry with optimal security. Supplied with the padlock and 3 special flat keys.",
+     "meta_description": "Power bronze padlock 60 mm HD2360-60, copper cylinder, 3 special flat keys, weather and corrosion resistant.",
+     "meta_keywords": "bronze padlock, Power HD2360-60, 60 mm padlock, copper cylinder, security padlock",
+     "meta_title": "Power Bronze Padlock 60 mm HD2360-60 with 3 Keys",
+     "name": "Power Bronze Padlock 60 mm HD2360-60 with 3 Keys",
+     "short_description": "Power bronze padlock, 60 mm, HD2360-60, copper cylinder and 3 special flat keys."
+    },
+    "fr": {
+     "description": "Cadenas en bronze Power de 60 mm, modèle HD2360-60, avec cylindre en cuivre robuste, livré avec 3 clefs spéciales plates. Corps en bronze de haute qualité, résistant aux intempéries et à la corrosion, idéal pour une utilisation en extérieur, avec une haute résistance au crochetage, aux chocs et aux tentatives de perçage et un mécanisme de verrouillage fluide. Polyvalent pour les portes, garages, entrepôts, grilles et autres équipements nécessitant une sécurité renforcée, pour sécuriser vos biens personnels et professionnels. Solide et durable, facile à transporter tout en offrant une sécurité optimale. Livré avec le cadenas et 3 clefs spéciales plates.",
+     "meta_description": "Cadenas en bronze Power 60 mm HD2360-60, cylindre en cuivre, 3 clefs spéciales plates, résistant aux intempéries et à la corrosion.",
+     "meta_keywords": "cadenas bronze, Power HD2360-60, cadenas 60 mm, cylindre en cuivre, cadenas de sécurité",
+     "meta_title": "Cadenas en bronze Power 60 mm HD2360-60 avec 3 clefs",
+     "name": "Cadenas en bronze Power 60 mm HD2360-60 avec 3 clefs",
+     "short_description": "Cadenas en bronze Power 60 mm HD2360-60, cylindre en cuivre et 3 clefs spéciales plates."
+    }
+   },
+   "sku": "bricolya-103380"
+  }
+ ]
+}
