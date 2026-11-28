@@ -1,0 +1,1513 @@
+{
+  "chunk": 61,
+  "source_batches": [
+    "bulk-301.json",
+    "bulk-302.json",
+    "bulk-303.json",
+    "bulk-304.json",
+    "bulk-305.json"
+  ],
+  "count": 50,
+  "products": [
+    {
+      "doshift_id": 43160,
+      "locales": {
+        "ar": {
+          "description": "حامل رافعة معدني بقدرة طنين وارتفاع قابل للتعديل، مصمم لدعم السيارة بثبات أثناء أعمال الصيانة. مصنوع من معدن عالي الجودة ومشغول بعناية، ليمنحك متانة تدوم واستعمالا عمليا كل يوم. يضبط ارتفاعه بسهولة من 11 7/16 إلى 16 3/4 بوصة، ويتوفر باللونين الأسود والأحمر حسب التوفر. يزن 3 كغ، وقفله المزدوج يضيف مزيدا من الأمان أثناء الاستعمال.",
+          "meta_description": "حامل رافعة معدني بقدرة طنين، ارتفاع قابل للتعديل من 11 7/16 إلى 16 3/4 بوصة، بقفل مزدوج ووزن 3 كغ.",
+          "meta_keywords": "حامل رافعة, رافعة سيارة, دعم سيارة, معدات سيارة, صيانة سيارة",
+          "meta_title": "حامل رافعة سيارة طنان بارتفاع قابل للتعديل",
+          "name": "حامل رافعة سيارة بقدرة طنين وارتفاع قابل للتعديل وقفل مزدوج (اللون حسب التوفر)",
+          "short_description": "حامل رافعة معدني بقدرة طنين وارتفاع قابل للتعديل، عملي ومتين للاستعمال مع السيارة."
+        },
+        "en": {
+          "description": "This 2-ton metal jack stand adjusts in height to support your car safely while you work. Made from high-quality metal and carefully machined, it is practical to use and built to last. The height adjusts easily from 11 7/16 to 16 3/4 inches, and it comes in black and red, colour as available. It weighs 3 kg, and its double locking adds extra safety during use.",
+          "meta_description": "2-ton metal car jack stand, height adjustable from 11 7/16 to 16 3/4 inches, double locking, weighs 3 kg.",
+          "meta_keywords": "jack stand, car jack stand, car support, car tools, car maintenance",
+          "meta_title": "2-Ton Car Jack Stand with Adjustable Height",
+          "name": "2-Ton Car Jack Stand with Adjustable Height and Double Locking (Colour as Available)",
+          "short_description": "A sturdy 2-ton metal car jack stand with adjustable height, practical and durable for car work."
+        },
+        "fr": {
+          "description": "Ce support de cric en métal de 2 tonnes s'ajuste en hauteur pour soutenir votre voiture en toute sécurité pendant vos travaux. Fabriqué en métal de haute qualité et usiné avec soin, il est pratique à utiliser et durable. La hauteur se règle facilement de 11 7/16 à 16 3/4 pouces, et il est disponible en noir et rouge, selon disponibilité. Il pèse 3 kg et son double verrouillage offre une sécurité supplémentaire pendant l'utilisation.",
+          "meta_description": "Support de cric en métal de 2 tonnes, hauteur réglable de 11 7/16 à 16 3/4 pouces, double verrouillage, 3 kg.",
+          "meta_keywords": "support de cric, cric voiture, support voiture, outillage auto, entretien voiture",
+          "meta_title": "Support de cric voiture 2 tonnes à hauteur réglable",
+          "name": "Support de cric voiture 2 tonnes à hauteur réglable et double verrouillage (couleur selon disponibilité)",
+          "short_description": "Support de cric en métal de 2 tonnes à hauteur réglable, pratique et durable pour la voiture."
+        }
+      },
+      "sku": "doshift-43160"
+    },
+    {
+      "doshift_id": 44753,
+      "locales": {
+        "ar": {
+          "description": "نظم مطبخك مع حامل الأدوات المعدني هذا بتصميمه العصري والمتين. يحافظ على أدواتك والملاعق والسباتولا والسكاكين في متناول يدك دائما، وينظم سطح العمل بأناقة. هيكله المعدني المفرغ يسمح بمرور الهواء ويمنع تراكم الرطوبة، فتجف الأدوات بسرعة. صغير الحجم وثابت بفضل قاعدته المتينة، ويناسب كل المطابخ حتى المساحات الصغيرة. عملي ومتعدد الاستعمالات، ويمكن استعماله أيضا لتنظيم إكسسوارات المطبخ وأدوات المائدة أو حتى أغراض المكتب. أبعاده 15 × 12 × 8 سم.",
+          "meta_description": "حامل أدوات معدني بتصميم شبكي عصري، صغير وثابت وعملي لتنظيم أدوات المطبخ، بأبعاد 15 × 12 × 8 سم.",
+          "meta_keywords": "حامل أدوات, منظم مطبخ, تنظيم المطبخ, إكسسوارات مطبخ, أدوات مطبخ",
+          "meta_title": "حامل أدوات معدني – منظم مطبخ عملي",
+          "name": "حامل أدوات معدني – منظم مطبخ عملي",
+          "short_description": "نظم مطبخك مع حامل أدوات معدني بتصميم عصري ومتين يبقي أدواتك في متناول يدك."
+        },
+        "en": {
+          "description": "Keep your kitchen tidy with this metal utensil holder in a modern, sturdy design. It keeps your utensils, spoons, spatulas and knives always within reach, organising your worktop while adding an elegant touch to your space. Its openwork metal structure lets air circulate and prevents moisture build-up, so utensils dry quickly. Compact and stable thanks to its solid base, it fits easily into any kitchen, even small spaces. Practical and versatile, it can also hold kitchen accessories, cutlery or even desk items. Its dimensions are 15 × 12 × 8 cm.",
+          "meta_description": "Metal utensil holder with a modern mesh design, compact, stable and practical for kitchen storage, 15 × 12 × 8 cm.",
+          "meta_keywords": "utensil holder, kitchen organiser, kitchen storage, kitchen accessories, kitchen utensils",
+          "meta_title": "Metal Utensil Holder – Practical Kitchen Organiser",
+          "name": "Metal Utensil Holder – Practical Kitchen Organiser",
+          "short_description": "Keep your kitchen tidy with this modern, sturdy metal utensil holder that keeps your tools within reach."
+        },
+        "fr": {
+          "description": "Optimisez le rangement de votre cuisine avec ce porte-ustensiles en métal au design moderne et robuste. Conçu pour garder vos ustensiles, cuillères, spatules ou couteaux toujours à portée de main, il permet d'organiser efficacement votre plan de travail tout en apportant une touche élégante à votre espace. Sa structure en métal ajouré favorise la circulation de l'air et évite l'accumulation d'humidité, pour un séchage rapide des ustensiles. Compact et stable grâce à sa base solide, il s'intègre facilement dans toutes les cuisines, même les espaces réduits. Pratique et polyvalent, cet organisateur peut aussi servir pour ranger des accessoires de cuisine, des couverts ou même des objets de bureau. Ses dimensions sont de 15 × 12 × 8 cm.",
+          "meta_description": "Porte-ustensiles en métal au design grillagé moderne, compact, stable et pratique, dimensions 15 × 12 × 8 cm.",
+          "meta_keywords": "porte-ustensiles, organisateur cuisine, rangement cuisine, accessoires cuisine, ustensiles cuisine",
+          "meta_title": "Porte-ustensiles en métal – Organisateur de cuisine pratique",
+          "name": "Porte-ustensiles en métal – Organisateur de cuisine pratique",
+          "short_description": "Optimisez le rangement de votre cuisine avec ce porte-ustensiles en métal au design moderne et robuste."
+        }
+      },
+      "sku": "doshift-44753"
+    },
+    {
+      "doshift_id": 44738,
+      "locales": {
+        "ar": {
+          "description": "تنورة حفاضات للرضع، مقاومة للماء وممتصة وقابلة للغسل، ومريحة أثناء الليل. طبقتها الخارجية من القطن، والطبقة الوسطى من 100% TPU، وهي قماش مقاوم للماء، والطبقة الداخلية من 95% قطن و5% بولي يوريثان. شريطها المطاطي المزدوج العريض يمنح مزيدا من الراحة حول بطن الطفل، وزراها في الأسفل يمنعان القماش من الانقلاب. سهلة التنظيف، ووزنها 0.1 كغ، ولونها عشوائي حسب التوفر.",
+          "meta_description": "تنورة حفاضات للرضع مقاومة للماء وممتصة وقابلة للغسل، طبقة خارجية قطن وطبقة وسطى 100% TPU، وزن 0.1 كغ.",
+          "meta_keywords": "تنورة حفاضات, حفاضات أطفال, ملابس رضيع, حفاض قابل للغسل, مستلزمات رضيع",
+          "meta_title": "تنورة حفاضات للأطفال مقاومة للماء وممتصة لليل",
+          "name": "تنورة حفاضات للأطفال الأولاد والبنات، مقاومة للماء وممتصة لليل (اللون حسب التوفر)",
+          "short_description": "تنورة حفاضات للرضع، مقاومة للماء وممتصة وقابلة للغسل، مريحة أثناء الليل."
+        },
+        "en": {
+          "description": "A waterproof, absorbent, washable baby diaper skirt, comfortable through the night. Its outer layer is cotton, the middle layer is 100% TPU waterproof fabric, and the inner layer is 95% cotton and 5% polyurethane. Its wide double elastic band gives extra comfort around the baby's tummy, and two buttons at the bottom stop the fabric from flipping over. Easy to clean, it weighs 0.1 kg, and its colour is random as available.",
+          "meta_description": "Waterproof, absorbent, washable baby diaper skirt, cotton outer layer and 100% TPU middle layer, weighs 0.1 kg.",
+          "meta_keywords": "baby diaper skirt, baby diaper, baby clothes, washable diaper, baby essentials",
+          "meta_title": "Waterproof Absorbent Baby Diaper Skirt for the Night",
+          "name": "Waterproof Absorbent Baby Diaper Skirt for Boys and Girls, for the Night (Colour as Available)",
+          "short_description": "A waterproof, absorbent, washable baby diaper skirt, comfortable through the night."
+        },
+        "fr": {
+          "description": "Jupe à couches pour bébé, imperméable et absorbante, lavable et confortable pour la nuit. Sa couche extérieure est en coton, sa couche intermédiaire en 100 % TPU, un tissu imperméable, et sa couche intérieure en 95 % coton et 5 % polyuréthane. Sa double bande élastique large offre plus de confort au ventre du bébé, et ses deux boutons dans le bas empêchent le tissu de se retourner. Facile à nettoyer, elle pèse 0,1 kg et sa couleur est aléatoire, selon disponibilité.",
+          "meta_description": "Jupe à couches bébé imperméable, absorbante et lavable, couche extérieure en coton et couche intermédiaire 100 % TPU, 0,1 kg.",
+          "meta_keywords": "jupe à couches, couche bébé, vêtements bébé, couche lavable, puériculture",
+          "meta_title": "Jupe à couches bébé imperméable et absorbante pour la nuit",
+          "name": "Jupe à couches pour bébés garçons et filles, imperméable et absorbante pour la nuit (couleur selon disponibilité)",
+          "short_description": "Jupe à couches pour bébé, imperméable et absorbante, lavable, confortable pour la nuit."
+        }
+      },
+      "sku": "doshift-44738"
+    },
+    {
+      "doshift_id": 44723,
+      "locales": {
+        "ar": {
+          "description": "أضف لمسة من الشعر والرقي إلى منزلك مع مصباح الطاولة القمر الكريستالي. تصميمه القمري العصري مع بلورات مشطوفة متلألئة ينشر ضوءا ناعما ودافئا يغير أجواء غرفة النوم أو الصالون أو ركن الاسترخاء في الحال. بفضل التحكم باللمس، يسهل استعماله لخلق أجواء رومانسية أو مريحة أو مناسبة للقراءة. مثالي كمصباح طاولة وكقطعة ديكور، وهدية جميلة لغرفة النوم أو للثنائي أو لتزيين المنزل. يعمل عبر USB أو بالكهرباء حسب الموديل.",
+          "meta_description": "مصباح طاولة قمر كريستالي بضوء ناعم ودافئ وتحكم باللمس، مثالي لغرفة النوم والقراءة والديكور.",
+          "meta_keywords": "مصباح طاولة, مصباح قمر, مصباح كريستال, إضاءة غرفة نوم, ديكور منزلي",
+          "meta_title": "مصباح طاولة قمر كريستالي بتحكم باللمس",
+          "name": "مصباح طاولة قمر كريستالي – توهج أنيق وأجواء هادئة",
+          "short_description": "أضف لمسة من الشعر والرقي إلى منزلك مع مصباح الطاولة القمر الكريستالي."
+        },
+        "en": {
+          "description": "Bring a touch of poetry and refinement to your home with the Crystal Moon Bedside Lamp. Its modern moon design, paired with sparkling faceted crystals, spreads a soft, warm light that instantly transforms the atmosphere of your bedroom, living room or relaxation space. With its touch control, it is easy to use to create a romantic, relaxing mood or a light suited to reading. Ideal as a bedside lamp and a decorative piece, it also makes a lovely gift for a bedroom, a couple or home decoration. It is powered by USB or mains electricity, depending on the model.",
+          "meta_description": "Crystal Moon bedside lamp with soft warm light and touch control, ideal for the bedroom, reading and decoration.",
+          "meta_keywords": "bedside lamp, moon lamp, crystal lamp, bedroom lighting, home decoration",
+          "meta_title": "Crystal Moon Bedside Lamp with Touch Control",
+          "name": "Crystal Moon Bedside Lamp – Elegant Glow and Soothing Ambience",
+          "short_description": "Bring a touch of poetry and refinement to your home with the Crystal Moon Bedside Lamp."
+        },
+        "fr": {
+          "description": "Apportez une touche de poésie et de raffinement à votre intérieur avec la lampe de chevet Cristal Lune. Son design lunaire moderne, associé à des cristaux facettés étincelants, diffuse une lumière douce et chaleureuse qui transforme instantanément l'atmosphère de votre chambre, de votre salon ou de votre espace détente. Grâce à sa commande tactile, elle s'utilise facilement pour créer une ambiance romantique, relaxante ou propice à la lecture. Idéale comme lampe de chevet et comme objet de décoration, c'est aussi une belle idée cadeau pour une chambre, un couple ou la décoration de la maison. Elle s'alimente par USB ou sur secteur, selon le modèle.",
+          "meta_description": "Lampe de chevet Cristal Lune à lumière douce et chaleureuse, commande tactile, idéale pour la chambre, la lecture et la décoration.",
+          "meta_keywords": "lampe de chevet, lampe lune, lampe cristal, éclairage chambre, décoration maison",
+          "meta_title": "Lampe de chevet Cristal Lune à commande tactile",
+          "name": "Lampe de chevet Cristal Lune – Éclat élégant et ambiance apaisante",
+          "short_description": "Apportez une touche de poésie et de raffinement à votre intérieur avec la lampe de chevet Cristal Lune."
+        }
+      },
+      "sku": "doshift-44723"
+    },
+    {
+      "doshift_id": 44707,
+      "locales": {
+        "ar": {
+          "description": "مصفاة مطبخ قابلة للتمديد من الستينلس ستيل، الأداة المثالية لشطف الأطعمة وتصفيتها وتحضيرها بكل سهولة. بفضل مقابضها الخضراء المصنوعة من المطاط المتين والمضاد للانزلاق، تتكيف مع أغلب الأحواض بفضل تمديدها القابل للتعديل من 38 إلى 54 سم. سلة شبكية دقيقة من ستينلس سميك مقاوم للصدأ تضمن تصريفا فعالا وعمرا طويلا. مثالية لغسل الخضار والفواكه والمعكرونة أو الأواني، وهي سهلة الاستعمال والتنظيف والتخزين، فتصبح ضرورية لكل مطبخ عصري. شكلها بيضاوي، وشبكتها دقيقة ومتينة ومضادة للتشوه، وتدخل غسالة الصحون.",
+          "meta_description": "مصفاة مطبخ قابلة للتمديد من 38 إلى 54 سم من الستينلس ستيل، بمقابض مطاطية خضراء مضادة للانزلاق، فوق الحوض.",
+          "meta_keywords": "مصفاة مطبخ, مصفاة قابلة للتمديد, سلة حوض, ستينلس ستيل, أدوات مطبخ",
+          "meta_title": "مصفاة مطبخ قابلة للتمديد 38 إلى 54 سم – ستينلس ستيل",
+          "name": "مصفاة مطبخ قابلة للتمديد من الستينلس ستيل – من 38 إلى 54 سم – سلة فوق الحوض (أخضر)",
+          "short_description": "مصفاة مطبخ قابلة للتمديد من الستينلس ستيل، الأداة المثالية لشطف الأطعمة وتصفيتها وتحضيرها بكل سهولة."
+        },
+        "en": {
+          "description": "An extendable stainless steel kitchen colander, the perfect tool for rinsing, draining and preparing food with ease. With its sturdy, non-slip green rubber handles, it fits most sinks thanks to its adjustable extension from 38 to 54 cm. Its fine-mesh basket, made from thick rust-resistant stainless steel, ensures effective drainage and a long life. Ideal for washing vegetables, fruit and pasta or for dishes, this versatile colander is easy to use, clean and store, making it an essential for any modern kitchen. It has an oval shape, a fine, solid, deformation-resistant mesh, and it is dishwasher safe.",
+          "meta_description": "Extendable kitchen colander from 38 to 54 cm in stainless steel, with non-slip green rubber handles, over-sink basket.",
+          "meta_keywords": "kitchen colander, extendable colander, over-sink basket, stainless steel, kitchen tools",
+          "meta_title": "Extendable Stainless Steel Kitchen Colander 38 to 54 cm",
+          "name": "Extendable Stainless Steel Kitchen Colander – 38 to 54 cm – Over-Sink Basket (Green)",
+          "short_description": "An extendable stainless steel kitchen colander, the perfect tool for rinsing, draining and preparing food with ease."
+        },
+        "fr": {
+          "description": "Cette passoire de cuisine extensible en acier inoxydable est l'outil parfait pour rincer, égoutter et préparer vos aliments en toute simplicité. Grâce à ses poignées en caoutchouc vert robustes et antidérapantes, elle s'adapte à la majorité des éviers grâce à son extension réglable de 38 à 54 cm. Son panier en maille fine, fabriqué dans un inox épais résistant à la rouille, assure un drainage efficace tout en garantissant une longue durée de vie. Idéale pour laver légumes, fruits, pâtes ou vaisselle, cette passoire polyvalente est facile à utiliser, à nettoyer et à ranger, ce qui en fait un indispensable pour toute cuisine moderne. De forme ovale, sa maille fine et solide résiste aux déformations et elle passe au lave-vaisselle. L'inox est annoncé 40 % plus épais par le fabricant.",
+          "meta_description": "Passoire de cuisine extensible de 38 à 54 cm en acier inoxydable, poignées en caoutchouc vert antidérapant, panier au-dessus de l'évier.",
+          "meta_keywords": "passoire cuisine, passoire extensible, panier évier, acier inoxydable, ustensiles cuisine",
+          "meta_title": "Passoire de cuisine extensible 38 à 54 cm – Acier inoxydable",
+          "name": "Passoire de cuisine extensible en acier inoxydable – 38 à 54 cm – Panier au-dessus de l'évier (vert)",
+          "short_description": "Cette passoire de cuisine extensible en acier inoxydable est l'outil parfait pour rincer, égoutter et préparer vos aliments en toute simplicité."
+        }
+      },
+      "sku": "doshift-44707"
+    },
+    {
+      "doshift_id": 43095,
+      "locales": {
+        "ar": {
+          "description": "صينية سيارة قابلة للفك مع حامل أكواب مدمج، مصنوعة من ABS متين، مثالية للحفاظ على وجباتك ومشروباتك منظمة أثناء تنقلاتك. تصميمها القابل للفك سهل التركيب، وحامل الأكواب المدمج عملي في كل رحلة. مادة ABS الصلبة والمتينة تجعلها صغيرة الحجم وقليلة الإزعاج، وسهلة التنظيف وقابلة لإعادة الاستعمال.",
+          "meta_description": "صينية سيارة قابلة للفك مع حامل أكواب مدمج من ABS متين، صغيرة وسهلة التنظيف وقابلة لإعادة الاستعمال.",
+          "meta_keywords": "صينية سيارة, حامل أكواب سيارة, إكسسوارات سيارة, تنظيم السيارة, سفر بالسيارة",
+          "meta_title": "صينية سيارة قابلة للفك مع حامل أكواب",
+          "name": "صينية سيارة قابلة للفك مع حامل أكواب – عملية ومتينة",
+          "short_description": "صينية سيارة قابلة للفك مع حامل أكواب مدمج، مصنوعة من ABS متين، مثالية لتنظيم وجباتك ومشروباتك أثناء التنقل."
+        },
+        "en": {
+          "description": "A removable car tray with a built-in cup holder, made from sturdy ABS, ideal for keeping your meals and drinks organised during your journeys. Its detachable design is easy to install, and the built-in cup holder is practical on every trip. The solid, durable ABS makes it compact and unobtrusive, easy to clean and reusable.",
+          "meta_description": "Removable car tray with built-in cup holder in sturdy ABS, compact, easy to clean and reusable.",
+          "meta_keywords": "car tray, car cup holder, car accessories, car organisation, car travel",
+          "meta_title": "Removable Car Tray with Cup Holder",
+          "name": "Removable Car Tray with Cup Holder – Practical and Durable",
+          "short_description": "A removable car tray with a built-in cup holder, made from sturdy ABS, ideal for keeping meals and drinks organised on the go."
+        },
+        "fr": {
+          "description": "Plateau de voiture amovible avec porte-gobelet intégré, conçu en ABS robuste, idéal pour garder vos repas et boissons organisés pendant vos trajets. Sa conception détachable est facile à installer et son porte-gobelet intégré est pratique à chaque déplacement. Le matériau ABS solide et durable le rend compact et peu encombrant, facile à nettoyer et réutilisable.",
+          "meta_description": "Plateau de voiture amovible avec porte-gobelet intégré en ABS robuste, compact, facile à nettoyer et réutilisable.",
+          "meta_keywords": "plateau voiture, porte-gobelet voiture, accessoires voiture, organisation voiture, voyage voiture",
+          "meta_title": "Plateau de voiture amovible avec porte-gobelet",
+          "name": "Plateau de voiture amovible avec porte-gobelet – Pratique et durable",
+          "short_description": "Plateau de voiture amovible avec porte-gobelet intégré, conçu en ABS robuste, idéal pour garder vos repas et boissons organisés pendant vos trajets."
+        }
+      },
+      "sku": "doshift-43095"
+    },
+    {
+      "doshift_id": 43085,
+      "locales": {
+        "ar": {
+          "description": "طقم من 28 قطعة من رؤوس المفكات القابلة للفك، مصنوعة من كروم فاناديوم، مع قضيب مرن متعدد الاستعمالات. ينحني القضيب المرن ويدور بزوايا مختلفة كثيرة، فيصل إلى الأماكن الضيقة ويساعدك على حل المشاكل بسرعة. يمكن تركيب رأس القضيب المرن مع مقبض سداسي بمقاس 1/4، وهو مناسب لدعامات الحاسوب والخزائن الكهربائية والأثاث والأجهزة الكهربائية وكل الأماكن الضيقة الأخرى.",
+          "meta_description": "طقم 28 قطعة من رؤوس المفكات من كروم فاناديوم مع قضيب مرن يصل إلى الأماكن الضيقة، بمقبض سداسي 1/4.",
+          "meta_keywords": "طقم مفكات, مفك مرن, رؤوس مفكات, أدوات يدوية, كروم فاناديوم",
+          "meta_title": "طقم 28 قطعة مفكات مرنة مع قضيب مرن",
+          "name": "عرض: طقم 28 قطعة مفكات مرنة مع قضيب مرن ورؤوس تمديد",
+          "short_description": "طقم 28 قطعة من رؤوس المفكات القابلة للفك من كروم فاناديوم، مع قضيب مرن متعدد الاستعمالات."
+        },
+        "en": {
+          "description": "A 28-piece set of detachable chrome vanadium screwdriver bits with a versatile flexible shaft. The flexible shaft bends and turns at many different angles, reaching into small spaces and helping you solve more problems quickly. The flexible shaft head fits a 1/4 hex handle, mainly for computer stands, electrical cabinets, furniture, electrical appliances and any other tight space.",
+          "meta_description": "28-piece chrome vanadium screwdriver bit set with a flexible shaft for tight spaces, 1/4 hex handle.",
+          "meta_keywords": "screwdriver set, flexible screwdriver, screwdriver bits, hand tools, chrome vanadium",
+          "meta_title": "28-Piece Flexible Screwdriver Set with Flexible Shaft",
+          "name": "Offer: 28-Piece Flexible Screwdriver Set with Flexible Shaft and Extension Bits",
+          "short_description": "A 28-piece set of detachable chrome vanadium screwdriver bits with a versatile flexible shaft."
+        },
+        "fr": {
+          "description": "Lot de 28 embouts de tournevis détachables en chrome vanadium, avec tige flexible multifonctionnelle. La tige flexible peut se plier et tourner sous de nombreux angles différents ; elle peut se glisser dans un petit espace et vous aide à résoudre plus de problèmes rapidement. La tête de la tige flexible peut se monter sur une poignée hexagonale 1/4, principalement pour les supports d'ordinateur, les armoires électriques, les meubles, les appareils électriques et tout autre espace étroit.",
+          "meta_description": "Lot de 28 embouts de tournevis en chrome vanadium avec tige flexible pour les espaces étroits, poignée hexagonale 1/4.",
+          "meta_keywords": "tournevis flexible, lot tournevis, embouts tournevis, outillage main, chrome vanadium",
+          "meta_title": "Lot de 28 pièces, tournevis flexible avec tige flexible",
+          "name": "Offre : lot de 28 pièces, tournevis flexible avec tige flexible et embouts d'extension",
+          "short_description": "Lot de 28 embouts de tournevis détachables en chrome vanadium, avec tige flexible multifonctionnelle."
+        }
+      },
+      "sku": "doshift-43085"
+    },
+    {
+      "doshift_id": 43076,
+      "locales": {
+        "ar": {
+          "description": "حقيبة تخزين مدمجة من PVC وقماش أوكسفورد، مثالية لتنظيم ملابسك. بأقسام للسراويل والقمصان والملابس الداخلية، تحمي ملابسك من التجاعيد والغبار. خفيفة بوزن 0,3 كغ ومزودة بمقابض متينة، تسهل النقل وتزيد مساحة التخزين إلى أقصى حد.",
+          "meta_description": "حقيبة تخزين مدمجة من PVC وقماش أوكسفورد لتنظيم الملابس، بأقسام للسراويل والقمصان، وزن 0,3 كغ.",
+          "meta_keywords": "حقيبة تخزين, تنظيم الملابس, تخزين خزانة, قماش أوكسفورد, تنظيم المنزل",
+          "meta_title": "حقيبة تخزين مدمجة PVC وقماش أوكسفورد",
+          "name": "خزانة تخزين – حقيبة تخزين – PVC – قماش أوكسفورد – مدمجة",
+          "short_description": "حقيبة تخزين مدمجة من PVC وقماش أوكسفورد، مثالية لتنظيم ملابسك."
+        },
+        "en": {
+          "description": "A compact PVC and Oxford fabric storage bag, ideal for organising your clothes. With compartments for trousers, shirts and underwear, it protects your clothes from creases and dust. Light at 0.3 kg and fitted with sturdy handles, it makes carrying easy and maximises storage space.",
+          "meta_description": "Compact PVC and Oxford fabric storage bag for organising clothes, with compartments for trousers and shirts, 0.3 kg.",
+          "meta_keywords": "storage bag, clothes organisation, wardrobe storage, Oxford fabric, home organisation",
+          "meta_title": "Compact PVC and Oxford Fabric Storage Bag",
+          "name": "Storage Cupboard – Storage Bag – PVC – Oxford Fabric – Compact",
+          "short_description": "A compact PVC and Oxford fabric storage bag, ideal for organising your clothes."
+        },
+        "fr": {
+          "description": "Ce sac de rangement compact en PVC et tissu oxford est idéal pour organiser vos vêtements. Avec des compartiments pour pantalons, chemises et sous-vêtements, il protège vos habits des plis et de la poussière. Léger, il pèse 0,3 kg, et équipé de poignées robustes, il facilite le transport et maximise l'espace de rangement.",
+          "meta_description": "Sac de rangement compact en PVC et tissu oxford pour organiser les vêtements, compartiments pour pantalons et chemises, 0,3 kg.",
+          "meta_keywords": "sac de rangement, rangement vêtements, rangement placard, tissu oxford, rangement maison",
+          "meta_title": "Sac de rangement compact PVC et tissu oxford",
+          "name": "Placard de rangement – Sac de rangement – PVC – Tissu oxford – Compact",
+          "short_description": "Ce sac de rangement compact en PVC et tissu oxford est idéal pour organiser vos vêtements."
+        }
+      },
+      "sku": "doshift-43076"
+    },
+    {
+      "doshift_id": 43051,
+      "locales": {
+        "ar": {
+          "description": "محول سيارة عملي لتشغيل مختلف الأجهزة الإلكترونية أثناء التنقل، مصنوع من مواد عالية الجودة ليدوم طويلا ويتحمل الاستعمال اليومي. تصميمه متعدد الاستعمالات يناسب التنظيم والتخزين والاستعمال اليومي في السيارة، وهو سهل الاستعمال وآمن وعملي، وسهل الحمل والنقل. خيار جميل وعملي كهدية للعائلة والأصدقاء والزملاء.",
+          "meta_description": "محول سيارة عملي لتشغيل مختلف الأجهزة الإلكترونية، مصنوع من مواد عالية الجودة، سهل الاستعمال والحمل.",
+          "meta_keywords": "محول سيارة, إنفرتر سيارة, شاحن سيارة, إكسسوارات سيارة, أجهزة إلكترونية",
+          "meta_title": "محول سيارة لتشغيل الأجهزة الإلكترونية",
+          "name": "محول سيارة (إنفرتر) مع شاحن سيارة لتشغيل مختلف الأجهزة الإلكترونية (اللون حسب التوفر)",
+          "short_description": "محول سيارة عملي لتشغيل مختلف الأجهزة الإلكترونية وشحنها أثناء التنقل، مصنوع من مواد عالية الجودة."
+        },
+        "en": {
+          "description": "A practical car inverter for powering various electronic devices on the go, made from high-quality materials for long-lasting durability and daily use. Its multifunctional design suits everyday use in the car, and it is easy to use, safe and practical, and easy to carry and transport. A useful and attractive gift idea for family, friends and colleagues.",
+          "meta_description": "Practical car inverter for powering various electronic devices, made from high-quality materials, easy to use and carry.",
+          "meta_keywords": "car inverter, car charger adapter, car accessories, electronic devices, car power",
+          "meta_title": "Car Inverter for Various Electronic Devices",
+          "name": "Car Inverter with Car Charger Adapter, Output for Various Electronic Devices (Colour as Available)",
+          "short_description": "A practical car inverter for powering various electronic devices on the go, made from high-quality materials."
+        },
+        "fr": {
+          "description": "Notre onduleur de voiture est fabriqué avec des matériaux de première qualité, pour une durabilité à long terme et une utilisation quotidienne. Conçu pour résister à l'usage de tous les jours, il reste en excellent état pendant des années et assure l'alimentation d'appareils électroniques variés. Sa conception multifonctionnelle peut servir à divers usages dans la voiture, et il est facile à utiliser, sûr et pratique, facile à transporter et à l'emploi. C'est aussi une belle idée de cadeau pour la famille, les amis et les collègues, qui l'apprécieront à l'usage, et un allié d'appoint pour l'organisation de l'espace en voiture.",
+          "meta_description": "Onduleur de voiture pratique pour alimenter divers appareils électroniques, matériaux de première qualité, facile à utiliser.",
+          "meta_keywords": "onduleur voiture, adaptateur charge voiture, accessoires voiture, appareils électroniques, alimentation voiture",
+          "meta_title": "Onduleur de voiture pour divers appareils électroniques",
+          "name": "Onduleur de voiture, adaptateur de charge de voiture, puissance de sortie pour l'alimentation de divers appareils électroniques (couleur selon disponibilité)",
+          "short_description": "Onduleur de voiture pratique pour alimenter divers appareils électroniques en déplacement, fabriqué avec des matériaux de première qualité et pensé pour l'usage quotidien."
+        }
+      },
+      "sku": "doshift-43051"
+    },
+    {
+      "doshift_id": 43041,
+      "locales": {
+        "ar": {
+          "description": "بخاخ عطر صغير وخفيف، مثالي لحمله في الجيب أو حقيبة اليد. مزود بفتحة رذاذ صغيرة لتقليل الهدر ورذاذ أدق. تصميمه القابل لإعادة التعبئة والقابل لإعادة التدوير والصديق للبيئة يجعله خيارا مستداما. مصنوع من الألومينا وPP عالي الجودة، فهو متين وخفيف. متوفر بألوان متعددة وسعته 8 مل، والطقم يضم بخاخين.",
+          "meta_description": "طقم من 2 بخاخ عطر محمول صغير قابل لإعادة التعبئة، من الألومينا وPP، سعة 8 مل، خفيف ومتين.",
+          "meta_keywords": "بخاخ عطر, بخاخ محمول, عطر سفر, بخاخ صغير, إكسسوارات عطر",
+          "meta_title": "طقم من 2 بخاخ عطر محمول صغير 8 مل",
+          "name": "طقم من 2 بخاخ عطر محمول صغير (اللون حسب التوفر)",
+          "short_description": "بخاخ عطر صغير وخفيف، مثالي لحمله في الجيب أو حقيبة اليد."
+        },
+        "en": {
+          "description": "A small, light perfume spray bottle, ideal for carrying in a pocket or handbag. It has a small atomiser opening to reduce waste and give a finer spray. Its refillable, recyclable and eco-friendly design makes it a durable choice. Made from high-quality alumina and PP, it is durable and light. It comes in several colours, with a capacity of 8 ml, and the set includes 2 sprayers.",
+          "meta_description": "Set of 2 mini portable refillable perfume sprayers in alumina and PP, 8 ml capacity, light and durable.",
+          "meta_keywords": "perfume sprayer, portable perfume, travel perfume, mini spray, perfume accessories",
+          "meta_title": "Set of 2 Mini Portable Perfume Sprayers 8 ml",
+          "name": "Set of 2 Mini Portable Perfume Sprayers (Colour as Available)",
+          "short_description": "A small, light perfume spray bottle, ideal for carrying in a pocket or handbag."
+        },
+        "fr": {
+          "description": "Le flacon pulvérisateur de parfum est petit et léger, idéal pour le transporter dans une poche ou un sac à main. Il est doté d'un petit orifice d'atomiseur pour réduire le gaspillage et donner un spray plus fin. Sa conception rechargeable, recyclable et écologique en fait un choix durable. Fabriqué en alumine et PP de haute qualité, il est durable et léger. Il est disponible en plusieurs couleurs et a une capacité de 8 ml, et le lot comprend 2 vaporisateurs.",
+          "meta_description": "Lot de 2 vaporisateurs de parfum portables mini rechargeables, en alumine et PP, capacité 8 ml, légers et durables.",
+          "meta_keywords": "vaporisateur parfum, parfum portable, parfum voyage, spray mini, accessoires parfum",
+          "meta_title": "Lot de 2 vaporisateurs de parfum portables mini 8 ml",
+          "name": "Lot de 2 vaporisateurs de parfum portables mini (couleur selon disponibilité)",
+          "short_description": "Le flacon pulvérisateur de parfum est petit et léger, idéal pour le transporter dans une poche ou un sac à main."
+        }
+      },
+      "sku": "doshift-43041"
+    },
+    {
+      "doshift_id": 44642,
+      "locales": {
+        "ar": {
+          "description": "حافظ على هاتفك الذكي ظاهراً بوضوح أثناء رحلاتك مع حامل السيارة وينستار WA-01. يُثبَّت مباشرة على فتحة تهوية السيارة ويمسك الهاتف بأذرع تثبيت مبطنة.\n\nتتيح لك المفصلة الكروية القابلة للدوران بزاوية 360 درجة ضبط زاوية الرؤية بسهولة ووضع الهاتف في الوضع العمودي أو الأفقي. وتحسّن الوسادات المانعة للانزلاق الثبات مع الحد من الاحتكاك بالجهاز.\n\nمثالي لمتابعة مسار نظام تحديد المواقع GPS، وإجراء مكالمة دون استخدام اليدين، أو إبقاء الشاشة في متناول اليد أثناء القيادة.\n\nالمنتج: حامل هاتف ذكي للسيارة. العلامة التجارية: وينستار. الموديل: WA-01. التركيب: تثبيت على فتحة التهوية. نظام التثبيت: أذرع تثبيت مع دعامات سفلية. التوجيه: دوران بزاوية 360 درجة. الوضعيات: عمودي وأفقي. الحماية: وسادات مانعة للانزلاق. اللون: أسود. الاستخدام: الملاحة عبر GPS والمكالمات دون استخدام اليدين والاطلاع على الشاشة. محتويات العبوة: حامل هاتف ذكي وينستار WA-01 واحد.",
+          "meta_description": "حامل هاتف ذكي للسيارة وينستار WA-01 يثبّت على فتحة التهوية، مع دوران بزاوية 360 درجة ووضع عمودي أو أفقي، مثالي لنظام تحديد المواقع والمكالمات دون استخدام اليدين.",
+          "meta_keywords": "حامل هاتف للسيارة، وينستار WA-01، حامل هاتف على فتحة التهوية، حامل GPS للسيارة، إكسسوارات السيارة",
+          "meta_title": "حامل هاتف ذكي للسيارة وينستار WA-01 – تثبيت على فتحة التهوية",
+          "name": "حامل هاتف ذكي للسيارة وينستار WA-01 – تثبيت على فتحة التهوية",
+          "short_description": "حافظ على هاتفك الذكي ظاهراً بوضوح أثناء رحلاتك مع حامل السيارة وينستار WA-01."
+        },
+        "en": {
+          "description": "Keep your smartphone clearly visible on your journeys with the Winstar WA-01 car holder. It attaches directly to the vehicle's air vent and holds the phone with padded clamping arms.\n\nIts 360-degree ball joint lets you easily adjust the viewing angle and position the smartphone in portrait or landscape mode. The non-slip pads improve grip while limiting friction on the device.\n\nIdeal for following a GPS route, handling a hands-free call or keeping the screen within reach while driving.\n\nProduct: car smartphone holder. Brand: Winstar. Model: WA-01. Installation: air vent mount. Holding system: clamping arms with lower supports. Orientation: 360-degree rotation. Positions: portrait and landscape. Protection: non-slip pads. Colour: black. Use: GPS navigation, hands-free calls and screen viewing. Pack contents: one Winstar WA-01 smartphone holder.",
+          "meta_description": "Winstar WA-01 car smartphone holder with air vent mount, 360-degree rotation and portrait or landscape positioning, ideal for GPS and hands-free calls.",
+          "meta_keywords": "car phone holder, Winstar WA-01, air vent phone mount, GPS car holder, car accessories",
+          "meta_title": "Winstar WA-01 Car Smartphone Holder – Air Vent Mount",
+          "name": "Winstar WA-01 Car Smartphone Holder – Air Vent Mount",
+          "short_description": "Keep your smartphone clearly visible on your journeys with the Winstar WA-01 car holder."
+        },
+        "fr": {
+          "description": "Gardez votre smartphone bien visible pendant vos trajets avec le support voiture Winstar WA-01. Il se fixe directement sur la grille d’aération du véhicule et maintient le téléphone grâce à ses bras de serrage rembourrés.\n\nSa rotule orientable à 360° permet d’ajuster facilement l’angle de vision et de positionner le smartphone en mode portrait ou paysage. Les patins antidérapants améliorent le maintien tout en limitant les frottements sur l’appareil.\n\nIdéal pour consulter un itinéraire GPS, gérer un appel mains libres ou garder l’écran accessible pendant la conduite.\n\nProduit : support smartphone pour voiture. Marque : Winstar. Modèle : WA-01. Installation : fixation sur grille d’aération. Système de maintien : bras de serrage avec supports inférieurs. Orientation : rotation à 360°. Positions : portrait et paysage. Protection : patins antidérapants. Couleur : noir. Utilisation : navigation GPS, appels mains libres et consultation de l’écran. Contenu du pack : 1 support smartphone Winstar WA-01.",
+          "meta_description": "Support smartphone voiture Winstar WA-01 à fixer sur la grille d’aération, avec rotation à 360° et positions portrait ou paysage, idéal pour le GPS et les appels mains libres.",
+          "meta_keywords": "support smartphone voiture, Winstar WA-01, support grille aération, support GPS voiture, accessoire voiture",
+          "meta_title": "Support Smartphone Voiture Winstar WA-01 – Fixation sur Grille d’Aération",
+          "name": "Support Smartphone Voiture Winstar WA-01 – Fixation sur Grille d’Aération",
+          "short_description": "Gardez votre smartphone bien visible pendant vos trajets avec le support voiture Winstar WA-01."
+        }
+      },
+      "sku": "doshift-44642"
+    },
+    {
+      "doshift_id": 43013,
+      "locales": {
+        "ar": {
+          "description": "قاطع البراغي تولسن أداة متينة مصممة لقطع البراغي والقضبان المعدنية والمواد المشابهة الأخرى بسهولة. وبفضل بنيته المتينة ومقابضه المريحة، يوفر قبضة مريحة ورافعة ممتازة، مما يتيح قطعاً دقيقاً وفعالاً. مثالي لأعمال الأشغال اليدوية والاستخدام المهني.\n\nالبنية المتينة تضمن متانة قصوى. المقابض المريحة توفر راحة مثالية أثناء الاستخدام. الشفرات من الفولاذ المقسى لقطع دقيق ونظيف. مثالي لقطع البراغي والقضبان المعدنية والمواد الصلبة الأخرى. مصمم لأعمال الأشغال اليدوية وكذلك للاستخدام المهني.",
+          "meta_description": "قاطع براغي تولسن متين بشفرات من الفولاذ المقسى ومقابض مريحة، لقطع البراغي والقضبان المعدنية بدقة، للأشغال اليدوية والاستخدام المهني.",
+          "meta_keywords": "قاطع براغي، تولسن، أداة قطع معدن، أدوات الأشغال اليدوية، أدوات مهنية",
+          "meta_title": "قاطع براغي تولسن متين ومقاوم",
+          "name": "قاطع براغي متين ومقاوم (اللون حسب التوفر)",
+          "short_description": "قاطع البراغي تولسن أداة متينة مصممة لقطع البراغي والقضبان المعدنية والمواد المشابهة الأخرى بسهولة."
+        },
+        "en": {
+          "description": "The TOLSEN bolt cutter is a robust tool designed to easily cut bolts, metal rods and other similar materials. Thanks to its solid construction and ergonomic handles, it offers a comfortable grip and excellent leverage, allowing precise and efficient cutting. Ideal for DIY work and professional use.\n\nSolid construction for maximum durability. Ergonomic handles for optimal comfort during use. Hardened steel blades for precise, clean cutting. Ideal for cutting bolts, metal rods and other hard materials. Designed for DIY work as well as professional use.",
+          "meta_description": "TOLSEN bolt cutter with hardened steel blades and ergonomic handles, for precise cutting of bolts and metal rods, for DIY and professional use.",
+          "meta_keywords": "bolt cutter, TOLSEN, metal cutting tool, DIY tools, professional tools",
+          "meta_title": "TOLSEN Strong and Durable Bolt Cutter",
+          "name": "Strong and Durable Bolt Cutter (Colour According to Availability)",
+          "short_description": "The TOLSEN bolt cutter is a robust tool designed to easily cut bolts, metal rods and other similar materials."
+        },
+        "fr": {
+          "description": "Le coupe-boulons TOLSEN est un outil robuste conçu pour couper facilement les boulons, tiges métalliques et autres matériaux similaires. Grâce à sa construction solide et ses poignées ergonomiques, il offre une prise confortable et un excellent levier, permettant une coupe précise et efficace. Idéal pour les travaux de bricolage et professionnels.\n\nConstruction robuste pour une durabilité maximale. Poignées ergonomiques pour un confort optimal pendant l’utilisation. Lames en acier trempé pour une coupe précise et nette. Idéal pour couper des boulons, tiges métalliques et autres matériaux durs. Conçu pour les travaux de bricolage ainsi que pour une utilisation professionnelle.",
+          "meta_description": "Coupe-boulons TOLSEN robuste, avec lames en acier trempé et poignées ergonomiques, pour couper boulons et tiges métalliques avec précision, en bricolage ou en usage professionnel.",
+          "meta_keywords": "coupe-boulons, TOLSEN, outil de coupe métal, outils de bricolage, outils professionnels",
+          "meta_title": "Coupe-boulons TOLSEN Solide et Résistant",
+          "name": "Coupe-boulons Solide et Résistant (Couleur selon disponibilité)",
+          "short_description": "Le coupe-boulons TOLSEN est un outil robuste conçu pour couper facilement les boulons, tiges métalliques et autres matériaux similaires."
+        }
+      },
+      "sku": "doshift-43013"
+    },
+    {
+      "doshift_id": 43005,
+      "locales": {
+        "ar": {
+          "description": "اختاري حزام شد الخصر للجنسين المصمم لمنحك دعماً جيداً وتأثيراً مشدوداً فورياً وتعديلاً مريحاً كل يوم. وبفضل قماشه المرن الذي يسمح بمرور الهواء، يحتضن القوام مع بقائه مريحاً أثناء جلسات الرياضة والمشي والأنشطة اليومية.\n\nيتيح لك إغلاقه القابل للتعديل ضبط الشد بسهولة حسب راحتك ومستوى الدعم الذي تبحث عنه. ويساعد تصميمه المريح على دعم منطقة البطن وأسفل الظهر، مع المساعدة على تحسين وضعية الجسم. وهو خفي تحت الملابس ويناسب النساء والرجال على حد سواء.\n\nمثالي للتدريب واللياقة البدنية والمشي أو الاستخدام اليومي، ويجمع هذا الحزام بين المرونة والدعم والعملية. إكسسوار مفيد لمن يبحث عن تأثير منحوت وراحة أفضل أثناء الجهد.\n\nنوع المنتج: حزام شد خصر للجنسين. الوظيفة: تأثير مشدود ودعم البطن. الجنس: للجنسين. المقاس: L. الخامة: قماش مرن. الإغلاق: قابل للتعديل. الراحة: يسمح بمرور الهواء ومريح. الاستخدام: الرياضة واللياقة البدنية والمشي والاستخدام اليومي. المنطقة المستهدفة: الخصر والبطن ودعم أسفل الظهر.",
+          "meta_description": "حزام شد خصر للجنسين مرن ويسمح بمرور الهواء، بإغلاق قابل للتعديل ودعم مريح للبطن وأسفل الظهر، للرياضة والمشي والاستخدام اليومي، مقاس L.",
+          "meta_keywords": "حزام شد الخصر، حزام رياضي، حزام دعم الظهر، حزام للجنسين، إكسسوارات اللياقة",
+          "meta_title": "حزام شد الخصر للجنسين مرن – مقاس L",
+          "name": "حزام شد الخصر للجنسين مرن ومشدود – مقاس L",
+          "short_description": "اختاري حزام شد الخصر للجنسين المصمم لمنحك دعماً جيداً وتأثيراً مشدوداً فورياً وتعديلاً مريحاً كل يوم."
+        },
+        "en": {
+          "description": "Choose a unisex slimming waist belt designed to offer good support, an instant slimming effect and comfortable everyday adjustment. Thanks to its elastic, breathable fabric, it follows the silhouette while staying pleasant to wear during sports sessions, walking or everyday activities.\n\nIts adjustable fastening lets you easily adapt the tightness to your comfort and the level of support you want. Its ergonomic design helps support the abdominal and lower back area, while helping to improve posture. Discreet under clothing, it suits both women and men.\n\nIdeal for training, fitness, walking or daily use, this belt combines flexibility, support and practicality. A useful accessory for anyone looking for a sculpting effect and better comfort during effort.\n\nProduct type: unisex slimming waist belt. Function: slimming effect and abdominal support. Gender: unisex. Size: L. Material: elastic fabric. Fastening: adjustable. Comfort: breathable and comfortable. Use: sport, fitness, walking, daily use. Target area: waist, abdomen, lower back support.",
+          "meta_description": "Unisex elastic, breathable slimming waist belt with adjustable fastening and comfortable abdominal and lower back support, for sport, walking and daily use, size L.",
+          "meta_keywords": "slimming waist belt, sports belt, back support belt, unisex belt, fitness accessories",
+          "meta_title": "Unisex Elastic Slimming Waist Belt – Size L",
+          "name": "Unisex Elastic Slimming Waist Belt – Size L",
+          "short_description": "Choose a unisex slimming waist belt designed to offer good support, an instant slimming effect and comfortable everyday adjustment."
+        },
+        "fr": {
+          "description": "Optez pour une ceinture serre-taille unisexe pensée pour offrir un bon maintien, un effet gainant immédiat et un ajustement confortable au quotidien. Grâce à sa matière élastique et respirante, elle épouse la silhouette tout en restant agréable à porter pendant les séances de sport, la marche ou les activités de tous les jours.\n\nSa fermeture ajustable permet d’adapter facilement le serrage selon votre confort et le niveau de maintien recherché. Son design ergonomique contribue à soutenir la zone abdominale et lombaire, tout en aidant à améliorer le maintien postural. Discrète sous les vêtements, elle convient aussi bien aux femmes qu’aux hommes.\n\nIdéale pour l’entraînement, le fitness, la marche, ou une utilisation quotidienne, cette ceinture combine souplesse, maintien et praticité. Un accessoire utile pour celles et ceux qui recherchent un effet sculptant et un meilleur confort pendant l’effort.\n\nType de produit : ceinture serre-taille unisexe. Fonction : effet gainant et maintien abdominal. Genre : unisexe. Taille : L. Matière : tissu élastique. Fermeture : ajustable. Confort : respirant et confortable. Utilisation : sport, fitness, marche, usage quotidien. Zone ciblée : taille, abdomen, soutien lombaire.",
+          "meta_description": "Ceinture serre-taille unisexe élastique et respirante, à fermeture ajustable, avec un maintien confortable de l’abdomen et du bas du dos, pour le sport, la marche et le quotidien, taille L.",
+          "meta_keywords": "ceinture serre-taille, ceinture gainante, ceinture de sport, soutien lombaire, ceinture unisexe",
+          "meta_title": "Ceinture Serre-Taille Unisexe Gainante Élastique – Taille L",
+          "name": "Ceinture Serre-Taille Unisexe Gainante Élastique – Taille L",
+          "short_description": "Optez pour une ceinture serre-taille unisexe pensée pour offrir un bon maintien, un effet gainant immédiat et un ajustement confortable au quotidien."
+        }
+      },
+      "sku": "doshift-43005"
+    },
+    {
+      "doshift_id": 44583,
+      "locales": {
+        "ar": {
+          "description": "لوح التقطيع الأبيض هذا مستطيل الشكل ويبلغ قياسه 40 سم × 28 سم.\n\nسمكه 0.8 سم وهو مصنوع من بلاستيك البولي بروبيلين.\n\nوهو مقاوم للتآكل، ولا يتلطخ ولا يمتص العصائر أو البكتيريا أو الروائح.\n\nسهل التنظيف ويمكن غسله في غسالة الأطباق.\n\nويمكن تعليقه.\n\nوزنه 0.35 كغ.",
+          "meta_description": "لوح تقطيع أبيض مستطيل 40 سم × 28 سم، بسمك 0.8 سم ووزن 0.35 كغ، مصنوع من بلاستيك البولي بروبيلين، سهل التنظيف ويمكن غسله في غسالة الأطباق.",
+          "meta_keywords": "لوح تقطيع، لوح تقطيع بلاستيكي، أدوات المطبخ، لوح تقطيع أبيض، لوح تقطيع قابل للغسل في غسالة الأطباق",
+          "meta_title": "لوح تقطيع بلاستيكي مقاوم للبكتيريا 40 × 28 سم",
+          "name": "لوح تقطيع بلاستيكي مقاوم للبكتيريا، أداة مطبخ منزلية (اللون حسب التوفر)",
+          "short_description": "لوح التقطيع الأبيض هذا مستطيل الشكل ويبلغ قياسه 40 سم × 28 سم."
+        },
+        "en": {
+          "description": "This white cutting board is rectangular and measures 40 cm x 28 cm.\n\nIt is 0.8 cm thick and made of PP plastic.\n\nIt is wear-resistant, does not stain and does not absorb juices, bacteria or odours.\n\nIt is easy to clean and can be washed in the dishwasher.\n\nIt can be hung up.\n\nIts weight is 0.35 kg.",
+          "meta_description": "White rectangular cutting board, 40 cm x 28 cm, 0.8 cm thick and 0.35 kg, made of PP plastic, easy to clean and dishwasher safe.",
+          "meta_keywords": "cutting board, plastic cutting board, kitchen tools, white cutting board, dishwasher safe cutting board",
+          "meta_title": "Antibacterial Plastic Cutting Board 40 x 28 cm",
+          "name": "Antibacterial Plastic Cutting Board, Home Kitchen Tool (Colour According to Availability)",
+          "short_description": "This white cutting board is rectangular and measures 40 cm x 28 cm."
+        },
+        "fr": {
+          "description": "Cette planche à découper blanche est rectangulaire et mesure 40 cm x 28 cm.\n\nElle est épaisse de 0,8 cm et est faite de plastique PP.\n\nElle est résistante à l’usure, ne tache pas et n’absorbe pas de jus, de bactéries ou d’odeurs.\n\nElle est facile à nettoyer et peut être lavée au lave-vaisselle.\n\nElle peut être suspendue.\n\nSon poids est de 0,35 kg.",
+          "meta_description": "Planche à découper blanche rectangulaire de 40 cm x 28 cm, épaisse de 0,8 cm et pesant 0,35 kg, en plastique PP, facile à nettoyer et lavable au lave-vaisselle.",
+          "meta_keywords": "planche à découper, planche plastique, ustensiles de cuisine, planche blanche, planche lavable au lave-vaisselle",
+          "meta_title": "Planche à Découper en Plastique Antibactérienne 40 x 28 cm",
+          "name": "Planche à Découper en Plastique Antibactérienne, Outil de Cuisine Domestique (Couleur selon disponibilité)",
+          "short_description": "Cette planche à découper blanche est rectangulaire et mesure 40 cm x 28 cm."
+        }
+      },
+      "sku": "doshift-44583"
+    },
+    {
+      "doshift_id": 44549,
+      "locales": {
+        "ar": {
+          "description": "واقيات الساق القابلة للتعديل هذه مصممة لتوفير حماية مثالية مع ضمان راحة ممتازة أثناء اللعب. وهي مناسبة للاعبين من جميع المستويات، وتحمي الساقين بفعالية من الصدمات والضربات والاحتكاكات المتكررة أثناء التدريبات والمباريات. وتصميمها المريح يتبع شكل الساق تماماً، مما يضمن ثباتاً جيداً دون إعاقة الحركة.\n\nوبفضل بنيتها المتينة وبطانتها الداخلية المبطنة، تجمع واقيات الساق هذه بين الأمان والخفة. وتتيح الأشرطة القابلة للتعديل تثبيتاً آمناً ومخصصاً، مما يجعل هذا المنتج مثالياً لكرة القدم وكرة الصالات أو أي رياضة أخرى تتطلب حماية الساقين.\n\nالنوع: واقيات ساق رياضية. الاستخدام: كرة القدم وكرة الصالات والتدريب الرياضي. الأبعاد: 14 سم × 8 سم. المادة الخارجية: غلاف صلب مقاوم للصدمات. الداخل: بطانة ناعمة ومريحة. التثبيت: أشرطة مرنة قابلة للتعديل. الراحة: خفيفة ومريحة ولا تعيق الحركة. التهوية: فتحات تهوية لتقليل التعرق. اللون: أسود. مناسبة للأطفال والمراهقين والبالغين.",
+          "meta_description": "واقيات ساق رياضية قابلة للتعديل بغلاف صلب مقاوم للصدمات وبطانة ناعمة، بأبعاد 14 سم × 8 سم، لكرة القدم وكرة الصالات والتدريب.",
+          "meta_keywords": "واقيات ساق، واقيات ساق لكرة القدم، حماية الساق، معدات كرة القدم، واقيات ساق قابلة للتعديل",
+          "meta_title": "واقيات ساق قابلة للتعديل – حماية وراحة لكرة القدم",
+          "name": "واقيات ساق قابلة للتعديل – راحة وحماية وأداء",
+          "short_description": "واقيات الساق القابلة للتعديل هذه مصممة لتوفير حماية مثالية مع ضمان راحة ممتازة أثناء اللعب."
+        },
+        "en": {
+          "description": "These adjustable shin guards are designed to offer optimal protection while ensuring excellent comfort during play. Suitable for players of all levels, they effectively protect the shins against shocks, blows and frequent contact during training and matches. Their ergonomic design follows the shape of the leg perfectly, ensuring good stability without hindering movement.\n\nThanks to their robust structure and padded interior, these shin guards combine safety and lightness. The adjustable straps allow a secure, personalised fit, making this product ideal for football, futsal or any other sport requiring leg protection.\n\nType: sports shin guards. Use: football, futsal, sports training. Dimensions: 14 cm x 8 cm. Outer material: shock-resistant rigid shell. Interior: soft, comfortable padding. Fastening: adjustable elastic straps. Comfort: light, ergonomic, does not hinder movement. Breathability: ventilation holes to reduce perspiration. Colour: black. Suitable for children, teenagers and adults.",
+          "meta_description": "Adjustable sports shin guards with a shock-resistant rigid shell and soft padding, 14 cm x 8 cm, for football, futsal and training.",
+          "meta_keywords": "shin guards, football shin guards, leg protection, football equipment, adjustable shin guards",
+          "meta_title": "Adjustable Shin Guards – Protection and Comfort for Football",
+          "name": "Adjustable Shin Guards – Comfort, Protection and Performance",
+          "short_description": "These adjustable shin guards are designed to offer optimal protection while ensuring excellent comfort during play."
+        },
+        "fr": {
+          "description": "Ces protège-tibias ajustables sont conçus pour offrir une protection optimale tout en garantissant un excellent confort pendant le jeu. Adaptés aux joueurs de tous niveaux, ils protègent efficacement les tibias contre les chocs, coups et contacts fréquents lors des entraînements et des matchs. Leur design ergonomique épouse parfaitement la forme de la jambe, assurant une bonne stabilité sans gêner les mouvements.\n\nGrâce à leur structure robuste et leur intérieur rembourré, ces protège-tibias combinent sécurité et légèreté. Les sangles ajustables permettent un maintien sûr et personnalisé, rendant ce produit idéal pour le football, le futsal ou tout autre sport nécessitant une protection des jambes.\n\nType : protège-tibias de sport. Utilisation : football, futsal, entraînement sportif. Dimensions : 14 cm × 8 cm. Matériau extérieur : coque rigide résistante aux chocs. Intérieur : rembourrage doux et confortable. Fixation : sangles élastiques ajustables. Confort : léger, ergonomique, ne gêne pas les mouvements. Respirabilité : orifices d’aération pour réduire la transpiration. Couleur : noir. Convient pour : enfants, adolescents et adultes.",
+          "meta_description": "Protège-tibias de sport ajustables avec coque rigide résistante aux chocs et rembourrage doux, 14 cm × 8 cm, pour le football, le futsal et l’entraînement.",
+          "meta_keywords": "protège-tibias, protège-tibias football, protection des jambes, équipement de football, protège-tibias ajustables",
+          "meta_title": "Protège-Tibias Ajustables – Protection et Confort pour le Football",
+          "name": "Protège-Tibias Ajustables – Confort, Protection et Performance",
+          "short_description": "Ces protège-tibias ajustables sont conçus pour offrir une protection optimale tout en garantissant un excellent confort pendant le jeu."
+        }
+      },
+      "sku": "doshift-44549"
+    },
+    {
+      "doshift_id": 44512,
+      "locales": {
+        "ar": {
+          "description": "دعامة المعصم القابلة للتعديل هذه مصممة لتوفير دعم ثابت ومريح كل يوم. وبفضل بنيتها المعززة وأشرطتها اللاصقة، تتبع شكل المعصم بشكل صحيح لتحسين الدعم والثبات أثناء الأنشطة اليومية.\n\nيتيح تصميمها المريح تعديلاً مخصصاً حسب مستوى الشد المطلوب. وهي مصنوعة من مادة متينة ومريحة عند ارتدائها، وتساعد على تثبيت المعصم مع ترك حرية حركة جيدة للأصابع. مثالية للاستخدام المنزلي أو الرياضي أو المهني، وتناسب الأشخاص الذين يبحثون عن دعم عملي سهل التركيب وقابل لإعادة الاستخدام.\n\nنوع المنتج: دعامة معصم. الاستخدام: تثبيت المعصم ودعمه. نظام الإغلاق: أشرطة لاصقة قابلة للتعديل. عدد الأشرطة: 3 أشرطة رئيسية. الخامة: قماش معزز ويسمح بمرور الهواء. التصميم: قابل للتعديل ومريح. اللون: أسود. المقاس: قابل للتعديل. المزايا: دعم جيد وراحة في الاستخدام وتعديل سهل. الجمهور: للبالغين. قابلة لإعادة الاستخدام: نعم.",
+          "meta_description": "دعامة معصم قابلة للتعديل بأشرطة لاصقة، 3 أشرطة رئيسية، من قماش معزز يسمح بمرور الهواء، لدعم مريح وثابت للمعصم كل يوم.",
+          "meta_keywords": "دعامة معصم، دعم المعصم، دعامة قابلة للتعديل، إكسسوارات رياضية، دعم اليد",
+          "meta_title": "دعامة معصم قابلة للتعديل بأشرطة تثبيت",
+          "name": "دعامة معصم قابلة للتعديل بأشرطة تثبيت – دعم مريح وقابل للتعديل",
+          "short_description": "دعامة المعصم القابلة للتعديل هذه مصممة لتوفير دعم ثابت ومريح كل يوم."
+        },
+        "en": {
+          "description": "This adjustable wrist brace is designed to offer stable, comfortable support every day. Thanks to its reinforced structure and self-gripping straps, it follows the shape of the wrist correctly to improve support and stability during everyday activities.\n\nIts ergonomic design allows personalised adjustment according to the desired level of tightness. Made from a resistant, pleasant-to-wear material, it helps hold the wrist while leaving good freedom of movement for the fingers. Ideal for home, sports or professional use, this brace suits people looking for practical support that is simple to put on and reusable.\n\nProduct type: wrist brace. Use: wrist support and bracing. Fastening system: adjustable self-gripping straps. Number of straps: 3 main straps. Material: reinforced, breathable fabric. Design: adjustable and ergonomic. Colour: black. Size: adjustable. Benefits: good support, comfortable to use, easy adjustment. Audience: adult use. Reusable: yes.",
+          "meta_description": "Adjustable wrist brace with self-gripping straps, 3 main straps, in reinforced breathable fabric, for comfortable, stable everyday wrist support.",
+          "meta_keywords": "wrist brace, wrist support, adjustable brace, sports accessories, hand support",
+          "meta_title": "Adjustable Wrist Brace with Support Straps",
+          "name": "Adjustable Wrist Brace with Support Straps – Comfortable and Adjustable Support",
+          "short_description": "This adjustable wrist brace is designed to offer stable, comfortable support every day."
+        },
+        "fr": {
+          "description": "Cette attelle de poignet réglable est conçue pour offrir un maintien stable et confortable au quotidien. Grâce à sa structure renforcée et à ses sangles auto-agrippantes, elle épouse correctement la forme du poignet afin d’améliorer le soutien et la stabilité lors des activités de tous les jours.\n\nSon design ergonomique permet un ajustement personnalisé selon le niveau de serrage souhaité. Fabriquée dans une matière résistante et agréable à porter, elle aide à maintenir le poignet tout en laissant une bonne liberté de mouvement aux doigts. Idéale pour un usage domestique, sportif ou professionnel, cette attelle convient aux personnes recherchant un support pratique, simple à mettre en place et réutilisable.\n\nType de produit : attelle de poignet. Utilisation : maintien et soutien du poignet. Système de fermeture : sangles auto-agrippantes réglables. Nombre de sangles : 3 sangles principales. Matière : tissu renforcé et respirant. Conception : ajustable et ergonomique. Couleur : noir. Taille : ajustable. Avantages : bon maintien, confort d’utilisation, réglage facile. Public : usage adulte. Réutilisable : oui.",
+          "meta_description": "Attelle de poignet réglable avec sangles auto-agrippantes, 3 sangles principales, en tissu renforcé et respirant, pour un soutien stable et confortable au quotidien.",
+          "meta_keywords": "attelle de poignet, soutien du poignet, attelle réglable, accessoires de sport, soutien de la main",
+          "meta_title": "Attelle de Poignet Réglable avec Sangles de Maintien",
+          "name": "Attelle de Poignet Réglable avec Sangles de Maintien – Support Confortable et Ajustable",
+          "short_description": "Cette attelle de poignet réglable est conçue pour offrir un maintien stable et confortable au quotidien."
+        }
+      },
+      "sku": "doshift-44512"
+    },
+    {
+      "doshift_id": 44510,
+      "locales": {
+        "ar": {
+          "description": "سهّل أعمال التطعيم الخاصة بك مع ملقط التطعيم العملي والدقيق هذا، المصمم لعمل قصات نظيفة ومنتظمة على نباتاتك وشجيراتك وأشجارك المثمرة. وبفضل نظامه المريح ذي النابض، يوفر قبضة مريحة ويقلل الجهد أثناء الاستخدام. ويأتي مع عدة شفرات قابلة للتبديل، مما يتيح لك تكييف القص حسب احتياجاتك لتحسين الالتحام بين الأصل والطعم.\n\nنوع المنتج: ملقط تطعيم. الوظيفة: قص وتطعيم النباتات. الاستخدام: البستنة وزراعة الأشجار والعناية بالنباتات. الخامة: معدن وبلاستيك متين. اللون: أسود وبرتقالي. الإكسسوارات المرفقة: شفرات قابلة للتبديل. القبضة: مريحة.",
+          "meta_description": "ملقط تطعيم حديقة 3 في 1 عملي ودقيق، مع شفرات قابلة للتبديل وقبضة مريحة بنابض، لقصات نظيفة على النباتات والأشجار المثمرة.",
+          "meta_keywords": "ملقط تطعيم، أدوات التطعيم، أدوات البستنة، أدوات الحديقة، تطعيم الأشجار المثمرة",
+          "meta_title": "ملقط تطعيم حديقة 3 في 1 مع شفرات قابلة للتبديل",
+          "name": "ملقط تطعيم حديقة 3 في 1 مع شفرات قابلة للتبديل",
+          "short_description": "سهّل أعمال التطعيم الخاصة بك مع ملقط التطعيم العملي والدقيق هذا، المصمم لعمل قصات نظيفة ومنتظمة على نباتاتك وشجيراتك وأشجارك المثمرة."
+        },
+        "en": {
+          "description": "Make your grafting work easier with these practical, precise grafting pliers, designed to make clean, even cuts on your plants, shrubs and fruit trees. Thanks to their ergonomic spring system, they offer a comfortable grip and reduce effort during use. Supplied with several interchangeable blades, they let you adapt the cut to your needs to improve the join between rootstock and scion.\n\nProduct type: grafting pliers. Function: cutting and grafting plants. Use: gardening, arboriculture, plant care. Material: sturdy metal and plastic. Colour: black and orange. Accessories included: interchangeable blades. Grip: ergonomic.",
+          "meta_description": "Practical, precise 3-in-1 garden grafting pliers with interchangeable blades and an ergonomic spring grip, for clean cuts on plants and fruit trees.",
+          "meta_keywords": "grafting pliers, grafting tools, gardening tools, garden tools, fruit tree grafting",
+          "meta_title": "3-in-1 Garden Grafting Pliers with Interchangeable Blades",
+          "name": "3-in-1 Garden Grafting Pliers with Interchangeable Blades",
+          "short_description": "Make your grafting work easier with these practical, precise grafting pliers, designed to make clean, even cuts on your plants, shrubs and fruit trees."
+        },
+        "fr": {
+          "description": "Facilitez vos travaux de greffe avec cette pince de greffage pratique et précise, conçue pour réaliser des coupes nettes et régulières sur vos plantes, arbustes et arbres fruitiers. Grâce à son système ergonomique à ressort, elle offre une prise en main confortable et réduit l’effort pendant l’utilisation. Livrée avec plusieurs lames interchangeables, elle permet d’adapter la coupe selon vos besoins pour améliorer l’assemblage entre porte-greffe et greffon.\n\nType de produit : pince de greffage. Fonction : coupe et greffage de plantes. Utilisation : jardinage, arboriculture, entretien des plantes. Matière : métal et plastique robuste. Couleur : noir et orange. Accessoires inclus : lames interchangeables. Prise en main : ergonomique.",
+          "meta_description": "Pince de greffage de jardin 3 en 1, pratique et précise, avec lames interchangeables et prise en main ergonomique à ressort, pour des coupes nettes sur plantes et arbres fruitiers.",
+          "meta_keywords": "pince de greffage, outils de greffage, outils de jardinage, outils de jardin, greffage arbres fruitiers",
+          "meta_title": "Pince de Greffage de Jardin 3 en 1 avec Lames Interchangeables",
+          "name": "Pince de Greffage de Jardin 3 en 1 avec Lames Interchangeables",
+          "short_description": "Facilitez vos travaux de greffe avec cette pince de greffage pratique et précise, conçue pour réaliser des coupes nettes et régulières sur vos plantes, arbustes et arbres fruitiers."
+        }
+      },
+      "sku": "doshift-44510"
+    },
+    {
+      "doshift_id": 44485,
+      "locales": {
+        "ar": {
+          "description": "أعيدي الحياة إلى ملابسك وسجادك وأقمشتك مع ماكينة إزالة الوبر اليدوية عالية الفعالية هذه. وهي مصممة بشفرة من النحاس النقي المتين ومقبض خشبي مريح، وتزيل بسهولة الوبر وشعر الحيوانات الأليفة والشعر والبقايا دون إتلاف الأقمشة. صغيرة وخفيفة وبدون بطارية، وهي الأداة المثالية للتنظيف السريع في المنزل أو أثناء التنقل، مع احترام البيئة.\n\nالنوع: ماكينة إزالة وبر يدوية. مادة الشفرة: نحاس نقي متين ومقاوم للتآكل. المقبض: خشب مريح مانع للانزلاق. اللون: أصفر. الوظيفة: إزالة الوبر وشعر الحيوانات الأليفة. الاستخدام: الملابس والمعاطف والأرائك والسجاد والستائر والأغطية والأثاث. الطاقة: لا حاجة إلى بطارية. الفعالية: تنظيف سريع دون بقايا لاصقة. قابلية الحمل: خفيفة وصغيرة وسهلة النقل. الميزة الرئيسية: قابلة لإعادة الاستخدام وصديقة للبيئة وتدوم طويلاً.",
+          "meta_description": "ماكينة إزالة وبر يدوية بشفرة نحاس نقي ومقبض خشبي مريح، تزيل الوبر وشعر الحيوانات الأليفة من الملابس والسجاد والأثاث، بدون بطارية وقابلة لإعادة الاستخدام.",
+          "meta_keywords": "ماكينة إزالة الوبر، إزالة شعر الحيوانات، منظف الملابس، إزالة الوبر من الملابس، أداة تنظيف يدوية",
+          "meta_title": "ماكينة إزالة الوبر اليدوية – منظف الوبر وشعر الحيوانات",
+          "name": "ماكينة إزالة الوبر اليدوية – منظف الوبر وشعر الحيوانات الأليفة",
+          "short_description": "أعيدي الحياة إلى ملابسك وسجادك وأقمشتك مع ماكينة إزالة الوبر اليدوية عالية الفعالية هذه."
+        },
+        "en": {
+          "description": "Give your clothes, rugs and textiles a second life with this highly effective manual anti-pilling razor. Designed with a durable pure copper blade and an ergonomic wooden handle, it easily removes lint, pet hair, hair and residue without damaging fabrics. Compact, light and battery-free, it is the ideal tool for quick cleaning at home or on the go, while respecting the environment.\n\nType: manual anti-pilling razor / lint remover. Blade material: pure copper, durable and wear-resistant. Handle: ergonomic, non-slip wood. Colour: yellow. Function: removing lint, pills and pet hair. Use: clothes, coats, sofas, rugs, curtains, blankets, furniture. Power: no battery required. Effectiveness: quick cleaning without sticky residue. Portability: light, compact, easy to carry. Main advantage: reusable, ecological and long-lasting.",
+          "meta_description": "Manual anti-pilling razor with a pure copper blade and ergonomic wooden handle, removes lint and pet hair from clothes, rugs and furniture, battery-free and reusable.",
+          "meta_keywords": "lint remover, anti-pilling razor, pet hair remover, clothes cleaner, manual cleaning tool",
+          "meta_title": "Manual Anti-Pilling Razor – Lint and Pet Hair Remover",
+          "name": "Manual Anti-Pilling Razor – Lint and Pet Hair Remover",
+          "short_description": "Give your clothes, rugs and textiles a second life with this highly effective manual anti-pilling razor."
+        },
+        "fr": {
+          "description": "Redonnez une seconde vie à vos vêtements, tapis et textiles avec ce rasoir anti-bouloche manuel haute efficacité. Conçu avec une lame en cuivre pur durable et un manche ergonomique en bois, il élimine facilement peluches, poils d’animaux, cheveux et résidus sans abîmer les tissus. Compact, léger et sans batterie, c’est l’outil idéal pour un nettoyage rapide à la maison ou en déplacement, tout en respectant l’environnement.\n\nType : rasoir anti-bouloche manuel. Matériau de la lame : cuivre pur, durable et résistant à l’usure. Manche : bois ergonomique, antidérapant. Couleur : jaune. Fonction : élimination des peluches, bouloches, poils d’animaux. Utilisation : vêtements, manteaux, canapés, tapis, rideaux, couvertures, meubles. Alimentation : aucune batterie requise. Efficacité : nettoyage rapide sans résidus collants. Portabilité : léger, compact, facile à transporter. Avantage principal : réutilisable, écologique et longue durée.",
+          "meta_description": "Rasoir anti-bouloche manuel à lame en cuivre pur et manche ergonomique en bois, il élimine peluches et poils d’animaux des vêtements, tapis et meubles, sans batterie et réutilisable.",
+          "meta_keywords": "rasoir anti-bouloche, nettoyeur de peluches, poils d’animaux, entretien des vêtements, outil de nettoyage manuel",
+          "meta_title": "Rasoir Anti-Bouloche Manuel – Nettoyeur de Peluches et Poils d’Animaux",
+          "name": "Rasoir Anti-Bouloche Manuel – Nettoyeur de Peluches et Poils d’Animaux",
+          "short_description": "Redonnez une seconde vie à vos vêtements, tapis et textiles avec ce rasoir anti-bouloche manuel haute efficacité."
+        }
+      },
+      "sku": "doshift-44485"
+    },
+    {
+      "doshift_id": 44480,
+      "locales": {
+        "ar": {
+          "description": "منظم غاز عالي الجودة، مصمم لتلبية جميع احتياجاتك في تنظيم الضغط لقوارير الغاز الصغيرة 6 كغ. وسواء كنت من عشاق التخييم أو محترفاً في الصناعة أو تبحث ببساطة عن طريقة آمنة وفعالة لإدارة ضغط الغاز، فإن هذا المنظم هو الحل المثالي.\n\nالموثوقية: هذا المنظم مصنوع من مواد عالية الجودة وبهندسة متقدمة لضمان موثوقية استثنائية. ويمكنك الاعتماد عليه لتنظيم ضغط الغاز بدقة وثبات، مهما كانت الظروف.\n\nالسلامة أولاً: السلامة هي أولويتنا المطلقة.",
+          "meta_description": "منظم غاز عالي الجودة لقوارير الغاز الصغيرة 6 كغ، لتنظيم دقيق وثابت للضغط، مناسب للتخييم والاستخدام المهني.",
+          "meta_keywords": "منظم غاز، منظم ضغط الغاز، منظم قارورة غاز، إكسسوارات الغاز، منظم غاز للتخييم",
+          "meta_title": "منظم غاز منخفض الضغط لقارورة صغيرة 6 كغ",
+          "name": "منظم غاز منخفض الضغط لقارورة صغيرة 6 كغ",
+          "short_description": "منظم غاز عالي الجودة، مصمم لتلبية جميع احتياجاتك في تنظيم الضغط لقوارير الغاز الصغيرة 6 كغ."
+        },
+        "en": {
+          "description": "High-quality gas regulator, designed to meet all your pressure regulation needs for small 6 kg gas bottles. Whether you are a camping enthusiast, an industry professional or simply looking for a safe, effective way to manage your gas pressure, this regulator is the ideal solution.\n\nUnmatched reliability: this regulator is made with high-quality materials and advanced engineering to guarantee exceptional reliability. You can rely on it to regulate your gas pressure precisely and steadily, whatever the situation.\n\nSafety first: safety is our absolute priority.",
+          "meta_description": "High-quality gas regulator for small 6 kg gas bottles, for precise, stable pressure regulation, suitable for camping and professional use.",
+          "meta_keywords": "gas regulator, gas pressure regulator, gas bottle regulator, gas accessories, camping gas regulator",
+          "meta_title": "Low-Pressure Gas Regulator, Small 6 kg Bottle",
+          "name": "Low-Pressure Gas Regulator, Small 6 kg Bottle",
+          "short_description": "High-quality gas regulator, designed to meet all your pressure regulation needs for small 6 kg gas bottles."
+        },
+        "fr": {
+          "description": "Détendeur de gaz de haute qualité, conçu pour répondre à tous vos besoins en matière de régulation de pression pour les petites bouteilles de gaz de 6 kg. Que vous soyez un passionné de camping, un professionnel de l’industrie ou tout simplement à la recherche d’un moyen sûr et efficace de gérer la pression de votre gaz, ce détendeur est la solution idéale.\n\nFiabilité inégalée : notre détendeur est fabriqué avec des matériaux de haute qualité et une ingénierie de pointe pour garantir une fiabilité exceptionnelle. Vous pouvez compter sur lui pour réguler la pression de votre gaz de manière précise et stable, quelle que soit la situation.\n\nSécurité avant tout : la sécurité est notre priorité absolue.",
+          "meta_description": "Détendeur de gaz de haute qualité pour les petites bouteilles de gaz de 6 kg, pour une régulation de pression précise et stable, adapté au camping et à l’usage professionnel.",
+          "meta_keywords": "détendeur de gaz, régulateur de pression gaz, détendeur bouteille de gaz, accessoires gaz, détendeur gaz camping",
+          "meta_title": "Détendeur de Gaz à Basse Pression, Petite Bouteille 6 kg",
+          "name": "Détendeur de Gaz à Basse Pression, Petite Bouteille 6 kg",
+          "short_description": "Détendeur de gaz de haute qualité, conçu pour répondre à tous vos besoins en matière de régulation de pression pour les petites bouteilles de gaz de 6 kg."
+        }
+      },
+      "sku": "doshift-44480"
+    },
+    {
+      "doshift_id": 44475,
+      "locales": {
+        "ar": {
+          "description": "ابقَ محمياً من المطر مع هذه المظلة القابلة للطي الصغيرة، العملية والأنيقة، المثالية للاستخدام اليومي. وهي خفيفة وسهلة الحمل، وتنزلق بسهولة في حقيبة أو سيارة أو درج بفضل حجمها الصغير وحقيبتها المطابقة.\n\nالنوع: مظلة قابلة للطي صغيرة. الاستخدام: الحماية من المطر وسوء الأحوال الجوية. خامة القماش: قماش مقاوم للماء. الهيكل: إطار معزز. الشكل: قابلة للطي وسهلة الحمل. الإكسسوار المرفق: حقيبة تخزين مطابقة. المقبض: مريح.",
+          "meta_description": "مظلة قابلة للطي صغيرة وخفيفة، بقماش مقاوم للماء وإطار معزز وحقيبة تخزين مطابقة، للحماية من المطر كل يوم.",
+          "meta_keywords": "مظلة قابلة للطي، مظلة صغيرة، مظلة مطر، مظلة محمولة، إكسسوارات المطر",
+          "meta_title": "مظلة قابلة للطي صغيرة مع حقيبة تخزين",
+          "name": "مظلة قابلة للطي صغيرة مع حقيبة تخزين",
+          "short_description": "ابقَ محمياً من المطر مع هذه المظلة القابلة للطي الصغيرة، العملية والأنيقة، المثالية للاستخدام اليومي."
+        },
+        "en": {
+          "description": "Stay protected from the rain with this compact, practical and elegant folding umbrella, ideal for everyday use. Light and easy to carry, it slips easily into a bag, a car or a drawer thanks to its compact format and matching pouch.\n\nType: compact folding umbrella. Use: rain and bad weather protection. Canopy material: waterproof fabric. Frame: reinforced frame. Format: foldable, portable. Accessory included: matching storage pouch. Handle: ergonomic.",
+          "meta_description": "Compact, light folding umbrella with waterproof fabric, reinforced frame and matching storage pouch, for everyday rain protection.",
+          "meta_keywords": "folding umbrella, compact umbrella, rain umbrella, portable umbrella, rain accessories",
+          "meta_title": "Compact Folding Umbrella with Storage Pouch",
+          "name": "Compact Folding Umbrella with Storage Pouch",
+          "short_description": "Stay protected from the rain with this compact, practical and elegant folding umbrella, ideal for everyday use."
+        },
+        "fr": {
+          "description": "Restez protégé contre la pluie avec ce parapluie pliable compact, pratique et élégant, idéal pour un usage quotidien. Léger et facile à transporter, il se glisse aisément dans un sac, une voiture ou un tiroir grâce à son format compact et sa housse assortie.\n\nType : parapluie pliable compact. Utilisation : protection pluie et intempéries. Matière de la toile : tissu imperméable. Structure : armature renforcée. Format : pliable, portable. Accessoire inclus : housse de rangement assortie. Poignée : ergonomique.",
+          "meta_description": "Parapluie pliable compact et léger, en tissu imperméable, avec armature renforcée et housse de rangement assortie, pour se protéger de la pluie au quotidien.",
+          "meta_keywords": "parapluie pliable, parapluie compact, parapluie de pluie, parapluie portable, accessoires de pluie",
+          "meta_title": "Parapluie Pliable Compact avec Housse de Rangement",
+          "name": "Parapluie Pliable Compact avec Housse de Rangement",
+          "short_description": "Restez protégé contre la pluie avec ce parapluie pliable compact, pratique et élégant, idéal pour un usage quotidien."
+        }
+      },
+      "sku": "doshift-44475"
+    },
+    {
+      "sku": "doshift-44465",
+      "doshift_id": 44465,
+      "locales": {
+        "ar": {
+          "name": "دعامة ركبة رياضية ضاغطة قابلة للتعديل – دعم وحماية الركبة",
+          "short_description": "دعامة ركبة ضاغطة من قماش مرن يسمح بالتهوية، تمنح ثباتا قويا ومريحا للركبة أثناء الرياضة وفي الحياة اليومية.",
+          "description": "حسّن راحتك وادعم ركبتك مع دعامة الركبة الضاغطة عالية الجودة هذه، المصممة لمنح دعم مثالي أثناء الأنشطة الرياضية وفي الحياة اليومية.\n\nمصنوعة من قماش مرن يسمح بالتهوية، فتمنح ثباتا قويا مع بقائها مريحة وسهلة الارتداء لساعات طويلة.\n\nتصميمها المريح، مع دعامة إضافية حول الرضفة، يساعد على تثبيت الركبة أثناء الحركة.\n\nمقاسها قابل للتعديل وقابل للتمدد ليناسب مختلف المقاسات، ولونها الأسود يبقى غير ظاهر تحت الملابس.\n\nقابلة للغسل وإعادة الاستعمال، فتنظف بسهولة وتبقى جاهزة للاستخدام.",
+          "meta_title": "دعامة ركبة رياضية ضاغطة قابلة للتعديل – سوداء",
+          "meta_description": "دعامة ركبة ضاغطة من قماش مرن يسمح بالتهوية، بثبات قوي ومريح للركبة أثناء الرياضة وفي الحياة اليومية.",
+          "meta_keywords": "دعامة ركبة, دعامة ركبة ضاغطة, دعم الركبة, رياضة, لياقة"
+        },
+        "en": {
+          "name": "Adjustable Sports Compression Knee Brace – Knee Support and Protection",
+          "short_description": "High-quality compression knee brace in breathable elastic fabric, for firm, comfortable knee support during sport and everyday activities.",
+          "description": "Improve your comfort and support your knee with this high-quality compression knee brace, designed to offer optimal support during sports activities and everyday life.\n\nMade from breathable elastic fabric, it gives firm support while staying comfortable and pleasant to wear for long hours.\n\nIts ergonomic design, with a patella reinforcement, helps stabilise the knee in movement.\n\nIts adjustable, stretchable size fits different builds, and its black colour stays discreet under clothing.\n\nWashable and reusable, it is easy to clean and always ready to use.",
+          "meta_title": "Adjustable Sports Compression Knee Brace – Black",
+          "meta_description": "Compression knee brace in breathable elastic fabric, with firm, comfortable knee support for sport and everyday use.",
+          "meta_keywords": "knee brace, compression knee brace, knee support, sport, fitness"
+        },
+        "fr": {
+          "name": "Genouillère de compression sportive ajustable – Maintien et protection du genou",
+          "short_description": "Genouillère de compression en tissu élastique respirant, pour un maintien ferme et confortable du genou pendant le sport et au quotidien.",
+          "description": "Améliorez votre confort et soutenez votre genou avec cette genouillère de compression haute qualité, conçue pour offrir un soutien optimal pendant les activités sportives et au quotidien.\n\nFabriquée en tissu élastique respirant, elle assure un maintien ferme tout en restant confortable et agréable à porter pendant de longues heures.\n\nSon design ergonomique, avec renfort rotulien, aide à stabiliser le genou en mouvement.\n\nSa taille ajustable et extensible s'adapte à différentes morphologies, et sa couleur noire reste discrète sous les vêtements.\n\nLavable et réutilisable, elle se nettoie facilement et reste prête à l'emploi.",
+          "meta_title": "Genouillère de compression sportive ajustable – Noire",
+          "meta_description": "Genouillère de compression en tissu élastique respirant, maintien ferme et confortable du genou pour le sport et le quotidien.",
+          "meta_keywords": "genouillère, genouillère de compression, maintien du genou, sport, fitness"
+        }
+      }
+    },
+    {
+      "sku": "doshift-42976",
+      "doshift_id": 42976,
+      "locales": {
+        "ar": {
+          "name": "حامل قابل للطي وقابل للتعديل للوحي والحاسوب المحمول والهاتف – معدن ABS",
+          "short_description": "حامل متعدد الاستعمالات قابل للطي والتعديل للوحي والحاسوب المحمول والهاتف، مثالي للعمل والدراسة والترفيه.",
+          "description": "حامل متعدد الاستعمالات للوحي والحاسوب المحمول والهاتف، قابل للطي وقابل للتعديل.\n\nمثالي للعمل والدراسة والترفيه، يمنح راحة وكفاءة في الاستخدام اليومي.\n\nتصميمه المريح يتكيف مع الوضعية الأنسب لك، سواء للعمل أو الدراسة أو مشاهدة المحتوى.\n\nمصنوع من معدن ABS، يضمن الثبات والمتانة مع سهولة الحمل والنقل.",
+          "meta_title": "حامل قابل للطي وقابل للتعديل للوحي والحاسوب والهاتف",
+          "meta_description": "حامل متعدد الاستعمالات قابل للطي والتعديل للوحي والحاسوب المحمول والهاتف، بتصميم مريح ومعدن ABS متين.",
+          "meta_keywords": "حامل لوحي, حامل حاسوب محمول, حامل هاتف, قابل للطي, قابل للتعديل"
+        },
+        "en": {
+          "name": "Foldable Adjustable Stand for Tablet, Laptop and Phone – ABS Metal",
+          "short_description": "Versatile foldable, adjustable stand for tablet, laptop and phone, ideal for work, study or entertainment.",
+          "description": "Versatile stand for tablet, laptop and phone, foldable and adjustable.\n\nIdeal for work, study or entertainment, it offers comfort and efficiency in everyday use.\n\nIts ergonomic design adapts to the most comfortable position, whether for working, studying or watching content.\n\nMade from ABS metal, it guarantees stability and durability while remaining easy to carry and transport.",
+          "meta_title": "Foldable Adjustable Stand for Tablet, Laptop and Phone",
+          "meta_description": "Versatile foldable, adjustable stand for tablet, laptop and phone, with an ergonomic design and durable ABS metal.",
+          "meta_keywords": "tablet stand, laptop stand, phone stand, foldable, adjustable"
+        },
+        "fr": {
+          "name": "Support pliable et ajustable pour tablette, ordinateur portable et téléphone – Métal ABS",
+          "short_description": "Support polyvalent pliable et ajustable pour tablette, ordinateur portable et téléphone, idéal pour le travail, les études ou le divertissement.",
+          "description": "Support polyvalent pour tablette, ordinateur portable et téléphone, pliable et ajustable.\n\nIdéal pour le travail, l'étude ou le divertissement, il offre confort et efficacité au quotidien.\n\nSon design ergonomique s'adapte à la position la plus confortable, que ce soit pour travailler, étudier ou regarder du contenu.\n\nFabriqué en métal ABS, il garantit stabilité et durabilité tout en étant facilement transportable.",
+          "meta_title": "Support pliable et ajustable pour tablette, ordinateur portable et téléphone",
+          "meta_description": "Support polyvalent pliable et ajustable pour tablette, ordinateur portable et téléphone, design ergonomique en métal ABS durable.",
+          "meta_keywords": "support tablette, support ordinateur portable, support téléphone, pliable, ajustable"
+        }
+      }
+    },
+    {
+      "sku": "doshift-44423",
+      "doshift_id": 44423,
+      "locales": {
+        "ar": {
+          "name": "مصباح زخرفي بلوتوث مع مكبر صوت مدمج وجهاز تحكم عن بعد",
+          "short_description": "مصباح LED بقاعدة E27 مع مكبر صوت بلوتوث مدمج وجهاز تحكم عن بعد، لتشغيل موسيقاك المفضلة وخلق أجواء ملونة.",
+          "description": "يمكن التحكم في هذا المصباح عبر الهاتف الذكي أو اللوحي بالاتصال بالبلوتوث، ثم تشغيل موسيقاك المفضلة والاسترخاء.\n\nجهاز التحكم عن بعد المرفق بأزراره البالغ عددها 24 زرًا يتيح تغيير ألوان RGB وأوضاع الإضاءة المختلفة للمصباح، وهو سهل الاستخدام جدا.\n\nالمصباح مصمم ليناسب قاعدة E27 القياسية، وسهل التركيب جدا.\n\nجودة ممتازة وتصميم إبداعي وعصري، مع استهلاك منخفض للطاقة وعمر طويل.\n\nضوء ناعم وملون مع موسيقى جميلة يمنحانك أجواء رائعة، مثالي للاستخدام في غرفتك أو الخزانة أو الممر أو الورشة أو القبو أو المرآب أو السطح.",
+          "meta_title": "مصباح LED بلوتوث مع مكبر صوت وجهاز تحكم عن بعد – قاعدة E27",
+          "meta_description": "مصباح LED زخرفي بقاعدة E27 مع مكبر صوت بلوتوث مدمج وجهاز تحكم عن بعد بأزراره البالغ عددها 24 زرًا وألوان RGB.",
+          "meta_keywords": "مصباح LED, مصباح بلوتوث, مكبر صوت مدمج, جهاز تحكم عن بعد, قاعدة E27"
+        },
+        "en": {
+          "name": "Decorative Bluetooth Bulb with Built-in Speaker and Remote Control",
+          "short_description": "LED bulb with an E27 base, built-in Bluetooth speaker and remote control, to play your favourite music and create a colourful light ambience.",
+          "description": "Control this bulb from a smartphone or tablet by connecting via Bluetooth, then play your favourite music and relax.\n\nThe included 24-button remote control lets you change the RGB colours and the different modes of the LED bulb, and it is very easy to use.\n\nThe LED bulb is designed to fit the standard E27 socket and is very easy to install.\n\nExcellent quality, creative and fashionable design, low energy consumption and a long service life.\n\nSoft, colourful light and beautiful music give you a wonderful atmosphere, perfect for use in your bedroom, closet, wardrobe, hallway, workshop, basement, garage or on the roof.",
+          "meta_title": "Bluetooth LED Bulb with Built-in Speaker and Remote – E27 Base",
+          "meta_description": "Decorative LED bulb with E27 base, built-in Bluetooth speaker and 24-button remote control with RGB colours.",
+          "meta_keywords": "LED bulb, Bluetooth bulb, built-in speaker, remote control, E27 base"
+        },
+        "fr": {
+          "name": "Ampoule décorative Bluetooth avec haut-parleur intégré et télécommande",
+          "short_description": "Ampoule LED à culot E27 avec haut-parleur Bluetooth intégré et télécommande, pour écouter votre musique préférée et créer une ambiance lumineuse colorée.",
+          "description": "Contrôlez cette ampoule depuis un smartphone ou une tablette en la connectant en Bluetooth, puis écoutez votre musique préférée et détendez-vous.\n\nLa télécommande à 24 touches incluse permet de changer les couleurs RVB et les différents modes de l'ampoule LED, et elle est très facile à utiliser.\n\nNotre ampoule LED est conçue pour s'adapter à la prise standard E27, et elle est très facile à installer.\n\nExcellente qualité, design créatif et à la mode, faible consommation d'énergie et longue durée de vie.\n\nSa lumière douce et colorée et sa belle musique créent une ambiance agréable, parfaite pour une utilisation dans votre chambre, votre placard, votre armoire, le couloir, l'atelier, le sous-sol, le garage ou sur le toit.",
+          "meta_title": "Ampoule LED Bluetooth avec haut-parleur intégré et télécommande – Culot E27",
+          "meta_description": "Ampoule LED décorative à culot E27 avec haut-parleur Bluetooth intégré et télécommande à 24 touches, couleurs RVB.",
+          "meta_keywords": "ampoule LED, ampoule Bluetooth, haut-parleur intégré, télécommande, culot E27"
+        }
+      }
+    },
+    {
+      "sku": "doshift-42966",
+      "doshift_id": 42966,
+      "locales": {
+        "ar": {
+          "name": "منظم سيارة لحامل الشمس للنظارات والبطاقات والوثائق (اللون حسب التوفر)",
+          "short_description": "حامل تخزين لحامل شمس السيارة مصنوع من جلد عالي الجودة، مقاوم للأوساخ والتآكل.",
+          "description": "حامل التخزين لحامل شمس السيارة مصنوع من جلد عالي الجودة، مقاوم للأوساخ والتآكل.\n\nسهل التركيب بفضل قاعدته المتينة وشريطيه المرنين القابلين للتعديل.\n\nسعته كبيرة مع 4 أماكن للبطاقات، وجيب شبكي واحد، وجيب واحد للهاتف المحمول، وحافظة أقلام واحدة، وحامل نظارات واحد، ومحفظة واحدة بسحاب.\n\nحقيبة التخزين خفيفة ويمكنها تنظيم الأغراض الصغيرة في سيارتك.\n\nيمكنها تخزين البطاقات ورخصة القيادة والنظارات الشمسية والأقلام والملاحظات والهواتف المحمولة والمفاتيح والمحافظ والوثائق والورق.\n\nلونها أسود، من الجلد، وتزن 0.3 كغ، وهي على شكل حقيبة صغيرة.",
+          "meta_title": "منظم سيارة لحامل الشمس – جلد أسود للنظارات والبطاقات والوثائق",
+          "meta_description": "منظم سيارة جلدي لحامل الشمس، بسعة كبيرة: 4 أماكن للبطاقات وجيب شبكي وجيب للهاتف وحامل نظارات ومحفظة بسحاب.",
+          "meta_keywords": "منظم سيارة, حامل شمس, تخزين السيارة, جلد, حامل نظارات"
+        },
+        "en": {
+          "name": "Car Visor Organiser for Glasses, Cards and Documents (Colour According to Availability)",
+          "short_description": "Car sun visor storage holder made from high-quality leather, resistant to dirt and wear.",
+          "description": "The car sun visor storage holder is made from high-quality leather, resistant to dirt and wear.\n\nIt is easy to install thanks to its solid base and two adjustable elastic straps.\n\nIt has a large capacity with 4 card slots, 1 mesh pocket, 1 mobile phone pocket, 1 pen case, 1 glasses holder and 1 zipped wallet.\n\nThe storage bag is light and can organise small items in your car.\n\nIt can store cards, driving licences, sunglasses, pens, notes, mobile phones, keys, wallets, documents, paper and more.\n\nIt is black in colour, made of leather, weighs 0.3 kg and is a pouch model.",
+          "meta_title": "Car Visor Organiser – Black Leather for Glasses, Cards and Documents",
+          "meta_description": "Leather car sun visor organiser with large capacity: 4 card slots, mesh pocket, phone pocket, glasses holder and zipped wallet.",
+          "meta_keywords": "car organiser, sun visor organiser, car storage, leather, glasses holder"
+        },
+        "fr": {
+          "name": "Organisateur de voiture pour pare-soleil – Lunettes, cartes et documents (Couleur selon disponibilité)",
+          "short_description": "Support de rangement pour pare-soleil de voiture en cuir de haute qualité, résistant à la saleté et à l'usure.",
+          "description": "Le support de rangement pour pare-soleil de voiture est fabriqué en cuir de haute qualité, résistant à la saleté et à l'usure.\n\nIl est facile à installer grâce à sa base solide et à ses deux bandes élastiques ajustables.\n\nIl possède une grande capacité avec 4 emplacements pour cartes, 1 poche en filet, 1 poche pour téléphone portable, 1 étui à crayons, 1 porte-lunettes et 1 portefeuille zippé.\n\nLe sac de rangement est léger et peut organiser les petits objets dans votre voiture.\n\nIl peut stocker des cartes, un permis de conduire, des lunettes de soleil, des stylos, des notes, des téléphones portables, des clés, des portefeuilles, des documents, du papier et bien plus.\n\nIl est de couleur noire, en cuir, pèse 0.3 kg et est un modèle pochette.",
+          "meta_title": "Organisateur de voiture pour pare-soleil – Cuir noir, lunettes, cartes et documents",
+          "meta_description": "Organisateur de voiture en cuir pour pare-soleil, grande capacité : 4 emplacements pour cartes, poche en filet, poche téléphone, porte-lunettes et portefeuille zippé.",
+          "meta_keywords": "organisateur voiture, pare-soleil, rangement voiture, cuir, porte-lunettes"
+        }
+      }
+    },
+    {
+      "sku": "doshift-44412",
+      "doshift_id": 44412,
+      "locales": {
+        "ar": {
+          "name": "استوديو تصوير صغير مع شريط LED مزدوج – صندوق إضاءة Lightbox (اللون حسب التوفر)",
+          "short_description": "صندوق إضاءة LED قابل للطي لتصوير المنتجات الصغيرة بسهولة وسرعة، مع خلفية مثالية لصور احترافية.",
+          "description": "صندوق الإضاءة للتصوير مصمم لعشاق التصوير والحرفيين والفنانين والبائعين عبر الإنترنت والمحترفين الذين يعرضون منتجاتهم.\n\nيتيح تصوير المنتجات الصغيرة بسرعة وسهولة، مثل المجوهرات والإكسسوارات والألعاب والساعات والأدوات الصغيرة.\n\nركّب استوديو التصوير الخاص بك في أي مكان في دقائق معدودة: افتح استوديو LED القابل للطي وضعه على أي سطح للحصول على الخلفية المثالية لتصوير المنتجات الصغيرة باحترافية.\n\nهيكله القابل للطي بدائرة مغناطيسية عملي في التركيب والنقل، وإضاءة LED المدمجة فيه توفر إضاءة متجانسة تتجنب الظلال والانعكاسات في صورك.\n\nيتضمن مؤشرا ضوئيا مدمجا وكابل USB؛ جهّز شاحن USB لتشغيله.",
+          "meta_title": "استوديو تصوير صغير LED – صندوق إضاءة Lightbox قابل للطي",
+          "meta_description": "صندوق إضاءة LED قابل للطي لتصوير المنتجات الصغيرة، بإضاءة متجانسة بلا ظلال وخلفية مثالية للصور الاحترافية.",
+          "meta_keywords": "استوديو تصوير, صندوق إضاءة, Lightbox, تصوير منتجات, إضاءة LED"
+        },
+        "en": {
+          "name": "Photo Studio with Double LED Strip – Mini Lightbox (Colour According to Availability)",
+          "short_description": "Foldable LED light box for photographing small products quickly and easily, with a perfect background for professional photos.",
+          "description": "The photography light box is designed for photography enthusiasts, craftspeople, artists, online sellers and professionals who present their products.\n\nIt lets you photograph small products quickly and easily, such as jewellery, accessories, toys, watches and gadgets.\n\nSet up your own photo studio anywhere in a few minutes: unfold this LED lightbox studio and place it on any surface to get the perfect background for professional photography of small items.\n\nIts portable folding design with a magnetic circuit structure is practical to install and carry, and its built-in LED light provides even light that avoids shadows and reflections in your photos.\n\nIt includes a built-in indicator light and a USB cable; prepare a USB charger to power it.",
+          "meta_title": "Mini Photo Studio with Double LED Strip – Foldable Lightbox",
+          "meta_description": "Foldable LED light box for photographing small products, with even light without shadows and a perfect background for professional photos.",
+          "meta_keywords": "photo studio, light box, lightbox, product photography, LED light"
+        },
+        "fr": {
+          "name": "Mini studio photo avec double bande LED – Boîte à lumière Lightbox (Couleur selon disponibilité)",
+          "short_description": "Boîte à lumière LED pliable pour photographier rapidement et facilement les petits produits, avec le fond parfait d'un studio professionnel.",
+          "description": "La boîte à lumière de photographie est conçue pour les passionnés de photographie, les artisans, les artistes, les vendeurs en ligne et les professionnels qui présentent leurs produits.\n\nElle permet de photographier rapidement et facilement de petits produits tels que des bijoux, des accessoires, des jouets, des montres et des gadgets.\n\nAssemblez votre propre studio photo n'importe où en quelques minutes : dépliez ce studio à LED et placez-le sur n'importe quelle surface pour obtenir le fond parfait pour la photographie professionnelle de petits articles.\n\nSa structure pliable à circuit magnétique est pratique à installer et à transporter, et sa lumière LED intégrée fournit une lumière uniforme qui évite les ombres et les reflets sur vos photos.\n\nUn voyant intégré et un câble USB sont inclus ; prévoyez un chargeur USB pour l'alimenter.",
+          "meta_title": "Mini studio photo avec double bande LED – Boîte à lumière Lightbox pliable",
+          "meta_description": "Boîte à lumière LED pliable pour photographier les petits produits, lumière uniforme sans ombres ni reflets, fond parfait pour les photos professionnelles.",
+          "meta_keywords": "studio photo, boîte à lumière, lightbox, photographie produit, lumière LED"
+        }
+      }
+    },
+    {
+      "sku": "doshift-44386",
+      "doshift_id": 44386,
+      "locales": {
+        "ar": {
+          "name": "بطاريات قابلة لإعادة الشحن AA بقدرة 2700 مللي أمبير – عبوة من بطاريتين",
+          "short_description": "بطاريات AA قابلة لإعادة الشحن بقدرة عالية، لتشغيل أجهزتك اليومية بطاقة ثابتة ودائمة.",
+          "description": "حسّن تشغيل أجهزتك اليومية مع هذه البطاريات القابلة لإعادة الشحن AA عالية السعة.\n\nمصممة لمنح طاقة ثابتة ودائمة، وهي مثالية لأجهزة التحكم عن بعد والكاميرات والألعاب والمصابيح اليدوية ولوحات المفاتيح اللاسلكية وغيرها من الأجهزة الإلكترونية.\n\nبفضل تقنية Ni-MH الفعالة، يمكن إعادة شحن هذه البطاريات حتى حوالي 1000 دورة، مما يقلل التكاليف والأثر البيئي.\n\nقدرتها العالية البالغة 2700 مللي أمبير تضمن استقلالية طويلة وأداء موثوقا في كل استخدام.\n\nالمواصفات: التوتر 1.2 فولط، الأبعاد 5 × 1.4 سم، وقت الشحن من 6 إلى 8 ساعات، الوزن 110 غرام، والعبوة تضم بطاريتين.",
+          "meta_title": "بطاريات AA قابلة لإعادة الشحن 2700 مللي أمبير Ni-MH – عبوة من بطاريتين",
+          "meta_description": "بطاريات AA قابلة لإعادة الشحن Ni-MH بقدرة 2700 مللي أمبير، حتى حوالي 1000 دورة شحن، عبوة من بطاريتين.",
+          "meta_keywords": "بطاريات AA, بطاريات قابلة لإعادة الشحن, Ni-MH, 2700 مللي أمبير, عبوة من بطاريتين"
+        },
+        "en": {
+          "name": "Rechargeable AA Batteries 2700 mAh – Pack of 2",
+          "short_description": "High-capacity rechargeable AA batteries to power your everyday devices with stable, lasting energy.",
+          "description": "Optimise the power of your everyday devices with these high-capacity rechargeable AA batteries.\n\nDesigned to deliver stable, lasting energy, they are ideal for remote controls, cameras, toys, torches, wireless keyboards and other electronic devices.\n\nThanks to their efficient Ni-MH technology, these batteries can be recharged for up to around 1000 cycles, reducing costs and environmental impact.\n\nTheir high capacity of 2700 mAh guarantees extended battery life and reliable performance with every use.\n\nSpecifications: voltage 1.2 V, dimensions 5 x 1.4 cm, charging time 6 to 8 hours, weight 110 g, pack of 2 batteries.",
+          "meta_title": "Rechargeable AA Batteries 2700 mAh Ni-MH – Pack of 2",
+          "meta_description": "Rechargeable AA Ni-MH batteries, 2700 mAh capacity, rechargeable for up to around 1000 cycles, pack of 2.",
+          "meta_keywords": "AA batteries, rechargeable batteries, Ni-MH, 2700 mAh, pack of 2"
+        },
+        "fr": {
+          "name": "Piles rechargeables AA 2700 mAh – Pack de 2",
+          "short_description": "Piles rechargeables AA haute capacité pour alimenter vos appareils du quotidien avec une énergie stable et durable.",
+          "description": "Optimisez l'alimentation de vos appareils du quotidien avec ces piles rechargeables AA haute capacité.\n\nConçues pour offrir une énergie stable et durable, elles sont idéales pour les télécommandes, les appareils photo, les jouets, les lampes torches, les claviers sans fil et les autres appareils électroniques.\n\nGrâce à leur technologie Ni-MH performante, ces piles peuvent être rechargées jusqu'à environ 1000 cycles, ce qui réduit les coûts et l'impact environnemental.\n\nLeur capacité élevée de 2700 mAh garantit une autonomie prolongée et une performance fiable à chaque utilisation.\n\nCaractéristiques : tension 1.2 V, dimensions 5 x 1.4 cm, temps de charge de 6 à 8 heures, poids 110 g, lot de 2 piles.",
+          "meta_title": "Piles rechargeables AA 2700 mAh Ni-MH – Pack de 2",
+          "meta_description": "Piles rechargeables AA Ni-MH, capacité 2700 mAh, rechargeables jusqu'à environ 1000 cycles, lot de 2 piles.",
+          "meta_keywords": "piles AA, piles rechargeables, Ni-MH, 2700 mAh, lot de 2"
+        }
+      }
+    },
+    {
+      "sku": "doshift-42928",
+      "doshift_id": 42928,
+      "locales": {
+        "ar": {
+          "name": "حقيبة ظهر مقاومة للماء – مريحة وواسعة بأشرطة قابلة للتعديل",
+          "short_description": "حقيبة ظهر مقاومة للماء تجمع بين الأناقة والوظيفة، بأشرطة قابلة للتعديل وظهر يسمح بالتهوية.",
+          "description": "حقيبة الظهر المقاومة للماء هذه تجمع بين الأناقة والوظيفة.\n\nمصممة للمهنيين والمسافرين، تمنح راحة استثنائية بفضل أشرطتها القابلة للتعديل وظهرها الذي يسمح بالتهوية.\n\nواسعة ومنظمة جيدا، تحمي حاسوبك المحمول مقاس 15.6 بوصة، وتضم مقصورات لوثائقك وإكسسواراتك.",
+          "meta_title": "حقيبة ظهر مقاومة للماء – لحاسوب محمول مقاس 15.6 بوصة",
+          "meta_description": "حقيبة ظهر مقاومة للماء، مريحة وواسعة، بأشرطة قابلة للتعديل وظهر يسمح بالتهوية، تحمي حاسوبا محمولا مقاس 15.6 بوصة.",
+          "meta_keywords": "حقيبة ظهر, مقاومة للماء, حقيبة حاسوب محمول, أشرطة قابلة للتعديل, سفر"
+        },
+        "en": {
+          "name": "Waterproof Backpack – Ergonomic, Spacious, Adjustable Straps",
+          "short_description": "Waterproof backpack combining style and functionality, with adjustable straps and a breathable back.",
+          "description": "This waterproof backpack combines style and functionality.\n\nDesigned for professionals and travellers, it offers exceptional comfort thanks to its adjustable straps and breathable back.\n\nSpacious and well organised, it protects your 15.6-inch laptop and has compartments for your documents and accessories.",
+          "meta_title": "Waterproof Backpack – For a 15.6-inch Laptop",
+          "meta_description": "Waterproof backpack, ergonomic and spacious, with adjustable straps and a breathable back, protects a 15.6-inch laptop.",
+          "meta_keywords": "backpack, waterproof backpack, laptop backpack, adjustable straps, travel"
+        },
+        "fr": {
+          "name": "Sac à dos imperméable ergonomique et spacieux – Bretelles ajustables",
+          "short_description": "Sac à dos imperméable alliant style et fonctionnalité, avec bretelles ajustables et dos respirant.",
+          "description": "Ce sac à dos imperméable allie style et fonctionnalité.\n\nConçu pour les professionnels et les voyageurs, il offre un confort exceptionnel grâce à ses bretelles ajustables et à son dos respirant.\n\nSpacieux et bien agencé, il protège votre ordinateur portable de 15,6 pouces et dispose de compartiments pour vos documents et accessoires.",
+          "meta_title": "Sac à dos imperméable – Pour ordinateur portable de 15,6 pouces",
+          "meta_description": "Sac à dos imperméable, ergonomique et spacieux, bretelles ajustables et dos respirant, protège un ordinateur portable de 15,6 pouces.",
+          "meta_keywords": "sac à dos, sac à dos imperméable, sac ordinateur portable, bretelles ajustables, voyage"
+        }
+      }
+    },
+    {
+      "sku": "doshift-42897",
+      "doshift_id": 42897,
+      "locales": {
+        "ar": {
+          "name": "مظلة شاطئ خفيفة 1.4 م قابلة للتعديل (اللون حسب التوفر)",
+          "short_description": "مظلة شاطئ خفيفة مقاس 1.4 م توفر حماية من الشمس والزخات الخفيفة.",
+          "description": "مظلة الشاطئ الخفيفة هذه مقاس 1.4 م توفر حماية من الشمس والزخات الخفيفة.\n\nسهلة التركيب مع طرف بلاستيكي لتثبيتها في الأرض.\n\nالمظلة قابلة للتعديل في الارتفاع، وقماشها من البوليستر على هيكل بثمانية أضلاع معدنية.\n\nعرضها وعمقها 140 سم.\n\nتزن المظلة 0.8 كغ، وهي مصنوعة أساسا من الفولاذ والبوليستر.\n\nتفتح يدويا.",
+          "meta_title": "مظلة شاطئ خفيفة 1.4 م قابلة للتعديل في الارتفاع",
+          "meta_description": "مظلة شاطئ خفيفة مقاس 1.4 م، قابلة للتعديل في الارتفاع، قماش بوليستر على هيكل بثمانية أضلاع معدنية، تزن 0.8 كغ.",
+          "meta_keywords": "مظلة شاطئ, مظلة خفيفة, حماية من الشمس, بوليستر, قابلة للتعديل"
+        },
+        "en": {
+          "name": "Lightweight Adjustable Beach Parasol 1.4 m (Colour According to Availability)",
+          "short_description": "Lightweight 1.4 m beach parasol offering protection from the sun and light showers.",
+          "description": "This lightweight 1.4 m beach parasol offers protection from the sun and light showers.\n\nIt is easy to install with a plastic tip to fix it into the ground.\n\nThe parasol is adjustable in height and has a polyester canopy on a frame with 8 metal ribs.\n\nIt measures 140 cm in width and depth.\n\nThe parasol weighs 0.8 kg and is mainly made of steel and polyester.\n\nIt opens manually.",
+          "meta_title": "Lightweight Adjustable Beach Parasol 1.4 m",
+          "meta_description": "Lightweight 1.4 m beach parasol, height-adjustable, polyester canopy on a frame with 8 metal ribs, weighs 0.8 kg.",
+          "meta_keywords": "beach parasol, lightweight parasol, sun protection, polyester, adjustable"
+        },
+        "fr": {
+          "name": "Parasol de plage léger 1,4 m réglable en hauteur (Couleur selon disponibilité)",
+          "short_description": "Parasol de plage léger de 1,4 m, réglable en hauteur, pour une protection contre le soleil et les averses légères.",
+          "description": "Ce parasol de plage léger de 1,4 m offre une protection contre le soleil et les averses légères.\n\nIl est facile à installer avec une pointe en plastique pour le fixer au sol.\n\nLe parasol est réglable en hauteur et possède une toile en polyester sur une structure à 8 nervures métalliques.\n\nIl mesure 140 cm de largeur et de profondeur.\n\nLe parasol pèse 0,8 kg et est principalement composé d'acier et de polyester.\n\nIl s'ouvre manuellement.",
+          "meta_title": "Parasol de plage léger 1,4 m réglable en hauteur",
+          "meta_description": "Parasol de plage léger de 1,4 m, réglable en hauteur, toile en polyester sur une structure à 8 nervures métalliques, poids 0,8 kg.",
+          "meta_keywords": "parasol de plage, parasol léger, protection soleil, polyester, réglable"
+        }
+      }
+    },
+    {
+      "sku": "doshift-42873",
+      "doshift_id": 42873,
+      "locales": {
+        "ar": {
+          "name": "غطاء مقعد عالمي من خرز خشبي – بيج، مريح وزخرفي",
+          "short_description": "وسادة مقعد من خرز خشبي طبيعي تمنح راحة مثالية وتسمح بمرور الهواء بشكل جيد.",
+          "description": "وسادة المقعد من خرز الخشب الطبيعي هذه تمنح راحة مثالية للظهر والفخذين أثناء الجلوس.\n\nمصنوعة من خرز خشبي طبيعي، تضمن مرورا جيدا للهواء.\n\nمناسبة لجميع أنواع المقاعد، سهلة التركيب ومتوفرة باللون البيج.\n\nالوزن: 0.3 كغ.",
+          "meta_title": "غطاء مقعد من خرز خشبي – عالمي، بيج، مريح",
+          "meta_description": "وسادة مقعد من خرز خشبي طبيعي، مريحة وزخرفية، بمرور جيد للهواء، مناسبة لجميع المقاعد، باللون البيج.",
+          "meta_keywords": "غطاء مقعد, خرز خشبي, وسادة مقعد, بيج, مريح"
+        },
+        "en": {
+          "name": "Universal Wooden Bead Seat Cover – Beige, Ergonomic and Decorative",
+          "short_description": "Wooden bead seat cushion offering optimal comfort, made from natural wooden beads with good air circulation.",
+          "description": "This natural wooden bead seat cushion offers optimal comfort for the back and thighs while sitting.\n\nMade from natural wooden beads, it ensures good air circulation.\n\nSuitable for all types of seats, it is easy to install and available in beige.\n\nWeight: 0.3 kg.",
+          "meta_title": "Wooden Bead Seat Cover – Universal, Beige, Ergonomic",
+          "meta_description": "Natural wooden bead seat cushion, comfortable and decorative, with good air circulation, fits all seats, beige colour.",
+          "meta_keywords": "seat cover, wooden beads, seat cushion, beige, ergonomic"
+        },
+        "fr": {
+          "name": "Housse de siège universelle en perles de bois – Beige, ergonomique et décorative",
+          "short_description": "Coussin de siège en perles de bois naturel, confortable et décoratif, avec une bonne circulation de l'air.",
+          "description": "Ce coussin de siège en perles de bois offre un confort optimal pour le dos et les cuisses en position assise.\n\nFabriqué en perles de bois naturel, il assure une bonne circulation de l'air.\n\nAdapté à tous types de sièges, il est facile à installer et disponible en beige.\n\nPoids : 0,3 kg.",
+          "meta_title": "Housse de siège en perles de bois – Universelle, beige, ergonomique",
+          "meta_description": "Coussin de siège en perles de bois naturel, confortable et décoratif, bonne circulation de l'air, adapté à tous les sièges, beige.",
+          "meta_keywords": "housse de siège, perles de bois, coussin de siège, beige, ergonomique"
+        }
+      }
+    },
+    {
+      "sku": "doshift-42863",
+      "doshift_id": 42863,
+      "locales": {
+        "ar": {
+          "name": "سجادة صلاة قابلة للطي ومحمولة مع مسند ظهر مريح (اللون حسب التوفر)",
+          "short_description": "سجادة صلاة قابلة للطي ومبطنة مع مسند ظهر، مصممة للصلاة والجلوس براحة.",
+          "description": "سجادة صلاة مع مسند ظهر بتصميم جديد قابل للطي ومبطن، مصممة للصلاة والجلوس براحة.\n\nمسند ظهرها المتين مغطى بحشوة ناعمة، ويمنح دعما مريحا للظهر عند الجلوس على الأرض لفترة طويلة.\n\nمثالية للمسجد والمدرسة القرآنية، ويمكن حملها واستخدامها كسجادة صلاة في أي مكان.",
+          "meta_title": "سجادة صلاة قابلة للطي مع مسند ظهر مريح",
+          "meta_description": "سجادة صلاة قابلة للطي ومبطنة مع مسند ظهر متين بحشوة ناعمة، محمولة ومثالية للمسجد والمدرسة القرآنية.",
+          "meta_keywords": "سجادة صلاة, مسند ظهر, قابلة للطي, محمولة, مسجد"
+        },
+        "en": {
+          "name": "Foldable Portable Prayer Mat with Ergonomic Backrest (Colour According to Availability)",
+          "short_description": "Foldable, padded prayer mat with backrest, designed for praying and sitting comfortably.",
+          "description": "Prayer mat with backrest in a new foldable, padded design, made for praying and sitting comfortably.\n\nIts sturdy backrest is covered with soft padding and gives comfortable support for the back when sitting on the floor for a long time.\n\nIdeal for the mosque or madrasa, it is portable and can be carried and used as a prayer mat anywhere.",
+          "meta_title": "Foldable Prayer Mat with Comfortable Backrest",
+          "meta_description": "Foldable, padded prayer mat with a sturdy, softly padded backrest, portable and ideal for the mosque or madrasa.",
+          "meta_keywords": "prayer mat, backrest, foldable, portable, mosque"
+        },
+        "fr": {
+          "name": "Tapis de prière pliable et portable avec dossier ergonomique (Couleur selon disponibilité)",
+          "short_description": "Tapis de prière pliable et matelassé avec dossier, conçu pour prier et s'asseoir confortablement.",
+          "description": "Tapis de prière avec dossier au nouveau design pliable et matelassé, conçu pour prier et s'asseoir confortablement.\n\nSon dossier solide est recouvert d'un rembourrage doux et offre un soutien confortable pour le dos lorsqu'on reste assis sur le sol pendant une longue période.\n\nIdéal pour la mosquée ou la madrassa, il se transporte facilement et peut être utilisé comme tapis de prière partout.",
+          "meta_title": "Tapis de prière pliable avec dossier confortable",
+          "meta_description": "Tapis de prière pliable et matelassé avec dossier solide au rembourrage doux, portable, idéal pour la mosquée ou la madrassa.",
+          "meta_keywords": "tapis de prière, dossier, pliable, portable, mosquée"
+        }
+      }
+    },
+    {
+      "doshift_id": 42858,
+      "locales": {
+        "ar": {
+          "description": "حقيبة التخزين هذه من القماش غير المنسوج مثالية لتنظيم الملابس والأغطية والألعاب. بفضل نافذتها الشفافة، يمكنك رؤية محتواها بسهولة دون فتحها. خفيفة وقابلة للطي، يسهل حملها وتخزينها. مقاومة للرطوبة والغبار، وهي مناسبة للاستخدام المختلط في المنزل.",
+          "meta_description": "حقيبة تخزين برتقالية قابلة للطي من قماش غير منسوج مع نافذة شفافة، لتنظيم الملابس والأغطية والألعاب وحمايتها من الغبار والرطوبة.",
+          "meta_keywords": "حقيبة تخزين، تنظيم الملابس، قماش غير منسوج، حقيبة قابلة للطي، تخزين منزلي",
+          "meta_title": "حقيبة تخزين قابلة للطي من قماش غير منسوج | جملة أونلاين",
+          "name": "حقيبة تخزين قابلة للطي من قماش غير منسوج – نافذة شفافة – برتقالي – 0.3 كغ",
+          "short_description": "حقيبة تخزين من قماش غير منسوج، مثالية لتنظيم الملابس والأغطية والألعاب. نافذتها الشفافة تتيح رؤية المحتوى بسهولة."
+        },
+        "en": {
+          "description": "This non-woven fabric storage bag is ideal for organising clothes, blankets and toys. With its transparent window, you can easily see what is inside without opening it. Lightweight and foldable, it is easy to carry and store. Resistant to moisture and dust, it is perfect for mixed use around the home.",
+          "meta_description": "Orange foldable non-woven fabric storage bag with a transparent window, for organising clothes, blankets and toys and protecting them from dust and moisture.",
+          "meta_keywords": "storage bag, non-woven fabric bag, foldable storage, clothes organiser, home storage",
+          "meta_title": "Foldable Non-Woven Storage Bag with Transparent Window | Jemla En Ligne",
+          "name": "Foldable Non-Woven Fabric Storage Bag – Transparent Window – Orange – 0.3 kg",
+          "short_description": "Non-woven fabric storage bag, ideal for organising clothes, blankets and toys. Its transparent window lets you see the contents easily."
+        },
+        "fr": {
+          "description": "Ce sac de rangement en tissu non tissé est idéal pour organiser vêtements, couvertures et jouets. Grâce à sa fenêtre transparente, vous voyez son contenu d’un coup d’œil, sans l’ouvrir. Léger et pliable, il se range facilement et se transporte partout. Résistant à l’humidité et à la poussière, il convient à un usage mixte à la maison.",
+          "meta_description": "Sac de rangement orange pliable en tissu non tissé avec fenêtre transparente, pour organiser vêtements, couvertures et jouets et les protéger de la poussière et de l’humidité.",
+          "meta_keywords": "sac de rangement, tissu non tissé, rangement pliable, organisateur vêtements, rangement maison",
+          "meta_title": "Sac de rangement pliable en tissu non tissé – Fenêtre transparente | Jemla En Ligne",
+          "name": "Sac de rangement pliable en tissu non tissé – Fenêtre transparente – Orange – 0,3 kg",
+          "short_description": "Sac de rangement en tissu non tissé, idéal pour organiser vêtements, couvertures et jouets. Sa fenêtre transparente permet de voir le contenu d’un coup d’œil."
+        }
+      },
+      "sku": "doshift-42858"
+    },
+    {
+      "doshift_id": 44307,
+      "locales": {
+        "ar": {
+          "description": "هذا المغلق المعدني الأوتوماتيكي للباب مطابق للمتطلبات الأوروبية. يوفر حركة منفصلة للمزلاج وتعديلًا لسرعة الإغلاق. آليته المسننة من الفولاذ المقسى والمصقول تضمن تشغيلًا سلسًا وفعالًا. سائله الهيدروليكي عالي الجودة، مع تعويض مدمج لدرجة الحرارة، يضمن تشغيلًا موثوقًا في درجات حرارة تتراوح بين -15 و+40 درجة مئوية. الموديل: مغلق باب. الوزن: 0.3 كغ. اللون: أبيض. المادة الرئيسية: معدن.",
+          "meta_description": "مغلق باب معدني أوتوماتيكي بسرعة إغلاق قابلة للتعديل وآلية فولاذية، يعمل بموثوقية في درجات الحرارة المنخفضة والمرتفعة.",
+          "meta_keywords": "مغلق باب، مغلق أوتوماتيكي، باب معدني، إكسسوارات أبواب",
+          "meta_title": "مغلق باب معدني أوتوماتيكي | جملة أونلاين",
+          "name": "مغلق باب معدني أوتوماتيكي – سرعة إغلاق قابلة للتعديل – أبيض – 0.3 كغ",
+          "short_description": "مغلق باب معدني أوتوماتيكي مطابق للمتطلبات الأوروبية، مع حركة منفصلة للمزلاج وتعديل سرعة الإغلاق."
+        },
+        "en": {
+          "description": "This automatic metal door closer meets European requirements. It offers separate latch action and adjustable closing speed. Its hardened and ground steel rack mechanism ensures smooth and effective operation. Its high-quality hydraulic fluid, with built-in temperature compensation, ensures reliable operation at temperatures between -15 °C and +40 °C. Model: door closer. Weight: 0.3 kg. Colour: white. Main material: metal.",
+          "meta_description": "Automatic metal door closer with adjustable closing speed and a steel rack mechanism, for reliable operation in cold and warm temperatures.",
+          "meta_keywords": "door closer, automatic door closer, metal door closer, door accessories",
+          "meta_title": "Automatic Metal Door Closer | Jemla En Ligne",
+          "name": "Automatic Metal Door Closer – Adjustable Closing Speed – White – 0.3 kg",
+          "short_description": "Automatic metal door closer meeting European DPC requirements, with separate latch action and adjustable closing speed."
+        },
+        "fr": {
+          "description": "Ce ferme-porte automatique en métal est conforme aux exigences européennes en matière de DPC. Il offre une action séparée du loquet et un réglage de la vitesse de fermeture. Son mécanisme à crémaillère en acier trempé et rectifié assure un fonctionnement souple et efficace. Son fluide hydraulique de haute qualité, avec compensation de température intégrée, assure un fonctionnement fiable entre -15 °C et +40 °C. Modèle : fermoir de porte. Poids : 0,3 kg. Couleur : blanc. Matière principale : métal.",
+          "meta_description": "Ferme-porte automatique en métal à vitesse de fermeture réglable, avec mécanisme en acier trempé, pour un fonctionnement fiable par temps froid comme par temps chaud.",
+          "meta_keywords": "ferme-porte, ferme-porte automatique, fermoir de porte, accessoires de porte",
+          "meta_title": "Ferme-porte automatique en métal | Jemla En Ligne",
+          "name": "Ferme-porte automatique en métal – Vitesse de fermeture réglable – Blanc – 0,3 kg",
+          "short_description": "Ferme-porte automatique en métal, conforme aux exigences européennes en matière de DPC."
+        }
+      },
+      "sku": "doshift-44307"
+    },
+    {
+      "doshift_id": 44302,
+      "locales": {
+        "ar": {
+          "description": "هذا القناع الوجهي المضاد للغبار والمقاوم للرياح مصنوع من الصوف القطبي، مرن وناعم ومريح. فتحات الفم والأنف تتيح التنفس بسهولة. تصميمه كنصف قناع يغطي الفم والأنف والرقبة بشكل جيد. مناسب للمشي في الطبيعة والتخييم والتزلج وركوب الدراجة وغيرها من الرياضات الخارجية.",
+          "meta_description": "قناع وجه من الصوف القطبي مضاد للغبار ومقاوم للرياح، قابل للتنفس ومريح، للمشي والتخييم والتزلج وركوب الدراجة.",
+          "meta_keywords": "قناع وجه، قناع مضاد للغبار، قناع قطبي، قناع رياضي، حماية من الرياح",
+          "meta_title": "قناع وجه قطبي مضاد للغبار | جملة أونلاين",
+          "name": "قناع وجه قطبي مضاد للغبار ومقاوم للرياح – قابل للتنفس – لون عشوائي",
+          "short_description": "قناع وجه من الصوف القطبي، مرن وناعم ومريح. فتحات الفم والأنف تتيح التنفس بسهولة."
+        },
+        "en": {
+          "description": "This windproof anti-dust face mask is made of soft, flexible fleece and is comfortable to wear. The openings for the mouth and nose let you breathe easily. Its half-mask design covers the mouth, nose and neck well. It suits outdoor hiking, camping, skiing, cycling and other sports.",
+          "meta_description": "Breathable windproof anti-dust fleece face mask, soft and comfortable, for hiking, camping, skiing and cycling.",
+          "meta_keywords": "face mask, anti-dust mask, fleece mask, sports mask, windproof mask",
+          "meta_title": "Windproof Anti-Dust Fleece Face Mask | Jemla En Ligne",
+          "name": "Windproof Anti-Dust Fleece Face Mask – Breathable – Random Colour",
+          "short_description": "Fleece face mask, flexible, soft and comfortable to wear. The mouth and nose openings let you breathe easily."
+        },
+        "fr": {
+          "description": "Ce masque facial anti-poussière coupe-vent est en polaire souple et douce, confortable à porter. Les ouvertures pour la bouche et le nez permettent de respirer facilement. Son format demi-masque couvre la bouche, le nez et le cou. Il convient à la randonnée en plein air, au camping, au ski, au vélo et à d’autres sports.",
+          "meta_description": "Masque facial en polaire anti-poussière et coupe-vent, respirant et confortable, pour la randonnée, le camping, le ski et le vélo.",
+          "meta_keywords": "masque facial, masque anti-poussière, masque polaire, masque sport, coupe-vent",
+          "meta_title": "Masque facial anti-poussière coupe-vent en polaire | Jemla En Ligne",
+          "name": "Masque facial anti-poussière coupe-vent en polaire – Respirant – Couleur aléatoire",
+          "short_description": "Masque facial en polaire, souple et doux, confortable à porter. Les ouvertures pour la bouche et le nez permettent de respirer facilement."
+        }
+      },
+      "sku": "doshift-44302"
+    },
+    {
+      "doshift_id": 42838,
+      "locales": {
+        "ar": {
+          "description": "نظم التخزين مع علاقة الباب المعدنية هذه ذات 12 خطافًا. تتيح تعليق الملابس والحقائب والمناشف والأوشحة والإكسسوارات دون ازدحام المكان. تُثبت بسهولة أعلى الباب دون حفر أو أدوات، لتركيب سريع وعملي. هيكلها المعدني المتين يضمن ثباتًا جيدًا في الاستخدام اليومي. مناسبة لغرفة النوم والمدخل والحمام والمكتب، ومثالية للمساحات الصغيرة.",
+          "meta_description": "علاقة باب معدنية بـ 12 خطافًا تُثبت دون حفر، لتعليق الملابس والحقائب والمناشف في غرفة النوم والمدخل والحمام والمكتب.",
+          "meta_keywords": "علاقة باب، علاقة معدنية، خطافات باب، تنظيم منزلي، موفر للمساحة",
+          "meta_title": "علاقة باب معدنية بـ 12 خطافًا | جملة أونلاين",
+          "name": "علاقة باب معدنية بـ 12 خطافًا – منظم موفر للمساحة",
+          "short_description": "علاقة باب معدنية بـ 12 خطافًا، مثالية لتعليق الملابس والحقائب والمناشف والأوشحة والإكسسوارات دون ازدحام المكان."
+        },
+        "en": {
+          "description": "Make the most of your storage with this metal over-the-door coat rack with 12 hooks. It holds clothes, bags, towels, scarves and accessories without cluttering your space. It fixes easily over the top of a door, with no drilling or tools, for quick and practical installation. Its sturdy metal structure gives good everyday stability. It suits the bedroom, entrance, bathroom or office, and is perfect for small spaces.",
+          "meta_description": "Metal over-the-door coat rack with 12 hooks, installed with no drilling, for hanging clothes, bags and towels in the bedroom, entrance, bathroom or office.",
+          "meta_keywords": "over-door coat rack, metal coat rack, door hooks, home organiser, space saving",
+          "meta_title": "Metal Over-the-Door Coat Rack with 12 Hooks | Jemla En Ligne",
+          "name": "Metal Over-the-Door Coat Rack with 12 Hooks – Space-Saving Organiser",
+          "short_description": "Metal over-the-door coat rack with 12 hooks, ideal for hanging clothes, bags, towels, scarves and accessories without cluttering your space."
+        },
+        "fr": {
+          "description": "Optimisez votre rangement avec ce porte-manteau de porte en métal à 12 crochets. Il permet de suspendre vêtements, sacs, serviettes, foulards et accessoires sans encombrer l’espace. Il se fixe facilement sur le haut d’une porte, sans perçage ni outils, pour une installation rapide et pratique. Sa structure métallique robuste assure une bonne stabilité au quotidien. Il convient à la chambre, à l’entrée, à la salle de bain ou au bureau, et il est idéal pour les petits espaces.",
+          "meta_description": "Porte-manteau de porte en métal à 12 crochets, sans perçage, pour suspendre vêtements, sacs et serviettes dans la chambre, l’entrée, la salle de bain ou le bureau.",
+          "meta_keywords": "porte-manteau de porte, crochets de porte, organisateur métal, rangement gain de place",
+          "meta_title": "Porte-manteau de porte en métal à 12 crochets | Jemla En Ligne",
+          "name": "Porte-manteau de porte en métal à 12 crochets – Organisateur gain de place",
+          "short_description": "Porte-manteau de porte en métal à 12 crochets, idéal pour suspendre vêtements, sacs, serviettes, foulards et accessoires sans encombrer l’espace."
+        }
+      },
+      "sku": "doshift-42838"
+    },
+    {
+      "doshift_id": 42828,
+      "locales": {
+        "ar": {
+          "description": "تتكون هذه المجموعة من منظمات المكتب المصنوعة من الشبكة المعدنية من 5 قطع: حاملا أقلام، ومنظم بريد ثلاثي، وصينية فرز بريد من 3 مستويات، وحامل لمفكرة. مصنوعة من معدن متين، سهلة التنظيف وذات تصميم أنيق. مناسبة للاستخدام في المنزل أو المكتب أو المدرسة. اللون: أسود، حسب التوفر.",
+          "meta_description": "مجموعة منظمات مكتب من شبكة معدنية من 5 قطع: حاملا أقلام ومنظم بريد وحامل مفكرة، بتصميم أنيق للمنزل والمكتب والمدرسة.",
+          "meta_keywords": "منظم مكتب، منظم معدني، حامل أقلام، منظم بريد، إكسسوارات مكتب",
+          "meta_title": "منظمات مكتب معدنية – مجموعة 5 قطع | جملة أونلاين",
+          "name": "منظمات مكتب من شبكة معدنية – مجموعة من 5 قطع – أسود",
+          "short_description": "منظم مكتب من شبكة معدنية متينة، للحفاظ على المكتب مرتبًا وأنيقًا."
+        },
+        "en": {
+          "description": "This metal mesh desk organiser set includes 5 pieces: 2 pencil pots, 1 triple letter tray, 1 three-tier letter tray and 1 notepad holder. It is made of resistant metal, easy to clean, with an elegant design. It suits use at home, in the office or at school. Colour: black, subject to availability.",
+          "meta_description": "Set of 5 metal mesh desk organisers: pencil pots, letter trays and a notepad holder, with an elegant design for home, office or school.",
+          "meta_keywords": "desk organiser, metal mesh organiser, pencil holder, letter tray, office accessories",
+          "meta_title": "Metal Mesh Desk Organisers – Set of 5 | Jemla En Ligne",
+          "name": "Metal Mesh Desk Organisers – Set of 5 Pieces – Black",
+          "short_description": "Metal mesh desk organiser made of resistant metal, to keep your desk tidy and elegant."
+        },
+        "fr": {
+          "description": "Cet ensemble d’organisateurs de bureau en maille métallique comprend 5 pièces : 2 pots à crayons, 1 trieur de courrier triple, 1 bac de tri à 3 niveaux et 1 support pour bloc-notes. Il est fabriqué en métal résistant, facile à nettoyer, avec un design élégant. Il convient à la maison, au bureau ou à l’école. Couleur : noir, selon disponibilité.",
+          "meta_description": "Lot de 5 organisateurs de bureau en maille métallique : pots à crayons, trieurs de courrier et support pour bloc-notes, au design élégant pour la maison, le bureau ou l’école.",
+          "meta_keywords": "organisateur de bureau, maille métallique, pot à crayons, trieur de courrier, accessoires de bureau",
+          "meta_title": "Organisateurs de bureau en maille métallique – Lot de 5 | Jemla En Ligne",
+          "name": "Organisateurs de bureau en maille métallique – Lot de 5 pièces – Noir",
+          "short_description": "Organisateur de bureau en maille métallique résistante, pour garder le bureau bien rangé."
+        }
+      },
+      "sku": "doshift-42828"
+    },
+    {
+      "doshift_id": 42818,
+      "locales": {
+        "ar": {
+          "description": "يساعد مصحح وضعية الجلوس هذا الأطفال على الجلوس بشكل صحيح والحفاظ على وضعية جيدة أثناء الكتابة. مصنوع من ABS واللاتكس، وهما مادتان متينتان. ارتفاع الدعامة قابل للتعديل لمزيد من الراحة. متوفر باللون الأزرق ويزن 0.3 كغ. مناسب للواجبات المنزلية والكتابة في المنزل والمدرسة.",
+          "meta_description": "مصحح وضعية جلوس للأطفال من ABS واللاتكس بارتفاع قابل للتعديل، يساعد على الجلوس الصحيح أثناء الكتابة.",
+          "meta_keywords": "مصحح وضعية، وضعية جلوس، أطفال، كتابة صحيحة، دعامة أطفال",
+          "meta_title": "مصحح وضعية الجلوس للأطفال | جملة أونلاين",
+          "name": "مصحح وضعية الجلوس للأطفال – يساعد على الكتابة الصحيحة – أزرق – 0.3 كغ",
+          "short_description": "مصحح وضعية للأطفال يساعدهم على الجلوس بشكل صحيح والحفاظ على وضعية جيدة أثناء الكتابة."
+        },
+        "en": {
+          "description": "This sitting posture corrector helps children sit correctly and keep a good posture while writing. It is made of ABS and latex, durable materials. The support height is adjustable for better comfort. It comes in blue and weighs 0.3 kg. It suits homework and writing at home and at school.",
+          "meta_description": "Children’s sitting posture corrector in ABS and latex with adjustable height, to help children sit correctly while writing.",
+          "meta_keywords": "posture corrector, children posture, sitting corrector, writing posture, children support",
+          "meta_title": "Children’s Sitting Posture Corrector | Jemla En Ligne",
+          "name": "Children’s Sitting Posture Corrector – Helps with Correct Writing – Blue – 0.3 kg",
+          "short_description": "Posture corrector for children, designed to help them sit correctly and keep a good posture while writing."
+        },
+        "fr": {
+          "description": "Ce correcteur de posture assise aide les enfants à s’asseoir correctement et à garder une bonne posture pendant l’écriture. Il est fabriqué en ABS et en latex, des matériaux durables. La hauteur du support est réglable pour un meilleur confort. Il est disponible en bleu et pèse 0,3 kg. Il convient pour les devoirs et l’écriture à la maison comme à l’école.",
+          "meta_description": "Correcteur de posture assise pour enfants en ABS et en latex, à hauteur réglable, pour les aider à s’asseoir correctement pendant l’écriture.",
+          "meta_keywords": "correcteur de posture, posture assise, enfants, écriture, support enfant",
+          "meta_title": "Correcteur de posture assise pour enfants | Jemla En Ligne",
+          "name": "Correcteur de posture assise pour enfants – Aide à l’écriture – Bleu – 0,3 kg",
+          "short_description": "Correcteur de posture pour enfants, conçu pour les aider à s’asseoir correctement pendant l’écriture."
+        }
+      },
+      "sku": "doshift-42818"
+    },
+    {
+      "doshift_id": 42788,
+      "locales": {
+        "ar": {
+          "description": "مصباح الطاولة LED هذا الذي يعمل باللمس مصنوع من المعدن وله تصميم أنيق وعصري. وظيفة اللمس البديهية تتيح تشغيله وإطفاءه وضبط شدة الإضاءة. مناسب لمجموعة متنوعة من الأماكن ومزود بمصابيح LED فعالة وموفرة للطاقة. صغير الحجم وقابل للحمل. مصنوع من الحديد والأكريليك ومتوفر باللون الذهبي. يزن 0.3 كغ. مصدر الضوء حبات مصباح LED موفرة للطاقة. الخرج: 5 فولط 1 أمبير، وجهد الدخل: تيار متردد 100-240 فولط 50/60 هرتز. اللون حسب التوفر.",
+          "meta_description": "مصباح طاولة LED معدني يعمل باللمس بتصميم عصري، قابل للحمل وموفر للطاقة، للمنزل والفندق والمطعم.",
+          "meta_keywords": "مصباح طاولة، مصباح LED، مصباح يعمل باللمس، إضاءة منزلية، مصباح معدني",
+          "meta_title": "مصباح طاولة LED يعمل باللمس | جملة أونلاين",
+          "name": "مصباح طاولة LED يعمل باللمس من المعدن – ذهبي – 0.3 كغ",
+          "short_description": "مصباح طاولة LED يعمل باللمس بتصميم أنيق وعصري، للمنزل والفندق والمطعم."
+        },
+        "en": {
+          "description": "This touch LED table lamp in metal has an elegant, modern design. Its intuitive touch function turns it on and off and adjusts the light intensity. It suits a variety of settings and comes with efficient, energy-saving LED lights. Compact and portable, it is made of iron and acrylic and comes in gold. It weighs 0.3 kg. Its light source is energy-saving LED lamp beads. Output: 5V 1A. Input voltage: AC 100-240V 50/60Hz. Colour subject to availability.",
+          "meta_description": "Touch LED metal table lamp with an elegant modern design, compact, portable and energy-saving, for home, hotel or restaurant.",
+          "meta_keywords": "table lamp, LED lamp, touch lamp, metal lamp, home lighting",
+          "meta_title": "Touch LED Metal Table Lamp | Jemla En Ligne",
+          "name": "Touch LED Metal Table Lamp – Gold – 0.3 kg",
+          "short_description": "Touch LED table lamp with an elegant, modern design, for the home, hotel or restaurant."
+        },
+        "fr": {
+          "description": "Cette lampe de table LED tactile en métal a un design élégant et moderne. Sa commande tactile intuitive permet d’allumer, d’éteindre et de régler l’intensité lumineuse. Elle convient à une variété d’environnements et elle est équipée de LED efficaces et économiques en énergie. Compacte et portable, elle est faite de fer et d’acrylique et elle est proposée en doré. Elle pèse 0,3 kg. Sa source lumineuse est composée de perles LED à économie d’énergie. Sortie : 5 V 1 A. Tension d’entrée : AC 100-240 V 50/60 Hz. Couleur selon disponibilité.",
+          "meta_description": "Lampe de table LED tactile en métal au design élégant et moderne, compacte, portable et économique en énergie, pour la maison, l’hôtel ou le restaurant.",
+          "meta_keywords": "lampe de table, lampe LED, lampe tactile, lampe métal, éclairage maison",
+          "meta_title": "Lampe de table LED tactile en métal | Jemla En Ligne",
+          "name": "Lampe de table LED tactile en métal – Dorée – 0,3 kg",
+          "short_description": "Lampe de table LED tactile au design élégant et moderne, pour la maison, l’hôtel ou le restaurant."
+        }
+      },
+      "sku": "doshift-42788"
+    },
+    {
+      "doshift_id": 42783,
+      "locales": {
+        "ar": {
+          "description": "هذا السكين متعدد الاستخدامات من الفولاذ المقاوم للصدأ مزود بشفرة قابلة للسحب ومقبض مانع للانزلاق يمنح راحة أكبر. أداء القطع مناسب لورق الجدران والكرتون. أداة عملية للأشغال اليدوية والقرطاسية.",
+          "meta_description": "سكين متعدد الاستخدامات من الفولاذ المقاوم للصدأ بشفرة قابلة للسحب ومقبض مانع للانزلاق، لورق الجدران والكرتون والأشغال اليدوية.",
+          "meta_keywords": "سكين متعدد الاستخدامات، قاطع ورق، شفرة قابلة للسحب، أدوات أشغال يدوية، قرطاسية",
+          "meta_title": "سكين متعدد الاستخدامات بشفرة قابلة للسحب | جملة أونلاين",
+          "name": "سكين متعدد الاستخدامات من الفولاذ المقاوم للصدأ – شفرة قابلة للسحب – مقبض مانع للانزلاق",
+          "short_description": "سكين متعدد الاستخدامات بشفرة قابلة للسحب ومقبض مانع للانزلاق لراحة أكبر أثناء الاستخدام."
+        },
+        "en": {
+          "description": "This stainless steel utility knife has a retractable blade and a non-slip handle for a more comfortable grip. Its cutting performance suits wallpaper and cardboard. A practical tool for DIY work and stationery.",
+          "meta_description": "Stainless steel utility knife with a retractable blade and non-slip handle, for wallpaper, cardboard, DIY and stationery.",
+          "meta_keywords": "utility knife, retractable blade knife, paper cutter, DIY tools, stationery",
+          "meta_title": "Stainless Steel Utility Knife with Retractable Blade | Jemla En Ligne",
+          "name": "Stainless Steel Utility Knife – Retractable Blade – Non-Slip Handle",
+          "short_description": "Highly useful utility knife with a retractable blade and a non-slip handle for a more comfortable grip."
+        },
+        "fr": {
+          "description": "Ce couteau utilitaire en acier inoxydable est doté d’une lame rétractable et d’une poignée antidérapante, pour une prise en main confortable. Ses performances de coupe sont adaptées au papier peint et au carton. Un outil pratique pour le bricolage et la papeterie.",
+          "meta_description": "Couteau utilitaire en acier inoxydable à lame rétractable et poignée antidérapante, pour le papier peint, le carton, le bricolage et la papeterie.",
+          "meta_keywords": "couteau utilitaire, cutter, lame rétractable, bricolage, papeterie",
+          "meta_title": "Couteau utilitaire en acier inoxydable – Lame rétractable | Jemla En Ligne",
+          "name": "Couteau utilitaire en acier inoxydable – Lame rétractable – Poignée antidérapante",
+          "short_description": "Couteau utilitaire à lame rétractable, avec poignée antidérapante pour une prise en main confortable."
+        }
+      },
+      "sku": "doshift-42783"
+    },
+    {
+      "doshift_id": 42750,
+      "locales": {
+        "ar": {
+          "description": "هذا المشد ذو الخصر العالي للنساء مصمم لتنحيف القوام وتوفير دعم مثالي للبطن، مع تأثير تنحيف فوري ومريح. خصره العالي يضمن دعمًا فعالًا للبطن. تصميمه المطاطي والمريح مصنوع من مادة خفيفة تسمح بالتنفس. مثالي للاستخدام اليومي أو الرياضي.",
+          "meta_description": "مشد نسائي بخصر عالٍ مريح ومطاطي من مادة خفيفة تسمح بالتنفس، لتنحيف القوام ودعم البطن في الاستخدام اليومي أو الرياضي.",
+          "meta_keywords": "حزام تنحيف، مشد نسائي، مشد خصر عالٍ، تنحيف القوام، دعم البطن",
+          "meta_title": "حزام تنحيف نسائي بخصر عالٍ | جملة أونلاين",
+          "name": "حزام تنحيف نسائي – مشد خصر عالٍ لتنحيف القوام",
+          "short_description": "مشد خصر عالٍ للنساء، مريح ومطاطي، ينحف القوام ويوفر دعمًا جيدًا للبطن."
+        },
+        "en": {
+          "description": "This high-waist girdle for women is designed to slim the silhouette and give optimal tummy support, with an immediate and comfortable slimming effect. Its high waist gives effective abdominal support. Its stretchy, comfortable design is made of a breathable, lightweight material. Ideal for everyday or sports use.",
+          "meta_description": "Women’s high-waist slimming belt, stretchy and comfortable in breathable lightweight material, to slim the silhouette and support the tummy every day or during sport.",
+          "meta_keywords": "slimming belt, women girdle, high-waist shaper, tummy support, body shaper",
+          "meta_title": "Women’s High-Waist Slimming Belt | Jemla En Ligne",
+          "name": "Women’s High-Waist Slimming Belt – Waist Shaper for a Slimmer Silhouette",
+          "short_description": "High-waist girdle for women, stretchy and comfortable, that slims the silhouette and gives good tummy support."
+        },
+        "fr": {
+          "description": "Cette gaine taille haute pour femme est conçue pour affiner la silhouette et offrir un maintien optimal du ventre, avec un effet amincissant immédiat et confortable. Sa taille haute assure un maintien abdominal efficace. Sa conception extensible et confortable est en matériau respirant et léger. Idéale pour un usage quotidien ou sportif.",
+          "meta_description": "Ceinture gaine taille haute pour femme, confortable et extensible, en matériau respirant et léger, pour affiner la silhouette et maintenir le ventre au quotidien ou pendant le sport.",
+          "meta_keywords": "ceinture gaine, gaine femme, taille haute, affiner silhouette, maintien ventre",
+          "meta_title": "Ceinture gaine taille haute pour femme | Jemla En Ligne",
+          "name": "Ceinture gaine taille haute pour femme – Affine la silhouette",
+          "short_description": "Gaine taille haute pour femme, confortable et extensible, qui affine la silhouette et offre un bon maintien du ventre."
+        }
+      },
+      "sku": "doshift-42750"
+    },
+    {
+      "doshift_id": 42735,
+      "locales": {
+        "ar": {
+          "description": "مصباح العمل هذا مزود بمصدر إضاءة COB وLED أحمر. يوفر عدة أوضاع إضاءة: إضاءة قوية، وإضاءة خافتة، وLED أحمر، ووضع وامض. يتكون من 3 مصابيح COB و33 مصباح LED أحمر. اللون: أسود وأحمر. المادة الرئيسية: ABS. يُشحن عبر USB.",
+          "meta_description": "مثلث طوارئ LED للسيارة قابل للشحن عبر USB، مع مصابيح COB وLED حمراء وأوضاع إضاءة متعددة.",
+          "meta_keywords": "مثلث طوارئ، مصباح سيارة، مصباح LED، مصباح عمل، إضاءة طوارئ",
+          "meta_title": "مثلث طوارئ LED قابل للشحن عبر USB | جملة أونلاين",
+          "name": "مثلث طوارئ LED قابل للشحن عبر USB للسيارة – أسود وأحمر",
+          "short_description": "مصباح مثلث طوارئ LED قابل للشحن عبر USB، مع مصدر إضاءة COB وLED أحمر، للسيارة."
+        },
+        "en": {
+          "description": "This work light is fitted with a COB light source and red LED light. It offers several lighting modes: strong light, low light, red LED and flashing mode. It is made of 3 COB lights and 33 red LEDs. Colour: black and red. Main material: ABS. It charges by USB.",
+          "meta_description": "USB-rechargeable LED emergency triangle for cars, with COB and red LED lights and several lighting modes.",
+          "meta_keywords": "emergency triangle, car work light, LED car light, USB rechargeable light, emergency light",
+          "meta_title": "USB-Rechargeable LED Emergency Triangle for Cars | Jemla En Ligne",
+          "name": "USB-Rechargeable LED Emergency Triangle for Cars – Black and Red",
+          "short_description": "USB-rechargeable LED emergency triangle work light, with a COB light source and red LED, for the car."
+        },
+        "fr": {
+          "description": "Cette lampe de travail est équipée d’une source lumineuse COB et de LED rouges. Elle propose plusieurs modes d’éclairage : lumière forte, faible éclairage, LED rouge et mode clignotant. Elle est composée de 3 COB et de 33 LED rouges. Couleur : noir et rouge. Matière principale : ABS. Elle se recharge par USB.",
+          "meta_description": "Triangle de secours LED rechargeable par USB pour voiture, avec source lumineuse COB et LED rouge et plusieurs modes d’éclairage.",
+          "meta_keywords": "triangle de secours, lampe de travail, LED voiture, lumière USB, éclairage secours",
+          "meta_title": "Triangle de secours LED rechargeable par USB pour voiture | Jemla En Ligne",
+          "name": "Triangle de secours LED rechargeable par USB pour voiture – Noir et rouge",
+          "short_description": "Lampe triangle de secours LED rechargeable par USB, avec source lumineuse COB et LED rouge, pour la voiture."
+        }
+      },
+      "sku": "doshift-42735"
+    },
+    {
+      "doshift_id": 42723,
+      "locales": {
+        "ar": {
+          "description": "حزام ومقود للكلاب مصنوعان من النايلون الناعم، المقاوم للتمزق والتشابك. المقود قابل للتعديل ويناسب الكلاب من جميع الأحجام، لتمشية مريحة كل يوم. النايلون الناعم مريح للحيوان، والمجموعة متوفرة باللون الأخضر والوردي حسب التوفر. الوزن: 0.3 كغ. المادة الرئيسية: النايلون.",
+          "meta_description": "حزام ومقود للكلاب من النايلون الناعم والمقاوم، قابل للتعديل ويناسب الكلاب من جميع الأحجام. متوفر بالأخضر والوردي حسب التوفر.",
+          "meta_keywords": "حزام كلب, مقود كلب, نايلون, تمشية الكلاب, مستلزمات الحيوانات",
+          "meta_title": "حزام ومقود للكلاب من النايلون الناعم | جملة أونلاين",
+          "name": "حزام ومقود للكلاب من النايلون الناعم – اللون حسب التوفر",
+          "short_description": "مقود للكلاب مصنوع من النايلون الناعم، مقاوم ومريح، قابل للتعديل ويناسب الكلاب من جميع الأحجام."
+        },
+        "en": {
+          "description": "This dog harness and leash are made from soft nylon that resists tearing and snagging. The leash is adjustable and fits dogs of all sizes, for comfortable everyday walks. The soft nylon is gentle on your dog, and the set comes in green and pink, subject to availability. Weight: 0.3 kg. Main material: nylon.",
+          "meta_description": "Dog harness and leash in soft, tear-resistant nylon, adjustable to fit dogs of all sizes. Green or pink, subject to availability.",
+          "meta_keywords": "dog harness, dog leash, nylon, dog walking, pet accessories",
+          "meta_title": "Dog Harness and Leash in Soft Nylon | Jemla En Ligne",
+          "name": "Dog Harness and Leash in Soft Nylon — Colour Subject to Availability",
+          "short_description": "Soft nylon dog leash, tear-resistant and comfortable, adjustable to fit dogs of all sizes."
+        },
+        "fr": {
+          "description": "Ce harnais et cette laisse pour chien sont fabriqués en nylon souple et résistant aux déchirures et aux accrocs. La laisse est réglable et convient aux chiens de toutes tailles, pour des promenades confortables au quotidien. Le nylon souple est agréable pour l'animal, et l'ensemble est disponible en vert et en rose, selon disponibilité. Poids : 0.3 kg. Matière principale : nylon.",
+          "meta_description": "Harnais et laisse pour chien en nylon souple et résistant, réglable et confortable pour les chiens de toutes tailles. Vert ou rose selon disponibilité.",
+          "meta_keywords": "harnais chien, laisse chien, nylon, promenade chien, accessoires animaux",
+          "meta_title": "Harnais et laisse pour chien en nylon souple | Jemla En Ligne",
+          "name": "Harnais et laisse pour chien en nylon souple — couleur selon disponibilité",
+          "short_description": "Laisse pour chien en nylon souple, résistante et confortable, réglable pour les chiens de toutes tailles."
+        }
+      },
+      "sku": "doshift-42723"
+    },
+    {
+      "doshift_id": 42704,
+      "locales": {
+        "ar": {
+          "description": "حقيبة الكتف الرجالية هذه مصنوعة من جلد PU عالي الجودة، بمظهر وملمس الجلد الحقيقي. حزام الكتف القابل للتعديل يسمح بحملها براحة على الكتف أو عبر الجسم. توفر مساحة كافية لأغراضك اليومية الأساسية، وتضم عدة أقسام وجيوب بسحاب في الداخل لتنظيم فعال. السحاب المتين يحافظ على أغراضك آمنة. تناسب الاستعمال اليومي والعمل والخروجات العادية في المدينة والسفر. اللون: بني داكن. المادة: جلد PU. الوزن: 0.3 كغ.",
+          "meta_description": "حقيبة كتف رجالية من جلد PU عالي الجودة، بحزام قابل للتعديل وعدة جيوب بسحاب. مثالية للاستعمال اليومي والعمل والسفر.",
+          "meta_keywords": "حقيبة كتف رجالية, جلد PU, حقيبة سفر, حقيبة رجالية, بني داكن",
+          "meta_title": "حقيبة كتف رجالية من جلد PU بني داكن | جملة أونلاين",
+          "name": "حقيبة كتف رجالية من جلد PU بني داكن – حقيبة سفر",
+          "short_description": "حقيبة كتف من جلد PU عالي الجودة، بملمس الجلد الحقيقي، مع حزام كتف قابل للتعديل."
+        },
+        "en": {
+          "description": "This men's shoulder bag is made from high-quality PU leather, with the look and feel of genuine leather. Its adjustable shoulder strap lets you carry it comfortably on the shoulder or across the body. It offers plenty of space for everyday essentials and has several compartments and zipped pockets inside for efficient organisation. Its sturdy zip keeps your belongings safe. It suits everyday use, work, casual outings around town or travel. Colour: dark brown. Material: PU leather. Weight: 0.3 kg.",
+          "meta_description": "Men's shoulder bag in high-quality PU leather with an adjustable strap and several zipped compartments. Ideal for everyday use, work or travel.",
+          "meta_keywords": "men's shoulder bag, PU leather, travel satchel, men's bag, dark brown",
+          "meta_title": "Men's PU Leather Shoulder Bag Dark Brown | Jemla En Ligne",
+          "name": "Men's PU Leather Shoulder Bag in Dark Brown — Travel Satchel",
+          "short_description": "PU leather shoulder bag in high-quality leather with the look and feel of genuine leather, and an adjustable shoulder strap."
+        },
+        "fr": {
+          "description": "Ce sac bandoulière pour hommes est fabriqué en cuir PU de haute qualité, offrant l'apparence et la sensation du cuir véritable. Sa bandoulière réglable permet de le porter confortablement sur l'épaule ou en travers du corps. Il offre suffisamment d'espace pour les essentiels du quotidien et comprend plusieurs compartiments et poches zippées à l'intérieur pour une organisation efficace. Sa fermeture à glissière robuste protège vos affaires. Il convient à l'usage quotidien, au travail, pour les sorties décontractées en ville ou en voyage. Couleur : marron foncé. Matière : cuir PU. Poids : 0.3 kg.",
+          "meta_description": "Sac bandoulière homme en cuir PU de haute qualité, bandoulière réglable, plusieurs compartiments zippés. Idéal au quotidien, au travail ou en voyage.",
+          "meta_keywords": "sac bandoulière homme, cuir PU, sacoche voyage, sac homme, marron foncé",
+          "meta_title": "Sac bandoulière homme en cuir PU marron foncé | Jemla En Ligne",
+          "name": "Sac bandoulière homme en cuir PU marron foncé — sacoche de voyage",
+          "short_description": "Sac bandoulière en cuir PU de haute qualité, au toucher du cuir véritable, avec bandoulière réglable."
+        }
+      },
+      "sku": "doshift-42704"
+    },
+    {
+      "doshift_id": 42662,
+      "locales": {
+        "ar": {
+          "description": "اختر هذا الكرسي القابل للطي العملي وسهل الحمل، المثالي للمنزل والتخييم والنزهات وصيد السمك والتنقل. بفضل حجمه المدمج وهيكله القابل للطي، يسهل تخزينه وحمله دون عناء. صمم كمقعد إضافي ثابت ومريح، ويناسب الاستعمال اليومي داخل المنزل وخارجه. هيكله المتين يتحمل حتى 120 كغ، وتصميمه المريح يضمن جلوسا عمليا للاستراحات القصيرة والأنشطة الخارجية أو استقبال الضيوف. خفيف وعملي وقليل الحجم، وهو حل بسيط وفعال للحصول على مقعد إضافي في أي وقت. النوع: كرسي قابل للطي، مقعد واحد، قابل للطي، للاستعمال الداخلي والخارجي. اللون: حسب التوفر.",
+          "meta_description": "كرسي قابل للطي محمول، خفيف ومدمج، يتحمل حتى 120 كغ. مثالي للمنزل والتخييم والنزهات والتنقل.",
+          "meta_keywords": "كرسي قابل للطي, مقعد محمول, تخييم, نزهة, مقعد إضافي",
+          "meta_title": "كرسي قابل للطي محمول لمقعد واحد | جملة أونلاين",
+          "name": "كرسي قابل للطي محمول لمقعد واحد – تصميم مريح",
+          "short_description": "كرسي قابل للطي عملي وسهل الحمل، مثالي للمنزل والتخييم والنزهات والتنقل."
+        },
+        "en": {
+          "description": "Choose this practical, easy-to-carry folding stool, ideal for home, camping, picnics, fishing or travelling. Thanks to its compact size and folding frame, it stores easily and carries without effort. Designed as a stable, comfortable extra seat, it suits everyday use indoors and outdoors. Its sturdy frame supports up to 120 kg, and its ergonomic design gives you a practical seat for short breaks, outdoor activities or welcoming guests. Lightweight, functional and compact, it is a simple, effective way to have an extra seat at any time. Type: folding stool, 1 seat, foldable, for indoor and outdoor use. Colour: subject to availability.",
+          "meta_description": "Portable folding stool, lightweight and compact, supports up to 120 kg. Ideal at home, camping, picnics or on the move.",
+          "meta_keywords": "folding stool, portable seat, camping, picnic, extra seat",
+          "meta_title": "Portable Folding Stool 1 Seat | Jemla En Ligne",
+          "name": "Portable Folding Stool, 1 Seat — Ergonomic Design",
+          "short_description": "Practical folding stool, easy to carry, ideal at home, camping, picnics or on the move."
+        },
+        "fr": {
+          "description": "Optez pour ce tabouret pliable pratique et facile à transporter, idéal pour la maison, le camping, les pique-niques, la pêche ou les déplacements. Grâce à son format compact et à sa structure pliable, il se range facilement et se transporte sans effort. Conçu comme un siège d'appoint stable et confortable, il convient à un usage quotidien en intérieur comme en extérieur. Sa structure robuste supporte jusqu'à 120 kg, et son design ergonomique assure une assise pratique pour les petites pauses, les activités de plein air ou l'accueil d'invités. Léger, fonctionnel et peu encombrant, c'est une solution simple pour disposer d'un siège supplémentaire à tout moment. Type : tabouret pliable, 1 place, pliable, pour l'intérieur et l'extérieur. Couleur : selon disponibilité.",
+          "meta_description": "Tabouret pliable portable, léger et compact, supporte jusqu'à 120 kg. Idéal à la maison, en camping, en pique-nique ou en déplacement.",
+          "meta_keywords": "tabouret pliable, siège portable, camping, pique-nique, siège d'appoint",
+          "meta_title": "Tabouret pliable portable 1 place | Jemla En Ligne",
+          "name": "Tabouret pliable portable 1 place — design ergonomique",
+          "short_description": "Tabouret pliable pratique et facile à transporter, idéal à la maison, en camping, en pique-nique ou en déplacement."
+        }
+      },
+      "sku": "doshift-42662"
+    },
+    {
+      "doshift_id": 42652,
+      "locales": {
+        "ar": {
+          "description": "هذا الموقد الكهربائي يوفر قوة 1000 واط لتسخين سريع وفعال. يتوفر على التحكم في درجة الحرارة لطهي دقيق ومثالي. سطح الطهي المقاوم من الفولاذ المقاوم للصدأ سهل التنظيف ومتين. حجمه مدمج ويسهل تخزينه وحمله. وهو مزود بوظائف أمان لاستعمال آمن. اللون المتوفر: أسود وأبيض. الوزن: 0.3 كغ.",
+          "meta_description": "موقد كهربائي من الفولاذ المقاوم للصدأ بقوة 1000 واط، تسخين سريع، تحكم في درجة الحرارة وسطح سهل التنظيف.",
+          "meta_keywords": "موقد كهربائي, لوح تسخين, فولاذ مقاوم للصدأ, 1000 واط, طهي",
+          "meta_title": "موقد كهربائي من الفولاذ المقاوم للصدأ 1000 واط | جملة أونلاين",
+          "name": "موقد كهربائي من الفولاذ المقاوم للصدأ بقوة 1000 واط",
+          "short_description": "موقد كهربائي بقوة 1000 واط لتسخين سريع وفعال، مع التحكم في درجة الحرارة."
+        },
+        "en": {
+          "description": "This electric hotplate delivers 1000 watts of power for fast, efficient heating. It has temperature control for precise, optimal cooking. Its durable stainless steel cooking surface is easy to clean. Compact, it is easy to store and carry. It has safety features for safe use. Available colours: black and white. Weight: 0.3 kg.",
+          "meta_description": "Electric hotplate in stainless steel, 1000 watts, fast heating, temperature control and an easy-to-clean surface.",
+          "meta_keywords": "electric hotplate, hot plate, stainless steel, 1000 watts, cooking",
+          "meta_title": "Electric Hotplate Stainless Steel 1000 Watts | Jemla En Ligne",
+          "name": "Electric Hotplate in Stainless Steel, 1000 Watts",
+          "short_description": "1000-watt electric hotplate for fast, efficient heating, with temperature control."
+        },
+        "fr": {
+          "description": "Ce réchaud électrique offre une puissance de 1000 watts pour un chauffage rapide et efficace. Il dispose d'un contrôle de température pour une cuisson précise et optimale. Sa surface de cuisson résistante en acier inoxydable est facile à nettoyer et durable. Compact, il est facile à ranger et à transporter. Il est équipé de fonctions de sécurité pour une utilisation sans danger. Couleur disponible : noir et blanc. Poids : 0.3 kg.",
+          "meta_description": "Réchaud électrique en acier inoxydable de 1000 watts, chauffage rapide, contrôle de température et surface facile à nettoyer.",
+          "meta_keywords": "réchaud électrique, plaque chauffante, acier inoxydable, 1000 watts, cuisson",
+          "meta_title": "Réchaud électrique inox 1000 watts | Jemla En Ligne",
+          "name": "Réchaud électrique en acier inoxydable 1000 watts",
+          "short_description": "Réchaud électrique de 1000 watts pour un chauffage rapide et efficace, avec contrôle de la température."
+        }
+      },
+      "sku": "doshift-42652"
+    },
+    {
+      "doshift_id": 44284,
+      "locales": {
+        "ar": {
+          "description": "هذا المفتاح برأسين 24 × 27 يسمح لك بالعمل بمرونة كبيرة، للأشغال الصغيرة والكبيرة. صمم بشكل مريح، وهو ذو جودة ممتازة ومتانة كبيرة. وبفضل رأس في كل جهة، يمكنك تغيير وضعية الشد والفك بيد واحدة. مثالي لمنظم قارورة الغاز.",
+          "meta_description": "مفتاح برأسين 24 × 27 لمنظم قارورة الغاز، مريح ومتين، للشد والفك بيد واحدة.",
+          "meta_keywords": "مفتاح برأسين, مفتاح 24 × 27, منظم غاز, قارورة غاز, أدوات",
+          "meta_title": "مفتاح برأسين 24 × 27 لمنظم قارورة الغاز | جملة أونلاين",
+          "name": "مفتاح برأسين 24 × 27 لمنظم قارورة الغاز",
+          "short_description": "مفتاح برأسين 24 × 27، مريح ومتين، للشد والفك بيد واحدة."
+        },
+        "en": {
+          "description": "This double-head 24 x 27 wrench lets you work very flexibly, for small and large jobs alike. Ergonomically designed, it is excellent quality and highly durable. With a head on each side, you can switch between tightening and loosening with one hand. Ideal for a gas bottle regulator.",
+          "meta_description": "Double-head wrench 24 x 27 for a gas bottle regulator, ergonomic and durable, tighten and loosen with one hand.",
+          "meta_keywords": "double-head wrench, wrench 24 x 27, gas regulator, gas bottle, tools",
+          "meta_title": "Double-Head Wrench 24 x 27 for Gas Regulator | Jemla En Ligne",
+          "name": "Double-Head Wrench 24 x 27 for Gas Bottle Regulator",
+          "short_description": "Double-head wrench 24 x 27, ergonomic and durable, for tightening and loosening with one hand."
+        },
+        "fr": {
+          "description": "Cette clé à double tête 24 x 27 vous permet de travailler avec beaucoup de flexibilité, pour les petits comme pour les gros travaux. Conçue de manière ergonomique, elle est d'excellente qualité et très durable. Avec une tête de chaque côté, elle permet de changer de mode de serrage et de desserrage d'une seule main. Idéale pour le détendeur d'une bouteille de gaz.",
+          "meta_description": "Clé à double tête 24 x 27 pour détendeur de bouteille de gaz, ergonomique, durable, serrage et desserrage d'une seule main.",
+          "meta_keywords": "clé double tête, clé 24 x 27, détendeur gaz, bouteille de gaz, outillage",
+          "meta_title": "Clé double tête 24 x 27 pour détendeur gaz | Jemla En Ligne",
+          "name": "Clé double tête 24 x 27 pour détendeur de bouteille de gaz",
+          "short_description": "Clé à double tête 24 x 27, ergonomique et durable, pour serrer et desserrer d'une seule main."
+        }
+      },
+      "sku": "doshift-44284"
+    },
+    {
+      "doshift_id": 44259,
+      "locales": {
+        "ar": {
+          "description": "استمتع بلحظة استرخاء في أي مكان مع هذه الأرجوحة القماشية فائقة الخفة والمدمجة، المثالية للتخييم والمشي والشاطئ والحديقة. صممت من قماش مقاوم يسمح بالتهوية، وتمنح راحة ممتازة مع سهولة الحمل وسرعة التركيب بفضل نظام تثبيت آمن. المادة: نايلون مقاوم. اللون: أخضر وأصفر. التثبيت: مشابك معدنية مرفقة. الحمل: خفيف ومدمج.",
+          "meta_description": "أرجوحة قماشية فائقة الخفة ومدمجة من النايلون المقاوم، مع مشابك معدنية مرفقة. مثالية للتخييم والمشي والشاطئ والحديقة.",
+          "meta_keywords": "أرجوحة, أرجوحة محمولة, تخييم, مشي, استرخاء في الهواء الطلق",
+          "meta_title": "أرجوحة قماشية فائقة الخفة محمولة للتخييم والسفر | جملة أونلاين",
+          "name": "أرجوحة قماشية فائقة الخفة محمولة للتخييم والسفر",
+          "short_description": "أرجوحة قماشية فائقة الخفة ومدمجة للاسترخاء في أي مكان: التخييم والمشي والشاطئ والحديقة."
+        },
+        "en": {
+          "description": "Enjoy a moment of relaxation anywhere with this ultra-light, compact hammock, ideal for camping, hiking, the beach or the garden. Made from resistant, breathable fabric, it offers excellent comfort while being easy to carry and quick to set up thanks to its secure fastening system. Material: resistant nylon. Colour: green and yellow. Fastening: carabiners included. Carrying: light and compact.",
+          "meta_description": "Ultra-light, compact hammock in resistant nylon, carabiners included. Ideal for camping, hiking, the beach or the garden.",
+          "meta_keywords": "hammock, portable hammock, camping, hiking, outdoor relaxation",
+          "meta_title": "Ultra-Light Portable Hammock Camping Travel | Jemla En Ligne",
+          "name": "Ultra-Light Portable Hammock for Camping and Travel",
+          "short_description": "Ultra-light, compact hammock for relaxing anywhere: camping, hiking, the beach or the garden."
+        },
+        "fr": {
+          "description": "Profitez d'un moment de détente partout avec ce hamac ultra-léger et compact, idéal pour le camping, la randonnée, la plage ou le jardin. Conçu en tissu résistant et respirant, il offre un excellent confort tout en étant facile à transporter et à l'installation rapide grâce à son système de fixation sécurisé. Matière : nylon résistant. Couleur : vert et jaune. Fixation : mousquetons inclus. Transport : léger et compact.",
+          "meta_description": "Hamac ultra-léger et compact en nylon résistant, avec mousquetons inclus. Idéal pour le camping, la randonnée, la plage ou le jardin.",
+          "meta_keywords": "hamac, hamac portable, camping, randonnée, détente plein air",
+          "meta_title": "Hamac ultra-léger portable camping et voyage | Jemla En Ligne",
+          "name": "Hamac ultra-léger portable pour camping et voyage",
+          "short_description": "Hamac ultra-léger et compact pour un moment de détente partout : camping, randonnée, plage ou jardin."
+        }
+      },
+      "sku": "doshift-44259"
+    },
+    {
+      "doshift_id": 44236,
+      "locales": {
+        "ar": {
+          "description": "احمل أغراضك الأساسية بأمان وأناقة مع حقيبة الكتف العصرية هذه بتصميمها المريح. خفيفة ومريحة، وهي مثالية للتنقلات اليومية والسفر والعمل والخروجات في المدينة. حجمها المدمج يسمح بإبقاء الهاتف والمحفظة والمفاتيح والإكسسوارات في متناول اليد دائما. النوع: حقيبة كتف صدرية. الأسلوب: عصري وبسيط. الأقسام: عدة جيوب بسحاب. الراحة: حزام قابل للتعديل. الأمان: تصميم مضاد للسرقة. المادة: قماش مقاوم. اللون: أزرق داكن. الإغلاق: سحاب آمن.",
+          "meta_description": "حقيبة كتف مضادة للسرقة عصرية وبسيطة، خفيفة، بحزام قابل للتعديل وجيوب بسحاب. مثالية للاستعمال اليومي والسفر والعمل.",
+          "meta_keywords": "حقيبة كتف, حقيبة مضادة للسرقة, حقيبة صدرية, حقيبة سفر, حقيبة",
+          "meta_title": "حقيبة كتف مضادة للسرقة أنيقة | جملة أونلاين",
+          "name": "حقيبة كتف مضادة للسرقة أنيقة وعملية",
+          "short_description": "حقيبة كتف عصرية بتصميم مريح، خفيفة ومريحة، لحمل أغراضك الأساسية بأمان وأناقة."
+        },
+        "en": {
+          "description": "Carry your essentials safely and in style with this modern shoulder bag with an ergonomic design. Light and comfortable, it is ideal for daily commutes, travel, work or city outings. Its compact size keeps your phone, wallet, keys and accessories always within reach. Type: chest shoulder bag. Style: modern and minimalist. Compartments: multiple zipped pockets. Comfort: adjustable strap. Security: discreet anti-theft design. Material: resistant fabric. Colour: dark blue. Closure: secure zip.",
+          "meta_description": "Modern, minimalist anti-theft shoulder bag, lightweight, with an adjustable strap and zipped pockets. Ideal for everyday use, travel or work.",
+          "meta_keywords": "shoulder bag, anti-theft bag, chest bag, travel bag, bag",
+          "meta_title": "Elegant Anti-Theft Shoulder Bag | Jemla En Ligne",
+          "name": "Elegant and Practical Anti-Theft Shoulder Bag",
+          "short_description": "Modern shoulder bag with an ergonomic design, light and comfortable, for carrying your essentials safely and in style."
+        },
+        "fr": {
+          "description": "Transportez vos essentiels avec sécurité et style grâce à ce sac bandoulière moderne au design ergonomique. Léger et confortable, il est idéal pour les déplacements quotidiens, les voyages, le travail ou les sorties urbaines. Son format compact permet de garder téléphone, portefeuille, clés et accessoires toujours à portée de main. Type : sac bandoulière poitrine. Style : moderne et minimaliste. Compartiments : multiples poches zippées. Confort : sangle ajustable. Sécurité : design antivol discret. Matière : tissu résistant. Couleur : bleu foncé. Fermeture : zip sécurisé.",
+          "meta_description": "Sac bandoulière antivol moderne et minimaliste, léger, sangle ajustable et poches zippées. Idéal au quotidien, en voyage ou au travail.",
+          "meta_keywords": "sac bandoulière, sac antivol, sac poitrine, sac voyage, sac homme",
+          "meta_title": "Sac bandoulière antivol élégant | Jemla En Ligne",
+          "name": "Sac bandoulière antivol élégant et pratique",
+          "short_description": "Sac bandoulière moderne au design ergonomique, léger et confortable, pour transporter vos essentiels en sécurité et avec style."
+        }
+      },
+      "sku": "doshift-44236"
+    },
+    {
+      "doshift_id": 42583,
+      "locales": {
+        "ar": {
+          "description": "سماعات أورايمو فري بودز 4 تعيد تعريف الاستماع اللاسلكي: مكالمات واضحة، وباس قوي، وراحة تامة، جاهزة ليومك. صوت HD مع باس معزز Haybass وتقنية Oraimo Sound. مكالمات واضحة بفضل 4 ميكروفونات ENC مع تقليل الضجيج، واضحة حتى في الأماكن الصاخبة. البطارية من 6 إلى 8 ساعات للسماعات، ومن 30 إلى 35 ساعة مع علبة الشحن، أي حتى 35 ساعة إجمالا. وضع اللعب بزمن استجابة منخفض لمزامنة مثالية بين الفيديو والألعاب. اتصال بلوتوث 5.x ثابت وسريع، متوافق مع أندرويد وiOS والحاسوب. تحكم باللمس، وتصميم خفيف ومريح مع علبة دائرية فاخرة. شحن سريع عبر منفذ USB-C. الموديل: Oraimo FreePods 4، OEB E105D. محتويات العلبة: 1 زوج من سماعات Oraimo FreePods 4، و1 علبة شحن USB-C، و1 كابل شحن USB-C، و3 رؤوس سيليكون (S وM وL)، و1 دليل استعمال بالفرنسية والعربية.",
+          "meta_description": "سماعات أورايمو فري بودز 4 اللاسلكية، 4 ميكروفونات ENC، باس Haybass، بطارية حتى 35 ساعة وشحن USB-C.",
+          "meta_keywords": "Oraimo FreePods 4, سماعات لاسلكية, بلوتوث, ENC, Haybass",
+          "meta_title": "سماعات أورايمو فري بودز 4 اللاسلكية | جملة أونلاين",
+          "name": "سماعات أورايمو فري بودز 4 اللاسلكية بمكالمات فائقة الوضوح",
+          "short_description": "سماعات أورايمو فري بودز 4 اللاسلكية مع 4 ميكروفونات ENC، وباس معزز Haybass، وبطارية حتى 35 ساعة."
+        },
+        "en": {
+          "description": "The Oraimo FreePods 4 redefine wireless listening: clear calls, powerful bass and total comfort, ready for your everyday life. HD sound with boosted Haybass bass and Oraimo Sound technology. Clear calls thanks to 4 ENC microphones with noise reduction, clear even in noisy environments. Battery life ranges from 6 to 8 hours for the earbuds and from 30 to 35 hours with the charging case, up to 35 hours in total. Low-latency gaming mode for perfect sync between video and games. Stable, fast Bluetooth 5.x connection, compatible with Android, iOS and PC. Touch controls, lightweight ergonomic design and a premium round case. Fast charging via the universal USB-C port. Model: Oraimo FreePods 4, OEB E105D. In the box: 1 pair of Oraimo FreePods 4 earbuds, 1 USB-C charging case, 1 USB-C charging cable, 3 silicone ear tips (S, M, L) and 1 user manual in French and Arabic.",
+          "meta_description": "Oraimo FreePods 4 wireless earbuds, 4 ENC microphones, Haybass bass, up to 35 hours of battery life and USB-C charging.",
+          "meta_keywords": "Oraimo FreePods 4, wireless earbuds, Bluetooth, ENC, Haybass",
+          "meta_title": "Oraimo FreePods 4 Wireless Earbuds | Jemla En Ligne",
+          "name": "Oraimo FreePods 4 Wireless Earbuds with Ultra-Clear Calls",
+          "short_description": "Oraimo FreePods 4 wireless earbuds with 4 ENC microphones, boosted Haybass bass and up to 35 hours of battery life."
+        },
+        "fr": {
+          "description": "Les Oraimo FreePods 4 redéfinissent l'écoute sans fil : appels clairs, basses puissantes et confort absolu, prêts pour votre quotidien. Son HD avec basses renforcées Haybass et technologie Oraimo Sound. Appels clairs grâce à 4 microphones ENC avec réduction de bruit, nets même en environnement bruyant. L'autonomie va de 6 à 8 h pour les écouteurs et de 30 à 35 h avec le boîtier de charge, soit jusqu'à 35 h au total. Mode jeu à faible latence pour une synchronisation parfaite entre vidéo et jeux. Connexion Bluetooth 5.x stable et rapide, compatible Android, iOS et PC. Commandes tactiles, design léger et ergonomique et boîtier rond premium. Recharge rapide par port USB-C universel. Modèle : Oraimo FreePods 4, OEB E105D. Contenu de la boîte : 1 paire d'écouteurs Oraimo FreePods 4, 1 boîtier de charge USB-C, 1 câble de recharge USB-C, 3 embouts en silicone (S, M, L) et 1 notice d'utilisation en français et en arabe.",
+          "meta_description": "Écouteurs sans fil Oraimo FreePods 4, 4 microphones ENC, basses Haybass, jusqu'à 35 h d'autonomie et recharge USB-C.",
+          "meta_keywords": "Oraimo FreePods 4, écouteurs sans fil, Bluetooth, ENC, Haybass",
+          "meta_title": "Oraimo FreePods 4 — écouteurs sans fil | Jemla En Ligne",
+          "name": "Oraimo FreePods 4 — écouteurs sans fil avec appels ultra-clairs",
+          "short_description": "Écouteurs sans fil Oraimo FreePods 4 avec 4 microphones ENC, basses renforcées Haybass et jusqu'à 35 h d'autonomie."
+        }
+      },
+      "sku": "doshift-42583"
+    },
+    {
+      "doshift_id": 44146,
+      "locales": {
+        "ar": {
+          "description": "هذا الطقم متعدد الاستعمالات 115 في 1 يضم تشكيلة من المفكات الدقيقة والروافع البلاستيكية والملاقط وأدوات أخرى. وهو متوافق مع مجموعة واسعة من ماركات وموديلات الهواتف الذكية. الأدوات مصنوعة من فولاذ الكروم والفاناديوم، وهي مريحة وسهلة الاستعمال. ويمكن استعمال الطقم أيضا لإصلاح الأجهزة اللوحية والحواسيب المحمولة والأجهزة الإلكترونية الأخرى. ويأتي الطقم في علبة حمل مدمجة ومنظمة، مع مجموعة رؤوس مفكات مغناطيسية من فولاذ الكروم والفاناديوم باللون الأسود.",
+          "meta_description": "طقم مفكات متعدد الاستعمالات 115 في 1 من فولاذ الكروم والفاناديوم، لإصلاح الهواتف الذكية والأجهزة اللوحية والحواسيب المحمولة.",
+          "meta_keywords": "طقم مفكات, مفكات دقيقة, 115 في 1, إصلاح الهواتف, أدوات",
+          "meta_title": "طقم مفكات 115 في 1 لإصلاح الهواتف | جملة أونلاين",
+          "name": "طقم مفكات متعدد الاستعمالات 115 في 1 لإصلاح الهواتف",
+          "short_description": "طقم مفكات دقيقة مع روافع بلاستيكية وملاقط وأدوات أخرى لإصلاح الهواتف الذكية والأجهزة اللوحية والحواسيب المحمولة."
+        },
+        "en": {
+          "description": "This 115-in-1 multifunction kit includes an assortment of precision screwdrivers, plastic prying tools, tweezers and other tools. It is compatible with a wide range of smartphone brands and models. The tools are made from chrome vanadium steel and are ergonomic and easy to handle. The kit can also be used to repair tablets, laptops and other electronic gadgets. It comes in a compact, organised carrying case, with a set of black magnetic chrome-vanadium steel screwdriver bits.",
+          "meta_description": "115-in-1 multifunction screwdriver kit in chrome vanadium steel, for repairing smartphones, tablets and laptops.",
+          "meta_keywords": "screwdriver kit, precision screwdrivers, 115 in 1, phone repair, tools",
+          "meta_title": "115-in-1 Screwdriver Kit for Phone Repair | Jemla En Ligne",
+          "name": "115-in-1 Multifunction Screwdriver Kit for Phone Repairs",
+          "short_description": "Precision screwdriver kit with plastic prying tools, tweezers and other tools for repairing smartphones, tablets and laptops."
+        },
+        "fr": {
+          "description": "Ce kit multifonctions 115 en 1 comprend un assortiment de tournevis de précision, de leviers en plastique, de pinces et d'autres outils. Il est compatible avec une large gamme de marques et de modèles de smartphones. Les outils sont fabriqués en acier au chrome vanadium et sont ergonomiques et faciles à manipuler. Le kit peut également être utilisé pour réparer les tablettes, les ordinateurs portables et d'autres gadgets électroniques. Il est livré dans un étui de transport compact et organisé, avec un jeu d'embouts de tournevis magnétiques en acier au chrome-vanadium de couleur noire.",
+          "meta_description": "Kit tournevis multifonctions 115 en 1 en acier chrome vanadium, pour réparer smartphones, tablettes et ordinateurs portables.",
+          "meta_keywords": "kit tournevis, tournevis précision, 115 en 1, réparation téléphone, outils",
+          "meta_title": "Kit tournevis 115 en 1 pour téléphones | Jemla En Ligne",
+          "name": "Kit tournevis multifonctions 115 en 1 pour réparations de téléphones",
+          "short_description": "Kit de tournevis de précision avec leviers en plastique, pinces et d'autres outils pour réparer smartphones, tablettes et ordinateurs portables."
+        }
+      },
+      "sku": "doshift-44146"
+    },
+    {
+      "doshift_id": 44132,
+      "locales": {
+        "ar": {
+          "description": "جهاز التحكم عن بعد الشامل هذا مصمم ليحل بفعالية محل أجهزة التحكم المفقودة أو التالفة لتلفزيونات LCD وLED وHDTV وSmart TV. سهل الاستعمال ودون إعداد معقد، ويوفر توافقا واسعا مع العديد من موديلات التلفزيونات، لضمان تحكم عملي وسريع في أجهزتك. يعمل ببساطة دون حاجة إلى برمجة. تصميم مريح لسهولة الإمساك. مدى إشارة ثابت وفعال. مصنوع من مواد متينة لعمر استعمال طويل.",
+          "meta_description": "جهاز تحكم عن بعد شامل بديل لتلفزيونات LCD وLED وHDTV وSmart TV، دون برمجة، وتصميم مريح.",
+          "meta_keywords": "جهاز تحكم, تحكم عن بعد, تلفزيون, LCD, LED, Smart TV",
+          "meta_title": "جهاز تحكم عن بعد بديل شامل للتلفزيون | جملة أونلاين",
+          "name": "جهاز تحكم عن بعد بديل متوافق مع تلفزيونات LCD وLED وHDTV وSmart TV",
+          "short_description": "جهاز تحكم عن بعد شامل بديل لتلفزيونات LCD وLED وHDTV وSmart TV، سهل الاستعمال دون برمجة."
+        },
+        "en": {
+          "description": "This universal remote is designed to effectively replace lost or damaged remotes for LCD, LED, HDTV and Smart TVs. Easy to use with no complicated setup, it offers wide compatibility with many TV models, giving you practical, fast control of your devices. Simple operation with no programming needed. Ergonomic design for a comfortable grip. Stable, effective signal range. Made from durable materials for long-lasting use.",
+          "meta_description": "Universal replacement remote for LCD, LED, HDTV and Smart TVs, no programming needed, comfortable ergonomic grip.",
+          "meta_keywords": "remote control, universal remote, TV remote, LCD, LED, Smart TV",
+          "meta_title": "Universal Replacement TV Remote Control | Jemla En Ligne",
+          "name": "Replacement Remote Control Compatible with LCD, LED, HDTV and Smart TVs",
+          "short_description": "Universal replacement remote for LCD, LED, HDTV and Smart TVs, easy to use with no programming needed."
+        },
+        "fr": {
+          "description": "Cette télécommande universelle est conçue pour remplacer efficacement les télécommandes perdues ou endommagées de téléviseurs LCD, LED, HDTV et Smart TV. Facile à utiliser et sans configuration compliquée, elle offre une compatibilité étendue avec de nombreux modèles de téléviseurs, pour un contrôle pratique et rapide de vos appareils. Fonctionnement simple sans besoin de programmation. Design ergonomique pour une prise en main confortable. Portée de signal stable et efficace. Fabriquée en matériaux durables pour une longue durée d'utilisation.",
+          "meta_description": "Télécommande universelle de rechange pour téléviseurs LCD, LED, HDTV et Smart TV, sans programmation, prise en main confortable.",
+          "meta_keywords": "télécommande, télécommande universelle, télécommande TV, LCD, LED, Smart TV",
+          "meta_title": "Télécommande de rechange universelle TV | Jemla En Ligne",
+          "name": "Télécommande de rechange compatible pour téléviseurs LCD, LED, HDTV et Smart TV",
+          "short_description": "Télécommande universelle de rechange pour téléviseurs LCD, LED, HDTV et Smart TV, simple à utiliser sans programmation."
+        }
+      },
+      "sku": "doshift-44132"
+    }
+  ]
+}

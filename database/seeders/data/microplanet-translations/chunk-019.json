@@ -1,0 +1,520 @@
+{
+  "chunk": 19,
+  "count": 17,
+  "products": [
+    {
+      "locales": {
+        "ar": {
+          "description": "طقم ذراع روبوتية أكريليك بأربع درجات حرية، صُمم للهواة والطلاب الراغبين في استكشاف الروبوتات والميكاترونيك.\n\nالأكريليك الشفاف يُظهر المكونات الداخلية ويسهّل فهم آليات العمل. وبأربع درجات حرية، تحاكي الذراع مفاصل ذراع الإنسان وتوفر مجموعة متنوعة من الحركات.\n\nيشمل الطقم وحدة تحكم أردوينو أونو، وأربعة محركات سيرفو SG90 لحركة دقيقة وسلسة، وعصا تحكم سوداء للتحكم البديهي في الوقت الحقيقي.\n\nالطقم يُسلَّم كمجموعة قطع منفصلة ويتطلب التجميع. وهو مناسب للمشاريع التعليمية في القسم والورشات، وتطوير النماذج الأولية، والتجربة الشخصية في المنزل.",
+          "meta_description": "طقم ذراع روبوتية أكريليك 4 درجات حرية مع أردوينو أونو و4 محركات سيرفو SG90 وعصا تحكم. طقم تعليمي يُركَّب بنفسك.",
+          "meta_keywords": "طقم ذراع روبوتية, ذراع روبوتية 4 درجات حرية, طقم روبوتات أردوينو أونو, محرك سيرفو SG90, روبوتات تعليمية",
+          "meta_title": "طقم ذراع روبوتية أكريليك 4 درجات حرية أردوينو أونو SG90",
+          "name": "طقم ذراع روبوتية أكريليك 4 درجات حرية مع أردوينو أونو، 4 محركات سيرفو SG90 وعصا تحكم",
+          "short_description": "طقم روبوتات تعليمي من الأكريليك الشفاف، مع أردوينو أونو و4 محركات سيرفو SG90 وعصا تحكم سوداء، يُركَّب بنفسك."
+        },
+        "en": {
+          "description": "4-DOF acrylic robotic arm kit, designed for enthusiasts and students who want to explore robotics and mechatronics.\n\nThe transparent acrylic shows the internal components and makes the mechanisms easy to understand. With its four degrees of freedom, the arm reproduces the joints of a human arm and offers a varied range of movements.\n\nThe kit includes an Arduino Uno controller, four SG90 servo motors for precise and smooth movements, and a black control joystick for intuitive real-time handling.\n\nThe kit is supplied as separate parts and needs assembly. It suits educational projects in the classroom and in workshops, prototype development and personal experimentation at home.",
+          "meta_description": "4-DOF acrylic robotic arm kit with Arduino Uno, 4 SG90 servo motors and joystick. Educational kit to assemble.",
+          "meta_keywords": "robotic arm kit, 4-DOF robotic arm, Arduino Uno robotics kit, SG90 servo motor, educational robotics",
+          "meta_title": "4-DOF Acrylic Robotic Arm Kit Arduino Uno SG90",
+          "name": "4-DOF Acrylic Robotic Arm Kit with Arduino Uno, 4 SG90 Servo Motors and Joystick",
+          "short_description": "Educational robotics kit in transparent acrylic, with Arduino Uno, 4 SG90 servo motors and a black joystick, supplied unassembled."
+        },
+        "fr": {
+          "description": "Kit bras robotique 4-DOF en acrylique transparent, conçu pour les passionnés et les étudiants qui souhaitent explorer la robotique et la mécatronique.\n\nL'acrylique transparent laisse voir les composants internes et facilite la compréhension des mécanismes. Avec ses quatre degrés de liberté, le bras reproduit les articulations d'un bras humain et offre une gamme variée de mouvements.\n\nLe kit comprend un contrôleur Arduino Uno, quatre servomoteurs SG90 pour des mouvements précis et fluides, et un joystick de contrôle noir pour piloter le bras d'un simple geste, en temps réel.\n\nLe kit est livré en pièces détachées et nécessite un assemblage. Il convient aux projets éducatifs en classe et en atelier, au développement de prototypes et à l'expérimentation personnelle à domicile. C'est un excellent outil d'apprentissage, et l'utilisateur peut programmer le bras avec l'Arduino Uno pour découvrir les bases de la robotique.",
+          "meta_description": "Kit bras robotique 4-DOF en acrylique avec Arduino Uno, 4 servomoteurs SG90 et joystick. Kit éducatif à assembler.",
+          "meta_keywords": "kit bras robotique, bras robotique 4-DOF, kit robotique Arduino Uno, servomoteur SG90, robotique éducative",
+          "meta_title": "Kit Bras Robotique 4-DOF en Acrylique Arduino Uno SG90",
+          "name": "Kit Bras Robotique 4-DOF en Acrylique avec Arduino Uno, 4 Servomoteurs SG90 et Joystick",
+          "short_description": "Kit de robotique éducatif en acrylique transparent, avec Arduino Uno, 4 servomoteurs SG90 et un joystick noir, à assembler soi-même."
+        }
+      },
+      "microplanet_id": 41230,
+      "sku": "microplanet-41230"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "طقم من 37 حساسا ووحدة مع علبة، لأردوينو أو أي منصة تطوير أخرى. يجمع حساسات للحرارة والرطوبة والضوء والحركة واللهب والمجال المغناطيسي، إضافة إلى وحدات إرسال واستقبال بالأشعة تحت الحمراء، وأجهزة تنبيه، ومرحل، وعصا تحكم، للتعلم وبناء النماذج الأولية.\n\nمحتويات الطقم:\n- وحدة فلاش 7 ألوان X1\n- وحدة إرسال ليزر X1\n- وحدة زر ضاغط X1\n- وحدة كاشف اهتزاز X1\n- وحدة عجلة ترميز X1\n- وحدتا Light-Cup (كشف الميلان) X2\n- وحدة مفتاح زئبقي X1\n- وحدة Tilt Switch (كاشف ميلان) X1\n- وحدة مقاومة ضوئية X1\n- وحدة عصا تحكم X1\n- وحدة مرحل X1\n- وحدة منبه كبيرة X1\n- وحدة منبه صغيرة X1\n- وحدة تتبع الخط X1\n- وحدة تجنب العوائق X1\n- وحدة حساس اللهب X1\n- وحدة حساس تأثير هول الخطي X1\n- وحدة كاشف التلامس المعدني X1\n- وحدة مقياس حرارة رقمي X1\n- وحدة منبه نشط X1\n- وحدة منبه غير نشط X1\n- وحدة LED RGB X1\n- وحدة LED RGB CMS X1\n- وحدة إرسال لون ثنائي النغمة X1\n- وحدة مصغرة لإرسال لون ثنائي النغمة X1\n- وحدة إرسال بالأشعة تحت الحمراء X1\n- وحدة استقبال بالأشعة تحت الحمراء X1\n- وحدة كاشف الصدمات X1\n- وحدة كشف انقطاع الشعاع X1\n- وحدة كاشف المجال الكهرومغناطيسي X1\n- وحدة Reed Switch (مفتاح يعمل بالمغناطيس) X1\n- وحدة حساس نبض القلب X1\n- وحدة حساس الرطوبة والحرارة X1\n- وحدة حساس تأثير هول التناظري X1\n- وحدة حساس تأثير هول المغناطيسي X1\n- وحدة حساس الحرارة 18B20 X1\n- وحدة حساس حرارة تناظري X1",
+          "meta_description": "طقم 37 حساسا ووحدة مع علبة لأردوينو: حرارة ورطوبة وضوء وحركة ولهب وأشعة تحت حمراء وغيرها.",
+          "meta_keywords": "طقم 37 حساسا, طقم حساسات أردوينو, وحدات حساسات أردوينو, طقم تعلم أردوينو, حساسات إلكترونية",
+          "meta_title": "طقم 37 حساسا ووحدة لأردوينو",
+          "name": "طقم 37 حساسا ووحدة لأردوينو",
+          "short_description": "طقم من 37 حساسا ووحدة مع علبة، لأردوينو أو أي منصة تطوير أخرى."
+        },
+        "en": {
+          "description": "Kit of 37 sensors and modules with a case, for Arduino or any other development platform. It brings together temperature, humidity, light, motion, flame and magnetic field sensors, as well as infrared emission and reception modules, buzzers, a relay and a joystick, for learning and prototyping.\n\nKit contents:\n- 7-colour flash module X1\n- Laser emission module X1\n- Push button module X1\n- Vibration detector module X1\n- Rotary encoder wheel module X1\n- Light-Cup modules (tilt detection) X2\n- Mercury switch module X1\n- Tilt Switch module (tilt detector) X1\n- Photoresistor module X1\n- Joystick module X1\n- Relay module X1\n- Large buzzer module X1\n- Small buzzer module X1\n- Line follower module X1\n- Obstacle avoidance module X1\n- Flame sensor module X1\n- Linear Hall effect sensor module X1\n- Metal touch detector module X1\n- Digital thermometer module X1\n- Active buzzer module X1\n- Passive buzzer module X1\n- RGB LED module X1\n- RGB LED SMD module X1\n- Dual tone colour emission module X1\n- Mini dual tone colour emission module X1\n- Infrared emission module X1\n- Infrared receiver module X1\n- Shock detector module X1\n- Beam break detection module X1\n- Electromagnetic field detector module X1\n- Reed Switch module (magnet-operated switch) X1\n- Heart rate sensor module X1\n- Humidity and temperature sensor module X1\n- Analog Hall effect sensor module X1\n- Magnetic Hall effect sensor module X1\n- 18B20 temperature sensor module X1\n- Analog temperature sensor module X1",
+          "meta_description": "Kit of 37 sensors and modules with a case for Arduino: temperature, humidity, light, motion, flame, infrared and more.",
+          "meta_keywords": "37 sensors kit, Arduino sensors kit, Arduino sensor modules, Arduino learning kit, electronic sensors",
+          "meta_title": "37 Sensors and Modules Kit for Arduino",
+          "name": "37 Sensors and Modules Kit for Arduino",
+          "short_description": "Kit of 37 sensors and modules with a case, for Arduino or any other development platform."
+        },
+        "fr": {
+          "description": "Kit de 37 capteurs et modules avec boîtier, pour Arduino ou n'importe quelle plateforme de développement. Il réunit des capteurs de température, d'humidité, de lumière, de mouvement, de flamme et de champ magnétique, ainsi que des modules d'émission et de réception infrarouge, des buzzers, un relais et un joystick, pour l'apprentissage et le prototypage.\n\nContenu du kit :\n- Module flash 7 couleurs X1\n- Module d'émission laser X1\n- Module bouton poussoir X1\n- Module détecteur de vibration X1\n- Module roue codeuse X1\n- Modules Light-Cup (détection d'inclinaison) X2\n- Module interrupteur au mercure X1\n- Module Tilt Switch (détecteur d'inclinaison) X1\n- Module photorésistance X1\n- Module joystick X1\n- Module relais X1\n- Module buzzer grande taille X1\n- Module buzzer petite taille X1\n- Module suiveur de ligne X1\n- Module d'évitement d'obstacle X1\n- Module capteur de flamme X1\n- Module capteur à effet Hall linéaire X1\n- Module détecteur de contact métallique X1\n- Module thermomètre numérique X1\n- Module buzzer actif X1\n- Module buzzer passif X1\n- Module LED RGB X1\n- Module LED RGB CMS X1\n- Module d'émission couleur Dual Tone X1\n- Mini module d'émission couleur Dual Tone X1\n- Module d'émission infrarouge X1\n- Module récepteur infrarouge X1\n- Module détecteur de chocs X1\n- Module de détection de rupture de faisceau X1\n- Module détecteur de champ électromagnétique X1\n- Module Reed Switch (interrupteur piloté par aimant) X1\n- Module capteur de fréquence cardiaque X1\n- Module capteur d'humidité et de température X1\n- Module capteur à effet Hall analogique X1\n- Module capteur à effet Hall magnétique X1\n- Module capteur de température 18B20 X1\n- Module capteur de température analogique X1",
+          "meta_description": "Kit de 37 capteurs et modules avec boîtier pour Arduino : température, humidité, lumière, mouvement, flamme, infrarouge et bien plus.",
+          "meta_keywords": "kit 37 capteurs, kit capteurs Arduino, modules capteurs Arduino, kit apprentissage Arduino, capteurs électroniques",
+          "meta_title": "Kit 37 Capteurs et Modules pour Arduino",
+          "name": "Kit 37 Capteurs et Modules pour Arduino",
+          "short_description": "Kit de 37 capteurs et modules avec boîtier, pour Arduino ou toute autre plateforme de développement."
+        }
+      },
+      "microplanet_id": 18547,
+      "sku": "microplanet-18547"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "طقم تشكيلة مقاومات بغشاء معدني عالي الجودة، يتكون من 2600 مقاومة بـ 130 قيمة مختلفة، لمجموعة واسعة من مشاريع الإلكترونيات.\n\nكل قيمة متوفرة بـ 20 قطعة. المقاومات من نوع الغشاء المعدني 1/4 واط، بدقة 1 بالمئة، وتغطي نطاقا من 1 أوم إلى 3 ميغا أوم: من 1 أوم إلى 9.1 أوم، ومن 10 أوم إلى 91 أوم، ومن 100 أوم إلى 910 أوم، ومن 1 كيلو أوم إلى 9.1 كيلو أوم، ومن 10 كيلو أوم إلى 91 كيلو أوم، ومن 100 كيلو أوم إلى 910 كيلو أوم، ومن 1 ميغا أوم إلى 3 ميغا أوم.\n\nالمقاومات مرتبة ومخزنة في علبة مقسمة لسهولة التعرف عليها. الطقم مناسب لبناء النماذج الأولية وتصميم الدوائر الإلكترونية، ولإصلاحات الإلكترونيات، ولتعليم الإلكترونيات.",
+          "meta_description": "طقم 2600 مقاومة بغشاء معدني 1/4 واط، 130 قيمة من 1 أوم إلى 3 ميغا أوم، 20 قطعة لكل قيمة، في علبة مقسمة.",
+          "meta_keywords": "طقم مقاومات, تشكيلة مقاومات, مقاومات غشاء معدني, مقاومات 1/4 واط, طقم إلكترونيات",
+          "meta_title": "طقم مقاومات 130 قيمة 1/4 واط 2600 في 1",
+          "name": "طقم مقاومات 130 قيمة 1/4 واط، 2600 في 1",
+          "short_description": "تشكيلة من 2600 مقاومة بغشاء معدني 1/4 واط، بـ 130 قيمة مختلفة، 20 قطعة لكل قيمة."
+        },
+        "en": {
+          "description": "High-quality metal film resistor assortment kit, made of 2600 resistors with 130 different values, for a wide range of electronics projects.\n\nEach value is supplied as 20 pieces. The resistors are 1/4 W metal film types, with a precision of 1 percent, and cover a range from 1 ohm to 3 megohms: from 1 ohm to 9.1 ohms, from 10 ohms to 91 ohms, from 100 ohms to 910 ohms, from 1 kilo-ohm to 9.1 kilo-ohms, from 10 kilo-ohms to 91 kilo-ohms, from 100 kilo-ohms to 910 kilo-ohms, and from 1 megohm to 3 megohms.\n\nThe resistors are sorted and stored in a compartmented box for easy identification. The kit suits prototyping and electronic circuit design, electronics repairs and electronics education.",
+          "meta_description": "Kit of 2600 metal film resistors 1/4 W, 130 values from 1 ohm to 3 megohms, 20 pieces per value, in a compartmented box.",
+          "meta_keywords": "resistor kit, resistor assortment, metal film resistors, 1/4 W resistors, electronics kit",
+          "meta_title": "Resistor Kit 130 Values 1/4 W 2600 in 1",
+          "name": "Resistor Kit 130 Values 1/4 W, 2600 in 1",
+          "short_description": "Assortment of 2600 metal film resistors, 1/4 W, with 130 different values, 20 pieces per value."
+        },
+        "fr": {
+          "description": "Kit d'assortiment de résistances en film métallique de haute qualité, composé de 2600 résistances avec 130 valeurs différentes, pour une large gamme de projets électroniques.\n\nChaque valeur est fournie en 20 pièces. Les résistances sont des modèles 1/4 W en film métallique, d'une précision de 1 pour cent, et couvrent une gamme de 1 ohm à 3 mégohms : de 1 ohm à 9,1 ohms, de 10 ohms à 91 ohms, de 100 ohms à 910 ohms, de 1 kilo-ohm à 9,1 kilo-ohms, de 10 kilo-ohms à 91 kilo-ohms, de 100 kilo-ohms à 910 kilo-ohms, et de 1 mégohm à 3 mégohms.\n\nLes résistances sont triées et stockées dans une boîte compartimentée pour une identification facile. Le kit convient au prototypage et à la conception de circuits électroniques, aux réparations électroniques et à l'enseignement de l'électronique.",
+          "meta_description": "Kit de 2600 résistances en film métallique 1/4 W, 130 valeurs de 1 ohm à 3 mégohms, 20 pièces par valeur, en boîte compartimentée.",
+          "meta_keywords": "kit résistances, assortiment résistances, résistances film métallique, résistances 1/4 W, kit électronique",
+          "meta_title": "Kit de Résistances 130 Valeurs 1/4 W 2600 en 1",
+          "name": "Kit de Résistances 130 Valeurs 1/4 W, 2600 en 1",
+          "short_description": "Assortiment de 2600 résistances en film métallique 1/4 W, avec 130 valeurs différentes, 20 pièces par valeur."
+        }
+      },
+      "microplanet_id": 41237,
+      "sku": "microplanet-41237"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "طقم من 300 مكثف سيراميك مختارة بعناية، موزعة على 30 قيمة مختلفة، 10 قطع لكل قيمة. يغطي نطاقا واسعا من السعات من 2 بيكو فاراد إلى 100 نانو فاراد، للاختبارات والإصلاحات وتركيب الدوائر ومشاريع أردوينو وESP.\n\nالخصائص: مكثفات سيراميك قرصية، تفاوت زائد أو ناقص 5 إلى 10، جهد اسمي 50 فولط، درجة حرارة تشغيل من -25 درجة مئوية إلى +85 درجة مئوية، في علبة بلاستيكية مقسمة مع ملصقات.\n\nالقيم المشمولة: بالبيكو فاراد، 2 و3 و5 و10 و15 و22 و30 و33 و47 و68 و75 و82 بيكو فاراد؛ بالترميز القياسي، 101 (100 بيكو فاراد) و151 (150 بيكو فاراد) و221 (220 بيكو فاراد) و331 (330 بيكو فاراد) و471 (470 بيكو فاراد) و681 (680 بيكو فاراد)؛ بالنانو فاراد، 102 (1 نانو فاراد) و152 (1.5 نانو فاراد) و222 (2.2 نانو فاراد) و332 (3.3 نانو فاراد) و472 (4.7 نانو فاراد) و682 (6.8 نانو فاراد) و103 (10 نانو فاراد) و153 (15 نانو فاراد) و223 (22 نانو فاراد) و473 (47 نانو فاراد) و683 (68 نانو فاراد) و104 (100 نانو فاراد).\n\nهذا النوع من المكثفات غير مستقطب، لذا يمكن تركيبه في أي اتجاه. الطقم مناسب لمشاريع أردوينو وESP32 ورازبيري باي، وللمرشحات والمذبذبات ودوائر التوقيت RC، ولاستبدال المكونات أو إصلاحها، ولبناء نماذج أولية للدوائر التناظرية أو الرقمية، وللتعليم ومختبرات الإلكترونيات.",
+          "meta_description": "طقم 300 مكثف سيراميك، 30 قيمة من 2 بيكو فاراد إلى 100 نانو فاراد، 10 قطع لكل قيمة، في علبة مقسمة.",
+          "meta_keywords": "طقم مكثفات سيراميك, مكثفات سيراميك, تشكيلة مكثفات, مكثف قرصي, طقم إلكترونيات",
+          "meta_title": "طقم مكثفات سيراميك 2 بيكو فاراد إلى 100 نانو فاراد 300 في 1",
+          "name": "طقم مكثفات سيراميك 2 بيكو فاراد إلى 100 نانو فاراد، 300 في 1",
+          "short_description": "طقم من 300 مكثف سيراميك موزعة على 30 قيمة مختلفة، 10 قطع لكل قيمة، من 2 بيكو فاراد إلى 100 نانو فاراد."
+        },
+        "en": {
+          "description": "Kit of 300 carefully selected ceramic capacitors, in 30 different values, with 10 pieces per value. It covers a wide capacitance range from 2 pF to 100 nF, for testing, repairs, circuit building and Arduino and ESP projects.\n\nSpecifications: disc ceramic capacitors, tolerance of plus or minus 5 to 10, rated voltage 50 V, operating temperature from -25 degrees Celsius to +85 degrees Celsius, in a labelled compartmented plastic box.\n\nValues included: in picofarads, 2, 3, 5, 10, 15, 22, 30, 33, 47, 68, 75 and 82 pF; in standard marking, 101 (100 pF), 151 (150 pF), 221 (220 pF), 331 (330 pF), 471 (470 pF) and 681 (680 pF); in nanofarads, 102 (1 nF), 152 (1.5 nF), 222 (2.2 nF), 332 (3.3 nF), 472 (4.7 nF), 682 (6.8 nF), 103 (10 nF), 153 (15 nF), 223 (22 nF), 473 (47 nF), 683 (68 nF) and 104 (100 nF).\n\nThis type of capacitor is non-polarised, so it can be fitted in either direction. The kit suits Arduino, ESP32 and Raspberry Pi projects, filters, oscillators and RC timing, component replacement or repair, prototyping of analog or digital circuits, and teaching and electronics laboratories.",
+          "meta_description": "Kit of 300 ceramic capacitors, 30 values from 2 pF to 100 nF, 10 pieces per value, in a compartmented box.",
+          "meta_keywords": "ceramic capacitor kit, ceramic capacitors, capacitor assortment, disc capacitor, electronics kit",
+          "meta_title": "Ceramic Capacitor Kit 2 pF to 100 nF 300 in 1",
+          "name": "Ceramic Capacitor Kit 2 pF to 100 nF, 300 in 1",
+          "short_description": "Kit of 300 ceramic capacitors in 30 different values, 10 pieces per value, from 2 pF to 100 nF."
+        },
+        "fr": {
+          "description": "Kit de 300 condensateurs céramiques soigneusement sélectionnés, répartis en 30 valeurs différentes, avec 10 pièces par valeur. Il couvre une large gamme de capacités allant de 2 pF à 100 nF, pour les tests, les réparations, les montages de circuits et les projets Arduino et ESP.\n\nCaractéristiques : condensateurs céramiques à disque, tolérance de plus ou moins 5 à 10, tension nominale de 50 V, température de fonctionnement de -25 °C à +85 °C, en boîte plastique compartimentée avec étiquetage.\n\nValeurs incluses : en picofarads, 2 pF, 3 pF, 5 pF, 10 pF, 15 pF, 22 pF, 30 pF, 33 pF, 47 pF, 68 pF, 75 pF et 82 pF ; en marquage standard, 101 (100 pF), 151 (150 pF), 221 (220 pF), 331 (330 pF), 471 (470 pF) et 681 (680 pF) ; en nanofarads, 102 (1 nF), 152 (1,5 nF), 222 (2,2 nF), 332 (3,3 nF), 472 (4,7 nF), 682 (6,8 nF), 103 (10 nF), 153 (15 nF), 223 (22 nF), 473 (47 nF), 683 (68 nF) et 104 (100 nF).\n\nCe type de condensateur est non polarisé, donc il peut être monté dans n'importe quel sens. Le kit convient aux projets Arduino, ESP32 et Raspberry Pi, aux filtres, aux oscillateurs et aux temporisations RC, au remplacement ou à la réparation de composants, au prototypage de circuits analogiques ou numériques, ainsi qu'à l'enseignement et aux laboratoires d'électronique.",
+          "meta_description": "Kit de 300 condensateurs céramiques, 30 valeurs de 2 pF à 100 nF, 10 pièces par valeur, en boîte compartimentée.",
+          "meta_keywords": "kit condensateurs céramiques, condensateurs céramiques, assortiment condensateurs, condensateur disque, kit électronique",
+          "meta_title": "Kit Condensateurs Céramiques 2 pF à 100 nF 300 en 1",
+          "name": "Kit Condensateurs Céramiques 2 pF à 100 nF, 300 en 1",
+          "short_description": "Kit de 300 condensateurs céramiques répartis en 30 valeurs différentes, avec 10 pièces par valeur, de 2 pF à 100 nF."
+        }
+      },
+      "microplanet_id": 41898,
+      "sku": "microplanet-41898"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "يحتوي هذا الطقم على 200 LED موزعة على 10 أنواع: 5 ألوان مختلفة (أحمر وأخضر وأزرق وأبيض وأصفر)، كل منها متوفر بمقاسين، 3 مم و5 مم، مع 20 قطعة لكل نوع.\n\nالجهد المباشر المعتاد: من 1.8 فولط إلى 3.2 فولط حسب اللون. التيار الاسمي: 20 مللي أمبير. زاوية الانبعاث: حوالي 120 درجة. غلاف قياسي شفاف، مع ناشر شفاف أو ملون حسب اللون، في علبة بلاستيكية مقسمة.\n\nالطقم مناسب لمشاريع أردوينو وESP32 ورازبيري باي، ولمؤشرات الإضاءة وأضواء الإشارة، وللتعليم وبناء النماذج الأولية للإلكترونيات، وللديكور المضيء والمجسمات التفاعلية، ولإصلاح الأجهزة الإلكترونية أو تعديلها.\n\nيُنصح بشدة باستخدام مقاومة على التوالي مع كل LED للحد من التيار وإطالة عمرها. احترم القطبية: الساق الطويلة هي الأنود (+) والساق القصيرة هي الكاثود (−).",
+          "meta_description": "طقم 200 LED، 5 ألوان بمقاسي 3 مم و5 مم، 20 قطعة لكل نوع. لأردوينو والإشارة وبناء النماذج والديكور المضيء.",
+          "meta_keywords": "طقم LED, LED مقاس 5 مم, LED مقاس 3 مم, LED ملونة, تشكيلة LED",
+          "meta_title": "طقم LED مقاس 5 مم / 3 مم 5 ألوان 200 في 1",
+          "name": "طقم LED مقاس 5 مم / 3 مم، 5 ألوان، 200 في 1",
+          "short_description": "طقم من 200 LED بخمسة ألوان ومقاسين، 3 مم و5 مم، مع 20 قطعة لكل نوع."
+        },
+        "en": {
+          "description": "This kit contains 200 LEDs in 10 variants: 5 different colours (red, green, blue, white, yellow), each available in two sizes, 3 mm and 5 mm, with 20 pieces per variant.\n\nTypical forward voltage: 1.8 V to 3.2 V depending on the colour. Rated current: 20 mA. Emission angle: about 120 degrees. Standard transparent housing, with a clear or coloured diffuser depending on the colour, in a compartmented plastic box.\n\nThe kit suits Arduino, ESP32 and Raspberry Pi projects, light indicators and signalling lights, electronics teaching and prototyping, DIY light decoration and interactive models, and repairs or modifications of electronic devices.\n\nA series resistor is strongly recommended for each LED to limit the current and extend its life. Respect the polarity: the long leg is the anode (+) and the short leg is the cathode (−).",
+          "meta_description": "Kit of 200 LEDs, 5 colours in 3 mm and 5 mm, 20 pieces per variant. For Arduino, signalling, prototyping and light decoration.",
+          "meta_keywords": "LED kit, 5 mm LED, 3 mm LED, coloured LEDs, LED assortment",
+          "meta_title": "LED Kit 5 mm / 3 mm 5 Colours 200 in 1",
+          "name": "LED Kit 5 mm / 3 mm, 5 Colours, 200 in 1",
+          "short_description": "Kit of 200 LEDs in 5 colours and two sizes, 3 mm and 5 mm, with 20 pieces per variant."
+        },
+        "fr": {
+          "description": "Ce kit contient 200 LED réparties en 10 variantes : 5 couleurs différentes (rouge, vert, bleu, blanc, jaune), chacune disponible en deux tailles, 3 mm et 5 mm, avec 20 pièces par variante.\n\nTension directe typique : 1,8 V à 3,2 V selon la couleur. Courant nominal : 20 mA. Angle d'émission : environ 120 degrés. Boîtier standard transparent, avec diffuseur clair ou coloré selon la couleur, en boîte plastique compartimentée, pour retrouver chaque LED d'un coup d'œil. C'est un assortiment essentiel pour tous vos projets électroniques.\n\nLe kit convient aux projets Arduino, ESP32 et Raspberry Pi, aux indicateurs lumineux et aux voyants de signalisation, à l'enseignement et au prototypage électronique, à la décoration lumineuse DIY et aux maquettes interactives, ainsi qu'aux réparations ou aux modifications d'appareils électroniques.\n\nUne résistance en série est fortement recommandée pour chaque LED afin de limiter le courant et de prolonger sa durée de vie. Respecter la polarité : la patte longue est l'anode (+) et la patte courte est la cathode (−).",
+          "meta_description": "Kit de 200 LED, 5 couleurs en 3 mm et 5 mm, 20 pièces par variante. Pour Arduino, signalisation, prototypage et décoration lumineuse.",
+          "meta_keywords": "kit LED, LED 5 mm, LED 3 mm, LED couleurs, assortiment LED",
+          "meta_title": "Kit LED 5 mm / 3 mm 5 Couleurs 200 en 1",
+          "name": "Kit LED 5 mm / 3 mm, 5 Couleurs, 200 en 1",
+          "short_description": "Kit de 200 LED en 5 couleurs et deux tailles, 3 mm et 5 mm, avec 20 pièces par variante."
+        }
+      },
+      "microplanet_id": 41895,
+      "sku": "microplanet-41895"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "وحدة كاميرا رازبيري باي V2 هي كاميرا رسمية مدمجة وعالية الأداء، مزودة بحساس سوني IMX219 بدقة 8 ميغابكسل. صُممت لتتكامل مع لوحات رازبيري باي عبر واجهة CSI، وهي مثالية للتصوير الفوتوغرافي وفيديو HD وكشف الحركة والمراقبة والمشاريع المدمجة.\n\nدقة الصورة: 3280 × 2464 بكسل. دقات الفيديو: 1080p بمعدل 30 إطارا في الثانية، و720p بمعدل 60 إطارا في الثانية، و640 × 480 بمعدل 90 إطارا في الثانية. عدسة ببعد بؤري ثابت، فتحة f/2.0، وطول بؤري 3.04 مم. مجال الرؤية: 62.2 درجة. حجم الحساس: 1/4 بوصة. الأبعاد: 25 × 24 × 9 مم. الوزن: حوالي 3 غرام.\n\nمتوافقة مع جميع لوحات رازبيري باي ذات منفذ CSI، مع الحاجة إلى محول للرازبيري باي زيرو. متوافقة مع نظام رازبيري باي ومع توزيعات لينكس أخرى، ومع مكتبات بايثون مثل picamera وأدوات raspistill وraspivid.",
+          "meta_description": "كاميرا رازبيري باي V2 بدقة 8 ميغابكسل، حساس سوني IMX219، صورة 3280 × 2464، فيديو 1080p بمعدل 30 إطارا في الثانية، واجهة CSI.",
+          "meta_keywords": "كاميرا رازبيري باي V2, وحدة كاميرا رازبيري باي V2, سوني IMX219, كاميرا 8 ميغابكسل, كاميرا CSI",
+          "meta_title": "كاميرا رازبيري باي V2 بدقة 8 ميغابكسل سوني IMX219",
+          "name": "كاميرا رازبيري باي V2 بدقة 8 ميغابكسل",
+          "short_description": "كاميرا رسمية مدمجة رازبيري باي V2، بحساس سوني IMX219 بدقة 8 ميغابكسل وواجهة CSI."
+        },
+        "en": {
+          "description": "The Raspberry Pi Camera Module V2 is a compact, high-performance official camera, fitted with an 8-megapixel Sony IMX219 sensor. Designed to fit Raspberry Pi boards through the CSI interface, it is ideal for photography, HD video, motion detection, surveillance and embedded projects.\n\nPhoto resolution: 3280 x 2464 pixels. Video resolutions: 1080p at 30 frames per second, 720p at 60 frames per second, and 640 x 480 at 90 frames per second. Fixed-focus lens, f/2.0 aperture, 3.04 mm focal length. Field of view: 62.2 degrees. Sensor size: 1/4 inch. Dimensions: 25 x 24 x 9 mm. Weight: about 3 g.\n\nCompatible with all Raspberry Pi boards with a CSI port, with an adapter required for the Raspberry Pi Zero. Compatible with Raspberry Pi OS and other Linux distributions, with Python libraries such as picamera and tools such as raspistill and raspivid.",
+          "meta_description": "Raspberry Pi Camera V2 8 MP, Sony IMX219 sensor, 3280 x 2464 photo, 1080p video at 30 frames per second, CSI interface.",
+          "meta_keywords": "Raspberry Pi Camera V2, Raspberry Pi Camera Module V2, Sony IMX219, 8 MP camera, CSI camera",
+          "meta_title": "Raspberry Pi Camera V2 8 MP Sony IMX219",
+          "name": "Raspberry Pi Camera V2 8 MP",
+          "short_description": "Compact official Raspberry Pi Camera V2, with an 8-megapixel Sony IMX219 sensor and CSI interface."
+        },
+        "fr": {
+          "description": "Le Raspberry Pi Camera Module V2 est une caméra officielle compacte et performante, dotée d'un capteur Sony IMX219 de 8 mégapixels. Conçue pour s'intégrer aux cartes Raspberry Pi via l'interface CSI, elle est idéale pour la photographie, la vidéo HD, la détection de mouvement, la surveillance et les projets embarqués.\n\nRésolution photo : 3280 × 2464 pixels. Résolutions vidéo : 1080p à 30 images par seconde, 720p à 60 images par seconde, et 640 × 480 à 90 images par seconde. Objectif à focale fixe, ouverture f/2,0, longueur focale 3,04 mm. Champ de vision : 62,2 degrés. Taille du capteur : 1/4 de pouce. Dimensions : 25 × 24 × 9 mm. Poids : environ 3 g.\n\nCompatible avec toutes les cartes Raspberry Pi avec port CSI, avec un adaptateur requis pour le Raspberry Pi Zero. Compatible avec Raspberry Pi OS et d'autres distributions Linux, avec les bibliothèques Python comme picamera et les outils raspistill et raspivid.",
+          "meta_description": "Caméra Raspberry Pi V2 8 MP, capteur Sony IMX219, photo 3280 × 2464, vidéo 1080p à 30 images par seconde, interface CSI.",
+          "meta_keywords": "caméra Raspberry Pi V2, Raspberry Pi Camera Module V2, Sony IMX219, caméra 8 MP, caméra CSI",
+          "meta_title": "Caméra Raspberry Pi V2 8 MP Sony IMX219",
+          "name": "Caméra Raspberry Pi V2 8 MP",
+          "short_description": "Caméra officielle compacte Raspberry Pi V2, avec capteur Sony IMX219 de 8 mégapixels et interface CSI."
+        }
+      },
+      "microplanet_id": 41938,
+      "sku": "microplanet-41938"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "كاميرا 5 ميغابكسل لرازبيري باي هي كاميرا عالية الجودة وسهلة التركيب، مثالية لإنشاء كاميرا ويب أو كاميرا IP أو كاميرا مراقبة بالفيديو. تستخدم حساس OmniVision OV5647، لالتقاط فيديو وصور عالية الدقة.\n\nالدقة: 5 ميغابكسل، 2592 × 1944 بكسل. حجم الحساس: 3.67 × 2.74 مم، بصيغة 1/4 بوصة. حجم البكسل: 1.4 × 1.4 ميكرومتر. العدسة: f = 3.6 مم، f/2.9. زاوية الرؤية: 54 × 41 درجة. مجال الرؤية: 2.0 × 1.33 م على بعد 2 م. تركيز ثابت: من 1 م إلى ما لا نهاية. عدسة مكافئة للإطار الكامل: 35 مم.\n\nالفيديو: 1080p بمعدل 30 إطارا في الثانية مع ترميز H.264، حتى 90 إطارا في الثانية بدقة VGA. تتصل الكاميرا بمنفذ CSI في رازبيري باي وهي متوافقة مع برامج معالجة الصور مثل OpenCV. وهي مناسبة لمكالمات الفيديو والمراقبة والمشاريع التعليمية في الرؤية الحاسوبية والذكاء الاصطناعي.",
+          "meta_description": "كاميرا 5 ميغابكسل لرازبيري باي، حساس OmniVision OV5647، 2592 × 1944 بكسل، فيديو 1080p بمعدل 30 إطارا في الثانية، منفذ CSI.",
+          "meta_keywords": "كاميرا رازبيري باي, كاميرا 5 ميغابكسل, OmniVision OV5647, كاميرا CSI, كاميرا ويب رازبيري باي",
+          "meta_title": "كاميرا 5 ميغابكسل لرازبيري باي OV5647",
+          "name": "كاميرا 5 ميغابكسل لرازبيري باي",
+          "short_description": "كاميرا بدقة 5 ميغابكسل لرازبيري باي، بحساس OmniVision OV5647، مثالية لكاميرا ويب أو كاميرا IP أو كاميرا مراقبة."
+        },
+        "en": {
+          "description": "The 5 MP camera for Raspberry Pi is a high-quality camera, easy to install, ideal for creating a webcam, an IP camera or a video surveillance camera. It uses the OmniVision OV5647 sensor, for high-resolution video and photo capture.\n\nResolution: 5 megapixels, 2592 x 1944 pixels. Sensor size: 3.67 x 2.74 mm, in 1/4 inch format. Pixel size: 1.4 x 1.4 micrometres. Lens: f = 3.6 mm, f/2.9. Viewing angle: 54 x 41 degrees. Field of view: 2.0 x 1.33 m at 2 m. Fixed focus: from 1 m to infinity. Full-frame equivalent lens: 35 mm.\n\nVideo: 1080p at 30 frames per second with H.264 codec, up to 90 frames per second in VGA. The camera connects to the CSI port of the Raspberry Pi and works with image processing software such as OpenCV. It suits video calls, surveillance, and educational computer vision and artificial intelligence projects.",
+          "meta_description": "5 MP camera for Raspberry Pi, OmniVision OV5647 sensor, 2592 x 1944 pixels, 1080p video at 30 frames per second, CSI port.",
+          "meta_keywords": "Raspberry Pi camera, 5 MP camera, OmniVision OV5647, CSI camera, Raspberry Pi webcam",
+          "meta_title": "5 MP Raspberry Pi Camera OV5647",
+          "name": "5 MP Raspberry Pi Camera",
+          "short_description": "5-megapixel camera for Raspberry Pi, with an OmniVision OV5647 sensor, ideal for a webcam, IP camera or surveillance camera."
+        },
+        "fr": {
+          "description": "La caméra 5 MP pour Raspberry Pi est une caméra de haute qualité, facile à installer, idéale pour créer une webcam, une caméra IP ou une caméra de vidéosurveillance. Elle utilise le capteur OmniVision OV5647, pour une capture vidéo et photo de haute résolution.\n\nRésolution : 5 mégapixels, 2592 × 1944 pixels. Taille du capteur : 3,67 × 2,74 mm, au format 1/4 de pouce. Taille des pixels : 1,4 × 1,4 micromètre. Objectif : f = 3,6 mm, f/2,9. Angle de vue : 54 × 41 degrés. Champ de vision : 2,0 × 1,33 m à 2 m. Mise au point fixe : de 1 m à l'infini. Objectif équivalent plein format : 35 mm.\n\nVidéo : 1080p à 30 images par seconde avec codec H.264, jusqu'à 90 images par seconde en VGA. La caméra se connecte au port CSI du Raspberry Pi et est compatible avec les logiciels de traitement d'image comme OpenCV. Elle convient aux appels vidéo, à la surveillance, et aux projets éducatifs de vision par ordinateur et d'intelligence artificielle. C'est une solution idéale pour concevoir une webcam, une caméra IP ou une caméra de vidéosurveillance à partir de votre Raspberry Pi, et pour l'utiliser comme caméra de sécurité.",
+          "meta_description": "Caméra 5 MP pour Raspberry Pi, capteur OmniVision OV5647, 2592 × 1944 pixels, vidéo 1080p à 30 images par seconde, port CSI.",
+          "meta_keywords": "caméra Raspberry Pi, caméra 5 MP, OmniVision OV5647, caméra CSI, webcam Raspberry Pi",
+          "meta_title": "Caméra 5 MP Raspberry Pi OV5647",
+          "name": "Caméra 5 MP Raspberry Pi",
+          "short_description": "Caméra 5 mégapixels pour Raspberry Pi, avec capteur OmniVision OV5647, idéale pour webcam, caméra IP ou vidéosurveillance."
+        }
+      },
+      "microplanet_id": 2792,
+      "sku": "microplanet-2792"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "وحدة ESP-32S هي نظام على شريحة منخفض التكلفة ومنخفض استهلاك الطاقة، مع واي فاي وبلوتوث مزدوج. وهي مبنية على معالج ثنائي النواة 32 بت Xtensa LX6، لقدرة معالجة واتصال كبيرة في مشاريع إنترنت الأشياء.\n\nالذاكرة: 448 كيلوبايت ROM و520 كيلوبايت SRAM و16 كيلوبايت SRAM في RTC، وذاكرة فلاش وSRAM من نوع QSPI حتى 4 في 16 ميغابايت. التغذية: من 2.2 فولط إلى 3.6 فولط. توفر الوحدة 21 منفذ GPIO تعمل على 3.3 فولط، دون توافق رسمي مع 5 فولط.\n\nتتضمن محولين تناظري إلى رقمي بـ 8 قنوات وبدقة 12 بت، ومحولين رقمي إلى تناظري بدقة 8 بت، و16 قناة PWM بدقة 16 بت، و2 UART، وواجهتي I2C، وواجهتي I2S، و3 واجهات SPI، و8 قنوات لأجهزة الإرسال والاستقبال بالأشعة تحت الحمراء، و10 منافذ GPIO متوافقة مع أزرار اللمس السعوية، وواجهة JTAG واحدة.\n\nواي فاي 802.11 b/g/n، حتى 150 ميغابت في الثانية في 802.11 n على 2.4 غيغاهرتز، مع WPA وWPA2 وWPS. بلوتوث 4.2 BR/EDR وBLE، بقدرة إرسال زائد 10 dBm وحساسية استقبال ناقص 98 dBm.\n\nيمكن برمجة الوحدة عبر Arduino IDE أو MicroPython أو ESP-IDF. وهي مناسبة لمراكز حساسات إنترنت الأشياء، والمسجلات، والمنزل الذكي، والمراقبة والتحكم عن بعد، وبناء النماذج الأولية السريعة للحلول المتصلة.",
+          "meta_description": "وحدة ESP-32S من Espressif ثنائية النواة 32 بت، واي فاي وبلوتوث مزدوج، 520 كيلوبايت SRAM، 21 منفذ GPIO على 3.3 فولط، لمشاريع إنترنت الأشياء.",
+          "meta_keywords": "ESP-32S, وحدة ESP32, Espressif ESP32, واي فاي بلوتوث إنترنت الأشياء, وحدة إنترنت الأشياء",
+          "meta_title": "ESP-32S من Espressif ثنائي النواة 2.4 غيغاهرتز واي فاي بلوتوث",
+          "name": "ESP-32S من Espressif ثنائي النواة، 2.4 غيغاهرتز، واي فاي، بلوتوث",
+          "short_description": "وحدة ESP-32S من Espressif، ثنائية النواة، مع واي فاي وبلوتوث مزدوج، لمشاريع إنترنت الأشياء والمشاريع المتصلة."
+        },
+        "en": {
+          "description": "The ESP-32S module is a low-cost, low-power system on a chip, with dual-mode Wi-Fi and Bluetooth. It is based on the 32-bit dual-core Xtensa LX6 microprocessor, for strong processing power and connectivity in IoT projects.\n\nMemory: 448 KB of ROM, 520 KB of SRAM, 16 KB of SRAM in RTC, and QSPI Flash and SRAM up to 4 x 16 MB. Power supply: 2.2 V to 3.6 V. The module provides 21 GPIO pins operating at 3.3 V, with no official 5 V compatibility.\n\nIt includes 2 analog-to-digital converters with 8 channels and 12-bit precision, 2 digital-to-analog converters with 8-bit precision, 16 PWM channels with 16-bit precision, 2 UART, 2 I2C interfaces, 2 I2S interfaces, 3 SPI interfaces, 8 channels for infrared transmitters and receivers, 10 GPIO pins compatible with capacitive touch keys, and 1 JTAG interface.\n\nWi-Fi 802.11 b/g/n, up to 150 Mbits per second in 802.11 n at 2.4 GHz, with WPA, WPA2 and WPS. Bluetooth 4.2 BR/EDR and BLE, with a transmit power of plus 10 dBm and a receive sensitivity of minus 98 dBm.\n\nThe module can be programmed with the Arduino IDE, MicroPython or ESP-IDF. It suits IoT sensor hubs, loggers, home automation, remote monitoring and control, and rapid prototyping of connected solutions.",
+          "meta_description": "Espressif ESP-32S module, 32-bit dual core, dual-mode Wi-Fi and Bluetooth, 520 KB SRAM, 21 GPIO at 3.3 V, for IoT projects.",
+          "meta_keywords": "ESP-32S, ESP32 module, Espressif ESP32, Wi-Fi Bluetooth IoT, IoT module",
+          "meta_title": "ESP-32S Espressif Dual Core 2.4 GHz Wi-Fi Bluetooth",
+          "name": "ESP-32S Espressif Dual Core, 2.4 GHz, Wi-Fi, Bluetooth",
+          "short_description": "Espressif ESP-32S module, dual core, with dual-mode Wi-Fi and Bluetooth, for IoT and connected projects."
+        },
+        "fr": {
+          "description": "Le module ESP-32S est un système sur puce à faible coût et à faible consommation d'énergie, avec Wi-Fi et Bluetooth bi-mode. Il est basé sur le microprocesseur double cœur 32 bits Xtensa LX6, pour une grande puissance de traitement et de connectivité dans les projets IoT.\n\nMémoire : 448 Ko de ROM, 520 Ko de SRAM, 16 Ko de SRAM en RTC, et mémoire Flash et SRAM QSPI jusqu'à 4 fois 16 Mo. L'alimentation va de 2,2 V à 3,6 V. Le module offre 21 GPIO fonctionnant à 3,3 V, sans compatibilité 5 V officielle.\n\nIl intègre 2 convertisseurs analogique vers numérique de 8 canaux avec une précision de 12 bits, 2 convertisseurs numérique vers analogique avec une précision de 8 bits, 16 canaux PWM avec une précision de 16 bits, 2 UART, 2 interfaces I2C, 2 interfaces I2S, 3 interfaces SPI, 8 canaux pour émetteurs et récepteurs infrarouges, 10 GPIO compatibles avec des touches tactiles capacitives, et 1 interface JTAG.\n\nWi-Fi 802.11 b/g/n, jusqu'à 150 Mbits par seconde en 802.11 n à 2,4 GHz, avec WPA, WPA2 et WPS. Bluetooth 4.2 BR/EDR et BLE, avec une puissance d'émission de plus 10 dBm et une sensibilité de réception de moins 98 dBm.\n\nLe module peut être programmé via l'IDE Arduino, MicroPython ou ESP-IDF. Il convient aux concentrateurs de capteurs IoT, aux enregistreurs, à la domotique, à la surveillance et au contrôle à distance, et au prototypage rapide de solutions connectées, pour l'utilisateur qui veut développer ses propres projets. C'est un module polyvalent, facile à intégrer dans d'autres produits, qui s'adapte à l'Internet des objets, à la domotique et aux applications d'aujourd'hui. On l'utilise pour la vidéo en streaming d'une caméra, pour les jouets compatibles Wi-Fi, pour la reconnaissance vocale Wi-Fi et pour les casques audio. C'est aussi un bon choix pour les lecteurs audio et les appareils de diffusion audio. Le module s'installe facilement et s'intègre à d'autres produits.",
+          "meta_description": "Module ESP-32S Espressif double cœur 32 bits, Wi-Fi et Bluetooth bi-mode, 520 Ko de SRAM, 21 GPIO 3,3 V, pour projets IoT.",
+          "meta_keywords": "ESP-32S, module ESP32, Espressif ESP32, Wi-Fi Bluetooth IoT, module IoT",
+          "meta_title": "ESP-32S Espressif Double Cœur 2,4 GHz Wi-Fi Bluetooth",
+          "name": "ESP-32S Espressif Double Cœur, 2,4 GHz, Wi-Fi, Bluetooth",
+          "short_description": "Module ESP-32S d'Espressif, double cœur, avec Wi-Fi et Bluetooth bi-mode, pour les projets IoT et connectés."
+        }
+      },
+      "microplanet_id": 6021,
+      "sku": "microplanet-6021"
+    },
+    {
+      "sku": "microplanet-30888",
+      "microplanet_id": 30888,
+      "locales": {
+        "ar": {
+          "name": "باور بانك بسعة 50000 ميلي أمبير-ساعة QC4.0 PD 20 واط USB-C",
+          "short_description": "باور بانك بسعة 50000 ميلي أمبير-ساعة QC4.0 PD 20 واط USB-C.",
+          "description": "باور بانك بسعة 50000 ميلي أمبير-ساعة QC4.0 PD 20 واط USB-C.\n\nاستفد من شحن سريع وموثوق مع باور بانك Shtel P50 بسعة 50000 ميلي أمبير-ساعة. بسعة استثنائية 22.5 واط، توفر هذه البطارية الخارجية شحنًا فائق السرعة بقدرة 22.5 واط عبر USB PD 20 واط. مثالية لجميع أجهزتك الإلكترونية، وتضمن سعة شحن عالية وتتيح لك البقاء متصلًا في جميع الظروف.\n\nبتصميمها المحمول، باور بانك Shtel P50 هو الملحق المثالي لتنقلاتك. توافقها الواسع يجعلها مناسبة لمعظم الأجهزة الإلكترونية. لن تنفد بطاريتك أبدًا مع حل الشحن عالي الأداء هذا.\n\nالعلامة: SHTEL\nشحن سريع: نعم\nشحن فائق السرعة: نعم، 22.5 واط\nالشحن عبر USB PD: نعم، 20 واط\nسعة البطارية: 50000 ميلي أمبير-ساعة\nقدرة الشحن: 22.5 واط\nنوع الشحن: USB PD 20 واط\nالعرض: شاشة مؤشر نسبة الشحن\nمصباح LED: يُفعّل بالضغط على زر ON لمدة 3 ثوانٍ\nالمداخل: Type-C، Micro، Lightning DC 5 فولط 2 أمبير، 9 فولط 2 أمبير، 12 فولط 1.5 أمبير\nالمخرج 1: 4.5 فولط 5 أمبير، 5 فولط 3 أمبير، 9 فولط 2 أمبير، 12 فولط 1.5 أمبير، 22.5 واط كحد أقصى\nالمخرج 2: 5 فولط 3 أمبير، 9 فولط 2.22 أمبير، 12 فولط 1.67 أمبير، PD 20 واط كحد أقصى\nالتوافق: واسع، مناسب لمعظم الأجهزة الإلكترونية\n\nتناقض محفوظ كما هو في المصدر: قدرة الشحن مذكورة في آن واحد بـ 22.5 واط وبـ 20 واط، عبر USB PD 20 واط.",
+          "meta_title": "باور بانك بسعة 50000 ميلي أمبير-ساعة QC4.0 PD 20 واط USB-C",
+          "meta_description": "باور بانك بسعة 50000 ميلي أمبير-ساعة QC4.0 PD 20 واط USB-C.",
+          "meta_keywords": "باور بانك بسعة 50000 ميلي أمبير-ساعة QC4.0 PD 20 واط USB-C, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "50000 mAh Power Bank QC4.0 PD 20 W USB-C",
+          "short_description": "50000 mAh power bank, QC4.0, PD 20 W, USB-C.",
+          "description": "50000 mAh power bank QC4.0 PD 20 W USB-C.\n\nEnjoy fast and reliable charging with the Shtel P50 power bank of 50000 mAh. With an exceptional capacity of 22.5 W, this external battery offers ultra-fast charging of 22.5 W via USB PD 20 W. Ideal for all your electronic devices, it guarantees a high charging capacity and lets you stay connected in all circumstances.\n\nWith its portable design, the Shtel P50 power bank is the perfect accessory for your travels. Its wide compatibility suits most electronic devices. Never run out of battery again with this high-performance charging solution.\n\nBrand: SHTEL\nFast charging: yes\nUltra-fast charging: yes, 22.5 W\nCharging via USB PD: yes, 20 W\nBattery capacity: 50000 mAh\nCharging power: 22.5 W\nCharging type: USB PD 20 W\nDisplay: charge percentage indicator display\nLED lamp: activated by pressing the ON button for 3 s\nInputs: Type-C, Micro, Lightning DC 5 V 2 A, 9 V 2 A, 12 V 1.5 A\nOutput 1: 4.5 V 5 A, 5 V 3 A, 9 V 2 A, 12 V 1.5 A, 22.5 W max\nOutput 2: 5 V 3 A, 9 V 2.22 A, 12 V 1.67 A, PD 20 W max\nCompatibility: wide, suited to most electronic devices\n\nContradiction kept exactly as in the source: the charging power is stated both as 22.5 W and as 20 W, via USB PD 20 W.",
+          "meta_title": "50000 mAh Power Bank QC4.0 PD 20 W USB-C",
+          "meta_description": "50000 mAh power bank, QC4.0, PD 20 W, USB-C.",
+          "meta_keywords": "50000 mAh Power Bank QC4.0 PD 20 W USB-C, electronics, component"
+        },
+        "fr": {
+          "name": "Power Bank 50000 mAh QC4.0 PD 20 W USB-C",
+          "short_description": "Power Bank 50000 mAh QC4.0 PD 20 W USB-C.",
+          "description": "Power Bank 50000 mAh QC4.0 PD 20 W USB-C.\n\nBénéficiez d’une charge rapide et fiable avec la Power Bank Shtel P50 de 50000 mAh. Dotée d’une capacité exceptionnelle de 22.5 W, cette batterie externe offre une charge ultra-rapide de 22.5 W via USB PD 20 W. Idéale pour tous vos appareils électroniques, elle garantit une haute capacité de charge et vous permet de rester connecté en toutes circonstances.\n\nAvec sa conception portable, la Power Bank Shtel P50 est l’accessoire parfait pour vos déplacements. Sa compatibilité étendue la rend adaptée à la plupart des appareils électroniques. Ne manquez plus jamais de batterie avec cette solution de charge haute performance.\n\nMarque : SHTEL\nCharge rapide : oui\nCharge ultra-rapide : oui, 22.5 W\nCharge via USB PD : oui, 20 W\nCapacité de la batterie : 50000 mAh\nPuissance de charge : 22.5 W\nType de charge : USB PD 20 W\nAffichage : afficheur d’indication de pourcentage de charge\nLampe LED : activée en appuyant sur le bouton ON pendant 3 s\nEntrées : Type-C, Micro, Lightning DC 5 V 2 A, 9 V 2 A, 12 V 1.5 A\nSortie 1 : 4.5 V 5 A, 5 V 3 A, 9 V 2 A, 12 V 1.5 A, 22.5 W max\nSortie 2 : 5 V 3 A, 9 V 2.22 A, 12 V 1.67 A, PD 20 W max\nCompatibilité : étendue, adaptée à la plupart des appareils électroniques\n\nContradiction gardée telle quelle dans la source : la puissance de charge est indiquée à la fois à 22.5 W et à 20 W, via USB PD 20 W.",
+          "meta_title": "Power Bank 50000 mAh QC4.0 PD 20 W USB-C",
+          "meta_description": "Power Bank 50000 mAh QC4.0 PD 20 W USB-C.",
+          "meta_keywords": "Power Bank 50000 mAh QC4.0 PD 20 W USB-C, électronique, composant"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "حامل بطارية الزر CR2032 أو CR2025 يسمح بتركيب بطارية ليثيوم 3 فولط بسهولة على دائرة إلكترونية. يثبت البطارية بإحكام مع تسهيل إدخالها واستبدالها، دون الحاجة إلى اللحام مباشرة عليها.\n\nالبطاريات المتوافقة: CR2032 وCR2025. الجهد الاسمي للبطارية: 3 فولط. القطر المتوافق: 20 مم. سماكة CR2032: 3.2 مم. سماكة CR2025: 2.5 مم. القطبية: موجبة وسالبة. التركيب: على دائرة إلكترونية. البطارية مشمولة: لا.\n\nالحامل مناسب لساعات RTC وحفظ الوقت، وللذاكرات ومعايير النسخ الاحتياطي، ولأجهزة التحكم عن بعد والأجهزة الصغيرة، وللآلات الحاسبة والألعاب الإلكترونية، وللمنارات والحساسات والأجهزة المتصلة، ولنماذج أردوينو وESP32 ورازبيري باي الأولية.\n\nحدد علامتي + و− على الحامل، وثبته على دائرتك مع احترام القطبية، ثم أدخل البطارية مع توجيه الوجه المميز بعلامة + نحو التماس الموجب. يجب أن توفر بطارية جديدة حوالي 3 فولط. بطاريتا CR2032 وCR2025 غير قابلتين لإعادة الشحن وتناسبان الدوائر منخفضة الاستهلاك. أبعد بطاريات الزر عن متناول الأطفال.",
+          "meta_description": "حامل لبطاريات الزر CR2032 وCR2025 بقوة 3 فولط، قطر 20 مم، لساعات RTC والذاكرات والدوائر منخفضة الاستهلاك. البطارية غير مشمولة.",
+          "meta_keywords": "حامل بطارية CR2032, حامل بطارية CR2025, حامل بطارية زر 3 فولط, حامل بطارية RTC, حامل CR2032",
+          "meta_title": "حامل بطارية 3 فولط CR2032 / CR2025",
+          "name": "حامل بطارية 3 فولط CR2032 / CR2025",
+          "short_description": "حامل مدمج لبطاريات الزر CR2032 وCR2025 بقوة 3 فولط، مثالي لساعات RTC والذاكرات والدوائر منخفضة الاستهلاك."
+        },
+        "en": {
+          "description": "The CR2032 or CR2025 button battery holder makes it easy to fit a 3 V lithium battery on an electronic circuit. It holds the battery firmly while making insertion and replacement easy, without soldering directly onto the battery.\n\nCompatible batteries: CR2032 and CR2025. Nominal battery voltage: 3 V. Compatible diameter: 20 mm. CR2032 thickness: 3.2 mm. CR2025 thickness: 2.5 mm. Polarity: positive and negative. Fitting: on an electronic circuit. Battery included: no.\n\nThe holder suits RTC clocks and time backup, memories and backup settings, remote controls and small devices, calculators and electronic toys, beacons, sensors and connected objects, and Arduino, ESP32 and Raspberry Pi prototypes.\n\nFind the + and − marks on the holder, fit it on your circuit respecting the polarity, then insert the battery with the face marked + facing the positive contact. A new battery should provide about 3 V. CR2032 and CR2025 batteries are not rechargeable and suit low-power circuits. Keep button batteries out of the reach of children.",
+          "meta_description": "Holder for CR2032 and CR2025 3 V button batteries, 20 mm diameter, for RTC clocks, memories and low-power circuits. Battery not included.",
+          "meta_keywords": "CR2032 battery holder, CR2025 battery holder, 3 V button battery holder, RTC battery holder, CR2032 holder",
+          "meta_title": "3 V Battery Holder CR2032 / CR2025",
+          "name": "3 V Battery Holder CR2032 / CR2025",
+          "short_description": "Compact holder for CR2032 and CR2025 3 V button batteries, ideal for RTC clocks, memories and low-power circuits."
+        },
+        "fr": {
+          "description": "Le support pour pile bouton CR2032 ou CR2025 permet d'installer facilement une pile au lithium de 3 V sur un circuit électronique. Il maintient fermement la pile tout en facilitant son insertion et son remplacement, sans avoir à souder directement sur celle-ci.\n\nPiles compatibles : CR2032 et CR2025. Tension nominale de la pile : 3 V. Diamètre compatible : 20 mm. Épaisseur CR2032 : 3,2 mm. Épaisseur CR2025 : 2,5 mm. Polarité : positive et négative. Installation : sur circuit électronique. Pile incluse : non.\n\nLe support convient aux horloges RTC et à la sauvegarde de l'heure, aux mémoires et aux paramètres de secours, aux télécommandes et aux petits appareils, aux calculatrices et aux jouets électroniques, aux balises, aux capteurs et aux objets connectés, ainsi qu'aux prototypes Arduino, ESP32 et Raspberry Pi.\n\nRepérez les indications + et − sur le support, installez-le sur votre circuit en respectant la polarité, puis insérez la pile avec la face marquée + orientée vers le contact positif. Une pile neuve doit fournir environ 3 V, et l'utilisateur peut mesurer la tension aux bornes. Les piles CR2032 et CR2025 ne sont pas rechargeables et conviennent aux circuits à faible consommation. Gardez les piles bouton hors de portée des enfants. C'est un support pratique, facile à utiliser, qui évite de souder directement sur la pile.",
+          "meta_description": "Support pour piles bouton CR2032 et CR2025 de 3 V, diamètre 20 mm, pour horloges RTC, mémoires et circuits à faible consommation. Pile non incluse.",
+          "meta_keywords": "support pile CR2032, support pile CR2025, support pile bouton 3 V, support pile RTC, porte-pile CR2032",
+          "meta_title": "Support pour Batterie 3 V CR2032 / CR2025",
+          "name": "Support pour Batterie 3 V CR2032 / CR2025",
+          "short_description": "Support compact pour piles bouton CR2032 et CR2025 de 3 V, idéal pour les horloges RTC, les mémoires et les circuits à faible consommation."
+        }
+      },
+      "microplanet_id": 3209,
+      "sku": "microplanet-3209"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "كابل DINEX DI-026 USB-A إلى Micro USB / Type-C بقوة 5 أمبير، طوله 1 متر.\n\nيقبل كابل DINEX هذا، موديل DI-026، تيارا حتى 5 أمبير، لشحن أجهزتك أو مزامنتها. يتوفر بنوعين: موصل Micro USB للأجهزة القديمة مثل الهواتف الذكية والأجهزة اللوحية والإكسسوارات، أو موصل Type-C للأجهزة الحديثة مثل هواتف أندرويد والأجهزة اللوحية. كابله المتين وغلافه المقوى وتوافقه العام USB-A إلى Micro USB أو Type-C يجعله مناسبا للاستعمال اليومي والاستعمال المكثف.\n\nالخصائص الرئيسية:\nالعلامة: DINEX\nالموديل: DI-026\nالموصل: USB-A ذكر إلى Micro USB ذكر أو Type-C ذكر، اختر النوع المناسب\nأقصى شدة مدعومة: حتى 5 أمبير\nالاستعمال: الشحن ونقل البيانات\nالطول: 1 متر\nالغلاف: كابل مقوى ومتين\nالتوافق: الهواتف الذكية والأجهزة اللوحية والإكسسوارات USB-A إلى Micro USB أو Type-C\n\nنصائح الاستعمال:\nعند الطلب، اختر نوع Micro USB أو Type-C المطابق لجهازك.\nاستعمل محول كهرباء يوفر 2 أمبير على الأقل للاستفادة الكاملة من الشحن السريع.\nتجنب ثني الكابل بشدة قرب الموصلات لإطالة عمره.",
+          "meta_description": "كابل DINEX DI-026 USB-A إلى Micro USB أو Type-C بقوة 5 أمبير وطول 1 متر، للشحن السريع ونقل البيانات.",
+          "meta_keywords": "كابل DINEX DI-026, كابل USB-A Micro USB, كابل USB-A Type-C, كابل 5 أمبير, كابل 1 متر",
+          "meta_title": "كابل DINEX DI-026 USB-A إلى Micro USB / Type-C بقوة 5 أمبير، 1 متر",
+          "name": "كابل DINEX DI-026 USB-A إلى Micro USB / Type-C بقوة 5 أمبير، طول 1 متر",
+          "short_description": "كابل DINEX DI-026 USB-A إلى Micro USB أو Type-C بقوة 5 أمبير، طوله 1 متر."
+        },
+        "en": {
+          "description": "DINEX DI-026 5 A USB-A to Micro USB / Type-C cable, 1 m long.\n\nThis DINEX DI-026 cable supports a current of up to 5 A, for charging or syncing your devices. Two variants are available: a Micro USB connector, for older smartphones, tablets and accessories, or a Type-C connector, for recent devices, Android smartphones and tablets. Its sturdy cable, reinforced coating and universal USB-A to Micro USB or Type-C compatibility make it suitable for everyday use as well as intensive use.\n\nMain features:\nBrand: DINEX\nModel: DI-026\nConnector: male USB-A to male Micro USB or male Type-C, variant to choose\nMaximum current supported: up to 5 A\nUse: charging and data transfer\nLength: 1 m\nCoating: reinforced, durable cable\nCompatibility: smartphones, tablets and USB-A to Micro USB or Type-C accessories\n\nUsage tips:\nWhen ordering, choose the Micro USB or Type-C variant that matches your device.\nUse a mains adapter providing at least 2 A to get the full benefit of fast charging.\nAvoid bending the cable sharply near the connectors to extend its service life.",
+          "meta_description": "DINEX DI-026 USB-A to Micro USB or Type-C cable, 5 A, 1 m, for fast charging and data transfer.",
+          "meta_keywords": "DINEX DI-026 cable, USB-A to Micro USB cable, USB-A to Type-C cable, 5 A cable, 1 m cable",
+          "meta_title": "DINEX DI-026 5 A USB-A to Micro USB / Type-C Cable, 1 m",
+          "name": "DINEX DI-026 5 A USB-A to Micro USB / Type-C Cable, 1 m",
+          "short_description": "DINEX DI-026 USB-A to Micro USB or Type-C cable, 5 A, 1 m long."
+        },
+        "fr": {
+          "description": "Câble USB-A vers Micro USB / Type-C 5 A DINEX DI-026, d'une longueur de 1 m.\n\nCe câble DINEX modèle DI-026 accepte un courant jusqu'à 5 A, pour recharger ou synchroniser vos appareils. Deux variantes sont disponibles : connecteur Micro USB, pour les anciens smartphones, tablettes et accessoires, ou connecteur Type-C, pour les appareils récents, smartphones Android et tablettes. Son câble robuste, son revêtement renforcé et sa compatibilité universelle USB-A vers Micro USB ou Type-C le rendent adapté à un usage quotidien comme à un usage intensif.\n\nCaractéristiques principales :\nMarque : DINEX\nModèle : DI-026\nConnecteur : USB-A mâle vers Micro USB mâle ou Type-C mâle, variante à choisir\nIntensité maximale supportée : jusqu'à 5 A\nUsage : charge et transfert de données\nLongueur : 1 m\nRevêtement : câble renforcé et durable\nCompatibilité : smartphones, tablettes et accessoires USB-A vers Micro USB ou Type-C\n\nConseils d'utilisation :\nAu moment de commander, choisissez bien la variante Micro USB ou Type-C qui correspond à votre appareil.\nUtilisez un adaptateur secteur d'au moins 2 A pour bénéficier pleinement de la charge rapide.\nÉvitez de plier le câble à l'extrême près des connecteurs pour prolonger sa durée de vie.",
+          "meta_description": "Câble DINEX DI-026 USB-A vers Micro USB ou Type-C, 5 A, 1 m, pour la charge rapide et le transfert de données.",
+          "meta_keywords": "câble DINEX DI-026, câble USB-A Micro USB, câble USB-A Type-C, câble 5 A, câble 1 m",
+          "meta_title": "Câble 5 A USB-A vers Micro USB / Type-C DINEX DI-026, 1 m",
+          "name": "Câble 5 A USB-A vers Micro USB / Type-C DINEX DI-026, 1 m",
+          "short_description": "Câble USB-A vers Micro USB ou Type-C DINEX DI-026, 5 A, d'une longueur de 1 m."
+        }
+      },
+      "microplanet_id": 7274,
+      "sku": "microplanet-7274"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "كابل Dinex USB إلى Micro USB بقوة 3 أمبير، طوله 1 متر.\n\nيستعمل لشحن جهاز Micro USB من منفذ USB.",
+          "meta_description": "كابل Dinex USB إلى Micro USB بقوة 3 أمبير، طوله 1 متر.",
+          "meta_keywords": "كابل Dinex 3 أمبير, كابل USB Micro USB, كابل Micro USB 1 متر, Dinex",
+          "meta_title": "كابل Dinex USB إلى Micro USB بقوة 3 أمبير، 1 متر",
+          "name": "كابل Dinex USB إلى Micro USB بقوة 3 أمبير، طول 1 متر",
+          "short_description": "كابل Dinex USB إلى Micro USB بقوة 3 أمبير، طوله 1 متر."
+        },
+        "en": {
+          "description": "Dinex 3 A USB to Micro USB cable, 1 m long.\n\nIt charges a Micro USB device from a USB port.",
+          "meta_description": "Dinex 3 A USB to Micro USB cable, 1 m long.",
+          "meta_keywords": "Dinex 3 A cable, USB to Micro USB cable, Micro USB cable 1 m, Dinex",
+          "meta_title": "Dinex 3 A USB to Micro USB Cable, 1 m",
+          "name": "Dinex 3 A USB to Micro USB Cable, 1 m",
+          "short_description": "Dinex 3 A USB to Micro USB cable, 1 m long."
+        },
+        "fr": {
+          "description": "Câble Dinex 3 A USB vers Micro USB, d'une longueur de 1 m.\n\nIl sert à recharger un appareil Micro USB depuis un port USB.",
+          "meta_description": "Câble Dinex 3 A USB vers Micro USB, d'une longueur de 1 m.",
+          "meta_keywords": "câble Dinex 3 A, câble USB Micro USB, câble Micro USB 1 m, Dinex",
+          "meta_title": "Câble Dinex 3 A USB vers Micro USB, 1 m",
+          "name": "Câble Dinex 3 A USB vers Micro USB, 1 m",
+          "short_description": "Câble Dinex 3 A USB vers Micro USB, d'une longueur de 1 m."
+        }
+      },
+      "microplanet_id": 34356,
+      "sku": "microplanet-34356"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "شريط رأس أنثى قياسي من 40 دبوسا.\n\nعدد الدبابيس: 40\n\nالمسافة بين الدبابيس: 2.54 مم.",
+          "meta_description": "شريط رأس أنثى قياسي من 40 دبوسا، المسافة بين الدبابيس 2.54 مم.",
+          "meta_keywords": "شريط رأس أنثى 40 دبوسا, شريط رأس 2.54 مم, header أنثى",
+          "meta_title": "شريط رأس أنثى 40 دبوسا، 2.54 مم",
+          "name": "شريط رأس أنثى 40 دبوسا، المسافة بين الدبابيس 2.54 مم",
+          "short_description": "شريط رأس أنثى قياسي من 40 دبوسا، المسافة بين الدبابيس 2.54 مم."
+        },
+        "en": {
+          "description": "Standard 40-pin female header strip.\n\nNumber of pins: 40\n\nPin spacing: 2.54 mm.",
+          "meta_description": "Standard 40-pin female header strip, 2.54 mm pitch.",
+          "meta_keywords": "40-pin female header, female header strip, 2.54 mm header",
+          "meta_title": "40-Pin Female Header Strip, 2.54 mm Pitch",
+          "name": "40-Pin Female Header Strip, 2.54 mm Pitch",
+          "short_description": "Standard 40-pin female header strip, 2.54 mm pitch."
+        },
+        "fr": {
+          "description": "Barrette femelle standard de 40 broches.\n\nNombre de broches : 40\n\nDistance entre les broches : 2,54 mm.",
+          "meta_description": "Barrette femelle standard de 40 broches, pas de 2,54 mm.",
+          "meta_keywords": "barrette femelle 40 broches, barrette 2,54 mm, header femelle",
+          "meta_title": "Barrette Femelle 40 Broches, Pas de 2,54 mm",
+          "name": "Barrette femelle 40 broches, pas de 2,54 mm",
+          "short_description": "Barrette femelle standard de 40 broches, pas de 2,54 mm."
+        }
+      },
+      "microplanet_id": 3284,
+      "sku": "microplanet-3284"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "شريط رأس ذكر قياسي من 40 دبوسا.\n\nعدد الدبابيس: 40\n\nالمسافة بين الدبابيس: 2.54 مم.",
+          "meta_description": "شريط رأس ذكر قياسي من 40 دبوسا، المسافة بين الدبابيس 2.54 مم.",
+          "meta_keywords": "شريط رأس ذكر 40 دبوسا, شريط رأس 2.54 مم, header ذكر",
+          "meta_title": "شريط رأس ذكر 40 دبوسا، 2.54 مم",
+          "name": "شريط رأس ذكر 40 دبوسا، المسافة بين الدبابيس 2.54 مم",
+          "short_description": "شريط رأس ذكر قياسي من 40 دبوسا، المسافة بين الدبابيس 2.54 مم."
+        },
+        "en": {
+          "description": "Standard 40-pin male header strip.\n\nNumber of pins: 40\n\nPin spacing: 2.54 mm.",
+          "meta_description": "Standard 40-pin male header strip, 2.54 mm pitch.",
+          "meta_keywords": "40-pin male header, male header strip, 2.54 mm header",
+          "meta_title": "40-Pin Male Header Strip, 2.54 mm Pitch",
+          "name": "40-Pin Male Header Strip, 2.54 mm Pitch",
+          "short_description": "Standard 40-pin male header strip, 2.54 mm pitch."
+        },
+        "fr": {
+          "description": "Barrette mâle standard de 40 broches.\n\nNombre de broches : 40\n\nDistance entre les broches : 2,54 mm.",
+          "meta_description": "Barrette mâle standard de 40 broches, pas de 2,54 mm.",
+          "meta_keywords": "barrette mâle 40 broches, barrette 2,54 mm, header mâle",
+          "meta_title": "Barrette Mâle 40 Broches, Pas de 2,54 mm",
+          "name": "Barrette mâle 40 broches, pas de 2,54 mm",
+          "short_description": "Barrette mâle standard de 40 broches, pas de 2,54 mm."
+        }
+      },
+      "microplanet_id": 3295,
+      "sku": "microplanet-3295"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "شريط رأس أنثى بزاوية قائمة، 40 دبوسا.\n\nعدد الدبابيس: 40\n\nالمسافة بين الدبابيس: 2.54 مم.",
+          "meta_description": "شريط رأس أنثى بزاوية قائمة، 40 دبوسا، المسافة بين الدبابيس 2.54 مم.",
+          "meta_keywords": "شريط رأس أنثى بزاوية قائمة, شريط رأس 40 دبوسا, شريط رأس 2.54 مم",
+          "meta_title": "شريط رأس أنثى بزاوية قائمة 40 دبوسا، 2.54 مم",
+          "name": "شريط رأس أنثى بزاوية قائمة 40 دبوسا، المسافة بين الدبابيس 2.54 مم",
+          "short_description": "شريط رأس أنثى بزاوية قائمة، 40 دبوسا، المسافة بين الدبابيس 2.54 مم."
+        },
+        "en": {
+          "description": "Right-angle female header strip, 40 pins.\n\nNumber of pins: 40\n\nPin spacing: 2.54 mm.",
+          "meta_description": "Right-angle female header strip, 40 pins, 2.54 mm pitch.",
+          "meta_keywords": "40-pin right-angle female header, right-angle header strip, 2.54 mm header",
+          "meta_title": "40-Pin Right-Angle Female Header Strip, 2.54 mm Pitch",
+          "name": "40-Pin Right-Angle Female Header Strip, 2.54 mm Pitch",
+          "short_description": "Right-angle female header strip, 40 pins, 2.54 mm pitch."
+        },
+        "fr": {
+          "description": "Barrette femelle coudée à angle droit, 40 broches.\n\nNombre de broches : 40\n\nDistance entre les broches : 2,54 mm.",
+          "meta_description": "Barrette femelle coudée à angle droit, 40 broches, pas de 2,54 mm.",
+          "meta_keywords": "barrette femelle coudée 40 broches, barrette angle droit, barrette 2,54 mm",
+          "meta_title": "Barrette Femelle Coudée 40 Broches, Pas de 2,54 mm",
+          "name": "Barrette femelle coudée 40 broches, pas de 2,54 mm",
+          "short_description": "Barrette femelle coudée à angle droit, 40 broches, pas de 2,54 mm."
+        }
+      },
+      "microplanet_id": 6163,
+      "sku": "microplanet-6163"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "شريط رأس ذكر بزاوية قائمة، 40 دبوسا.\n\nعدد الدبابيس: 40\n\nالمسافة بين الدبابيس: 2.54 مم.",
+          "meta_description": "شريط رأس ذكر بزاوية قائمة، 40 دبوسا، المسافة بين الدبابيس 2.54 مم.",
+          "meta_keywords": "شريط رأس ذكر بزاوية قائمة, شريط رأس 40 دبوسا, شريط رأس 2.54 مم",
+          "meta_title": "شريط رأس ذكر بزاوية قائمة 40 دبوسا، 2.54 مم",
+          "name": "شريط رأس ذكر بزاوية قائمة 40 دبوسا، المسافة بين الدبابيس 2.54 مم",
+          "short_description": "شريط رأس ذكر بزاوية قائمة، 40 دبوسا، المسافة بين الدبابيس 2.54 مم."
+        },
+        "en": {
+          "description": "Right-angle male header strip, 40 pins.\n\nNumber of pins: 40\n\nPin spacing: 2.54 mm.",
+          "meta_description": "Right-angle male header strip, 40 pins, 2.54 mm pitch.",
+          "meta_keywords": "40-pin right-angle male header, right-angle header strip, 2.54 mm header",
+          "meta_title": "40-Pin Right-Angle Male Header Strip, 2.54 mm Pitch",
+          "name": "40-Pin Right-Angle Male Header Strip, 2.54 mm Pitch",
+          "short_description": "Right-angle male header strip, 40 pins, 2.54 mm pitch."
+        },
+        "fr": {
+          "description": "Barrette mâle coudée à angle droit, 40 broches.\n\nNombre de broches : 40\n\nDistance entre les broches : 2,54 mm.",
+          "meta_description": "Barrette mâle coudée à angle droit, 40 broches, pas de 2,54 mm.",
+          "meta_keywords": "barrette mâle coudée 40 broches, barrette angle droit, barrette 2,54 mm",
+          "meta_title": "Barrette Mâle Coudée 40 Broches, Pas de 2,54 mm",
+          "name": "Barrette mâle coudée 40 broches, pas de 2,54 mm",
+          "short_description": "Barrette mâle coudée à angle droit, 40 broches, pas de 2,54 mm."
+        }
+      },
+      "microplanet_id": 6165,
+      "sku": "microplanet-6165"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "براغي M3 مصالبة مع صواميل، علبة من 10.\n\nهذه العلبة فيها 10 براغي M3 مع 10 صواميل مطابقة، لتركيبات متينة ونظيفة وسهلة الفك. البراغي مصنوعة من الفولاذ المقاوم للصدأ، فتقاوم الصدأ وتناسب مشاريع الإلكترونيات والروبوتات والطباعة ثلاثية الأبعاد والميكانيكا الخفيفة والأشغال اليدوية.\n\nتتوفر بثلاثة أطوال، 10 و20 و30 مم، لتكييف التثبيت مع سماكة القطع المراد تجميعها. رأسها المصالب يسمح بربط سهل بمفك فيليبس مناسب. يقاس طول البرغي من تحت الرأس حتى طرفه.\n\nالأنواع المتوفرة:\nM3 × 10 مم: قطر 3 مم وطول 10 مم، للوحات PCB والحساسات والقطع الصغيرة\nM3 × 20 مم: قطر 3 مم وطول 20 مم، للعلب والحوامل والهياكل\nM3 × 30 مم: قطر 3 مم وطول 30 مم، للتجميعات الأكثر سماكة والهياكل\n\nمحتوى كل علبة:\n10 براغي M3 بالطول المختار\n10 صواميل M3 مطابقة\nكل برغي يأتي مع صامولته. الحلقات غير مشمولة.\n\nالخصائص التقنية:\nالنوع: برغي متري مع صامولة\nقطر اللولب: M3 أي 3 مم\nالخطوة المترية القياسية: 0.5 مم\nالأطوال المقترحة: 10 أو 20 أو 30 مم\nالرأس: مصالب\nالمادة: فولاذ مقاوم للصدأ\nالقطر التقريبي للرأس: حوالي 5.2 مم\nتجميع قابل للفك وإعادة الاستعمال\nالربط بمفك مصالب\nصامولة M3 مشمولة مع كل برغي\n\nدليل الاستعمال:\nاختر طولا أكبر من السماكة الإجمالية للقطع المراد تثبيتها.\nطابق ثقوب القطع المختلفة.\nأدخل برغي M3 عبر التجميع.\nضع الصامولة المرفقة على الطرف الملولب.\nأمسك الصامولة بمفتاح صغير أو كماشة مناسبة.\nاربط البرغي بمفك مصالب دون شد مفرط.\nاترك ما يكفي من اللولب بارزا حتى تدخل الصامولة بالكامل.\n\nالاستعمالات:\nالإلكترونيات والروبوتات: تثبيت لوحات Arduino وESP32 وRaspberry Pi، وتجميع الحساسات والوحدات، وتركيب الروبوتات والهياكل الصغيرة، وتثبيت حوامل المحركات، وتركيب لوحات PCB داخل علبة.\nالطباعة ثلاثية الأبعاد: تجميع القطع المطبوعة، وتثبيت الأغطية والمفصلات، وتركيب الحوامل الميكانيكية، وصنع علب قابلة للفك، والنماذج الأولية والآليات المخصصة.\nالأشغال اليدوية والميكانيكا: هياكل معدنية أو بلاستيكية صغيرة، وعلب كهربائية، وحوامل وألواح، ونماذج مصغرة، وإصلاح المعدات الصغيرة.\n\nكيف تختار الطول المناسب:\n10 مم: للقطع الرقيقة ولوحات PCB والوحدات الصغيرة.\n20 مم: متعدد الاستعمالات، للعلب والفواصل والحوامل.\n30 مم: للتجميعات السميكة أو التي تضم عدة قطع.\nقبل الطلب، اجمع سماكة القطع والصامولة وربما الحلقات، واترك هامشا صغيرا من اللولب.\n\nنصائح:\nلا تشد بإفراط على لوحة PCB أو قطعة مطبوعة ثلاثية الأبعاد.\nأضف فاصلا حتى لا تلمس اللوحة الإلكترونية سطحا موصلا.\nاستعمل حلقة إذا كانت المادة المجمعة طرية أو هشة.\nتأكد من أن الطول المختار لن يلمس دائرة أو كابلا.\nللتركيبات المعرضة للاهتزاز، أضف صامولة ذاتية القفل أو مثبت لولب مناسب.",
+          "meta_description": "علبة من 10 براغي M3 مصالبة مع صواميل، من الفولاذ المقاوم للصدأ، بأطوال 10 أو 20 أو 30 مم، للإلكترونيات والروبوتات والطباعة ثلاثية الأبعاد.",
+          "meta_keywords": "براغي M3, براغي M3 مع صواميل, علبة براغي M3 من 10, براغي فولاذ مقاوم للصدأ",
+          "meta_title": "براغي M3 مصالبة مع صواميل، علبة من 10، 10 أو 20 أو 30 مم",
+          "name": "براغي M3 مصالبة مع صواميل، علبة من 10، بطول 10 أو 20 أو 30 مم",
+          "short_description": "علبة من 10 براغي M3 مصالبة من الفولاذ المقاوم للصدأ، كل برغي مع صامولته. الأطوال المتوفرة: 10 أو 20 أو 30 مم."
+        },
+        "en": {
+          "description": "M3 Phillips head screws with nuts, pack of 10.\n\nThis pack of 10 M3 screws comes with 10 matching nuts, for strong, clean assemblies that are easy to take apart. Made of stainless steel, these screws resist corrosion and suit electronics, robotics, 3D printing, light mechanics and DIY projects.\n\nThree lengths are available, 10, 20 and 30 mm, to match the fastening to the thickness of the parts to assemble. Their Phillips head allows easy tightening with a suitable Phillips screwdriver. The length of a screw is measured under the head to its tip.\n\nAvailable variants:\nM3 x 10 mm: 3 mm diameter, 10 mm long, for PCBs, sensors and small parts\nM3 x 20 mm: 3 mm diameter, 20 mm long, for enclosures, brackets and chassis\nM3 x 30 mm: 3 mm diameter, 30 mm long, for thicker assemblies and structures\n\nContents of each pack:\n10 M3 screws in the selected length\n10 matching M3 nuts\nEach screw comes with its nut. Washers are not included.\n\nTechnical features:\nType: metric screw with nut\nThread diameter: M3, that is 3 mm\nStandard metric pitch: 0.5 mm\nLengths offered: 10, 20 or 30 mm\nHead: Phillips\nMaterial: stainless steel\nIndicative head diameter: about 5.2 mm\nDismountable and reusable assembly\nTightening with a Phillips screwdriver\nM3 nut included with each screw\n\nUsage guide:\nChoose a length greater than the total thickness of the parts to fasten.\nAlign the holes of the different parts.\nInsert the M3 screw through the assembly.\nPlace the supplied nut on the threaded end.\nHold the nut with a small wrench or suitable pliers.\nTighten the screw with a Phillips screwdriver without forcing excessively.\nLeave enough thread protruding so the nut can be fully engaged.\n\nUses:\nElectronics and robotics: fastening Arduino, ESP32 and Raspberry Pi boards, assembling sensors and modules, building robots and small chassis, fastening motor mounts, installing PCBs in an enclosure.\n3D printing: assembling printed parts, fastening covers and hinges, mounting mechanical brackets, making demountable enclosures, prototypes and custom mechanisms.\nDIY and mechanics: small metal or plastic structures, electrical boxes, brackets and panels, modelling and mock-ups, repairing small equipment.\n\nHow to choose the right length:\n10 mm: for thin parts, PCBs and small modules.\n20 mm: versatile, for enclosures, spacers and brackets.\n30 mm: for thick assemblies or ones with several parts.\nBefore ordering, add up the thickness of the parts, the nut and any washers, then allow a small thread margin.\n\nTips:\nDo not overtighten on a PCB or a 3D printed part.\nAdd a spacer so the electronic board does not touch a conductive surface.\nUse a washer if the assembled material is soft or fragile.\nCheck that the chosen length cannot touch a circuit or a cable.\nFor assemblies exposed to vibration, add a self-locking nut or a suitable threadlocker.",
+          "meta_description": "Pack of 10 M3 Phillips head screws with nuts, stainless steel, in 10, 20 or 30 mm lengths, for electronics, robotics and 3D printing.",
+          "meta_keywords": "M3 Phillips screws, M3 screws with nuts, M3 screw pack of 10, stainless steel screws",
+          "meta_title": "M3 Phillips Head Screws with Nuts, Pack of 10, 10, 20 or 30 mm",
+          "name": "M3 Phillips Head Screws with Nuts, Pack of 10, 10, 20 or 30 mm",
+          "short_description": "Pack of 10 M3 Phillips head screws in stainless steel, each supplied with its nut. Available lengths: 10, 20 or 30 mm."
+        },
+        "fr": {
+          "description": "Vis M3 cruciformes avec écrous, pack de 10.\n\nCe pack de 10 vis M3 est accompagné de 10 écrous compatibles, pour des assemblages solides, propres et facilement démontables. Fabriquées en acier inoxydable, ces vis résistent à la corrosion et conviennent aux projets d'électronique, de robotique, d'impression 3D, de mécanique légère et de bricolage.\n\nTrois longueurs sont disponibles, 10, 20 et 30 mm, pour adapter la fixation à l'épaisseur des pièces à assembler. Leur empreinte cruciforme assure un serrage simple avec un tournevis Phillips adapté. La longueur d'une vis se mesure sous la tête jusqu'à son extrémité.\n\nVariantes disponibles :\nM3 × 10 mm : 3 mm de diamètre, 10 mm de long, pour les PCB, les capteurs et les petites pièces\nM3 × 20 mm : 3 mm de diamètre, 20 mm de long, pour les boîtiers, les supports et les châssis\nM3 × 30 mm : 3 mm de diamètre, 30 mm de long, pour les assemblages plus épais et les structures\n\nContenu de chaque pack :\n10 vis M3 dans la longueur sélectionnée\n10 écrous M3 compatibles\nChaque vis est fournie avec son écrou. Les rondelles ne sont pas incluses.\n\nCaractéristiques techniques :\nType : vis métrique avec écrou\nDiamètre du filetage : M3, soit 3 mm\nPas métrique standard : 0,5 mm\nLongueurs proposées : 10, 20 ou 30 mm\nEmpreinte : cruciforme\nMatériau : acier inoxydable\nDiamètre indicatif de la tête : environ 5,2 mm\nAssemblage démontable et réutilisable\nSerrage avec un tournevis cruciforme\nÉcrou M3 inclus avec chaque vis\n\nGuide d'utilisation :\nChoisissez une longueur supérieure à l'épaisseur totale des pièces à fixer.\nAlignez les trous des différentes pièces.\nInsérez la vis M3 à travers l'assemblage.\nPlacez l'écrou fourni sur l'extrémité filetée.\nMaintenez l'écrou avec une petite clé ou une pince adaptée.\nSerrez la vis avec un tournevis cruciforme sans forcer excessivement.\nLaissez suffisamment de filetage dépasser pour que l'écrou puisse être complètement engagé.\n\nUsages :\nÉlectronique et robotique : fixation de cartes Arduino, ESP32 et Raspberry Pi, assemblage de capteurs et de modules, montage de robots et de petits châssis, fixation de supports de moteurs, installation d'un PCB dans un boîtier.\nImpression 3D : assemblage de pièces imprimées, fixation de couvercles et de charnières, montage de supports mécaniques, création de boîtiers démontables, prototypes et mécanismes personnalisés.\nBricolage et mécanique : petites structures métalliques ou plastiques, boîtiers électriques, supports et panneaux, modélisme et maquettes, réparation de petits équipements.\n\nComment choisir la bonne longueur :\n10 mm : pour les pièces fines, les PCB et les petits modules.\n20 mm : polyvalente, pour les boîtiers, les entretoises et les supports.\n30 mm : pour les assemblages épais ou comportant plusieurs pièces.\nAvant la commande, additionnez l'épaisseur des pièces, de l'écrou et éventuellement des rondelles, puis prévoyez une petite marge de filetage.\n\nConseils :\nNe serrez pas excessivement sur un PCB ou une pièce imprimée en 3D.\nAjoutez une entretoise pour éviter que la carte électronique touche une surface conductrice.\nUtilisez une rondelle si la matière assemblée est tendre ou fragile.\nVérifiez que la longueur choisie ne risque pas de toucher un circuit ou un câble.\nPour les montages soumis aux vibrations, ajoutez un écrou autobloquant ou un frein-filet adapté.",
+          "meta_description": "Pack de 10 vis M3 cruciformes avec écrous en acier inoxydable, longueurs 10, 20 ou 30 mm, pour l'électronique, la robotique et l'impression 3D.",
+          "meta_keywords": "vis M3 cruciformes, vis M3 avec écrous, pack de 10 vis M3, vis acier inoxydable",
+          "meta_title": "Vis M3 cruciformes avec écrous, pack de 10, 10, 20 ou 30 mm",
+          "name": "Vis M3 cruciformes avec écrous, pack de 10, 10, 20 ou 30 mm",
+          "short_description": "Pack de 10 vis M3 cruciformes en acier inoxydable, chacune fournie avec son écrou. Longueurs disponibles : 10, 20 ou 30 mm."
+        }
+      },
+      "microplanet_id": 50855,
+      "sku": "microplanet-50855"
+    }
+  ],
+  "source_batches": [
+    "bulk-091.json",
+    "bulk-092.json"
+  ]
+}

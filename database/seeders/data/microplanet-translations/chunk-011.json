@@ -1,0 +1,1513 @@
+{
+  "chunk": 11,
+  "source_batches": [
+    "bulk-051",
+    "bulk-052",
+    "bulk-053",
+    "bulk-054",
+    "bulk-055"
+  ],
+  "count": 50,
+  "products": [
+    {
+      "locales": {
+        "ar": {
+          "description": "زر ضغط صغير YD-003 بثلاثة أطراف، مع تماس مفتوح عادة (NO) وتماس مغلق عادة (NC)، لتشغيل مشاريعك الإلكترونية الصغيرة أو إضافة مدخل مستخدم إضافي إلى دارتك.\n\nحجمه الصغير يجعله مناسبا للوحات التجارب والمشاريع المدمجة وأجهزة التحكم اليدوية، حيث يعطيك تحكما بسيطا وموثوقا بضغطة واحدة.\n\nالمواصفات:\n- النوع: زر ضغط صغير\n- الموديل: YD-003\n- عدد الأطراف: 3\n- التماسات: مفتوح عادة ومغلق عادة\n- الاستعمال: تشغيل المشاريع الصغيرة، مدخل مستخدم إضافي",
+          "meta_description": "زر ضغط صغير YD-003 بثلاثة أطراف مع تماس مفتوح عادة ومغلق عادة، لتشغيل المشاريع الإلكترونية الصغيرة وإضافة مدخل مستخدم.",
+          "meta_keywords": "زر ضغط, زر YD-003, زر صغير, مفتاح ضغط, أردوينو",
+          "meta_title": "زر ضغط صغير YD-003 – 3 أطراف – NO و NC",
+          "name": "زر ضغط صغير YD-003",
+          "short_description": "زر ضغط صغير YD-003 بثلاثة أطراف مع تماس مفتوح عادة ومغلق عادة، لتشغيل مشاريعك الصغيرة أو إضافة مدخل مستخدم إضافي."
+        },
+        "en": {
+          "description": "YD-003 micro push button with 3 pins, offering a normally open (NO) and a normally closed (NC) contact, to power your small electronic projects or add an extra user input to your circuit.\n\nIts compact size makes it a handy fit for breadboards, compact projects and handheld controls, giving you simple, reliable control with a single press.\n\nSpecifications:\n- Type: micro push button\n- Model: YD-003\n- Pins: 3\n- Contacts: normally open and normally closed\n- Use: powering small projects, extra user input",
+          "meta_description": "YD-003 micro push button with 3 pins, normally open and normally closed contacts, to power small electronic projects and add a user input.",
+          "meta_keywords": "push button, YD-003 button, micro push button, tactile switch, Arduino button",
+          "meta_title": "YD-003 Micro Push Button – 3 Pins – NO and NC",
+          "name": "YD-003 Micro Push Button",
+          "short_description": "YD-003 micro push button with 3 pins, normally open and normally closed contacts, to power your small projects or add an extra user input."
+        },
+        "fr": {
+          "description": "Micro bouton-poussoir YD-003 à 3 broches, avec un contact normalement ouvert (NO) et un contact normalement fermé (NF), pour alimenter vos petits projets électroniques ou ajouter une entrée utilisateur supplémentaire à votre circuit.\n\nSa taille compacte le rend idéal pour les plaques d'essai, les projets compacts et les commandes manuelles, avec un contrôle simple et fiable en une seule pression.\n\nCaractéristiques :\n- Type : micro bouton-poussoir\n- Modèle : YD-003\n- Broches : 3\n- Contacts : normalement ouvert et normalement fermé\n- Usage : alimenter de petits projets, entrée utilisateur supplémentaire",
+          "meta_description": "Micro bouton-poussoir YD-003 à 3 broches, contacts normalement ouvert et normalement fermé, pour alimenter vos petits projets électroniques et ajouter une entrée utilisateur.",
+          "meta_keywords": "bouton poussoir, bouton YD-003, micro bouton, interrupteur tactile, bouton Arduino",
+          "meta_title": "Micro bouton-poussoir YD-003 – 3 broches – NO et NF",
+          "name": "Micro bouton-poussoir YD-003",
+          "short_description": "Micro bouton-poussoir YD-003 à 3 broches, avec contact normalement ouvert et normalement fermé, pour alimenter vos petits projets ou ajouter une entrée utilisateur."
+        }
+      },
+      "microplanet_id": 22064,
+      "sku": "microplanet-22064"
+    },
+    {
+      "sku": "microplanet-3303",
+      "microplanet_id": 3303,
+      "locales": {
+        "ar": {
+          "name": "مفتاح نهاية الشوط بذراع وبكرة KW12-3 5A 250V",
+          "short_description": "مفتاح نهاية شوط بذراع وبكرة KW11-3 5A 250V، 3 أرجل (مشترك، تلامس مفتوح عادة، تلامس مغلق عادة).\n\nالحمل الاسمي: AC 250V 5A\n\nمقاومة الجهد: AC 1000V / دقيقة\n\nمقاومة التلامس: 0.05Ω كحد أقصى\n\nمقاومة العزل: 100MΩ كحد أدنى\n\nالأبعاد: 20 × 10 × 6mm\n\nالعمر: 1000000 دورة",
+          "description": "مفتاح نهاية الشوط بذراع وبكرة KW12-3 5A 250V\n\nمفتاح نهاية شوط بذراع وبكرة KW11-3 5A 250V، 3 أرجل (مشترك، تلامس مفتوح عادة، تلامس مغلق عادة).\n\nالحمل الاسمي: AC 250V 5A\n\nمقاومة الجهد: AC 1000V / دقيقة\n\nمقاومة التلامس: 0.05Ω كحد أقصى\n\nالأبعاد: 20 × 10 × 6mm\n\nمقاومة العزل: 100MΩ كحد أدنى\n\nالعمر: 1000000 دورة.",
+          "meta_title": "مفتاح نهاية الشوط بذراع وبكرة KW12-3 5A 250V",
+          "meta_description": "مفتاح نهاية شوط بذراع وبكرة KW12-3، 5A 250V، 3 أرجل، عمر 1000000 دورة.",
+          "meta_keywords": "مفتاح نهاية الشوط، مفتاح حد، مفتاح، إلكترونيات"
+        },
+        "en": {
+          "name": "KW12-3 Roller Lever Limit Switch 5A 250V",
+          "short_description": "KW11-3 5A 250V roller lever limit switch, 3 pins (common, normally open contact, normally closed contact).\n\nRated load: AC 250 V 5 A\n\nVoltage resistance: AC 1000 V / min\n\nContact resistance: 0.05 Ω maximum\n\nInsulation resistance: 100 MΩ minimum\n\nDimensions: 20 x 10 x 6 mm\n\nLife: 1,000,000 cycles",
+          "description": "KW12-3 Roller Lever Limit Switch 5A 250V\n\nKW11-3 5A 250V roller lever limit switch, 3 pins (common, normally open contact, normally closed contact).\n\nRated load: AC 250 V 5 A\n\nVoltage resistance: AC 1000 V / min\n\nContact resistance: 0.05 Ω maximum\n\nDimensions: 20 x 10 x 6 mm\n\nInsulation resistance: 100 MΩ minimum\n\nLife: 1,000,000 cycles.",
+          "meta_title": "KW12-3 Roller Lever Limit Switch 5A 250V",
+          "meta_description": "KW12-3 roller lever limit switch, 5 A 250 V, 3 pins, 1,000,000-cycle life.",
+          "meta_keywords": "limit switch, roller lever switch, switch, electronics"
+        },
+        "fr": {
+          "name": "Interrupteur fin de course avec levier à galet KW12-3 5A 250V",
+          "short_description": "Interrupteur de fin de course avec levier à galet KW11-3 5A 250V, 3 broches (commun, contact normalement ouvert, contact normalement fermé).\n\nCharge nominale : AC 250 V 5 A\n\nRésistance de tension : AC 1000 V / min\n\nRésistance de contact : 0,05 Ω maximum\n\nRésistance d’isolement : 100 MΩ minimum\n\nDimensions : 20 x 10 x 6 mm\n\nDurée de vie : 1 000 000 cycles",
+          "description": "Interrupteur fin de course avec levier à galet KW12-3 5A 250V\n\nInterrupteur de fin de course avec levier à galet KW11-3 5A 250V, 3 broches (commun, contact normalement ouvert, contact normalement fermé).\n\nCharge nominale : AC 250 V 5 A\n\nRésistance de tension : AC 1000 V / min\n\nRésistance de contact : 0,05 Ω maximum\n\nDimensions : 20 x 10 x 6 mm\n\nRésistance d’isolement : 100 MΩ minimum\n\nDurée de vie : 1 000 000 cycles.",
+          "meta_title": "Interrupteur fin de course avec levier à galet KW12-3 5A 250V",
+          "meta_description": "Interrupteur de fin de course avec levier à galet KW12-3, 5 A 250 V, 3 broches, durée de vie 1 000 000 cycles.",
+          "meta_keywords": "interrupteur fin de course, limit switch, interrupteur, électronique"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3305",
+      "microplanet_id": 3305,
+      "locales": {
+        "ar": {
+          "name": "مفتاح مزدوج 8x8mm 6 أرجل",
+          "short_description": "مفتاح مزدوج 8 × 8mm، 6 أرجل (مشترك، تلامس مفتوح عادة، تلامس مغلق عادة) × 2 (انظر الصور للمخطط). يسمح لك بتشغيل مشاريعك الصغيرة أو ببساطة باستقبال إدخال إضافي من المستخدم.\n\nالحمل الاسمي: DC 30V 0.1A\n\nالعمر: 10000 دورة",
+          "description": "مفتاح مزدوج 8x8mm 6 أرجل\n\nمفتاح مزدوج 8 × 8mm، 6 أرجل (مشترك، تلامس مفتوح عادة، تلامس مغلق عادة) × 2 (انظر الصور للمخطط). يسمح لك بتشغيل مشاريعك الصغيرة أو ببساطة باستقبال إدخال إضافي من المستخدم.\n\nالحمل الاسمي: DC 30V 0.1A\n\nالعمر: 10000 دورة",
+          "meta_title": "مفتاح مزدوج 8x8mm 6 أرجل",
+          "meta_description": "مفتاح مزدوج 8 × 8mm، 6 أرجل، حمل DC 30V 0.1A، عمر 10000 دورة.",
+          "meta_keywords": "مفتاح مزدوج، مفتاح، إلكترونيات"
+        },
+        "en": {
+          "name": "Double Switch 8x8mm 6 Pins",
+          "short_description": "Double 8 x 8 mm switch, 6 pins (common, normally open contact, normally closed contact) × 2 (see the images for the diagram). It lets you power your small projects or simply receive an extra user input.\n\nRated load: DC 30 V 0.1 A\n\nLife: 10,000 cycles",
+          "description": "Double Switch 8x8mm 6 Pins\n\nDouble 8 x 8 mm switch, 6 pins (common, normally open contact, normally closed contact) × 2 (see the images for the diagram). It lets you power your small projects or simply receive an extra user input.\n\nRated load: DC 30 V 0.1 A\n\nLife: 10,000 cycles",
+          "meta_title": "Double Switch 8x8mm 6 Pins",
+          "meta_description": "Double 8 x 8 mm switch, 6 pins, DC 30 V 0.1 A rated load, 10,000-cycle life.",
+          "meta_keywords": "double switch, switch, electronics"
+        },
+        "fr": {
+          "name": "Interrupteur double 8x8mm 6 broches",
+          "short_description": "Interrupteur double 8 x 8 mm, 6 broches (commun, contact normalement ouvert, contact normalement fermé) × 2 (voir les images pour le schéma). Il vous permettra de mettre sous tension vos petits projets ou tout simplement de recevoir une entrée utilisateur supplémentaire.\n\nCharge nominale : DC 30 V 0.1 A\n\nDurée de vie : 10 000 cycles",
+          "description": "Interrupteur double 8x8mm 6 broches\n\nInterrupteur double 8 x 8 mm, 6 broches (commun, contact normalement ouvert, contact normalement fermé) × 2 (voir les images pour le schéma). Il vous permettra de mettre sous tension vos petits projets ou tout simplement de recevoir une entrée utilisateur supplémentaire.\n\nCharge nominale : DC 30 V 0.1 A\n\nDurée de vie : 10 000 cycles",
+          "meta_title": "Interrupteur double 8x8mm 6 broches",
+          "meta_description": "Interrupteur double 8 x 8 mm, 6 broches, charge DC 30 V 0.1 A, durée de vie 10 000 cycles.",
+          "meta_keywords": "interrupteur double, switch, interrupteur, électronique"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مفتاح تبديل موضعين MTS-102 6 أمبير، بثلاثة أطراف، لتشغيل مشاريعك الصغيرة وإيقافها أو تبديل دارة بين حالتين بحركة واحدة للذراع.\n\nمفتاح تبديل كلاسيكي قوي يناسب لوحات التحكم والأجهزة اليدوية والمشاريع الإلكترونية، مع تماس موثوق وعمر طويل في الاستعمال اليومي.\n\nالمواصفات:\n- الموديل: MTS-102\n- المواضع: موضعان\n- عدد الأطراف: 3\n- الحمل الاسمي: 125 فولط متردد 6 أمبير، 250 فولط متردد 3 أمبير\n- مقاومة التماس: 0.05 أوم أو أقل\n- الأبعاد: 33 × 13 × 8 مم\n- العمر: 100,000 دورة",
+          "meta_description": "مفتاح تبديل موضعين MTS-102 6 أمبير، 3 أطراف، 125 فولط متردد 6 أمبير، عمر 100,000 دورة، للوحات التحكم والمشاريع الإلكترونية.",
+          "meta_keywords": "مفتاح تبديل, MTS-102, مفتاح موضعين, مفتاح ذراع, مفتاح 6 أمبير",
+          "meta_title": "مفتاح تبديل موضعين MTS-102 6 أمبير – 3 أطراف",
+          "name": "مفتاح تبديل موضعين MTS-102 6 أمبير",
+          "short_description": "مفتاح تبديل موضعين MTS-102 6 أمبير بثلاثة أطراف، لتشغيل مشاريعك وإيقافها أو تبديل دارة بين حالتين بسهولة."
+        },
+        "en": {
+          "description": "MTS-102 2-position toggle switch, 6A, with 3 pins, to switch your small projects on and off or toggle a circuit between two states with a single flick of the lever.\n\nA sturdy classic toggle switch suited to control panels, handheld devices and electronic projects, with reliable contacts and a long life in daily use.\n\nSpecifications:\n- Model: MTS-102\n- Positions: 2\n- Pins: 3\n- Rated load: AC 125V 6A, AC 250V 3A\n- Contact resistance: 0.05 ohm or less\n- Dimensions: 33 x 13 x 8 mm\n- Life: 100,000 cycles",
+          "meta_description": "MTS-102 2-position toggle switch, 6A, 3 pins, AC 125V 6A, 100,000-cycle life, for control panels and electronic projects.",
+          "meta_keywords": "toggle switch, MTS-102, 2 position switch, lever switch, 6A switch",
+          "meta_title": "MTS-102 2-Position Toggle Switch 6A – 3 Pins",
+          "name": "MTS-102 2-Position Toggle Switch 6A",
+          "short_description": "MTS-102 2-position toggle switch, 6A, with 3 pins, to switch your projects on and off or toggle a circuit between two states with ease."
+        },
+        "fr": {
+          "description": "Interrupteur à bascule 2 positions MTS-102 6A, à 3 broches, pour allumer et éteindre vos petits projets ou basculer un circuit entre deux états d'un seul geste du levier.\n\nUn interrupteur à bascule classique et robuste, adapté aux tableaux de commande, aux appareils portatifs et aux projets électroniques, avec des contacts fiables et une longue durée de vie en usage quotidien.\n\nCaractéristiques :\n- Modèle : MTS-102\n- Positions : 2\n- Broches : 3\n- Charge nominale : AC 125V 6A, AC 250V 3A\n- Résistance de contact : 0,05 ohm ou moins\n- Dimensions : 33 x 13 x 8 mm\n- Durée de vie : 100 000 cycles",
+          "meta_description": "Interrupteur à bascule 2 positions MTS-102 6A, 3 broches, AC 125V 6A, 100 000 cycles, pour tableaux de commande et projets électroniques.",
+          "meta_keywords": "interrupteur bascule, MTS-102, interrupteur 2 positions, interrupteur levier, interrupteur 6A",
+          "meta_title": "Interrupteur à bascule 2 positions MTS-102 6A – 3 broches",
+          "name": "Interrupteur à bascule 2 positions MTS-102 6A",
+          "short_description": "Interrupteur à bascule 2 positions MTS-102 6A, 3 broches, pour allumer et éteindre vos projets ou basculer un circuit entre deux états en un geste."
+        }
+      },
+      "microplanet_id": 3315,
+      "sku": "microplanet-3315"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مفتاح تبديل 3 مواضع MTS-103 6 أمبير، بثلاثة أطراف، لتبديل دارة بين ثلاثة أوضاع أو إيقافها من الموضع الوسط، بحركة واحدة للذراع.\n\nمفتاح تبديل عملي للوحات التحكم والأجهزة اليدوية والمشاريع الإلكترونية، يمنحك تحكما إضافيا مقارنة بمفتاح الموضعين، مع تماس موثوق وعمر طويل.\n\nالمواصفات:\n- الموديل: MTS-103\n- المواضع: 3\n- عدد الأطراف: 3\n- الحمل الاسمي: 125 فولط متردد 6 أمبير، 250 فولط متردد 3 أمبير\n- مقاومة التماس: 0.05 أوم أو أقل\n- الأبعاد: 33 × 13 × 8 مم\n- العمر: 100,000 دورة",
+          "meta_description": "مفتاح تبديل 3 مواضع MTS-103 6 أمبير، 3 أطراف، 125 فولط متردد 6 أمبير، عمر 100,000 دورة، للوحات التحكم والمشاريع الإلكترونية.",
+          "meta_keywords": "مفتاح تبديل, MTS-103, مفتاح 3 مواضع, مفتاح ذراع, مفتاح 6 أمبير",
+          "meta_title": "مفتاح تبديل 3 مواضع MTS-103 6 أمبير – 3 أطراف",
+          "name": "مفتاح تبديل 3 مواضع MTS-103 6 أمبير",
+          "short_description": "مفتاح تبديل 3 مواضع MTS-103 6 أمبير بثلاثة أطراف، لتبديل دارة بين ثلاثة أوضاع أو إيقافها من الوسط بسهولة."
+        },
+        "en": {
+          "description": "MTS-103 3-position toggle switch, 6A, with 3 pins, to switch a circuit between three positions or stop it in the centre position, with a single flick of the lever.\n\nA practical toggle switch for control panels, handheld devices and electronic projects, giving you extra control compared with a standard on/off switch, with reliable contacts and a long life.\n\nSpecifications:\n- Model: MTS-103\n- Positions: 3\n- Pins: 3\n- Rated load: AC 125V 6A, AC 250V 3A\n- Contact resistance: 0.05 ohm or less\n- Dimensions: 33 x 13 x 8 mm\n- Life: 100,000 cycles",
+          "meta_description": "MTS-103 3-position toggle switch, 6A, 3 pins, AC 125V 6A, 100,000-cycle life, for control panels and electronic projects.",
+          "meta_keywords": "toggle switch, MTS-103, 3 position switch, lever switch, 6A switch",
+          "meta_title": "MTS-103 3-Position Toggle Switch 6A – 3 Pins",
+          "name": "MTS-103 3-Position Toggle Switch 6A",
+          "short_description": "MTS-103 3-position toggle switch, 6A, with 3 pins, to switch a circuit between three positions or stop it in the middle with ease."
+        },
+        "fr": {
+          "description": "Interrupteur à bascule 3 positions MTS-103 6A, à 3 broches, pour basculer un circuit entre trois positions ou l'arrêter en position centrale, d'un seul geste du levier.\n\nUn interrupteur à bascule pratique pour les tableaux de commande, les appareils portatifs et les projets électroniques, qui offre un contrôle supplémentaire par rapport à un interrupteur marche/arrêt standard, avec des contacts fiables et une longue durée de vie.\n\nCaractéristiques :\n- Modèle : MTS-103\n- Positions : 3\n- Broches : 3\n- Charge nominale : AC 125V 6A, AC 250V 3A\n- Résistance de contact : 0,05 ohm ou moins\n- Dimensions : 33 x 13 x 8 mm\n- Durée de vie : 100 000 cycles",
+          "meta_description": "Interrupteur à bascule 3 positions MTS-103 6A, 3 broches, AC 125V 6A, 100 000 cycles, pour tableaux de commande et projets électroniques.",
+          "meta_keywords": "interrupteur bascule, MTS-103, interrupteur 3 positions, interrupteur levier, interrupteur 6A",
+          "meta_title": "Interrupteur à bascule 3 positions MTS-103 6A – 3 broches",
+          "name": "Interrupteur à bascule 3 positions MTS-103 6A",
+          "short_description": "Interrupteur à bascule 3 positions MTS-103 6A, 3 broches, pour basculer un circuit entre trois positions ou l'arrêter au centre en un geste."
+        }
+      },
+      "microplanet_id": 7211,
+      "sku": "microplanet-7211"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مفتاح مزدوج 3 مواضع MTS-203 6 أمبير، بستة أطراف، للتحكم في دائرتين مستقلتين معا من ذراع واحد، مع تبديل كل دائرة بين ثلاثة أوضاع.\n\nحل مدمج وعملي للوحات التحكم والأجهزة التي تحتاج إلى تبديل دائرتين في نفس الوقت، مع تماس موثوق وتركيب بقطر 6 مم.\n\nالمواصفات:\n- الموديل: MTS-203\n- النوع: مفتاح مزدوج 3 مواضع\n- عدد الأطراف: 6\n- الحمل الاسمي: 125 فولط متردد 6 أمبير، 250 فولط متردد 3 أمبير\n- قطر التركيب: 6 مم\n- مقاومة التماس: 0.05 أوم أو أقل\n- العمر: 10,000 دورة",
+          "meta_description": "مفتاح مزدوج 3 مواضع MTS-203 6 أمبير، 6 أطراف، للتحكم في دائرتين مستقلتين من ذراع واحد، 125 فولط متردد 6 أمبير.",
+          "meta_keywords": "مفتاح مزدوج, MTS-203, مفتاح 3 مواضع, مفتاح ذراع مزدوج, مفتاح 6 أمبير",
+          "meta_title": "مفتاح مزدوج 3 مواضع MTS-203 6 أمبير – 6 أطراف",
+          "name": "مفتاح مزدوج 3 مواضع MTS-203 6 أمبير",
+          "short_description": "مفتاح مزدوج 3 مواضع MTS-203 6 أمبير بستة أطراف، للتحكم في دائرتين مستقلتين معا من ذراع واحد."
+        },
+        "en": {
+          "description": "MTS-203 double 3-position toggle switch, 6A, with 6 pins, to control two independent circuits together from a single lever, switching each circuit between three positions.\n\nA compact, practical solution for control panels and devices that need to switch two circuits at the same time, with reliable contacts and a 6 mm mounting diameter.\n\nSpecifications:\n- Model: MTS-203\n- Type: double 3-position toggle switch\n- Pins: 6\n- Rated load: AC 125V 6A, AC 250V 3A\n- Mounting diameter: 6 mm\n- Contact resistance: 0.05 ohm or less\n- Life: 10,000 cycles",
+          "meta_description": "MTS-203 double 3-position toggle switch, 6A, 6 pins, controls two independent circuits from one lever, AC 125V 6A.",
+          "meta_keywords": "double toggle switch, MTS-203, 3 position switch, double lever switch, 6A switch",
+          "meta_title": "MTS-203 Double 3-Position Toggle Switch 6A – 6 Pins",
+          "name": "MTS-203 Double 3-Position Toggle Switch 6A",
+          "short_description": "MTS-203 double 3-position toggle switch, 6A, with 6 pins, to control two independent circuits together from a single lever."
+        },
+        "fr": {
+          "description": "Interrupteur double 3 positions MTS-203 6A, à 6 broches, pour commander deux circuits indépendants ensemble avec un seul levier, en basculant chaque circuit entre trois positions.\n\nUne solution compacte et pratique pour les tableaux de commande et les appareils qui doivent commuter deux circuits en même temps, avec des contacts fiables et un diamètre de montage de 6 mm.\n\nCaractéristiques :\n- Modèle : MTS-203\n- Type : interrupteur double 3 positions\n- Broches : 6\n- Charge nominale : AC 125V 6A, AC 250V 3A\n- Diamètre de montage : 6 mm\n- Résistance de contact : 0,05 ohm ou moins\n- Durée de vie : 10 000 cycles",
+          "meta_description": "Interrupteur double 3 positions MTS-203 6A, 6 broches, commande deux circuits indépendants avec un seul levier, AC 125V 6A.",
+          "meta_keywords": "interrupteur double, MTS-203, interrupteur 3 positions, interrupteur levier double, interrupteur 6A",
+          "meta_title": "Interrupteur double 3 positions MTS-203 6A – 6 broches",
+          "name": "Interrupteur double 3 positions MTS-203 6A",
+          "short_description": "Interrupteur double 3 positions MTS-203 6A, 6 broches, pour commander deux circuits indépendants ensemble avec un seul levier."
+        }
+      },
+      "microplanet_id": 35014,
+      "sku": "microplanet-35014"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مفتاح تبديل 3 مواضع KCD1 6 أمبير 250 فولط، بثلاثة أطراف، لتبديل دارة بين ثلاثة أوضاع أو إيقافها من الموضع الوسط بحركة واحدة للذراع.\n\nمفتاح تبديل قوي يناسب لوحات التحكم والأجهزة الكهربائية والمشاريع الإلكترونية، مع تماس موثوق وعمر طويل في الاستعمال المتكرر.\n\nالمواصفات:\n- الموديل: KCD1\n- المواضع: 3\n- عدد الأطراف: 3\n- الحمل الاسمي: 250 فولط متردد 6 أمبير، 125 فولط متردد 10 أمبير\n- مقاومة التماس: 0.05 أوم أو أقل\n- العمر: 100,000 دورة",
+          "meta_description": "مفتاح تبديل 3 مواضع KCD1 6 أمبير 250 فولط، 3 أطراف، 250 فولط متردد 6 أمبير، عمر 100,000 دورة، للوحات التحكم والمشاريع الإلكترونية.",
+          "meta_keywords": "مفتاح تبديل, KCD1, مفتاح 3 مواضع, مفتاح ذراع, مفتاح 6 أمبير",
+          "meta_title": "مفتاح تبديل 3 مواضع KCD1 6 أمبير 250 فولط – 3 أطراف",
+          "name": "مفتاح تبديل 3 مواضع KCD1 6 أمبير 250 فولط",
+          "short_description": "مفتاح تبديل 3 مواضع KCD1 6 أمبير 250 فولط بثلاثة أطراف، لتبديل دارة بين ثلاثة أوضاع أو إيقافها من الوسط."
+        },
+        "en": {
+          "description": "KCD1 3-position toggle switch, 6A 250V, with 3 pins, to switch a circuit between three positions or stop it in the centre position with a single flick of the lever.\n\nA sturdy toggle switch suited to control panels, electrical appliances and electronic projects, with reliable contacts and a long life in repeated use.\n\nSpecifications:\n- Model: KCD1\n- Positions: 3\n- Pins: 3\n- Rated load: AC 250V 6A, AC 125V 10A\n- Contact resistance: 0.05 ohm or less\n- Life: 100,000 cycles",
+          "meta_description": "KCD1 3-position toggle switch, 6A 250V, 3 pins, AC 250V 6A, 100,000-cycle life, for control panels and electronic projects.",
+          "meta_keywords": "toggle switch, KCD1, 3 position switch, lever switch, 6A switch",
+          "meta_title": "KCD1 3-Position Toggle Switch 6A 250V – 3 Pins",
+          "name": "KCD1 3-Position Toggle Switch 6A 250V",
+          "short_description": "KCD1 3-position toggle switch, 6A 250V, with 3 pins, to switch a circuit between three positions or stop it in the middle."
+        },
+        "fr": {
+          "description": "Interrupteur à bascule 3 positions KCD1 6A 250V, à 3 broches, pour basculer un circuit entre trois positions ou l'arrêter en position centrale, d'un seul geste du levier.\n\nUn interrupteur à bascule robuste, adapté aux tableaux de commande, aux appareils électriques et aux projets électroniques, avec des contacts fiables et une longue durée de vie en usage répété.\n\nCaractéristiques :\n- Modèle : KCD1\n- Positions : 3\n- Broches : 3\n- Charge nominale : AC 250V 6A, AC 125V 10A\n- Résistance de contact : 0,05 ohm ou moins\n- Durée de vie : 100 000 cycles",
+          "meta_description": "Interrupteur à bascule 3 positions KCD1 6A 250V, 3 broches, AC 250V 6A, 100 000 cycles, pour tableaux de commande et projets électroniques.",
+          "meta_keywords": "interrupteur bascule, KCD1, interrupteur 3 positions, interrupteur levier, interrupteur 6A",
+          "meta_title": "Interrupteur à bascule 3 positions KCD1 6A 250V – 3 broches",
+          "name": "Interrupteur à bascule 3 positions KCD1 6A 250V",
+          "short_description": "Interrupteur à bascule 3 positions KCD1 6A 250V, 3 broches, pour basculer un circuit entre trois positions ou l'arrêter au centre."
+        }
+      },
+      "microplanet_id": 3316,
+      "sku": "microplanet-3316"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مفتاح تشغيل وإيقاف ON/OFF 6 أمبير 250 فولط، بموضعين وطرفين، لتشغيل مشاريعك الصغيرة وإيقافها بضغطة بسيطة وواضحة.\n\nمفتاح بسيط وموثوق للوحات التحكم والأجهزة اليدوية والمشاريع الإلكترونية، يقطع الدارة أو يوصلها بحركة واحدة، مع تماس قوي وعمر طويل.\n\nالمواصفات:\n- النوع: مفتاح تشغيل وإيقاف\n- المواضع: موضعان\n- عدد الأطراف: 2\n- الحمل الاسمي: 250 فولط متردد 6 أمبير، 125 فولط متردد 10 أمبير\n- مقاومة التماس: 0.05 أوم أو أقل\n- العمر: 100,000 دورة",
+          "meta_description": "مفتاح تشغيل وإيقاف ON/OFF 6 أمبير 250 فولط، موضعان وطرفان، 250 فولط متردد 6 أمبير، عمر 100,000 دورة، للوحات التحكم والمشاريع الإلكترونية.",
+          "meta_keywords": "مفتاح تشغيل وإيقاف, مفتاح ON OFF, مفتاح طرفين, مفتاح 6 أمبير, مفتاح أردوينو",
+          "meta_title": "مفتاح تشغيل وإيقاف ON/OFF 6 أمبير 250 فولط – طرفان",
+          "name": "مفتاح تشغيل وإيقاف ON/OFF بطرفين 6 أمبير 250 فولط",
+          "short_description": "مفتاح تشغيل وإيقاف ON/OFF 6 أمبير 250 فولط بطرفين وموضعين، لتشغيل مشاريعك وإيقافها بضغطة بسيطة."
+        },
+        "en": {
+          "description": "ON/OFF switch, 6A 250V, with 2 positions and 2 pins, to switch your small projects on and off with a simple, clear press.\n\nA simple, reliable switch for control panels, handheld devices and electronic projects, making or breaking the circuit in a single movement, with sturdy contacts and a long life.\n\nSpecifications:\n- Type: ON/OFF switch\n- Positions: 2\n- Pins: 2\n- Rated load: AC 250V 6A, AC 125V 10A\n- Contact resistance: 0.05 ohm or less\n- Life: 100,000 cycles",
+          "meta_description": "ON/OFF switch, 6A 250V, 2 positions and 2 pins, AC 250V 6A, 100,000-cycle life, for control panels and electronic projects.",
+          "meta_keywords": "on off switch, ON OFF switch, 2 pin switch, 6A switch, Arduino switch",
+          "meta_title": "ON/OFF Switch 2 Pins 6A 250V",
+          "name": "ON/OFF Switch 2 Pins 6A 250V",
+          "short_description": "ON/OFF switch, 6A 250V, with 2 pins and 2 positions, to switch your projects on and off with a simple press."
+        },
+        "fr": {
+          "description": "Interrupteur ON/OFF 6A 250V, à 2 positions et 2 broches, pour allumer et éteindre vos petits projets d'une simple pression bien nette.\n\nUn interrupteur simple et fiable pour les tableaux de commande, les appareils portatifs et les projets électroniques, qui ouvre ou ferme le circuit en un seul geste, avec des contacts robustes et une longue durée de vie.\n\nCaractéristiques :\n- Type : interrupteur ON/OFF\n- Positions : 2\n- Broches : 2\n- Charge nominale : AC 250V 6A, AC 125V 10A\n- Résistance de contact : 0,05 ohm ou moins\n- Durée de vie : 100 000 cycles",
+          "meta_description": "Interrupteur ON/OFF 6A 250V, 2 positions et 2 broches, AC 250V 6A, 100 000 cycles, pour tableaux de commande et projets électroniques.",
+          "meta_keywords": "interrupteur ON OFF, interrupteur marche arrêt, interrupteur 2 broches, interrupteur 6A, interrupteur Arduino",
+          "meta_title": "Interrupteur ON/OFF 2 broches 6A 250V",
+          "name": "Interrupteur ON/OFF 2 broches 6A 250V",
+          "short_description": "Interrupteur ON/OFF 6A 250V, 2 positions et 2 broches, pour allumer et éteindre vos projets d'une simple pression."
+        }
+      },
+      "microplanet_id": 3319,
+      "sku": "microplanet-3319"
+    },
+    {
+      "sku": "microplanet-3320",
+      "microplanet_id": 3320,
+      "locales": {
+        "ar": {
+          "name": "مفتاح DIP 1-10 Bit",
+          "short_description": "مفتاح DIP من 1 إلى 10 بت، متوافق مع أرجل 2.54mm.",
+          "description": "مفتاح DIP 1-10 Bit\n\nمفتاح DIP من 1 إلى 10 بت، متوافق مع أرجل 2.54mm.",
+          "meta_title": "مفتاح DIP 1-10 Bit",
+          "meta_description": "مفتاح DIP من 1 إلى 10 بت، متوافق مع أرجل 2.54mm.",
+          "meta_keywords": "مفتاح DIP، مفتاح، إلكترونيات"
+        },
+        "en": {
+          "name": "DIP Switch 1-10 Bit",
+          "short_description": "DIP switch from 1 to 10 bits, compatible with 2.54 mm pins.",
+          "description": "DIP Switch 1-10 Bit\n\nDIP switch from 1 to 10 bits, compatible with 2.54 mm pins.",
+          "meta_title": "DIP Switch 1-10 Bit",
+          "meta_description": "DIP switch from 1 to 10 bits, compatible with 2.54 mm pins.",
+          "meta_keywords": "DIP switch, switch, electronics"
+        },
+        "fr": {
+          "name": "Interrupteur DIP 1-10 Bit",
+          "short_description": "Interrupteur DIP de 1 à 10 bits, compatible avec les broches 2.54 mm.",
+          "description": "Interrupteur DIP 1-10 Bit\n\nInterrupteur DIP de 1 à 10 bits, compatible avec les broches 2.54 mm.",
+          "meta_title": "Interrupteur DIP 1-10 Bit",
+          "meta_description": "Interrupteur DIP de 1 à 10 bits, compatible avec les broches 2.54 mm.",
+          "meta_keywords": "interrupteur DIP, switch DIP, interrupteur, électronique"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "زر ضغط بقفل 16 مم من الفولاذ المقاوم للصدأ 304، يجمع بين تماس بقفل ذاتي وحلقة LED ملونة 360 درجة بالأحمر أو الأزرق أو الأخضر، تعمل على 9-30 فولط مستمر. مصنف IP65 في الواجهة، فيقاوم الغبار ورذاذ الماء، ويأتي مع كابل جاهز وموصل أنثى لتركيب سريع.\n\nمناسب للوحات التحكم الصناعية والبحرية، وتشغيل وإيقاف المحركات والمضخات ومصادر الطاقة، والمركبات والقوارب، والأتمتة المنزلية والصناعية، ولوحات التوزيع.\n\nالمواصفات:\n- قطر الثقب: 16 مم\n- النوع: بقفل ذاتي\n- LED: حلقة 360 درجة بالأحمر أو الأزرق أو الأخضر، 9-30 فولط مستمر\n- تيار التماس: 3 أمبير عند 250 فولط متردد\n- مقاومة التماس: أقل من 20 ملي أوم\n- جهد العزل: 2000 فولط متردد لمدة دقيقة\n- قوة التبديل: 500 غرام\n- العمر الميكانيكي: أكثر من 500,000 دورة\n- الحماية: IP65 في الواجهة\n- المادة: فولاذ مقاوم للصدأ 304 مصقول\n- درجة الحرارة: من -20 إلى +55 درجة مئوية\n- التوصيل: كابل 2 متر بأربعة موصلات، وموصل أنثى M12 بأربعة أطراف\n- أطراف الموصل: 1 يساوي LED الموجب 9-30 فولط، 2 يساوي أرضي LED، 3 يساوي التماس المشترك، 4 يساوي التماس المفتوح عادة\n- الاستعمال: غذِّ طرف LED الموجب بجهد 9-30 فولط مستمر، واستعمل التماس المشترك والمفتوح عادة لقيادة الحمل بحد أقصى 3 أمبير",
+          "meta_description": "زر ضغط بقفل 16 مم من الفولاذ المقاوم للصدأ 304 مع حلقة LED ملونة 9-30 فولط، IP65، عمر أكثر من 500,000 دورة، مع كابل وموصل M12، للوحات التحكم الصناعية والبحرية.",
+          "meta_keywords": "زر ضغط بقفل, زر 16 مم, زر LED, زر فولاذ مقاوم للصدأ, زر IP65",
+          "meta_title": "زر ضغط بقفل 16 مم مع LED 9-30 فولط – IP65 – فولاذ مقاوم للصدأ",
+          "name": "زر ضغط بقفل 16 مم مع LED 9-30 فولط",
+          "short_description": "زر ضغط بقفل 16 مم من الفولاذ المقاوم للصدأ 304 مع حلقة LED ملونة تعمل على 9-30 فولط مستمر، مقاوم للماء والغبار IP65، مع كابل جاهز وموصل M12."
+        },
+        "en": {
+          "description": "16mm latching push button in 304 stainless steel, combining a self-locking contact with a 360-degree coloured LED ring in red, blue or green, running on 9-30V DC. Rated IP65 on the face, it resists dust and water spray, and comes with a pre-wired cable and a female connector for fast installation.\n\nSuited to industrial and marine control panels, starting and stopping motors, pumps and power supplies, utility vehicles, boats and off-road vehicles, demanding office automation and home automation, and dashboards and distribution boards.\n\nSpecifications:\n- Mounting hole: 16 mm\n- Type: self-locking (latching)\n- LED: 360-degree ring in red, blue or green, 9-30V DC\n- Contact current: 3A at 250V AC\n- Contact resistance: less than 20 milliohm\n- Insulation voltage: 2,000V AC for 1 minute\n- Switching force: 500 g\n- Mechanical life: more than 500,000 cycles\n- Protection: IP65 on the face\n- Material: brushed 304 stainless steel\n- Temperature: -20 to +55 degrees Celsius\n- Wiring: 2 m pre-wired cable with 4 conductors, female M12 4-pin connector\n- Connector pins: 1 equals LED positive 9-30V, 2 equals LED ground, 3 equals common contact, 4 equals normally open contact\n- Use: feed the LED positive lead with 9-30V DC, and use the common and normally open contacts to drive your load up to 3A maximum",
+          "meta_description": "16mm latching push button in 304 stainless steel with coloured LED ring 9-30V DC, IP65, over 500,000-cycle life, with cable and M12 connector, for industrial and marine panels.",
+          "meta_keywords": "latching push button, 16mm push button, LED push button, stainless steel button, IP65 button",
+          "meta_title": "16mm Latching Push Button with LED 9-30V – IP65 – Stainless Steel",
+          "name": "16mm Latching Push Button with LED Ring 9-30V",
+          "short_description": "16mm latching push button in 304 stainless steel with a coloured LED ring running on 9-30V DC, IP65 rated, supplied with a pre-wired cable and M12 connector."
+        },
+        "fr": {
+          "description": "Bouton-poussoir à verrouillage 16 mm en acier inoxydable 304, qui combine un contact autobloquant et un anneau LED coloré à 360 degrés en rouge, bleu ou vert, fonctionnant en 9-30 V DC. Classé IP65 en face avant, il résiste à la poussière et aux projections d'eau, et il est livré avec son câble pré-câblé et sa prise femelle pour un branchement rapide.\n\nAdapté aux panneaux de commande industriels et marins, au démarrage et à l'arrêt des moteurs, pompes et alimentations, aux véhicules utilitaires, bateaux et véhicules tout-terrain, à l'automatisation exigeante et à la domotique, ainsi qu'aux tableaux de bord et tableaux de distribution.\n\nCaractéristiques :\n- Diamètre de perçage : 16 mm\n- Type : autobloquant\n- LED : anneau 360 degrés en rouge, bleu ou vert, 9-30 V DC\n- Courant de contact : 3 A sous 250 V AC\n- Résistance de contact : moins de 20 milliohms\n- Tension d'isolement : 2 000 V AC pendant 1 minute\n- Force de commutation : 500 g\n- Durabilité mécanique : plus de 500 000 cycles\n- Indice de protection : IP65 en face avant\n- Matériau : inox 304 brossé\n- Température : de -20 à +55 degrés Celsius\n- Câblage : câble pré-câblé de 2 m à 4 conducteurs, prise femelle M12 à 4 broches\n- Broches de la prise : 1 égale LED positive 9-30 V, 2 égale masse LED, 3 égale contact commun, 4 égale contact normalement ouvert\n- Usage : alimentez le fil LED positive en 9-30 V DC, et utilisez le commun et le normalement ouvert pour piloter votre charge, 3 A maximum",
+          "meta_description": "Bouton-poussoir à verrouillage 16 mm en inox 304 avec anneau LED coloré 9-30 V DC, IP65, plus de 500 000 cycles, avec câble et connecteur M12, pour panneaux industriels et marins.",
+          "meta_keywords": "bouton poussoir verrouillage, bouton 16 mm, bouton LED, bouton inox, bouton IP65",
+          "meta_title": "Bouton-poussoir à verrouillage 16 mm avec LED 9-30 V – IP65 – inox",
+          "name": "Bouton-poussoir à verrouillage 16 mm avec LED 9-30 V",
+          "short_description": "Bouton-poussoir à verrouillage 16 mm en acier inoxydable 304 avec anneau LED coloré fonctionnant en 9-30 V DC, classé IP65, livré avec câble pré-câblé et connecteur M12."
+        }
+      },
+      "microplanet_id": 42151,
+      "sku": "microplanet-42151"
+    },
+    {
+      "sku": "microplanet-50609",
+      "microplanet_id": 50609,
+      "locales": {
+        "ar": {
+          "name": "زر ضغط بقفل 16 مم مع LED 220 فولط تيار متردد",
+          "short_description": "زر ضغط 16 مم من الستانلس ستيل 304 بقفل ذاتي وحلقة LED ملونة (أحمر أو أزرق أو أخضر) تعمل بتيار متردد 220 فولط، ومقاوم للغبار ورذاذ الماء IP65.",
+          "description": "زر ضغط بقفل 16 مم مع LED 220 فولط تيار متردد\n\nيجمع هذا الزر المصنوع من الستانلس ستيل 304 بين تماس بقفل ذاتي (يبقى مضغوطا حتى تضغط عليه مرة أخرى) وحلقة LED ملونة بزاوية 360 درجة (أحمر أو أزرق أو أخضر) تعمل بتيار متردد 220 فولط. وجهه مصنف IP65 فيقاوم الغبار ورذاذ الماء، ويأتي مع كابل موصول مسبقا ومقبس أنثى لتركيب سريع.\n\nالمواصفات:\n- قطر الثقب: 16 مم\n- النوع: بقفل ذاتي\n- LED مدمجة: حلقة 360 درجة (أحمر أو أزرق أو أخضر)، 220 فولط تيار متردد\n- تيار التماس: 3 أمبير عند 250 فولط تيار متردد\n- مقاومة التماس: أقل من 20 ملي أوم\n- جهد العزل: 2000 فولط تيار متردد لمدة دقيقة واحدة\n- قوة التبديل: 500 غرام\n- العمر الميكانيكي: أكثر من 500000 دورة\n- درجة الحماية: IP65 للوجه\n- المادة: ستانلس ستيل 304 مصقول\n- درجة حرارة العمل: من -20 إلى +55 درجة مئوية\n\nالاستعمالات:\n- لوحات التحكم الصناعية والبحرية\n- تشغيل وإيقاف المحركات والمضخات ومصادر الطاقة\n- المركبات الخدمية والقوارب ومركبات الطرق الوعرة\n- الأتمتة المكتبية والمنزل الذكي\n- لوحات العدادات ولوحات التوزيع",
+          "meta_title": "زر ضغط بقفل 16 مم مع LED 220 فولط – ستانلس ستيل IP65",
+          "meta_description": "زر ضغط 16 مم بقفل ذاتي من الستانلس ستيل 304 مع حلقة LED ملونة 220 فولط تيار متردد، مقاوم IP65، عمر يتجاوز 500000 دورة، للوحات التحكم الصناعية والبحرية.",
+          "meta_keywords": "زر ضغط, زر بقفل, زر 16 مم, زر LED 220 فولط, ستانلس ستيل"
+        },
+        "en": {
+          "name": "16 mm Latching Push Button with LED 220V AC",
+          "short_description": "16 mm stainless steel 304 latching push button with a coloured LED ring (red, blue or green) running on 220V AC, dust and splash resistant to IP65.",
+          "description": "16 mm Latching Push Button with LED 220V AC\n\nThis 16 mm push button in 304 stainless steel combines a latching (self-locking) contact with a coloured 360 degree LED ring (red, blue or green) running on 220V AC. Rated IP65, it resists dust and water splashes, and it comes with a pre-wired cable and a female connector for fast connection.\n\nSpecifications:\n- Drilling diameter: 16 mm\n- Type: latching (self-locking)\n- Built-in LED: 360 degree ring (red, blue or green), 220V AC\n- Contact current: 3 A at 250 V AC\n- Contact resistance: under 20 mOhm\n- Insulation voltage: 2,000 V AC for 1 minute\n- Switching force: 500 g\n- Mechanical life: over 500,000 cycles\n- Protection rating: IP65 (face)\n- Material: brushed 304 stainless steel\n- Temperature: -20 deg C to +55 deg C\n\nTypical applications:\n- Industrial and marine control panels\n- Motor, pump and power supply start and stop\n- Utility vehicles, boats and off-road vehicles\n- Demanding office automation and home automation\n- Dashboards and distribution boards",
+          "meta_title": "16 mm Latching Push Button with LED 220V AC – Stainless Steel IP65",
+          "meta_description": "16 mm stainless steel 304 latching push button with coloured LED ring on 220V AC, IP65 rated, over 500,000 cycles, for industrial and marine control panels.",
+          "meta_keywords": "push button, latching button, 16 mm button, LED button 220V, stainless steel button"
+        },
+        "fr": {
+          "name": "Bouton Poussoir à Verrouillage 16 mm avec LED 220 V AC",
+          "short_description": "Bouton poussoir 16 mm en acier inoxydable 304 à verrouillage, avec anneau LED coloré (rouge, bleu ou vert) fonctionnant sous 220 V AC, étanche IP65.",
+          "description": "Bouton Poussoir à Verrouillage 16 mm avec LED 220 V AC\n\nCe bouton poussoir 16 mm en acier inoxydable 304 combine un contact à verrouillage (il reste enfoncé jusqu'à une nouvelle pression) et un anneau LED coloré à 360 degrés (rouge, bleu ou vert) fonctionnant sous 220 V AC. Classé IP65, il résiste à la poussière et aux projections d'eau, et il est livré avec son câble pré-câblé et sa prise femelle pour un branchement rapide.\n\nCaractéristiques techniques :\n- Diamètre de perçage : 16 mm\n- Type : à verrouillage\n- LED intégrée : anneau 360 degrés (rouge, bleu ou vert), 220 V AC\n- Courant de contact : 3 A sous 250 V AC\n- Résistance de contact : moins de 20 mOhm\n- Tension d'isolation : 2 000 V AC pendant 1 minute\n- Force de commutation : 500 g\n- Durabilité mécanique : plus de 500 000 cycles\n- Indice de protection : IP65 (face)\n- Matériau : inox 304 brossé\n- Température : de -20 à +55 degrés C\n\nApplications typiques :\n- Panneaux de commande industriels et marins\n- Démarrage et arrêt de moteurs, pompes et alimentations\n- Véhicules utilitaires, bateaux et véhicules tout-terrain\n- Automatisation bureautique et domotique exigeante\n- Tableaux de bord et tableaux de distribution",
+          "meta_title": "Bouton Poussoir à Verrouillage 16 mm LED 220 V AC – Inox IP65",
+          "meta_description": "Bouton poussoir 16 mm à verrouillage en inox 304 avec anneau LED coloré sous 220 V AC, étanche IP65, plus de 500 000 cycles, pour panneaux de commande industriels et marins.",
+          "meta_keywords": "bouton poussoir, bouton à verrouillage, bouton 16 mm, bouton LED 220 V, inox"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-22062",
+      "microplanet_id": 22062,
+      "locales": {
+        "ar": {
+          "name": "مفتاح منزلق بوضعيتين SS12F44",
+          "short_description": "مفتاح منزلق صغير بوضعيتين و3 أرجل (1P2T) لتشغيل مشاريعك الصغيرة أو إضافة مدخلات للمستخدم، بتيار مستمر 50 فولط و0.5 أمبير.",
+          "description": "مفتاح منزلق بوضعيتين SS12F44\n\nمفتاح منزلق (مفتاح انزلاقي) بوضعيتين و3 أرجل، يتيح لك تشغيل مشاريعك الإلكترونية الصغيرة أو إضافة مدخلات إضافية من المستخدم. حجمه الصغير يجعله مناسبا للوحات الدوائر المطبوعة والأجهزة المدمجة.\n\nالمواصفات:\n- نوع التماس: 1P2T\n- التصنيف: تيار مستمر 50 فولط، 0.5 أمبير\n- مقاومة التماسات: 30 ملي أوم\n- مقاومة العزل: 100 ميغا أوم\n- الجهد العازل: 500 فولط تيار متردد لمدة دقيقة واحدة\n- العمر: 10000 دورة\n- حجم الزر: 3 × 3 × 8 مم\n- الخطوة بين الأرجل: 3 مم\n- حجم الجسم الرئيسي (بدون الأرجل والزر): 12 × 6 × 5 مم\n- الحجم الكلي: 12 × 6 × 17 مم\n- المادة: بلاستيك ومعدن\n\nالاستعمالات:\n- تشغيل وإيقاف المشاريع الإلكترونية الصغيرة\n- مدخلات المستخدم في لوحات أردوينو والدوائر المدمجة\n- أجهزة صغيرة تعمل بالبطارية",
+          "meta_title": "مفتاح منزلق بوضعيتين SS12F44 – 50 فولط 0.5 أمبير",
+          "meta_description": "مفتاح منزلق صغير بوضعيتين SS12F44، تماس 1P2T، تيار مستمر 50 فولط 0.5 أمبير، جسم 12 × 6 × 5 مم، للمشاريع الإلكترونية ولوحات أردوينو.",
+          "meta_keywords": "مفتاح منزلق, مفتاح انزلاقي, SS12F44, مفتاح وضعيتين, مفتاح PCB"
+        },
+        "en": {
+          "name": "2-Position Slide Switch SS12F44",
+          "short_description": "Small 2-position slide switch with 3 pins (1P2T) to power your small projects or add extra user inputs, rated DC 50V 0.5A.",
+          "description": "2-Position Slide Switch SS12F44\n\nA 2-position slide switch with 3 pins that lets you power your small projects or add extra user inputs. Its compact size makes it a good fit for printed circuit boards and small embedded devices.\n\nSpecifications:\n- Contact type: 1P2T\n- Rating: DC 50V, 0.5A\n- Contact resistance: 30 mOhm\n- Insulation resistance: 100 MOhm\n- Dielectric strength: 500 V AC for 1 minute\n- Life: 10,000 cycles\n- Button size: 3 x 3 x 8 mm\n- Pin pitch: 3 mm\n- Main body size (without pins and button): 12 x 6 x 5 mm\n- Overall size: 12 x 6 x 17 mm\n- Material: plastic and metal\n\nUses:\n- Switching small electronic projects on and off\n- User inputs on Arduino boards and embedded circuits\n- Small battery-powered devices",
+          "meta_title": "2-Position Slide Switch SS12F44 – DC 50V 0.5A",
+          "meta_description": "Small 2-position slide switch SS12F44, 1P2T contact, DC 50V 0.5A, 12 x 6 x 5 mm body, for electronic projects and Arduino boards.",
+          "meta_keywords": "slide switch, SS12F44, 2-position switch, 1P2T switch, PCB switch"
+        },
+        "fr": {
+          "name": "Interrupteur Coulissant 2 Positions SS12F44",
+          "short_description": "Petit interrupteur coulissant 2 positions à 3 broches (1P2T) pour mettre sous tension vos petits projets ou ajouter des entrées utilisateur, en 50 V DC 0,5 A.",
+          "description": "Interrupteur Coulissant 2 Positions SS12F44\n\nUn interrupteur coulissant 2 positions à 3 broches qui vous permet de mettre sous tension vos petits projets ou de recevoir des entrées utilisateur supplémentaires. Son format compact convient aux circuits imprimés et aux petits appareils embarqués.\n\nCaractéristiques techniques :\n- Type de contact : 1P2T\n- Classification : DC 50 V, 0,5 A\n- Résistance des contacts : 30 mOhm\n- Résistance d'isolement : 100 MOhm\n- Rigidité diélectrique : 500 V CA pendant 1 minute\n- Durée de vie : 10 000 cycles\n- Taille du bouton : 3 x 3 x 8 mm\n- Pas : 3 mm\n- Taille du corps principal (sans les broches et le bouton) : 12 x 6 x 5 mm\n- Taille globale : 12 x 6 x 17 mm\n- Matériau : plastique et métal\n\nUtilisations :\n- Mise sous tension de petits projets électroniques\n- Entrées utilisateur sur cartes Arduino et circuits embarqués\n- Petits appareils alimentés par batterie",
+          "meta_title": "Interrupteur Coulissant 2 Positions SS12F44 – 50 V DC 0,5 A",
+          "meta_description": "Petit interrupteur coulissant 2 positions SS12F44, contact 1P2T, 50 V DC 0,5 A, corps 12 x 6 x 5 mm, pour projets électroniques et cartes Arduino.",
+          "meta_keywords": "interrupteur coulissant, interrupteur à glissière, SS12F44, interrupteur 2 positions, interrupteur PCB"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3324",
+      "microplanet_id": 3324,
+      "locales": {
+        "ar": {
+          "name": "مفتاح منزلق بوضعيتين 50 فولط",
+          "short_description": "مفتاح منزلق بوضعيتين لتشغيل مشاريعك الصغيرة أو إضافة مدخلات للمستخدم، بتيار مستمر 50 فولط و0.5 أمبير وعمر 10000 دورة.",
+          "description": "مفتاح منزلق بوضعيتين\n\nمفتاح منزلق (مفتاح انزلاقي) بوضعيتين يتيح لك تشغيل مشاريعك الإلكترونية الصغيرة أو إضافة مدخلات إضافية من المستخدم. تصميمه البسيط والمدمج يجعله عمليا للوحات الدوائر والأجهزة الصغيرة.\n\nالمواصفات:\n- الحمل الاسمي: تيار مستمر 50 فولط، 0.5 أمبير\n- مقاومة الجهد: تيار متردد 500 فولط لمدة دقيقة\n- مقاومة التماس: 0,07 أوم أو أقل\n- قوة التشغيل: 160 إلى 250 غرام\n- مقاومة العزل: 100 ميغا أوم أو أكثر\n- درجة حرارة العمل: من -25 إلى +85 درجة مئوية\n- العمر: 10000 دورة\n\nالاستعمالات:\n- تشغيل وإيقاف المشاريع الإلكترونية الصغيرة\n- مدخلات المستخدم في الدوائر المدمجة\n- أجهزة صغيرة تعمل بالبطارية",
+          "meta_title": "مفتاح منزلق بوضعيتين – 50 فولط 0.5 أمبير",
+          "meta_description": "مفتاح منزلق بوضعيتين، تيار مستمر 50 فولط 0.5 أمبير، مقاومة تماس 0,07 أوم أو أقل، عمر 10000 دورة، للمشاريع الإلكترونية الصغيرة.",
+          "meta_keywords": "مفتاح منزلق, مفتاح انزلاقي, مفتاح وضعيتين, مفتاح PCB, مفتاح تشغيل"
+        },
+        "en": {
+          "name": "2-Position Slide Switch 50V",
+          "short_description": "2-position slide switch to power your small projects or add extra user inputs, rated DC 50V 0.5A with a 10,000-cycle life.",
+          "description": "2-Position Slide Switch\n\nA 2-position slide switch that lets you power your small electronic projects or add extra user inputs. Its simple, compact design makes it practical for circuit boards and small devices.\n\nSpecifications:\n- Nominal load: DC 50V, 0.5A\n- Withstand voltage: AC 500V for 1 minute\n- Contact resistance: 0.07 Ohm or less\n- Actuation force: 160 to 250 g\n- Insulation resistance: 100 MOhm or more\n- Operating temperature: -25 to +85 deg C\n- Life: 10,000 cycles\n\nUses:\n- Switching small electronic projects on and off\n- User inputs in embedded circuits\n- Small battery-powered devices",
+          "meta_title": "2-Position Slide Switch – DC 50V 0.5A",
+          "meta_description": "2-position slide switch, DC 50V 0.5A, contact resistance 0.07 Ohm or less, 10,000-cycle life, for small electronic projects.",
+          "meta_keywords": "slide switch, 2-position switch, PCB switch, power switch, electronic switch"
+        },
+        "fr": {
+          "name": "Interrupteur Coulissant 2 Positions 50 V",
+          "short_description": "Interrupteur coulissant 2 positions pour mettre sous tension vos petits projets ou ajouter des entrées utilisateur, en 50 V DC 0,5 A et 10 000 cycles.",
+          "description": "Interrupteur Coulissant 2 Positions\n\nUn interrupteur coulissant 2 positions qui vous permet de mettre sous tension vos petits projets ou de recevoir des entrées utilisateur supplémentaires. Sa conception simple et compacte le rend pratique pour les circuits imprimés et les petits appareils.\n\nCaractéristiques techniques :\n- Charge nominale : DC 50 V, 0,5 A\n- Tension de tenue : AC 500 V pendant 1 minute\n- Résistance de contact : 0,07 Ohm ou moins\n- Force d'actionnement : 160 à 250 g\n- Résistance d'isolement : 100 MOhm ou plus\n- Température de fonctionnement : de -25 à +85 degrés C\n- Durée de vie : 10 000 cycles\n\nUtilisations :\n- Mise sous tension de petits projets électroniques\n- Entrées utilisateur dans les circuits embarqués\n- Petits appareils alimentés par batterie",
+          "meta_title": "Interrupteur Coulissant 2 Positions – 50 V DC 0,5 A",
+          "meta_description": "Interrupteur coulissant 2 positions, 50 V DC 0,5 A, résistance de contact 0,07 Ohm ou moins, 10 000 cycles, pour petits projets électroniques.",
+          "meta_keywords": "interrupteur coulissant, interrupteur à glissière, interrupteur 2 positions, interrupteur PCB, interrupteur marche arrêt"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3325",
+      "microplanet_id": 3325,
+      "locales": {
+        "ar": {
+          "name": "مفتاح منزلق بوضعيتين برجل دائرية",
+          "short_description": "مفتاح منزلق بوضعيتين برجل دائرية وثقبي تثبيت، لتشغيل مشاريعك الصغيرة، بتيار مستمر 30 فولط و0.5 أمبير وعمر 10000 دورة.",
+          "description": "مفتاح منزلق بوضعيتين مع رجل دائرية\n\nمفتاح منزلق (مفتاح انزلاقي) بوضعيتين مع رجل دائرية وثقبي تثبيت، يتيح لك تشغيل مشاريعك الإلكترونية الصغيرة أو إضافة مدخلات إضافية من المستخدم. ثقبا التثبيت يثبتان المفتاح بإحكام في اللوحة أو في العلبة.\n\nالمواصفات:\n- الحمل الاسمي: تيار مستمر 30 فولط، 0.5 أمبير\n- مقاومة الجهد: تيار متردد 500 فولط لمدة دقيقة\n- مقاومة التماس: 0,03 أوم أو أقل\n- قوة التشغيل: 250 غرام\n- مقاومة العزل: 500 ميغا أوم أو أكثر\n- العمر: 10000 دورة\n\nالاستعمالات:\n- تشغيل وإيقاف المشاريع الإلكترونية الصغيرة\n- مدخلات المستخدم في الدوائر المدمجة\n- الأجهزة التي تحتاج تثبيتا ثابتا للمفتاح",
+          "meta_title": "مفتاح منزلق بوضعيتين برجل دائرية – 30 فولط 0.5 أمبير",
+          "meta_description": "مفتاح منزلق بوضعيتين برجل دائرية وثقبي تثبيت، تيار مستمر 30 فولط 0.5 أمبير، مقاومة تماس 0,03 أوم أو أقل، عمر 10000 دورة.",
+          "meta_keywords": "مفتاح منزلق, مفتاح انزلاقي, رجل دائرية, مفتاح وضعيتين, مفتاح تثبيت"
+        },
+        "en": {
+          "name": "2-Position Slide Switch with Round Pin",
+          "short_description": "2-position slide switch with a round pin and two fixing holes, to power your small projects, rated DC 30V 0.5A with a 10,000-cycle life.",
+          "description": "2-Position Slide Switch with Round Pin\n\nA 2-position slide switch with a round pin and two fixing holes that lets you power your small electronic projects or add extra user inputs. The fixing holes hold the switch firmly in place on a panel or in an enclosure.\n\nSpecifications:\n- Nominal load: DC 30V, 0.5A\n- Withstand voltage: AC 500V for 1 minute\n- Contact resistance: 0.03 Ohm or less\n- Actuation force: 250 g\n- Insulation resistance: 500 MOhm or more\n- Life: 10,000 cycles\n\nUses:\n- Switching small electronic projects on and off\n- User inputs in embedded circuits\n- Devices that need the switch firmly fixed in place",
+          "meta_title": "2-Position Slide Switch with Round Pin – DC 30V 0.5A",
+          "meta_description": "2-position slide switch with round pin and two fixing holes, DC 30V 0.5A, contact resistance 0.03 Ohm or less, 10,000-cycle life.",
+          "meta_keywords": "slide switch, round pin switch, 2-position switch, fixing holes switch, PCB switch"
+        },
+        "fr": {
+          "name": "Interrupteur Coulissant 2 Positions avec Broche Ronde",
+          "short_description": "Interrupteur coulissant 2 positions avec broche ronde et 2 trous de fixation, pour mettre sous tension vos petits projets, en 30 V DC 0,5 A et 10 000 cycles.",
+          "description": "Interrupteur Coulissant 2 Positions avec Broche Ronde\n\nUn interrupteur coulissant 2 positions avec broche ronde et 2 trous de fixation qui vous permet de mettre sous tension vos petits projets ou de recevoir des entrées utilisateur supplémentaires. Les trous de fixation maintiennent fermement l'interrupteur sur le panneau ou dans le boîtier.\n\nCaractéristiques techniques :\n- Charge nominale : DC 30 V, 0,5 A\n- Tension de tenue : AC 500 V pendant 1 minute\n- Résistance de contact : 0,03 Ohm ou moins\n- Force d'actionnement : 250 g\n- Résistance d'isolement : 500 MOhm ou plus\n- Durée de vie : 10 000 cycles\n\nUtilisations :\n- Mise sous tension de petits projets électroniques\n- Entrées utilisateur dans les circuits embarqués\n- Appareils qui demandent un interrupteur bien fixé",
+          "meta_title": "Interrupteur Coulissant 2 Positions avec Broche Ronde – 30 V DC 0,5 A",
+          "meta_description": "Interrupteur coulissant 2 positions avec broche ronde et 2 trous de fixation, 30 V DC 0,5 A, résistance de contact 0,03 Ohm ou moins, 10 000 cycles.",
+          "meta_keywords": "interrupteur coulissant, broche ronde, interrupteur 2 positions, trous de fixation, interrupteur PCB"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3326",
+      "microplanet_id": 3326,
+      "locales": {
+        "ar": {
+          "name": "مفتاح منزلق بثلاث وضعيات 30 فولط",
+          "short_description": "مفتاح منزلق مدمج بثلاث وضعيات ثابتة لاختيار ثلاثة أوضاع أو إشارات في الدوائر منخفضة الجهد حتى 30 فولط تيار مستمر و0.5 أمبير.",
+          "description": "مفتاح منزلق بثلاث وضعيات 30 فولط تيار مستمر 0.5 أمبير\n\nيسمح هذا المفتاح المنزلق بثلاث وضعيات باختيار ثلاثة أوضاع أو ثلاث إشارات أو عدة إعدادات يدويا في الدائرة الإلكترونية. يبقى المنزلق في الوضعية المختارة دون الحاجة إلى إبقائه مضغوطا.\n\nمدمج وسهل اللحام، يناسب الأجهزة الصغيرة واللوحات الإلكترونية ومشاريع DIY والألعاب ومعدات الصوت وواجهات التحكم.\n\nالمواصفات:\n- النوع: مفتاح انزلاقي\n- عدد الوضعيات: 3\n- تثبيت الوضعيات: نعم\n- الجهد الاسمي الأقصى: 30 فولط تيار مستمر\n- التيار الاسمي الأقصى: 0,5 أمبير\n- مقاومة التماس: 0,03 أوم أو أقل\n- مقاومة العزل: 500 ميغا أوم أو أكثر\n- جهد اختبار العزل: 500 فولط تيار متردد لمدة دقيقة واحدة\n- العمر التقريبي: حوالي 10000 دورة\n- التركيب: عبر الثقوب على لوحة الدوائر المطبوعة\n- التحكم: يدوي بالمنزلق\n\nتنبيه: جهد اختبار 500 فولط تيار متردد هو قياس عزل قصير المدة، وليس جهد الاستعمال العادي للمفتاح.\n\nكيف يعمل:\nيحرك المنزلق تماسا معدنيا داخليا. حسب وضعيته، يربط الطرف المشترك بطرف آخر أو ينشئ تركيبة تماس مختلفة. يمكن استعماله لاختيار وضع 1 أو وضع 2 أو وضع 3، أو منخفض أو متوسط أو مرتفع، أو قناة أ أو قناة ب أو قناة ج، حسب التوصيل.\n\nتحديد الأرجل:\nقبل اللحام، استعمل جهاز قياس متعدد في وضع الاستمرارية: ضع المنزلق في الوضعية الأولى، واختبر تركيبات الأرجل المختلفة، وسجل الأرجل المتصلة كهربائيا، ثم كرر القياس في الوضعية الوسطى والثالثة، وحدد الطرف أو الأطراف المشتركة، وارسم جدول التوصيلات قبل إنجاز دائرتك.\n\nاحتياطات الاستعمال:\n- احترم حد 30 فولط تيار مستمر و0,5 أمبير.\n- لا تستعمل هذا المفتاح مباشرة على كهرباء المنزل 220 إلى 230 فولط.\n- اقطع الطاقة قبل تغيير التوصيلات.\n- تحقق من الأرجل بالقياس المتعدد قبل اللحام.\n- لا تبدل مباشرة محركا أو حملا حثيا كبيرا؛ وللأحمال التي تستهلك أكثر من 0,5 أمبير استعمل المفتاح فقط كإشارة تحكم لمرحل أو ترانزستور أو موسفت بأبعاد مناسبة.\n- لا تسخن الأرجل طويلا أثناء اللحام ولا تجبر المنزلق خارج وضعياته الثلاث.\n\nالاستعمالات:\n- اختيار ثلاثة أوضاع\n- الدوائر الصوتية واختيار المدخل\n- ضبط مستويات الإضاءة\n- التحكم في السرعة بدائرة مناسبة\n- واجهات أردوينو والروبوتات\n- الأجهزة التي تعمل بالبطارية\n- الألعاب ووحدات التحكم الإلكترونية\n- النماذج الأولية ودوائر DIY\n- لوحات التحكم الصغيرة\n- الأعمال التطبيقية في الإلكترونيات",
+          "meta_title": "مفتاح منزلق بثلاث وضعيات – 30 فولط 0.5 أمبير",
+          "meta_description": "مفتاح منزلق مدمج بثلاث وضعيات ثابتة لاختيار الأوضاع والإشارات في الدوائر منخفضة الجهد حتى 30 فولط تيار مستمر و0.5 أمبير، تركيب عبر الثقوب.",
+          "meta_keywords": "مفتاح منزلق, مفتاح ثلاث وضعيات, محدد أوضاع, مفتاح PCB, مفتاح أردوينو"
+        },
+        "en": {
+          "name": "3-Position Slide Switch 30V",
+          "short_description": "Compact 3-position slide switch to select three modes or signals in low-voltage circuits up to 30V DC and 0.5A.",
+          "description": "3-Position Slide Switch 30V DC 0.5A\n\nThis 3-position slide switch lets you manually select three modes, three signals or several settings in an electronic circuit. The slider stays in the chosen position without needing to be held by the user.\n\nCompact and easy to solder, it suits small devices, electronic boards, DIY projects, toys, audio equipment and control interfaces.\n\nSpecifications:\n- Type: slide switch\n- Number of positions: 3\n- Positions held: yes\n- Maximum rated voltage: 30 V DC\n- Maximum rated current: 0.5 A\n- Contact resistance: 0.03 Ohm or less\n- Insulation resistance: 500 MOhm or more\n- Insulation test voltage: 500 V AC for 1 minute\n- Indicative life: about 10,000 cycles\n- Mounting: through-hole on PCB\n- Control: manual slider\n\nNote: the 500 V AC test voltage is a short insulation measurement. It is not the normal operating voltage of the switch.\n\nHow it works:\nThe slider moves an internal metal contact. Depending on its position, it connects the common terminal to another terminal or creates a different contact combination. It can select Mode 1, Mode 2 or Mode 3, Low, Medium or High, or Channel A, Channel B or Channel C, depending on the wiring.\n\nIdentifying the pinout:\nBefore soldering, use a multimeter in continuity mode: put the slider in the first position, test the different pin combinations, note the pins that are electrically connected, repeat the measurement in the middle and third positions, identify the common terminal or terminals, and draw the connection table before building your circuit.\n\nUsage precautions:\n- Respect the 30 V DC and 0.5 A limits.\n- Do not use this switch directly on 220 to 230 V mains power.\n- Cut the power before changing the wiring.\n- Check the pinout with a multimeter before soldering.\n- Do not switch a motor or a large inductive load directly; for loads over 0.5 A, use the switch only as a control signal for a suitably sized relay, transistor or MOSFET.\n- Do not heat the pins too long while soldering and do not force the slider beyond its three positions.\n\nMain applications:\n- Selecting three modes\n- Audio circuits and input selection\n- Lighting level adjustment\n- Speed control with a suitable circuit\n- Arduino interfaces and robotics\n- Battery-powered devices\n- Toys and electronic controllers\n- Prototypes and DIY circuits\n- Small control panels\n- Electronics practical work",
+          "meta_title": "3-Position Slide Switch – 30V DC 0.5A",
+          "meta_description": "Compact 3-position slide switch to select modes or signals in low-voltage circuits up to 30V DC 0.5A, through-hole PCB mounting, about 10,000 cycles.",
+          "meta_keywords": "slide switch, 3-position switch, mode selector, PCB switch, Arduino switch"
+        },
+        "fr": {
+          "name": "Interrupteur Coulissant 3 Positions 30 V",
+          "short_description": "Interrupteur coulissant compact à 3 positions, conçu pour sélectionner plusieurs modes ou signaux dans les circuits basse tension jusqu'à 30 V DC et 0,5 A.",
+          "description": "Interrupteur Coulissant 3 Positions 30 V DC 0,5 A\n\nCet interrupteur coulissant à 3 positions permet de sélectionner manuellement trois modes, trois signaux ou plusieurs configurations dans un circuit électronique. Son curseur reste dans la position choisie, sans devoir être maintenu par l'utilisateur.\n\nCompact et facile à souder, il convient aux petits appareils, cartes électroniques, projets DIY, jouets, équipements audio et interfaces de commande.\n\nCaractéristiques techniques :\n- Type : interrupteur à glissière\n- Nombre de positions : 3\n- Maintien des positions : oui\n- Tension nominale maximale : 30 V DC\n- Courant nominal maximal : 0,5 A\n- Résistance de contact : 0,03 Ohm ou moins\n- Résistance d'isolement : 500 MOhm ou plus\n- Tension d'essai d'isolement : 500 V AC pendant 1 minute\n- Durée de vie indicative : environ 10 000 cycles\n- Montage : traversant sur PCB\n- Commande : manuelle par curseur\n\nAttention : la tension d'essai de 500 V AC est une mesure d'isolement de courte durée. Elle ne représente pas la tension normale d'utilisation de l'interrupteur.\n\nPrincipe de fonctionnement :\nLe curseur déplace un contact métallique interne. Selon sa position, il relie la borne commune à une autre borne ou établit une combinaison de contacts différente. Il peut servir à sélectionner le mode 1, le mode 2 ou le mode 3, un niveau faible, moyen ou élevé, ou le canal A, B ou C, selon le câblage.\n\nComment identifier le brochage :\nAvant de souder l'interrupteur, utilisez un multimètre en mode continuité : placez le curseur dans la première position, testez les différentes combinaisons de broches, notez les broches reliées électriquement, répétez la mesure dans la position centrale et la troisième position, identifiez la ou les bornes communes, puis dessinez le tableau des connexions avant de réaliser votre circuit.\n\nPrécautions d'utilisation :\n- Respectez la limite de 30 V DC et 0,5 A.\n- N'utilisez pas directement cet interrupteur sur le secteur 220 à 230 V.\n- Coupez l'alimentation avant de modifier le câblage.\n- Vérifiez le brochage au multimètre avant la soudure.\n- Ne commutez pas directement un moteur ou une charge inductive importante ; pour les charges de plus de 0,5 A, utilisez l'interrupteur uniquement comme signal de commande pour un relais, un transistor ou un MOSFET correctement dimensionné.\n- Évitez de chauffer les broches trop longtemps pendant la soudure et ne forcez pas le curseur en dehors de ses trois positions.\n\nApplications principales :\n- Sélection de trois modes\n- Circuits audio et choix d'entrée\n- Réglage de niveaux d'éclairage\n- Commande de vitesse avec circuit adapté\n- Interfaces Arduino et robotique\n- Appareils alimentés par batterie\n- Jouets et contrôleurs électroniques\n- Prototypes et circuits DIY\n- Petits panneaux de commande\n- Travaux pratiques d'électronique",
+          "meta_title": "Interrupteur Coulissant 3 Positions – 30 V DC 0,5 A",
+          "meta_description": "Interrupteur coulissant compact à 3 positions pour sélectionner modes et signaux en basse tension jusqu'à 30 V DC 0,5 A, montage traversant sur PCB, environ 10 000 cycles.",
+          "meta_keywords": "interrupteur coulissant, interrupteur 3 positions, sélecteur de mode, interrupteur PCB, interrupteur Arduino"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3472",
+      "microplanet_id": 3472,
+      "locales": {
+        "ar": {
+          "name": "مقاومة 2W دقة 1%",
+          "short_description": "مقاومات 2W، يمكنك الاختيار بين 67 قيمة من 0.22Ω إلى 3.3MΩ، بدقة عالية 1% (تباع بالقطعة).\n\nالقدرة: 2W\n\nالدقة: 1%",
+          "description": "مقاومة 2W 67 قيمة دقة 1%\n\nمقاومات 2W، يمكنك الاختيار بين 67 قيمة من 0.22Ω إلى 3.3MΩ، بدقة عالية 1% (تباع بالقطعة).\n\nالقدرة: 2W\n\nالدقة: 1%",
+          "meta_title": "مقاومة 2W دقة 1%",
+          "meta_description": "مقاومات 2W، 67 قيمة من 0.22Ω إلى 3.3MΩ، دقة عالية 1%، تباع بالقطعة.",
+          "meta_keywords": "مقاومة 2W، مقاومة، مقاومة دقيقة"
+        },
+        "en": {
+          "name": "2W Resistor, 1% Precision",
+          "short_description": "2 W resistors, choose from 67 values from 0.22 Ω to 3.3 MΩ, with high 1% precision (sold per unit).\n\nPower: 2 W\n\nPrecision: 1%",
+          "description": "2W Resistor, 67 Values, 1% Precision\n\n2 W resistors, choose from 67 values from 0.22 Ω to 3.3 MΩ, with high 1% precision (sold per unit).\n\nPower: 2 W\n\nPrecision: 1%",
+          "meta_title": "2W Resistor, 1% Precision",
+          "meta_description": "2 W resistors, 67 values from 0.22 Ω to 3.3 MΩ, high 1% precision, sold per unit.",
+          "meta_keywords": "2W resistor, resistor, precision resistor"
+        },
+        "fr": {
+          "name": "Résistance 2W précision 1%",
+          "short_description": "Résistances 2 W, vous pouvez choisir entre 67 valeurs de 0.22 Ω à 3.3 MΩ, avec une haute précision de 1 % (vendues par unité).\n\nPuissance : 2 W\n\nPrécision : 1 %",
+          "description": "Résistance 2W 67 valeurs précision 1%\n\nRésistances 2 W, vous pouvez choisir entre 67 valeurs de 0.22 Ω à 3.3 MΩ, avec une haute précision de 1 % (vendues par unité).\n\nPuissance : 2 W\n\nPrécision : 1 %",
+          "meta_title": "Résistance 2W précision 1%",
+          "meta_description": "Résistances 2 W, 67 valeurs de 0.22 Ω à 3.3 MΩ, haute précision 1 %, vendues par unité.",
+          "meta_keywords": "résistance 2W, resistor, résistance de précision"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-42598",
+      "microplanet_id": 42598,
+      "locales": {
+        "ar": {
+          "name": "مقاومة 10 واط سيراميك إسمنتية",
+          "short_description": "مقاومة بهيكل سيراميك إسمنتي 10 واط بتبديد حرارة عال وموثوقية كبيرة، متوفرة في 21 قيمة من 0.22 أوم إلى 10 كيلو أوم.",
+          "description": "مقاومة 10 واط سيراميك إسمنتية\n\nتوفر هذه المقاومات بهيكل السيراميك الإسمنتي 10 واط تبديدا عاليا للقدرة وموثوقية كبيرة، وهي مثالية للتركيبات التي تتطلب قيما عالية القدرة وتحملا جيدا للحرارة. متوفرة في 21 قيمة تغطي النطاق من 0.22 أوم إلى 10 كيلو أوم.\n\nالمواصفات:\n- القدرة الاسمية: 10 واط تبديد مستمر\n- القيم المتوفرة: 0.22 أوم، 0.5 أوم، 1 أوم، 1.5 أوم، 2 أوم، 3 أوم، 4 أوم، 6 أوم، 8 أوم، 10 أوم، 15 أوم، 20 أوم، 22 أوم، 25 أوم، 33 أوم، 47 أوم، 100 أوم، 200 أوم، 1 كيلو أوم، 2 كيلو أوم، 10 كيلو أوم\n- التسامح: زائد أو ناقص 5 بالمئة\n- الهيكل: سيراميك إسمنتي محوري، محاثة منخفضة\n- درجة حرارة العمل: من -55 إلى +250 درجة مئوية\n- الأبعاد النموذجية: قطر 9 مم × طول 35 مم (بدون الأرجل)\n- الأرجل: نحاس وقصدير قابلة للحام\n\nالاستعمالات:\n- عناصر حمل لاختبار البطاريات ومصادر الطاقة\n- مقسمات القدرة ودوائر الكبح الديناميكي\n- تحديد التيار في مصابيح LED عالية القدرة\n- الحماية والتوهين في مضخمات الصوت\n- دوائر بدء التشغيل ومحركات التيار المستمر\n- التطبيقات الصناعية التي تتطلب تبديدا حراريا عاليا\n\nالتركيب:\nهيكل محوري: باعد الأرجل حوالي 10 مم لإدخالها في لوحة الدوائر أو لوحة التجارب. لحم الأرجل بمكواة بدرجة 300 إلى 350 درجة مئوية للحصول على تماس موثوق. اترك مساحة حول الهيكل لضمان تهوية جيدة وتبديد حراري سليم.",
+          "meta_title": "مقاومة 10 واط سيراميك إسمنتية – 21 قيمة",
+          "meta_description": "مقاومة سيراميك إسمنتية 10 واط، 21 قيمة من 0.22 أوم إلى 10 كيلو أوم، تسامح زائد أو ناقص 5 بالمئة، لاختبار البطاريات ومصادر الطاقة والتطبيقات الصناعية.",
+          "meta_keywords": "مقاومة, مقاومة 10 واط, مقاومة سيراميك, مقاومة إسمنتية, مقاومة قدرة"
+        },
+        "en": {
+          "name": "10W Ceramic Cement Resistor",
+          "short_description": "10W ceramic cement resistor with high power dissipation and great reliability, available in 21 values from 0.22 Ohm to 10 kOhm.",
+          "description": "10W Ceramic Cement Resistor\n\nThese 10W ceramic cement body resistors offer high power dissipation and great reliability, ideal for builds that need high-power values and good temperature resistance. Available in 21 values covering the range from 0.22 Ohm to 10 kOhm.\n\nSpecifications:\n- Nominal power: 10 W continuous dissipation\n- Available values: 0.22 Ohm, 0.5 Ohm, 1 Ohm, 1.5 Ohm, 2 Ohm, 3 Ohm, 4 Ohm, 6 Ohm, 8 Ohm, 10 Ohm, 15 Ohm, 20 Ohm, 22 Ohm, 25 Ohm, 33 Ohm, 47 Ohm, 100 Ohm, 200 Ohm, 1 kOhm, 2 kOhm, 10 kOhm\n- Tolerance: plus or minus 5 percent\n- Body: ceramic cement, axial, low inductance\n- Operating temperature: -55 deg C to +250 deg C\n- Typical dimensions: 9 mm diameter x 35 mm long (without leads)\n- Leads: solderable copper and tin\n\nTypical applications:\n- Load elements for testing batteries and power supplies\n- Power dividers and dynamic braking circuits\n- Current limiting in high-power LED lamps\n- Protection and attenuation in audio amplifiers\n- Resistive circuits for DC motor starting\n- Industrial applications needing high heat dissipation\n\nMounting:\nAxial body: spread the leads to about 10 mm for insertion on a PCB or breadboard. Solder the stripped leads with an iron at 300 to 350 deg C for a reliable contact. Leave some space around the body for good ventilation and heat dissipation.",
+          "meta_title": "10W Ceramic Cement Resistor – 21 Values",
+          "meta_description": "10W ceramic cement resistor, 21 values from 0.22 Ohm to 10 kOhm, plus or minus 5 percent tolerance, for battery and power supply testing and industrial use.",
+          "meta_keywords": "resistor, 10W resistor, ceramic resistor, cement resistor, power resistor"
+        },
+        "fr": {
+          "name": "Résistance 10 W Céramique Ciment",
+          "short_description": "Résistance à boîtier ciment céramique 10 W avec une dissipation de puissance élevée et une grande fiabilité, disponible en 21 valeurs de 0,22 Ohm à 10 kOhm.",
+          "description": "Résistance 10 W Céramique Ciment\n\nCes résistances à boîtier ciment céramique 10 W offrent une dissipation de puissance élevée et une grande fiabilité, idéales pour les montages exigeant des valeurs de haute puissance et une bonne tenue en température. Disponibles en 21 références couvrant la plage de 0,22 Ohm à 10 kOhm.\n\nCaractéristiques techniques :\n- Puissance nominale : 10 W en dissipation continue\n- Valeurs disponibles : 0,22 Ohm, 0,5 Ohm, 1 Ohm, 1,5 Ohm, 2 Ohm, 3 Ohm, 4 Ohm, 6 Ohm, 8 Ohm, 10 Ohm, 15 Ohm, 20 Ohm, 22 Ohm, 25 Ohm, 33 Ohm, 47 Ohm, 100 Ohm, 200 Ohm, 1 kOhm, 2 kOhm, 10 kOhm\n- Tolérance : plus ou moins 5 pour cent\n- Boîtier : ciment céramique, axial, faible inductance\n- Température de service : de -55 à +250 degrés C\n- Dimensions typiques : 9 mm de diamètre x 35 mm de long (hors pattes)\n- Pattes : cuivre et étain soudables\n\nApplications typiques :\n- Éléments de charge pour tests de batteries et alimentations\n- Diviseurs de puissance et circuits de freinage dynamique\n- Limitation de courant dans lampes LED haute puissance\n- Protection et atténuation dans amplificateurs audio\n- Circuits résistifs pour démarrage de moteurs DC\n- Applications industrielles nécessitant une dissipation thermique élevée\n\nMontage :\nBoîtier axial : écartez les pattes à environ 10 mm pour insertion sur PCB ou breadboard. Soudez les pattes dénudées avec un fer à 300 à 350 degrés C pour un contact fiable. Laissez un peu d'espace autour du boîtier pour assurer une bonne ventilation et une bonne dissipation thermique.",
+          "meta_title": "Résistance 10 W Céramique Ciment – 21 Valeurs",
+          "meta_description": "Résistance ciment céramique 10 W, 21 valeurs de 0,22 Ohm à 10 kOhm, tolérance plus ou moins 5 pour cent, pour tests de batteries, alimentations et usages industriels.",
+          "meta_keywords": "résistance, résistance 10 W, résistance céramique, résistance ciment, résistance de puissance"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-24412",
+      "microplanet_id": 24412,
+      "locales": {
+        "ar": {
+          "name": "فاريستور 7 مم سلسلة 07D",
+          "short_description": "فاريستور MOV 7 مم سلسلة 07D لحماية الدوائر الإلكترونية من زيادة الجهد المفاجئة، متوفر في 12 نوعا من 18 فولط إلى 820 فولط.",
+          "description": "فاريستور MOV 7 مم سلسلة 07D – حماية مدمجة من زيادة الجهد\n\nفاريستور 7 مم سلسلة 07D مكون إلكتروني مدمج يحد من زيادات الجهد العابرة التي قد تتلف الدوائر. يناسب بشكل خاص مصادر الطاقة والشواحن واللوحات الإلكترونية والأجهزة الكهربائية والمرحلات والمعدات الصناعية الصغيرة.\n\nهذا الفاريستور MOV غير مستقطب ويوصل على التوازي مع الدائرة المراد حمايتها. تتوفر 12 نسخة بجهود فاريستور اسمية تتراوح بين 18 فولط و820 فولط.\n\nالنسخ المتوفرة (المرجع – جهد الفاريستور V1mA – أقصى جهد تيار متردد – أقصى جهد تيار مستمر):\n- 07D180K: 18 فولط – 11 فولط تيار متردد – 14 فولط تيار مستمر\n- 07D270K: 27 فولط – 17 فولط تيار متردد – 22 فولط تيار مستمر\n- 07D390K: 39 فولط – 25 فولط تيار متردد – 31 فولط تيار مستمر\n- 07D560K: 56 فولط – 35 فولط تيار متردد – 45 فولط تيار مستمر\n- 07D820K: 82 فولط – 50 فولط تيار متردد – 65 فولط تيار مستمر\n- 07D151K: 150 فولط – 95 فولط تيار متردد – 125 فولط تيار مستمر\n- 07D271K: 270 فولط – 175 فولط تيار متردد – 225 فولط تيار مستمر\n- 07D391K: 390 فولط – 250 فولط تيار متردد – 320 فولط تيار مستمر\n- 07D471K: 470 فولط – 300 فولط تيار متردد – 385 فولط تيار مستمر\n- 07D561K: 560 فولط – 350 فولط تيار متردد – 460 فولط تيار مستمر\n- 07D681K: 680 فولط – 420 فولط تيار متردد – 560 فولط تيار مستمر\n- 07D821K: 820 فولط – 510 فولط تيار متردد – 670 فولط تيار مستمر\n\nالقيم المعتادة لسلسلة 07D؛ قد تختلف الخصائص الدقيقة حسب المصنع والدفعة.\n\nكيف تقرأ المرجع؟ مثال مع 07D471K: الرقم 07 يعني قرصا بقطر تقريبي 7 مم، والحرف D يعني مكونا على شكل قرص، والرقم 471 يعني جهد فاريستور اسمي 470 فولط، والحرف K يعني تسامحا يعادل عموما زائد أو ناقص 10 بالمئة.\n\nتنبيه: الجهد المكتوب على الفاريستور هو جهد V1mA المقاس بتيار اختبار 1 ملي أمبير، ولا يمثل مباشرة جهد التغذية العادي للدائرة.\n\nالمواصفات الرئيسية:\n- التقنية: فاريستور MOV بأكسيد معدني\n- السلسلة: 07D\n- قطر القرص: حوالي 7 مم\n- التركيب: عبر الثقوب بأرجل شعاعية\n- القطبية: لا يوجد، مكون ثنائي الاتجاه\n- التسامح: عموما زائد أو ناقص 10 بالمئة\n- التغذية الخارجية: غير ضرورية\n- التوصيل: على التوازي مع الدائرة\n- الجهود المتوفرة: من 18 فولط إلى 820 فولط\n- الوظيفة: الحد من زيادات الجهد العابرة\n\nقيم تيار النبضة والطاقة الممتصة وجهد الحد تعتمد على كل مرجع وعلى المصنع.\n\nكيف يعمل:\nفي التشغيل العادي تكون مقاومة الفاريستور عالية جدا وتؤثر قليلا على الدائرة. عندما تتجاوز زيادة الجهد عتبته، تنخفض مقاومته بسرعة فيحول التيار العابر ويحد من الجهد المطبق على المكونات الإلكترونية الحساسة. وبعد زوال زيادة الجهد يعود عادة إلى حالته عالية المقاومة.\n\nالتوصيل:\nيجب توصيل الفاريستور دائما على التوازي مع الخط أو المكون المراد حمايته، وليس على التوالي. في دائرة التيار المستمر صله بين الموجب والسالب. في دائرة التيار المتردد صله بين الطور والحيادي بعد المصهر. لا حاجة لأي اتجاه توصيل. يجب أن يبقى أقصى جهد مستمر للفاريستور أعلى من أقصى جهد عادي للدائرة.\n\nنصائح الاختيار والسلامة:\n- لا تخلط بين جهد V1mA وجهد الاستعمال العادي.\n- ضع مصهرا مناسبا قبل الدائرة.\n- قد يتدهور الفاريستور بعد عدة زيادات جهد كبيرة؛ استبدله إذا تشقق أو تشوه أو اسود أو سخن بشدة.\n- لا تتجاوز قدراته من الطاقة وتيار النبضة.\n- لكهرباء المنزل 220 إلى 230 فولط استعمل فقط مرجعا بأبعاد صحيحة وتحقق من خصائص الدفعة.\n- أي تدخل على كهرباء المنزل يجب أن يتم بدون طاقة ومن طرف شخص مؤهل.\n\nالاستعمالات الرئيسية:\n- الشواحن ومحولات التيار\n- مصادر الطاقة تيار متردد وتيار مستمر\n- المصابيح ومشغلات LED\n- اللوحات الإلكترونية المدمجة\n- المرحلات والموصلات الصغيرة\n- المحركات والصمامات الكهربائية\n- الأجهزة المنزلية والمنزل الذكي\n- الإصلاح والنماذج الأولية الإلكترونية\n- دوائر التحكم الصناعية\n- المحولات ومنظمات الجهد",
+          "meta_title": "فاريستور 7 مم سلسلة 07D – حماية من زيادة الجهد",
+          "meta_description": "فاريستور MOV 7 مم سلسلة 07D لحماية الدوائر من زيادة الجهد العابرة، 12 نسخة من 18 فولط إلى 820 فولط، غير مستقطب، يوصل على التوازي.",
+          "meta_keywords": "فاريستور, MOV, حماية من زيادة الجهد, 07D, فاريستور 7 مم"
+        },
+        "en": {
+          "name": "7 mm Varistor Series 07D",
+          "short_description": "7 mm MOV varistor series 07D to protect electronic circuits against voltage surges, available in 12 variants from 18 V to 820 V.",
+          "description": "7 mm MOV Varistor Series 07D – Compact Surge Protection\n\nThe 7 mm varistor series 07D is a compact electronic component that limits transient voltage surges which can damage circuits. It suits power supplies, chargers, electronic boards, electrical appliances, relays and small industrial equipment in particular.\n\nThis MOV varistor is non-polarised and connects in parallel with the circuit to protect. Twelve variants are available, with nominal varistor voltages from 18 V to 820 V.\n\nAvailable variants (reference – varistor voltage V1mA – maximum AC voltage – maximum DC voltage):\n- 07D180K: 18 V – 11 VAC – 14 VDC\n- 07D270K: 27 V – 17 VAC – 22 VDC\n- 07D390K: 39 V – 25 VAC – 31 VDC\n- 07D560K: 56 V – 35 VAC – 45 VDC\n- 07D820K: 82 V – 50 VAC – 65 VDC\n- 07D151K: 150 V – 95 VAC – 125 VDC\n- 07D271K: 270 V – 175 VAC – 225 VDC\n- 07D391K: 390 V – 250 VAC – 320 VDC\n- 07D471K: 470 V – 300 VAC – 385 VDC\n- 07D561K: 560 V – 350 VAC – 460 VDC\n- 07D681K: 680 V – 420 VAC – 560 VDC\n- 07D821K: 820 V – 510 VAC – 670 VDC\n\nUsual values for the 07D series; exact characteristics may vary by manufacturer and batch.\n\nHow to read the reference? Example with 07D471K: 07 means a disc of about 7 mm diameter, D means a disc-shaped component, 471 means a nominal varistor voltage of 470 V, and K means a tolerance generally equal to plus or minus 10 percent.\n\nNote: the voltage printed on the varistor is its V1mA voltage, measured with a 1 mA test current. It does not directly represent the normal supply voltage of the circuit.\n\nMain characteristics:\n- Technology: metal oxide MOV varistor\n- Series: 07D\n- Disc diameter: about 7 mm\n- Mounting: through-hole with radial leads\n- Polarity: none, bidirectional component\n- Tolerance: generally plus or minus 10 percent\n- External power: not needed\n- Connection: in parallel with the circuit\n- Available voltages: 18 V to 820 V\n- Function: limiting transient voltage surges\n\nPulse current, absorbed energy and clamping voltage values depend on each reference and manufacturer.\n\nHow it works:\nIn normal operation the varistor has a very high resistance and barely affects the circuit. When a surge passes its threshold, its resistance drops quickly. It then diverts the transient current and limits the voltage applied to sensitive electronic components. After the surge disappears, it normally returns to its high-resistance state.\n\nWiring:\nThe varistor must always be wired in parallel with the line or component to protect, never in series. On a DC circuit, connect it between positive and negative. On an AC circuit, connect it between phase and neutral, after a fuse. No wiring direction is needed. The varistor maximum continuous voltage must stay above the highest normal voltage of the circuit.\n\nSelection and safety advice:\n- Do not confuse the V1mA voltage with the normal operating voltage.\n- Plan a suitable fuse upstream of the circuit.\n- A varistor can degrade after several large surges; replace it if it is cracked, deformed, blackened or overheated.\n- Do not exceed its energy and pulse current ratings.\n- For 220 to 230 V mains, use only a correctly sized reference and check the batch characteristics.\n- Any work on mains power must be done with the power off by a qualified person.\n\nMain applications:\n- Chargers and mains adapters\n- AC and DC power supplies\n- Lamps and LED drivers\n- Compact electronic boards\n- Relays and small contactors\n- Motors and solenoid valves\n- Home appliances and home automation\n- Electronic repair and prototyping\n- Industrial control circuits\n- Converters and voltage regulators",
+          "meta_title": "7 mm Varistor Series 07D – Surge Protection",
+          "meta_description": "7 mm MOV varistor series 07D to protect circuits against transient surges, 12 variants from 18 V to 820 V, non-polarised, wired in parallel.",
+          "meta_keywords": "varistor, MOV, surge protection, 07D, 7 mm varistor"
+        },
+        "fr": {
+          "name": "Varistance 7 mm Série 07D",
+          "short_description": "Varistance MOV 7 mm série 07D pour protéger les circuits électroniques contre les surtensions, disponible en 12 variantes de 18 V à 820 V.",
+          "description": "Varistance MOV 7 mm Série 07D — Protection compacte contre les surtensions\n\nLa varistance 7 mm série 07D est un composant électronique compact destiné à limiter les surtensions transitoires pouvant endommager les circuits. Elle convient particulièrement aux alimentations, chargeurs, cartes électroniques, appareils électriques, relais et petits équipements industriels.\n\nCette varistance MOV est non polarisée et se branche en parallèle avec le circuit à protéger. Douze variantes sont disponibles, avec des tensions nominales de varistance comprises entre 18 V et 820 V.\n\nVariantes disponibles (référence – tension de varistance V1mA – tension maximale AC – tension maximale DC) :\n- 07D180K : 18 V – 11 VAC – 14 VDC\n- 07D270K : 27 V – 17 VAC – 22 VDC\n- 07D390K : 39 V – 25 VAC – 31 VDC\n- 07D560K : 56 V – 35 VAC – 45 VDC\n- 07D820K : 82 V – 50 VAC – 65 VDC\n- 07D151K : 150 V – 95 VAC – 125 VDC\n- 07D271K : 270 V – 175 VAC – 225 VDC\n- 07D391K : 390 V – 250 VAC – 320 VDC\n- 07D471K : 470 V – 300 VAC – 385 VDC\n- 07D561K : 560 V – 350 VAC – 460 VDC\n- 07D681K : 680 V – 420 VAC – 560 VDC\n- 07D821K : 820 V – 510 VAC – 670 VDC\n\nValeurs usuelles de la série 07D ; les caractéristiques exactes peuvent varier selon le fabricant et le lot.\n\nComment lire la référence ? Exemple avec 07D471K : 07 signifie un disque d'environ 7 mm de diamètre, D'un composant en forme de disque, 471 une tension nominale de varistance de 470 V, et K une tolérance généralement égale à plus ou moins 10 pour cent.\n\nAttention : la tension inscrite sur la varistance correspond à sa tension V1mA, mesurée avec un courant de test de 1 mA. Elle ne représente pas directement la tension normale d'alimentation du circuit.\n\nCaractéristiques principales :\n- Technologie : varistance MOV à oxyde métallique\n- Série : 07D\n- Diamètre du disque : environ 7 mm\n- Montage : traversant à broches radiales\n- Polarité : aucune, composant bidirectionnel\n- Tolérance : généralement plus ou moins 10 pour cent\n- Alimentation externe : non nécessaire\n- Connexion : en parallèle avec le circuit\n- Tensions disponibles : 18 V à 820 V\n- Fonction : limitation des surtensions transitoires\n\nLes valeurs de courant d'impulsion, d'énergie absorbée et de tension de limitation dépendent de chaque référence et du fabricant.\n\nPrincipe de fonctionnement :\nEn fonctionnement normal, la varistance possède une résistance très élevée et influence très peu le circuit. Lorsqu'une surtension dépasse son seuil, sa résistance diminue rapidement. Elle détourne alors le courant transitoire et limite la tension appliquée aux composants électroniques sensibles. Après la disparition de la surtension, elle revient normalement à son état de haute résistance.\n\nBranchement :\nLa varistance doit toujours être branchée en parallèle avec la ligne ou le composant à protéger, jamais en série. Sur un circuit DC, connectez-la entre le positif et le négatif. Sur un circuit AC, connectez-la entre la phase et le neutre, après le fusible. Aucun sens de branchement n'est nécessaire. La tension continue maximale de la varistance doit rester supérieure à la tension maximale normale du circuit.\n\nConseils de sélection et de sécurité :\n- Ne confondez pas la tension V1mA avec la tension normale d'utilisation.\n- Prévoyez un fusible adapté en amont du circuit.\n- Une varistance peut se dégrader après plusieurs surtensions importantes ; remplacez-la si elle est fissurée, déformée, noircie ou surchauffée.\n- Ne dépassez pas ses capacités d'énergie et de courant impulsionnel.\n- Pour le secteur 220 à 230 V, utilisez uniquement une référence correctement dimensionnée et vérifiez les caractéristiques du lot.\n- Toute intervention sur le secteur doit être effectuée hors tension par une personne qualifiée.\n\nApplications principales :\n- Chargeurs et adaptateurs secteur\n- Alimentations AC et DC\n- Lampes et pilotes LED\n- Cartes électroniques compactes\n- Relais et petits contacteurs\n- Moteurs et électrovannes\n- Appareils domestiques et domotiques\n- Réparation et prototypage électronique\n- Circuits de contrôle industriels\n- Convertisseurs et régulateurs de tension",
+          "meta_title": "Varistance 7 mm Série 07D – Protection contre les Surtensions",
+          "meta_description": "Varistance MOV 7 mm série 07D pour protéger les circuits contre les surtensions transitoires, 12 variantes de 18 V à 820 V, non polarisée, en parallèle.",
+          "meta_keywords": "varistance, MOV, protection surtension, 07D, varistance 7 mm"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-50895",
+      "microplanet_id": 50895,
+      "locales": {
+        "ar": {
+          "name": "فاريستور 14 مم سلسلة 14D",
+          "short_description": "فاريستور MOV 14 مم سلسلة 14D لحماية الدوائر الإلكترونية من زيادة الجهد المفاجئة، متوفر في 12 نوعا من 18 فولط إلى 820 فولط.",
+          "description": "فاريستور MOV 14 مم سلسلة 14D – حماية من زيادة الجهد\n\nفاريستور 14 مم سلسلة 14D مكون حماية مصمم للحد من زيادات الجهد العابرة الناتجة عن الصواعق أو المحركات أو المرحلات أو اضطرابات الشبكة الكهربائية. يساعد على حماية مصادر الطاقة والأجهزة الإلكترونية ولوحات التحكم والمعدات الصناعية.\n\nهذا الفاريستور MOV غير مستقطب ويوصل على التوازي مع الدائرة المراد حمايتها. تتوفر 12 نسخة بجهود اسمية تتراوح بين 18 فولط و820 فولط. وبفضل قرصه الأكبر (14 مم) يتحمل قدرة امتصاص أعلى، فيناسب زيادات الجهد الأقوى والمتكررة.\n\nالنسخ المتوفرة (المرجع – جهد الفاريستور V1mA – أقصى جهد تيار متردد – أقصى جهد تيار مستمر):\n- 14D180K: 18 فولط – 11 فولط تيار متردد – 14 فولط تيار مستمر\n- 14D270K: 27 فولط – 17 فولط تيار متردد – 22 فولط تيار مستمر\n- 14D390K: 39 فولط – 25 فولط تيار متردد – 31 فولط تيار مستمر\n- 14D560K: 56 فولط – 35 فولط تيار متردد – 45 فولط تيار مستمر\n- 14D820K: 82 فولط – 50 فولط تيار متردد – 65 فولط تيار مستمر\n- 14D151K: 150 فولط – 95 فولط تيار متردد – 125 فولط تيار مستمر\n- 14D271K: 270 فولط – 175 فولط تيار متردد – 225 فولط تيار مستمر\n- 14D391K: 390 فولط – 250 فولط تيار متردد – 320 فولط تيار مستمر\n- 14D471K: 470 فولط – 300 فولط تيار متردد – 385 فولط تيار مستمر\n- 14D561K: 560 فولط – 350 فولط تيار متردد – 460 فولط تيار مستمر\n- 14D681K: 680 فولط – 420 فولط تيار متردد – 560 فولط تيار مستمر\n- 14D821K: 820 فولط – 510 فولط تيار متردد – 670 فولط تيار مستمر\n\nالقيم المعتادة لسلسلة 14D؛ قد تختلف الخصائص الدقيقة حسب المصنع والدفعة.\n\nكيف تقرأ المرجع؟ مثال مع 14D471K: الرقم 14 يعني قرصا بقطر تقريبي 14 مم، والحرف D يعني فاريستور على شكل قرص، والرقم 471 يعني جهدا اسميا 470 فولط، والحرف K يعني تسامحا يعادل عموما زائد أو ناقص 10 بالمئة.\n\nتنبيه: القيمة المذكورة في المرجع تقابل جهد الفاريستور المقاس عند 1 ملي أمبير، ولا تمثل مباشرة جهد التغذية العادي.\n\nالمواصفات الرئيسية:\n- التقنية: MOV بأكسيد معدني\n- الشكل: قرص شعاعي 14 مم\n- التركيب: عبر الثقوب على لوحة الدوائر أو بتوصيل مناسب\n- القطبية: لا يوجد، مكون ثنائي الاتجاه\n- التسامح: عموما زائد أو ناقص 10 بالمئة\n- التشغيل: سلبي، بدون تغذية خارجية\n- التركيب: على التوازي مع الدائرة\n- الاستجابة: سريعة أمام زيادات الجهد العابرة\n- النسخ: من 18 فولط إلى 820 فولط\n\nقيم تيار النبضة والطاقة الممتصة وجهد الحد قد تختلف حسب المرجع والمصنع.\n\nكيف يعمل:\nفي التشغيل العادي تكون مقاومة الفاريستور عالية جدا وتترك الدائرة تعمل بشكل طبيعي. عندما تتجاوز زيادة الجهد عتبته، تنخفض مقاومته بسرعة فيحول جزءا من طاقة ذروة الجهد لتقليل خطر تلف المكونات الإلكترونية.\n\nالتوصيل:\nيجب تركيب الفاريستور على التوازي وليس على التوالي أبدا. في دائرة التيار المستمر صله بين الموجب والسالب. في دائرة التيار المتردد صله بين الطور والحيادي بعد مصهر مناسب. لا يفرض أي اتجاه توصيل. اختر دائما أقصى جهد مستمر أعلى من أعلى جهد عادي للدائرة.\n\nتعليمات مهمة:\n- لا تختر الفاريستور اعتمادا على جهد V1mA وحده.\n- استعمل مصهرا أو حماية حرارية على التوالي مع التغذية.\n- قد يتدهور الفاريستور بعد عدة زيادات جهد كبيرة؛ استبدل أي فاريستور متشقق أو مسود أو تعرض لتفريغ قوي.\n- أي تدخل على كهرباء المنزل 220 إلى 230 فولط يجب أن يتم بدون طاقة ومن طرف شخص مؤهل.\n\nالاستعمالات الرئيسية:\n- حماية مصادر الطاقة تيار متردد وتيار مستمر\n- الوصلات المتعددة والأجهزة الكهربائية\n- الشواحن والمحولات\n- لوحات التحكم الصناعية\n- المحركات والمضخات والصمامات الكهربائية\n- المرحلات والموصلات والمحولات\n- المشاريع الإلكترونية والإصلاحات\n- إضاءة LED وأنظمة المنزل الذكي",
+          "meta_title": "فاريستور 14 مم سلسلة 14D – حماية من زيادة الجهد",
+          "meta_description": "فاريستور MOV 14 مم سلسلة 14D لحماية الدوائر من زيادة الجهد العابرة، 12 نسخة من 18 فولط إلى 820 فولط، بقدرة امتصاص أعلى.",
+          "meta_keywords": "فاريستور, MOV, حماية من زيادة الجهد, 14D, فاريستور 14 مم"
+        },
+        "en": {
+          "name": "14 mm Varistor Series 14D",
+          "short_description": "14 mm MOV varistor series 14D to protect electronic circuits against voltage surges, available in 12 variants from 18 V to 820 V.",
+          "description": "14 mm MOV Varistor Series 14D – Surge Protection\n\nThe 14 mm varistor series 14D is a protection component designed to limit transient voltage surges caused by lightning, motors, relays or disturbances on the power grid. It helps protect power supplies, electronic devices, control boards and industrial equipment.\n\nThis MOV varistor is non-polarised and connects in parallel with the circuit to protect. Twelve variants are available, with nominal voltages from 18 V to 820 V. Thanks to its larger 14 mm disc, it handles a higher absorption capacity, suiting stronger and repeated surges.\n\nAvailable variants (reference – varistor voltage V1mA – maximum AC voltage – maximum DC voltage):\n- 14D180K: 18 V – 11 VAC – 14 VDC\n- 14D270K: 27 V – 17 VAC – 22 VDC\n- 14D390K: 39 V – 25 VAC – 31 VDC\n- 14D560K: 56 V – 35 VAC – 45 VDC\n- 14D820K: 82 V – 50 VAC – 65 VDC\n- 14D151K: 150 V – 95 VAC – 125 VDC\n- 14D271K: 270 V – 175 VAC – 225 VDC\n- 14D391K: 390 V – 250 VAC – 320 VDC\n- 14D471K: 470 V – 300 VAC – 385 VDC\n- 14D561K: 560 V – 350 VAC – 460 VDC\n- 14D681K: 680 V – 420 VAC – 560 VDC\n- 14D821K: 820 V – 510 VAC – 670 VDC\n\nUsual values for the 14D series; exact characteristics may vary by manufacturer and batch.\n\nHow to read the reference? Example with 14D471K: 14 means a disc of about 14 mm diameter, D means a disc-shaped varistor, 471 means a nominal voltage of 470 V, and K means a tolerance generally equal to plus or minus 10 percent.\n\nNote: the value in the reference is the varistor voltage measured at 1 mA. It does not directly represent the normal supply voltage.\n\nMain characteristics:\n- Technology: metal oxide MOV\n- Format: 14 mm radial disc\n- Mounting: through-hole on PCB or suitable wiring\n- Polarity: none, bidirectional component\n- Tolerance: generally plus or minus 10 percent\n- Operation: passive, no external power\n- Installation: in parallel with the circuit\n- Response: fast against transient surges\n- Variants: 18 V to 820 V\n\nPulse current, absorbed energy and clamping voltage values may vary by reference and manufacturer.\n\nHow it works:\nIn normal operation the varistor has a very high resistance and lets the circuit work normally. When a surge passes its threshold, its resistance drops quickly. It then diverts part of the peak energy to reduce the risk of damage to electronic components.\n\nWiring:\nThe varistor must be installed in parallel, never in series. On a DC circuit, wire it between positive and negative. On an AC circuit, wire it between phase and neutral, after a suitable fuse. No wiring direction is imposed. Always choose a maximum continuous voltage above the highest normal voltage of the circuit.\n\nImportant instructions:\n- Do not choose the varistor from its V1mA voltage alone.\n- Use a fuse or thermal protection in series with the supply.\n- A varistor can degrade after several large surges; replace any varistor that is cracked, blackened or has taken a strong discharge.\n- Any work on 220 to 230 V mains must be done with the power off by a qualified person.\n\nMain applications:\n- Protection of AC and DC power supplies\n- Power strips and electrical appliances\n- Chargers and converters\n- Industrial control boards\n- Motors, pumps and solenoid valves\n- Relays, contactors and transformers\n- Electronic projects and repairs\n- LED lighting and home automation systems",
+          "meta_title": "14 mm Varistor Series 14D – Surge Protection",
+          "meta_description": "14 mm MOV varistor series 14D to protect circuits against transient surges, 12 variants from 18 V to 820 V, higher absorption capacity.",
+          "meta_keywords": "varistor, MOV, surge protection, 14D, 14 mm varistor"
+        },
+        "fr": {
+          "name": "Varistance 14 mm Série 14D",
+          "short_description": "Varistance MOV 14 mm série 14D pour protéger les circuits électroniques contre les surtensions, disponible en 12 variantes de 18 V à 820 V.",
+          "description": "Varistance MOV 14 mm Série 14D — Protection contre les surtensions\n\nLa varistance 14 mm série 14D est un composant de protection conçu pour limiter les surtensions transitoires provoquées par la foudre, les moteurs, les relais ou les perturbations du réseau électrique. Elle contribue à protéger les alimentations, appareils électroniques, cartes de commande et équipements industriels.\n\nCette varistance MOV est non polarisée et se branche en parallèle sur le circuit à protéger. Douze variantes sont disponibles, avec des tensions nominales comprises entre 18 V et 820 V. Grâce à son disque plus grand de 14 mm, elle offre une capacité d'absorption supérieure et convient mieux aux surtensions fortes et répétées.\n\nVariantes disponibles (référence – tension de varistance V1mA – tension maximale AC – tension maximale DC) :\n- 14D180K : 18 V – 11 VAC – 14 VDC\n- 14D270K : 27 V – 17 VAC – 22 VDC\n- 14D390K : 39 V – 25 VAC – 31 VDC\n- 14D560K : 56 V – 35 VAC – 45 VDC\n- 14D820K : 82 V – 50 VAC – 65 VDC\n- 14D151K : 150 V – 95 VAC – 125 VDC\n- 14D271K : 270 V – 175 VAC – 225 VDC\n- 14D391K : 390 V – 250 VAC – 320 VDC\n- 14D471K : 470 V – 300 VAC – 385 VDC\n- 14D561K : 560 V – 350 VAC – 460 VDC\n- 14D681K : 680 V – 420 VAC – 560 VDC\n- 14D821K : 820 V – 510 VAC – 670 VDC\n\nValeurs usuelles de la série 14D ; les caractéristiques exactes peuvent varier selon le fabricant et le lot.\n\nComment lire la référence ? Exemple avec 14D471K : 14 signifie un disque d'environ 14 mm de diamètre, D'une varistance en forme de disque, 471 une tension nominale de 470 V, et K une tolérance généralement égale à plus ou moins 10 pour cent.\n\nAttention : la valeur indiquée dans la référence correspond à la tension de varistance mesurée à 1 mA. Elle ne représente pas directement la tension normale d'alimentation.\n\nCaractéristiques principales :\n- Technologie : MOV à oxyde métallique\n- Format : disque radial de 14 mm\n- Montage : traversant sur PCB ou câblage adapté\n- Polarité : aucune, composant bidirectionnel\n- Tolérance : généralement plus ou moins 10 pour cent\n- Fonctionnement : passif, sans alimentation externe\n- Installation : en parallèle avec le circuit\n- Réponse : rapide face aux surtensions transitoires\n- Variantes : 18 V à 820 V\n\nLes valeurs de courant d'impulsion, d'énergie absorbée et de tension de limitation peuvent varier selon la référence et le fabricant.\n\nPrincipe de fonctionnement :\nEn fonctionnement normal, la varistance présente une résistance très élevée et laisse le circuit fonctionner normalement. Lorsqu'une surtension dépasse son seuil, sa résistance diminue rapidement. Elle détourne alors une partie de l'énergie du pic de tension afin de réduire le risque d'endommagement des composants électroniques.\n\nBranchement :\nLa varistance doit être installée en parallèle, jamais en série. Sur un circuit DC, branchez-la entre le positif et le négatif. Sur un circuit AC, branchez-la entre la phase et le neutre, après un fusible adapté. Aucun sens de branchement n'est imposé. Choisissez toujours une tension continue maximale supérieure à la tension normale la plus élevée du circuit.\n\nConsignes importantes :\n- Ne choisissez pas la varistance uniquement à partir de sa tension V1mA.\n- Utilisez un fusible ou une protection thermique en série avec l'alimentation.\n- Une varistance peut se dégrader après plusieurs surtensions importantes ; remplacez toute varistance fissurée, noircie ou ayant subi une forte décharge.\n- Toute intervention sur le secteur 220 à 230 V doit être réalisée hors tension par une personne qualifiée.\n\nApplications principales :\n- Protection des alimentations AC et DC\n- Multiprises et appareils électriques\n- Chargeurs et convertisseurs\n- Cartes de commande industrielles\n- Moteurs, pompes et électrovannes\n- Relais, contacteurs et transformateurs\n- Projets électroniques et réparations\n- Éclairage LED et systèmes domotiques",
+          "meta_title": "Varistance 14 mm Série 14D – Protection contre les Surtensions",
+          "meta_description": "Varistance MOV 14 mm série 14D pour protéger les circuits contre les surtensions transitoires, 12 variantes de 18 V à 820 V, capacité d'absorption supérieure.",
+          "meta_keywords": "varistance, MOV, protection surtension, 14D, varistance 14 mm"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3515",
+      "microplanet_id": 3515,
+      "locales": {
+        "ar": {
+          "name": "فيوز زجاجي 5x20mm",
+          "short_description": "فيوز زجاجي 5 × 20mm، 18 قيمة من 0.1A إلى 30A.\n\nالقيم: 0.1A، 0.2A، 0.25A، 0.4A، 0.5A، 1A، 2A، 3A، 4A، 5A، 6A، 8A، 10A، 12A، 15A، 20A، 25A، 30A\n\nالأبعاد: 5 × 20mm",
+          "description": "فيوز زجاجي 18 قيمة 0.1-30A 5x20mm\n\nفيوز زجاجي 5 × 20mm، 18 قيمة من 0.1A إلى 30A.\n\nالقيم: 0.1A، 0.2A، 0.25A، 0.4A، 0.5A، 1A، 2A، 3A، 4A، 5A، 6A، 8A، 10A، 12A، 15A، 20A، 25A، 30A\n\nالأبعاد: 5 × 20mm.",
+          "meta_title": "فيوز زجاجي 5x20mm 18 قيمة",
+          "meta_description": "فيوز زجاجي 5 × 20mm، 18 قيمة من 0.1A إلى 30A.",
+          "meta_keywords": "فيوز زجاجي، فيوز 5x20mm، فيوز"
+        },
+        "en": {
+          "name": "5x20mm Glass Fuse",
+          "short_description": "Glass fuse 5 x 20 mm, 18 values from 0.1 A to 30 A.\n\nValues: 0.1 A, 0.2 A, 0.25 A, 0.4 A, 0.5 A, 1 A, 2 A, 3 A, 4 A, 5 A, 6 A, 8 A, 10 A, 12 A, 15 A, 20 A, 25 A, 30 A\n\nDimensions: 5 × 20 mm",
+          "description": "5x20mm Glass Fuse, 18 Values, 0.1-30A\n\nGlass fuse 5 x 20 mm, 18 values from 0.1 A to 30 A.\n\nValues: 0.1 A, 0.2 A, 0.25 A, 0.4 A, 0.5 A, 1 A, 2 A, 3 A, 4 A, 5 A, 6 A, 8 A, 10 A, 12 A, 15 A, 20 A, 25 A, 30 A\n\nDimensions: 5 × 20 mm.",
+          "meta_title": "5x20mm Glass Fuse, 18 Values",
+          "meta_description": "Glass fuse 5 x 20 mm, 18 values from 0.1 A to 30 A.",
+          "meta_keywords": "glass fuse, 5x20mm fuse, fuse"
+        },
+        "fr": {
+          "name": "Fusible en verre 5x20mm",
+          "short_description": "Fusible en verre 5 x 20 mm, 18 valeurs de 0.1 A à 30 A.\n\nValeurs : 0.1 A, 0.2 A, 0.25 A, 0.4 A, 0.5 A, 1 A, 2 A, 3 A, 4 A, 5 A, 6 A, 8 A, 10 A, 12 A, 15 A, 20 A, 25 A, 30 A\n\nDimensions : 5 × 20 mm",
+          "description": "Fusible en verre 18 valeurs 0.1-30A 5x20mm\n\nFusible en verre 5 x 20 mm, 18 valeurs de 0.1 A à 30 A.\n\nValeurs : 0.1 A, 0.2 A, 0.25 A, 0.4 A, 0.5 A, 1 A, 2 A, 3 A, 4 A, 5 A, 6 A, 8 A, 10 A, 12 A, 15 A, 20 A, 25 A, 30 A\n\nDimensions : 5 × 20 mm.",
+          "meta_title": "Fusible en verre 5x20mm 18 valeurs",
+          "meta_description": "Fusible en verre 5 x 20 mm, 18 valeurs de 0.1 A à 30 A.",
+          "meta_keywords": "fusible en verre, fusible 5x20mm, fusible"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-5640",
+      "microplanet_id": 5640,
+      "locales": {
+        "ar": {
+          "name": "فيوز سيراميك 5x20mm",
+          "short_description": "فيوز سيراميك M5 × 20mm، 17 قيمة من 0.1A إلى 30A، 250V.\n\nالقيم: 0.1A، 0.2A، 0.25A، 0.4A، 0.5A، 1A، 2A، 3A، 4A، 5A، 6A، 8A، 10A، 12A، 15A، 20A، 25A، 30A\n\nالأبعاد: 5 × 20mm.",
+          "description": "فيوز سيراميك 17 قيمة 0.1-30A\n\nفيوز سيراميك M5 × 20mm، 17 قيمة من 0.1A إلى 30A، 250V.\n\nالقيم: 0.1A، 0.2A، 0.25A، 0.4A، 0.5A، 1A، 2A، 3A، 4A، 5A، 6A، 8A، 10A، 12A، 15A، 20A، 25A، 30A\n\nالأبعاد: 5 × 20mm.",
+          "meta_title": "فيوز سيراميك 5x20mm 17 قيمة",
+          "meta_description": "فيوز سيراميك 5 × 20mm، 17 قيمة من 0.1A إلى 30A، 250V.",
+          "meta_keywords": "فيوز سيراميك، فيوز 5x20mm، فيوز"
+        },
+        "en": {
+          "name": "5x20mm Ceramic Fuse",
+          "short_description": "Ceramic fuse M5 x 20 mm, 17 values from 0.1 A to 30 A, 250 V.\n\nValues: 0.1 A, 0.2 A, 0.25 A, 0.4 A, 0.5 A, 1 A, 2 A, 3 A, 4 A, 5 A, 6 A, 8 A, 10 A, 12 A, 15 A, 20 A, 25 A, 30 A\n\nDimensions: 5 × 20 mm.",
+          "description": "5x20mm Ceramic Fuse, 17 Values, 0.1-30A\n\nCeramic fuse M5 x 20 mm, 17 values from 0.1 A to 30 A, 250 V.\n\nValues: 0.1 A, 0.2 A, 0.25 A, 0.4 A, 0.5 A, 1 A, 2 A, 3 A, 4 A, 5 A, 6 A, 8 A, 10 A, 12 A, 15 A, 20 A, 25 A, 30 A\n\nDimensions: 5 × 20 mm.",
+          "meta_title": "5x20mm Ceramic Fuse, 17 Values",
+          "meta_description": "Ceramic fuse 5 x 20 mm, 17 values from 0.1 A to 30 A, 250 V.",
+          "meta_keywords": "ceramic fuse, 5x20mm fuse, fuse"
+        },
+        "fr": {
+          "name": "Fusible céramique 5x20mm",
+          "short_description": "Fusible céramique M5 x 20 mm, 17 valeurs de 0.1 A à 30 A, 250 V.\n\nValeurs : 0.1 A, 0.2 A, 0.25 A, 0.4 A, 0.5 A, 1 A, 2 A, 3 A, 4 A, 5 A, 6 A, 8 A, 10 A, 12 A, 15 A, 20 A, 25 A, 30 A\n\nDimensions : 5 × 20 mm.",
+          "description": "Fusible céramique 17 valeurs 0.1-30A\n\nFusible céramique M5 x 20 mm, 17 valeurs de 0.1 A à 30 A, 250 V.\n\nValeurs : 0.1 A, 0.2 A, 0.25 A, 0.4 A, 0.5 A, 1 A, 2 A, 3 A, 4 A, 5 A, 6 A, 8 A, 10 A, 12 A, 15 A, 20 A, 25 A, 30 A\n\nDimensions : 5 × 20 mm.",
+          "meta_title": "Fusible céramique 5x20mm 17 valeurs",
+          "meta_description": "Fusible céramique 5 x 20 mm, 17 valeurs de 0.1 A à 30 A, 250 V.",
+          "meta_keywords": "fusible céramique, fusible 5x20mm, fusible"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مجموعة كاملة من الفيوزات الزجاجية سريعة القطع بالحجم القياسي 6×30 مم، تغطي 18 قيمة من 0.10 أمبير حتى 30 أمبير لحماية داراتك في التيار المتردد والمستمر. جسم زجاجي شفاف يتيح لك رؤية حالة الفيوز في لمحة واحدة، وأطراف معدنية مطلية بالقصدير لاتصال موثوق.\n\nمثالي لحماية مصادر التغذية ووحدات الإضاءة والبطاقات الإلكترونية ومكبرات الصوت وأجهزة التوجيه ولوحات راسبيري باي، وأيضا للوحات التحكم والخزائن الصناعية وأجهزة المنزل الذكي. مناسب كذلك للنماذج الأولية ومنصات الاختبار التي تحتاج إلى استبدال سريع للفيوز.\n\nالمواصفات:\n- النوع: فيوز زجاجي سريع القطع\n- الأبعاد: قطر 6 مم × طول 30 مم\n- الجهد الاسمي: 250 فولط متردد / 125 فولط مستمر\n- القيم المتوفرة: 0.10 أمبير، 0.20 أمبير، 0.25 أمبير، 0.40 أمبير، 0.50 أمبير، 1 أمبير، 2 أمبير، 3 أمبير، 4 أمبير، 5 أمبير، 6 أمبير، 8 أمبير، 10 أمبير، 12 أمبير، 15 أمبير، 20 أمبير، 25 أمبير، 30 أمبير\n- قلب الفيوز: سبيكة قصدير ورصاص بنقطة انصهار مضبوطة\n- الأطراف: معدنية مطلية بالقصدير\n- زمن الانصهار: أقل من 4 ثوانٍ عند ضعف التيار الاسمي\n- مقاومة التلامس: أقل من 50 ملي أوم\n- التركيب: حامل فيوز 6×30 مم\n- الاستعمال: حماية مصادر التغذية والإضاءة والبطاقات الإلكترونية ولوحات التحكم ودارات التيار المستمر والمتردد\n\nالتركيب والاستبدال: افصل مصدر الطاقة دائما قبل أي تدخل، واختر فيوزا بنفس القيمة والنوع (6×30 مم، سريع القطع). افتح الحامل، أزل الأنبوب الزجاجي القديم، وأدخل الجديد مع التأكد من التلامس الجيد على الأطراف المعدنية، ثم أعد تشغيل الطاقة وتأكد من عدم وجود حمل زائد.",
+          "meta_description": "فيوز زجاجي سريع 6×30 مم، 250 فولط متردد / 125 فولط مستمر، 18 قيمة من 0.10 إلى 30 أمبير لحماية الدارات الإلكترونية ومصادر التغذية.",
+          "meta_keywords": "فيوز زجاجي, فيوز 6×30 مم, فيوز سريع, حماية الدارات, فيوز 250 فولط",
+          "meta_title": "فيوز زجاجي 6×30 مم سريع – 0.10 إلى 30 أمبير – 250 فولط",
+          "name": "فيوز زجاجي 6×30 مم سريع",
+          "short_description": "مجموعة فيوزات زجاجية سريعة بالحجم القياسي 6×30 مم، تغطي 18 قيمة من 0.10 أمبير حتى 30 أمبير لحماية دارات التيار المتردد والمستمر."
+        },
+        "en": {
+          "description": "A complete assortment of fast-acting glass fuses in the standard 6x30 mm size, covering 18 values from 0.10A to 30A to protect your AC and DC circuits. The transparent glass body lets you check the fuse state at a glance, and the tin-plated metal end caps give a reliable contact.\n\nIdeal for protecting power supplies, lighting units, electronic boards, audio amplifiers, routers and Raspberry Pi boards, as well as control panels, industrial cabinets and home automation devices. It also suits prototyping and test benches that need a quick fuse replacement.\n\nSpecifications:\n- Type: fast-acting glass fuse\n- Dimensions: 6 mm diameter x 30 mm length\n- Rated voltage: 250 VAC / 125 VDC\n- Available values: 0.10A, 0.20A, 0.25A, 0.40A, 0.50A, 1A, 2A, 3A, 4A, 5A, 6A, 8A, 10A, 12A, 15A, 20A, 25A, 30A\n- Fuse element: tin/lead alloy with a controlled melting point\n- End caps: tin-plated metal\n- Melting time: typically under 4 seconds at twice the rated current\n- Contact resistance: under 50 mΩ\n- Mounting: 6x30 mm fuse holder\n- Use: protection of power supplies, lighting, electronic boards, control panels, DC circuits (batteries, chargers) and AC circuits (motors, pumps)\n\nInstallation and replacement: always disconnect the power supply before any work, and choose a fuse of the same value and type (6x30 mm, fast-acting). Open the holder, remove the old glass tube, insert the new one making sure it contacts the metal end caps well, then restore power and check that there is no overload.",
+          "meta_description": "Fast-acting glass fuse 6x30 mm, 250 VAC / 125 VDC, 18 values from 0.10A to 30A to protect electronic circuits and power supplies.",
+          "meta_keywords": "glass fuse, fuse 6x30 mm, fast-acting fuse, circuit protection, 250V fuse",
+          "meta_title": "Fast-Acting Glass Fuse 6x30 mm – 0.10 to 30A – 250V",
+          "name": "Fast-Acting Glass Fuse 6x30 mm",
+          "short_description": "A complete assortment of fast-acting glass fuses in the standard 6x30 mm size, covering 18 values from 0.10A to 30A to protect your AC and DC circuits."
+        },
+        "fr": {
+          "description": "Un assortiment complet de fusibles à action rapide au format standard 6x30 mm, couvrant 18 calibres de 0,10 A à 30 A pour protéger vos circuits en courant alternatif et continu. Le corps en verre transparent permet de vérifier l'état du fusible en un coup d'œil, et les embouts métalliques plaqués étain assurent un contact fiable.\n\nIdéal pour protéger les alimentations, les blocs d'éclairage, les cartes électroniques, les amplificateurs audio, les routeurs et les cartes Raspberry Pi, ainsi que les panneaux de commande, les coffrets industriels et les dispositifs domotiques. Il convient aussi au prototypage et aux bancs de test qui demandent un remplacement rapide du fusible.\n\nCaractéristiques :\n- Type : fusible rapide en verre\n- Format : tube en verre de 6 mm de diamètre x 30 mm de longueur\n- Tension nominale : 250 VAC / 125 VDC\n- Calibres disponibles : 0,10 A, 0,20 A, 0,25 A, 0,40 A, 0,50 A, 1 A, 2 A, 3 A, 4 A, 5 A, 6 A, 8 A, 10 A, 12 A, 15 A, 20 A, 25 A, 30 A\n- Âme fusible : alliage étain/plomb à point de fusion contrôlé\n- Embouts : métal plaqué étain\n- Temps de fusion : typiquement moins de 4 s à deux fois le courant nominal\n- Résistance de contact : moins de 50 mΩ\n- Montage : porte-fusible 6x30 mm\n- Usage : protection des alimentations, de l'éclairage, des cartes électroniques, des panneaux de commande, des circuits DC (batteries, chargeurs) et AC (moteurs, pompes)\n\nInstallation et remplacement : débranchez toujours l'alimentation avant toute intervention, et choisissez un fusible du même calibre et du même type (6x30 mm, action rapide). Ouvrez le porte-fusible, retirez l'ancien tube en verre, insérez le nouveau en veillant à un bon contact sur les embouts métalliques, puis remettez l'alimentation sous tension et vérifiez l'absence de surcharge.",
+          "meta_description": "Fusible en verre à action rapide 6x30 mm, 250 VAC / 125 VDC, 18 calibres de 0,10 A à 30 A pour protéger circuits électroniques et alimentations.",
+          "meta_keywords": "fusible en verre, fusible 6x30 mm, fusible rapide, protection circuit, fusible 250 V",
+          "meta_title": "Fusible en Verre 6x30 mm Rapide – 0,10 à 30 A – 250 V",
+          "name": "Fusible en Verre 6x30 mm à Action Rapide",
+          "short_description": "Un assortiment complet de fusibles à action rapide au format standard 6x30 mm, couvrant 18 calibres de 0,10 A à 30 A pour protéger vos circuits en courant alternatif et continu."
+        }
+      },
+      "microplanet_id": 42468,
+      "sku": "microplanet-42468"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "حامل فيوز عملي يثبت فيوزا زجاجيا 6×30 مم ويحميه بغطاء من البولي كربونات الشفاف. يركب في واجهة العلبة أو الخزانة، ويتيح استبدال الفيوز بسرعة مع رؤية دائمة لحالته دون فتح الغطاء.\n\nجسمه من النايلون الأسود المقاوم للهب، ونوابض تلامس من الفولاذ المقاوم للصدأ المطلي بالنيكل لاتصال موثوق يدوم طويلا. مناسب لحماية دارات التغذية والوحدات الإلكترونية ولوحات التحكم والخزائن الكهربائية الصناعية.\n\nالمواصفات:\n- الفيوز المتوافق: زجاجي 6×30 مم\n- مادة الجسم: نايلون PA66 UL94 V-0 أسود\n- الغطاء: بولي كربونات شفاف\n- التلامس: نابض من الفولاذ المقاوم للصدأ مطلي بالنيكل\n- الجهد الاسمي: 250 فولط متردد / 125 فولط مستمر\n- التيار الأقصى: 10 أمبير حسب نوع الفيوز\n- التركيب: إدخال أمامي، ثقب في اللوحة بقطر 22 مم\n- التثبيت: مشبك خلفي مدمج\n- درجة حرارة التشغيل: من -20 إلى +85 درجة مئوية\n- الاستعمال: حماية دارات التغذية والوحدات الإلكترونية ولوحات التحكم ومكبرات الصوت وأجهزة القياس والأجهزة المنزلية ومركبات الترفيه",
+          "meta_description": "حامل فيوز 6×30 مم بغطاء شفاف من البولي كربونات، جسم نايلون مقاوم للهب، تركيب أمامي في اللوحة، حتى 10 أمبير.",
+          "meta_keywords": "حامل فيوز, حامل فيوز 6×30 مم, غطاء شفاف, حماية الدارات, حامل فيوز للوحة",
+          "meta_title": "حامل فيوز 6×30 مم بغطاء شفاف – 250 فولط – 10 أمبير",
+          "name": "حامل فيوز 6×30 مم بغطاء شفاف",
+          "short_description": "حامل فيوز يثبت فيوزا زجاجيا 6×30 مم ويحميه بغطاء من البولي كربونات الشفاف، مع رؤية دائمة لحالة الفيوز واستبدال سريع."
+        },
+        "en": {
+          "description": "A practical fuse holder that clips a 6x30 mm glass fuse and protects it with a transparent polycarbonate cover. It mounts on the front panel of a box or cabinet, allowing fast fuse replacement with permanent visibility of its state without opening the cover.\n\nIts body is made of flame-retardant black nylon, and the contact springs are nickel-plated stainless steel for a reliable, long-lasting connection. It suits the protection of power supply circuits, electronic modules, control panels and industrial electrical cabinets.\n\nSpecifications:\n- Compatible fuse: 6x30 mm glass fuse\n- Body material: nylon PA66 UL94 V-0, black\n- Cover: transparent polycarbonate\n- Contacts: nickel-plated stainless steel spring\n- Rated voltage: 250 VAC / 125 VDC\n- Maximum current: 10A depending on fuse type\n- Mounting: front insertion, 22 mm diameter panel hole\n- Fixing: integrated rear clip\n- Working temperature: -20 °C to +85 °C\n- Use: protection of power supply circuits and electronic modules, control cabinets, audio amplifiers, measuring equipment, household appliances and leisure vehicles",
+          "meta_description": "Fuse holder 6x30 mm with transparent polycarbonate cover, flame-retardant nylon body, front panel mounting, up to 10A.",
+          "meta_keywords": "fuse holder, fuse holder 6x30 mm, transparent cover, circuit protection, panel fuse holder",
+          "meta_title": "Fuse Holder 6x30 mm with Transparent Cover – 250V – 10A",
+          "name": "Fuse Holder 6x30 mm with Transparent Cover",
+          "short_description": "Fuse holder that clips a 6x30 mm glass fuse and protects it with a transparent polycarbonate cover, for fast replacement and permanent visibility of the fuse state."
+        },
+        "fr": {
+          "description": "Un porte-fusible pratique qui clipse un fusible en verre 6x30 mm et le protège d'un capot en polycarbonate transparent. Il s'installe en façade de boîtier ou de coffret, et offre une manipulation rapide du fusible avec une visibilité permanente de son état, sans ouvrir le capot.\n\nSon corps est en nylon noir résistant à la flamme, et ses ressorts de contact en acier inoxydable nickelé assurent une connexion fiable et durable. Il convient à la protection des circuits d'alimentation, des modules électroniques, des coffrets de commande et des armoires électriques industrielles.\n\nCaractéristiques :\n- Fusible compatible : fusible en verre 6x30 mm\n- Matériau du corps : nylon PA66 UL94 V-0, noir\n- Capot : polycarbonate transparent\n- Contacts : ressort en acier inoxydable nickelé\n- Tension nominale : 250 VAC / 125 VDC\n- Courant maximal : 10 A selon le type de fusible\n- Montage : insertion frontale, perçage de panneau de 22 mm de diamètre\n- Fixation : clip arrière intégré\n- Température de service : de -20 °C à +85 °C\n- Usage : protection des circuits d'alimentation et des modules électroniques, coffrets de commande, amplificateurs audio, équipements de mesure, appareils électroménagers et véhicules de loisir",
+          "meta_description": "Porte-fusible 6x30 mm avec capot transparent en polycarbonate, corps en nylon résistant à la flamme, montage frontal sur panneau, jusqu'à 10 A.",
+          "meta_keywords": "porte-fusible, porte-fusible 6x30 mm, capot transparent, protection circuit, porte-fusible panneau",
+          "meta_title": "Porte-Fusible 6x30 mm avec Capot Transparent – 250 V – 10 A",
+          "name": "Porte-Fusible 6x30 mm avec Capot Transparent",
+          "short_description": "Ce porte-fusible clipse un fusible en verre 6x30 mm et le protège d'un capot en polycarbonate transparent, pour un remplacement rapide et une visibilité permanente de son état."
+        }
+      },
+      "microplanet_id": 42654,
+      "sku": "microplanet-42654"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "حامل فيوز عملي بأرجل لحام وغطاء، يحمل فيوزات 5×20 مم ويحمي مشاريعك الإلكترونية من زيادة التيار. يثبت مباشرة على اللوحة الإلكترونية ويتيح استبدال الفيوز بسهولة عند الحاجة.\n\nالمواصفات:\n- النوع: حامل فيوز بأرجل لحام وغطاء\n- الفيوز المتوافق: 5×20 مم\n- الأبعاد: 28×9.7×18.2 مم\n- الاستعمال: حماية المشاريع والدارات الإلكترونية من زيادة التيار",
+          "meta_description": "حامل فيوز 5×20 مم بأرجل لحام وغطاء لحماية مشاريعك الإلكترونية من زيادة التيار، مع استبدال سهل للفيوز.",
+          "meta_keywords": "حامل فيوز, حامل فيوز 5×20 مم, حماية الدارات, حامل فيوز لحام, فيوز إلكتروني",
+          "meta_title": "حامل فيوز 5×20 مم – أرجل لحام مع غطاء",
+          "name": "حامل فيوز 5×20 مم",
+          "short_description": "حامل فيوز بأرجل لحام وغطاء، متوافق مع فيوزات 5×20 مم لحماية مشاريعك من زيادة التيار."
+        },
+        "en": {
+          "description": "A practical fuse holder with DIP pins and a cover, holding 5x20 mm fuses to protect your electronic projects against overcurrent. It mounts directly on the circuit board and lets you replace the fuse easily when needed.\n\nSpecifications:\n- Type: fuse holder with DIP pins and cover\n- Compatible fuse: 5x20 mm\n- Dimensions: 28x9.7x18.2 mm\n- Use: protection of electronic projects and circuits against overcurrent",
+          "meta_description": "Fuse holder 5x20 mm with DIP pins and cover to protect your electronic projects against overcurrent, with easy fuse replacement.",
+          "meta_keywords": "fuse holder, fuse holder 5x20 mm, circuit protection, DIP fuse holder, electronic fuse",
+          "meta_title": "Fuse Holder 5x20 mm – DIP Pins with Cover",
+          "name": "Fuse Holder 5x20 mm",
+          "short_description": "Fuse holder with DIP pins and a cover, compatible with 5x20 mm fuses to protect your projects against overcurrent."
+        },
+        "fr": {
+          "description": "Un porte-fusible pratique à broches DIP avec couvercle, qui accueille les fusibles 5x20 mm et protège vos projets électroniques contre les surintensités. Il se monte directement sur le circuit imprimé et permet de remplacer le fusible facilement quand c'est nécessaire.\n\nCaractéristiques :\n- Type : porte-fusible à broches DIP avec couvercle\n- Fusible compatible : 5x20 mm\n- Dimensions : 28x9,7x18,2 mm\n- Usage : protection des projets et des circuits électroniques contre les surintensités",
+          "meta_description": "Porte-fusible 5x20 mm à broches DIP avec couvercle, pour protéger vos projets électroniques contre les surintensités, avec remplacement facile du fusible.",
+          "meta_keywords": "porte-fusible, porte-fusible 5x20 mm, protection circuit, porte-fusible DIP, fusible électronique",
+          "meta_title": "Porte-Fusible 5x20 mm – Broches DIP avec Couvercle",
+          "name": "Porte-Fusible 5x20 mm",
+          "short_description": "Support de fusible à broches DIP avec couvercle, compatible avec les fusibles 5x20 mm, pour protéger vos projets contre les surintensités."
+        }
+      },
+      "microplanet_id": 3516,
+      "sku": "microplanet-3516"
+    },
+    {
+      "sku": "microplanet-3533",
+      "microplanet_id": 3533,
+      "locales": {
+        "ar": {
+          "name": "كابل حامل فيوز مسطح",
+          "short_description": "حامل فيوز مسطح مع كابل، لحماية مشاريعك من التيار الزائد.\n\nمتوافق مع فيوزات 5 × 20mm\n\nالأبعاد: 28 × 9.7 × 18.2mm",
+          "description": "كابل حامل فيوز مسطح\n\nكابل حامل فيوز (دعامة) مسطح مع كابل، لحماية مشاريعك من التيار الزائد.\n\nمتوافق مع فيوزات 5 × 20mm\n\nالأبعاد: 28 × 9.7 × 18.2mm.",
+          "meta_title": "كابل حامل فيوز مسطح",
+          "meta_description": "حامل فيوز مسطح مع كابل، لحماية مشاريعك من التيار الزائد، 28 × 9.7 × 18.2mm.",
+          "meta_keywords": "حامل فيوز، دعامة فيوز، فيوز، كابل"
+        },
+        "en": {
+          "name": "Flat Fuse Holder Cable",
+          "short_description": "Flat fuse holder with cable, to protect your projects against overcurrent.\n\nCompatible with 5 × 20 mm fuses\n\nDimensions: 28 × 9.7 × 18.2 mm",
+          "description": "Flat Fuse Holder Cable\n\nFlat fuse holder (support) cable, to protect your projects against overcurrent.\n\nCompatible with 5 × 20 mm fuses\n\nDimensions: 28 × 9.7 × 18.2 mm.",
+          "meta_title": "Flat Fuse Holder Cable",
+          "meta_description": "Flat fuse holder with cable, to protect your projects against overcurrent, 28 × 9.7 × 18.2 mm.",
+          "meta_keywords": "fuse holder, fuse support, fuse, cable"
+        },
+        "fr": {
+          "name": "Câble porte-fusible plat",
+          "short_description": "Support pour fusible plat avec câble, pour protéger vos projets contre les surintensités.\n\nCompatible avec les fusibles de 5 × 20 mm\n\nDimensions : 28 × 9.7 × 18.2 mm",
+          "description": "Câble porte-fusible plat\n\nCâble porte-fusible (support) plat avec câble, pour protéger vos projets contre les surintensités.\n\nCompatible avec les fusibles de 5 × 20 mm\n\nDimensions : 28 × 9.7 × 18.2 mm.",
+          "meta_title": "Câble porte-fusible plat",
+          "meta_description": "Support pour fusible plat avec câble, pour protéger vos projets contre les surintensités, 28 × 9.7 × 18.2 mm.",
+          "meta_keywords": "porte-fusible, support de fusible, fusible, câble"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3535",
+      "microplanet_id": 3535,
+      "locales": {
+        "ar": {
+          "name": "مقاومة متغيرة دوارة WH148",
+          "short_description": "مقاومة متغيرة دوارة، 9 قيم من 1KΩ إلى 1MΩ.\n\nالقيم: 1KΩ، 2KΩ، 5KΩ، 10KΩ، 20KΩ، 50KΩ، 100KΩ، 250KΩ، 500KΩ، 1MΩ.",
+          "description": "مقاومة متغيرة دوارة WH148 10 قيم 1K-1MΩ\n\nمقاومة متغيرة دوارة WH148، 10 قيم من 1KΩ إلى 1MΩ.\n\nالقيم: 1KΩ، 2KΩ، 5KΩ، 10KΩ، 20KΩ، 50KΩ، 100KΩ، 250KΩ، 500KΩ، 1MΩ.",
+          "meta_title": "مقاومة متغيرة دوارة WH148",
+          "meta_description": "مقاومة متغيرة دوارة WH148، 10 قيم من 1KΩ إلى 1MΩ.",
+          "meta_keywords": "مقاومة متغيرة دوارة، WH148، مقاومة متغيرة، إلكترونيات"
+        },
+        "en": {
+          "name": "WH148 Rotary Potentiometer",
+          "short_description": "Rotary potentiometer, 9 values from 1 KΩ to 1 MΩ.\n\nValues: 1 KΩ, 2 KΩ, 5 KΩ, 10 KΩ, 20 KΩ, 50 KΩ, 100 KΩ, 250 KΩ, 500 KΩ, 1 MΩ.",
+          "description": "WH148 Rotary Potentiometer, 10 Values, 1K-1MΩ\n\nWH148 rotary potentiometer, 10 values from 1 KΩ to 1 MΩ.\n\nValues: 1 KΩ, 2 KΩ, 5 KΩ, 10 KΩ, 20 KΩ, 50 KΩ, 100 KΩ, 250 KΩ, 500 KΩ, 1 MΩ.",
+          "meta_title": "WH148 Rotary Potentiometer",
+          "meta_description": "WH148 rotary potentiometer, 10 values from 1 KΩ to 1 MΩ.",
+          "meta_keywords": "rotary potentiometer, WH148, potentiometer, electronics"
+        },
+        "fr": {
+          "name": "Potentiomètre rotatif WH148",
+          "short_description": "Potentiomètre rotatif, 9 valeurs de 1 KΩ à 1 MΩ.\n\nValeurs : 1 KΩ, 2 KΩ, 5 KΩ, 10 KΩ, 20 KΩ, 50 KΩ, 100 KΩ, 250 KΩ, 500 KΩ, 1 MΩ.",
+          "description": "Potentiomètre rotatif WH148 10 valeurs 1K-1MΩ\n\nPotentiomètre rotatif WH148, 10 valeurs de 1 KΩ à 1 MΩ.\n\nValeurs : 1 KΩ, 2 KΩ, 5 KΩ, 10 KΩ, 20 KΩ, 50 KΩ, 100 KΩ, 250 KΩ, 500 KΩ, 1 MΩ.",
+          "meta_title": "Potentiomètre rotatif WH148",
+          "meta_description": "Potentiomètre rotatif WH148, 10 valeurs de 1 KΩ à 1 MΩ.",
+          "meta_keywords": "potentiomètre rotatif, WH148, potentiomètre, électronique"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3543",
+      "microplanet_id": 3543,
+      "locales": {
+        "ar": {
+          "name": "غطاء مقاومة متغيرة دوارة",
+          "short_description": "غطاء بلاستيكي لمقاومة متغيرة دوارة، 6 ألوان.",
+          "description": "غطاء مقاومة متغيرة دوارة\n\nغطاء بلاستيكي لمقاومة متغيرة دوارة، 6 ألوان.",
+          "meta_title": "غطاء مقاومة متغيرة دوارة",
+          "meta_description": "غطاء بلاستيكي لمقاومة متغيرة دوارة، 6 ألوان.",
+          "meta_keywords": "غطاء مقاومة متغيرة، مقبض، مقاومة متغيرة"
+        },
+        "en": {
+          "name": "Cap for Rotary Potentiometer",
+          "short_description": "Plastic cap for rotary potentiometer, 6 colours.",
+          "description": "Cap for Rotary Potentiometer\n\nPlastic cap for rotary potentiometer, 6 colours.",
+          "meta_title": "Cap for Rotary Potentiometer",
+          "meta_description": "Plastic cap for rotary potentiometer, 6 colours.",
+          "meta_keywords": "potentiometer cap, knob, potentiometer"
+        },
+        "fr": {
+          "name": "Bouchon pour potentiomètre rotatif",
+          "short_description": "Bouchon en plastique pour potentiomètre rotatif, 6 couleurs.",
+          "description": "Bouchon pour potentiomètre rotatif\n\nBouchon en plastique pour potentiomètre rotatif, 6 couleurs.",
+          "meta_title": "Bouchon pour potentiomètre rotatif",
+          "meta_description": "Bouchon en plastique pour potentiomètre rotatif, 6 couleurs.",
+          "meta_keywords": "bouchon de potentiomètre, bouton, potentiomètre"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مقاومة متغيرة دقيقة متعددة الدورات من نوع 3296W لضبط دقيق جدا في داراتك الإلكترونية. بدقة 25 دورة كاملة، تتيح لك الوصول إلى القيمة المطلوبة بخطوات صغيرة وثابتة، مثالية لمعايرة الدارات الحساسة وضبط الجهد والتيار بدقة.\n\nالمواصفات:\n- النوع: مقاومة متغيرة دقيقة متعددة الدورات 3296W\n- الدقة: 25 دورة\n- القيم المتوفرة: 100 أوم، 500 أوم، 1 كيلو أوم، 2 كيلو أوم، 5 كيلو أوم، 10 كيلو أوم، 20 كيلو أوم، 50 كيلو أوم، 100 كيلو أوم، 200 كيلو أوم، 500 كيلو أوم، 1 ميغا أوم، 2 ميغا أوم\n- الاستعمال: معايرة دقيقة وضبط الجهد والتيار في الدارات الإلكترونية الحساسة",
+          "meta_description": "مقاومة متغيرة دقيقة متعددة الدورات 3296W بدقة 25 دورة، 13 قيمة من 100 أوم حتى 2 ميغا أوم لمعايرة دقيقة للدارات الإلكترونية.",
+          "meta_keywords": "مقاومة متغيرة دقيقة, بوتونسيومتر متعدد الدورات, 3296W, معايرة دقيقة, مقاومة 2 ميغا أوم",
+          "meta_title": "مقاومة متغيرة دقيقة متعددة الدورات 3296W – 100 أوم إلى 2 ميغا أوم",
+          "name": "مقاومة متغيرة دقيقة متعددة الدورات 3296W",
+          "short_description": "مقاومة متغيرة دقيقة متعددة الدورات 3296W بدقة 25 دورة، متوفرة بـ 13 قيمة من 100 أوم حتى 2 ميغا أوم لضبط دقيق جدا في الدارات الإلكترونية."
+        },
+        "en": {
+          "description": "A 3296W multiturn precision potentiometer for very fine tuning in your electronic circuits. With 25 full turns of adjustment, it lets you reach the exact value you need in small, steady steps, ideal for fine-tuning sensitive circuits and setting voltage and current precisely.\n\nSpecifications:\n- Type: 3296W multiturn precision potentiometer\n- Adjustment: 25 turns\n- Available values: 100Ω, 500Ω, 1KΩ, 2KΩ, 5KΩ, 10KΩ, 20KΩ, 50KΩ, 100KΩ, 200KΩ, 500KΩ, 1MΩ, 2MΩ\n- Use: fine calibration and precise voltage and current setting in sensitive electronic circuits",
+          "meta_description": "3296W multiturn precision potentiometer with 25-turn adjustment, 13 values from 100Ω to 2MΩ for fine calibration of electronic circuits.",
+          "meta_keywords": "precision potentiometer, multiturn potentiometer, 3296W, fine calibration, 2MΩ potentiometer",
+          "meta_title": "Multiturn Precision Potentiometer 3296W – 100Ω to 2MΩ",
+          "name": "Multiturn Precision Potentiometer 3296W",
+          "short_description": "3296W multiturn precision potentiometer with 25-turn adjustment, available in 13 values from 100Ω to 2MΩ for very fine tuning in electronic circuits."
+        },
+        "fr": {
+          "description": "Un potentiomètre de précision multitours 3296W pour un réglage très fin dans vos circuits électroniques. Avec 25 tours complets de réglage, il permet d'atteindre la valeur exacte recherchée par petits pas réguliers, idéal pour l'étalonnage des circuits sensibles et le réglage précis de la tension et du courant.\n\nCaractéristiques :\n- Type : potentiomètre de précision multitours 3296W\n- Réglage : 25 tours\n- Valeurs disponibles : 100 Ω, 500 Ω, 1 kΩ, 2 kΩ, 5 kΩ, 10 kΩ, 20 kΩ, 50 kΩ, 100 kΩ, 200 kΩ, 500 kΩ, 1 MΩ, 2 MΩ\n- Usage : étalonnage fin et réglage précis de la tension et du courant dans les circuits électroniques sensibles",
+          "meta_description": "Potentiomètre de précision multitours 3296W à 25 tours, 13 valeurs de 100 Ω à 2 MΩ, pour l'étalonnage fin des circuits électroniques.",
+          "meta_keywords": "potentiomètre de précision, potentiomètre multitours, 3296W, étalonnage fin, potentiomètre 2 MΩ",
+          "meta_title": "Potentiomètre de Précision Multitours 3296W – 100 Ω à 2 MΩ",
+          "name": "Potentiomètre de Précision Multitours 3296W",
+          "short_description": "Potentiomètre de précision multitours 3296W à 25 tours, disponible en 13 valeurs de 100 Ω à 2 MΩ, pour un réglage très fin dans les circuits électroniques."
+        }
+      },
+      "microplanet_id": 3544,
+      "sku": "microplanet-3544"
+    },
+    {
+      "sku": "microplanet-22670",
+      "microplanet_id": 22670,
+      "locales": {
+        "ar": {
+          "name": "مقاومة متغيرة دقيقة متعددة الدورات 3590S",
+          "short_description": "مقاومة متغيرة دقيقة متعددة الدورات 3590S، مع زر تحكم.",
+          "description": "مقاومة متغيرة دقيقة متعددة الدورات 3590S 5 قيم\n\nمقاومة متغيرة دقيقة متعددة الدورات 3590S، مع زر تحكم.\n\nالقيم: 100Ω، 1KΩ، 5KΩ، 2KΩ، 10KΩ، 20KΩ، 50KΩ، 100KΩ\n\nالدقة: 10 دورات\n\nزر تحكم المقاومة المتغيرة له سطح أملس وسهل التركيب. وهو يستعمل خصيصا للمقاومات المتغيرة.\n\nالزر مصنوع من مادة عالية الجودة، صلب ويضمن المتانة.\n\nالمادة: بلاستيك\n\nالقطر: 26mm\n\nالارتفاع: 15mm\n\nقطر الثقب: 6.4mm / 6mm\n\nالقطر: 40mm\n\nقطر المحور: 10mm\n\nالسمك: 0.5mm",
+          "meta_title": "مقاومة متغيرة دقيقة متعددة الدورات 3590S",
+          "meta_description": "مقاومة متغيرة دقيقة متعددة الدورات 3590S، مع زر تحكم، 10 دورات.",
+          "meta_keywords": "مقاومة متغيرة دقيقة، متعددة الدورات، 3590S، مقاومة متغيرة"
+        },
+        "en": {
+          "name": "3590S Multi-Turn Precision Potentiometer",
+          "short_description": "3590S multi-turn precision potentiometer, with control knob.",
+          "description": "3590S Multi-Turn Precision Potentiometer, 5 Values\n\n3590S multi-turn precision potentiometer, with control knob.\n\nValues: 100 Ω, 1 KΩ, 5 KΩ, 2 KΩ, 10 KΩ, 20 KΩ, 50 KΩ, 100 KΩ\n\nPrecision: 10 turns\n\nThe potentiometer control knob has a smooth surface and is easy to install. It is specially used for potentiometers.\n\nThe knob is made of a high-quality material, solid and guaranteeing durability.\n\nMaterial: plastic\n\nDiameter: 26 mm\n\nHeight: 15 mm\n\nBore diameter: 6.4 mm / 6 mm\n\nDiameter: 40 mm\n\nShaft diameter: 10 mm\n\nThickness: 0.5 mm",
+          "meta_title": "3590S Multi-Turn Precision Potentiometer",
+          "meta_description": "3590S multi-turn precision potentiometer, with control knob, 10 turns.",
+          "meta_keywords": "precision potentiometer, multi-turn, 3590S, potentiometer"
+        },
+        "fr": {
+          "name": "Potentiomètre de précision multitours 3590S",
+          "short_description": "Potentiomètre de précision multitours 3590S, avec bouton de commande.",
+          "description": "Potentiomètre de précision multitours 3590S 5 valeurs\n\nPotentiomètre de précision multitours 3590S, avec bouton de commande.\n\nValeurs : 100 Ω, 1 KΩ, 5 KΩ, 2 KΩ, 10 KΩ, 20 KΩ, 50 KΩ, 100 KΩ\n\nPrécision : 10 tours\n\nLe bouton de commande du potentiomètre a une surface lisse et est facile à installer. Il est spécialement utilisé pour les potentiomètres.\n\nLe bouton est fabriqué dans un matériau de haute qualité, solide et qui garantit la durabilité.\n\nMatériau : plastique\n\nDiamètre : 26 mm\n\nHauteur : 15 mm\n\nDiamètre de l’alésage : 6.4 mm / 6 mm\n\nDiamètre : 40 mm\n\nDiamètre de l’axe : 10 mm\n\nÉpaisseur : 0,5 mm",
+          "meta_title": "Potentiomètre de précision multitours 3590S",
+          "meta_description": "Potentiomètre de précision multitours 3590S, avec bouton de commande, 10 tours.",
+          "meta_keywords": "potentiomètre de précision, multitours, 3590S, potentiomètre"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مقاومة متغيرة صغيرة من نوع Trimpot RM065 لضبط ومعايرة داراتك الإلكترونية مباشرة على اللوحة. حجمها الصغير يناسب اللوحات المدمجة، وتتيح لك ضبط القيمة بدقة بمفك صغير ثم تثبيتها دون تغيير.\n\nالمواصفات:\n- النوع: مقاومة متغيرة صغيرة Trimpot RM065\n- القيم المتوفرة: 100 أوم، 200 أوم، 500 أوم، 1 كيلو أوم، 2 كيلو أوم، 5 كيلو أوم، 10 كيلو أوم، 20 كيلو أوم، 50 كيلو أوم، 100 كيلو أوم، 200 كيلو أوم، 500 كيلو أوم، 1 ميغا أوم، 2 ميغا أوم\n- الاستعمال: ضبط ومعايرة الدارات الإلكترونية على اللوحة",
+          "meta_description": "مقاومة متغيرة صغيرة Trimpot RM065 بـ 14 قيمة من 100 أوم حتى 2 ميغا أوم لضبط ومعايرة الدارات الإلكترونية على اللوحة.",
+          "meta_keywords": "تريمبوت, مقاومة متغيرة صغيرة, RM065, معايرة الدارات, مقاومة 2 ميغا أوم",
+          "meta_title": "مقاومة متغيرة صغيرة Trimpot RM065 – 100 أوم إلى 2 ميغا أوم",
+          "name": "مقاومة متغيرة صغيرة Trimpot RM065",
+          "short_description": "مقاومة متغيرة صغيرة Trimpot RM065 متوفرة بـ 14 قيمة من 100 أوم حتى 2 ميغا أوم لضبط ومعايرة الدارات الإلكترونية على اللوحة."
+        },
+        "en": {
+          "description": "A compact RM065 Trimpot trimming potentiometer for tuning and fine-tuning your electronic circuits directly on the board. Its small size suits compact boards, and it lets you set the value precisely with a small screwdriver, then leave it fixed.\n\nSpecifications:\n- Type: RM065 Trimpot trimming potentiometer\n- Available values: 100Ω, 200Ω, 500Ω, 1KΩ, 2KΩ, 5KΩ, 10KΩ, 20KΩ, 50KΩ, 100KΩ, 200KΩ, 500KΩ, 1MΩ, 2MΩ\n- Use: tuning and calibration of electronic circuits on the board",
+          "meta_description": "RM065 Trimpot trimming potentiometer in 14 values from 100Ω to 2MΩ for tuning and fine-tuning electronic circuits on the board.",
+          "meta_keywords": "trimpot, trimming potentiometer, RM065, circuit calibration, 2MΩ potentiometer",
+          "meta_title": "Trimpot Trimming Potentiometer RM065 – 100Ω to 2MΩ",
+          "name": "Trimpot Trimming Potentiometer RM065",
+          "short_description": "RM065 Trimpot trimming potentiometer available in 14 values from 100Ω to 2MΩ for tuning and fine-tuning electronic circuits on the board."
+        },
+        "fr": {
+          "description": "Un potentiomètre Trimpot RM065 compact pour régler et étalonner vos circuits électroniques directement sur la carte. Sa petite taille convient aux cartes compactes, et il permet de régler la valeur avec précision à l'aide d'un petit tournevis, puis de la laisser fixe.\n\nCaractéristiques :\n- Type : potentiomètre Trimpot RM065\n- Valeurs disponibles : 100 Ω, 200 Ω, 500 Ω, 1 kΩ, 2 kΩ, 5 kΩ, 10 kΩ, 20 kΩ, 50 kΩ, 100 kΩ, 200 kΩ, 500 kΩ, 1 MΩ, 2 MΩ\n- Usage : réglage et étalonnage des circuits électroniques sur la carte",
+          "meta_description": "Potentiomètre Trimpot RM065 en 14 valeurs de 100 Ω à 2 MΩ, pour régler et étalonner les circuits électroniques sur la carte.",
+          "meta_keywords": "trimpot, potentiomètre ajustable, RM065, étalonnage circuit, potentiomètre 2 MΩ",
+          "meta_title": "Potentiomètre Trimpot RM065 – 100 Ω à 2 MΩ",
+          "name": "Potentiomètre Trimpot RM065",
+          "short_description": "Potentiomètre Trimpot RM065 disponible en 14 valeurs de 100 Ω à 2 MΩ, pour régler et étalonner les circuits électroniques sur la carte."
+        }
+      },
+      "microplanet_id": 3552,
+      "sku": "microplanet-3552"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "ملف حلقي (تورويدال) لتصفية التداخل الكهرومغناطيسي EMI/EMC، بنواة فيريت من نوع 5026 وتسرب مغناطيسي منخفض، لتصفية الضجيج وقمع التداخل في مصادر التغذية المقطعة وخطوط البيانات ودارات القدرة.\n\nالمواصفات:\n- النوع: ملف حلقي (تورويدال) بنواة فيريت\n- النواة: فيريت نوع 5026، القطر الخارجي 13 مم، القطر الداخلي 6 مم، السماكة 5 مم\n- السلك: نحاس مطلي بقطر 0.45 مم\n- القيم المتوفرة: 10، 22، 33، 47، 68، 100، 220، 330، 470 ميكروهنري\n- أقصى تيار موصى به: 3 أمبير\n- المقاومة المستمرة: حوالي 0.6 إلى 1.5 أوم حسب القيمة\n- نطاق التردد المفيد: من بضعة كيلوهرتز إلى عدة ميغاهرتز\n- مقاومة عالية في الترددات العالية لتصفية فعالة للضجيج\n- التوصيل: طرفا السلك النحاسي المطلي يلحمان مباشرة على لوحة الدارة أو يثبتان على قواعد بخطوة 2.54 مم\n\nالاستعمالات:\n- تصفية EMI/EMC في مصادر التغذية المقطعة ومحولات DC-DC\n- قمع الضجيج على خطوط USB وCAN وEthernet وI2C وSPI\n- تنعيم جهد الخرج في مصادر التغذية المستقرة\n- حماية دارات الصوت والترددات الراديوية من التداخل\n- دارات الرنين وفصل الترددات العالية\n\nنصيحة تركيب: ضع النواة قرب مدخل أو مخرج المحول للحصول على أفضل تصفية للضجيج.",
+          "meta_description": "ملف حلقي (تورويدال) بنواة فيريت لتصفية التداخل الكهرومغناطيسي EMI/EMC، بقيم من 10 إلى 470 ميكروهنري وتيار حتى 3 أمبير، لمصادر التغذية وخطوط البيانات.",
+          "meta_keywords": "ملف حلقي, تورويدال, EMI, EMC, فيريت, تصفية الضجيج, ملف كهربائي",
+          "meta_title": "ملف حلقي تورويدال EMI/EMC – نواة فيريت – 10 إلى 470 ميكروهنري",
+          "name": "ملف حلقي (تورويدال) لتصفية التداخل الكهرومغناطيسي EMI/EMC",
+          "short_description": "ملف حلقي (تورويدال) بنواة فيريت وتسرب مغناطيسي منخفض، مصمم لتصفية الضجيج وقمع التداخل الكهرومغناطيسي في مصادر التغذية وخطوط البيانات ودارات القدرة."
+        },
+        "en": {
+          "description": "Toroidal inductor for EMI/EMC filtering, with a type 5026 ferrite core and low magnetic leakage, to filter noise and suppress electromagnetic interference in switch-mode power supplies, data lines and power circuits.\n\nSpecifications:\n- Type: toroidal inductor with ferrite core\n- Core: type 5026 ferrite, 13 mm outer diameter, 6 mm inner diameter, 5 mm thick\n- Wire: enamelled copper, 0.45 mm diameter\n- Available values: 10, 22, 33, 47, 68, 100, 220, 330, 470 uH\n- Maximum recommended current: 3A\n- DC resistance: typically 0.6 to 1.5 ohm depending on the value\n- Useful frequency range: from a few kHz to several MHz\n- High impedance at high frequency for effective noise filtering\n- Connection: the two ends of the enamelled copper wire solder directly onto the PCB or fit 2.54 mm through-hole mounts\n\nTypical uses:\n- EMI/EMC filtering in switch-mode power supplies and DC-DC converters\n- Noise suppression on USB, CAN, Ethernet, I2C and SPI lines\n- Smoothing the output voltage of regulated power supplies\n- Protecting audio and RF circuits against interference\n- Resonant circuits and high-frequency decoupling\n\nMounting tip: place the core near the input or output of your converter for the best noise filtering.",
+          "meta_description": "Toroidal inductor with ferrite core for EMI/EMC filtering, values from 10 to 470 uH and current up to 3A, for power supplies and data lines.",
+          "meta_keywords": "toroidal inductor, EMI, EMC, ferrite, noise filter, choke, inductor",
+          "meta_title": "Toroidal Inductor EMI/EMC – Ferrite Core – 10 to 470 uH",
+          "name": "Toroidal Inductor for EMI/EMC Filtering",
+          "short_description": "A toroidal inductor with a ferrite core and low magnetic leakage, designed to filter noise and suppress electromagnetic interference (EMI/EMC) in switch-mode power supplies, data lines and power circuits."
+        },
+        "fr": {
+          "description": "Inductance toroïdale pour filtrage EMI/EMC, à noyau ferrite type 5026 et à faible fuite magnétique, pour filtrer les parasites et supprimer les interférences électromagnétiques dans les alimentations à découpage, les lignes de données et les circuits de puissance.\n\nCaractéristiques :\n- Type : inductance toroïdale à noyau ferrite\n- Noyau : ferrite type 5026, diamètre extérieur 13 mm, diamètre intérieur 6 mm, épaisseur 5 mm\n- Fil : cuivre émaillé de 0,45 mm de diamètre\n- Valeurs disponibles : 10, 22, 33, 47, 68, 100, 220, 330, 470 µH\n- Courant maximal recommandé : 3A\n- Résistance DC : typiquement 0,6 à 1,5 Ω selon la valeur\n- Plage de fréquence utile : de quelques kHz à plusieurs MHz\n- Impédance élevée en haute fréquence pour un filtrage efficace des parasites\n- Connexion : les deux extrémités du fil de cuivre émaillé se soudent directement sur le PCB ou se fixent sur des supports traversants de 2,54 mm\n\nApplications typiques :\n- Filtrage EMI/EMC des alimentations à découpage et des convertisseurs DC-DC\n- Suppression des parasites sur les lignes USB, CAN, Ethernet, I2C et SPI\n- Lissage de la tension de sortie des alimentations stabilisées\n- Protection des circuits audio et RF contre les interférences\n- Circuits résonants et découplage haute fréquence\n\nConseil de montage : placez le noyau près de l'entrée ou de la sortie de votre convertisseur pour un filtrage optimal des parasites.",
+          "meta_description": "Inductance toroïdale à noyau ferrite pour le filtrage EMI/EMC, valeurs de 10 à 470 µH et courant jusqu'à 3A, pour alimentations et lignes de données.",
+          "meta_keywords": "inductance toroïdale, EMI, EMC, ferrite, filtre antiparasite, choke, inductance",
+          "meta_title": "Inductance Toroïdale EMI/EMC – Noyau Ferrite – 10 à 470 µH",
+          "name": "Inductance Toroïdale pour Filtrage EMI/EMC",
+          "short_description": "Inductance toroïdale à noyau ferrite et à faible fuite magnétique, conçue pour filtrer les parasites et supprimer les interférences électromagnétiques (EMI/EMC) dans les alimentations à découpage, les lignes de données et les circuits de puissance."
+        }
+      },
+      "microplanet_id": 42490,
+      "sku": "microplanet-42490"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "ملف كهربائي 6×8 مم بنواة فيريت مغناطيسية وسلك نحاسي، متوفر في 17 قيمة تغطي نطاقا واسعا من 2.2 ميكروهنري إلى 100 ملي هنري، لدارات التصفية وتخزين الطاقة ومصادر التغذية.\n\nالمواصفات:\n- الأبعاد: 6×8 مم\n- القيم المتوفرة: 2.2، 4.7، 10، 22، 47، 100، 220، 470، 680 ميكروهنري، و1، 2.2، 3.3، 4.7، 10، 22، 47، 100 ملي هنري\n- السلك: سلك نحاسي\n- مقاس السلك: 2UEW بقطر 0.27 مم\n- النواة المغناطيسية: فيريت\n- نطاق درجة حرارة التشغيل: من -20 إلى +80 درجة مئوية\n\nاختر القيمة المناسبة لدارتك من القائمة، فكل قيمة تصلح لتردد وتيار مختلفين في تطبيقات التصفية والتخزين.",
+          "meta_description": "ملف كهربائي 6×8 مم بنواة فيريت، 17 قيمة من 2.2 ميكروهنري إلى 100 ملي هنري، سلك نحاسي 0.27 مم، لدارات التصفية ومصادر التغذية.",
+          "meta_keywords": "ملف كهربائي, ملف 6×8 مم, فيريت, ملف تصفية, محث",
+          "meta_title": "ملف كهربائي 6×8 مم – 17 قيمة – 2.2 ميكروهنري إلى 100 ملي هنري",
+          "name": "ملف كهربائي 6×8 مم – 17 قيمة من 2.2 ميكروهنري إلى 100 ملي هنري",
+          "short_description": "ملف كهربائي صغير 6×8 مم بنواة فيريت وسلك نحاسي، متوفر بـ 17 قيمة من 2.2 ميكروهنري إلى 100 ملي هنري، لدارات التصفية وتخزين الطاقة."
+        },
+        "en": {
+          "description": "6x8mm inductor with a magnetic ferrite core and copper wire, available in 17 values covering a wide range from 2.2uH to 100mH, for filtering, energy storage and power supply circuits.\n\nSpecifications:\n- Size: 6x8mm\n- Available values: 2.2, 4.7, 10, 22, 47, 100, 220, 470, 680uH, and 1, 2.2, 3.3, 4.7, 10, 22, 47, 100mH\n- Wire: copper wire\n- Wire gauge: 2UEW, 0.27 mm\n- Magnetic core: ferrite\n- Operating temperature range: -20 °C to +80 °C\n\nChoose the value that suits your circuit from the list, as each value fits a different frequency and current in filtering and storage applications.",
+          "meta_description": "6x8mm inductor with ferrite core, 17 values from 2.2uH to 100mH, 0.27 mm copper wire, for filtering and power supply circuits.",
+          "meta_keywords": "inductor, 6x8mm inductor, ferrite, filter coil, coil",
+          "meta_title": "6x8mm Inductor – 17 Values – 2.2uH to 100mH",
+          "name": "6x8mm Inductor – 17 Values from 2.2uH to 100mH",
+          "short_description": "A small 6x8mm inductor with a ferrite core and copper wire, available in 17 values from 2.2uH to 100mH, for filtering, energy storage and power supply circuits."
+        },
+        "fr": {
+          "description": "Inductance 6x8mm à noyau magnétique en ferrite et fil de cuivre, disponible en 17 valeurs couvrant une large plage de 2,2µH à 100mH, pour les circuits de filtrage, de stockage d'énergie et d'alimentation.\n\nCaractéristiques :\n- Dimensions : 6x8mm\n- Valeurs disponibles : 2,2, 4,7, 10, 22, 47, 100, 220, 470, 680µH, et 1, 2,2, 3,3, 4,7, 10, 22, 47, 100mH\n- Fil : fil de cuivre\n- Jauge de fil : 2UEW, 0,27 mm\n- Noyau magnétique : ferrite\n- Plage de température de fonctionnement : -20 °C à +80 °C\n\nChoisissez la valeur adaptée à votre circuit dans la liste, chaque valeur convenant à une fréquence et à un courant différents dans les applications de filtrage et de stockage.",
+          "meta_description": "Inductance 6x8mm à noyau ferrite, 17 valeurs de 2,2µH à 100mH, fil de cuivre 0,27 mm, pour circuits de filtrage et d'alimentation.",
+          "meta_keywords": "inductance, inductance 6x8mm, ferrite, bobine de filtrage, bobine",
+          "meta_title": "Inductance 6x8mm – 17 Valeurs – 2,2µH à 100mH",
+          "name": "Inductance 6x8mm – 17 Valeurs de 2,2µH à 100mH",
+          "short_description": "Petite inductance 6x8mm à noyau ferrite et fil de cuivre, disponible en 17 valeurs de 2,2µH à 100mH, pour les circuits de filtrage, de stockage d'énergie et d'alimentation."
+        }
+      },
+      "microplanet_id": 19208,
+      "sku": "microplanet-19208"
+    },
+    {
+      "sku": "microplanet-33574",
+      "microplanet_id": 33574,
+      "locales": {
+        "ar": {
+          "name": "ملف حث 1W",
+          "short_description": "ملف حث 1W، 15 قيمة من 2.2uH إلى 10mH.\n\nالقيم: 2.2uH، 4.7uH، 10uH، 22uH، 47uH، 68uH، 100uH، 220uH، 470uH، 680uH، 1mH، 2.2mH، 3.3mH، 4.7mH، 10mH",
+          "description": "ملف حث 1W\n\nملف حث 1W، 15 قيمة من 2.2uH إلى 10mH.\n\nالقيم: 2.2uH، 4.7uH، 10uH، 22uH، 47uH، 68uH، 100uH، 220uH، 330uH، 470uH، 680uH، 820uH، 1mH، 2.2mH، 3.3mH، 4.7mH، 10mH.",
+          "meta_title": "ملف حث 1W",
+          "meta_description": "ملف حث 1W، 15 قيمة من 2.2uH إلى 10mH.",
+          "meta_keywords": "ملف حث، ملف، إلكترونيات"
+        },
+        "en": {
+          "name": "1W Inductor",
+          "short_description": "1 W inductor, 15 values from 2.2 uH to 10 mH.\n\nValues: 2.2 uH, 4.7 uH, 10 uH, 22 uH, 47 uH, 68 uH, 100 uH, 220 uH, 470 uH, 680 uH, 1 mH, 2.2 mH, 3.3 mH, 4.7 mH, 10 mH",
+          "description": "1W Inductor\n\n1 W inductor, 15 values from 2.2 uH to 10 mH.\n\nValues: 2.2 uH, 4.7 uH, 10 uH, 22 uH, 47 uH, 68 uH, 100 uH, 220 uH, 330 uH, 470 uH, 680 uH, 820 uH, 1 mH, 2.2 mH, 3.3 mH, 4.7 mH, 10 mH.",
+          "meta_title": "1W Inductor",
+          "meta_description": "1 W inductor, 15 values from 2.2 uH to 10 mH.",
+          "meta_keywords": "inductor, coil, electronics"
+        },
+        "fr": {
+          "name": "Inductance 1W",
+          "short_description": "Inductance 1 W, 15 valeurs de 2.2 uH à 10 mH.\n\nValeurs : 2.2 uH, 4.7 uH, 10 uH, 22 uH, 47 uH, 68 uH, 100 uH, 220 uH, 470 uH, 680 uH, 1 mH, 2.2 mH, 3.3 mH, 4.7 mH, 10 mH",
+          "description": "Inductance 1W\n\nInductance 1 W, 15 valeurs de 2.2 uH à 10 mH.\n\nValeurs : 2.2 uH, 4.7 uH, 10 uH, 22 uH, 47 uH, 68 uH, 100 uH, 220 uH, 330 uH, 470 uH, 680 uH, 820 uH, 1 mH, 2.2 mH, 3.3 mH, 4.7 mH, 10 mH.",
+          "meta_title": "Inductance 1W",
+          "meta_description": "Inductance 1 W, 15 valeurs de 2.2 uH à 10 mH.",
+          "meta_keywords": "inductance, bobine, électronique"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مكثفات إلكتروليتية متوفرة بـ 53 قيمة، بسعات من 0.22 ميكروفاراد إلى 10000 ميكروفاراد، وجهود اسمية من 10 فولط إلى 400 فولط، لتنعيم جهد التغذية وتصفية دارات القدرة والصوت.\n\nالقيم المتوفرة حسب الجهد:\n- 10 فولط: 4700 ميكروفاراد\n- 16 فولط: 33، 47، 100، 220، 330، 470، 1000، 2200، 3300، 4700، 10000 ميكروفاراد\n- 25 فولط: 10، 22، 33، 47، 220، 330، 470، 1000، 2200، 3300، 4700، 10000 ميكروفاراد\n- 35 فولط: 100، 470، 1000، 2200 ميكروفاراد\n- 50 فولط: 0.22، 0.47، 1، 2.2، 3.3، 4.7، 10، 22، 33، 47، 220، 330، 470 ميكروفاراد\n- 100 فولط: 1، 10، 47، 100، 220، 470، 1000 ميكروفاراد\n- 400 فولط: 1 و47 ميكروفاراد\n\nاختر السعة والجهد المناسبين لدارتك: السعات الصغيرة للتصفية وفصل الترددات، والسعات الكبيرة لتنعيم جهد التغذية في مصادر القدرة. احترم القطبية عند التركيب.",
+          "meta_description": "مكثفات إلكتروليتية، 53 قيمة بسعات من 0.22 إلى 10000 ميكروفاراد وجهود من 10 إلى 400 فولط، لتنعيم التغذية وتصفية دارات القدرة.",
+          "meta_keywords": "مكثف إلكتروليتي, مكثف كيميائي, مكثف, تنعيم التغذية",
+          "meta_title": "مكثفات إلكتروليتية – 53 قيمة – 0.22 إلى 10000 ميكروفاراد",
+          "name": "مكثفات إلكتروليتية – 53 قيمة من 0.22 ميكروفاراد إلى 10000 ميكروفاراد",
+          "short_description": "مكثفات إلكتروليتية متوفرة بـ 53 قيمة، بسعات من 0.22 ميكروفاراد إلى 10000 ميكروفاراد وجهود من 10 فولط إلى 400 فولط، لتنعيم التغذية وتصفية دارات القدرة."
+        },
+        "en": {
+          "description": "Electrolytic capacitors available in 53 values, with capacitances from 0.22uF to 10000uF and rated voltages from 10V to 400V, for smoothing supply voltage and filtering power and audio circuits.\n\nAvailable values by voltage:\n- 10V: 4700uF\n- 16V: 33, 47, 100, 220, 330, 470, 1000, 2200, 3300, 4700, 10000uF\n- 25V: 10, 22, 33, 47, 220, 330, 470, 1000, 2200, 3300, 4700, 10000uF\n- 35V: 100, 470, 1000, 2200uF\n- 50V: 0.22, 0.47, 1, 2.2, 3.3, 4.7, 10, 22, 33, 47, 220, 330, 470uF\n- 100V: 1, 10, 47, 100, 220, 470, 1000uF\n- 400V: 1 and 47uF\n\nChoose the capacitance and voltage that suit your circuit: small values for filtering and decoupling, large values for smoothing the supply voltage in power supplies. Observe polarity when fitting.",
+          "meta_description": "Electrolytic capacitors, 53 values with capacitances from 0.22 to 10000uF and voltages from 10 to 400V, for smoothing power supplies and filtering power circuits.",
+          "meta_keywords": "electrolytic capacitor, capacitor, chemical capacitor, power supply smoothing",
+          "meta_title": "Electrolytic Capacitors – 53 Values – 0.22 to 10000uF",
+          "name": "Electrolytic Capacitors – 53 Values from 0.22uF to 10000uF",
+          "short_description": "Electrolytic capacitors available in 53 values, with capacitances from 0.22uF to 10000uF and voltages from 10V to 400V, for smoothing power supplies and filtering power circuits."
+        },
+        "fr": {
+          "description": "Condensateurs électrolytiques disponibles en 53 valeurs, avec des capacités de 0,22µF à 10000µF et des tensions nominales de 10V à 400V, pour lisser la tension d'alimentation et filtrer les circuits de puissance et audio.\n\nValeurs disponibles par tension :\n- 10V : 4700µF\n- 16V : 33, 47, 100, 220, 330, 470, 1000, 2200, 3300, 4700, 10000µF\n- 25V : 10, 22, 33, 47, 220, 330, 470, 1000, 2200, 3300, 4700, 10000µF\n- 35V : 100, 470, 1000, 2200µF\n- 50V : 0,22, 0,47, 1, 2,2, 3,3, 4,7, 10, 22, 33, 47, 220, 330, 470µF\n- 100V : 1, 10, 47, 100, 220, 470, 1000µF\n- 400V : 1 et 47µF\n\nChoisissez la capacité et la tension adaptées à votre circuit : les petites valeurs pour le filtrage et le découplage, les grandes valeurs pour lisser la tension d'alimentation. Respectez la polarité au montage.",
+          "meta_description": "Condensateurs électrolytiques, 53 valeurs avec des capacités de 0,22 à 10000µF et des tensions de 10 à 400V, pour lisser les alimentations et filtrer les circuits de puissance.",
+          "meta_keywords": "condensateur électrolytique, condensateur chimique, condensateur, lissage alimentation",
+          "meta_title": "Condensateurs Électrolytiques – 53 Valeurs – 0,22 à 10000µF",
+          "name": "Condensateurs Électrolytiques – 53 Valeurs de 0,22µF à 10000µF",
+          "short_description": "Condensateurs électrolytiques disponibles en 53 valeurs, avec des capacités de 0,22µF à 10000µF et des tensions de 10V à 400V, pour lisser les alimentations et filtrer les circuits de puissance."
+        }
+      },
+      "microplanet_id": 3580,
+      "sku": "microplanet-3580"
+    },
+    {
+      "sku": "microplanet-3596",
+      "microplanet_id": 3596,
+      "locales": {
+        "ar": {
+          "name": "مكثف سيراميك 50V",
+          "short_description": "مكثف سيراميك / أحادي متعدد الطبقات، 41 قيمة من 2pF إلى 10uF، 50V.",
+          "description": "مكثف سيراميك / أحادي\n\nمكثف سيراميك / أحادي، متعدد الطبقات، 41 قيمة من 1pF إلى 10uF، 50V.\n\nالقيم:\n\n1pF – 2pF – 2.2pF – 3pF – 5pF (سيراميك)\n\n10pF – 15pF – 18pF – 22pF – 30pF – 33pF – 47pF – 68pF – 75pF – 82pF – 100pF – 150pF – 220pF – 330pF – 470pF – 680pF (أحادي)\n\n1nF – 1.5nF – 2.2nF – 3.3nF – 4.7nF – 6.8nF – 10nF – 15nF – 22nF – 33nF – 47nF – 68nF – 100nF – 220nF – 330nF – 470nF – 680nF (أحادي)\n\n1uF – 2.2uF – 4.7uF – 10uF (أحادي)",
+          "meta_title": "مكثف سيراميك 50V",
+          "meta_description": "مكثف سيراميك / أحادي متعدد الطبقات، 41 قيمة من 1pF إلى 10uF، 50V.",
+          "meta_keywords": "مكثف سيراميك، مكثف، إلكترونيات"
+        },
+        "en": {
+          "name": "50V Ceramic Capacitor",
+          "short_description": "Multilayer ceramic / monolithic capacitor, 41 values from 2 pF to 10 uF, 50 V.",
+          "description": "Ceramic / Monolithic Capacitor\n\nMultilayer ceramic / monolithic capacitor, 41 values from 1 pF to 10 uF, 50 V.\n\nValues:\n\n1 pF – 2 pF – 2.2 pF – 3 pF – 5 pF (ceramic)\n\n10 pF – 15 pF – 18 pF – 22 pF – 30 pF – 33 pF – 47 pF – 68 pF – 75 pF – 82 pF – 100 pF – 150 pF – 220 pF – 330 pF – 470 pF – 680 pF (monolithic)\n\n1 nF – 1.5 nF – 2.2 nF – 3.3 nF – 4.7 nF – 6.8 nF – 10 nF – 15 nF – 22 nF – 33 nF – 47 nF – 68 nF – 100 nF – 220 nF – 330 nF – 470 nF – 680 nF (monolithic)\n\n1 uF – 2.2 uF – 4.7 uF – 10 uF (monolithic)",
+          "meta_title": "50V Ceramic Capacitor",
+          "meta_description": "Multilayer ceramic / monolithic capacitor, 41 values from 1 pF to 10 uF, 50 V.",
+          "meta_keywords": "ceramic capacitor, capacitor, electronics"
+        },
+        "fr": {
+          "name": "Condensateur céramique 50V",
+          "short_description": "Condensateur céramique / monolithique multicouche, 41 valeurs de 2 pF à 10 uF, 50 V.",
+          "description": "Condensateur céramique / monolithique\n\nCondensateur céramique / monolithique, multicouche, 41 valeurs de 1 pF à 10 uF, 50 V.\n\nValeurs :\n\n1 pF – 2 pF – 2.2 pF – 3 pF – 5 pF (céramique)\n\n10 pF – 15 pF – 18 pF – 22 pF – 30 pF – 33 pF – 47 pF – 68 pF – 75 pF – 82 pF – 100 pF – 150 pF – 220 pF – 330 pF – 470 pF – 680 pF (monolithique)\n\n1 nF – 1.5 nF – 2.2 nF – 3.3 nF – 4.7 nF – 6.8 nF – 10 nF – 15 nF – 22 nF – 33 nF – 47 nF – 68 nF – 100 nF – 220 nF – 330 nF – 470 nF – 680 nF (monolithique)\n\n1 uF – 2.2 uF – 4.7 uF – 10 uF (monolithique)",
+          "meta_title": "Condensateur céramique 50V",
+          "meta_description": "Condensateur céramique / monolithique multicouche, 41 valeurs de 1 pF à 10 uF, 50 V.",
+          "meta_keywords": "condensateur céramique, condensateur, électronique"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-42677",
+      "microplanet_id": 42677,
+      "locales": {
+        "ar": {
+          "name": "مكثف إلكتروليتي 680uF 450V",
+          "short_description": "مكثف 680uF 450V عالي الجودة من Nippon Chemi-Con، معروف بمقاومة ESR منخفضة وعمر طويل، ونسخة عامة اقتصادية.",
+          "description": "مكثف إلكتروليتي 680uF 450V\n\nيتوفر بإصدار Nippon Chemi-Con الفاخر، المعروف بمقاومة ESR منخفضة وعمر طويل، وبالإصدار العام الاقتصادي.\n\nالخصائص التقنية:\n\nالسعة: 680µF\n\nالجهد الاسمي: 450V DC\n\nالتسامح: ± 20%\n\nESR (عند 120Hz):\n\nNippon: 0.95Ω عادة\n\nعام: 1.5Ω عادة\n\nتيار التسرب: 2mA كحد أقصى (Nippon) / 5mA كحد أقصى (عام)\n\nدرجة حرارة العمل: – 40 °C إلى + 105 °C\n\nالعمر (85 °C):\n\nNippon: 2000 ساعة\n\nعام: 1000 ساعة\n\nالأبعاد: 30 × 55mm (Nippon)، 35 × 60mm (عام)\n\nالمسافة بين الأرجل: 7.5mm شعاعي\n\nالقطبية: الرجل الطويلة = +، علامة الشريط = –\n\nالاستعمالات المعتادة:\n\nترشيح ناقل DC في مصادر الطاقة\n\nتنعيم الدوار / الناقل الوسيط للمحولات والمحركات\n\nدوائر الجهد العالي (مصادر طاقة عالية الجهد، مضخمات RF)\n\nتغذية مضخات التفريغ وفلاشات التصوير\n\nالإلكترونيات الصناعية ومعدات الصوت الاحترافية\n\nالتركيب / التوصيلات:\n\nأدخل الأرجل الشعاعية في اللوحة مع احترام القطبية (+ طويلة، – قصيرة).\n\nالحم بمكواة 300–350 °C، ثم أبعد الهواء حولها لتهوية جيدة.\n\nاترك مساحة حرة حول الجسم لتبديد الحرارة والحفاظ على عمر المكثف.",
+          "meta_title": "مكثف إلكتروليتي 680uF 450V",
+          "meta_description": "مكثف إلكتروليتي 680uF 450V، إصدار Nippon Chemi-Con أو إصدار عام، ESR منخفض وعمر طويل.",
+          "meta_keywords": "مكثف إلكتروليتي، مكثف 680uF، مكثف 450V، إلكترونيات"
+        },
+        "en": {
+          "name": "680uF 450V Electrolytic Capacitor",
+          "short_description": "Premium 680 uF 450 V Nippon Chemi-Con capacitor, known for low ESR and high longevity, and an economical generic version.",
+          "description": "680uF 450V Electrolytic Capacitor\n\nAvailable in a premium Nippon Chemi-Con version, known for low ESR and high longevity, and an economical generic version.\n\nTechnical specifications:\n\nCapacitance: 680 µF\n\nRated voltage: 450 V DC\n\nTolerance: ± 20%\n\nESR (at 120 Hz):\n\nNippon: typ. 0.95 Ω\n\nGeneric: typ. 1.5 Ω\n\nLeakage current: 2 mA maximum (Nippon) / 5 mA maximum (generic)\n\nOperating temperature: – 40 °C to + 105 °C\n\nLifetime (85 °C):\n\nNippon: 2000 h\n\nGeneric: 1000 h\n\nDimensions: 30 × 55 mm (Nippon), 35 x 60 mm (generic)\n\nLead spacing: 7.5 mm radial\n\nPolarity: long lead = +, stripe marking = –\n\nTypical applications:\n\nDC bus filtering in switching power supplies\n\nRotor / intermediate bus smoothing in inverters and drives\n\nHigh-voltage circuits (HV power supplies, RF amplifiers)\n\nPowering vacuum pumps and photo flashes\n\nIndustrial electronics and professional audio equipment\n\nMounting / connections:\n\nInsert the radial leads into the PCB respecting polarity (+ long, – short).\n\nSolder with an iron at 300–350 °C, then clear the air around for good ventilation.\n\nLeave free space around the body to dissipate heat and preserve the capacitor lifetime.",
+          "meta_title": "680uF 450V Electrolytic Capacitor",
+          "meta_description": "680 uF 450 V electrolytic capacitor, Nippon Chemi-Con or generic version, low ESR and long lifetime.",
+          "meta_keywords": "electrolytic capacitor, 680uF capacitor, 450V capacitor, electronics"
+        },
+        "fr": {
+          "name": "Condensateur électrolytique 680uF 450V",
+          "short_description": "Condensateur 680 uF 450 V haut de gamme Nippon Chemi-Con, reconnu pour son ESR faible et sa longévité élevée, et version générique économique.",
+          "description": "Condensateur électrolytique 680 uF 450 V\n\nDeux versions disponibles : le condensateur haut de gamme Nippon Chemi-Con, reconnu pour son ESR faible et sa longévité élevée, et la version générique économique.\n\nCaractéristiques techniques :\n\nCapacité : 680 µF\n\nTension nominale : 450 V DC\n\nTolérance : ± 20 %\n\nESR (à 120 Hz) :\n\nNippon : typiquement 0,95 Ω\n\nGénérique : typiquement 1,5 Ω\n\nCourant de fuite : 2 mA maximum (Nippon) / 5 mA maximum (générique)\n\nTempérature de service : – 40 °C à + 105 °C\n\nDurée de vie (85 °C) :\n\nNippon : 2000 h\n\nGénérique : 1000 h\n\nDimensions : 30 × 55 mm (Nippon), 35 x 60 mm (générique)\n\nEspacement des pattes : 7,5 mm radial\n\nPolarité : patte longue = +, marquage bande = –\n\nApplications typiques :\n\nFiltrage de bus DC dans les alimentations à découpage\n\nLissage de rotor / bus intermédiaire d’onduleurs et de variateurs\n\nCircuits haute tension (alimentations haute tension, amplificateurs RF)\n\nAlimentation de pompes à vide et de flashs photo\n\nÉlectronique industrielle et équipements audio professionnels\n\nMontage / connexions :\n\nInsérez les pattes radiales dans le PCB en respectant la polarité (+ long, – court).\n\nSoudez avec un fer à 300–350 °C, puis dégagez l’air autour pour une bonne ventilation.\n\nLaissez un espace libre autour du corps pour dissiper la chaleur et préserver la durée de vie du condensateur.",
+          "meta_title": "Condensateur électrolytique 680uF 450V",
+          "meta_description": "Condensateur électrolytique 680 uF 450 V, Nippon Chemi-Con ou version générique, ESR faible et longue durée de vie.",
+          "meta_keywords": "condensateur électrolytique, condensateur 680uF, condensateur 450V, électronique"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "دياك DB4، دايود تشغيل متماثل (دايود للتيار المتردد)، مصمم لتوليد نبضة تشغيل حادة في دارات التحكم في الترياك والثايرستور. في علبة محورية DO-35 زجاجية، يوفر جهد انهيار دقيقا وسلوكا متماثلا في التيار المتردد.\n\nالمواصفات:\n- النوع: دياك، دايود تشغيل\n- العلبة: DO-35 محورية (زجاج)\n- جهد الانهيار: حوالي 28 إلى 32 فولط\n- تيار التثبيت: حوالي 100 ميكروأمبير\n- أقصى تيار تشغيل: 1 أمبير\n- زمن الاسترداد: سريع، حتى 200 نانوثانية\n- السعة الطفيلية: حوالي 30 بيكوفاراد\n- درجة حرارة التشغيل: من -20 إلى +125 درجة مئوية\n- القطبية: غير مستقطب، الطرفان متكافئان وقابلان للتبديل\n\nالاستعمالات:\n- توليد نبضات تشغيل الترياك في مخفتات الإضاءة (دايمر)\n- التحكم في المحركات العامة في الأدوات الكهربائية المحمولة\n- توليد النبضات لدارات العتبة\n- الحماية من الزيادات العابرة في الجهد\n- دارات التشغيل بعتبة ثابتة في التيار المتردد\n\nالتركيب: أدخل DB4 على التوالي مع بوابة الترياك أو في دارة التحكم بالتيار المتردد. الاتجاه غير مهم لأن الطرفين متكافئان. اختر مقاومة تحديد في المنبع للتحكم في تيار التشغيل، ولتشغيل موثوق ضع DB4 قرب الترياك وقلل أطوال المسارات لتقليل المحاثات الطفيلية.",
+          "meta_description": "دياك DB4 في علبة DO-35، جهد انهيار 28 إلى 32 فولط، لتشغيل الترياك في مخفتات الإضاءة والتحكم في المحركات ودارات العتبة.",
+          "meta_keywords": "دياك DB4, دايود تشغيل, ترياك, DO-35, مخفت إضاءة",
+          "meta_title": "دياك DB4 – دايود تشغيل متماثل – DO-35",
+          "name": "دياك DB4 – دايود تشغيل متماثل DO-35",
+          "short_description": "دياك DB4 في علبة محورية DO-35، يولد نبضة تشغيل حادة لدارات التحكم في الترياك والثايرستور، بجهد انهيار دقيق وسلوك متماثل في التيار المتردد."
+        },
+        "en": {
+          "description": "The DB4 is a diac (diode for alternating current) designed to generate a sharp trigger pulse in triac and other thyristor control circuits. In an axial glass DO-35 package, it offers a precise breakover voltage and symmetrical behaviour on AC.\n\nSpecifications:\n- Type: DIAC, trigger diode\n- Package: axial DO-35 (glass)\n- Breakover voltage: typically 28V to 32V\n- Holding current: typically 100 uA\n- Maximum trigger current: 1A\n- Recovery time: fast, up to 200 ns\n- Parasitic capacitance: about 30 pF\n- Operating temperature: -20 °C to +125 °C\n- Polarity: non-polarised, the two leads are identical and interchangeable\n\nTypical uses:\n- Triac triggering in light dimmers\n- Control of universal motors in power tools\n- Pulse generation for threshold circuits\n- Protection against transient overvoltages\n- Constant-threshold trigger circuits on AC\n\nFitting: insert the DB4 in series with the triac gate or in the AC control circuit. Orientation does not matter, as both ends are equivalent. Choose an upstream limiting resistor to control the trigger current, and for reliable triggering place the DB4 close to the triac and keep track lengths short to reduce parasitic inductance.",
+          "meta_description": "DB4 diac in DO-35 package, breakover voltage 28 to 32V, for triac triggering in light dimmers, motor control and threshold circuits.",
+          "meta_keywords": "diac DB4, trigger diode, triac, DO-35, light dimmer",
+          "meta_title": "Diac DB4 – Symmetrical Trigger Diode – DO-35",
+          "name": "Diac DB4 – Symmetrical Trigger Diode DO-35",
+          "short_description": "A DB4 diac in an axial DO-35 package, generating a sharp trigger pulse for triac and thyristor control circuits, with a precise breakover voltage and symmetrical AC behaviour."
+        },
+        "fr": {
+          "description": "Le DB4 est un diac (diode for alternating current) conçu pour générer un front abrupt de déclenchement dans les circuits de commande de triacs ou autres thyristors. En boîtier axial DO-35 en verre, il offre une tension de claquage précise et un comportement symétrique en alternance.\n\nCaractéristiques :\n- Type : DIAC, diode de déclenchement\n- Boîtier : DO-35 axial (verre)\n- Tension de claquage : typiquement 28V à 32V\n- Courant de maintien : typiquement 100 µA\n- Courant maximal de déclenchement : 1A\n- Temps de récupération : rapide, jusqu'à 200 ns\n- Capacité parasite : environ 30 pF\n- Température de fonctionnement : -20 °C à +125 °C\n- Polarité : non polarisé, les deux broches sont identiques et interchangeables\n\nApplications typiques :\n- Déclenchement de triacs dans les variateurs de lumière (dimmer)\n- Commande de moteurs universels (outils électroportatifs)\n- Génération d'impulsions pour les circuits de seuil\n- Protection contre les surtensions transitoires\n- Circuits de déclenchement à seuil constant en alternance\n\nMontage : insérez le DB4 en série avec la gâchette du triac ou dans le circuit de commande AC. L'orientation n'a pas d'importance, les deux extrémités étant équivalentes. Choisissez une résistance de limitation en amont pour contrôler le courant de déclenchement, et pour un déclenchement fiable, placez le DB4 près du triac et réduisez les longueurs de piste pour limiter les inductances parasites.",
+          "meta_description": "Diac DB4 en boîtier DO-35, tension de claquage de 28 à 32V, pour le déclenchement de triacs dans les variateurs de lumière, la commande de moteurs et les circuits de seuil.",
+          "meta_keywords": "diac DB4, diode de déclenchement, triac, DO-35, variateur de lumière",
+          "meta_title": "Diac DB4 – Diode de Déclenchement Symétrique – DO-35",
+          "name": "Diac DB4 – Diode de Déclenchement Symétrique DO-35",
+          "short_description": "Diac DB4 en boîtier axial DO-35, qui génère un front abrupt de déclenchement pour les circuits de commande de triacs et de thyristors, avec une tension de claquage précise et un comportement symétrique en alternance."
+        }
+      },
+      "microplanet_id": 42503,
+      "sku": "microplanet-42503"
+    },
+    {
+      "sku": "microplanet-7090",
+      "microplanet_id": 7090,
+      "locales": {
+        "ar": {
+          "name": "دايود زينر 1N5349B 12V 5W",
+          "short_description": "دايود زينر 1N5349B 12V 5W.",
+          "description": "دايود زينر 1N5349B 12V 5W\n\nدايود زينر 1N5349B 12V 5W.",
+          "meta_title": "دايود زينر 1N5349B 12V 5W",
+          "meta_description": "دايود زينر 1N5349B 12V 5W.",
+          "meta_keywords": "دايود زينر، دايود، إلكترونيات"
+        },
+        "en": {
+          "name": "1N5349B 12V 5W Zener Diode",
+          "short_description": "1N5349B 12 V 5 W Zener diode.",
+          "description": "1N5349B 12V 5W Zener Diode\n\n1N5349B 12 V 5 W Zener diode.",
+          "meta_title": "1N5349B 12V 5W Zener Diode",
+          "meta_description": "1N5349B 12 V 5 W Zener diode.",
+          "meta_keywords": "Zener diode, diode, electronics"
+        },
+        "fr": {
+          "name": "Diode Zener 1N5349B 12V 5W",
+          "short_description": "Diode Zener 1N5349B 12 V 5 W.",
+          "description": "Diode Zener 1N5349B 12V 5W\n\nDiode Zener 1N5349B 12 V 5 W.",
+          "meta_title": "Diode Zener 1N5349B 12V 5W",
+          "meta_description": "Diode Zener 1N5349B 12 V 5 W.",
+          "meta_keywords": "diode Zener, diode, électronique"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-35209",
+      "microplanet_id": 35209,
+      "locales": {
+        "ar": {
+          "name": "دايود زينر 1N5346B 9.1V 5W",
+          "short_description": "دايود زينر 1N5346B 9.1V 5W.",
+          "description": "دايود زينر 1N5346B 9.1V 5W\n\nدايود زينر 1N5346B 9.1V 5W.",
+          "meta_title": "دايود زينر 1N5346B 9.1V 5W",
+          "meta_description": "دايود زينر 1N5346B 9.1V 5W.",
+          "meta_keywords": "دايود زينر، دايود، إلكترونيات"
+        },
+        "en": {
+          "name": "1N5346B 9.1V 5W Zener Diode",
+          "short_description": "1N5346B 9.1 V 5 W Zener diode.",
+          "description": "1N5346B 9.1V 5W Zener Diode\n\n1N5346B 9.1 V 5 W Zener diode.",
+          "meta_title": "1N5346B 9.1V 5W Zener Diode",
+          "meta_description": "1N5346B 9.1 V 5 W Zener diode.",
+          "meta_keywords": "Zener diode, diode, electronics"
+        },
+        "fr": {
+          "name": "Diode Zener 1N5346B 9.1V 5W",
+          "short_description": "Diode Zener 1N5346B 9.1 V 5 W.",
+          "description": "Diode Zener 1N5346B 9.1V 5W\n\nDiode Zener 1N5346B 9.1 V 5 W.",
+          "meta_title": "Diode Zener 1N5346B 9.1V 5W",
+          "meta_description": "Diode Zener 1N5346B 9.1 V 5 W.",
+          "meta_keywords": "diode Zener, diode, électronique"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-35205",
+      "microplanet_id": 35205,
+      "locales": {
+        "ar": {
+          "name": "دايود زينر 1N5338B 5.1V 5W",
+          "short_description": "دايود زينر 1N5338 5.1V 5W.",
+          "description": "دايود زينر 1N5338 5.1V 5W\n\nدايود زينر 1N5338 5.1V 5W.",
+          "meta_title": "دايود زينر 1N5338B 5.1V 5W",
+          "meta_description": "دايود زينر 1N5338 5.1V 5W.",
+          "meta_keywords": "دايود زينر، دايود، إلكترونيات"
+        },
+        "en": {
+          "name": "1N5338B 5.1V 5W Zener Diode",
+          "short_description": "1N5338 5.1 V 5 W Zener diode.",
+          "description": "1N5338 5.1V 5W Zener Diode\n\n1N5338 5.1 V 5 W Zener diode.",
+          "meta_title": "1N5338B 5.1V 5W Zener Diode",
+          "meta_description": "1N5338 5.1 V 5 W Zener diode.",
+          "meta_keywords": "Zener diode, diode, electronics"
+        },
+        "fr": {
+          "name": "Diode Zener 1N5338B 5.1V 5W",
+          "short_description": "Diode Zener 1N5338 5.1 V 5 W.",
+          "description": "Diode Zener 1N5338 5.1V 5W\n\nDiode Zener 1N5338 5.1 V 5 W.",
+          "meta_title": "Diode Zener 1N5338B 5.1V 5W",
+          "meta_description": "Diode Zener 1N5338 5.1 V 5 W.",
+          "meta_keywords": "diode Zener, diode, électronique"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-35207",
+      "microplanet_id": 35207,
+      "locales": {
+        "ar": {
+          "name": "دايود زينر 1N5333B 3.3V 5W",
+          "short_description": "دايود زينر 1N5333B 3.3V 5W.",
+          "description": "دايود زينر 1N5333B 3.3V 5W\n\nدايود زينر 1N5333B 3.3V 5W.",
+          "meta_title": "دايود زينر 1N5333B 3.3V 5W",
+          "meta_description": "دايود زينر 1N5333B 3.3V 5W.",
+          "meta_keywords": "دايود زينر، دايود، إلكترونيات"
+        },
+        "en": {
+          "name": "1N5333B 3.3V 5W Zener Diode",
+          "short_description": "1N5333B 3.3 V 5 W Zener diode.",
+          "description": "1N5333B 3.3V 5W Zener Diode\n\n1N5333B 3.3 V 5 W Zener diode.",
+          "meta_title": "1N5333B 3.3V 5W Zener Diode",
+          "meta_description": "1N5333B 3.3 V 5 W Zener diode.",
+          "meta_keywords": "Zener diode, diode, electronics"
+        },
+        "fr": {
+          "name": "Diode Zener 1N5333B 3.3V 5W",
+          "short_description": "Diode Zener 1N5333B 3.3 V 5 W.",
+          "description": "Diode Zener 1N5333B 3.3V 5W\n\nDiode Zener 1N5333B 3.3 V 5 W.",
+          "meta_title": "Diode Zener 1N5333B 3.3V 5W",
+          "meta_description": "Diode Zener 1N5333B 3.3 V 5 W.",
+          "meta_keywords": "diode Zener, diode, électronique"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-7087",
+      "microplanet_id": 7087,
+      "locales": {
+        "ar": {
+          "name": "دايود مقوم HER508 5A 1000V",
+          "short_description": "دايود مقوم عالي الكفاءة HER508 5A 1000V.",
+          "description": "دايود مقوم HER508 5A 1000V\n\nدايود مقوم عالي الكفاءة HER508 5A 1000V.",
+          "meta_title": "دايود مقوم HER508 5A 1000V",
+          "meta_description": "دايود مقوم عالي الكفاءة HER508 5A 1000V.",
+          "meta_keywords": "دايود مقوم، دايود HER508، دايود، إلكترونيات"
+        },
+        "en": {
+          "name": "HER508 5A 1000V Rectifier Diode",
+          "short_description": "High-efficiency HER508 5A 1000V rectifier diode.",
+          "description": "HER508 5A 1000V Rectifier Diode\n\nHigh-efficiency HER508 5A 1000V rectifier diode.",
+          "meta_title": "HER508 5A 1000V Rectifier Diode",
+          "meta_description": "High-efficiency HER508 5A 1000V rectifier diode.",
+          "meta_keywords": "rectifier diode, HER508 diode, diode, electronics"
+        },
+        "fr": {
+          "name": "Diode redresseur HER508 5A 1000V",
+          "short_description": "Diode redresseur de haute efficacité HER508 5A 1000V.",
+          "description": "Diode redresseur HER508 5A 1000V\n\nDiode redresseur de haute efficacité HER508 5A 1000V.",
+          "meta_title": "Diode redresseur HER508 5A 1000V",
+          "meta_description": "Diode redresseur de haute efficacité HER508 5A 1000V.",
+          "meta_keywords": "diode redresseur, diode HER508, diode, électronique"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-7085",
+      "microplanet_id": 7085,
+      "locales": {
+        "ar": {
+          "name": "دايود مقوم عالي الجهد 2CL77 20KV 5mA",
+          "short_description": "دايود مقوم عالي الجهد 2CL77 20KV 5mA، 100ns.",
+          "description": "دايود مقوم عالي الجهد 2CL77 20KV 5mA\n\nدايود مقوم عالي الجهد 2CL77 20KV 5mA، 100ns.",
+          "meta_title": "دايود مقوم عالي الجهد 2CL77 20KV 5mA",
+          "meta_description": "دايود مقوم عالي الجهد 2CL77 20KV 5mA، 100ns.",
+          "meta_keywords": "دايود عالي الجهد، دايود مقوم، دايود، إلكترونيات"
+        },
+        "en": {
+          "name": "2CL77 20KV 5mA High Voltage Rectifier Diode",
+          "short_description": "2CL77 20 KV 5 mA high-voltage rectifier diode, 100 ns.",
+          "description": "2CL77 20KV 5mA High Voltage Rectifier Diode\n\n2CL77 20 KV 5 mA high-voltage rectifier diode, 100 ns.",
+          "meta_title": "2CL77 20KV 5mA High Voltage Rectifier Diode",
+          "meta_description": "2CL77 20 KV 5 mA high-voltage rectifier diode, 100 ns.",
+          "meta_keywords": "high voltage diode, rectifier diode, diode, electronics"
+        },
+        "fr": {
+          "name": "Diode redresseur haute tension 2CL77 20KV 5mA",
+          "short_description": "Diode redresseur haute tension 2CL77 20 KV 5 mA, 100 ns.",
+          "description": "Diode redresseur haute tension 2CL77 20KV 5mA\n\nDiode redresseur haute tension 2CL77 20 KV 5 mA, 100 ns.",
+          "meta_title": "Diode redresseur haute tension 2CL77 20KV 5mA",
+          "meta_description": "Diode redresseur haute tension 2CL77 20 KV 5 mA, 100 ns.",
+          "meta_keywords": "diode haute tension, diode redresseur, diode, électronique"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-7083",
+      "microplanet_id": 7083,
+      "locales": {
+        "ar": {
+          "name": "دايود شوتكي مقوم 20SQ045 45V 20A",
+          "short_description": "دايود شوتكي مقوم 20SQ045 45V 20A.",
+          "description": "دايود شوتكي مقوم 20SQ045 45V 20A\n\nدايود شوتكي مقوم 20SQ045 45V 20A.",
+          "meta_title": "دايود شوتكي مقوم 20SQ045 45V 20A",
+          "meta_description": "دايود شوتكي مقوم 20SQ045 45V 20A.",
+          "meta_keywords": "دايود شوتكي، دايود مقوم، دايود، إلكترونيات"
+        },
+        "en": {
+          "name": "20SQ045 45V 20A Schottky Rectifier Diode",
+          "short_description": "20SQ045 45 V 20 A Schottky rectifier diode.",
+          "description": "20SQ045 45V 20A Schottky Rectifier Diode\n\n20SQ045 45 V 20 A Schottky rectifier diode.",
+          "meta_title": "20SQ045 45V 20A Schottky Rectifier Diode",
+          "meta_description": "20SQ045 45 V 20 A Schottky rectifier diode.",
+          "meta_keywords": "Schottky diode, rectifier diode, diode, electronics"
+        },
+        "fr": {
+          "name": "Diode Schottky redresseur 20SQ045 45V 20A",
+          "short_description": "Diode Schottky redresseur 20SQ045 45 V 20 A.",
+          "description": "Diode Schottky redresseur 20SQ045 45V 20A\n\nDiode Schottky redresseur 20SQ045 45 V 20 A.",
+          "meta_title": "Diode Schottky redresseur 20SQ045 45V 20A",
+          "meta_description": "Diode Schottky redresseur 20SQ045 45 V 20 A.",
+          "meta_keywords": "diode Schottky, diode redresseur, diode, électronique"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "دايود شوتكي 30SQ080 بانخفاض جهد صغير، مصمم لتيار مستمر حتى 30 أمبير وجهد عكسي متكرر 80 فولط. علبته المحورية DO-7 تسهل تركيبه في جسور الدايودات ودوائر التقويم، كما أن سرعة استرداده العالية تجعله مناسبا لدوائر التبديل.\n\nيستخدم هذا الدايود في التقويم داخل مصادر الطاقة المبدلة وجسور الدايودات، وكدايود عجلة حرة للمحركات ومحولات التيار المستمر، وفي الحماية من عكس القطبية ودوائر الطاقة الشمسية، وفي تثبيت الجهد الزائد ووحدات التشغيل.\n\nالمواصفات:\n- النوع: دايود شوتكي مقوم\n- المرجع: 30SQ080\n- التيار المتوسط المقوم IF(AV): 30 أمبير\n- تيار الذروة غير المتكرر IFSM: 300 أمبير (نصف موجة، 10 ميلي ثانية)\n- الجهد العكسي المتكرر VRRM: 80 فولط\n- انخفاض الجهد الأمامي VF: 0.81 فولط تقريبا عند 30 أمبير ودرجة حرارة الوصلة 125 درجة مئوية\n- تيار التسرب العكسي IRM: 0.55 ميلي أمبير كحد أقصى عند VR يساوي 80 فولط ودرجة حرارة الوصلة 25 درجة مئوية\n- زمن الاسترداد العكسي trr: أقل من 30 نانوثانية\n- درجة حرارة الوصلة TJ: من -55 إلى 175 درجة مئوية\n- العلبة: DO-7 محورية\n\nالتوصيل: الطرف غير المعلم هو الأنود (الجانب بدون حلقة)، والطرف المعلم هو الكاثود (الجانب المعلم بحلقة). ركب الأنود نحو الطور أو خرج التيار المتردد للمحول، والكاثود نحو القطب الموجب لحمل التيار المستمر. تأكد من تبديد حراري جيد باستعمال دعامة معدنية أو مشتت حراري مناسب.",
+          "meta_description": "دايود شوتكي 30SQ080 بانخفاض جهد صغير، تيار حتى 30 أمبير وجهد عكسي 80 فولط، في علبة DO-7 لمصادر الطاقة وجسور الدايودات.",
+          "meta_keywords": "دايود شوتكي, 30SQ080, دايود 30 أمبير, مقوم شوتكي, جسر دايودات",
+          "meta_title": "دايود شوتكي 30SQ080 – 80 فولط – 30 أمبير",
+          "name": "دايود شوتكي مقوم 30SQ080 بقوة 80 فولط 30 أمبير",
+          "short_description": "دايود شوتكي 30SQ080 بانخفاض جهد صغير، لتيار مستمر حتى 30 أمبير وجهد عكسي 80 فولط، في علبة محورية DO-7."
+        },
+        "en": {
+          "description": "The 30SQ080 is a Schottky diode with low voltage drop, designed for continuous current up to 30A and a repetitive reverse voltage of 80V. Its DO-7 axial package makes it easy to fit into diode bridges and rectification circuits, and its fast recovery suits switching circuits.\n\nUse this diode for rectification in switching power supplies and diode bridges, as a freewheeling diode for motors and DC-DC converters, for reverse-polarity protection and photovoltaic circuits, and for surge clamping and starter modules.\n\nSpecifications:\n- Type: Schottky barrier rectifier\n- Part number: 30SQ080\n- Average rectified current IF(AV): 30A\n- Non-repetitive peak current IFSM: 300A (half-wave, 10ms)\n- Repetitive reverse voltage VRRM: 80V\n- Forward voltage drop VF: 0.81V typ. at 30A, TJ = 125°C\n- Reverse leakage current IRM: 0.55mA max. at VR = 80V, TJ = 25°C\n- Reverse recovery time trr: under 30ns\n- Junction temperature TJ: -55°C to +175°C\n- Package: DO-7 axial\n\nWiring: the unmarked end is the anode (side without a ring), and the marked end is the cathode (side marked with a ring). Fit the anode toward the phase or the AC output of a transformer, and the cathode toward the positive side of your DC load. Ensure good heat dissipation with a metal support or a suitable heatsink.",
+          "meta_description": "30SQ080 Schottky diode with low voltage drop, current up to 30A and reverse voltage of 80V, in a DO-7 package for power supplies and diode bridges.",
+          "meta_keywords": "Schottky diode, 30SQ080, 30A diode, Schottky rectifier, diode bridge",
+          "meta_title": "30SQ080 Schottky Diode – 80V – 30A",
+          "name": "30SQ080 Schottky Rectifier Diode 80V 30A",
+          "short_description": "30SQ080 Schottky diode with low voltage drop, for continuous current up to 30A and repetitive reverse voltage of 80V, in a DO-7 axial package."
+        },
+        "fr": {
+          "description": "La diode Schottky 30SQ080 est une diode à faible chute de tension, conçue pour un courant continu jusqu'à 30A et une tension inverse répétitive de 80V. Son boîtier axial DO-7 facilite son intégration dans les ponts de diodes et les circuits de redressement, et sa récupération rapide convient aux circuits de commutation.\n\nUtilisez cette diode pour le redressement dans les alimentations à découpage et les ponts de diodes, comme diode de roue libre pour les moteurs et les convertisseurs DC-DC, pour la protection contre l'inversion de polarité et les circuits photovoltaïques, ainsi que pour le clamping de surtension et les modules de démarrage.\n\nCaractéristiques :\n- Type : diode Schottky redresseur\n- Référence : 30SQ080\n- Courant redressé moyen IF(AV) : 30A\n- Courant de pointe non répétitif IFSM : 300A (demi-onde, 10ms)\n- Tension inverse répétitive VRRM : 80V\n- Chute de tension directe VF : 0,81V typ. à 30A, TJ = 125°C\n- Courant de fuite inverse IRM : 0,55mA max. à VR = 80V, TJ = 25°C\n- Temps de récupération inverse trr : moins de 30ns\n- Température de jonction TJ : de -55°C à +175°C\n- Boîtier : DO-7 axial\n\nBranchement : l'extrémité non marquée est l'anode (côté sans bague) et l'extrémité marquée est la cathode (côté repéré par un anneau). Montez l'anode vers la phase ou la sortie AC d'un transformateur, et la cathode vers le positif de votre charge DC. Assurez une bonne dissipation thermique avec un support métallique ou un dissipateur adapté.",
+          "meta_description": "Diode Schottky 30SQ080 à faible chute de tension, courant jusqu'à 30A et tension inverse de 80V, en boîtier DO-7 pour alimentations et ponts de diodes.",
+          "meta_keywords": "diode Schottky, 30SQ080, diode 30A, redresseur Schottky, pont de diodes",
+          "meta_title": "Diode Schottky 30SQ080 – 80V – 30A",
+          "name": "Diode Schottky Redresseur 30SQ080 80V 30A",
+          "short_description": "Diode Schottky 30SQ080 à faible chute de tension, pour un courant continu jusqu'à 30A et une tension inverse répétitive de 80V, en boîtier axial DO-7."
+        }
+      },
+      "microplanet_id": 42502,
+      "sku": "microplanet-42502"
+    },
+    {
+      "sku": "microplanet-3629",
+      "microplanet_id": 3629,
+      "locales": {
+        "ar": {
+          "name": "دايود مقوم 1N4007 1A 1000V",
+          "short_description": "دايود مقوم 1N4007 1A 1000V.",
+          "description": "دايود مقوم 1N4007 1A 1000V\n\nدايود مقوم 1N4007 1A 1000V.",
+          "meta_title": "دايود مقوم 1N4007 1A 1000V",
+          "meta_description": "دايود مقوم 1N4007 1A 1000V.",
+          "meta_keywords": "دايود مقوم، دايود 1N4007، دايود، إلكترونيات"
+        },
+        "en": {
+          "name": "1N4007 1A 1000V Rectifier Diode",
+          "short_description": "1N4007 1 A 1000 V rectifier diode.",
+          "description": "1N4007 1A 1000V Rectifier Diode\n\n1N4007 1 A 1000 V rectifier diode.",
+          "meta_title": "1N4007 1A 1000V Rectifier Diode",
+          "meta_description": "1N4007 1 A 1000 V rectifier diode.",
+          "meta_keywords": "rectifier diode, 1N4007 diode, diode, electronics"
+        },
+        "fr": {
+          "name": "Diode redresseur 1N4007 1A 1000V",
+          "short_description": "Diode redresseur 1N4007 1 A 1000 V.",
+          "description": "Diode redresseur 1N4007 1A 1000V\n\nDiode redresseur 1N4007 1 A 1000 V.",
+          "meta_title": "Diode redresseur 1N4007 1A 1000V",
+          "meta_description": "Diode redresseur 1N4007 1 A 1000 V.",
+          "meta_keywords": "diode redresseur, diode 1N4007, diode, électronique"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3631",
+      "microplanet_id": 3631,
+      "locales": {
+        "ar": {
+          "name": "دايود مقوم 1N5399 1.5A 1000V",
+          "short_description": "دايود مقوم 1N5399 1.5A 1000V.",
+          "description": "دايود مقوم 1N5399 1.5A 1000V\n\nدايود مقوم 1N5399 1.5A 1000V.",
+          "meta_title": "دايود مقوم 1N5399 1.5A 1000V",
+          "meta_description": "دايود مقوم 1N5399 1.5A 1000V.",
+          "meta_keywords": "دايود مقوم، دايود 1N5399، دايود، إلكترونيات"
+        },
+        "en": {
+          "name": "1N5399 1.5A 1000V Rectifier Diode",
+          "short_description": "1N5399 1.5 A 1000 V rectifier diode.",
+          "description": "1N5399 1.5A 1000V Rectifier Diode\n\n1N5399 1.5 A 1000 V rectifier diode.",
+          "meta_title": "1N5399 1.5A 1000V Rectifier Diode",
+          "meta_description": "1N5399 1.5 A 1000 V rectifier diode.",
+          "meta_keywords": "rectifier diode, 1N5399 diode, diode, electronics"
+        },
+        "fr": {
+          "name": "Diode redresseur 1N5399 1.5A 1000V",
+          "short_description": "Diode redresseur 1N5399 1.5 A 1000 V.",
+          "description": "Diode redresseur 1N5399 1.5A 1000V\n\nDiode redresseur 1N5399 1.5 A 1000 V.",
+          "meta_title": "Diode redresseur 1N5399 1.5A 1000V",
+          "meta_description": "Diode redresseur 1N5399 1.5 A 1000 V.",
+          "meta_keywords": "diode redresseur, diode 1N5399, diode, électronique"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3632",
+      "microplanet_id": 3632,
+      "locales": {
+        "ar": {
+          "name": "دايود مقوم 1N5408 3A 1000V",
+          "short_description": "دايود مقوم 1N5408 3A 1000V.",
+          "description": "دايود مقوم 1N5408 3A 1000V\n\nدايود مقوم 1N5408 3A 1000V.",
+          "meta_title": "دايود مقوم 1N5408 3A 1000V",
+          "meta_description": "دايود مقوم 1N5408 3A 1000V.",
+          "meta_keywords": "دايود مقوم، دايود 1N5408، دايود، إلكترونيات"
+        },
+        "en": {
+          "name": "1N5408 3A 1000V Rectifier Diode",
+          "short_description": "1N5408 3 A 1000 V rectifier diode.",
+          "description": "1N5408 3A 1000V Rectifier Diode\n\n1N5408 3 A 1000 V rectifier diode.",
+          "meta_title": "1N5408 3A 1000V Rectifier Diode",
+          "meta_description": "1N5408 3 A 1000 V rectifier diode.",
+          "meta_keywords": "rectifier diode, 1N5408 diode, diode, electronics"
+        },
+        "fr": {
+          "name": "Diode redresseur 1N5408 3A 1000V",
+          "short_description": "Diode redresseur 1N5408 3 A 1000 V.",
+          "description": "Diode redresseur 1N5408 3A 1000V\n\nDiode redresseur 1N5408 3 A 1000 V.",
+          "meta_title": "Diode redresseur 1N5408 3A 1000V",
+          "meta_description": "Diode redresseur 1N5408 3 A 1000 V.",
+          "meta_keywords": "diode redresseur, diode 1N5408, diode, électronique"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3633",
+      "microplanet_id": 3633,
+      "locales": {
+        "ar": {
+          "name": "دايود مقوم 10A10 10A 1000V",
+          "short_description": "دايود مقوم 10A10 10A 1000V.",
+          "description": "دايود مقوم 10A10 10A 1000V\n\nدايود مقوم 10A10 10A 1000V.",
+          "meta_title": "دايود مقوم 10A10 10A 1000V",
+          "meta_description": "دايود مقوم 10A10 10A 1000V.",
+          "meta_keywords": "دايود مقوم، دايود 10A10، دايود، إلكترونيات"
+        },
+        "en": {
+          "name": "10A10 10A 1000V Rectifier Diode",
+          "short_description": "10A10 10 A 1000 V rectifier diode.",
+          "description": "10A10 10A 1000V Rectifier Diode\n\n10A10 10 A 1000 V rectifier diode.",
+          "meta_title": "10A10 10A 1000V Rectifier Diode",
+          "meta_description": "10A10 10 A 1000 V rectifier diode.",
+          "meta_keywords": "rectifier diode, 10A10 diode, diode, electronics"
+        },
+        "fr": {
+          "name": "Diode redresseur 10A10 10A 1000V",
+          "short_description": "Diode redresseur 10A10 10 A 1000 V.",
+          "description": "Diode redresseur 10A10 10A 1000V\n\nDiode redresseur 10A10 10 A 1000 V.",
+          "meta_title": "Diode redresseur 10A10 10A 1000V",
+          "meta_description": "Diode redresseur 10A10 10 A 1000 V.",
+          "meta_keywords": "diode redresseur, diode 10A10, diode, électronique"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "دايود مقوم سيليكون 20A10 بقدرة تيار عالية وجهد عكسي مرتفع، مصمم لتطبيقات التقويم في مصادر الطاقة والمحولات وجسور الدايودات. يتحمل تيارا مستمرا حتى 20 أمبير مع جهد عكسي متكرر 1000 فولط، في علبة محورية DO-201AD قوية.\n\nيستخدم هذا الدايود في تقويم التيار المتردد في مصادر الطاقة والمحولات، وبناء جسور الدايودات ووحدات التقويم، وشحن البطاريات ومصادر التيار الثابت، وفي المحولات العكسية ووحدات التحكم في محركات التيار المستمر، وفي الحماية من الجهد الزائد وإعادة تدوير التيار.\n\nالمواصفات:\n- النوع: دايود مقوم سيليكون\n- المرجع: 20A10\n- التيار المستمر الأقصى IF(AV): 20 أمبير\n- الجهد العكسي المتكرر VRRM: 1000 فولط\n- الجهد الأمامي النموذجي VF: 1.1 فولط عند 20 أمبير\n- تيار الذروة غير المتكرر IFSM: 400 أمبير (نصف موجة، 8.3 ميلي ثانية)\n- زمن الاسترداد العكسي trr: 4 ميكروثانية تقريبا\n- درجة حرارة الوصلة Tj: من -65 إلى 150 درجة مئوية\n- العلبة: DO-201AD محورية\n- الأبعاد التقريبية: طول الجسم 37 مم، القطر 8 مم، الأسلاك 0.8 مم\n\nالتوصيل: الطرف بدون شريط هو الأنود (الجانب الذي يدخل منه التيار)، والطرف ذو الشريط هو الكاثود (الجانب المقوم). الشريط الأسود المطبوع على الجسم يدل على الكاثود. للتركيب في دائرة تقويم، وجه الأنود نحو الطور أو الملف الثانوي للمحول، والكاثود نحو حمل التيار المستمر.",
+          "meta_description": "دايود مقوم سيليكون 20A10 بتيار حتى 20 أمبير وجهد عكسي 1000 فولط، في علبة DO-201AD لمصادر الطاقة وجسور الدايودات.",
+          "meta_keywords": "دايود مقوم, 20A10, دايود 20 أمبير, تقويم التيار, جسر دايودات",
+          "meta_title": "دايود مقوم 20A10 – 20 أمبير – 1000 فولط",
+          "name": "دايود مقوم 20A10 بقوة 20 أمبير 1000 فولط",
+          "short_description": "دايود مقوم سيليكون 20A10 بتيار مستمر حتى 20 أمبير وجهد عكسي 1000 فولط، لتقويم التيار في مصادر الطاقة والمحولات."
+        },
+        "en": {
+          "description": "The 20A10 is a silicon rectifier diode with high current capacity and high reverse voltage, designed for rectification in power supplies, inverters and diode bridges. It handles continuous current up to 20A with a repetitive reverse voltage of 1000V, in a robust DO-201AD axial package.\n\nUse this diode for rectifying alternating current in mains power supplies and transformers, building diode bridges and rectifier modules, charging batteries and constant-current sources, in inverters and DC motor controllers, and for surge protection and current recirculation.\n\nSpecifications:\n- Type: silicon rectifier diode\n- Part number: 20A10\n- Maximum continuous current IF(AV): 20A\n- Repetitive reverse voltage VRRM: 1000V\n- Typical forward voltage VF: 1.1V at 20A\n- Non-repetitive peak current IFSM: 400A (half-wave, 8.3ms)\n- Reverse recovery time trr: 4µs (typ.)\n- Junction temperature Tj: -65°C to +150°C\n- Package: DO-201AD axial\n- Approximate dimensions: body length 37mm, diameter 8mm, leads 0.8mm\n\nWiring: the end without a band is the anode (current-in side), and the banded end is the cathode (rectified side). The black band printed on the body marks the cathode. For a rectifier circuit, point the anode toward the phase or the transformer secondary, and the cathode toward the DC load.",
+          "meta_description": "20A10 silicon rectifier diode, current up to 20A and reverse voltage of 1000V, in a DO-201AD package for power supplies and diode bridges.",
+          "meta_keywords": "rectifier diode, 20A10, 20A diode, AC to DC, diode bridge",
+          "meta_title": "20A10 Rectifier Diode – 20A – 1000V",
+          "name": "20A10 Rectifier Diode 20A 1000V",
+          "short_description": "20A10 silicon rectifier diode with continuous current up to 20A and reverse voltage of 1000V, for rectification in power supplies and inverters."
+        },
+        "fr": {
+          "description": "La diode 20A10 est une diode redresseuse en silicium à haute capacité de courant et haute tension inverse, conçue pour les applications de redressement dans les alimentations, les onduleurs et les ponts de diodes. Elle supporte un courant continu jusqu'à 20A avec une tension inverse répétitive de 1000V, dans un boîtier axial robuste DO-201AD.\n\nUtilisez cette diode pour le redressement du courant alternatif dans les alimentations secteur et les transformateurs, la construction de ponts de diodes et de modules de redressement, la charge de batteries et les sources de courant constant, dans les onduleurs et les contrôleurs de moteurs DC, ainsi que pour la protection contre les surtensions et la recirculation de courant.\n\nCaractéristiques :\n- Type : diode redresseuse au silicium\n- Référence : 20A10\n- Courant continu maximal IF(AV) : 20A\n- Tension inverse répétitive VRRM : 1000V\n- Tension directe typique VF : 1,1V à 20A\n- Courant de pointe non répétitif IFSM : 400A (demi-onde, 8,3ms)\n- Temps de récupération inverse trr : 4µs (typ.)\n- Température de fonctionnement Tj : de -65°C à +150°C\n- Boîtier : DO-201AD axial\n- Dimensions approx. : longueur du corps 37mm, diamètre 8mm, fils 0,8mm\n\nBranchement : l'extrémité sans bande est l'anode (côté entrée du courant) et l'extrémité avec bande est la cathode (côté redressé). La bande noire imprimée sur le corps désigne la cathode. Pour un montage en redressement, orientez l'anode vers la phase ou le secondaire du transformateur, et la cathode vers la charge DC.",
+          "meta_description": "Diode redresseuse en silicium 20A10, courant jusqu'à 20A et tension inverse de 1000V, en boîtier DO-201AD pour alimentations et ponts de diodes.",
+          "meta_keywords": "diode redresseur, 20A10, diode 20A, redressement, pont de diodes",
+          "meta_title": "Diode Redresseur 20A10 – 20A – 1000V",
+          "name": "Diode Redresseur 20A10 20A 1000V",
+          "short_description": "Diode redresseuse en silicium 20A10, courant continu jusqu'à 20A et tension inverse de 1000V, pour le redressement dans les alimentations et les onduleurs."
+        }
+      },
+      "microplanet_id": 42501,
+      "sku": "microplanet-42501"
+    }
+  ]
+}

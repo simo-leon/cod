@@ -1,0 +1,1513 @@
+{
+  "chunk": 1,
+  "source_batches": [
+    "bulk-001",
+    "bulk-002",
+    "bulk-003",
+    "bulk-004",
+    "bulk-005"
+  ],
+  "count": 50,
+  "products": [
+    {
+      "sku": "totaloutillage-64136",
+      "totaloutillage_id": 64136,
+      "locales": {
+        "ar": {
+          "description": "حذاء السلامة TOTAL TSP206SB.44 مقاس 44، مصمم لحماية قدميك في مواقع البناء والورش والبيئات المهنية.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TSP206SB.44\n- النوع: حذاء سلامة\n- المقاس: 44\n- فئة السلامة: SB\n- الاستعمال: الورش، البناء، الصناعة، البيئات المهنية",
+          "meta_description": "حذاء سلامة TOTAL TSP206SB.44 مقاس 44، لحماية قدميك في مواقع البناء والورش.",
+          "meta_keywords": "حذاء سلامة, حذاء عمل, حذاء TOTAL, TSP206SB.44, حذاء مقاس 44",
+          "meta_title": "حذاء سلامة TOTAL TSP206SB.44 مقاس 44",
+          "name": "حذاء سلامة TOTAL TSP206SB.44 مقاس 44",
+          "short_description": "حذاء سلامة TOTAL TSP206SB.44 مقاس 44، لأعمال الورش والبناء والبيئات المهنية."
+        },
+        "en": {
+          "description": "TOTAL TSP206SB.44 safety shoes in size 44, designed to protect your feet on construction sites, in workshops and professional environments.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TSP206SB.44\n- Type: safety shoes\n- Size: 44\n- Safety class: SB\n- Use: workshops, construction sites, industry, professional environments",
+          "meta_description": "TOTAL TSP206SB.44 safety shoes size 44, to protect your feet on construction sites and in workshops.",
+          "meta_keywords": "safety shoes, work shoes, TOTAL shoes, TSP206SB.44, size 44 safety shoes",
+          "meta_title": "Safety Shoes TOTAL TSP206SB.44 Size 44",
+          "name": "Safety Shoes TOTAL TSP206SB.44 Size 44",
+          "short_description": "TOTAL TSP206SB.44 safety shoes in size 44, for workshop, construction and professional environments."
+        },
+        "fr": {
+          "description": "Chaussures de sécurité TOTAL TSP206SB.44 en pointure 44, conçues pour protéger vos pieds sur les chantiers, dans les ateliers et les environnements professionnels.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TSP206SB.44\n- Type : chaussures de sécurité\n- Pointure : 44\n- Classe de sécurité : SB\n- Utilisation : ateliers, chantiers, industrie, environnements professionnels",
+          "meta_description": "Chaussures de sécurité TOTAL TSP206SB.44 pointure 44, pour protéger vos pieds sur les chantiers et dans les ateliers.",
+          "meta_keywords": "chaussures de sécurité, chaussures de travail, chaussures TOTAL, TSP206SB.44, chaussures pointure 44",
+          "meta_title": "Chaussures de sécurité TOTAL TSP206SB.44 pointure 44",
+          "name": "Chaussures de sécurité TOTAL TSP206SB.44 pointure 44",
+          "short_description": "Chaussures de sécurité TOTAL TSP206SB.44 en pointure 44, pour les travaux d'atelier, de chantier et les environnements professionnels."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-64134",
+      "totaloutillage_id": 64134,
+      "locales": {
+        "ar": {
+          "description": "قفازات نتريل مصممة لحماية يديك أثناء الأعمال اليدوية وأشغال الورش. تمنحك قبضة جيدة وحماية عملية للمهام اليومية.\n\nالمواصفات:\n- النوع: قفازات نتريل\n- المادة: نتريل\n- الاستعمال: الأعمال اليدوية، أشغال الورش",
+          "meta_description": "قفازات نتريل لحماية يديك أثناء الأعمال اليدوية وأشغال الورش.",
+          "meta_keywords": "قفازات نتريل, قفازات عمل, قفازات حماية, قفازات ورشة",
+          "meta_title": "قفازات نتريل",
+          "name": "قفازات نتريل",
+          "short_description": "قفازات نتريل لحماية يديك أثناء الأعمال اليدوية وأشغال الورش."
+        },
+        "en": {
+          "description": "Nitrile gloves designed to protect your hands during manual work, DIY and workshop tasks. They offer a good grip and practical protection for everyday jobs.\n\nSpecifications:\n- Type: nitrile gloves\n- Material: nitrile\n- Use: manual work, DIY, workshop",
+          "meta_description": "Nitrile gloves to protect your hands during manual work, DIY and workshop tasks.",
+          "meta_keywords": "nitrile gloves, work gloves, protective gloves, DIY gloves",
+          "meta_title": "Nitrile Gloves",
+          "name": "Nitrile Gloves",
+          "short_description": "Nitrile gloves to protect your hands during manual work, DIY and workshop tasks."
+        },
+        "fr": {
+          "description": "Gants en nitrile conçus pour protéger vos mains pendant les travaux manuels, le bricolage et les travaux d'atelier. Ils offrent une bonne prise en main et une protection pratique pour les tâches du quotidien.\n\nCaractéristiques :\n- Type : gants nitrile\n- Matière : nitrile\n- Utilisation : travaux manuels, bricolage, atelier",
+          "meta_description": "Gants en nitrile pour protéger vos mains pendant les travaux manuels, le bricolage et les travaux d'atelier.",
+          "meta_keywords": "gants nitrile, gants de travail, gants de protection, gants de bricolage",
+          "meta_title": "Gants nitrile",
+          "name": "Gants nitrile",
+          "short_description": "Gants en nitrile pour protéger vos mains pendant les travaux manuels, le bricolage et les travaux d'atelier."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-64130",
+      "totaloutillage_id": 64130,
+      "locales": {
+        "ar": {
+          "description": "فارة نجارة TOTAL THT9391 بطول 235 ملم، مصممة لكشط وتنعيم الخشب بدقة في أعمال النجارة.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: THT9391\n- النوع: فارة نجارة\n- الطول: 235 ملم\n- الاستعمال: النجارة",
+          "meta_description": "فارة نجارة TOTAL THT9391 بطول 235 ملم، لكشط وتنعيم الخشب في أعمال النجارة.",
+          "meta_keywords": "فارة نجارة, مسحاج, فارة TOTAL, THT9391, أدوات نجارة",
+          "meta_title": "فارة نجارة 235 ملم TOTAL THT9391",
+          "name": "فارة نجارة 235 ملم TOTAL THT9391",
+          "short_description": "فارة نجارة TOTAL THT9391 بطول 235 ملم، لكشط وتنعيم الخشب في أعمال النجارة."
+        },
+        "en": {
+          "description": "TOTAL THT9391 hand planer, 235 mm, designed to plane and smooth wood precisely for carpentry and DIY work.\n\nSpecifications:\n- Brand: TOTAL\n- Model: THT9391\n- Type: hand planer\n- Length: 235 mm\n- Use: carpentry, DIY",
+          "meta_description": "TOTAL THT9391 hand planer 235 mm, for planing and smoothing wood in carpentry and DIY.",
+          "meta_keywords": "hand planer, wood planer, TOTAL planer, THT9391, carpentry tools",
+          "meta_title": "Hand Planer 235 mm TOTAL THT9391",
+          "name": "Hand Planer 235 mm TOTAL THT9391",
+          "short_description": "TOTAL THT9391 hand planer, 235 mm, for planing and smoothing wood in carpentry and DIY work."
+        },
+        "fr": {
+          "description": "Rabot TOTAL THT9391 de 235 mm, conçu pour raboter et lisser le bois avec précision lors de vos travaux de menuiserie et de bricolage.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : THT9391\n- Type : rabot\n- Longueur : 235 mm\n- Utilisation : menuiserie, bricolage",
+          "meta_description": "Rabot TOTAL THT9391 de 235 mm, pour raboter et lisser le bois en menuiserie et bricolage.",
+          "meta_keywords": "rabot, rabot 235 mm, rabot TOTAL, THT9391, rabot bois",
+          "meta_title": "Rabot 235 mm TOTAL THT9391",
+          "name": "Rabot 235 mm TOTAL THT9391",
+          "short_description": "Rabot TOTAL THT9391 de 235 mm, pour raboter et lisser le bois lors de vos travaux de menuiserie et de bricolage."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-64128",
+      "totaloutillage_id": 64128,
+      "locales": {
+        "ar": {
+          "description": "مفتاح أنابيب TOTAL THT171206 مقاس 12 بوصة، مصمم لربط وفك الأنابيب والوصلات. فكه المسنن يمنح قبضة جيدة على القطع الدائرية، لأعمال السباكة والميكانيكا.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: THT171206\n- النوع: مفتاح أنابيب\n- المقاس: 12 بوصة\n- الاستعمال: السباكة، الميكانيكا",
+          "meta_description": "مفتاح أنابيب TOTAL THT171206 مقاس 12 بوصة، لربط وفك الأنابيب والوصلات في السباكة والميكانيكا.",
+          "meta_keywords": "مفتاح أنابيب, مفتاح سباكة, مفتاح TOTAL, THT171206, أدوات سباكة",
+          "meta_title": "مفتاح أنابيب 12 بوصة TOTAL THT171206",
+          "name": "مفتاح أنابيب 12 بوصة TOTAL THT171206",
+          "short_description": "مفتاح أنابيب TOTAL THT171206 مقاس 12 بوصة، لربط وفك الأنابيب والوصلات في السباكة والميكانيكا."
+        },
+        "en": {
+          "description": "TOTAL THT171206 pipe wrench, 12 inches, designed to tighten and loosen pipes and fittings. Its toothed jaw grips round parts firmly, for plumbing and mechanical work.\n\nSpecifications:\n- Brand: TOTAL\n- Model: THT171206\n- Type: pipe wrench\n- Size: 12″\n- Use: plumbing, mechanical work",
+          "meta_description": "TOTAL THT171206 pipe wrench 12 inches, for tightening pipes and fittings in plumbing and mechanical work.",
+          "meta_keywords": "pipe wrench, plumbing wrench, TOTAL wrench, THT171206, plumbing tools",
+          "meta_title": "Pipe Wrench 12″ TOTAL THT171206",
+          "name": "Pipe Wrench 12″ TOTAL THT171206",
+          "short_description": "TOTAL THT171206 pipe wrench, 12 inches, for tightening and loosening pipes and fittings in plumbing and mechanical work."
+        },
+        "fr": {
+          "description": "Clé à griffe TOTAL THT171206 de 12 pouces, conçue pour serrer et desserrer les tubes et les raccords. Sa mâchoire à griffe assure une bonne prise sur les pièces rondes, pour les travaux de plomberie et de mécanique.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : THT171206\n- Type : clé à griffe individuelle\n- Taille : 12″\n- Utilisation : plomberie, mécanique",
+          "meta_description": "Clé à griffe TOTAL THT171206 de 12 pouces, pour serrer les tubes et raccords en plomberie et mécanique.",
+          "meta_keywords": "clé à griffe, clé à tube, clé TOTAL, THT171206, clé plomberie",
+          "meta_title": "Clé à griffe 12″ TOTAL THT171206",
+          "name": "Clé à griffe 12″ TOTAL THT171206",
+          "short_description": "Clé à griffe TOTAL THT171206 de 12 pouces, pour serrer et desserrer les tubes et les raccords en plomberie et en mécanique."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-64124",
+      "totaloutillage_id": 64124,
+      "locales": {
+        "ar": {
+          "description": "مطرقة بناء TOTAL THSTH63498 بوزن 4 كغ، مصممة لكسر وهدم الحجر والخرسانة في أعمال البناء.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: THSTH63498\n- النوع: مطرقة بناء\n- الوزن: 4 كغ\n- الاستعمال: البناء، الهدم",
+          "meta_description": "مطرقة بناء TOTAL THSTH63498 بوزن 4 كغ، لكسر وهدم الحجر والخرسانة في أعمال البناء.",
+          "meta_keywords": "مطرقة بناء, مطرقة 4 كغ, مطرقة TOTAL, THSTH63498, مطرقة هدم",
+          "meta_title": "مطرقة بناء 4 كغ TOTAL THSTH63498",
+          "name": "مطرقة بناء 4 كغ TOTAL THSTH63498",
+          "short_description": "مطرقة بناء TOTAL THSTH63498 بوزن 4 كغ، لكسر وهدم الحجر والخرسانة في أعمال البناء."
+        },
+        "en": {
+          "description": "TOTAL THSTH63498 masonry hammer, 4 kg, designed to break and demolish stone and concrete in masonry work.\n\nSpecifications:\n- Brand: TOTAL\n- Model: THSTH63498\n- Type: masonry hammer\n- Weight: 4 kg\n- Use: masonry, demolition",
+          "meta_description": "TOTAL THSTH63498 masonry hammer 4 kg, for breaking and demolishing stone and concrete.",
+          "meta_keywords": "masonry hammer, 4 kg hammer, TOTAL hammer, THSTH63498, demolition hammer",
+          "meta_title": "Masonry Hammer 4 kg TOTAL THSTH63498",
+          "name": "Masonry Hammer 4 kg TOTAL THSTH63498",
+          "short_description": "TOTAL THSTH63498 masonry hammer, 4 kg, for breaking and demolishing stone and concrete in masonry work."
+        },
+        "fr": {
+          "description": "Marteau de maçon TOTAL THSTH63498 de 4 kg, conçu pour casser, démolir et travailler la pierre et le béton lors des travaux de maçonnerie.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : THSTH63498\n- Type : marteau de maçon\n- Poids : 4 kg\n- Utilisation : maçonnerie, démolition",
+          "meta_description": "Marteau de maçon TOTAL THSTH63498 de 4 kg, pour casser et démolir la pierre et le béton en maçonnerie.",
+          "meta_keywords": "marteau de maçon, marteau 4 kg, marteau TOTAL, THSTH63498, marteau démolition",
+          "meta_title": "Marteau de maçon 4 kg TOTAL THSTH63498",
+          "name": "Marteau de maçon 4 kg TOTAL THSTH63498",
+          "short_description": "Marteau de maçon TOTAL THSTH63498 de 4 kg, pour casser, démolir et travailler la pierre et le béton en maçonnerie."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-64122",
+      "totaloutillage_id": 64122,
+      "locales": {
+        "ar": {
+          "description": "مسدس تشحيم TOTAL THT111051، مصمم لتشحيم الآلات والمحامل والقطع الميكانيكية بسهولة. أداة عملية للصيانة الدورية في الورشة والميكانيكا.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: THT111051\n- النوع: مسدس تشحيم\n- الاستعمال: التشحيم، الصيانة، الميكانيكا",
+          "meta_description": "مسدس تشحيم TOTAL THT111051، لتشحيم الآلات والمحامل والقطع الميكانيكية في الورشة.",
+          "meta_keywords": "مسدس تشحيم, مسدس شحم, TOTAL, THT111051, أدوات تشحيم",
+          "meta_title": "مسدس تشحيم TOTAL THT111051",
+          "name": "مسدس تشحيم TOTAL THT111051",
+          "short_description": "مسدس تشحيم TOTAL THT111051، لتشحيم الآلات والمحامل والقطع الميكانيكية بسهولة في الورشة."
+        },
+        "en": {
+          "description": "TOTAL THT111051 grease gun, designed to grease machines, bearings and mechanical parts easily. A practical tool for regular maintenance in the workshop and in mechanical work.\n\nSpecifications:\n- Brand: TOTAL\n- Model: THT111051\n- Type: grease gun\n- Use: greasing, maintenance, mechanical work",
+          "meta_description": "TOTAL THT111051 grease gun, for greasing machines, bearings and mechanical parts in the workshop.",
+          "meta_keywords": "grease gun, greasing gun, TOTAL, THT111051, lubrication tools",
+          "meta_title": "Grease Gun TOTAL THT111051",
+          "name": "Grease Gun TOTAL THT111051",
+          "short_description": "TOTAL THT111051 grease gun, for easily greasing machines, bearings and mechanical parts in the workshop."
+        },
+        "fr": {
+          "description": "Pistolet à graisse TOTAL THT111051, conçu pour graisser facilement les machines, les roulements et les pièces mécaniques. Un outil pratique pour l'entretien régulier en atelier et en mécanique.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : THT111051\n- Type : pistolet à graisse\n- Utilisation : graissage, entretien, mécanique",
+          "meta_description": "Pistolet à graisse TOTAL THT111051, pour graisser machines, roulements et pièces mécaniques en atelier.",
+          "meta_keywords": "pistolet à graisse, pistolet graissage, TOTAL, THT111051, graissage mécanique",
+          "meta_title": "Pistolet à graisse TOTAL THT111051",
+          "name": "Pistolet à graisse TOTAL THT111051",
+          "short_description": "Pistolet à graisse TOTAL THT111051, pour graisser facilement les machines, les roulements et les pièces mécaniques en atelier."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-64118",
+      "totaloutillage_id": 64118,
+      "locales": {
+        "ar": {
+          "description": "حامل سيارة TOTAL THJS0201 بقدرة 2 طن، مصمم لدعم السيارة المرفوعة أثناء أعمال الميكانيكا والصيانة. يوفر دعما ثابتا تحت السيارة بعد رفعها.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: THJS0201\n- النوع: حامل سيارة\n- القدرة: 2 طن\n- الاستعمال: ميكانيكا السيارات، الصيانة",
+          "meta_description": "حامل سيارة TOTAL THJS0201 بقدرة 2 طن، لدعم السيارة المرفوعة أثناء أعمال الميكانيكا.",
+          "meta_keywords": "حامل سيارة, حامل 2 طن, TOTAL, THJS0201, أدوات ميكانيكا السيارات",
+          "meta_title": "حامل سيارة 2 طن TOTAL THJS0201",
+          "name": "حامل سيارة 2 طن TOTAL THJS0201",
+          "short_description": "حامل سيارة TOTAL THJS0201 بقدرة 2 طن، لدعم السيارة المرفوعة بأمان أثناء أعمال الميكانيكا."
+        },
+        "en": {
+          "description": "TOTAL THJS0201 jack stand, 2 tonnes, designed to support a lifted vehicle during mechanical and maintenance work. It provides a stable support under the vehicle once it has been raised.\n\nSpecifications:\n- Brand: TOTAL\n- Model: THJS0201\n- Type: jack stand\n- Capacity: 2 T\n- Use: car mechanics, maintenance",
+          "meta_description": "TOTAL THJS0201 jack stand 2 tonnes, for safely supporting a lifted vehicle during mechanical work.",
+          "meta_keywords": "jack stand, 2T jack stand, TOTAL, THJS0201, car jack stand",
+          "meta_title": "Jack Stand 2T TOTAL THJS0201",
+          "name": "Jack Stand 2T TOTAL THJS0201",
+          "short_description": "TOTAL THJS0201 jack stand, 2 tonnes, for safely supporting a lifted vehicle during mechanical work."
+        },
+        "fr": {
+          "description": "Chandelle TOTAL THJS0201 de 2 tonnes, conçue pour soutenir un véhicule levé pendant les travaux de mécanique et d'entretien. Elle assure un appui stable sous le véhicule une fois celui-ci soulevé.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : THJS0201\n- Type : chandelle\n- Capacité : 2 T\n- Utilisation : mécanique automobile, entretien",
+          "meta_description": "Chandelle TOTAL THJS0201 de 2 tonnes, pour soutenir un véhicule levé pendant les travaux de mécanique.",
+          "meta_keywords": "chandelle, chandelle 2T, chandelle TOTAL, THJS0201, chandelle voiture",
+          "meta_title": "Chandelle 2T TOTAL THJS0201",
+          "name": "Chandelle 2T TOTAL THJS0201",
+          "short_description": "Chandelle TOTAL THJS0201 de 2 tonnes, pour soutenir un véhicule levé en toute sécurité pendant les travaux de mécanique."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-64116",
+      "totaloutillage_id": 64116,
+      "locales": {
+        "ar": {
+          "description": "رافعة هيدروليكية متحركة TOTAL THT10822 بقدرة 2 طن، مصممة لرفع السيارة بسهولة أثناء أعمال الميكانيكا والصيانة. عجلاتها تسهل وضعها تحت السيارة.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: THT10822\n- النوع: رافعة هيدروليكية متحركة\n- القدرة: 2 طن\n- الاستعمال: ميكانيكا السيارات، الصيانة",
+          "meta_description": "رافعة هيدروليكية متحركة TOTAL THT10822 بقدرة 2 طن، لرفع السيارة أثناء أعمال الميكانيكا.",
+          "meta_keywords": "رافعة هيدروليكية, رافعة سيارة, رافعة 2 طن, THT10822, أدوات ميكانيكا السيارات",
+          "meta_title": "رافعة هيدروليكية متحركة 2 طن NEW TOTAL THT10822",
+          "name": "رافعة هيدروليكية متحركة 2 طن NEW TOTAL THT10822",
+          "short_description": "رافعة هيدروليكية متحركة TOTAL THT10822 بقدرة 2 طن، لرفع السيارة بسهولة أثناء أعمال الميكانيكا."
+        },
+        "en": {
+          "description": "TOTAL THT10822 rolling hydraulic jack, 2 tonnes, designed to lift a vehicle easily during mechanical and maintenance work. Its wheels make it easy to position under the vehicle.\n\nSpecifications:\n- Brand: TOTAL\n- Model: THT10822\n- Type: rolling hydraulic jack\n- Capacity: 2 T\n- Use: car mechanics, maintenance",
+          "meta_description": "TOTAL THT10822 rolling hydraulic jack 2 tonnes, for lifting a vehicle during mechanical work.",
+          "meta_keywords": "hydraulic jack, rolling jack, 2T jack, THT10822, car jack",
+          "meta_title": "Rolling Hydraulic Jack 2T NEW TOTAL THT10822",
+          "name": "Rolling Hydraulic Jack 2T NEW TOTAL THT10822",
+          "short_description": "TOTAL THT10822 rolling hydraulic jack, 2 tonnes, for easily lifting a vehicle during mechanical work."
+        },
+        "fr": {
+          "description": "Cric hydraulique roulant TOTAL THT10822 de 2 tonnes, conçu pour lever facilement un véhicule lors des travaux de mécanique et d'entretien. Son déplacement sur roues facilite sa mise en place sous le véhicule.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : THT10822\n- Type : cric hydraulique roulant\n- Capacité : 2 T\n- Utilisation : mécanique automobile, entretien",
+          "meta_description": "Cric hydraulique roulant TOTAL THT10822 de 2 tonnes, pour lever un véhicule lors des travaux de mécanique.",
+          "meta_keywords": "cric hydraulique, cric roulant, cric 2T, THT10822, cric voiture",
+          "meta_title": "Cric hydraulique roulant 2T NEW TOTAL THT10822",
+          "name": "Cric hydraulique roulant 2T NEW TOTAL THT10822",
+          "short_description": "Cric hydraulique roulant TOTAL THT10822 de 2 tonnes, pour lever facilement un véhicule lors des travaux de mécanique."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-64112",
+      "totaloutillage_id": 64112,
+      "locales": {
+        "ar": {
+          "description": "مضخة غاطسة TOTAL TWP87506 لمياه الصرف، مصممة لشفط وتفريغ المياه في أعمال الصرف والتصريف.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TWP87506\n- النوع: مضخة غاطسة لمياه الصرف\n- الاستعمال: التفريغ، الصرف، التصريف",
+          "meta_description": "مضخة غاطسة TOTAL TWP87506 لمياه الصرف، لشفط وتفريغ المياه في أعمال الصرف.",
+          "meta_keywords": "مضخة غاطسة, مضخة مياه الصرف, مضخة TOTAL, TWP87506, مضخة تفريغ",
+          "meta_title": "مضخة غاطسة لمياه الصرف TOTAL TWP87506",
+          "name": "مضخة غاطسة لمياه الصرف TOTAL TWP87506",
+          "short_description": "مضخة غاطسة TOTAL TWP87506 لمياه الصرف، لشفط وتفريغ المياه في أعمال الصرف والتصريف."
+        },
+        "en": {
+          "description": "TOTAL TWP87506 submersible sewage pump, designed to drain and pump water in sanitation, emptying and drainage work.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TWP87506\n- Type: submersible sewage pump\n- Use: draining, sanitation, drainage",
+          "meta_description": "TOTAL TWP87506 submersible sewage pump, for draining and pumping water in sanitation work.",
+          "meta_keywords": "submersible pump, sewage pump, TOTAL pump, TWP87506, drainage pump",
+          "meta_title": "Submersible Sewage Pump TOTAL TWP87506",
+          "name": "Submersible Sewage Pump TOTAL TWP87506",
+          "short_description": "TOTAL TWP87506 submersible sewage pump, for draining and pumping water in sanitation and drainage work."
+        },
+        "fr": {
+          "description": "Pompe submersible TOTAL TWP87506 pour eaux usées, conçue pour vider et pomper l'eau lors des travaux d'assainissement, de vidange et de drainage.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TWP87506\n- Type : pompe submersible pour eaux usées\n- Utilisation : vidange, assainissement, drainage",
+          "meta_description": "Pompe submersible TOTAL TWP87506 pour eaux usées, pour vider et pomper l'eau en assainissement et vidange.",
+          "meta_keywords": "pompe submersible, pompe eaux usées, pompe TOTAL, TWP87506, pompe de vidange",
+          "meta_title": "Pompe submersible pour eaux usées TOTAL TWP87506",
+          "name": "Pompe submersible pour eaux usées TOTAL TWP87506",
+          "short_description": "Pompe submersible TOTAL TWP87506 pour eaux usées, pour vider et pomper l'eau lors des travaux d'assainissement et de vidange."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-64110",
+      "totaloutillage_id": 64110,
+      "locales": {
+        "ar": {
+          "description": "كماشة تثبيت بفك مستقيم TOTAL THT191002، مصممة لربط وتثبيت القطع بإحكام أثناء أعمال الورشة واللحام والميكانيكا.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: THT191002\n- النوع: كماشة تثبيت بفك مستقيم\n- الاستعمال: التثبيت، الورشة، اللحام، الميكانيكا",
+          "meta_description": "كماشة تثبيت بفك مستقيم TOTAL THT191002، لربط وتثبيت القطع بإحكام في الورشة.",
+          "meta_keywords": "كماشة تثبيت, كماشة فك مستقيم, كماشة TOTAL, THT191002, أدوات تثبيت",
+          "meta_title": "كماشة تثبيت بفك مستقيم TOTAL THT191002",
+          "name": "كماشة تثبيت بفك مستقيم TOTAL THT191002",
+          "short_description": "كماشة تثبيت بفك مستقيم TOTAL THT191002، لربط وتثبيت القطع بإحكام في الورشة."
+        },
+        "en": {
+          "description": "TOTAL THT191002 straight jaw locking pliers, designed to clamp and hold parts firmly during workshop, welding and mechanical work.\n\nSpecifications:\n- Brand: TOTAL\n- Model: THT191002\n- Type: straight jaw locking pliers\n- Use: clamping, workshop, welding, mechanical work",
+          "meta_description": "TOTAL THT191002 straight jaw locking pliers, for clamping and holding parts firmly in the workshop.",
+          "meta_keywords": "locking pliers, straight jaw pliers, TOTAL pliers, THT191002, clamping pliers",
+          "meta_title": "Straight Jaw Locking Pliers TOTAL THT191002",
+          "name": "Straight Jaw Locking Pliers TOTAL THT191002",
+          "short_description": "TOTAL THT191002 straight jaw locking pliers, for clamping and holding parts firmly in the workshop."
+        },
+        "fr": {
+          "description": "Pince-étau à mâchoires droites TOTAL THT191002, conçue pour serrer et maintenir fermement les pièces pendant les travaux d'atelier, de soudure et de mécanique.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : THT191002\n- Type : pince-étau à mâchoires droites\n- Utilisation : serrage, atelier, soudure, mécanique",
+          "meta_description": "Pince-étau à mâchoires droites TOTAL THT191002, pour serrer et maintenir les pièces en atelier.",
+          "meta_keywords": "pince-étau, pince à mâchoires droites, pince TOTAL, THT191002, pince de serrage",
+          "meta_title": "Pince-étau à mâchoires droites TOTAL THT191002",
+          "name": "Pince-étau à mâchoires droites TOTAL THT191002",
+          "short_description": "Pince-étau à mâchoires droites TOTAL THT191002, pour serrer et maintenir fermement les pièces en atelier."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-64108",
+      "totaloutillage_id": 64108,
+      "locales": {
+        "ar": {
+          "description": "منشار قابل للطي TOTAL THFSW1806 مقاس 7 بوصة، مصمم لنشر الخشب في البستنة والأشغال اليدوية. شفرته تطوى داخل المقبض لتخزين آمن ونقل سهل.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: THFSW1806\n- النوع: منشار قابل للطي\n- الطول: 7 بوصة\n- الاستعمال: البستنة، الأشغال اليدوية",
+          "meta_description": "منشار قابل للطي TOTAL THFSW1806 مقاس 7 بوصة، لنشر الخشب في البستنة والأشغال اليدوية.",
+          "meta_keywords": "منشار قابل للطي, منشار 7 بوصة, منشار TOTAL, THFSW1806, منشار بستنة",
+          "meta_title": "منشار قابل للطي TOTAL THFSW1806 مقاس 7 بوصة",
+          "name": "منشار قابل للطي TOTAL THFSW1806 مقاس 7 بوصة",
+          "short_description": "منشار قابل للطي TOTAL THFSW1806 مقاس 7 بوصة، لنشر الخشب في البستنة والأشغال اليدوية، ويطوى لتخزين سهل."
+        },
+        "en": {
+          "description": "TOTAL THFSW1806 folding saw, 7 inches, designed for sawing wood in gardening and DIY work. Its blade folds into the handle for safe storage and easy carrying.\n\nSpecifications:\n- Brand: TOTAL\n- Model: THFSW1806\n- Type: folding saw\n- Length: 7″\n- Use: gardening, DIY",
+          "meta_description": "TOTAL THFSW1806 folding saw 7 inches, for sawing wood in gardening and DIY work.",
+          "meta_keywords": "folding saw, 7 inch saw, TOTAL saw, THFSW1806, garden saw",
+          "meta_title": "Folding Saw TOTAL THFSW1806 7″",
+          "name": "Folding Saw TOTAL THFSW1806 7″",
+          "short_description": "TOTAL THFSW1806 folding saw, 7 inches, for sawing wood in gardening and DIY, folding away for easy storage."
+        },
+        "fr": {
+          "description": "Scie pliable TOTAL THFSW1806 de 7 pouces, conçue pour scier le bois en jardinage et en bricolage. Sa lame se replie dans le manche pour un rangement sûr et un transport facile.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : THFSW1806\n- Type : scie pliable\n- Longueur : 7″\n- Utilisation : jardinage, bricolage",
+          "meta_description": "Scie pliable TOTAL THFSW1806 de 7 pouces, pour scier le bois en jardinage et bricolage.",
+          "meta_keywords": "scie pliable, scie 7 pouces, scie TOTAL, THFSW1806, scie de jardin",
+          "meta_title": "Scie pliable TOTAL THFSW1806 7″",
+          "name": "Scie pliable TOTAL THFSW1806 7″",
+          "short_description": "Scie pliable TOTAL THFSW1806 de 7 pouces, pour scier le bois en jardinage et en bricolage, et se replier pour un rangement facile."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-63002",
+      "totaloutillage_id": 63002,
+      "locales": {
+        "ar": {
+          "description": "حذاء السلامة الاحترافي TOTAL TSP206SB.43 مقاس 43، مصمم لأعمال الورش والبناء والصناعة والبيئات المهنية. يتوفر على مقدمة حماية من الفولاذ، وجزء علوي من نسيج متنفس، ونعل خارجي من EVA والمطاط، فيمنح الراحة والثبات ومقاومة التحلل بالماء.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TSP206SB.43\n- النوع: حذاء سلامة\n- المقاس: 43\n- فئة السلامة: SB\n- مقدمة الحماية: فولاذ\n- الجزء العلوي: نسيج متنفس\n- النعل الخارجي: EVA ومطاط\n- الاستعمال: الورش، البناء، الصناعة، البيئات المهنية",
+          "meta_description": "حذاء سلامة احترافي TOTAL TSP206SB.43 مقاس 43، بمقدمة فولاذية ونسيج متنفس ونعل EVA ومطاط مريح وثابت.",
+          "meta_keywords": "حذاء سلامة, حذاء عمل, حذاء TOTAL, TSP206SB.43, حذاء مقاس 43",
+          "meta_title": "حذاء سلامة TOTAL TSP206SB.43 مقاس 43",
+          "name": "حذاء سلامة TOTAL TSP206SB.43 مقاس 43",
+          "short_description": "حذاء سلامة احترافي TOTAL TSP206SB.43 مقاس 43، بمقدمة حماية من الفولاذ ونعل مريح وثابت."
+        },
+        "en": {
+          "description": "TOTAL TSP206SB.43 professional safety shoes in size 43, designed for construction work, industry, workshops and professional environments. They feature a steel protective toe cap, a breathable textile upper and an EVA and rubber outsole, offering comfort, grip and resistance to hydrolysis.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TSP206SB.43\n- Type: safety shoes\n- Size: 43\n- Safety class: SB\n- Protective toe cap: steel\n- Upper: breathable textile\n- Outsole: EVA and rubber\n- Use: workshops, construction sites, industry, professional environments",
+          "meta_description": "Professional safety shoes TOTAL TSP206SB.43 size 43, with a steel toe cap, breathable textile upper and EVA and rubber outsole.",
+          "meta_keywords": "safety shoes, work shoes, TOTAL shoes, TSP206SB.43, size 43 safety shoes",
+          "meta_title": "Safety Shoes TOTAL TSP206SB.43 Size 43",
+          "name": "Safety Shoes TOTAL TSP206SB.43 Size 43",
+          "short_description": "Professional safety shoes TOTAL TSP206SB.43 in size 43, with a steel protective toe cap and a comfortable, grippy sole."
+        },
+        "fr": {
+          "description": "Chaussures de sécurité professionnelles TOTAL TSP206SB.43 en pointure 43, conçues pour les travaux de chantier, l'industrie, les ateliers et les environnements professionnels. Elles disposent d'un embout de protection en acier, d'une tige textile respirante et d'une semelle extérieure en EVA et caoutchouc, offrant confort, adhérence et résistance à l'hydrolyse.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TSP206SB.43\n- Type : chaussures de sécurité\n- Pointure : 43\n- Classe de sécurité : SB\n- Embout de protection : acier\n- Tige : textile respirant\n- Semelle extérieure : EVA et caoutchouc\n- Utilisation : ateliers, chantiers, industrie, environnements professionnels",
+          "meta_description": "Chaussures de sécurité professionnelles TOTAL TSP206SB.43 pointure 43, avec embout en acier, tige textile respirante et semelle EVA et caoutchouc.",
+          "meta_keywords": "chaussures de sécurité, chaussures de travail, chaussures TOTAL, TSP206SB.43, chaussures pointure 43",
+          "meta_title": "Chaussures de sécurité TOTAL TSP206SB.43 pointure 43",
+          "name": "Chaussures de sécurité TOTAL TSP206SB.43 pointure 43",
+          "short_description": "Chaussures de sécurité professionnelles TOTAL TSP206SB.43 en pointure 43, avec embout de protection en acier et semelle confortable et adhérente."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62998",
+      "totaloutillage_id": 62998,
+      "locales": {
+        "ar": {
+          "description": "حذاء السلامة الاحترافي TOTAL TSP202SB.42 مقاس 42، مصمم لحماية القدمين في البيئات الصناعية ومواقع البناء والورش. يتوفر على مقدمة حماية من الفولاذ من فئة SB، وجزء علوي من الجلد المشقوق، ونعل من البولي يوريثان بكثافة مزدوجة، فيمنح المتانة والراحة وامتصاصا جيدا للصدمات.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TSP202SB.42\n- النوع: حذاء سلامة\n- المقاس: 42\n- الفئة: SB\n- مقدمة الحماية: فولاذ\n- الجزء العلوي: جلد مشقوق\n- النعل: بولي يوريثان بكثافة مزدوجة\n- الاستعمال: البيئات الصناعية، مواقع البناء، الورش",
+          "meta_description": "حذاء سلامة احترافي TOTAL TSP202SB.42 مقاس 42، بمقدمة فولاذية وجزء علوي من الجلد ونعل بولي يوريثان بكثافة مزدوجة يمتص الصدمات.",
+          "meta_keywords": "حذاء سلامة, حذاء عمل, حذاء TOTAL, TSP202SB.42, حذاء مقاس 42",
+          "meta_title": "حذاء سلامة TOTAL TSP202SB.42 مقاس 42",
+          "name": "حذاء سلامة TOTAL TSP202SB.42 مقاس 42",
+          "short_description": "حذاء سلامة احترافي TOTAL TSP202SB.42 مقاس 42، بجزء علوي من الجلد ونعل يمتص الصدمات."
+        },
+        "en": {
+          "description": "TOTAL TSP202SB.42 professional safety shoes in size 42, designed to protect the feet in industrial environments, construction sites and workshops. They are fitted with an SB category steel toe cap, a split leather upper and a double-density polyurethane (PU) sole, offering sturdiness, comfort and good shock absorption.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TSP202SB.42\n- Type: safety shoes\n- Size: 42\n- Category: SB\n- Toe cap: steel\n- Upper: split leather\n- Sole: double-density PU\n- Use: industrial environments, construction sites, workshops",
+          "meta_description": "Professional safety shoes TOTAL TSP202SB.42 size 42, with a steel toe cap, split leather upper and double-density PU sole for shock absorption.",
+          "meta_keywords": "safety shoes, work shoes, TOTAL shoes, TSP202SB.42, size 42 safety shoes",
+          "meta_title": "Safety Shoes TOTAL TSP202SB.42 Size 42",
+          "name": "Safety Shoes TOTAL TSP202SB.42 Size 42",
+          "short_description": "Professional safety shoes TOTAL TSP202SB.42 in size 42, with a split leather upper and a shock-absorbing sole."
+        },
+        "fr": {
+          "description": "Chaussures de sécurité professionnelles TOTAL TSP202SB.42 de pointure 42, conçues pour protéger les pieds dans les environnements industriels, les chantiers et les ateliers. Elles sont équipées d'un embout en acier de catégorie SB, d'une tige en cuir refendu et d'une semelle en polyuréthane (PU) double densité, offrant robustesse, confort et bonne absorption des chocs.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TSP202SB.42\n- Type : chaussures de sécurité\n- Pointure : 42\n- Catégorie : SB\n- Embout : acier\n- Tige : cuir refendu\n- Semelle : PU double densité\n- Utilisation : environnements industriels, chantiers, ateliers",
+          "meta_description": "Chaussures de sécurité professionnelles TOTAL TSP202SB.42 pointure 42, avec embout en acier, tige en cuir refendu et semelle PU double densité.",
+          "meta_keywords": "chaussures de sécurité, chaussures de travail, chaussures TOTAL, TSP202SB.42, chaussures pointure 42",
+          "meta_title": "Chaussures de sécurité TOTAL TSP202SB.42 pointure 42",
+          "name": "Chaussures de sécurité TOTAL TSP202SB.42 pointure 42",
+          "short_description": "Chaussures de sécurité professionnelles TOTAL TSP202SB.42 en pointure 42, avec tige en cuir refendu et semelle absorbant les chocs."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62931",
+      "totaloutillage_id": 62931,
+      "locales": {
+        "ar": {
+          "description": "أداة الحديقة TOTAL THGT979K 2 في 1 تجمع بين المعزقة والمخلب. صممت لتفكيك التربة وتهويتها، وإزالة الأعشاب الضارة، وتحضير التربة بدقة. مقبضها المريح يسهل الإمساك بها ويحسن الراحة أثناء أعمال الحديقة.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: THGT979K\n- النوع: أداة حديقة 2 في 1\n- الوظائف: معزقة ومخلب\n- الطول الإجمالي: 290 مم\n- عرض المعزقة: 50 مم\n- عرض المخلب: 75 مم\n- القضيب الرئيسي: 8 مم\n- المادة: فولاذ كربوني\n- المقبض: مريح\n- الاستعمال: تفكيك التربة، تهوية التربة، إزالة الأعشاب",
+          "meta_description": "أداة حديقة 2 في 1 TOTAL THGT979K: معزقة ومخلب من الفولاذ الكربوني، بطول 290 مم ومقبض مريح لتفكيك التربة وإزالة الأعشاب.",
+          "meta_keywords": "أداة حديقة, معزقة, مخلب حديقة, THGT979K, أدوات حديقة",
+          "meta_title": "أداة حديقة 2 في 1 THGT979K معزقة ومخلب",
+          "name": "أداة حديقة 2 في 1 THGT979K: معزقة ومخلب",
+          "short_description": "أداة حديقة 2 في 1 TOTAL THGT979K تجمع بين المعزقة والمخلب، لتفكيك التربة وتهويتها وإزالة الأعشاب بدقة."
+        },
+        "en": {
+          "description": "TOTAL THGT979K 2-in-1 garden tool combining a hoe and a claw. It is designed to loosen and aerate the soil, remove weeds and prepare beds with precision. Its ergonomic handle makes it easy to hold and improves comfort during gardening work.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: THGT979K\n- Type: 2-in-1 garden tool\n- Functions: hoe and claw\n- Total length: 290 mm\n- Hoe width: 50 mm\n- Claw width: 75 mm\n- Main rod: 8 mm\n- Material: carbon steel\n- Handle: ergonomic\n- Use: hoeing, soil aeration and weeding",
+          "meta_description": "TOTAL THGT979K 2-in-1 garden tool: carbon steel hoe and claw, 290 mm long with an ergonomic handle for loosening soil and weeding.",
+          "meta_keywords": "garden tool, garden hoe, garden claw, THGT979K, gardening tools",
+          "meta_title": "2-in-1 Garden Tool THGT979K Hoe and Claw",
+          "name": "2-in-1 Garden Tool THGT979K: Hoe and Claw",
+          "short_description": "TOTAL THGT979K 2-in-1 garden tool combining a hoe and a claw, for loosening and aerating soil and weeding with precision."
+        },
+        "fr": {
+          "description": "Outil de jardinage 2 en 1 TOTAL THGT979K combinant une binette et une griffe. Il est conçu pour ameublir et aérer la terre, désherber et préparer les sols avec précision. Sa poignée ergonomique facilite la prise en main et améliore le confort pendant les travaux de jardinage.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : THGT979K\n- Type : outil de jardinage 2 en 1\n- Fonctions : binette et griffe\n- Longueur totale : 290 mm\n- Largeur de la binette : 50 mm\n- Largeur de la griffe : 75 mm\n- Tige principale : 8 mm\n- Matière : acier au carbone\n- Poignée : ergonomique\n- Utilisation : binage, aération du sol et désherbage",
+          "meta_description": "Outil de jardinage 2 en 1 TOTAL THGT979K : binette et griffe en acier au carbone, 290 mm, poignée ergonomique pour ameublir la terre et désherber.",
+          "meta_keywords": "outil de jardinage, binette, griffe de jardin, THGT979K, outils de jardin",
+          "meta_title": "Outil de jardinage 2 en 1 THGT979K binette et griffe",
+          "name": "Outil de jardinage 2 en 1 THGT979K : binette et griffe",
+          "short_description": "Outil de jardinage 2 en 1 TOTAL THGT979K combinant une binette et une griffe, pour ameublir et aérer la terre et désherber avec précision."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62926",
+      "totaloutillage_id": 62926,
+      "locales": {
+        "ar": {
+          "description": "مشط الحديقة الصغير TOTAL THFTR1008 بطول 270 مم، مصمم لأعمال صيانة التربة، خاصة لتفكيك التربة وتسويتها وإزالة بقايا النباتات. تصميمه المدمج يسهل العمل في المساحات الصغيرة وبين النباتات. مصنوع من الفولاذ الكربوني، ومزود بمقبض بتصميم مميز.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: THFTR1008\n- النوع: مشط حديقة\n- الطول: 270 مم\n- العرض: 82 مم\n- القضيب الرئيسي: 8 مم\n- المادة: فولاذ كربوني\n- المقبض: بتصميم مميز\n- الاستعمال: تفكيك التربة، تسويتها، إزالة بقايا النباتات",
+          "meta_description": "مشط حديقة صغير TOTAL THFTR1008 بطول 270 مم وعرض 82 مم، من الفولاذ الكربوني، مثالي للمساحات الضيقة وبين النباتات.",
+          "meta_keywords": "مشط حديقة, أداة حديقة, THFTR1008, أدوات حديقة, مشط صغير",
+          "meta_title": "مشط حديقة صغير THFTR1008 بطول 270 مم",
+          "name": "مشط حديقة صغير THFTR1008 بطول 270 مم",
+          "short_description": "مشط حديقة صغير TOTAL THFTR1008 بطول 270 مم، لتفكيك التربة وتسويتها وإزالة بقايا النباتات في المساحات الضيقة."
+        },
+        "en": {
+          "description": "TOTAL THFTR1008 small garden rake, 270 mm long, designed for soil care work, in particular loosening and levelling the soil and removing plant debris. Its compact design makes it easy to work in small spaces and between plants. It is made of carbon steel and has a handle with a unique design.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: THFTR1008\n- Type: garden rake\n- Length: 270 mm\n- Width: 82 mm\n- Main rod: 8 mm\n- Material: carbon steel\n- Handle: unique design\n- Use: loosening and levelling soil, removing plant debris",
+          "meta_description": "TOTAL THFTR1008 small garden rake, 270 mm long and 82 mm wide, in carbon steel, ideal for tight spaces and between plants.",
+          "meta_keywords": "garden rake, small rake, THFTR1008, gardening tools, soil rake",
+          "meta_title": "Small Garden Rake THFTR1008 270 mm",
+          "name": "Small Garden Rake THFTR1008 270 mm",
+          "short_description": "Small garden rake TOTAL THFTR1008, 270 mm long, for loosening and levelling soil and removing plant debris in tight spaces."
+        },
+        "fr": {
+          "description": "Petit râteau de jardin TOTAL THFTR1008 de 270 mm, conçu pour les travaux d'entretien du sol, notamment pour ameublir, niveler la terre et retirer les débris végétaux. Sa conception compacte facilite le travail dans les petits espaces et entre les plantes. Il est fabriqué en acier au carbone et dispose d'un manche au design unique.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : THFTR1008\n- Type : râteau de jardin\n- Longueur : 270 mm\n- Largeur : 82 mm\n- Tige principale : 8 mm\n- Matière : acier au carbone\n- Manche : design unique\n- Utilisation : ameublir et niveler la terre, retirer les débris végétaux",
+          "meta_description": "Petit râteau de jardin TOTAL THFTR1008 de 270 mm sur 82 mm, en acier au carbone, idéal pour les petits espaces et entre les plantes.",
+          "meta_keywords": "râteau de jardin, petit râteau, THFTR1008, outils de jardin, râteau",
+          "meta_title": "Petit râteau de jardin THFTR1008 270 mm",
+          "name": "Petit râteau de jardin THFTR1008 270 mm",
+          "short_description": "Petit râteau de jardin TOTAL THFTR1008 de 270 mm, pour ameublir et niveler la terre et retirer les débris végétaux dans les petits espaces."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62922",
+      "totaloutillage_id": 62922,
+      "locales": {
+        "ar": {
+          "description": "شوكة البستنة المدمجة TOTAL THFTF38 مصممة لتفكيك وتهوية التربة والعمل فيها، وتسهيل إزالة الأعشاب وأعمال الزراعة. مصنوعة من الفولاذ الكربوني بسماكة 2,5 ملم، ما يمنحها مقاومة جيدة لأعمال البستنة.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: THFTF38\n- النوع: شوكة بستنة\n- الطول: 320 ملم\n- العرض: 80 ملم\n- السماكة: 2,5 ملم\n- المادة: فولاذ كربوني",
+          "meta_description": "شوكة بستنة مدمجة TOTAL THFTF38 من الفولاذ الكربوني، لتفكيك وتهوية التربة.",
+          "meta_keywords": "شوكة بستنة, شوكة TOTAL, THFTF38, أدوات بستنة, إزالة الأعشاب",
+          "meta_title": "شوكة بستنة TOTAL THFTF38",
+          "name": "شوكة بستنة TOTAL THFTF38",
+          "short_description": "شوكة بستنة مدمجة TOTAL THFTF38 من الفولاذ الكربوني، لتفكيك وتهوية التربة والعمل فيها."
+        },
+        "en": {
+          "description": "The compact TOTAL THFTF38 gardening fork is designed to loosen, aerate and work the soil, and to make weeding and planting easier. It is made of carbon steel with a thickness of 2.5 mm, offering good strength for gardening work.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: THFTF38\n- Type: gardening fork\n- Length: 320 mm\n- Width: 80 mm\n- Thickness: 2.5 mm\n- Material: carbon steel",
+          "meta_description": "Compact TOTAL THFTF38 gardening fork in carbon steel, for loosening and aerating the soil.",
+          "meta_keywords": "gardening fork, TOTAL fork, THFTF38, garden tool, weeding",
+          "meta_title": "Gardening Fork TOTAL THFTF38",
+          "name": "Gardening Fork TOTAL THFTF38",
+          "short_description": "Compact TOTAL THFTF38 gardening fork in carbon steel, for loosening, aerating and working the soil."
+        },
+        "fr": {
+          "description": "La fourche de jardinage compacte TOTAL THFTF38 est conçue pour ameublir, aérer et travailler la terre, ainsi que pour faciliter le désherbage et les travaux de plantation. Elle est fabriquée en acier au carbone avec une épaisseur de 2,5 mm, offrant une bonne résistance pour les travaux de jardinage.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : THFTF38\n- Type : fourche de jardinage\n- Longueur : 320 mm\n- Largeur : 80 mm\n- Épaisseur : 2,5 mm\n- Matière : acier au carbone",
+          "meta_description": "Fourche de jardinage compacte TOTAL THFTF38 en acier au carbone, pour ameublir et aérer la terre.",
+          "meta_keywords": "fourche de jardinage, fourche TOTAL, THFTF38, outil de jardin, désherbage",
+          "meta_title": "Fourche de jardinage TOTAL THFTF38",
+          "name": "Fourche de jardinage TOTAL THFTF38",
+          "short_description": "Fourche de jardinage compacte TOTAL THFTF38 en acier au carbone, pour ameublir, aérer et travailler la terre."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62908",
+      "totaloutillage_id": 62908,
+      "locales": {
+        "ar": {
+          "description": "منشار الأرضية الحراري الاحترافي TOTAL TP1016-2 يعمل بالبنزين، مخصص لقطع الخرسانة والإسفلت في مواقع البناء. مزود بمحرك بنزين بقوة 9,6 كيلوواط (13 حصان)، ويسمح بعمق قطع أقصى يبلغ 14 سم. تصميمه بالدفع اليدوي وخزان الماء بسعة 35 لترا يجعلان استعماله عمليا في أعمال البناء.\n\nالمواصفات:\n- الموديل: TP1016-2\n- النوع: منشار أرضية يعمل بالبنزين\n- قوة المحرك: 9,6 كيلوواط / 13 حصان\n- أقصى عمق للقطع: 140 مم\n- قطر الشفرة المتوافق: 300 إلى 450 مم (12 إلى 18 بوصة)\n- ضبط العمق: بتدوير المقبض\n- خزان الماء: 35 لترا\n- الاستعمال: قطع الخرسانة والإسفلت في مواقع البناء",
+          "meta_description": "منشار أرضية يعمل بالبنزين TOTAL TP1016-2 بقوة 9,6 كيلوواط (13 حصان)، بعمق قطع يصل إلى 140 مم وشفرة من 300 إلى 450 مم لقطع الخرسانة والإسفلت.",
+          "meta_keywords": "منشار أرضية, منشار بنزين, منشار خرسانة, TP1016-2, منشار قطع إسفلت",
+          "meta_title": "منشار أرضية يعمل بالبنزين TP1016-2 بقوة 13 حصان",
+          "name": "منشار أرضية يعمل بالبنزين TP1016-2 بقوة 13 حصان",
+          "short_description": "منشار أرضية يعمل بالبنزين TOTAL TP1016-2 بقوة 13 حصان، لقطع الخرسانة والإسفلت في مواقع البناء بعمق يصل إلى 140 مم."
+        },
+        "en": {
+          "description": "TOTAL TP1016-2 professional petrol floor saw, designed for cutting concrete and asphalt on construction sites. It is fitted with a petrol engine delivering 9.6 kW (13 HP) and allows a maximum cutting depth of 14 cm. Its manual push design and 35 L water tank make it practical for construction work.\n\nSpecifications:\n- Model: TP1016-2\n- Type: petrol floor saw\n- Engine power: 9.6 kW / 13 HP\n- Maximum cutting depth: 140 mm\n- Compatible blade diameter: 300 to 450 mm (12 to 18 inch)\n- Depth adjustment: by rotating the handle\n- Water tank: 35 L\n- Use: cutting concrete and asphalt on construction sites",
+          "meta_description": "TOTAL TP1016-2 petrol floor saw, 9.6 kW (13 HP), cutting depth up to 140 mm and blade from 300 to 450 mm for cutting concrete and asphalt.",
+          "meta_keywords": "floor saw, petrol floor saw, concrete saw, TP1016-2, asphalt cutting saw",
+          "meta_title": "Petrol Floor Saw TP1016-2 13 HP",
+          "name": "Petrol Floor Saw TP1016-2 13 HP",
+          "short_description": "Petrol floor saw TOTAL TP1016-2, 13 HP, for cutting concrete and asphalt on construction sites to a depth of up to 140 mm."
+        },
+        "fr": {
+          "description": "Scie à sol thermique professionnelle TOTAL TP1016-2, destinée à la découpe du béton et de l'asphalte sur les chantiers. Elle est équipée d'un moteur essence développant 9,6 kW (13 CV) et permet une profondeur de coupe maximale de 14 cm. Sa conception à poussée manuelle et son réservoir d'eau de 35 L assurent une utilisation pratique pour les travaux de construction.\n\nCaractéristiques :\n- Modèle : TP1016-2\n- Type : scie à sol à essence\n- Puissance moteur : 9,6 kW / 13 CV\n- Profondeur maximale de coupe : 140 mm\n- Diamètre de lame compatible : 300 à 450 mm (12 à 18 pouces)\n- Réglage de profondeur : par rotation de la poignée\n- Réservoir d'eau : 35 L\n- Utilisation : découpe du béton et de l'asphalte sur les chantiers",
+          "meta_description": "Scie à sol à essence TOTAL TP1016-2 de 9,6 kW (13 CV), profondeur de coupe jusqu'à 140 mm et lame de 300 à 450 mm pour le béton et l'asphalte.",
+          "meta_keywords": "scie à sol, scie à essence, scie à béton, TP1016-2, scie découpe asphalte",
+          "meta_title": "Scie à sol à essence TP1016-2 13 CV",
+          "name": "Scie à sol à essence TP1016-2 13 CV",
+          "short_description": "Scie à sol à essence TOTAL TP1016-2 de 13 CV, pour la découpe du béton et de l'asphalte sur les chantiers jusqu'à 140 mm de profondeur."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62873",
+      "totaloutillage_id": 62873,
+      "locales": {
+        "ar": {
+          "description": "المضخة الغاطسة TOTAL TWP7220026 مخصصة لتصريف المياه المتسخة والمياه المستعملة. بقوة 2200 واط (3 أحصنة)، توفر تدفقا أقصى يبلغ 633 لترا في الدقيقة، أي حوالي 38 مترا مكعبا في الساعة، مع ارتفاع ضخ أقصى يبلغ 13 مترا. تتوفر على محرك بسلك نحاسي، وجسم مضخة من الفولاذ المقاوم للصدأ، وشفرة قطع مدمجة، مناسبة لضخ المياه المحملة بالشوائب.\n\nالمواصفات:\n- المرجع: TWP7220026\n- النوع: مضخة غاطسة للمياه المستعملة\n- القوة: 2200 واط / 3 أحصنة\n- التوتر: 220-240 فولط، 50 هرتز\n- التدفق الأقصى: 633 لترا في الدقيقة، حوالي 38 مترا مكعبا في الساعة\n- أقصى ارتفاع للضخ: 13 مترا\n- قطر الأنبوب: 3 بوصة\n- المحرك: سلك نحاسي\n- جسم المضخة: فولاذ مقاوم للصدأ\n- شفرة قطع: مدمجة",
+          "meta_description": "مضخة غاطسة TOTAL TWP7220026 بقوة 2200 واط، بتدفق 633 لترا في الدقيقة وارتفاع ضخ 13 مترا، بجسم من الفولاذ المقاوم للصدأ وشفرة قطع.",
+          "meta_keywords": "مضخة غاطسة, مضخة مياه مستعملة, مضخة 2200 واط, TWP7220026, مضخة تصريف",
+          "meta_title": "مضخة غاطسة للمياه المستعملة 2200 واط TWP7220026",
+          "name": "مضخة غاطسة للمياه المستعملة 2200 واط TWP7220026",
+          "short_description": "مضخة غاطسة TOTAL TWP7220026 بقوة 2200 واط لتصريف المياه المتسخة والمياه المستعملة، بتدفق أقصى 633 لترا في الدقيقة."
+        },
+        "en": {
+          "description": "TOTAL TWP7220026 submersible pump for draining dirty water and wastewater. With a power of 2200 W (3 HP), it delivers a maximum flow of 633 L/min, about 38 cubic metres per hour, with a maximum pumping head of 13 m. It has a copper wire motor, a stainless steel pump body and a built-in cutting blade, suited to pumping loaded water.\n\nSpecifications:\n- Reference: TWP7220026\n- Type: submersible wastewater pump\n- Power: 2200 W / 3 HP\n- Voltage: 220-240 V, 50 Hz\n- Maximum flow: 633 L/min, about 38 cubic metres per hour\n- Maximum pumping head: 13 m\n- Pipe diameter: 3 inch\n- Motor: copper wire\n- Pump body: stainless steel\n- Cutting blade: built in",
+          "meta_description": "TOTAL TWP7220026 submersible pump, 2200 W, flow 633 L per minute and head 13 m, stainless steel body with built-in cutting blade.",
+          "meta_keywords": "submersible pump, wastewater pump, 2200 W pump, TWP7220026, drainage pump",
+          "meta_title": "Submersible Wastewater Pump 2200 W TWP7220026",
+          "name": "Submersible Wastewater Pump 2200 W TWP7220026",
+          "short_description": "TOTAL TWP7220026 submersible pump, 2200 W, for draining dirty water and wastewater, with a maximum flow of 633 L per minute."
+        },
+        "fr": {
+          "description": "Pompe submersible TOTAL TWP7220026 destinée à l'évacuation des eaux sales et des eaux usées. Dotée d'une puissance de 2200 W (3 CV), elle offre un débit maximal de 633 L/min, soit environ 38 m³/h, avec une hauteur de refoulement maximale de 13 m. Elle dispose d'un moteur à fil de cuivre, d'un corps de pompe en acier inoxydable et d'une lame de coupe intégrée, adaptée au pompage des eaux chargées.\n\nCaractéristiques :\n- Référence : TWP7220026\n- Type : pompe submersible pour eaux usées\n- Puissance : 2200 W / 3 CV\n- Tension : 220-240 V, 50 Hz\n- Débit maximal : 633 L/min, environ 38 m³/h\n- Hauteur maximale de refoulement : 13 m\n- Diamètre du tuyau : 3 pouces\n- Moteur : fil de cuivre\n- Corps de pompe : acier inoxydable\n- Lame de coupe : intégrée",
+          "meta_description": "Pompe submersible TOTAL TWP7220026 de 2200 W, débit 633 L par minute et refoulement 13 m, corps en acier inoxydable et lame de coupe intégrée.",
+          "meta_keywords": "pompe submersible, pompe eaux usées, pompe 2200 W, TWP7220026, pompe de drainage",
+          "meta_title": "Pompe submersible pour eaux usées 2200 W TWP7220026",
+          "name": "Pompe submersible pour eaux usées 2200 W TWP7220026",
+          "short_description": "Pompe submersible TOTAL TWP7220026 de 2200 W pour l'évacuation des eaux sales et des eaux usées, avec un débit maximal de 633 L par minute."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62870",
+      "totaloutillage_id": 62870,
+      "locales": {
+        "ar": {
+          "description": "المضخة الغاطسة الاحترافية TOTAL TWP7150026 مصممة لتصريف المياه المتسخة والمياه المستعملة. بقوة 1500 واط (حصانان)، توفر تدفقا أقصى يبلغ 350 لترا في الدقيقة، أي حوالي 21 مترا مكعبا في الساعة، وارتفاع ضخ أقصى يبلغ 14,5 مترا. تدمج شفرة قطع تسمح بمعالجة الشوائب الموجودة في المياه المستعملة.\n\nالمواصفات:\n- المرجع: TWP7150026\n- النوع: مضخة غاطسة للمياه المستعملة\n- القوة: 1500 واط / حصانان\n- التوتر: 220-240 فولط، 50 هرتز\n- التدفق الأقصى: 350 لترا في الدقيقة، حوالي 21 مترا مكعبا في الساعة\n- أقصى ارتفاع للضخ: 14,5 مترا\n- قطر الأنبوب: 2 بوصة\n- المحرك: سلك نحاسي\n- جسم المضخة: فولاذ مقاوم للصدأ\n- شفرة قطع: مدمجة",
+          "meta_description": "مضخة غاطسة TOTAL TWP7150026 بقوة 1500 واط، بتدفق 350 لترا في الدقيقة وارتفاع ضخ 14,5 مترا، بجسم من الفولاذ المقاوم للصدأ وشفرة قطع.",
+          "meta_keywords": "مضخة غاطسة, مضخة مياه مستعملة, مضخة 1500 واط, TWP7150026, مضخة تصريف",
+          "meta_title": "مضخة غاطسة للمياه المستعملة 1500 واط TWP7150026",
+          "name": "مضخة غاطسة للمياه المستعملة 1500 واط TWP7150026",
+          "short_description": "مضخة غاطسة احترافية TOTAL TWP7150026 بقوة 1500 واط لتصريف المياه المتسخة والمياه المستعملة، بتدفق أقصى 350 لترا في الدقيقة."
+        },
+        "en": {
+          "description": "TOTAL TWP7150026 professional submersible pump designed for draining dirty water and wastewater. With a power of 1500 W (2 HP), it delivers a maximum flow of 350 L/min, about 21 cubic metres per hour, and a maximum pumping head of 14.5 m. It has a built-in cutting blade that handles debris present in wastewater.\n\nSpecifications:\n- Reference: TWP7150026\n- Type: submersible wastewater pump\n- Power: 1500 W / 2 HP\n- Voltage: 220-240 V, 50 Hz\n- Maximum flow: 350 L/min, about 21 cubic metres per hour\n- Maximum pumping head: 14.5 m\n- Pipe diameter: 2 inch\n- Motor: copper wire\n- Pump body: stainless steel\n- Cutting blade: built in",
+          "meta_description": "TOTAL TWP7150026 submersible pump, 1500 W, flow 350 L per minute and head 14.5 m, stainless steel body with built-in cutting blade.",
+          "meta_keywords": "submersible pump, wastewater pump, 1500 W pump, TWP7150026, drainage pump",
+          "meta_title": "Submersible Wastewater Pump 1500 W TWP7150026",
+          "name": "Submersible Wastewater Pump 1500 W TWP7150026",
+          "short_description": "Professional submersible pump TOTAL TWP7150026, 1500 W, for draining dirty water and wastewater, with a maximum flow of 350 L per minute."
+        },
+        "fr": {
+          "description": "Pompe submersible professionnelle TOTAL TWP7150026 conçue pour l'évacuation des eaux sales et des eaux usées. Avec une puissance de 1500 W (2 CV), elle offre un débit maximal de 350 L/min, soit environ 21 m³/h, et une hauteur de refoulement maximale de 14,5 m. Elle intègre une lame de coupe permettant de traiter les débris présents dans les eaux usées.\n\nCaractéristiques :\n- Référence : TWP7150026\n- Type : pompe submersible pour eaux usées\n- Puissance : 1500 W / 2 CV\n- Tension : 220-240 V, 50 Hz\n- Débit maximal : 350 L/min, environ 21 m³/h\n- Hauteur maximale de refoulement : 14,5 m\n- Diamètre du tuyau : 2 pouces\n- Moteur : fil de cuivre\n- Corps de pompe : acier inoxydable\n- Lame de coupe : intégrée",
+          "meta_description": "Pompe submersible TOTAL TWP7150026 de 1500 W, débit 350 L par minute et refoulement 14,5 m, corps en acier inoxydable et lame de coupe intégrée.",
+          "meta_keywords": "pompe submersible, pompe eaux usées, pompe 1500 W, TWP7150026, pompe de drainage",
+          "meta_title": "Pompe submersible pour eaux usées 1500 W TWP7150026",
+          "name": "Pompe submersible pour eaux usées 1500 W TWP7150026",
+          "short_description": "Pompe submersible professionnelle TOTAL TWP7150026 de 1500 W pour l'évacuation des eaux sales et des eaux usées, avec un débit maximal de 350 L par minute."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62864",
+      "totaloutillage_id": 62864,
+      "locales": {
+        "ar": {
+          "description": "المضخة الغاطسة TOTAL TWP7110016 مخصصة لتصريف المياه المستعملة والمياه المتسخة. بقوة 1100 واط (1,5 حصان)، توفر تدفقا أقصى يصل إلى 22 مترا مكعبا في الساعة، أي حوالي 366 لترا في الدقيقة، وارتفاع ضخ أقصى يبلغ 15 مترا. جسم مضختها من الفولاذ المقاوم للصدأ ومحركها بسلك نحاسي يمنحانها المتانة والموثوقية لأعمال التصريف.\n\nالمواصفات:\n- المرجع: TWP7110016\n- النوع: مضخة غاطسة للمياه المستعملة\n- القوة: 1100 واط / 1,5 حصان\n- التوتر: 220-240 فولط، 50 هرتز\n- التدفق الأقصى: 22 مترا مكعبا في الساعة، حوالي 366 لترا في الدقيقة\n- أقصى ارتفاع للضخ: 15 مترا\n- أقصى عمق للغمر: 7 أمتار\n- قطر الأنبوب: 2 بوصة\n- المحرك: سلك نحاسي\n- جسم المضخة: فولاذ مقاوم للصدأ",
+          "meta_description": "مضخة غاطسة TOTAL TWP7110016 بقوة 1100 واط، بتدفق 22 مترا مكعبا في الساعة وارتفاع ضخ 15 مترا وعمق غمر 7 أمتار، بجسم من الفولاذ المقاوم للصدأ.",
+          "meta_keywords": "مضخة غاطسة, مضخة مياه مستعملة, مضخة 1100 واط, TWP7110016, مضخة تصريف",
+          "meta_title": "مضخة غاطسة للمياه المستعملة 1100 واط TWP7110016",
+          "name": "مضخة غاطسة للمياه المستعملة 1100 واط TWP7110016",
+          "short_description": "مضخة غاطسة TOTAL TWP7110016 بقوة 1100 واط لتصريف المياه المستعملة والمياه المتسخة، بتدفق أقصى 22 مترا مكعبا في الساعة."
+        },
+        "en": {
+          "description": "TOTAL TWP7110016 submersible pump for draining wastewater and dirty water. With a power of 1100 W (1.5 HP), it delivers a maximum flow of up to 22 cubic metres per hour, about 366 L/min, and a maximum pumping head of 15 m. Its stainless steel pump body and copper wire motor give it sturdiness and reliability for drainage work.\n\nSpecifications:\n- Reference: TWP7110016\n- Type: submersible wastewater pump\n- Power: 1100 W / 1.5 HP\n- Voltage: 220-240 V, 50 Hz\n- Maximum flow: 22 cubic metres per hour, about 366 L/min\n- Maximum pumping head: 15 m\n- Maximum immersion depth: 7 m\n- Pipe diameter: 2 inch\n- Motor: copper wire\n- Pump body: stainless steel",
+          "meta_description": "TOTAL TWP7110016 submersible pump, 1100 W, flow 22 cubic metres per hour, head 15 m and immersion depth 7 m, stainless steel body.",
+          "meta_keywords": "submersible pump, wastewater pump, 1100 W pump, TWP7110016, drainage pump",
+          "meta_title": "Submersible Wastewater Pump 1100 W TWP7110016",
+          "name": "Submersible Wastewater Pump 1100 W TWP7110016",
+          "short_description": "TOTAL TWP7110016 submersible pump, 1100 W, for draining wastewater and dirty water, with a maximum flow of 22 cubic metres per hour."
+        },
+        "fr": {
+          "description": "Pompe submersible TOTAL TWP7110016 destinée à l'évacuation des eaux usées et des eaux sales. Avec une puissance de 1100 W (1,5 CV), elle offre un débit maximal annoncé jusqu'à 22 m³/h, soit environ 366 L/min, et une hauteur de refoulement maximale de 15 m. Son corps de pompe en acier inoxydable et son moteur à fil de cuivre lui assurent robustesse et fiabilité pour les travaux de drainage.\n\nCaractéristiques :\n- Référence : TWP7110016\n- Type : pompe submersible pour eaux usées\n- Puissance : 1100 W / 1,5 CV\n- Tension : 220-240 V, 50 Hz\n- Débit maximal : 22 m³/h, environ 366 L/min\n- Hauteur maximale de refoulement : 15 m\n- Profondeur d'immersion maximale : 7 m\n- Diamètre du tuyau : 2 pouces\n- Moteur : fil de cuivre\n- Corps de pompe : acier inoxydable",
+          "meta_description": "Pompe submersible TOTAL TWP7110016 de 1100 W, débit 22 m³/h, refoulement 15 m et immersion 7 m, corps en acier inoxydable.",
+          "meta_keywords": "pompe submersible, pompe eaux usées, pompe 1100 W, TWP7110016, pompe de drainage",
+          "meta_title": "Pompe submersible pour eaux usées 1100 W TWP7110016",
+          "name": "Pompe submersible pour eaux usées 1100 W TWP7110016",
+          "short_description": "Pompe submersible TOTAL TWP7110016 de 1100 W pour l'évacuation des eaux usées et des eaux sales, avec un débit maximal de 22 m³/h."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62839",
+      "totaloutillage_id": 62839,
+      "locales": {
+        "ar": {
+          "description": "مضخة TOTAL TWP315006 النفاثة ذاتية التحضير مضخة قوية بقدرة 1500 واط (2 حصان)، مصممة لضخ الماء وتزويد المنزل بالمياه وكذلك للري. تضخ الماء حتى ارتفاع أقصاه 60 مترا، بتدفق أقصاه 100 لتر في الدقيقة وارتفاع شفط أقصاه 9 أمتار.\n\nمحركها بسلك نحاسي ودافعها من الفولاذ المقاوم للصدأ يمنحانها متانة وعمرا طويلا، لاستعمال موثوق كل يوم.\n\nالمواصفات:\n- المرجع: TWP315006\n- النوع: مضخة نفاثة ذاتية التحضير\n- القدرة: 1500 واط / 2 حصان\n- الجهد: 220–240 فولط ~ 50 هرتز\n- أقصى ارتفاع للضخ: 60 مترا\n- أقصى تدفق: 100 لتر في الدقيقة\n- أقصى ارتفاع للشفط: 9 أمتار",
+          "meta_description": "مضخة نفاثة ذاتية التحضير TOTAL TWP315006 بقدرة 1500 واط: ارتفاع ضخ 60 مترا، تدفق 100 لتر في الدقيقة، وشفط حتى 9 أمتار. محرك بسلك نحاسي ودافع من الفولاذ المقاوم للصدأ.",
+          "meta_keywords": "مضخة نفاثة, مضخة ماء 1500 واط, مضخة ري, TWP315006, مضخة TOTAL",
+          "meta_title": "مضخة نفاثة ذاتية التحضير 1500 واط TWP315006 | TOTAL",
+          "name": "مضخة نفاثة ذاتية التحضير 1500 واط 2 حصان TWP315006",
+          "short_description": "مضخة نفاثة ذاتية التحضير TOTAL TWP315006 بقدرة 1500 واط (2 حصان) لضخ الماء وتزويد المنزل بالمياه والري. ارتفاع ضخ أقصاه 60 مترا، وتدفق أقصاه 100 لتر في الدقيقة، وشفط حتى 9 أمتار."
+        },
+        "en": {
+          "description": "The TOTAL TWP315006 is a powerful 1500 W (2 HP) self-priming jet pump, designed for water pumping, water supply and irrigation. It lifts water up to a maximum head of 60 m, with a maximum flow of 100 L/min and a maximum suction lift of 9 m.\n\nIts copper wire motor and stainless steel impeller give it strength and durability, for reliable everyday use.\n\nSpecifications:\n- Reference: TWP315006\n- Type: self-priming jet pump\n- Power: 1500 W / 2 HP\n- Voltage: 220–240 V ~ 50 Hz\n- Maximum head: 60 m\n- Maximum flow: 100 L/min\n- Maximum suction lift: 9 m",
+          "meta_description": "TOTAL TWP315006 self-priming jet pump, 1500 W: 60 m head, 100 L/min flow and 9 m suction lift. Copper wire motor and stainless steel impeller.",
+          "meta_keywords": "self-priming jet pump, water pump 1500 W, irrigation pump, TWP315006, TOTAL pump",
+          "meta_title": "Self-Priming Jet Pump 1500 W TWP315006 | TOTAL",
+          "name": "Self-Priming Jet Pump 1500 W 2 HP TWP315006",
+          "short_description": "TOTAL TWP315006 self-priming jet pump, 1500 W (2 HP), for water pumping, water supply and irrigation. Maximum head of 60 m, flow of 100 L/min and suction lift up to 9 m."
+        },
+        "fr": {
+          "description": "La pompe à jet auto-amorçante TOTAL TWP315006 est une pompe puissante de 1500 W (2 CV), conçue pour le pompage et l'alimentation en eau ainsi que pour l'irrigation. Elle refoule l'eau jusqu'à une hauteur maximale de 60 m, avec un débit maximal de 100 L/min et une hauteur d'aspiration maximale de 9 m.\n\nSon moteur à fil de cuivre et sa roue en acier inoxydable lui assurent robustesse et durabilité, pour un usage fiable au quotidien.\n\nCaractéristiques :\n- Référence : TWP315006\n- Type : pompe à jet auto-amorçante\n- Puissance : 1500 W / 2 CV\n- Tension : 220–240 V ~ 50 Hz\n- Hauteur maximale de refoulement : 60 m\n- Débit maximal : 100 L/min\n- Hauteur maximale d'aspiration : 9 m",
+          "meta_description": "Pompe à jet auto-amorçante TOTAL TWP315006 de 1500 W : hauteur de 60 m, débit de 100 L/min et aspiration de 9 m. Moteur à fil de cuivre et roue en acier inoxydable.",
+          "meta_keywords": "pompe à jet auto-amorçante, pompe à eau 1500 W, pompe d'irrigation, TWP315006, pompe TOTAL",
+          "meta_title": "Pompe à jet auto-amorçante 1500 W TWP315006 | TOTAL",
+          "name": "Pompe à jet auto-amorçante 1500 W 2 CV TWP315006",
+          "short_description": "Pompe à jet auto-amorçante TOTAL TWP315006 de 1500 W (2 CV) pour le pompage, l'alimentation en eau et l'irrigation. Hauteur de refoulement de 60 m, débit de 100 L/min et aspiration jusqu'à 9 m."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62835",
+      "totaloutillage_id": 62835,
+      "locales": {
+        "ar": {
+          "description": "مضخة TOTAL TWP311006 النفاثة ذاتية التحضير مضخة بقدرة 1100 واط (1,5 حصان)، مصممة لتزويد المنزل بالمياه والري والاستعمالات المنزلية أو الفلاحية. توفر ارتفاع ضخ أقصاه 60 مترا وتدفقا أقصاه 70 لترا في الدقيقة، أي 4200 لتر في الساعة.\n\nمحركها بسلك نحاسي وعمودها وتوربينها من الفولاذ المقاوم للصدأ يمنحانها مقاومة جيدة واستعمالا موثوقا.\n\nالمواصفات:\n- المرجع: TWP311006\n- النوع: مضخة نفاثة ذاتية التحضير\n- القدرة: 1100 واط / 1,5 حصان\n- الجهد: 220–240 فولط ~ 50 هرتز\n- أقصى ارتفاع للضخ: 60 مترا\n- أقصى تدفق: 70 لترا في الدقيقة (4200 لتر في الساعة)\n- أقصى ارتفاع للشفط: 9 أمتار",
+          "meta_description": "مضخة نفاثة ذاتية التحضير TOTAL TWP311006 بقدرة 1100 واط: ارتفاع ضخ 60 مترا، تدفق 70 لترا في الدقيقة، وشفط حتى 9 أمتار. محرك بسلك نحاسي وعمود وتوربين من الفولاذ المقاوم للصدأ.",
+          "meta_keywords": "مضخة نفاثة, مضخة ماء 1100 واط, مضخة ري, TWP311006, مضخة TOTAL",
+          "meta_title": "مضخة نفاثة ذاتية التحضير 1100 واط TWP311006 | TOTAL",
+          "name": "مضخة نفاثة ذاتية التحضير 1100 واط 1,5 حصان TWP311006",
+          "short_description": "مضخة نفاثة ذاتية التحضير TOTAL TWP311006 بقدرة 1100 واط (1,5 حصان) لتزويد المنزل بالمياه والري والاستعمالات المنزلية أو الفلاحية. ارتفاع ضخ أقصاه 60 مترا وتدفق أقصاه 70 لترا في الدقيقة."
+        },
+        "en": {
+          "description": "The TOTAL TWP311006 is a 1100 W (1.5 HP) self-priming jet pump, designed for water supply, irrigation and domestic or agricultural applications. It delivers a maximum head of 60 m and a maximum flow of 70 L/min, equal to 4,200 L/h.\n\nIts copper wire motor, shaft and turbine in stainless steel give it good resistance and reliable use.\n\nSpecifications:\n- Reference: TWP311006\n- Type: self-priming jet pump\n- Power: 1100 W / 1.5 HP\n- Voltage: 220–240 V ~ 50 Hz\n- Maximum head: 60 m\n- Maximum flow: 70 L/min (4,200 L/h)\n- Maximum suction lift: 9 m",
+          "meta_description": "TOTAL TWP311006 self-priming jet pump, 1100 W: 60 m head, 70 L/min flow and 9 m suction lift. Copper wire motor, stainless steel shaft and turbine.",
+          "meta_keywords": "self-priming jet pump, water pump 1100 W, irrigation pump, TWP311006, TOTAL pump",
+          "meta_title": "Self-Priming Jet Pump 1100 W TWP311006 | TOTAL",
+          "name": "Self-Priming Jet Pump 1100 W 1.5 HP TWP311006",
+          "short_description": "TOTAL TWP311006 self-priming jet pump, 1100 W (1.5 HP), for water supply, irrigation and domestic or agricultural use. Maximum head of 60 m and flow of 70 L/min."
+        },
+        "fr": {
+          "description": "La pompe à jet auto-amorçante TOTAL TWP311006 est une pompe de 1100 W (1,5 CV), conçue pour l'alimentation en eau, l'irrigation et les applications domestiques ou agricoles. Elle offre une hauteur de refoulement maximale de 60 m et un débit maximal de 70 L/min, soit 4 200 L/h.\n\nSon moteur à fil de cuivre, son arbre et sa turbine en acier inoxydable lui assurent une bonne résistance et une utilisation fiable.\n\nCaractéristiques :\n- Référence : TWP311006\n- Type : pompe à jet auto-amorçante\n- Puissance : 1100 W / 1,5 CV\n- Tension : 220–240 V ~ 50 Hz\n- Hauteur maximale de refoulement : 60 m\n- Débit maximal : 70 L/min (4 200 L/h)\n- Hauteur maximale d'aspiration : 9 m",
+          "meta_description": "Pompe à jet auto-amorçante TOTAL TWP311006 de 1100 W : hauteur de 60 m, débit de 70 L/min et aspiration de 9 m. Moteur à fil de cuivre, arbre et turbine en acier inoxydable.",
+          "meta_keywords": "pompe à jet auto-amorçante, pompe à eau 1100 W, pompe d'irrigation, TWP311006, pompe TOTAL",
+          "meta_title": "Pompe à jet auto-amorçante 1100 W TWP311006 | TOTAL",
+          "name": "Pompe à jet auto-amorçante 1100 W 1,5 CV TWP311006",
+          "short_description": "Pompe à jet auto-amorçante TOTAL TWP311006 de 1100 W (1,5 CV) pour l'alimentation en eau, l'irrigation et les usages domestiques ou agricoles. Hauteur de refoulement de 60 m et débit de 70 L/min."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62735",
+      "totaloutillage_id": 62735,
+      "locales": {
+        "ar": {
+          "description": "المولد الكهربائي TOTAL TP1200006T الذي يعمل بالبنزين ثلاثي الأطوار مصمم لأوراش البناء والورشات والضيعات الفلاحية والمنشآت التي تحتاج إلى طاقة كهربائية قوية. يوفر حتى 19 كيلوواط عند 380–415 فولط، بقدرة اسمية 17 كيلوواط.\n\nمحركه V-Twin ثنائي الأسطوانات بسعة 999 سم³ وتشغيله الكهربائي ومولده بملف نحاسي يجعلونه حلا مناسبا للاستعمالات المهنية المكثفة.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TP1200006T\n- النوع: مولد كهربائي يعمل بالبنزين\n- الطور: ثلاثي الأطوار\n- الجهد: 220–240 / 380–415 فولط\n- التردد: 50 هرتز\n- القدرة القصوى: 19 كيلوواط عند 380–415 فولط\n- القدرة الاسمية: 17 كيلوواط عند 380–415 فولط\n- القدرة القصوى: 6,3 كيلوواط عند 220–240 فولط\n- القدرة الاسمية: 5,7 كيلوواط عند 220–240 فولط",
+          "meta_description": "مولد كهربائي بالبنزين ثلاثي الأطوار TOTAL TP1200006T: قدرة قصوى 19 كيلوواط عند 380–415 فولط، محرك V-Twin بسعة 999 سم³، تشغيل كهربائي ومولد بملف نحاسي.",
+          "meta_keywords": "مولد كهربائي بالبنزين, مولد ثلاثي الأطوار 19 كيلوواط, TP1200006T, مولد TOTAL",
+          "meta_title": "مولد كهربائي بالبنزين ثلاثي الأطوار 19 كيلوواط TP1200006T | TOTAL",
+          "name": "مولد كهربائي يعمل بالبنزين ثلاثي الأطوار 19 كيلوواط TP1200006T",
+          "short_description": "مولد كهربائي يعمل بالبنزين ثلاثي الأطوار TOTAL TP1200006T، بقدرة قصوى 19 كيلوواط عند 380–415 فولط وقدرة اسمية 17 كيلوواط. محرك V-Twin ثنائي الأسطوانات بسعة 999 سم³، تشغيل كهربائي ومولد بملف نحاسي."
+        },
+        "en": {
+          "description": "The TOTAL TP1200006T is a three-phase petrol generator designed for construction sites, workshops, farms and installations that need a high-power electricity supply. It delivers up to 19 kW at 380–415 V, with a rated output of 17 kW.\n\nIts V-Twin twin-cylinder 999 cc engine, electric start and copper-wound alternator make it a solution suited to intensive professional use.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TP1200006T\n- Type: petrol generator\n- Phase: three-phase\n- Voltage: 220–240 / 380–415 V\n- Frequency: 50 Hz\n- Maximum output: 19 kW at 380–415 V\n- Rated output: 17 kW at 380–415 V\n- Maximum output: 6.3 kW at 220–240 V\n- Rated output: 5.7 kW at 220–240 V",
+          "meta_description": "TOTAL TP1200006T three-phase petrol generator: 19 kW maximum at 380–415 V, V-Twin 999 cc engine, electric start and copper-wound alternator.",
+          "meta_keywords": "petrol generator, three-phase generator 19 kW, TP1200006T, TOTAL generator",
+          "meta_title": "Three-Phase Petrol Generator 19 kW TP1200006T | TOTAL",
+          "name": "Three-Phase Petrol Generator 19 kW TP1200006T",
+          "short_description": "TOTAL TP1200006T three-phase petrol generator, with a maximum output of 19 kW at 380–415 V and a rated output of 17 kW. V-Twin twin-cylinder 999 cc engine, electric start and copper-wound alternator."
+        },
+        "fr": {
+          "description": "Le groupe électrogène essence triphasé TOTAL TP1200006T est conçu pour les chantiers, les ateliers, les exploitations agricoles et les installations nécessitant une alimentation électrique de forte puissance. Il délivre jusqu'à 19 kW à 380–415 V, avec une puissance nominale de 17 kW.\n\nSon moteur V-Twin bicylindre de 999 cm³, son démarrage électrique et son alternateur à bobinage cuivre en font une solution adaptée aux utilisations professionnelles intensives.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TP1200006T\n- Type : groupe électrogène essence\n- Phase : triphasé\n- Tension : 220–240 / 380–415 V\n- Fréquence : 50 Hz\n- Puissance maximale : 19 kW à 380–415 V\n- Puissance nominale : 17 kW à 380–415 V\n- Puissance maximale : 6,3 kW à 220–240 V\n- Puissance nominale : 5,7 kW à 220–240 V",
+          "meta_description": "Groupe électrogène essence triphasé TOTAL TP1200006T : 19 kW maximum à 380–415 V, moteur V-Twin de 999 cm³, démarrage électrique et alternateur à bobinage cuivre.",
+          "meta_keywords": "groupe électrogène essence, groupe électrogène triphasé 19 kW, TP1200006T, générateur TOTAL",
+          "meta_title": "Groupe électrogène essence triphasé 19 kW TP1200006T | TOTAL",
+          "name": "Groupe électrogène essence triphasé 19 kW TP1200006T",
+          "short_description": "Groupe électrogène essence triphasé TOTAL TP1200006T, puissance maximale de 19 kW à 380–415 V et nominale de 17 kW. Moteur V-Twin bicylindre de 999 cm³, démarrage électrique et alternateur à bobinage cuivre."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62729",
+      "totaloutillage_id": 62729,
+      "locales": {
+        "ar": {
+          "description": "المولد الكهربائي المهني TOTAL TP1150006T الذي يعمل بالبنزين ثلاثي الأطوار مصمم لتوفير كهرباء موثوقة لأوراش البناء والورشات والمحلات والمنشآت التي تحتاج إلى قدرة كبيرة. يوفر حتى 12 كيلوواط عند 380–415 فولط، بقدرة اسمية 11 كيلوواط.\n\nمحركه V-Twin ثنائي الأسطوانات رباعي الأشواط OHV بسعة 713 سم³ وتشغيله الكهربائي ومولده بملف نحاسي يضمنون أداء جيدا للاستعمالات المكثفة.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TP1150006T\n- النوع: مولد كهربائي يعمل بالبنزين ثلاثي الأطوار\n- الجهد: 220–240 / 380–415 فولط\n- التردد: 50 هرتز\n- الطور: ثلاثي الأطوار\n- القدرة القصوى: 12 كيلوواط عند 380–415 فولط\n- القدرة الاسمية: 11 كيلوواط عند 380–415 فولط\n- القدرة القصوى: 4 كيلوواط عند 220–240 فولط\n- القدرة الاسمية: 3,6 كيلوواط عند 220–240 فولط\n- المحرك: V-Twin ثنائي الأسطوانات، رباعي الأشواط OHV",
+          "meta_description": "مولد كهربائي بالبنزين ثلاثي الأطوار TOTAL TP1150006T: قدرة قصوى 12 كيلوواط عند 380–415 فولط، محرك V-Twin بسعة 713 سم³، تشغيل كهربائي ومولد بملف نحاسي.",
+          "meta_keywords": "مولد كهربائي بالبنزين, مولد ثلاثي الأطوار 12 كيلوواط, TP1150006T, مولد TOTAL",
+          "meta_title": "مولد كهربائي بالبنزين ثلاثي الأطوار 12 كيلوواط TP1150006T | TOTAL",
+          "name": "مولد كهربائي يعمل بالبنزين ثلاثي الأطوار 12 كيلوواط TP1150006T",
+          "short_description": "مولد كهربائي يعمل بالبنزين ثلاثي الأطوار TOTAL TP1150006T، بقدرة قصوى 12 كيلوواط عند 380–415 فولط وقدرة اسمية 11 كيلوواط. محرك V-Twin ثنائي الأسطوانات رباعي الأشواط OHV بسعة 713 سم³، تشغيل كهربائي ومولد بملف نحاسي."
+        },
+        "en": {
+          "description": "The professional TOTAL TP1150006T three-phase petrol generator is designed to supply reliable power to construction sites, workshops, shops and installations that need substantial power. It delivers up to 12 kW at 380–415 V, with a rated output of 11 kW.\n\nIts V-Twin twin-cylinder 4-stroke OHV 713 cc engine, electric start and copper-wound alternator deliver good performance for intensive use.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TP1150006T\n- Type: three-phase petrol generator\n- Voltage: 220–240 / 380–415 V\n- Frequency: 50 Hz\n- Phase: three-phase\n- Maximum output: 12 kW at 380–415 V\n- Rated output: 11 kW at 380–415 V\n- Maximum output: 4 kW at 220–240 V\n- Rated output: 3.6 kW at 220–240 V\n- Engine: V-Twin twin-cylinder, 4-stroke OHV",
+          "meta_description": "TOTAL TP1150006T three-phase petrol generator: 12 kW maximum at 380–415 V, V-Twin 713 cc engine, electric start and copper-wound alternator.",
+          "meta_keywords": "petrol generator, three-phase generator 12 kW, TP1150006T, TOTAL generator",
+          "meta_title": "Three-Phase Petrol Generator 12 kW TP1150006T | TOTAL",
+          "name": "Three-Phase Petrol Generator 12 kW TP1150006T",
+          "short_description": "TOTAL TP1150006T professional three-phase petrol generator, with a maximum output of 12 kW at 380–415 V and a rated output of 11 kW. V-Twin twin-cylinder 4-stroke OHV 713 cc engine, electric start and copper-wound alternator."
+        },
+        "fr": {
+          "description": "Le groupe électrogène professionnel TOTAL TP1150006T, à essence et triphasé, est conçu pour fournir une alimentation électrique fiable aux chantiers, ateliers, commerces et installations nécessitant une puissance importante. Il délivre jusqu'à 12 kW en 380–415 V, avec une puissance nominale de 11 kW.\n\nSon moteur bicylindre V-Twin 4 temps OHV de 713 cm³, son démarrage électrique et son alternateur à bobinage cuivre assurent de bonnes performances pour les utilisations intensives.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TP1150006T\n- Type : groupe électrogène essence triphasé\n- Tension : 220–240 / 380–415 V\n- Fréquence : 50 Hz\n- Phase : triphasé\n- Puissance maximale : 12 kW à 380–415 V\n- Puissance nominale : 11 kW à 380–415 V\n- Puissance maximale : 4 kW à 220–240 V\n- Puissance nominale : 3,6 kW à 220–240 V\n- Moteur : V-Twin bicylindre, 4 temps OHV",
+          "meta_description": "Groupe électrogène essence triphasé TOTAL TP1150006T : 12 kW maximum à 380–415 V, moteur V-Twin de 713 cm³, démarrage électrique et alternateur à bobinage cuivre.",
+          "meta_keywords": "groupe électrogène essence, groupe électrogène triphasé 12 kW, TP1150006T, générateur TOTAL",
+          "meta_title": "Groupe électrogène essence triphasé 12 kW TP1150006T | TOTAL",
+          "name": "Groupe électrogène essence triphasé 12 kW TP1150006T",
+          "short_description": "Groupe électrogène essence triphasé TOTAL TP1150006T, puissance maximale de 12 kW à 380–415 V et nominale de 11 kW. Moteur bicylindre V-Twin 4 temps OHV de 713 cm³, démarrage électrique et alternateur à bobinage cuivre."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62726",
+      "totaloutillage_id": 62726,
+      "locales": {
+        "ar": {
+          "description": "المولد الكهربائي TOTAL TP190006T الذي يعمل بالبنزين ثلاثي الأطوار مصمم لتشغيل المعدات الكهربائية في أوراش البناء والورشات وللاستعمالات الفلاحية. يوفر قدرة قصوى 9 كيلوواط عند 380–415 فولط و3,5 كيلوواط عند 220–240 فولط، بقدرة اسمية 7,5 كيلوواط و3,2 كيلوواط على التوالي.\n\nمحركه رباعي الأشواط OHV بسعة 457 سم³ يتميز بتشغيل يدوي وكهربائي ومولد بملف نحاسي.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TP190006T\n- النوع: مولد كهربائي يعمل بالبنزين ثلاثي الأطوار\n- الجهد: 220–240 / 380–415 فولط\n- التردد: 50 هرتز\n- الطور: ثلاثي الأطوار\n- القدرة القصوى: 9 كيلوواط عند 380–415 فولط\n- القدرة الاسمية: 7,5 كيلوواط عند 380–415 فولط\n- القدرة القصوى: 3,5 كيلوواط عند 220–240 فولط\n- القدرة الاسمية: 3,2 كيلوواط عند 220–240 فولط\n- المحرك: رباعي الأشواط OHV، بسعة 457 سم³",
+          "meta_description": "مولد كهربائي بالبنزين ثلاثي الأطوار TOTAL TP190006T: قدرة قصوى 9 كيلوواط عند 380–415 فولط، محرك رباعي الأشواط OHV بسعة 457 سم³، تشغيل يدوي وكهربائي ومولد بملف نحاسي.",
+          "meta_keywords": "مولد كهربائي بالبنزين, مولد ثلاثي الأطوار 9 كيلوواط, TP190006T, مولد TOTAL",
+          "meta_title": "مولد كهربائي بالبنزين ثلاثي الأطوار 9 كيلوواط TP190006T | TOTAL",
+          "name": "مولد كهربائي يعمل بالبنزين ثلاثي الأطوار 9 كيلوواط TP190006T",
+          "short_description": "مولد كهربائي يعمل بالبنزين ثلاثي الأطوار TOTAL TP190006T، بقدرة قصوى 9 كيلوواط عند 380–415 فولط و3,5 كيلوواط عند 220–240 فولط. محرك رباعي الأشواط OHV بسعة 457 سم³، تشغيل يدوي وكهربائي ومولد بملف نحاسي."
+        },
+        "en": {
+          "description": "The TOTAL TP190006T three-phase petrol generator is designed to power electrical equipment on construction sites, in workshops and for agricultural applications. It delivers a maximum output of 9 kW at 380–415 V and 3.5 kW at 220–240 V, with rated outputs of 7.5 kW and 3.2 kW respectively.\n\nIts 4-stroke OHV 457 cc engine has manual and electric start, plus a copper-wound alternator.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TP190006T\n- Type: three-phase petrol generator\n- Voltage: 220–240 / 380–415 V\n- Frequency: 50 Hz\n- Phase: three-phase\n- Maximum output: 9 kW at 380–415 V\n- Rated output: 7.5 kW at 380–415 V\n- Maximum output: 3.5 kW at 220–240 V\n- Rated output: 3.2 kW at 220–240 V\n- Engine: 4-stroke OHV, 457 cc",
+          "meta_description": "TOTAL TP190006T three-phase petrol generator: 9 kW maximum at 380–415 V, 4-stroke OHV 457 cc engine, manual and electric start and copper-wound alternator.",
+          "meta_keywords": "petrol generator, three-phase generator 9 kW, TP190006T, TOTAL generator",
+          "meta_title": "Three-Phase Petrol Generator 9 kW TP190006T | TOTAL",
+          "name": "Three-Phase Petrol Generator 9 kW TP190006T",
+          "short_description": "TOTAL TP190006T three-phase petrol generator, with a maximum output of 9 kW at 380–415 V and 3.5 kW at 220–240 V. 4-stroke OHV 457 cc engine, manual and electric start and copper-wound alternator."
+        },
+        "fr": {
+          "description": "Le groupe électrogène à essence triphasé TOTAL TP190006T est conçu pour alimenter les équipements électriques sur les chantiers, dans les ateliers et pour les applications agricoles. Il offre une puissance maximale de 9 kW à 380–415 V et de 3,5 kW à 220–240 V, avec une puissance nominale respective de 7,5 kW et 3,2 kW.\n\nSon moteur 4 temps OHV de 457 cm³ bénéficie d'un démarrage manuel et électrique ainsi que d'un alternateur à bobinage cuivre.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TP190006T\n- Type : groupe électrogène essence triphasé\n- Tension : 220–240 / 380–415 V\n- Fréquence : 50 Hz\n- Phase : triphasé\n- Puissance maximale : 9 kW à 380–415 V\n- Puissance nominale : 7,5 kW à 380–415 V\n- Puissance maximale : 3,5 kW à 220–240 V\n- Puissance nominale : 3,2 kW à 220–240 V\n- Moteur : 4 temps OHV, 457 cm³",
+          "meta_description": "Groupe électrogène essence triphasé TOTAL TP190006T : 9 kW maximum à 380–415 V, moteur 4 temps OHV de 457 cm³, démarrage manuel et électrique et alternateur à bobinage cuivre.",
+          "meta_keywords": "groupe électrogène essence, groupe électrogène triphasé 9 kW, TP190006T, générateur TOTAL",
+          "meta_title": "Groupe électrogène essence triphasé 9 kW TP190006T | TOTAL",
+          "name": "Groupe électrogène essence triphasé 9 kW TP190006T",
+          "short_description": "Groupe électrogène essence triphasé TOTAL TP190006T, puissance maximale de 9 kW à 380–415 V et de 3,5 kW à 220–240 V. Moteur 4 temps OHV de 457 cm³, démarrage manuel et électrique et alternateur à bobinage cuivre."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62719",
+      "totaloutillage_id": 62719,
+      "locales": {
+        "ar": {
+          "description": "المولد الكهربائي TOTAL TP2105001 الذي يعمل بالديزل صامت مصمم لتوفير كهرباء موثوقة للمنازل والمحلات والورشات وأوراش البناء. يطور قدرة قصوى 10,5 كيلوواط وقدرة اسمية 9,5 كيلوواط.\n\nمحركه ديزل V-Twin رباعي الأشواط مبرد بالهواء وتشغيله الكهربائي ومولده بملف نحاسي يجعلونه حلا مناسبا للكهرباء الاحتياطية والاستعمالات المكثفة.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TP2105001\n- النوع: مولد كهربائي يعمل بالديزل صامت\n- القدرة القصوى: 10,5 كيلوواط\n- القدرة الاسمية: 9,5 كيلوواط\n- الجهد: 220–240 فولط\n- التردد: 50 هرتز\n- الطور: أحادي الطور",
+          "meta_description": "مولد كهربائي بالديزل صامت TOTAL TP2105001: قدرة قصوى 10,5 كيلوواط، قدرة اسمية 9,5 كيلوواط، أحادي الطور 220–240 فولط، محرك ديزل V-Twin وتشغيل كهربائي.",
+          "meta_keywords": "مولد كهربائي بالديزل, مولد صامت 10,5 كيلوواط, TP2105001, مولد TOTAL",
+          "meta_title": "مولد كهربائي بالديزل صامت 10,5 كيلوواط TP2105001 | TOTAL",
+          "name": "مولد كهربائي يعمل بالديزل صامت 10,5 كيلوواط TP2105001",
+          "short_description": "مولد كهربائي يعمل بالديزل صامت TOTAL TP2105001، بقدرة قصوى 10,5 كيلوواط وقدرة اسمية 9,5 كيلوواط أحادي الطور 220–240 فولط. محرك ديزل V-Twin رباعي الأشواط مبرد بالهواء وتشغيل كهربائي."
+        },
+        "en": {
+          "description": "The TOTAL TP2105001 silent diesel generator is designed to supply reliable power to homes, shops, workshops and construction sites. It delivers a maximum output of 10.5 kW and a rated output of 9.5 kW.\n\nIts air-cooled V-Twin 4-stroke diesel engine, electric start and copper-coil alternator make it a solution suited to backup power and intensive use.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TP2105001\n- Type: silent diesel generator\n- Maximum output: 10.5 kW\n- Rated output: 9.5 kW\n- Voltage: 220–240 V\n- Frequency: 50 Hz\n- Phase: single-phase",
+          "meta_description": "TOTAL TP2105001 silent diesel generator: 10.5 kW maximum, 9.5 kW rated, single-phase 220–240 V, V-Twin diesel engine and electric start.",
+          "meta_keywords": "diesel generator, silent generator 10.5 kW, TP2105001, TOTAL generator",
+          "meta_title": "Silent Diesel Generator 10.5 kW TP2105001 | TOTAL",
+          "name": "Silent Diesel Generator 10.5 kW TP2105001",
+          "short_description": "TOTAL TP2105001 silent diesel generator, with a maximum output of 10.5 kW and a rated output of 9.5 kW, single-phase 220–240 V. Air-cooled V-Twin 4-stroke diesel engine and electric start."
+        },
+        "fr": {
+          "description": "Le groupe électrogène diesel silencieux TOTAL TP2105001 est conçu pour fournir une alimentation électrique fiable aux maisons, commerces, ateliers et chantiers. Il développe une puissance maximale de 10,5 kW et une puissance nominale de 9,5 kW.\n\nSon moteur diesel V-Twin 4 temps refroidi par air, son démarrage électrique et son alternateur à bobine de cuivre en font une solution adaptée à l'alimentation de secours et aux utilisations intensives.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TP2105001\n- Type : groupe électrogène diesel silencieux\n- Puissance maximale : 10,5 kW\n- Puissance nominale : 9,5 kW\n- Tension : 220–240 V\n- Fréquence : 50 Hz\n- Phase : monophasé",
+          "meta_description": "Groupe électrogène diesel silencieux TOTAL TP2105001 : 10,5 kW maximum, 9,5 kW nominal, monophasé 220–240 V, moteur diesel V-Twin et démarrage électrique.",
+          "meta_keywords": "groupe électrogène diesel, groupe électrogène silencieux 10,5 kW, TP2105001, générateur TOTAL",
+          "meta_title": "Groupe électrogène diesel silencieux 10,5 kW TP2105001 | TOTAL",
+          "name": "Groupe électrogène diesel silencieux 10,5 kW TP2105001",
+          "short_description": "Groupe électrogène diesel silencieux TOTAL TP2105001, puissance maximale de 10,5 kW et nominale de 9,5 kW en monophasé 220–240 V. Moteur diesel V-Twin 4 temps refroidi par air et démarrage électrique."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62712",
+      "totaloutillage_id": 62712,
+      "locales": {
+        "ar": {
+          "description": "المولد الكهربائي TOTAL TP280001 الذي يعمل بالديزل معزول الصوت مصمم لتوفير كهرباء احتياطية موثوقة. يوفر قدرة قصوى 8 كيلوواط وقدرة اسمية 7,5 كيلوواط أحادي الطور 220–240 فولط.\n\nمحركه ديزل مبرد بالهواء وتشغيله الكهربائي ومولده بملف نحاسي يجعلونه حلا مناسبا لأوراش البناء والورشات والمحلات والمنشآت التي تحتاج إلى كهرباء احتياطية.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TP280001\n- النوع: مولد كهربائي يعمل بالديزل معزول الصوت\n- الطور: أحادي الطور\n- الجهد: 220–240 فولط\n- التردد: 50 هرتز\n- القدرة القصوى: 8,0 كيلوواط\n- القدرة الاسمية: 7,5 كيلوواط",
+          "meta_description": "مولد كهربائي بالديزل معزول الصوت TOTAL TP280001: قدرة قصوى 8 كيلوواط، قدرة اسمية 7,5 كيلوواط، أحادي الطور 220–240 فولط، محرك ديزل مبرد بالهواء وتشغيل كهربائي.",
+          "meta_keywords": "مولد كهربائي بالديزل, مولد معزول الصوت 8 كيلوواط, TP280001, مولد TOTAL",
+          "meta_title": "مولد كهربائي بالديزل معزول الصوت 8 كيلوواط TP280001 | TOTAL",
+          "name": "مولد كهربائي يعمل بالديزل معزول الصوت 8 كيلوواط TP280001",
+          "short_description": "مولد كهربائي يعمل بالديزل معزول الصوت TOTAL TP280001، بقدرة قصوى 8 كيلوواط وقدرة اسمية 7,5 كيلوواط أحادي الطور 220–240 فولط. محرك ديزل مبرد بالهواء وتشغيل كهربائي."
+        },
+        "en": {
+          "description": "The TOTAL TP280001 soundproof diesel generator is designed to supply reliable backup power. It delivers a maximum output of 8 kW and a rated output of 7.5 kW, single-phase 220–240 V.\n\nIts air-cooled diesel engine, electric start and copper-coil alternator make it a solution suited to construction sites, workshops, shops and installations that need backup power.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TP280001\n- Type: soundproof diesel generator\n- Phase: single-phase\n- Voltage: 220–240 V\n- Frequency: 50 Hz\n- Maximum output: 8.0 kW\n- Rated output: 7.5 kW",
+          "meta_description": "TOTAL TP280001 soundproof diesel generator: 8 kW maximum, 7.5 kW rated, single-phase 220–240 V, air-cooled diesel engine and electric start.",
+          "meta_keywords": "diesel generator, soundproof generator 8 kW, TP280001, TOTAL generator",
+          "meta_title": "Soundproof Diesel Generator 8 kW TP280001 | TOTAL",
+          "name": "Soundproof Diesel Generator 8 kW TP280001",
+          "short_description": "TOTAL TP280001 soundproof diesel generator, with a maximum output of 8 kW and a rated output of 7.5 kW, single-phase 220–240 V. Air-cooled diesel engine and electric start."
+        },
+        "fr": {
+          "description": "Le groupe électrogène diesel insonorisé TOTAL TP280001 est conçu pour fournir une alimentation électrique de secours fiable. Il délivre une puissance maximale de 8 kW et une puissance nominale de 7,5 kW en monophasé 220–240 V.\n\nSon moteur diesel refroidi par air, son démarrage électrique et son alternateur à bobine de cuivre en font une solution adaptée aux chantiers, ateliers, commerces et installations nécessitant une alimentation de secours.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TP280001\n- Type : groupe électrogène diesel insonorisé\n- Phase : monophasé\n- Tension : 220–240 V\n- Fréquence : 50 Hz\n- Puissance maximale : 8,0 kW\n- Puissance nominale : 7,5 kW",
+          "meta_description": "Groupe électrogène diesel insonorisé TOTAL TP280001 : 8 kW maximum, 7,5 kW nominal, monophasé 220–240 V, moteur diesel refroidi par air et démarrage électrique.",
+          "meta_keywords": "groupe électrogène diesel, groupe électrogène insonorisé 8 kW, TP280001, générateur TOTAL",
+          "meta_title": "Groupe électrogène diesel insonorisé 8 kW TP280001 | TOTAL",
+          "name": "Groupe électrogène diesel insonorisé 8 kW TP280001",
+          "short_description": "Groupe électrogène diesel insonorisé TOTAL TP280001, puissance maximale de 8 kW et nominale de 7,5 kW en monophasé 220–240 V. Moteur diesel refroidi par air et démarrage électrique."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62707",
+      "totaloutillage_id": 62707,
+      "locales": {
+        "ar": {
+          "description": "المولد الكهربائي TOTAL TP250001 الذي يعمل بالديزل صامت مصمم لتوفير كهرباء موثوقة للمنزل أو ورشة البناء أو الورشة. يطور قدرة قصوى 5 كيلوواط وقدرة اسمية 4,5 كيلوواط.\n\nمحركه ديزل بقوة 9 حصان وتشغيله الكهربائي ومولده بملف نحاسي يجعلونه حلا مناسبا لاحتياجات الكهرباء الاحتياطية والاستعمالات المهنية.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TP250001\n- النوع: مولد كهربائي يعمل بالديزل صامت\n- الجهد الاسمي: 220–240 فولط\n- التردد: 50 هرتز\n- الطور: أحادي الطور\n- القدرة القصوى: 5,0 كيلوواط\n- القدرة الاسمية: 4,5 كيلوواط",
+          "meta_description": "مولد كهربائي بالديزل صامت TOTAL TP250001: قدرة قصوى 5 كيلوواط، قدرة اسمية 4,5 كيلوواط، أحادي الطور 220–240 فولط، محرك ديزل 9 حصان وتشغيل كهربائي.",
+          "meta_keywords": "مولد كهربائي بالديزل, مولد صامت 5 كيلوواط, TP250001, مولد TOTAL",
+          "meta_title": "مولد كهربائي بالديزل صامت 5 كيلوواط TP250001 | TOTAL",
+          "name": "مولد كهربائي يعمل بالديزل صامت 5 كيلوواط TP250001",
+          "short_description": "مولد كهربائي يعمل بالديزل صامت TOTAL TP250001، بقدرة قصوى 5 كيلوواط وقدرة اسمية 4,5 كيلوواط أحادي الطور 220–240 فولط. محرك ديزل بقوة 9 حصان وتشغيل كهربائي."
+        },
+        "en": {
+          "description": "The TOTAL TP250001 silent diesel generator is designed to supply reliable power at home, on the construction site or in the workshop. It delivers a maximum output of 5 kW and a rated output of 4.5 kW.\n\nIts 9 HP diesel engine, electric start and copper-coil alternator make it a solution suited to backup power needs and professional applications.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TP250001\n- Type: silent diesel generator\n- Rated voltage: 220–240 V\n- Frequency: 50 Hz\n- Phase: single-phase\n- Maximum output: 5.0 kW\n- Rated output: 4.5 kW",
+          "meta_description": "TOTAL TP250001 silent diesel generator: 5 kW maximum, 4.5 kW rated, single-phase 220–240 V, 9 HP diesel engine and electric start.",
+          "meta_keywords": "diesel generator, silent generator 5 kW, TP250001, TOTAL generator",
+          "meta_title": "Silent Diesel Generator 5 kW TP250001 | TOTAL",
+          "name": "Silent Diesel Generator 5 kW TP250001",
+          "short_description": "TOTAL TP250001 silent diesel generator, with a maximum output of 5 kW and a rated output of 4.5 kW, single-phase 220–240 V. 9 HP diesel engine and electric start."
+        },
+        "fr": {
+          "description": "Le groupe électrogène diesel silencieux TOTAL TP250001 est conçu pour fournir une alimentation électrique fiable à la maison, au chantier ou dans l'atelier. Il développe une puissance maximale de 5 kW et une puissance nominale de 4,5 kW.\n\nSon moteur diesel de 9 HP, son démarrage électrique et son alternateur à bobine en cuivre en font une solution adaptée aux besoins d'alimentation de secours et aux applications professionnelles.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TP250001\n- Type : groupe électrogène diesel silencieux\n- Tension nominale : 220–240 V\n- Fréquence : 50 Hz\n- Phase : monophasé\n- Puissance maximale : 5,0 kW\n- Puissance nominale : 4,5 kW",
+          "meta_description": "Groupe électrogène diesel silencieux TOTAL TP250001 : 5 kW maximum, 4,5 kW nominal, monophasé 220–240 V, moteur diesel 9 HP et démarrage électrique.",
+          "meta_keywords": "groupe électrogène diesel, groupe électrogène silencieux 5 kW, TP250001, générateur TOTAL",
+          "meta_title": "Groupe électrogène diesel silencieux 5 kW TP250001 | TOTAL",
+          "name": "Groupe électrogène diesel silencieux 5 kW TP250001",
+          "short_description": "Groupe électrogène diesel silencieux TOTAL TP250001, puissance maximale de 5 kW et nominale de 4,5 kW en monophasé 220–240 V. Moteur diesel de 9 HP et démarrage électrique."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62701",
+      "totaloutillage_id": 62701,
+      "locales": {
+        "ar": {
+          "description": "مسدس اللحام الكهربائي TOTAL TET160732 مسدس بقدرة 90 واط مع مغذي سلك لحام مدمج. يسخن في 20 ثانية فقط ويسمح بضبط درجة الحرارة بفضل مقبض دوار وتحكم حراري.\n\nعنصر التسخين الخزفي يضمن تسخينا سريعا ومستقرا، بينما رأس اللحام القابل للاستبدال يمنحه عمرا طويلا.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TET160732\n- النوع: مسدس لحام\n- القدرة: 90 واط\n- الجهد: 220–240 فولط\n- التردد: 50/60 هرتز\n- زمن التسخين المسبق: 20 ثانية\n- مغذي سلك اللحام: مدمج",
+          "meta_description": "مسدس لحام TOTAL TET160732 بقدرة 90 واط، مع مغذي سلك مدمج. يسخن في 20 ثانية، درجة حرارة قابلة للضبط وعنصر تسخين خزفي.",
+          "meta_keywords": "مسدس لحام, مكواة لحام 90 واط, TET160732, أدوات لحام TOTAL",
+          "meta_title": "مسدس لحام 90 واط مع مغذي سلك TET160732 | TOTAL",
+          "name": "مسدس لحام 90 واط مع مغذي سلك TET160732",
+          "short_description": "مسدس لحام كهربائي TOTAL TET160732 بقدرة 90 واط، مع مغذي سلك لحام مدمج. يسخن في 20 ثانية فقط ويسمح بضبط درجة الحرارة بفضل مقبض دوار وتحكم حراري."
+        },
+        "en": {
+          "description": "The TOTAL TET160732 is a 90 W electric soldering gun with a built-in solder wire feeder. It heats up in only 20 seconds and lets you adjust the temperature with a rotary thermostatic control.\n\nIts ceramic heating element ensures fast, stable heating, while its replaceable tip gives it a long service life.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TET160732\n- Type: soldering gun\n- Power: 90 W\n- Voltage: 220–240 V\n- Frequency: 50/60 Hz\n- Preheating time: 20 seconds\n- Solder wire feeder: built-in",
+          "meta_description": "TOTAL TET160732 soldering gun, 90 W, with built-in wire feeder. Heats up in 20 seconds, adjustable temperature and ceramic heating element.",
+          "meta_keywords": "soldering gun, soldering iron 90 W, TET160732, TOTAL soldering tool",
+          "meta_title": "Soldering Gun 90 W with Wire Feeder TET160732 | TOTAL",
+          "name": "Soldering Gun 90 W with Wire Feeder TET160732",
+          "short_description": "TOTAL TET160732 electric soldering gun, 90 W, with a built-in solder wire feeder. It heats up in only 20 seconds and lets you adjust the temperature with a rotary thermostatic control."
+        },
+        "fr": {
+          "description": "Le pistolet à souder électrique TOTAL TET160732 est un pistolet de 90 W avec alimentateur de fil à souder intégré. Il chauffe en seulement 20 secondes et permet de régler la température grâce à une commande rotative et thermostatique.\n\nSon élément chauffant en céramique assure une chauffe rapide et stable, tandis que sa panne remplaçable offre une bonne durée de vie.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TET160732\n- Type : pistolet à souder\n- Puissance : 90 W\n- Tension : 220–240 V\n- Fréquence : 50/60 Hz\n- Temps de préchauffage : 20 secondes\n- Alimentateur de fil à souder : intégré",
+          "meta_description": "Pistolet à souder TOTAL TET160732 de 90 W, avec alimentateur de fil intégré. Chauffe en 20 secondes, température réglable et élément chauffant en céramique.",
+          "meta_keywords": "pistolet à souder, fer à souder 90 W, TET160732, outil de soudure TOTAL",
+          "meta_title": "Pistolet à souder 90 W avec alimentateur de fil TET160732 | TOTAL",
+          "name": "Pistolet à souder 90 W avec alimentateur de fil TET160732",
+          "short_description": "Pistolet à souder électrique TOTAL TET160732 de 90 W, avec alimentateur de fil à souder intégré. Il chauffe en 20 secondes seulement et permet de régler la température grâce à une commande rotative et thermostatique."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62689",
+      "totaloutillage_id": 62689,
+      "locales": {
+        "ar": {
+          "description": "سلك اللحام المجوف TOTAL TEWSFC081001 E71T-GS مخصص للحام MIG بدون غاز لهياكل الفولاذ الكربوني. قطره 0,8 مم وبكرته 1 كغ يناسبان أجهزة اللحام المتوافقة.\n\nيوفر قوسا مستقرا ويقلل من تناثر المعدن ويسهل إزالة الخبث للحصول على لحام نظيف.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TEWSFC081001\n- النوع: سلك لحام مجوف\n- المرجع: E71T-GS\n- القطر: 0,8 مم\n- الوزن: 1 كغ للبكرة\n- المادة: فولاذ كربوني\n- الطريقة: MIG بدون غاز / سلك مجوف",
+          "meta_description": "سلك لحام مجوف TOTAL TEWSFC081001 E71T-GS بقطر 0,8 مم، للحام MIG بدون غاز للفولاذ الكربوني. بكرة 1 كغ، قوس مستقر ولحام نظيف.",
+          "meta_keywords": "سلك لحام مجوف, سلك لحام 0,8 مم, TEWSFC081001, لحام MIG بدون غاز",
+          "meta_title": "سلك لحام مجوف 0,8 مم TEWSFC081001 | TOTAL",
+          "name": "سلك لحام مجوف 0,8 مم TEWSFC081001",
+          "short_description": "سلك لحام مجوف TOTAL TEWSFC081001 E71T-GS بقطر 0,8 مم، للحام MIG بدون غاز لهياكل الفولاذ الكربوني. بكرة 1 كغ، قوس مستقر ولحام نظيف."
+        },
+        "en": {
+          "description": "The TOTAL TEWSFC081001 E71T-GS flux-cored welding wire is designed for gasless MIG welding of carbon steel structures. Its 0.8 mm diameter and 1 kg spool suit compatible welding machines.\n\nIt gives a stable arc, reduces spatter and makes slag removal easy, for a clean weld bead.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TEWSFC081001\n- Type: flux-cored welding wire\n- Reference: E71T-GS\n- Diameter: 0.8 mm\n- Weight: 1 kg per spool\n- Material: carbon steel\n- Process: gasless MIG / flux-cored",
+          "meta_description": "TOTAL TEWSFC081001 E71T-GS flux-cored welding wire, 0.8 mm, for gasless MIG welding of carbon steel. 1 kg spool, stable arc and clean weld bead.",
+          "meta_keywords": "flux-cored welding wire, welding wire 0.8 mm, TEWSFC081001, gasless MIG welding",
+          "meta_title": "Flux-Cored Welding Wire 0.8 mm TEWSFC081001 | TOTAL",
+          "name": "Flux-Cored Welding Wire 0.8 mm TEWSFC081001",
+          "short_description": "TOTAL TEWSFC081001 E71T-GS flux-cored welding wire, 0.8 mm, for gasless MIG welding of carbon steel structures. 1 kg spool, stable arc and a clean weld bead."
+        },
+        "fr": {
+          "description": "Le fil fourré de soudage TOTAL TEWSFC081001 E71T-GS est destiné au soudage MIG sans gaz des structures en acier au carbone. Son diamètre de 0,8 mm et sa bobine de 1 kg conviennent aux postes à souder compatibles.\n\nIl offre un arc stable, réduit les projections et facilite l'élimination du laitier pour obtenir un cordon de soudure propre.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TEWSFC081001\n- Type : fil fourré de soudage\n- Référence : E71T-GS\n- Diamètre : 0,8 mm\n- Poids : 1 kg par bobine\n- Matériau : acier au carbone\n- Procédé : MIG sans gaz / fil fourré",
+          "meta_description": "Fil fourré de soudage TOTAL TEWSFC081001 E71T-GS de 0,8 mm, pour le soudage MIG sans gaz de l'acier au carbone. Bobine de 1 kg, arc stable et cordon propre.",
+          "meta_keywords": "fil fourré de soudage, fil à souder 0,8 mm, TEWSFC081001, soudage MIG sans gaz",
+          "meta_title": "Fil fourré de soudage 0,8 mm TEWSFC081001 | TOTAL",
+          "name": "Fil fourré de soudage 0,8 mm TEWSFC081001",
+          "short_description": "Fil fourré de soudage TOTAL TEWSFC081001 E71T-GS de 0,8 mm, pour le soudage MIG sans gaz des structures en acier au carbone. Bobine de 1 kg, arc stable et cordon de soudure propre."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62682",
+      "totaloutillage_id": 62682,
+      "locales": {
+        "ar": {
+          "description": "ملقط حامل القطب الكهربائي TOTAL TWAH10006 مخصص للّحام MMA. بتيار اسمي 1000 أمبير، صُمم للاستعمال مع آلات لحام MMA من TOTAL حتى 630 أمبير. تصميمه الجديد يضمن إمساكا عمليا وثباتا فعالا للقطب أثناء اللحام.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TWAH10006\n- النوع: ملقط حامل قطب كهربائي\n- التيار الاسمي: 1000 أمبير\n- الاستعمال: لحام MMA\n- التوافق: آلات لحام MMA حتى 630 أمبير\n- التصميم: تصميم TOTAL الجديد",
+          "meta_description": "ملقط حامل قطب كهربائي TOTAL TWAH10006 للّحام MMA، تيار اسمي 1000 أمبير، متوافق مع آلات لحام MMA حتى 630 أمبير.",
+          "meta_keywords": "ملقط حامل قطب, لحام MMA, ملقط لحام 1000 أمبير, TWAH10006, أدوات لحام TOTAL",
+          "meta_title": "ملقط حامل قطب كهربائي 1000 أمبير TOTAL TWAH10006",
+          "name": "ملقط حامل القطب الكهربائي 1000 أمبير TOTAL TWAH10006",
+          "short_description": "ملقط حامل قطب كهربائي للّحام MMA بتيار اسمي 1000 أمبير، متوافق مع آلات لحام MMA حتى 630 أمبير."
+        },
+        "en": {
+          "description": "The TOTAL TWAH10006 electrode holder pliers are designed for MMA welding. With a rated current of 1000 A, they are made for use with TOTAL MMA welding machines up to 630 A. Their new design ensures a practical grip and a firm hold of the electrode during welding.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TWAH10006\n- Type: electrode holder pliers\n- Rated current: 1000 A\n- Application: MMA welding\n- Compatibility: MMA welding machines up to 630 A\n- Design: new TOTAL design",
+          "meta_description": "TOTAL TWAH10006 electrode holder pliers for MMA welding, 1000 A rated current, compatible with MMA welding machines up to 630 A.",
+          "meta_keywords": "electrode holder, MMA welding, electrode holder pliers 1000 A, TWAH10006, TOTAL welding tools",
+          "meta_title": "Electrode Holder Pliers 1000 A TOTAL TWAH10006",
+          "name": "Electrode Holder Pliers 1000 A TOTAL TWAH10006",
+          "short_description": "Electrode holder pliers for MMA welding with a 1000 A rated current, compatible with MMA welding machines up to 630 A."
+        },
+        "fr": {
+          "description": "La pince porte-électrode TOTAL TWAH10006 est destinée au soudage MMA. Avec une intensité nominale de 1000 A, elle est conçue pour être utilisée avec les postes à souder MMA TOTAL jusqu'à 630 A. Son nouveau design assure une prise en main pratique et un maintien efficace de l'électrode pendant le soudage.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TWAH10006\n- Type : pince porte-électrode\n- Courant nominal : 1000 A\n- Application : soudage MMA\n- Compatibilité : postes à souder MMA jusqu'à 630 A\n- Design : nouveau design TOTAL",
+          "meta_description": "Pince porte-électrode TOTAL TWAH10006 pour le soudage MMA, courant nominal de 1000 A, compatible avec les postes à souder MMA jusqu'à 630 A.",
+          "meta_keywords": "pince porte-électrode, soudage MMA, pince porte-électrode 1000 A, TWAH10006, outils de soudage TOTAL",
+          "meta_title": "Pince porte-électrode 1000 A TOTAL TWAH10006",
+          "name": "Pince porte-électrode 1000 A TOTAL TWAH10006",
+          "short_description": "Pince porte-électrode pour le soudage MMA, avec un courant nominal de 1000 A, compatible avec les postes à souder MMA jusqu'à 630 A."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62675",
+      "totaloutillage_id": 62675,
+      "locales": {
+        "ar": {
+          "description": "ملقط حامل القطب الكهربائي TOTAL TWAH8006 مخصص لأعمال اللحام بالقطب المغلّف MMA. بتيار اسمي 800 أمبير، يناسب آلات لحام MMA حتى 630 أمبير. تصميمه يضمن إمساكا جيدا وثباتا فعالا للقطب أثناء عمليات اللحام، ومشبكه مصنوع من النحاس.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TWAH8006\n- النوع: ملقط حامل قطب كهربائي\n- التيار الاسمي: 800 أمبير\n- الاستعمال: لحام MMA\n- التوافق: آلات لحام MMA حتى 630 أمبير\n- التصميم: تصميم TOTAL الجديد\n- مادة المشبك: نحاس",
+          "meta_description": "ملقط حامل قطب كهربائي TOTAL TWAH8006 للّحام MMA، تيار اسمي 800 أمبير، مشبك نحاسي، متوافق مع آلات لحام MMA حتى 630 أمبير.",
+          "meta_keywords": "ملقط حامل قطب, لحام MMA, ملقط لحام 800 أمبير, TWAH8006, أدوات لحام TOTAL",
+          "meta_title": "ملقط حامل قطب كهربائي MMA 800 أمبير TWAH8006",
+          "name": "ملقط حامل القطب الكهربائي MMA 800 أمبير TWAH8006",
+          "short_description": "ملقط حامل قطب كهربائي للّحام MMA بتيار اسمي 800 أمبير، بمشبك نحاسي، متوافق مع آلات لحام MMA حتى 630 أمبير."
+        },
+        "en": {
+          "description": "The TOTAL TWAH8006 electrode holder pliers are designed for coated-electrode MMA welding work. With a rated current of 800 A, they suit MMA welding machines up to 630 A. Their design ensures a good grip and a firm hold of the electrode during welding, and the clip is made of copper.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TWAH8006\n- Type: electrode holder pliers\n- Rated current: 800 A\n- Application: MMA welding\n- Compatibility: MMA welding machines up to 630 A\n- Design: new TOTAL design\n- Clip material: copper",
+          "meta_description": "TOTAL TWAH8006 electrode holder pliers for MMA welding, 800 A rated current, copper clip, compatible with MMA welding machines up to 630 A.",
+          "meta_keywords": "electrode holder, MMA welding, electrode holder pliers 800 A, TWAH8006, TOTAL welding tools",
+          "meta_title": "MMA Electrode Holder Pliers 800 A TWAH8006",
+          "name": "MMA Electrode Holder Pliers 800 A TWAH8006",
+          "short_description": "Electrode holder pliers for MMA welding with an 800 A rated current and a copper clip, compatible with MMA welding machines up to 630 A."
+        },
+        "fr": {
+          "description": "La pince porte-électrode TOTAL TWAH8006 est destinée aux travaux de soudage à l'électrode enrobée MMA. Avec un courant nominal de 800 A, elle convient aux postes à souder MMA jusqu'à 630 A. Son design assure une bonne prise en main et un maintien efficace de l'électrode pendant les opérations de soudage, et son clip est en cuivre.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TWAH8006\n- Type : pince porte-électrode\n- Courant nominal : 800 A\n- Application : soudage MMA\n- Compatibilité : postes à souder MMA jusqu'à 630 A\n- Design : nouveau design TOTAL\n- Matériau du clip : cuivre",
+          "meta_description": "Pince porte-électrode TOTAL TWAH8006 pour le soudage MMA, courant nominal de 800 A, clip en cuivre, compatible avec les postes à souder MMA jusqu'à 630 A.",
+          "meta_keywords": "pince porte-électrode, soudage MMA, pince porte-électrode 800 A, TWAH8006, outils de soudage TOTAL",
+          "meta_title": "Pince porte-électrode MMA 800 A TWAH8006",
+          "name": "Pince porte-électrode MMA 800 A TWAH8006",
+          "short_description": "Pince porte-électrode pour le soudage MMA, avec un courant nominal de 800 A et un clip en cuivre, compatible avec les postes à souder MMA jusqu'à 630 A."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62663",
+      "totaloutillage_id": 62663,
+      "locales": {
+        "ar": {
+          "description": "قاطع البلازما الإنفرتر TOTAL TCUT401 مزود بتقنية IGBT، ومصمم لقطع مختلف المعادن بسرعة وبدقة، مثل الفولاذ المقاوم للصدأ والحديد والفولاذ المسبوك. يعمل على تغذية 220-240 فولط، ويوفر تيار قطع قابل للضبط من 15 إلى 40 أمبير، مع قدرة قطع تصل إلى 12 ملم.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TCUT401\n- النوع: قاطع بلازما إنفرتر\n- التقنية: IGBT\n- جهد الدخول: 220-240 فولط\n- التردد: 50/60 هرتز\n- تيار الخرج: 15-40 أمبير\n- سماكة القطع: حتى 12 ملم",
+          "meta_description": "قاطع بلازما إنفرتر TOTAL TCUT401 بتقنية IGBT، تيار قطع 15-40 أمبير، قدرة قطع حتى 12 ملم، للفولاذ المقاوم للصدأ والحديد.",
+          "meta_keywords": "قاطع بلازما, قاطع بلازما إنفرتر, TCUT401, قطع المعادن, أدوات TOTAL",
+          "meta_title": "قاطع بلازما إنفرتر 40 أمبير TCUT401",
+          "name": "قاطع بلازما إنفرتر 40 أمبير TCUT401",
+          "short_description": "قاطع بلازما إنفرتر بتقنية IGBT، تيار قطع قابل للضبط من 15 إلى 40 أمبير، وقدرة قطع حتى 12 ملم."
+        },
+        "en": {
+          "description": "The TOTAL TCUT401 inverter plasma cutter uses IGBT technology and is designed to cut various metals quickly and precisely, such as stainless steel, iron and alloy steel. It runs on a 220-240 V supply and offers an adjustable cutting current from 15 to 40 A, with a cutting capacity of up to 12 mm.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TCUT401\n- Type: inverter plasma cutter\n- Technology: IGBT\n- Input voltage: 220-240 V\n- Frequency: 50/60 Hz\n- Output current: 15-40 A\n- Cutting thickness: up to 12 mm",
+          "meta_description": "TOTAL TCUT401 inverter plasma cutter with IGBT technology, 15-40 A cutting current, cutting capacity up to 12 mm, for stainless steel and iron.",
+          "meta_keywords": "plasma cutter, inverter plasma cutter, TCUT401, metal cutting, TOTAL tools",
+          "meta_title": "Inverter Plasma Cutter 40 A TCUT401",
+          "name": "Inverter Plasma Cutter 40 A TCUT401",
+          "short_description": "Inverter plasma cutter with IGBT technology, adjustable cutting current from 15 to 40 A and a cutting capacity of up to 12 mm."
+        },
+        "fr": {
+          "description": "Le découpeur plasma inverter TOTAL TCUT401 est équipé de la technologie IGBT et conçu pour découper rapidement et avec précision différents métaux tels que l'acier inoxydable, le fer et l'acier allié. Il fonctionne sur une alimentation de 220-240 V et offre un courant de coupe réglable de 15 à 40 A, avec une capacité de coupe allant jusqu'à 12 mm.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TCUT401\n- Type : découpeur plasma inverter\n- Technologie : IGBT\n- Tension d'entrée : 220-240 V\n- Fréquence : 50/60 Hz\n- Courant de sortie : 15-40 A\n- Épaisseur de coupe : jusqu'à 12 mm",
+          "meta_description": "Découpeur plasma inverter TOTAL TCUT401 avec technologie IGBT, courant de coupe de 15 à 40 A, capacité de coupe jusqu'à 12 mm, pour l'acier inoxydable et le fer.",
+          "meta_keywords": "coupeur plasma, découpeur plasma inverter, TCUT401, découpe métal, outils TOTAL",
+          "meta_title": "Coupeur plasma inverter 40 A TCUT401",
+          "name": "Coupeur plasma inverter 40 A TCUT401",
+          "short_description": "Découpeur plasma inverter avec technologie IGBT, courant de coupe réglable de 15 à 40 A et capacité de coupe jusqu'à 12 mm."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62652",
+      "totaloutillage_id": 62652,
+      "locales": {
+        "ar": {
+          "description": "آلة اللحام الإنفرتر MMA من TOTAL، موديل TW24003، مخصصة لأعمال اللحام الاحترافية والصناعية. بفضل تقنية IGBT، توفر تيار لحام قابل للضبط من 20 إلى 400 أمبير. تعمل على تغذية ثلاثية الأطوار 380-400 فولط، ما يجعلها مناسبة للأعمال المكثفة.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TW24003\n- النوع: آلة لحام إنفرتر MMA\n- التقنية: IGBT\n- جهد الدخول: 380-400 فولط\n- الطور: ثلاثي الأطوار\n- التردد: 50/60 هرتز\n- تيار الخرج: 20-400 أمبير\n- التيار الأقصى: 400 أمبير",
+          "meta_description": "آلة لحام إنفرتر MMA TOTAL TW24003 بتقنية IGBT، تيار لحام 20-400 أمبير، تغذية ثلاثية الأطوار 380-400 فولط، للأعمال الاحترافية والصناعية.",
+          "meta_keywords": "آلة لحام, لحام MMA, آلة لحام إنفرتر 400 أمبير, TW24003, أدوات لحام TOTAL",
+          "meta_title": "آلة لحام إنفرتر MMA 400 أمبير TOTAL TW24003",
+          "name": "آلة لحام إنفرتر MMA 400 أمبير TOTAL TW24003",
+          "short_description": "آلة لحام إنفرتر MMA للأعمال الاحترافية والصناعية، بتقنية IGBT وتيار لحام قابل للضبط من 20 إلى 400 أمبير."
+        },
+        "en": {
+          "description": "The TOTAL TW24003 inverter MMA welding machine is designed for professional and industrial welding work. Thanks to its IGBT technology, it delivers an adjustable welding current from 20 to 400 A. Powered by a 380-400 V three-phase supply, it is suited to intensive work.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TW24003\n- Type: inverter MMA welding machine\n- Technology: IGBT\n- Input voltage: 380-400 V\n- Phase: three-phase\n- Frequency: 50/60 Hz\n- Output current: 20-400 A\n- Maximum current: 400 A",
+          "meta_description": "TOTAL TW24003 inverter MMA welding machine with IGBT technology, 20-400 A welding current, 380-400 V three-phase supply, for professional and industrial work.",
+          "meta_keywords": "welding machine, MMA welding, inverter welding machine 400 A, TW24003, TOTAL welding tools",
+          "meta_title": "Inverter MMA Welding Machine 400 A TOTAL TW24003",
+          "name": "Inverter MMA Welding Machine 400 A TOTAL TW24003",
+          "short_description": "Inverter MMA welding machine for professional and industrial welding work, with IGBT technology and an adjustable welding current from 20 to 400 A."
+        },
+        "fr": {
+          "description": "Le poste à souder inverter MMA TOTAL TW24003 est destiné aux travaux de soudage professionnels et industriels. Grâce à sa technologie IGBT, il fournit un courant de soudage réglable de 20 à 400 A. Alimenté en 380-400 V triphasé, il est adapté aux travaux intensifs.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TW24003\n- Type : poste à souder inverter MMA\n- Technologie : IGBT\n- Tension d'entrée : 380-400 V\n- Phase : triphasé\n- Fréquence : 50/60 Hz\n- Courant de sortie : 20-400 A\n- Courant maximal : 400 A",
+          "meta_description": "Poste à souder inverter MMA TOTAL TW24003 avec technologie IGBT, courant de soudage de 20 à 400 A, alimentation triphasée 380-400 V, pour travaux professionnels et industriels.",
+          "meta_keywords": "poste à souder, soudage MMA, poste à souder inverter 400 A, TW24003, outils de soudage TOTAL",
+          "meta_title": "Poste à souder inverter MMA 400 A TOTAL TW24003",
+          "name": "Poste à souder inverter MMA 400 A TOTAL TW24003",
+          "short_description": "Poste à souder inverter MMA pour les travaux de soudage professionnels et industriels, avec technologie IGBT et courant de soudage réglable de 20 à 400 A."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62646",
+      "totaloutillage_id": 62646,
+      "locales": {
+        "ar": {
+          "description": "آلة اللحام الإنفرتر متعددة العمليات TOTAL TMGT20058 مصممة لأعمال اللحام في الورشة وعلى موقع العمل وللصيانة. تتيح العمل بعمليات MIG/MAG وMMA وTIG Lift، بتيار لحام قابل للضبط حتى 200 أمبير. تتوفر على شاشة LED ومغذّي سلك مدمج، وتقبل بكرات سلك حتى 5 كغ.\n\nالمواصفات:\n- العلامة: TOTAL\n- الموديل: TMGT20058\n- التقنية: إنفرتر IGBT\n- العمليات: MIG / MAG / MMA / TIG Lift\n- جهد التغذية: 220-240 فولط\n- التردد: 50/60 هرتز\n- تيار MIG/MAG: من 15 إلى 200 أمبير\n- تيار MMA: من 15 إلى 200 أمبير\n- تيار TIG Lift: من 15 إلى 200 أمبير",
+          "meta_description": "آلة لحام إنفرتر متعددة العمليات TOTAL TMGT20058، عمليات MIG/MAG وMMA وTIG Lift، تيار حتى 200 أمبير، شاشة LED ومغذّي سلك مدمج.",
+          "meta_keywords": "آلة لحام, لحام MIG, لحام MMA, لحام TIG, TMGT20058, أدوات لحام TOTAL",
+          "meta_title": "آلة لحام إنفرتر متعددة العمليات 200 أمبير TMGT20058",
+          "name": "آلة لحام إنفرتر متعددة العمليات 200 أمبير TMGT20058",
+          "short_description": "آلة لحام إنفرتر متعددة العمليات MIG/MAG وMMA وTIG Lift، بتيار لحام قابل للضبط حتى 200 أمبير، مع شاشة LED ومغذّي سلك مدمج."
+        },
+        "en": {
+          "description": "The TOTAL TMGT20058 multiprocess inverter welding machine is designed for welding work in the workshop, on site and for maintenance. It works with MIG/MAG, MMA and TIG Lift processes, with an adjustable welding current up to 200 A. It has an LED display and a built-in wire feeder, and accepts wire spools up to 5 kg.\n\nSpecifications:\n- Brand: TOTAL\n- Model: TMGT20058\n- Technology: IGBT inverter\n- Processes: MIG / MAG / MMA / TIG Lift\n- Supply voltage: 220-240 V\n- Frequency: 50/60 Hz\n- MIG/MAG current: 15-200 A\n- MMA current: 15-200 A\n- TIG Lift current: 15-200 A",
+          "meta_description": "TOTAL TMGT20058 multiprocess inverter welding machine, MIG/MAG, MMA and TIG Lift processes, current up to 200 A, LED display and built-in wire feeder.",
+          "meta_keywords": "welding machine, MIG welding, MMA welding, TIG welding, TMGT20058, TOTAL welding tools",
+          "meta_title": "Multiprocess Inverter Welding Machine 200 A TMGT20058",
+          "name": "Multiprocess Inverter Welding Machine 200 A TMGT20058",
+          "short_description": "Multiprocess inverter welding machine for MIG/MAG, MMA and TIG Lift, with an adjustable welding current up to 200 A, an LED display and a built-in wire feeder."
+        },
+        "fr": {
+          "description": "Le poste à souder inverter multiprocess TOTAL TMGT20058 est conçu pour les travaux de soudage en atelier, sur chantier et pour la maintenance. Il permet de travailler avec les procédés MIG/MAG, MMA et TIG Lift, avec un courant de soudage réglable jusqu'à 200 A. Il dispose d'un afficheur LED, d'un dévidoir de fil intégré et accepte des bobines de fil jusqu'à 5 kg.\n\nCaractéristiques :\n- Marque : TOTAL\n- Modèle : TMGT20058\n- Technologie : inverter IGBT\n- Procédés : MIG / MAG / MMA / TIG Lift\n- Tension d'alimentation : 220-240 V\n- Fréquence : 50/60 Hz\n- Courant MIG/MAG : 15-200 A\n- Courant MMA : 15-200 A\n- Courant TIG Lift : 15-200 A",
+          "meta_description": "Poste à souder inverter multiprocess TOTAL TMGT20058, procédés MIG/MAG, MMA et TIG Lift, courant jusqu'à 200 A, afficheur LED et dévidoir de fil intégré.",
+          "meta_keywords": "poste à souder, soudage MIG, soudage MMA, soudage TIG, TMGT20058, outils de soudage TOTAL",
+          "meta_title": "Poste à souder inverter multiprocess 200 A TMGT20058",
+          "name": "Poste à souder inverter multiprocess 200 A TMGT20058",
+          "short_description": "Poste à souder inverter multiprocess MIG/MAG, MMA et TIG Lift, avec un courant de soudage réglable jusqu'à 200 A, un afficheur LED et un dévidoir de fil intégré."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62291",
+      "totaloutillage_id": 62291,
+      "locales": {
+        "ar": {
+          "description": "الجلاخة المستقيمة TOTAL TSG1508 أداة كهربائية قوية بقوة 1100 واط، مصممة لأعمال الجلخ والتشطيب الصعبة. تعمل على جهد 220-240 فولط وتصل سرعتها الفارغة إلى 5000 دورة في الدقيقة، ما يوفر أداء جيدا للاستعمالات الاحترافية وأعمال البريكولاج.\n\nمزودة بقرص 150 ملم ولولب محور M14، وهي مناسبة لمختلف أعمال الجلخ وإزالة النتوءات والتشطيب على المواد المناسبة. تأتي مع مجموعة إضافية من الفحمات، ما يطيل مدة استعمال الأداة. حل عملي ومتين للورشات ومواقع العمل وأعمال الصيانة.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TSG1508\n- النوع: جلاخة مستقيمة\n- القوة: 1100 واط\n- الجهد: 220-240 فولط\n- التردد: 50/60 هرتز\n- السرعة الفارغة: 5000 دورة في الدقيقة\n- قطر القرص: 150 ملم\n- لولب المحور: M14\n- فحمات إضافية: مجموعة واحدة\n- التغذية: كهربائية بسلك",
+          "meta_description": "جلاخة مستقيمة TOTAL TSG1508 بقوة 1100 واط، قرص 150 ملم، سرعة فارغة 5000 دورة في الدقيقة، مع مجموعة فحمات إضافية.",
+          "meta_keywords": "جلاخة مستقيمة, جلاخة 1100 واط, TSG1508, أدوات جلخ, أدوات TOTAL",
+          "meta_title": "جلاخة مستقيمة 150 ملم 1100 واط TSG1508",
+          "name": "جلاخة مستقيمة 150 ملم 1100 واط TSG1508",
+          "short_description": "جلاخة مستقيمة TOTAL TSG1508 بقوة 1100 واط وقرص 150 ملم، بسرعة فارغة 5000 دورة في الدقيقة، مع مجموعة فحمات إضافية."
+        },
+        "en": {
+          "description": "The TOTAL TSG1508 straight grinder is a powerful 1100 W electric tool, designed for demanding grinding and finishing work. It runs on a 220-240 V supply and reaches a no-load speed of 5000 rpm, offering good performance for professional and DIY applications.\n\nFitted with a 150 mm disc and an M14 spindle thread, this grinder suits various grinding, deburring and finishing jobs on suitable materials. It comes with a spare set of carbon brushes, which extends the working life of the tool. A practical and robust solution for workshops, job sites and maintenance work.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TSG1508\n- Type: straight grinder\n- Power: 1100 W\n- Voltage: 220-240 V\n- Frequency: 50/60 Hz\n- No-load speed: 5000 rpm\n- Disc diameter: 150 mm\n- Spindle thread: M14\n- Spare carbon brushes: 1 set\n- Power supply: corded electric",
+          "meta_description": "TOTAL TSG1508 straight grinder, 1100 W, 150 mm disc, 5000 rpm no-load speed, supplied with a spare set of carbon brushes.",
+          "meta_keywords": "straight grinder, 1100 W grinder, TSG1508, grinding tools, TOTAL tools",
+          "meta_title": "Straight Grinder 150 mm 1100 W TSG1508",
+          "name": "Straight Grinder 150 mm 1100 W TSG1508",
+          "short_description": "TOTAL TSG1508 straight grinder with 1100 W of power and a 150 mm disc, reaching a no-load speed of 5000 rpm, supplied with a spare set of carbon brushes."
+        },
+        "fr": {
+          "description": "La meuleuse droite TOTAL TSG1508 est un outil électrique puissant de 1100 W, conçu pour les travaux de meulage et de finition exigeants. Elle fonctionne sous une tension de 220-240 V et atteint une vitesse à vide de 5000 tr/min, offrant de bonnes performances pour les applications professionnelles et de bricolage.\n\nÉquipée d'un disque de 150 mm et d'un filetage de broche M14, cette meuleuse est adaptée aux différents travaux de meulage, d'ébarbage et de finition sur les matériaux appropriés. Elle est livrée avec un jeu supplémentaire de charbons, ce qui permet de prolonger la durée d'utilisation de l'outil. Une solution pratique et robuste pour les ateliers, les chantiers et les travaux de maintenance.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : TSG1508\n- Type : meuleuse droite\n- Puissance : 1100 W\n- Tension : 220-240 V\n- Fréquence : 50/60 Hz\n- Vitesse à vide : 5000 tr/min\n- Diamètre du disque : 150 mm\n- Filetage de broche : M14\n- Charbons supplémentaires : 1 jeu\n- Alimentation : électrique filaire",
+          "meta_description": "Meuleuse droite TOTAL TSG1508 de 1100 W, disque de 150 mm, vitesse à vide de 5000 tr/min, livrée avec un jeu supplémentaire de charbons.",
+          "meta_keywords": "meuleuse droite, meuleuse 1100 W, TSG1508, outils de meulage, outils TOTAL",
+          "meta_title": "Meuleuse droite 150 mm 1100 W TSG1508",
+          "name": "Meuleuse droite 150 mm 1100 W TSG1508",
+          "short_description": "Meuleuse droite TOTAL TSG1508 de 1100 W avec disque de 150 mm, vitesse à vide de 5000 tr/min, livrée avec un jeu supplémentaire de charbons."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62251",
+      "totaloutillage_id": 62251,
+      "locales": {
+        "ar": {
+          "description": "القرص الماسي المقطّع TOTAL TAC2111301 عالي الجودة، مصمم للقطع الجاف لمواد البناء. مناسب بشكل خاص لآلات حفر الأخاديد، ومنها موديل TWLC1301.\n\nبفضل تركيزه العالي من الماس، يوفر هذا القرص فعالية قطع جيدة وعمرا مناسبا للأعمال الاحترافية. تصميمه العام يتيح استعماله مع المعدات المتوافقة.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TAC2111301\n- النوع: قرص ماسي مقطّع\n- القطر: 130 ملم (5 بوصة)\n- الثقب: 20 ملم\n- عرض القطع: 12 ملم\n- سماكة القاعدة المعدنية: 1,6 ملم\n- تركيز الماس: مرتفع\n- الاستعمال: قطع مواد البناء\n- التوافق: آلة حفر الأخاديد TOTAL TWLC1301\n- التغليف: علبة مزدوجة",
+          "meta_description": "قرص ماسي مقطّع TOTAL TAC2111301 بقطر 130 ملم وثقب 20 ملم، عرض قطع 12 ملم، لآلة حفر الأخاديد TWLC1301.",
+          "meta_keywords": "قرص ماسي, قرص قطع ماسي, TAC2111301, آلة حفر الأخاديد, أدوات TOTAL",
+          "meta_title": "قرص ماسي 130 ملم × 20 ملم لآلة حفر الأخاديد TAC2111301",
+          "name": "قرص ماسي 130 ملم × 20 ملم لآلة حفر الأخاديد TAC2111301",
+          "short_description": "قرص ماسي مقطّع TOTAL TAC2111301 بقطر 130 ملم وثقب 20 ملم، مخصص للقطع الجاف لمواد البناء، ومتوافق مع آلة حفر الأخاديد TWLC1301."
+        },
+        "en": {
+          "description": "The TOTAL TAC2111301 is a high-quality segmented diamond disc, designed for dry cutting of construction materials. It is especially suited to wall chasers, including the TWLC1301 model.\n\nThanks to its high diamond concentration, this disc offers good cutting efficiency and a service life suited to professional work. Its universal design allows use with compatible equipment.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TAC2111301\n- Type: segmented diamond disc\n- Diameter: 130 mm (5 in)\n- Bore: 20 mm\n- Cutting width: 12 mm\n- Metal base thickness: 1.6 mm\n- Diamond concentration: high\n- Use: cutting construction materials\n- Compatibility: TOTAL TWLC1301 wall chaser\n- Packaging: double blister",
+          "meta_description": "TOTAL TAC2111301 segmented diamond disc, 130 mm diameter, 20 mm bore, 12 mm cutting width, for the TWLC1301 wall chaser.",
+          "meta_keywords": "diamond disc, diamond cutting disc, TAC2111301, wall chaser, TOTAL tools",
+          "meta_title": "Diamond Disc 130 mm x 20 mm for Wall Chaser TAC2111301",
+          "name": "Diamond Disc 130 mm x 20 mm for Wall Chaser TAC2111301",
+          "short_description": "TOTAL TAC2111301 segmented diamond disc, 130 mm diameter with a 20 mm bore, for dry cutting of construction materials, compatible with the TWLC1301 wall chaser."
+        },
+        "fr": {
+          "description": "Le disque diamanté segmenté TOTAL TAC2111301 est de haute qualité, conçu pour la découpe à sec des matériaux de construction. Il est particulièrement adapté aux rainureuses, notamment au modèle TWLC1301.\n\nGrâce à sa forte concentration en diamant, ce disque offre une bonne efficacité de coupe et une durée de vie adaptée aux travaux professionnels. Sa conception universelle permet une utilisation avec les équipements compatibles.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : TAC2111301\n- Type : disque diamanté segmenté\n- Diamètre : 130 mm (5 pouces)\n- Alésage : 20 mm\n- Largeur de coupe : 12 mm\n- Épaisseur de la base métallique : 1,6 mm\n- Concentration en diamant : élevée\n- Utilisation : découpe de matériaux de construction\n- Compatibilité : rainureuse TOTAL TWLC1301\n- Conditionnement : double blister",
+          "meta_description": "Disque diamanté segmenté TOTAL TAC2111301, diamètre 130 mm, alésage 20 mm, largeur de coupe 12 mm, pour la rainureuse TWLC1301.",
+          "meta_keywords": "disque diamanté, disque diamanté segmenté, TAC2111301, rainureuse, outils TOTAL",
+          "meta_title": "Disque diamanté 130 mm x 20 mm pour rainureuse TAC2111301",
+          "name": "Disque diamanté 130 mm x 20 mm pour rainureuse TAC2111301",
+          "short_description": "Disque diamanté segmenté TOTAL TAC2111301 de 130 mm de diamètre et 20 mm d'alésage, pour la découpe à sec des matériaux de construction, compatible avec la rainureuse TWLC1301."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62245",
+      "totaloutillage_id": 62245,
+      "locales": {
+        "ar": {
+          "description": "القرص الماسي المقطّع TOTAL TAC111254 مصمم للقطع السريع والدقيق لمواد البناء الصلبة. مناسب بشكل خاص لأعمال البناء، ويمكن استعماله مع آلات حفر الأخاديد الجدارية المتوافقة.\n\nبفضل تصميمه المقطّع وطلائه الماسي، يوفر هذا القرص فعالية قطع جيدة وعمرا مناسبا للأعمال الاحترافية وأعمال الورش.\n\nالمواصفات:\n- العلامة: TOTAL TOOLS\n- المرجع: TAC111254\n- النوع: قرص ماسي مقطّع\n- القطر: 125 ملم (5 بوصة)\n- الثقب: 22,2 ملم\n- عرض الشفرة: 7,5 ملم\n- الاستعمال: قطع مواد البناء الصلبة مثل الخرسانة والحجر",
+          "meta_description": "قرص ماسي مقطّع TOTAL TAC111254 بقطر 125 ملم وثقب 22,2 ملم وشفرة 7,5 ملم، لقطع الخرسانة والحجر.",
+          "meta_keywords": "قرص ماسي, قرص قطع ماسي, TAC111254, قطع الخرسانة, أدوات TOTAL",
+          "meta_title": "قرص ماسي 125 ملم × 22,2 ملم شفرة 7,5 ملم TAC111254",
+          "name": "قرص ماسي 125 ملم × 22,2 ملم شفرة 7,5 ملم TAC111254",
+          "short_description": "قرص ماسي مقطّع TOTAL TAC111254 بقطر 125 ملم وثقب 22,2 ملم وشفرة 7,5 ملم، لقطع مواد البناء الصلبة مثل الخرسانة والحجر."
+        },
+        "en": {
+          "description": "The TOTAL TAC111254 segmented diamond disc is designed for fast and precise cutting of hard construction materials. It is especially suited to masonry work and can be used with compatible wall chasers.\n\nThanks to its segmented design and diamond coating, this disc offers good cutting efficiency and a service life suited to professional and site work.\n\nSpecifications:\n- Brand: TOTAL TOOLS\n- Reference: TAC111254\n- Type: segmented diamond disc\n- Diameter: 125 mm (5 in)\n- Bore: 22.2 mm\n- Blade width: 7.5 mm\n- Use: cutting hard construction materials such as concrete and stone",
+          "meta_description": "TOTAL TAC111254 segmented diamond disc, 125 mm diameter, 22.2 mm bore, 7.5 mm blade, for cutting concrete and stone.",
+          "meta_keywords": "diamond disc, diamond cutting disc, TAC111254, concrete cutting, TOTAL tools",
+          "meta_title": "Diamond Disc 125 mm x 22.2 mm, 7.5 mm Blade TAC111254",
+          "name": "Diamond Disc 125 mm x 22.2 mm, 7.5 mm Blade TAC111254",
+          "short_description": "TOTAL TAC111254 segmented diamond disc, 125 mm diameter with a 22.2 mm bore and a 7.5 mm blade, for cutting hard construction materials such as concrete and stone."
+        },
+        "fr": {
+          "description": "Le disque diamanté segmenté TOTAL TAC111254 est conçu pour la découpe rapide et précise des matériaux de construction durs. Il est particulièrement adapté aux travaux de maçonnerie et peut être utilisé avec les rainureuses murales compatibles.\n\nGrâce à sa conception segmentée et à son revêtement diamanté, ce disque offre une bonne efficacité de coupe et une durée de vie adaptée aux travaux professionnels et de chantier.\n\nCaractéristiques :\n- Marque : TOTAL TOOLS\n- Référence : TAC111254\n- Type : disque diamanté segmenté\n- Diamètre : 125 mm (5 pouces)\n- Alésage : 22,2 mm\n- Largeur de lame : 7,5 mm\n- Utilisation : coupe de matériaux de construction durs tels que béton et pierre",
+          "meta_description": "Disque diamanté segmenté TOTAL TAC111254, diamètre 125 mm, alésage 22,2 mm, lame 7,5 mm, pour la coupe du béton et de la pierre.",
+          "meta_keywords": "disque diamanté, disque diamanté segmenté, TAC111254, coupe béton, outils TOTAL",
+          "meta_title": "Disque diamanté 125 mm x 22,2 mm, lame 7,5 mm TAC111254",
+          "name": "Disque diamanté 125 mm x 22,2 mm, lame 7,5 mm TAC111254",
+          "short_description": "Disque diamanté segmenté TOTAL TAC111254 de 125 mm de diamètre, alésage de 22,2 mm et lame de 7,5 mm, pour la coupe des matériaux de construction durs tels que le béton et la pierre."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62235",
+      "totaloutillage_id": 62235,
+      "locales": {
+        "ar": {
+          "description": "آلة حفر الأخاديد الجدارية TOTAL TWLC1256 أداة مصممة لإنجاز الأخاديد والشقوق في الجدران بسهولة. مناسبة بشكل خاص لأعمال البناء والترميم وتركيب الكهرباء والسباكة.\n\nبقوة 1500 واط، تنجز الأخاديد بفعالية في المواد المناسبة، وهي عملية لتحضير الجدران قبل تركيب الكابلات الكهربائية والقنوات والأنابيب.\n\nبفضل نظام القطع الخاص بها، يمكن للمستعمل إنجاز قطعين متوازيين ثم إزالة الجزء الأوسط للحصول على أخدود نظيف.\n\nالعمق والعرض قابلان للضبط: عمق القطع من 3 إلى 29 ملم، وعرض القطع من 8 إلى 30 ملم، ما يتيح تكييف الأخدود حسب نوع التركيب. تستعمل أقراص ماسية بقطر 125 ملم، مناسبة لأعمال حفر الأخاديد.\n\nتستعمل لإنجاز الشقوق في الجدران، وتحضير مرور الكابلات الكهربائية والقنوات والأنابيب الصغيرة، وأعمال السباكة والكهرباء والبناء والترميم والتهيئة الداخلية. تناسب الكهربائيين والسباكين وحرفيي البناء ومحترفي الترميم وأصحاب البريكولاج المتمرسين.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TWLC1256\n- النوع: آلة حفر الأخاديد الجدارية\n- القوة: 1500 واط\n- قطر الأقراص: 125 ملم\n- عمق القطع: من 3 إلى 29 ملم\n- عرض القطع: من 8 إلى 30 ملم\n- الاستعمال: البناء والترميم والكهرباء والسباكة",
+          "meta_description": "آلة حفر الأخاديد الجدارية TOTAL TWLC1256 بقوة 1500 واط، أقراص ماسية 125 ملم، عمق قطع 3-29 ملم وعرض 8-30 ملم، للكهرباء والسباكة.",
+          "meta_keywords": "آلة حفر الأخاديد, rainureuse, TWLC1256, حفر الجدران, أدوات TOTAL",
+          "meta_title": "آلة حفر الأخاديد الجدارية 1500 واط TWLC1256",
+          "name": "آلة حفر الأخاديد الجدارية 1500 واط TWLC1256",
+          "short_description": "آلة حفر الأخاديد الجدارية TOTAL TWLC1256 بقوة 1500 واط وأقراص ماسية 125 ملم، عمق قطع قابل للضبط من 3 إلى 29 ملم وعرض من 8 إلى 30 ملم."
+        },
+        "en": {
+          "description": "The TOTAL TWLC1256 wall chaser is a tool designed to make grooves and chases in walls easily. It is especially suited to construction, renovation, electrical installation and plumbing work.\n\nWith its 1500 W of power, it cuts grooves efficiently in suitable materials, and it is handy for preparing walls before installing electrical cables, ducts, pipes and conduits.\n\nThanks to its cutting system, the user can make two parallel cuts and then remove the central part to obtain a clean groove.\n\nDepth and width are adjustable: cutting depth from 3 to 29 mm, and cutting width from 8 to 30 mm, so the groove can be adapted to the installation. It uses 125 mm diamond discs, suited to chasing work.\n\nIt is used to create chases in walls, prepare the passage of electrical cables, ducts and small conduits, and for plumbing, electrical, construction, renovation and interior fitting work. It suits electricians, plumbers, building tradespeople, renovation professionals and experienced DIY users.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TWLC1256\n- Type: wall chaser\n- Power: 1500 W\n- Disc diameter: 125 mm\n- Cutting depth: 3 to 29 mm\n- Cutting width: 8 to 30 mm\n- Use: construction, renovation, electrical and plumbing work",
+          "meta_description": "TOTAL TWLC1256 wall chaser, 1500 W, 125 mm diamond discs, cutting depth 3-29 mm and width 8-30 mm, for electrical and plumbing work.",
+          "meta_keywords": "wall chaser, groove cutter, TWLC1256, wall chasing, TOTAL tools",
+          "meta_title": "Wall Chaser 1500 W TWLC1256",
+          "name": "Wall Chaser 1500 W TWLC1256",
+          "short_description": "TOTAL TWLC1256 wall chaser with 1500 W of power and 125 mm diamond discs, adjustable cutting depth from 3 to 29 mm and width from 8 to 30 mm."
+        },
+        "fr": {
+          "description": "La rainureuse murale TOTAL TWLC1256 est un outil conçu pour réaliser facilement des saignées et des rainures dans les murs. Elle est particulièrement adaptée aux travaux de construction, de rénovation, d'installation électrique et de plomberie.\n\nAvec sa puissance de 1500 W, elle permet de réaliser des rainures de manière efficace dans les matériaux adaptés. Elle est pratique pour préparer les murs avant l'installation de câbles électriques, de gaines, de tuyaux et de conduits.\n\nGrâce à son système de coupe, l'utilisateur peut réaliser deux coupes parallèles afin de retirer ensuite la partie centrale et obtenir une rainure propre.\n\nLa profondeur et la largeur sont réglables : profondeur de coupe de 3 à 29 mm et largeur de coupe de 8 à 30 mm, ce qui permet d'adapter la rainure selon le type d'installation à réaliser. Elle utilise des disques diamant de 125 mm, adaptés aux travaux de rainurage.\n\nElle sert à créer des saignées dans les murs, à préparer le passage de câbles électriques, de gaines et de petits conduits, et pour les travaux de plomberie, d'électricité, de construction, de rénovation et d'aménagement intérieur. Elle convient aux électriciens, plombiers, artisans du bâtiment, professionnels de la rénovation et bricoleurs expérimentés.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : TWLC1256\n- Type : rainureuse murale\n- Puissance : 1500 W\n- Diamètre des disques : 125 mm\n- Profondeur de coupe : 3 à 29 mm\n- Largeur de coupe : 8 à 30 mm\n- Utilisation : construction, rénovation, électricité et plomberie",
+          "meta_description": "Rainureuse murale TOTAL TWLC1256 de 1500 W, disques diamant de 125 mm, profondeur de coupe de 3 à 29 mm et largeur de 8 à 30 mm, pour l'électricité et la plomberie.",
+          "meta_keywords": "rainureuse murale, rainureuse, TWLC1256, saignées murales, outils TOTAL",
+          "meta_title": "Rainureuse murale 1500 W TWLC1256",
+          "name": "Rainureuse murale 1500 W TWLC1256",
+          "short_description": "Rainureuse murale TOTAL TWLC1256 de 1500 W avec disques diamant de 125 mm, profondeur de coupe réglable de 3 à 29 mm et largeur de 8 à 30 mm."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62229",
+      "totaloutillage_id": 62229,
+      "locales": {
+        "ar": {
+          "description": "منشار قطع المعادن TOTAL TS9243558 آلة مصممة لإنجاز قطع سريعة ودقيقة في مختلف القطع المعدنية. مناسب بشكل خاص لأعمال الحدادة والبناء وتصنيع المعادن والصيانة والبريكولاج.\n\nبمحرك 2400 واط وقرص 355 ملم، توفر هذه الآلة القوة اللازمة للعمل بفعالية على مختلف أنواع القطع المعدنية، ومنها قطع الأنابيب والمقاطع والقضبان الفولاذية. تعمل بسرعة فارغة 3800 دورة في الدقيقة.\n\nتسهّل الآلة تحضير القطع المعدنية قبل تجميعها أو لحامها أو تركيبها، وتناسب الأنابيب الدائرية والمربعة والمقاطع المستطيلة والقضبان الفولاذية، بأبعاد ملائمة لقدرة الآلة.\n\nتجد مكانها في ورشة الحدادة أو تصنيع المعادن، وتتيح تحضير القطع بسرعة قبل تجميعها أو تركيبها. تناسب الحدادين ومصنّعي المعادن والحرفيين ومحترفي البناء وأصحاب البريكولاج الباحثين عن آلة قوية لأعمال القطع.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TS9243558\n- النوع: منشار قطع المعادن\n- القوة: 2400 واط\n- السرعة الفارغة: 3800 دورة في الدقيقة\n- قطر القرص: 355 ملم\n- الاستعمال: قطع القطع المعدنية\n- التطبيقات: الحدادة وتصنيع المعادن والبناء والصيانة والبريكولاج",
+          "meta_description": "منشار قطع المعادن TOTAL TS9243558 بمحرك 2400 واط وقرص 355 ملم وسرعة فارغة 3800 دورة في الدقيقة، للحدادة وتصنيع المعادن.",
+          "meta_keywords": "منشار قطع المعادن, tronçonneuse métaux, TS9243558, قطع الفولاذ, أدوات TOTAL",
+          "meta_title": "منشار قطع المعادن 2400 واط TS9243558",
+          "name": "منشار قطع المعادن 2400 واط TS9243558",
+          "short_description": "منشار قطع المعادن TOTAL TS9243558 بمحرك 2400 واط وقرص 355 ملم، بسرعة فارغة 3800 دورة في الدقيقة، لقطع الأنابيب والمقاطع والقضبان الفولاذية."
+        },
+        "en": {
+          "description": "The TOTAL TS9243558 metal cutting saw is a machine designed for fast and precise cuts in various metal parts. It is especially suited to locksmithing, construction, metal fabrication, maintenance and DIY work.\n\nWith its 2400 W motor and 355 mm disc, this machine delivers the power needed to work efficiently on different types of metal parts, including cutting tubes, profiles and steel bars. It runs at a no-load speed of 3800 rpm.\n\nIt makes it easier to prepare metal parts before assembly, welding or installation, and suits round tubes, square tubes, rectangular profiles and steel bars, in dimensions matched to the capacity of the machine.\n\nIt belongs in a locksmithing, metalwork or metal fabrication workshop, where it prepares parts quickly before assembly or installation. It suits locksmiths, metalworkers, tradespeople, building professionals and DIY users looking for a powerful machine for cutting work.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TS9243558\n- Type: metal cutting saw\n- Power: 2400 W\n- No-load speed: 3800 rpm\n- Disc diameter: 355 mm\n- Use: cutting metal parts\n- Applications: locksmithing, metalwork, construction, maintenance and DIY",
+          "meta_description": "TOTAL TS9243558 metal cutting saw, 2400 W motor, 355 mm disc, 3800 rpm no-load speed, for locksmithing and metal fabrication.",
+          "meta_keywords": "metal cutting saw, chop saw, TS9243558, steel cutting, TOTAL tools",
+          "meta_title": "Metal Cutting Saw 2400 W TS9243558",
+          "name": "Metal Cutting Saw 2400 W TS9243558",
+          "short_description": "TOTAL TS9243558 metal cutting saw with a 2400 W motor and a 355 mm disc, running at a 3800 rpm no-load speed, for cutting steel tubes, profiles and bars."
+        },
+        "fr": {
+          "description": "La tronçonneuse à métaux TOTAL TS9243558 est une machine conçue pour réaliser des coupes rapides et précises dans différents éléments métalliques. Elle convient particulièrement aux travaux de serrurerie, de construction, de fabrication métallique, de maintenance et de bricolage.\n\nAvec son moteur de 2400 W et son disque de 355 mm, cette machine offre la puissance nécessaire pour travailler efficacement sur différents types de pièces métalliques. Elle permet notamment de couper des tubes, des profilés et des barres en acier. Elle fonctionne à une vitesse à vide de 3800 tr/min.\n\nElle est conçue pour faciliter la préparation des pièces métalliques avant leur assemblage, leur soudage ou leur installation. Elle convient notamment aux tubes ronds, tubes carrés, profilés rectangulaires et barres en acier, avec des dimensions adaptées à la capacité de la machine.\n\nElle trouve sa place dans un atelier de serrurerie, de métallerie ou de fabrication métallique, et permet de préparer rapidement les pièces avant leur assemblage ou leur installation. Elle s'adresse aux serruriers, métalliers, artisans, professionnels du bâtiment et bricoleurs qui recherchent une machine puissante pour leurs travaux de découpe.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : TS9243558\n- Type : tronçonneuse à métaux\n- Puissance : 2400 W\n- Vitesse à vide : 3800 tr/min\n- Diamètre du disque : 355 mm\n- Utilisation : découpe de pièces métalliques\n- Applications : serrurerie, métallerie, construction, maintenance et bricolage",
+          "meta_description": "Tronçonneuse à métaux TOTAL TS9243558, moteur de 2400 W, disque de 355 mm, vitesse à vide de 3800 tr/min, pour la serrurerie et la fabrication métallique.",
+          "meta_keywords": "tronçonneuse à métaux, scie à métaux, TS9243558, découpe acier, outils TOTAL",
+          "meta_title": "Tronçonneuse à métaux 2400 W TS9243558",
+          "name": "Tronçonneuse à métaux 2400 W TS9243558",
+          "short_description": "Tronçonneuse à métaux TOTAL TS9243558 avec moteur de 2400 W et disque de 355 mm, vitesse à vide de 3800 tr/min, pour couper tubes, profilés et barres en acier."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62222",
+      "totaloutillage_id": 62222,
+      "locales": {
+        "ar": {
+          "description": "منشار القطع TOTAL TS223558 بقوة 2200 واط، مصمم لإنجاز عمليات قطع سريعة وفعالة في مختلف العناصر المعدنية. مناسب لأعمال الحدادة والبناء وتصنيع المعادن والصيانة والأشغال اليدوية.\n\nبمحرك 2200 واط وشفرة بقطر 355 مم، يوفر هذا المنشار القوة اللازمة لأعمال القطع المنتظمة. يسمح بالعمل على مختلف أشكال القطع المعدنية، خصوصا الأنابيب والقطاعات والقضبان.\n\nعملي لقطع العناصر المعدنية قبل تجميعها أو تركيبها: يعمل على الأنابيب الدائرية والأنابيب المربعة والقطاعات المستطيلة وقضبان الفولاذ. معدات مفيدة للورشات ومواقع البناء وأعمال تصنيع المعادن.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TS223558\n- النوع: منشار قطع\n- القوة: 2200 واط\n- السرعة بدون حمل: 3700 دورة في الدقيقة\n- قطر الشفرة: 355 مم\n- فتحة الشفرة: 25.4 مم\n- أقصى قطع للأنبوب الدائري: 100 مم\n- الاستعمال: أنابيب، قطاعات، قضبان فولاذية",
+          "meta_description": "منشار قطع TOTAL TS223558 بقوة 2200 واط، شفرة 355 مم، سرعة 3700 دورة في الدقيقة، لقطع الأنابيب والقطاعات المعدنية حتى 100 مم.",
+          "meta_keywords": "منشار قطع, منشار معدني TOTAL, TS223558, منشار 2200 واط, قطع المعادن",
+          "meta_title": "منشار قطع المعادن 2200 واط TOTAL TS223558",
+          "name": "منشار قطع المعادن 2200 واط TOTAL TS223558",
+          "short_description": "منشار قطع TOTAL TS223558 بقوة 2200 واط وشفرة 355 مم، لقطع سريع وفعال للأنابيب والقطاعات والقضبان المعدنية."
+        },
+        "en": {
+          "description": "The TOTAL TS223558 cut-off saw, with a 2200 W motor, is designed for fast and efficient cutting of various metal parts. It suits locksmith work, construction, metal fabrication, maintenance and DIY.\n\nWith its 2200 W motor and 355 mm blade, this saw delivers the power needed for regular cutting work. It handles different shapes of metal parts, including tubes, profiles and bars.\n\nIt is especially handy for cutting metal parts before assembly or installation: round tubes, square tubes, rectangular profiles and steel bars. A useful machine for workshops, building sites and metal fabrication work.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TS223558\n- Type: cut-off saw\n- Power: 2200 W\n- No-load speed: 3700 rpm\n- Blade diameter: 355 mm\n- Bore: 25.4 mm\n- Maximum cut, round tube: 100 mm\n- Use: tubes, profiles, steel bars",
+          "meta_description": "TOTAL TS223558 cut-off saw, 2200 W, 355 mm blade, 3700 rpm, for cutting metal tubes and profiles up to 100 mm.",
+          "meta_keywords": "cut-off saw, TOTAL metal saw, TS223558, 2200 W saw, metal cutting saw",
+          "meta_title": "TOTAL TS223558 Cut-Off Saw 2200 W",
+          "name": "TOTAL TS223558 Cut-Off Saw 2200 W",
+          "short_description": "TOTAL TS223558 cut-off saw, 2200 W with a 355 mm blade, for fast and efficient cutting of metal tubes, profiles and bars."
+        },
+        "fr": {
+          "description": "La scie à tronçonner TOTAL TS223558, avec son moteur de 2200 W, est conçue pour réaliser des coupes rapides et efficaces dans différents éléments métalliques. Elle convient particulièrement aux travaux de serrurerie, de construction, de fabrication métallique, de maintenance et de bricolage.\n\nAvec son moteur de 2200 W et sa lame de 355 mm, cette scie offre la puissance nécessaire pour des travaux de découpe réguliers. Elle permet de travailler sur différentes formes de pièces métalliques, notamment les tubes, les profilés et les barres.\n\nElle est particulièrement pratique pour couper des éléments métalliques avant leur assemblage ou leur installation : tubes ronds, tubes carrés, profilés rectangulaires et barres en acier. Un équipement utile pour les ateliers, les chantiers et les travaux de fabrication métallique.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : TS223558\n- Type : scie à tronçonner\n- Puissance : 2200 W\n- Vitesse à vide : 3700 tr/min\n- Diamètre de lame : 355 mm\n- Alésage : 25,4 mm\n- Coupe maximale, tube rond : 100 mm\n- Utilisation : tubes, profilés, barres en acier",
+          "meta_description": "Scie à tronçonner TOTAL TS223558, 2200 W, lame de 355 mm, 3700 tr/min, pour couper tubes et profilés métalliques jusqu’à 100 mm.",
+          "meta_keywords": "scie à tronçonner, scie métal TOTAL, TS223558, scie 2200 W, découpe métal",
+          "meta_title": "Scie à tronçonner TOTAL TS223558 2200 W",
+          "name": "Scie à tronçonner 2200 W TOTAL TS223558",
+          "short_description": "Scie à tronçonner TOTAL TS223558 de 2200 W avec lame de 355 mm, pour des coupes rapides et efficaces dans les tubes, profilés et barres métalliques."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62217",
+      "totaloutillage_id": 62217,
+      "locales": {
+        "ar": {
+          "description": "مثقاب عمودي صناعي TOTAL TDP3211005 بقوة 1500 واط، مصمم لإنجاز عمليات ثقب دقيقة ومنتظمة في مختلف المواد. مناسب بشكل خاص للورشات وأعمال النجارة والتصنيع والصيانة والإصلاح والأشغال اليدوية.\n\nبمحرك 1500 واط وتصميم عمودي ثابت، يوفر هذا المثقاب قوة كبيرة وثباتا وتحكما أفضل في الثقب مقارنة بالمثقاب المحمول. توضع القطعة على طاولة العمل قبل بدء الثقب، مما يسهل التموضع والتحكم، خصوصا للثقوب الدقيقة أو المتكررة في الخشب والمعدن والمواد الأخرى المتوافقة مع الملحقات المستعملة.\n\nمع 9 سرعات قابلة للضبط، يمكن اختيار السرعة المناسبة للمادة ونوع الثقب وقطر المثقاب، مما يجعل المثقاب أكثر تنوعا لمختلف المشاريع. قدرة الثقب القصوى 32 مم تجعله مناسبا للأعمال التي تتطلب ثقوبا أكبر.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TDP3211005\n- النوع: مثقاب عمودي صناعي\n- القوة: 1500 واط\n- أقصى قدرة ثقب: 32 مم\n- عدد السرعات: 9\n- التصميم: آلة على عمود ثابت\n- الاستعمال: الخشب، المعدن والمواد المتوافقة\n- الاستخدامات: ورشة، تصنيع، صيانة وإصلاح",
+          "meta_description": "مثقاب عمودي صناعي TOTAL TDP3211005 بقوة 1500 واط، قدرة ثقب حتى 32 مم، 9 سرعات، لثقب دقيق وثابت في الورشة.",
+          "meta_keywords": "مثقاب عمودي, مثقاب صناعي TOTAL, TDP3211005, مثقاب 1500 واط, ثقب المعادن والخشب",
+          "meta_title": "مثقاب عمودي صناعي 1500 واط TOTAL TDP3211005",
+          "name": "مثقاب عمودي صناعي 1500 واط TOTAL TDP3211005",
+          "short_description": "مثقاب عمودي صناعي TOTAL TDP3211005 بقوة 1500 واط، قدرة ثقب حتى 32 مم و9 سرعات، لثقب دقيق وثابت في الخشب والمعدن."
+        },
+        "en": {
+          "description": "The TOTAL TDP3211005 industrial pillar drill, with a 1500 W motor, is designed for accurate and regular drilling in different materials. It is especially suited to workshops, joinery, fabrication, maintenance, repair and DIY.\n\nWith its 1500 W motor and fixed column design, this drill delivers strong power with stability and better drilling control than a portable drill. The workpiece is positioned on the work table before drilling starts, which makes positioning and control easier, especially for precise or repeated holes in wood, metal and other materials compatible with the accessories used.\n\nWith 9 speed settings, the speed can be matched to the material, the type of drilling and the drill bit diameter, making the drill more versatile for different projects. A maximum drilling capacity of 32 mm suits work that needs larger holes.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TDP3211005\n- Type: industrial pillar drill\n- Power: 1500 W\n- Maximum drilling capacity: 32 mm\n- Number of speeds: 9\n- Design: column machine\n- Use: wood, metal and compatible materials\n- Applications: workshop, fabrication, maintenance and repair",
+          "meta_description": "TOTAL TDP3211005 industrial pillar drill, 1500 W, drilling capacity up to 32 mm, 9 speeds, for stable and accurate workshop drilling.",
+          "meta_keywords": "pillar drill, industrial drill TOTAL, TDP3211005, 1500 W drill, wood and metal drilling",
+          "meta_title": "TOTAL TDP3211005 Industrial Pillar Drill 1500 W",
+          "name": "TOTAL TDP3211005 Industrial Pillar Drill 1500 W",
+          "short_description": "TOTAL TDP3211005 industrial pillar drill, 1500 W, drilling capacity up to 32 mm and 9 speeds, for accurate and stable drilling in wood and metal."
+        },
+        "fr": {
+          "description": "La perceuse à colonne industrielle TOTAL TDP3211005, avec son moteur de 1500 W, est conçue pour réaliser des perçages précis et réguliers dans différents matériaux. Elle est particulièrement adaptée aux ateliers, aux travaux de menuiserie, de fabrication, de maintenance, de réparation et de bricolage.\n\nAvec son moteur de 1500 W et sa conception sur colonne, cette perceuse offre une puissance importante, avec stabilité et un meilleur contrôle du perçage qu’une perceuse portative. La pièce est positionnée sur la table de travail avant de commencer le perçage, ce qui facilite le positionnement et le contrôle, notamment pour des trous précis ou répétitifs dans le bois, le métal et d’autres matériaux compatibles avec les accessoires utilisés.\n\nAvec 9 réglages de vitesse, la vitesse peut être choisie selon le matériau, le type de perçage et le diamètre du foret, ce qui rend la perceuse plus polyvalente pour différents projets. Sa capacité maximale de perçage de 32 mm convient aux travaux nécessitant des perçages plus importants.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : TDP3211005\n- Type : perceuse à colonne industrielle\n- Puissance : 1500 W\n- Capacité maximale de perçage : 32 mm\n- Nombre de vitesses : 9\n- Conception : machine sur colonne\n- Utilisation : bois, métal et matériaux compatibles\n- Applications : atelier, fabrication, maintenance et réparation",
+          "meta_description": "Perceuse à colonne industrielle TOTAL TDP3211005, 1500 W, capacité de perçage jusqu’à 32 mm, 9 vitesses, pour un perçage stable et précis en atelier.",
+          "meta_keywords": "perceuse à colonne, perceuse industrielle TOTAL, TDP3211005, perceuse 1500 W, perçage bois métal",
+          "meta_title": "Perceuse à colonne industrielle TOTAL TDP3211005 1500 W",
+          "name": "Perceuse à colonne industrielle 1500 W TOTAL TDP3211005",
+          "short_description": "Perceuse à colonne industrielle TOTAL TDP3211005 de 1500 W, capacité de perçage jusqu’à 32 mm et 9 vitesses, pour un perçage précis et stable du bois et du métal."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62212",
+      "totaloutillage_id": 62212,
+      "locales": {
+        "ar": {
+          "description": "مثقاب عمودي TOTAL TDP207505 بقوة 750 واط، مصمم لإنجاز عمليات ثقب دقيقة ومنتظمة ومتحكم فيها. مثالي لأعمال النجارة والأشغال اليدوية والتصنيع والصيانة، سواء في ورشة احترافية أو لمشاريع الأفراد.\n\nبمحرك 750 واط وتصميم عمودي ثابت، يوفر هذا المثقاب القوة المناسبة لأعمال الثقب الشائعة، مع ثبات وتحكم أفضل في الثقب، خصوصا عند إنجاز عدة ثقوب بدقة. بخلاف المثقاب المحمول، تثبت الآلة على هيكل ثابت ويمكن وضع القطعة على الطاولة قبل بدء الثقب، مما يسهل العمل ويجعل الثقوب أكثر انتظاما.\n\nمع 16 ضبطا للسرعة من 210 إلى 3200 دورة في الدقيقة، يمكن تكييف السرعة مع المادة وقطر المثقاب. قدرة الثقب القصوى 20 مم، وقطر العمود 70 مم، وطاولة العمل 270 × 270 مم، والقاعدة 480 × 275 مم.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TDP207505\n- النوع: مثقاب عمودي\n- القوة: 750 واط\n- السرعة: 210 إلى 3200 دورة في الدقيقة\n- عدد ضبط السرعة: 16\n- أقصى قدرة ثقب: 20 مم\n- قطر العمود: 70 مم\n- طاولة العمل: 270 × 270 مم\n- القاعدة: 480 × 275 مم",
+          "meta_description": "مثقاب عمودي TOTAL TDP207505 بقوة 750 واط، سرعة 210 إلى 3200 دورة في الدقيقة، 16 سرعة، قدرة ثقب حتى 20 مم.",
+          "meta_keywords": "مثقاب عمودي, مثقاب TOTAL, TDP207505, مثقاب 750 واط, ثقب دقيق",
+          "meta_title": "مثقاب عمودي 750 واط TOTAL TDP207505",
+          "name": "مثقاب عمودي 750 واط TOTAL TDP207505",
+          "short_description": "مثقاب عمودي TOTAL TDP207505 بقوة 750 واط، 16 سرعة من 210 إلى 3200 دورة في الدقيقة، لثقب دقيق ومنتظم حتى 20 مم."
+        },
+        "en": {
+          "description": "The TOTAL TDP207505 pillar drill, with a 750 W motor, is designed for accurate, regular and well-controlled drilling. It is ideal for joinery, DIY, fabrication and maintenance work, in a professional workshop or for home projects.\n\nWith its 750 W motor and fixed column design, this drill delivers power suited to everyday drilling work, with stability and better drilling control, especially when several holes must be drilled accurately. Unlike a portable drill, the TDP207505 sits on a fixed structure, so the workpiece can be positioned on the table before drilling starts.\n\nThis design makes the work easier and the holes more regular. With 16 speed settings from 210 to 3200 rpm, the speed can be matched to the material and the drill bit diameter. Maximum drilling capacity is 20 mm, the column diameter is 70 mm, the work table is 270 × 270 mm and the base is 480 × 275 mm.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TDP207505\n- Type: pillar drill\n- Power: 750 W\n- Speed: 210 to 3200 rpm\n- Speed settings: 16\n- Maximum drilling capacity: 20 mm\n- Column diameter: 70 mm\n- Work table: 270 × 270 mm\n- Base: 480 × 275 mm",
+          "meta_description": "TOTAL TDP207505 pillar drill, 750 W, 210 to 3200 rpm, 16 speeds, drilling capacity up to 20 mm.",
+          "meta_keywords": "pillar drill, TOTAL drill, TDP207505, 750 W drill, accurate drilling",
+          "meta_title": "TOTAL TDP207505 Pillar Drill 750 W",
+          "name": "TOTAL TDP207505 Pillar Drill 750 W",
+          "short_description": "TOTAL TDP207505 pillar drill, 750 W, 16 speeds from 210 to 3200 rpm, for accurate and regular drilling up to 20 mm."
+        },
+        "fr": {
+          "description": "La perceuse à colonne TOTAL TDP207505, avec son moteur de 750 W, est conçue pour réaliser des perçages précis, réguliers et bien maîtrisés. Elle est idéale pour les travaux de menuiserie, de bricolage, de fabrication et de maintenance, aussi bien dans un atelier professionnel que pour les projets de particuliers.\n\nGrâce à son moteur de 750 W et à sa conception sur colonne, cette perceuse offre une puissance adaptée aux travaux de perçage courants, avec stabilité et un meilleur contrôle du perçage, notamment lorsque plusieurs trous doivent être réalisés avec précision. Contrairement à une perceuse portative, la TDP207505 est installée sur une structure fixe, et la pièce à travailler peut être positionnée sur la table avant de commencer le perçage.\n\nCette conception facilite le travail et permet de réaliser des trous plus réguliers. Avec 16 réglages de vitesse de 210 à 3200 tr/min, la vitesse peut être adaptée au matériau et au diamètre du foret. Capacité maximale de perçage de 20 mm, diamètre de colonne de 70 mm, table de travail de 270 × 270 mm et base de 480 × 275 mm.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : TDP207505\n- Type : perceuse à colonne\n- Puissance : 750 W\n- Vitesse : 210 à 3200 tr/min\n- Réglages de vitesse : 16\n- Capacité maximale de perçage : 20 mm\n- Diamètre de la colonne : 70 mm\n- Table de travail : 270 × 270 mm\n- Base : 480 × 275 mm",
+          "meta_description": "Perceuse à colonne TOTAL TDP207505, 750 W, 210 à 3200 tr/min, 16 vitesses, capacité de perçage jusqu’à 20 mm.",
+          "meta_keywords": "perceuse à colonne, perceuse TOTAL, TDP207505, perceuse 750 W, perçage précis",
+          "meta_title": "Perceuse à colonne TOTAL TDP207505 750 W",
+          "name": "Perceuse à colonne 750 W TOTAL TDP207505",
+          "short_description": "Perceuse à colonne TOTAL TDP207505 de 750 W, 16 vitesses de 210 à 3200 tr/min, pour un perçage précis et régulier jusqu’à 20 mm."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62192",
+      "totaloutillage_id": 62192,
+      "locales": {
+        "ar": {
+          "description": "آلة TOTAL TMS43183051 متعددة الاستعمالات تجمع وظيفتين في أداة واحدة: منشار زاوية ومنشار طاولة. مصممة لأعمال قطع الخشب، ومناسبة بشكل خاص للنجارة وصناعة الأثاث والتجهيز والأشغال اليدوية.\n\nبمحرك 1800 واط وشفرة 305 مم، توفر هذه الآلة قدرة قطع جيدة للعمل على مختلف قطع الخشب، مع إمكانية الانتقال من وضع منشار الزاوية إلى وضع منشار الطاولة حسب العمل المطلوب.\n\nفي وضع منشار الزاوية، تناسب القطع الدقيقة للألواح والقضبان والألواح الخشبية والقوالب، مع ضبط زاوية القطع لإنجاز التجميعات والتشطيبات. نطاق زاوية القطع من 45 درجة إلى اليسار حتى 60 درجة إلى اليمين، ويمكن إمالة جسم المنشار حتى 45 درجة إلى اليسار. قدرة القطع القصوى عند 0 درجة تصل إلى 90 × 305 مم، وعند 0 درجة و45 درجة تصل إلى 60 × 305 مم، وعند 45 درجة يمينا أو يسارا تصل إلى 90 × 215 مم، ومع قطع 45 درجة تصل إلى 60 × 215 مم.\n\nفي وضع منشار الطاولة، أقصى قدرة قطع 58 مم، وطاولة العمل 310 × 480 مم توفر سطحا عمليا لوضع القطع قبل القطع. إمكانية تحريك جسم المنشار 185 مم تسمح بتكييف الوضع حسب نوع القطع. السرعة بدون حمل 3600 دورة في الدقيقة، والتوتر 220-240 فولط، والتردد 50/60 هرتز، وتأتي مع شفرة TCT واحدة.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TMS43183051\n- النوع: منشار زاوية ومنشار طاولة\n- القوة: 1800 واط\n- التوتر: 220-240 فولط\n- التردد: 50/60 هرتز\n- السرعة بدون حمل: 3600 دورة في الدقيقة\n- أبعاد الشفرة: 305 × 30 مم\n- أبعاد الطاولة: 310 × 480 مم\n- أقصى قطع في وضع الطاولة: 58 مم\n- نطاق الزاوية: من 45 درجة يسارا إلى 60 درجة يمينا\n- ميلان جسم المنشار: من 0 إلى 45 درجة إلى اليسار\n- تحريك جسم المنشار: 185 مم\n- الشفرة المرفقة: شفرة TCT واحدة",
+          "meta_description": "منشار زاوية وطاولة TOTAL TMS43183051 بقوة 1800 واط، شفرة 305 مم، طاولة 310 × 480 مم، لقطع الخشب بزاوية وطوليا.",
+          "meta_keywords": "منشار زاوية, منشار طاولة, TOTAL TMS43183051, منشار 1800 واط, قطع الخشب",
+          "meta_title": "منشار زاوية وطاولة 1800 واط TOTAL TMS43183051",
+          "name": "منشار زاوية وطاولة 1800 واط TOTAL TMS43183051",
+          "short_description": "آلة 2 في 1 من TOTAL TMS43183051: منشار زاوية ومنشار طاولة بقوة 1800 واط وشفرة 305 مم، لقطع الخشب الدقيق والطولي."
+        },
+        "en": {
+          "description": "The TOTAL TMS43183051 is a versatile machine that combines two functions in one tool: mitre saw and table saw. It is designed for cutting wood and suits joinery, furniture making, fitting out and DIY work.\n\nWith an 1800 W motor and a 305 mm blade, this machine offers good cutting capacity for different wooden parts, switching from mitre-saw use to table-saw use depending on the job.\n\nIn mitre-saw mode, it suits accurate cuts of boards, battens, panels and mouldings, with the cutting angle adjustable for assemblies and finishes. The mitre range runs from 45 degrees to the left to 60 degrees to the right, and the saw body can also be tilted up to 45 degrees to the left. Maximum cutting capacity at 0 degrees reaches 90 × 305 mm, at 0 and 45 degrees it reaches 60 × 305 mm, at 45 degrees left or right it is 90 × 215 mm, and with a 45-degree cut it is 60 × 215 mm.\n\nIn table-saw mode, maximum cutting capacity is 58 mm, and the 310 × 480 mm work table gives a handy surface for positioning parts before cutting. The saw body can travel 185 mm to adjust its position to the type of cut. No-load speed is 3600 rpm, voltage is 220-240 V, frequency is 50/60 Hz, and it comes with one TCT blade.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TMS43183051\n- Type: mitre saw and table saw\n- Power: 1800 W\n- Voltage: 220-240 V\n- Frequency: 50/60 Hz\n- No-load speed: 3600 rpm\n- Blade dimensions: 305 × 30 mm\n- Table dimensions: 310 × 480 mm\n- Maximum cut in table-saw mode: 58 mm\n- Mitre range: 45 degrees left to 60 degrees right\n- Saw body tilt: 0 to 45 degrees to the left\n- Saw body travel: 185 mm\n- Blade supplied: 1 TCT blade",
+          "meta_description": "TOTAL TMS43183051 mitre and table saw, 1800 W, 305 mm blade, 310 × 480 mm table, for mitre and rip cuts in wood.",
+          "meta_keywords": "mitre saw, table saw, TOTAL TMS43183051, 1800 W saw, wood cutting",
+          "meta_title": "TOTAL TMS43183051 Mitre and Table Saw 1800 W",
+          "name": "TOTAL TMS43183051 Mitre and Table Saw 1800 W",
+          "short_description": "TOTAL TMS43183051 2-in-1 machine: mitre saw and table saw, 1800 W with a 305 mm blade, for accurate mitre cuts and rip cuts in wood."
+        },
+        "fr": {
+          "description": "La TOTAL TMS43183051 est une machine polyvalente qui combine deux fonctions dans un seul outil : scie à onglet et scie à table. Elle est conçue pour les travaux de découpe du bois et convient particulièrement à la menuiserie, à la fabrication de meubles, à l’aménagement et aux travaux de bricolage.\n\nAvec son moteur de 1800 W et sa lame de 305 mm, cette machine offre une bonne capacité de coupe pour travailler différentes pièces en bois, en passant d’une utilisation en scie à onglet à une utilisation en scie à table selon le travail à réaliser.\n\nEn mode scie à onglet, elle est adaptée aux coupes précises de planches, tasseaux, panneaux, moulures et autres pièces en bois, avec un réglage de l’angle de coupe pour réaliser des assemblages et des finitions. La plage de coupe d’onglet va de 45° à gauche jusqu’à 60° à droite, et le corps de la scie peut être incliné jusqu’à 45° vers la gauche. La capacité maximale atteint 90 × 305 mm à 0°, 60 × 305 mm à 0° et 45°, 90 × 215 mm à 45° à gauche ou à droite, et 60 × 215 mm avec une coupe à 45°.\n\nEn mode scie à table, la capacité de coupe maximale est de 58 mm, et la table de travail de 310 × 480 mm offre une surface pratique pour positionner les pièces avant la coupe. Le déplacement du corps de la scie de 185 mm permet d’adapter la position selon le type de coupe. Vitesse à vide de 3600 tr/min, tension de 220-240 V, fréquence de 50/60 Hz, livrée avec 1 lame TCT.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : TMS43183051\n- Type : scie à onglet et scie à table\n- Puissance : 1800 W\n- Tension : 220-240 V\n- Fréquence : 50/60 Hz\n- Vitesse à vide : 3600 tr/min\n- Dimensions de la lame : 305 × 30 mm\n- Dimensions de la table : 310 × 480 mm\n- Capacité maximale en mode scie à table : 58 mm\n- Plage d’onglet : 45° à gauche à 60° à droite\n- Inclinaison du corps de scie : 0 à 45° vers la gauche\n- Course du corps de scie : 185 mm\n- Lame fournie : 1 lame TCT",
+          "meta_description": "Scie à onglet et scie à table TOTAL TMS43183051, 1800 W, lame de 305 mm, table de 310 × 480 mm, pour coupes d’onglet et longitudinales dans le bois.",
+          "meta_keywords": "scie à onglet, scie à table, TOTAL TMS43183051, scie 1800 W, découpe bois",
+          "meta_title": "Scie à onglet et scie à table TOTAL TMS43183051 1800 W",
+          "name": "Scie à onglet et scie à table 1800 W TOTAL TMS43183051",
+          "short_description": "Machine 2-en-1 TOTAL TMS43183051 : scie à onglet et scie à table de 1800 W avec lame de 305 mm, pour des coupes précises et longitudinales dans le bois."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62184",
+      "totaloutillage_id": 62184,
+      "locales": {
+        "ar": {
+          "description": "منشار الزاوية TOTAL TS42142107 بقوة 1400 واط، مصمم لإنجاز قطع دقيقة ومنتظمة في الخشب. مناسب تماما لأعمال النجارة والأشغال اليدوية وصناعة الأثاث والتجديد والتجهيز الداخلي.\n\nبمحرك 1400 واط وشفرة 210 مم، يوفر هذا المنشار قدرة قطع جيدة لمختلف أعمال الخشب، ويسمح بإنجاز قطع مستقيمة وقطع زاوية وقطع مائلة حسب احتياجات المشروع. يمكن العمل على الألواح والقضبان والألواح الخشبية والقوالب والإطارات وغيرها من قطع الخشب.\n\nيسمح المنشار بقطع الزاوية من 0 إلى 45 درجة إلى اليسار واليمين، وهو مفيد لإنجاز التجميعات والتشطيبات التي تتطلب زوايا دقيقة، مثل الإطارات والأثاث والقواعد والقوالب. كما يسمح بقطع مائل حتى 45 درجة إلى اليسار. أقصى قدرة قطع 55 × 120 مم، والسرعة بدون حمل تصل إلى 5000 دورة في الدقيقة.\n\nيأتي المنشار مع عدة ملحقات تسهل استعماله: شفرة TCT، وكيس غبار، وركيزتا تمديد لتثبيت القطع الطويلة، ومجموعة فحمات احتياطية.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TS42142107\n- النوع: منشار زاوية\n- القوة: 1400 واط\n- قطر الشفرة: 210 مم\n- فتحة الشفرة: 25.4 مم\n- السرعة بدون حمل: 5000 دورة في الدقيقة\n- أقصى قدرة قطع: 55 × 120 مم\n- زاوية القطع: من 0 إلى 45 درجة يسارا ويمينا\n- القطع المائل: حتى 45 درجة إلى اليسار\n- الشفرة: شفرة TCT مرفقة\n- كيس الغبار: مرفق\n- ركيزتا التمديد: 2 مرفقتان\n- الفحمات الاحتياطية: مرفقة",
+          "meta_description": "منشار زاوية TOTAL TS42142107 بقوة 1400 واط، شفرة 210 مم، قدرة قطع 55 × 120 مم، زاوية حتى 45 درجة، مع شفرة TCT وكيس غبار.",
+          "meta_keywords": "منشار زاوية, منشار TOTAL, TS42142107, منشار 1400 واط, قطع الخشب",
+          "meta_title": "منشار زاوية 1400 واط TOTAL TS42142107",
+          "name": "منشار زاوية 1400 واط TOTAL TS42142107",
+          "short_description": "منشار زاوية TOTAL TS42142107 بقوة 1400 واط وشفرة 210 مم، لقطع دقيقة ومستقيمة وزاوية ومائلة في الخشب."
+        },
+        "en": {
+          "description": "The TOTAL TS42142107 mitre saw, with a 1400 W motor, is designed for accurate and regular cuts in wood. It suits joinery, DIY, furniture making, renovation and interior fitting work.\n\nWith its 1400 W motor and 210 mm blade, this saw offers good cutting capacity for different wood jobs, making straight cuts, mitre cuts and bevel cuts as the project needs. It can work on boards, battens, panels, mouldings, frames and other wooden parts.\n\nThe saw makes mitre cuts from 0 to 45 degrees to the left and right, which is useful for assemblies and finishes needing precise angles, such as frames, furniture, skirting boards and mouldings. It also makes a bevel cut up to 45 degrees to the left. Maximum cutting capacity is 55 × 120 mm, and no-load speed reaches 5000 rpm.\n\nThe saw comes with several accessories that make it easier to use: a TCT blade, a dust bag, two extensions for holding long parts, and a set of spare carbon brushes.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TS42142107\n- Type: mitre saw\n- Power: 1400 W\n- Blade diameter: 210 mm\n- Blade bore: 25.4 mm\n- No-load speed: 5000 rpm\n- Maximum cutting capacity: 55 × 120 mm\n- Mitre angle: 0 to 45 degrees left and right\n- Bevel cut: up to 45 degrees to the left\n- Blade: TCT blade included\n- Dust bag: included\n- Extensions: 2 included\n- Spare carbon brushes: included",
+          "meta_description": "TOTAL TS42142107 mitre saw, 1400 W, 210 mm blade, cutting capacity 55 × 120 mm, mitre up to 45 degrees, with TCT blade and dust bag.",
+          "meta_keywords": "mitre saw, TOTAL saw, TS42142107, 1400 W saw, wood cutting",
+          "meta_title": "TOTAL TS42142107 Mitre Saw 1400 W",
+          "name": "TOTAL TS42142107 Mitre Saw 1400 W",
+          "short_description": "TOTAL TS42142107 mitre saw, 1400 W with a 210 mm blade, for accurate straight, mitre and bevel cuts in wood."
+        },
+        "fr": {
+          "description": "La scie à onglet TOTAL TS42142107, avec son moteur de 1400 W, est conçue pour réaliser des coupes précises et régulières dans le bois. Elle convient parfaitement aux travaux de menuiserie, de bricolage, de fabrication de meubles, de rénovation et d’aménagement intérieur.\n\nAvec son moteur de 1400 W et sa lame de 210 mm, cette scie offre une bonne capacité de coupe pour différents travaux sur le bois. Elle permet de réaliser facilement des coupes droites, des coupes d’onglet et des coupes en biais selon les besoins du projet, sur des planches, tasseaux, panneaux, moulures, cadres et autres pièces en bois.\n\nLa scie permet d’effectuer des coupes d’onglet de 0 à 45° à gauche et à droite, ce qui est particulièrement utile pour réaliser des assemblages et des finitions nécessitant des angles précis, comme les cadres, les meubles, les plinthes et les moulures. Elle permet également une coupe en biseau jusqu’à 45° vers la gauche. Sa capacité de coupe maximale est de 55 × 120 mm et sa vitesse à vide atteint 5000 tr/min.\n\nLa scie est livrée avec plusieurs accessoires qui facilitent son utilisation : une lame TCT, un sac à poussière, deux rallonges pour le maintien des pièces longues, et un jeu de charbons de rechange.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : TS42142107\n- Type : scie à onglet\n- Puissance : 1400 W\n- Diamètre de lame : 210 mm\n- Alésage de la lame : 25,4 mm\n- Vitesse à vide : 5000 tr/min\n- Capacité de coupe maximale : 55 × 120 mm\n- Angle d’onglet : 0 à 45° à gauche et à droite\n- Coupe en biseau : jusqu’à 45° à gauche\n- Lame : lame TCT incluse\n- Sac à poussière : inclus\n- Rallonges : 2 incluses\n- Charbons de rechange : inclus",
+          "meta_description": "Scie à onglet TOTAL TS42142107, 1400 W, lame de 210 mm, capacité de coupe de 55 × 120 mm, onglet jusqu’à 45°, avec lame TCT et sac à poussière.",
+          "meta_keywords": "scie à onglet, scie TOTAL, TS42142107, scie 1400 W, découpe bois",
+          "meta_title": "Scie à onglet TOTAL TS42142107 1400 W",
+          "name": "Scie à onglet 1400 W TOTAL TS42142107",
+          "short_description": "Scie à onglet TOTAL TS42142107 de 1400 W avec lame de 210 mm, pour des coupes droites, d’onglet et en biseau précises dans le bois."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62094",
+      "totaloutillage_id": 62094,
+      "locales": {
+        "ar": {
+          "description": "مجموعة 50 قرص صنفرة TOTAL TAC7315011 بقطر 150 ملم مثالية لأعمال الصنفرة والتشطيب. تسمح بصنفرة مختلف الأسطح بفعالية وتناسب أعمال الأشغال اليدوية والتجديد وتجهيز الأسطح.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TAC7315011\n- النوع: أقراص صنفرة لآلة صنفرة مدارية\n- القطر: 150 ملم (6 بوصة)\n- الكمية: 50 قطعة\n- الخشونة: P40 وP80 وP120 وP180\n- التثبيت: فيلكرو\n- الشكل: مثقب\n- الاستعمال: الصنفرة والتشطيب\n- التطبيقات: الخشب، الدهان، البلاستيك، المعدن، الحجر، الزجاج، الجدران\n- مثالية لـ: الأشغال اليدوية، التجديد، أعمال التشطيب",
+          "meta_description": "مجموعة 50 قرص صنفرة TOTAL TAC7315011 بقطر 150 ملم، خشونة P40 إلى P180، لصنفرة وتشطيب كل الأسطح.",
+          "meta_keywords": "أقراص صنفرة, أقراص صنفرة مدارية, أقراص TOTAL, TAC7315011, صنفرة 150 ملم",
+          "meta_title": "أقراص صنفرة 150 ملم TOTAL TAC7315011",
+          "name": "أقراص صنفرة 150 ملم لآلة صنفرة مدارية TOTAL TAC7315011",
+          "short_description": "مجموعة 50 قرص صنفرة TOTAL TAC7315011 بقطر 150 ملم، لصنفرة وتشطيب الخشب والدهان والبلاستيك والمعدن والحجر والزجاج والجدران."
+        },
+        "en": {
+          "description": "The pack of 50 TOTAL TAC7315011 abrasive discs, 150 mm, is ideal for sanding and finishing work. It sands different surfaces effectively and suits DIY, renovation and surface preparation work.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TAC7315011\n- Type: abrasive discs for orbital sander\n- Diameter: 150 mm (6″)\n- Quantity: 50 pieces\n- Grits: P40, P80, P120 and P180\n- Fixing: Velcro\n- Format: perforated\n- Use: sanding and finishing\n- Applications: wood, paint, plastic, metal, stone, glass and walls\n- Ideal for: DIY, renovation and finishing work",
+          "meta_description": "Pack of 50 TOTAL TAC7315011 abrasive discs 150 mm, grits P40 to P180, for sanding and finishing all surfaces.",
+          "meta_keywords": "abrasive discs, sanding discs, TOTAL discs, TAC7315011, 150 mm discs",
+          "meta_title": "Abrasive Discs 150 mm TOTAL TAC7315011",
+          "name": "Abrasive Discs 150 mm for Orbital Sander TOTAL TAC7315011",
+          "short_description": "Pack of 50 TOTAL TAC7315011 abrasive discs, 150 mm, for sanding and finishing wood, paint, plastic, metal, stone, glass and walls."
+        },
+        "fr": {
+          "description": "Le lot de 50 disques abrasifs TOTAL TAC7315011 de 150 mm est idéal pour les travaux de ponçage et de finition. Il permet de poncer efficacement différentes surfaces et convient parfaitement aux travaux de bricolage, de rénovation et de préparation des surfaces.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : TAC7315011\n- Type : disques abrasifs pour ponceuse orbitale\n- Diamètre : 150 mm (6″)\n- Quantité : 50 pièces\n- Grains : P40, P80, P120 et P180\n- Fixation : Velcro\n- Format : perforé\n- Utilisation : ponçage et finition\n- Applications : bois, peinture, plastique, métal, pierre, verre et murs\n- Idéal pour : bricolage, rénovation et travaux de finition",
+          "meta_description": "Lot de 50 disques abrasifs TOTAL TAC7315011 de 150 mm, grains P40 à P180, pour poncer et finir toutes les surfaces.",
+          "meta_keywords": "disques abrasifs, disques de ponçage, disques TOTAL, TAC7315011, disques 150 mm",
+          "meta_title": "Disques abrasifs 150 mm TOTAL TAC7315011",
+          "name": "Disques abrasifs 150 mm pour ponceuse orbitale TOTAL TAC7315011",
+          "short_description": "Lot de 50 disques abrasifs TOTAL TAC7315011 de 150 mm, pour poncer et finir le bois, la peinture, le plastique, le métal, la pierre, le verre et les murs."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62087",
+      "totaloutillage_id": 62087,
+      "locales": {
+        "ar": {
+          "description": "مجموعة TAC7312511 من 50 قرصا كاشطا بقطر 125 مم، مصممة لآلات الصنفرة المدارية. بفضل حبيباتها المختلفة، تسمح بإنجاز أعمال الصنفرة والتحضير والتشطيب بفعالية على مختلف الأسطح.\n\nتتوزع الحبيبات على النحو التالي: P40 بعدد 10 أقراص، وP80 بعدد 15 قرصا، وP120 بعدد 15 قرصا، وP180 بعدد 10 أقراص، لتغطية الصنفرة من الخشنة إلى الناعمة. التثبيت بالفيلكرو يجعل تبديل الأقراص سريعا، والتصميم المثقب يساعد على إزالة الغبار أثناء العمل.\n\nتناسب المجموعة الخشب والجدران والدهان والبلاستيك والحجر والمعدن والزجاج، مما يجعلها عملية لمختلف مشاريع الصنفرة والتشطيب.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TAC7312511\n- النوع: أقراص كاشطة لآلة الصنفرة المدارية\n- القطر: 125 مم\n- الكمية: 50 قطعة\n- حبيبات P40: 10 قطع\n- حبيبات P80: 15 قطعة\n- حبيبات P120: 15 قطعة\n- حبيبات P180: 10 قطع\n- التثبيت: فيلكرو\n- التصميم: مثقب\n- الاستعمال: الخشب، الجدران، الدهان، البلاستيك، الحجر، المعدن والزجاج",
+          "meta_description": "مجموعة 50 قرصا كاشطا TOTAL TAC7312511 بقطر 125 مم، حبيبات P40 إلى P180، تثبيت فيلكرو، مثقبة، للصنفرة والتشطيب.",
+          "meta_keywords": "أقراص كاشطة, صنفرة مدارية, TOTAL TAC7312511, أقراص 125 مم, صنفرة وتشطيب",
+          "meta_title": "أقراص كاشطة 125 مم TOTAL TAC7312511 - 50 قطعة",
+          "name": "أقراص كاشطة 125 مم لآلة الصنفرة المدارية TOTAL TAC7312511 - 50 قطعة",
+          "short_description": "مجموعة 50 قرصا كاشطا TOTAL TAC7312511 بقطر 125 مم، بحبيبات P40 وP80 وP120 وP180، للصنفرة والتشطيب على مختلف الأسطح."
+        },
+        "en": {
+          "description": "The TAC7312511 set of 50 abrasive discs, 125 mm in diameter, is designed for orbital sanders. With its different grits, it carries out sanding, preparation and finishing work effectively on different surfaces.\n\nThe grits are split as follows: P40 with 10 discs, P80 with 15 discs, P120 with 15 discs and P180 with 10 discs, covering sanding from coarse to fine. The Velcro fixing makes changing discs quick, and the perforated design helps remove dust while working.\n\nThe set suits wood, walls, paint, plastic, stone, metal and glass, making it handy for a wide range of sanding and finishing projects.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TAC7312511\n- Type: abrasive discs for orbital sander\n- Diameter: 125 mm\n- Quantity: 50 pieces\n- Grit P40: 10 pieces\n- Grit P80: 15 pieces\n- Grit P120: 15 pieces\n- Grit P180: 10 pieces\n- Fixing: Velcro\n- Design: perforated\n- Use: wood, walls, paint, plastic, stone, metal and glass",
+          "meta_description": "Set of 50 TOTAL TAC7312511 abrasive discs, 125 mm, grits P40 to P180, Velcro fixing, perforated, for sanding and finishing.",
+          "meta_keywords": "abrasive discs, orbital sander discs, TOTAL TAC7312511, 125 mm discs, sanding and finishing",
+          "meta_title": "TOTAL TAC7312511 Abrasive Discs 125 mm - 50 Pieces",
+          "name": "TOTAL TAC7312511 Abrasive Discs 125 mm for Orbital Sander - 50 Pieces",
+          "short_description": "Set of 50 TOTAL TAC7312511 abrasive discs, 125 mm, with grits P40, P80, P120 and P180, for sanding and finishing different surfaces."
+        },
+        "fr": {
+          "description": "Le set TAC7312511 de 50 disques abrasifs de 125 mm est conçu pour les ponceuses orbitales. Avec ses différents grains, il permet de réaliser efficacement les travaux de ponçage, de préparation et de finition sur différentes surfaces.\n\nLes grains sont répartis ainsi : P40 avec 10 disques, P80 avec 15 disques, P120 avec 15 disques et P180 avec 10 disques, pour couvrir le ponçage du plus gros au plus fin. La fixation Velcro rend le changement de disque rapide, et la conception perforée aide à évacuer la poussière pendant le travail.\n\nLe set convient au bois, aux murs, à la peinture, au plastique, à la pierre, au métal et au verre, ce qui le rend pratique pour de nombreux projets de ponçage et de finition.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : TAC7312511\n- Type : disques abrasifs pour ponceuse orbitale\n- Diamètre : 125 mm\n- Quantité : 50 pièces\n- Grain P40 : 10 pièces\n- Grain P80 : 15 pièces\n- Grain P120 : 15 pièces\n- Grain P180 : 10 pièces\n- Fixation : Velcro\n- Conception : perforée\n- Utilisation : bois, murs, peinture, plastique, pierre, métal et verre",
+          "meta_description": "Set de 50 disques abrasifs TOTAL TAC7312511, 125 mm, grains P40 à P180, fixation Velcro, perforés, pour ponçage et finition.",
+          "meta_keywords": "disques abrasifs, disques ponceuse orbitale, TOTAL TAC7312511, disques 125 mm, ponçage finition",
+          "meta_title": "Disques abrasifs TOTAL TAC7312511 125 mm - 50 pièces",
+          "name": "50 disques abrasifs 125 mm pour ponceuse orbitale TOTAL TAC7312511",
+          "short_description": "Set de 50 disques abrasifs TOTAL TAC7312511 de 125 mm, grains P40, P80, P120 et P180, pour le ponçage et la finition de différentes surfaces."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62084",
+      "totaloutillage_id": 62084,
+      "locales": {
+        "ar": {
+          "description": "مجموعة TOTAL TAC749261151 من 50 ورقة كاشطة بمقاس 264 × 115 مم، مثالية لصنفرة وتشطيب مختلف الأسطح.\n\nبفضل حبيباتها المختلفة P40 وP80 وP120 وP180، تسمح المجموعة بالعمل بفعالية على عدة أنواع من الأسطح، خصوصا الخشب والدهان والبلاستيك والمعدن والحجر والزجاج والجدران. مثالية لأعمال التحضير والتنعيم والتشطيب.\n\nالمادة الكاشطة هي أكسيد الألمنيوم، وتغطي الأوراق مراحل الصنفرة من الخشنة إلى الناعمة، مما يجعل المجموعة عملية لمختلف مشاريع الصنفرة في الورشة والمنزل.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TAC749261151\n- النوع: أوراق كاشطة\n- الأبعاد: 264 × 115 مم\n- الكمية: 50 ورقة\n- الحبيبات: P40 وP80 وP120 وP180\n- المادة الكاشطة: أكسيد الألمنيوم\n- الاستعمال: الصنفرة والتشطيب\n- الأسطح المتوافقة: الخشب، الدهان، البلاستيك، المعدن، الحجر، الزجاج والجدران",
+          "meta_description": "مجموعة 50 ورقة كاشطة TOTAL TAC749261151 بمقاس 264 × 115 مم، حبيبات P40 إلى P180، أكسيد الألمنيوم، للصنفرة والتشطيب.",
+          "meta_keywords": "أوراق كاشطة, ورق صنفرة, TOTAL TAC749261151, أوراق 264 × 115 مم, صنفرة وتشطيب",
+          "meta_title": "أوراق كاشطة 264 × 115 مم TOTAL TAC749261151 - 50 ورقة",
+          "name": "أوراق كاشطة 264 × 115 مم TOTAL TAC749261151 - 50 ورقة",
+          "short_description": "مجموعة 50 ورقة كاشطة TOTAL TAC749261151 بمقاس 264 × 115 مم، بحبيبات P40 وP80 وP120 وP180، للصنفرة والتشطيب على مختلف الأسطح."
+        },
+        "en": {
+          "description": "The TOTAL TAC749261151 set of 50 abrasive sheets, 264 × 115 mm, is ideal for sanding and finishing different surfaces.\n\nWith its different grits P40, P80, P120 and P180, the set works effectively on several types of surfaces, including wood, paint, plastic, metal, stone, glass and walls. It is ideal for preparation, smoothing and finishing work.\n\nThe abrasive material is aluminium oxide, and the sheets cover sanding from coarse to fine, making the set handy for a wide range of sanding projects in the workshop and at home.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TAC749261151\n- Type: abrasive sheets\n- Dimensions: 264 × 115 mm\n- Quantity: 50 sheets\n- Grits: P40, P80, P120 and P180\n- Abrasive material: aluminium oxide\n- Use: sanding and finishing\n- Compatible surfaces: wood, paint, plastic, metal, stone, glass and walls",
+          "meta_description": "Set of 50 TOTAL TAC749261151 abrasive sheets, 264 × 115 mm, grits P40 to P180, aluminium oxide, for sanding and finishing.",
+          "meta_keywords": "abrasive sheets, sanding sheets, TOTAL TAC749261151, 264 × 115 mm sheets, sanding and finishing",
+          "meta_title": "TOTAL TAC749261151 Abrasive Sheets 264 × 115 mm - 50 Sheets",
+          "name": "TOTAL TAC749261151 Abrasive Sheets 264 × 115 mm - 50 Sheets",
+          "short_description": "Set of 50 TOTAL TAC749261151 abrasive sheets, 264 × 115 mm, with grits P40, P80, P120 and P180, for sanding and finishing different surfaces."
+        },
+        "fr": {
+          "description": "Le set TOTAL TAC749261151 de 50 feuilles abrasives de 264 × 115 mm est idéal pour le ponçage et la finition de différentes surfaces.\n\nGrâce à ses différents grains P40, P80, P120 et P180, il permet de travailler efficacement sur plusieurs types de surfaces, notamment le bois, la peinture, le plastique, le métal, la pierre, le verre et les murs. Idéal pour les travaux de préparation, de lissage et de finition.\n\nLa matière abrasive est l’oxyde d’aluminium, et les feuilles couvrent le ponçage du plus gros au plus fin, ce qui rend le set pratique pour de nombreux projets de ponçage, à l’atelier comme à la maison.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : TAC749261151\n- Type : feuilles abrasives\n- Dimensions : 264 × 115 mm\n- Quantité : 50 feuilles\n- Grains : P40, P80, P120 et P180\n- Matière abrasive : oxyde d’aluminium\n- Utilisation : ponçage et finition\n- Surfaces compatibles : bois, peinture, plastique, métal, pierre, verre et murs",
+          "meta_description": "Set de 50 feuilles abrasives TOTAL TAC749261151, 264 × 115 mm, grains P40 à P180, oxyde d’aluminium, pour ponçage et finition.",
+          "meta_keywords": "feuilles abrasives, papier abrasif, TOTAL TAC749261151, feuilles 264 × 115 mm, ponçage finition",
+          "meta_title": "Feuilles abrasives TOTAL TAC749261151 264 × 115 mm - 50 feuilles",
+          "name": "Set de 50 feuilles abrasives 264 × 115 mm TOTAL TAC749261151",
+          "short_description": "Set de 50 feuilles abrasives TOTAL TAC749261151 de 264 × 115 mm, grains P40, P80, P120 et P180, pour le ponçage et la finition de différentes surfaces."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62078",
+      "totaloutillage_id": 62078,
+      "locales": {
+        "ar": {
+          "description": "مجموعة TAC7492412 من 50 ورقة كاشطة بمقاس 90 × 231 مم، مصممة للصنفرة والتشطيب على مختلف الأسطح. تناسب خصوصا الخشب والجدران والدهان والبلاستيك والحجر والمعدن والزجاج.\n\nتتوزع الحبيبات على النحو التالي: P40 بعدد 10 أوراق، وP80 بعدد 15 ورقة، وP120 بعدد 15 ورقة، وP180 بعدد 10 أوراق، لتغطية الصنفرة من الخشنة إلى الناعمة. المادة الكاشطة هي أكسيد الألمنيوم.\n\nتأتي المجموعة في تغليف مزدوج، وتعد عملية لأعمال التحضير والتنعيم والتشطيب في الورشة والمنزل.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TAC7492412\n- النوع: أوراق كاشطة\n- الأبعاد: 90 × 231 مم\n- الكمية: 50 قطعة\n- حبيبات P40: 10 قطع\n- حبيبات P80: 15 قطعة\n- حبيبات P120: 15 قطعة\n- حبيبات P180: 10 قطع\n- المادة الكاشطة: أكسيد الألمنيوم\n- الأسطح: الخشب، الجدران، الدهان، البلاستيك، الحجر، المعدن والزجاج",
+          "meta_description": "مجموعة 50 ورقة كاشطة TOTAL TAC7492412 بمقاس 90 × 231 مم، حبيبات P40 إلى P180، أكسيد الألمنيوم، للصنفرة والتشطيب.",
+          "meta_keywords": "أوراق كاشطة, ورق صنفرة, TOTAL TAC7492412, أوراق 90 × 231 مم, صنفرة وتشطيب",
+          "meta_title": "أوراق كاشطة 90 × 231 مم TOTAL TAC7492412 - 50 ورقة",
+          "name": "أوراق كاشطة 90 × 231 مم TOTAL TAC7492412 - 50 ورقة",
+          "short_description": "مجموعة 50 ورقة كاشطة TOTAL TAC7492412 بمقاس 90 × 231 مم، بحبيبات P40 وP80 وP120 وP180، للصنفرة والتشطيب على مختلف الأسطح."
+        },
+        "en": {
+          "description": "The TAC7492412 set of 50 abrasive sheets, 90 × 231 mm, is designed for sanding and finishing different surfaces. It suits wood, walls, paint, plastic, stone, metal and glass.\n\nThe grits are split as follows: P40 with 10 sheets, P80 with 15 sheets, P120 with 15 sheets and P180 with 10 sheets, covering sanding from coarse to fine. The abrasive material is aluminium oxide.\n\nThe set comes in double blister packaging and is handy for preparation, smoothing and finishing work in the workshop and at home.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TAC7492412\n- Type: abrasive sheets\n- Dimensions: 90 × 231 mm\n- Quantity: 50 pieces\n- Grit P40: 10 pieces\n- Grit P80: 15 pieces\n- Grit P120: 15 pieces\n- Grit P180: 10 pieces\n- Abrasive material: aluminium oxide\n- Surfaces: wood, walls, paint, plastic, stone, metal and glass",
+          "meta_description": "Set of 50 TOTAL TAC7492412 abrasive sheets, 90 × 231 mm, grits P40 to P180, aluminium oxide, for sanding and finishing.",
+          "meta_keywords": "abrasive sheets, sanding sheets, TOTAL TAC7492412, 90 × 231 mm sheets, sanding and finishing",
+          "meta_title": "TOTAL TAC7492412 Abrasive Sheets 90 × 231 mm - 50 Sheets",
+          "name": "TOTAL TAC7492412 Abrasive Sheets 90 × 231 mm - 50 Sheets",
+          "short_description": "Set of 50 TOTAL TAC7492412 abrasive sheets, 90 × 231 mm, with grits P40, P80, P120 and P180, for sanding and finishing different surfaces."
+        },
+        "fr": {
+          "description": "Le set TAC7492412 de 50 feuilles abrasives de 90 × 231 mm est conçu pour le ponçage et la finition de différentes surfaces. Il convient notamment au bois, aux murs, à la peinture, au plastique, à la pierre, au métal et au verre.\n\nLes grains sont répartis ainsi : P40 avec 10 feuilles, P80 avec 15 feuilles, P120 avec 15 feuilles et P180 avec 10 feuilles, pour couvrir le ponçage du plus gros au plus fin. Le matériau abrasif est l’oxyde d’aluminium.\n\nLe set est présenté en double blister et se révèle pratique pour les travaux de préparation, de lissage et de finition, à l’atelier comme à la maison.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : TAC7492412\n- Type : feuilles abrasives\n- Dimensions : 90 × 231 mm\n- Quantité : 50 pièces\n- Grain P40 : 10 pièces\n- Grain P80 : 15 pièces\n- Grain P120 : 15 pièces\n- Grain P180 : 10 pièces\n- Matériau abrasif : oxyde d’aluminium\n- Applications : bois, mur, peinture, plastique, pierre, métal et verre",
+          "meta_description": "Set de 50 feuilles abrasives TOTAL TAC7492412, 90 × 231 mm, grains P40 à P180, oxyde d’aluminium, pour ponçage et finition.",
+          "meta_keywords": "feuilles abrasives, papier abrasif, TOTAL TAC7492412, feuilles 90 × 231 mm, ponçage finition",
+          "meta_title": "Feuilles abrasives TOTAL TAC7492412 90 × 231 mm - 50 feuilles",
+          "name": "Set de 50 feuilles abrasives 90 × 231 mm TOTAL TAC7492412",
+          "short_description": "Set de 50 feuilles abrasives TOTAL TAC7492412 de 90 × 231 mm, grains P40, P80, P120 et P180, pour le ponçage et la finition de différentes surfaces."
+        }
+      }
+    },
+    {
+      "sku": "totaloutillage-62072",
+      "totaloutillage_id": 62072,
+      "locales": {
+        "ar": {
+          "description": "مجموعة TAC749141121 من 50 ورقة كاشطة بمقاس 114 × 145 مم، مصممة لآلات الصنفرة المدارية. تسمح بإنجاز مختلف أعمال الصنفرة على الخشب والجدران والدهان والبلاستيك والحجر والمعدن والزجاج.\n\nتتوزع الحبيبات على النحو التالي: P40 بعدد 10 أوراق، وP80 بعدد 15 ورقة، وP120 بعدد 15 ورقة، وP180 بعدد 10 أوراق، لتغطية الصنفرة من الخشنة إلى الناعمة. المادة الكاشطة هي أكسيد الألمنيوم.\n\nمجموعة عملية لأعمال التحضير والتنعيم والتشطيب، سواء في الورشة أو في المنزل.\n\nالمواصفات:\n- العلامة: TOTAL\n- المرجع: TAC749141121\n- النوع: أوراق كاشطة لآلة الصنفرة المدارية\n- الأبعاد: 114 × 145 مم\n- الكمية: 50 قطعة\n- حبيبات P40: 10 أوراق\n- حبيبات P80: 15 ورقة\n- حبيبات P120: 15 ورقة\n- حبيبات P180: 10 أوراق\n- المادة الكاشطة: أكسيد الألمنيوم\n- الأسطح: الخشب، الجدران، الدهان، البلاستيك، الحجر، المعدن والزجاج",
+          "meta_description": "مجموعة 50 ورقة كاشطة TOTAL TAC749141121 بمقاس 114 × 145 مم لآلة الصنفرة المدارية، حبيبات P40 إلى P180، أكسيد الألمنيوم.",
+          "meta_keywords": "أوراق كاشطة, ورق صنفرة مدارية, TOTAL TAC749141121, أوراق 114 × 145 مم, صنفرة وتشطيب",
+          "meta_title": "أوراق كاشطة 114 × 145 مم TOTAL TAC749141121 - 50 ورقة",
+          "name": "أوراق كاشطة 114 × 145 مم لآلة الصنفرة المدارية TOTAL TAC749141121 - 50 ورقة",
+          "short_description": "مجموعة 50 ورقة كاشطة TOTAL TAC749141121 بمقاس 114 × 145 مم لآلة الصنفرة المدارية، بحبيبات P40 وP80 وP120 وP180."
+        },
+        "en": {
+          "description": "The TAC749141121 set of 50 abrasive sheets, 114 × 145 mm, is designed for orbital sanders. It carries out different sanding jobs on wood, walls, paint, plastic, stone, metal and glass.\n\nThe grits are split as follows: P40 with 10 sheets, P80 with 15 sheets, P120 with 15 sheets and P180 with 10 sheets, covering sanding from coarse to fine. The abrasive material is aluminium oxide.\n\nA handy set for preparation, smoothing and finishing work, in the workshop or at home.\n\nSpecifications:\n- Brand: TOTAL\n- Reference: TAC749141121\n- Type: abrasive sheets for orbital sander\n- Dimensions: 114 × 145 mm\n- Quantity: 50 pieces\n- Grit P40: 10 sheets\n- Grit P80: 15 sheets\n- Grit P120: 15 sheets\n- Grit P180: 10 sheets\n- Abrasive material: aluminium oxide\n- Surfaces: wood, walls, paint, plastic, stone, metal and glass",
+          "meta_description": "Set of 50 TOTAL TAC749141121 abrasive sheets, 114 × 145 mm, for orbital sanders, grits P40 to P180, aluminium oxide.",
+          "meta_keywords": "abrasive sheets, orbital sander sheets, TOTAL TAC749141121, 114 × 145 mm sheets, sanding and finishing",
+          "meta_title": "TOTAL TAC749141121 Abrasive Sheets 114 × 145 mm - 50 Sheets",
+          "name": "TOTAL TAC749141121 Abrasive Sheets 114 × 145 mm for Orbital Sander - 50 Sheets",
+          "short_description": "Set of 50 TOTAL TAC749141121 abrasive sheets, 114 × 145 mm, for orbital sanders, with grits P40, P80, P120 and P180."
+        },
+        "fr": {
+          "description": "Le set TAC749141121 de 50 feuilles abrasives de 114 × 145 mm est conçu pour les ponceuses orbitales. Il permet de réaliser différents travaux de ponçage sur le bois, les murs, la peinture, le plastique, la pierre, le métal et le verre.\n\nLes grains sont répartis ainsi : P40 avec 10 feuilles, P80 avec 15 feuilles, P120 avec 15 feuilles et P180 avec 10 feuilles, pour couvrir le ponçage du plus gros au plus fin. Le matériau abrasif est l’oxyde d’aluminium.\n\nUn set pratique pour les travaux de préparation, de lissage et de finition, à l’atelier comme à la maison.\n\nCaractéristiques :\n- Marque : TOTAL\n- Référence : TAC749141121\n- Type : feuilles abrasives pour ponceuse orbitale\n- Dimensions : 114 × 145 mm\n- Quantité : 50 pièces\n- Grain P40 : 10 feuilles\n- Grain P80 : 15 feuilles\n- Grain P120 : 15 feuilles\n- Grain P180 : 10 feuilles\n- Matériau abrasif : oxyde d’aluminium\n- Applications : bois, mur, peinture, plastique, pierre, métal et verre",
+          "meta_description": "Set de 50 feuilles abrasives TOTAL TAC749141121, 114 × 145 mm, pour ponceuses orbitales, grains P40 à P180, oxyde d’aluminium.",
+          "meta_keywords": "feuilles abrasives, feuilles ponceuse orbitale, TOTAL TAC749141121, feuilles 114 × 145 mm, ponçage finition",
+          "meta_title": "Feuilles abrasives TOTAL TAC749141121 114 × 145 mm - 50 feuilles",
+          "name": "50 feuilles abrasives 114 × 145 mm pour ponceuse orbitale TOTAL TAC749141121",
+          "short_description": "Set de 50 feuilles abrasives TOTAL TAC749141121 de 114 × 145 mm pour ponceuse orbitale, grains P40, P80, P120 et P180."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1513 @@
+{
+  "chunk": 18,
+  "source_batches": [
+    "bulk-086.json",
+    "bulk-087.json",
+    "bulk-088.json",
+    "bulk-089.json",
+    "bulk-090.json"
+  ],
+  "count": 50,
+  "products": [
+    {
+      "sku": "microplanet-50672",
+      "microplanet_id": 50672,
+      "locales": {
+        "ar": {
+          "name": "موصل كهربائي سريع PCT-213 بتيار 32 أمبير وجهد 250 فولط",
+          "short_description": "موصل سريع PCT-213 بثلاثة مسارات مع روافع، مصمم لربط الأسلاك الصلبة أو المرنة بسهولة. الخصائص الاسمية المعلنة: 32 أمبير و250 فولط.",
+          "description": "موصل كهربائي سريع PCT-213، 3 مسارات، 32 أمبير / 250 فولط.\n\nموصل PCT-213 سريع بروافع يتيح ربط ما يصل إلى ثلاثة موصلات كهربائية دون براغي أو شريط عازل. قابل لإعادة الاستخدام ومدمج، ويضمن توصيلًا نظيفًا في علب التفرع والمصابيح والتركيبات المنزلية والمشاريع الكهربائية. روافعه الفردية تقبل الأسلاك الصلبة والمرنة، مما يسهل التركيب والفحص واستبدال الموصلات.\n\nالمواصفات التقنية:\n- الموديل: PCT-213\n- عدد التوصيلات: 3\n- الجهد الاسمي: 250 فولط\n- أقصى تيار اسمي معلن: 32 أمبير\n- جهد تحمل النبضات: حتى 4 كيلوفولط\n- طول التعرية: حوالي 9 إلى 10 مم\n- الموصلات الصلبة: حوالي 0.08 إلى 2.5 مم²\n- الموصلات المرنة: حتى حوالي 4 مم²\n- نظام تثبيت بالروافع\n- متوافق مع موصلات النحاس الصلبة والمتعددة الشعيرات\n- موصل قابل لإعادة الاستخدام\n- علبة مدمجة وعازلة\n\nالقيم 250 فولط و32 أمبير وتعرية 10 مم مذكورة أيضًا في ورقة بيانات PCT-213.\n\nتشغيل مهم: المداخل الثلاثة لـ PCT-213 موصولة كهربائيًا ببعضها. لذلك يخدم هذا الموصل ربط ثلاثة أسلاك تنتمي إلى نفس الدائرة الكهربائية. لا توصل الطور والمحايد والأرض معًا في موصل PCT-213 واحد. لتوزيع هذه الموصلات الثلاثة، استخدم ثلاثة موصلات منفصلة، واحدًا للطور وواحدًا للمحايد وواحدًا للأرض.\n\nالتطبيقات: توصيل المصابيح، وعلب التفرع، وتوزيع موصل واحد إلى فرعين، والتركيبات الكهربائية المنزلية، ومشاريع المنزل الذكي، وتوصيل خزائن كهربائية، وتوصيلات مؤقتة أو دائمة، والصيانة والإصلاح.\n\nالاستخدام: اقطع التغذية الكهربائية من قاطع الدائرة، وتحقق من غياب الجهد بجهاز مناسب، وعرِّ حوالي 9 إلى 10 مم من كل موصل، وارفع الرافعة المطابقة، وأدخل النحاس المعري بالكامل في الفتحة، واضغط الرافعة بقوة إلى الأسفل، واسحب كل سلك بلطف للتحقق من تثبيته، ثم ضع الموصل في علبة أو غلاف كهربائي مناسب قبل إعادة التغذية. يجب ألا يبقى أي شعيرة نحاسية ظاهرة خارج الموصل.\n\nاحتياطات: لا تعمل أبدًا على تركيب تحت الجهد، واستخدم فقط موصلات نحاسية نظيفة وغير تالفة، ولا تتجاوز القيم المطبوعة على الموصل المستلم. التيار المسموح به فعليًا يعتمد أيضًا على مقطع الكابل ودرجة حرارته وطريقة التركيب وحمايات الدائرة. لا تختر أبدًا مقطع كابل بناءً على قيمة 32 أمبير للموصل وحدها. بالنسبة لسلك مرن رفيع جدًا، استخدم طرف توصيل مناسبًا إذا كان التركيب يتطلب ذلك. ثبّت الموصل في علبة مغلقة وجافة ومناسبة. بالنسبة لتركيب ثابت على التيار الكهربائي، استعن بكهربائي مؤهل.",
+          "meta_title": "موصل كهربائي سريع PCT-213 بتيار 32 أمبير وجهد 250 فولط",
+          "meta_description": "موصل سريع PCT-213 بثلاثة مسارات مع روافع، مصمم لربط الأسلاك الصلبة أو المرنة بسهولة. الخصائص الاسمية المعلنة: 32 أمبير و250 فولط.",
+          "meta_keywords": "موصل كهربائي سريع PCT-213 بتيار 32 أمبير وجهد 250 فولط, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "PCT-213 Quick Electrical Connector, 32 A / 250 V",
+          "short_description": "PCT-213 quick connector with three lever ways, designed to join rigid or flexible wires easily. Announced nominal ratings: 32 A and 250 V.",
+          "description": "PCT-213 quick electrical connector, 3 ways, 32 A / 250 V.\n\nThe PCT-213 is a lever quick connector for joining up to three electrical conductors without screws or insulating tape. Reusable and compact, it ensures neat wiring in junction boxes, light fittings, domestic installations and electrical projects. Its individual levers accept rigid and flexible wires, making installation, checking and replacement of conductors easier.\n\nTechnical specifications:\n- Model: PCT-213\n- Number of connections: 3\n- Nominal voltage: 250 V\n- Maximum announced nominal current: 32 A\n- Impulse withstand voltage: up to 4 kV\n- Stripping length: about 9 to 10 mm\n- Rigid conductors: about 0.08 to 2.5 mm²\n- Flexible conductors: up to about 4 mm²\n- Lever clamping system\n- Compatible with rigid and stranded copper conductors\n- Reusable connector\n- Compact and insulating housing\n\nThe values 250 V, 32 A and a 10 mm stripping length are also stated in the PCT-213 datasheet.\n\nImportant operation: the three inputs of the PCT-213 are electrically connected to each other. This connector therefore serves to join three wires belonging to the same electrical circuit. Do not connect phase, neutral and earth together in a single PCT-213. To distribute these three conductors, use three separate connectors, one for the phase, one for the neutral and one for the earth.\n\nApplications: connecting light fittings, junction boxes, distributing one conductor to two branches, domestic electrical installations, home automation projects, wiring electrical cabinets, temporary or permanent connections, maintenance and troubleshooting.\n\nUse: switch off the power at the circuit breaker, check for absence of voltage with a suitable device, strip about 9 to 10 mm of each conductor, lift the matching lever, insert the stripped copper fully into the opening, press the lever firmly down, pull each wire lightly to check its fixing, then place the connector in a suitable box or electrical enclosure before restoring power. No copper strand must remain visible outside the connector.\n\nPrecautions: never work on a live installation, use only clean and undamaged copper conductors, and do not exceed the values printed on the connector received. The current actually allowed also depends on the cable cross-section, its temperature, the installation method and the circuit protections. Never choose a cable cross-section on the 32 A value of the connector alone. For a very fine flexible wire, use a suitable wiring ferrule if the installation requires it. Install the connector in a closed, dry and suitable box. For a fixed mains installation, have a qualified electrician do the work.",
+          "meta_title": "PCT-213 Quick Electrical Connector, 32 A / 250 V",
+          "meta_description": "PCT-213 quick connector with three lever ways, designed to join rigid or flexible wires easily. Announced nominal ratings: 32 A and 250 V.",
+          "meta_keywords": "PCT-213 Quick Electrical Connector, 32 A / 250 V, electronics, component"
+        },
+        "fr": {
+          "name": "Connecteur électrique rapide PCT-213 32 A / 250 V",
+          "short_description": "Connecteur rapide PCT-213 à trois voies avec leviers, conçu pour réunir facilement des fils rigides ou souples. Caractéristiques nominales annoncées : 32 A et 250 V.",
+          "description": "Connecteur électrique rapide PCT-213, 3 voies, 32 A / 250 V.\n\nLe PCT-213 est un connecteur rapide à leviers permettant de réunir jusqu’à trois conducteurs électriques sans vis ni ruban isolant. Réutilisable et compact, il assure un câblage propre dans les boîtes de dérivation, les luminaires, les installations domestiques et les projets électriques. Ses leviers individuels acceptent les fils rigides et souples, ce qui facilite l’installation, le contrôle et le remplacement des conducteurs. C’est l’outil idéal pour l’installation d’un luminaire ou pour l’entretien d’une boîte de dérivation.\n\nCaractéristiques techniques :\n- Modèle : PCT-213\n- Nombre de connexions : 3\n- Tension nominale : 250 V\n- Courant nominal maximal annoncé : 32 A\n- Tension de tenue aux impulsions : jusqu’à 4 kV\n- Longueur de dénudage : environ 9 à 10 mm\n- Conducteurs rigides : environ 0,08 à 2,5 mm²\n- Conducteurs souples : jusqu’à environ 4 mm²\n- Système de serrage à leviers\n- Compatible avec les conducteurs en cuivre rigides et multibrins\n- Connecteur réutilisable\n- Boîtier compact et isolant\n\nLes valeurs 250 V, 32 A et un dénudage de 10 mm sont également indiquées dans la fiche technique du PCT-213.\n\nFonctionnement important : les trois entrées du PCT-213 sont électriquement reliées entre elles. Ce connecteur sert donc à réunir trois fils appartenant au même circuit électrique. Il ne faut pas connecter simultanément la phase, le neutre et la terre dans un seul PCT-213. Pour distribuer ces trois conducteurs, utilisez trois connecteurs séparés, un pour la phase, un pour le neutre et un pour la terre.\n\nApplications : raccordement de luminaires, boîtes de dérivation, distribution d’un conducteur vers deux départs, installations électriques domestiques, projets de domotique, câblage d’armoires électriques, connexions temporaires ou permanentes, maintenance et dépannage.\n\nUtilisation : coupez l’alimentation électrique au disjoncteur, vérifiez l’absence de tension avec un appareil approprié, dénudez environ 9 à 10 mm de chaque conducteur, relevez le levier correspondant, insérez entièrement le cuivre dénudé dans l’ouverture, rabaissez fermement le levier, tirez légèrement sur chaque fil pour contrôler sa fixation, puis placez le connecteur dans une boîte ou une enveloppe électrique adaptée avant de rétablir l’alimentation. Aucun brin de cuivre ne doit rester visible à l’extérieur du connecteur.\n\nPrécautions : n’intervenez jamais sur une installation sous tension, utilisez uniquement des conducteurs en cuivre propres et non endommagés, et ne dépassez pas les valeurs imprimées sur le connecteur reçu. Le courant réellement admissible dépend également de la section du câble, de sa température, du mode de pose et des protections du circuit. Ne choisissez jamais la section d’un câble sur la seule valeur de 32 A du connecteur. Pour un fil souple très fin, utilisez un embout de câblage adapté si l’installation l’exige. Installez le connecteur dans une boîte fermée, sèche et appropriée. Pour une installation secteur fixe, faites intervenir un électricien qualifié.",
+          "meta_title": "Connecteur électrique rapide PCT-213 32 A / 250 V",
+          "meta_description": "Connecteur rapide PCT-213 à trois voies avec leviers, conçu pour réunir facilement des fils rigides ou souples. Caractéristiques nominales annoncées : 32 A et 250 V.",
+          "meta_keywords": "Connecteur électrique rapide PCT-213 32 A / 250 V, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-50675",
+      "microplanet_id": 50675,
+      "locales": {
+        "ar": {
+          "name": "موصل قابل للتوصيل 2EDG-5.08، 2P أو 3P أو 4P",
+          "short_description": "قاطع طرفي برغي قابل للتوصيل 2EDG بخطوة 5.08 مم، لتوصيلات موثوقة وسهلة الفك. متوفر بنسخ 2P و3P و4P.",
+          "description": "موصل قابل للتوصيل 2EDG-5.08، 2P أو 3P أو 4P.\n\nقاطع طرفي برغي قابل للتوصيل 2EDG-5.08 مصمم لتوصيل الكابلات بسرعة بلوحة إلكترونية أو مصدر تغذية أو جهاز مزود بالقاعدة المطابقة. خطوته القياسية 5.08 مم وجزؤه القابل للفصل يسهلان التركيب والصيانة دون فك الأسلاك في كل تدخل. متوفر بثلاثة أشكال ويناسب مصادر التغذية وأنظمة التحكم والأتمتة والمضخمات والمعدات الإلكترونية.\n\nالأشكال المتوفرة: 2P بدبوسين، لتغذية موجبة وسالبة؛ 3P بثلاثة دبابيس، للطور والمحايد والأرض أو إشارة بثلاثة أسلاك؛ 4P بأربعة دبابيس، لتغذيتين أو محرك خطوة أو عدة إشارات. كل دبوس مستقل كهربائيًا. وخلافًا لموصل التفرع، فإن الأطراف المختلفة غير موصولة ببعضها.\n\nالمواصفات التقنية:\n- السلسلة: 2EDG\n- الخطوة بين الدبابيس: 5.08 مم\n- الأشكال: 2 أو 3 أو 4 مواضع\n- النوع: قاطع طرفي أنثى قابل للتوصيل بالبرغي\n- توصيل الكابل: قفص تثبيت بالبرغي\n- المقطع الشائع للموصلات: 0.2 إلى 2.5 مم²\n- العيار الإرشادي: 28 إلى 12 AWG\n- طول التعرية الإرشادي: حوالي 7 إلى 8 مم\n- البراغي عادة من نوع M3\n- تركيب وفك سريعان\n- متوافق مع الموصلات الصلبة والمرنة\n- اللون: أخضر عادة\n\nحسب النسخ والشهادات، القيم الشائعة حوالي 12 أمبير عند 320 فولط حسب IEC، أو 15 أمبير عند 300 فولط حسب UL. وقد تختلف بين المصنعين: القيم المطبوعة على الموصل وورقة بيانات المورد لها الأولوية.\n\nالتطبيقات: اللوحات الإلكترونية والدوائر المطبوعة، ومصادر تغذية AC أو DC، والمضخمات الصوتية، والمتحكمات الصناعية، وأنظمة التحكم والأتمتة، ومشغلات المحركات، ومعدات الإضاءة، والآلات وأدوات القياس، ومشاريع Arduino والمنزل الذكي.\n\nالاستخدام: اقطع التغذية تمامًا، وتحقق من أن القاعدة لها نفس عدد الدبابيس وخطوة 5.08 مم، وعرِّ حوالي 7 إلى 8 مم من كل سلك، وفك برغي الطرف المطلوب، وأدخل الموصل بالكامل، وأحكم البرغي بمفك مسطح مناسب دون إفراط، واسحب السلك بلطف للتحقق من تثبيته، ثم وصّل القاطع الطرفي بالقاعدة مع احترام الاتجاه والقطبية. لفك الموصل، أمسك جسمه واسحب باستقامة. لا تسحب أبدًا الكابلات مباشرة.\n\nمثال توصيل بالتيار المستمر، لتغذية جهاز بالنسخة 2P: الطرف 1، V+ لمصدر التغذية؛ الطرف 2، GND أو V-. احترم دائمًا العلامات المطبوعة على الجهاز. الموصل غير مستقطب كهربائيًا: عكس الأسلاك قد يتلف الجهاز.\n\nالتوافق: يجب أن تطابق خطوة 5.08 مم القاعدة تمامًا. فقد يشبه موصل 5.08 مم نموذج 5.00 مم دون أن يكون متوافقًا تمامًا. تحقق أيضًا من عدد الدبابيس، واتجاه دخول الكابلات، وشكل مانع الخطأ، وعمق الإدخال، وقيم الجهد والتيار. قد تُباع القاعدة الذكر للوحة الدوائر المطبوعة بشكل منفصل حسب الخيار المقدم.\n\nاحتياطات: لا توصل أو تفصل الموصل تحت الحمل، ويجب ألا يبقى نحاس معرّى ظاهرًا، واستخدم طرف توصيل مناسبًا مع الأسلاك المتعددة الشعيرات عند الحاجة، واحترم مقطع الكابل وأقصى تيار مسموح به لمجموع الدائرة. للاستخدام على التيار الكهربائي، ثبّت الموصل في علبة عازلة مغلقة، واجعل التركيبات الثابتة على التيار الكهربائي يقوم بها شخص مؤهل.",
+          "meta_title": "موصل قابل للتوصيل 2EDG-5.08، 2P أو 3P أو 4P",
+          "meta_description": "قاطع طرفي برغي قابل للتوصيل 2EDG بخطوة 5.08 مم، لتوصيلات موثوقة وسهلة الفك. متوفر بنسخ 2P و3P و4P.",
+          "meta_keywords": "موصل قابل للتوصيل 2EDG-5.08، 2P أو 3P أو 4P, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "2EDG-5.08 Plug-in Connector, 2P, 3P or 4P",
+          "short_description": "2EDG plug-in screw terminal block with 5.08 mm pitch, for reliable and easily removable connections. Available in 2P, 3P and 4P versions.",
+          "description": "2EDG-5.08 plug-in connector, 2P, 3P or 4P.\n\nThe 2EDG-5.08 is a plug-in screw terminal block designed to connect cables quickly to an electronic board, a power supply or a device fitted with the matching socket. Its standard 5.08 mm pitch and removable part make installation and maintenance easier without unscrewing the wires at each intervention. It is available in three variants and suits power supplies, control systems, automation, amplifiers and electronic equipment.\n\nAvailable variants: 2P with 2 contacts, for positive and negative power; 3P with 3 contacts, for phase, neutral and earth or a three-wire signal; 4P with 4 contacts, for two power supplies, a stepper motor or several signals. Each contact is electrically independent. Unlike a branch connector, the different terminals are not connected to each other.\n\nTechnical specifications:\n- Series: 2EDG\n- Pitch between contacts: 5.08 mm\n- Variants: 2, 3 or 4 positions\n- Type: female plug-in screw terminal block\n- Cable connection: screw clamping cage\n- Common conductor cross-section: 0.2 to 2.5 mm²\n- Indicative gauge: 28 to 12 AWG\n- Indicative stripping length: about 7 to 8 mm\n- Screws generally type M3\n- Fast mounting and removal\n- Compatible with rigid and flexible conductors\n- Colour: generally green\n\nDepending on versions and certifications, the common values are about 12 A at 320 V per IEC, or 15 A at 300 V per UL. They can vary between manufacturers: the values printed on the connector and the supplier datasheet take priority.\n\nApplications: electronic boards and printed circuits, AC or DC power supplies, audio amplifiers, industrial controllers, PLCs and control systems, motor drivers, lighting equipment, machines and measuring instruments, Arduino and home automation projects.\n\nUse: switch the power off completely, check that the socket has the same number of contacts and a 5.08 mm pitch, strip about 7 to 8 mm of each wire, loosen the screw of the chosen terminal, insert the conductor fully, tighten the screw with a suitable flat screwdriver, without excess, pull the wire lightly to check its fixing, then plug the terminal block onto the socket following the orientation and polarity. To remove the connector, hold its housing and pull straight. Never pull directly on the cables.\n\nDC connection example, to power a device with the 2P variant: terminal 1, V+ of the power supply; terminal 2, GND or V-. Always follow the markings printed on the device. The connector is not electrically polarised: reversing the wires can damage the equipment.\n\nCompatibility: the 5.08 mm pitch must match the socket exactly. A 5.08 mm connector can look like a 5.00 mm model without being fully compatible. Also check the number of contacts, the cable entry orientation, the keying shape, the insertion depth, and the voltage and current values. The male PCB socket may be sold separately depending on the option offered.\n\nPrecautions: do not plug or unplug the connector under load, no stripped copper must remain visible, use a suitable wiring ferrule with stranded wires when needed, respect the cable cross-section and the maximum current allowed by the whole circuit. For mains use, install the connector in a closed insulating housing, and have fixed mains installations done by a qualified person.",
+          "meta_title": "2EDG-5.08 Plug-in Connector, 2P, 3P or 4P",
+          "meta_description": "2EDG plug-in screw terminal block with 5.08 mm pitch, for reliable and easily removable connections. Available in 2P, 3P and 4P versions.",
+          "meta_keywords": "2EDG-5.08 Plug-in Connector, 2P, 3P or 4P, electronics, component"
+        },
+        "fr": {
+          "name": "Connecteur enfichable 2EDG-5.08, 2P, 3P ou 4P",
+          "short_description": "Bornier à vis enfichable 2EDG au pas de 5,08 mm, pour réaliser des connexions fiables et facilement démontables. Disponible en versions 2P, 3P et 4P.",
+          "description": "Connecteur enfichable 2EDG-5.08, 2P, 3P ou 4P.\n\nLe 2EDG-5.08 est un bornier à vis enfichable conçu pour connecter rapidement des câbles à une carte électronique, une alimentation ou un appareil équipé de l’embase correspondante. Son pas standard de 5,08 mm et sa partie amovible facilitent l’installation et la maintenance sans dévisser les fils à chaque intervention. Il est disponible en trois variantes et convient aux alimentations, aux systèmes de commande, aux automatismes, aux amplificateurs et aux équipements électroniques. C’est l’accessoire idéal pour l’alimentation d’une carte ou pour l’entretien d’un équipement.\n\nVariantes disponibles : 2P avec 2 contacts, pour une alimentation positive et négative ; 3P avec 3 contacts, pour la phase, le neutre et la terre ou un signal à trois fils ; 4P avec 4 contacts, pour deux alimentations, un moteur pas à pas ou plusieurs signaux. Chaque contact est électriquement indépendant. Contrairement à un connecteur de dérivation, les différentes bornes ne sont pas reliées entre elles.\n\nCaractéristiques techniques :\n- Série : 2EDG\n- Pas entre les contacts : 5,08 mm\n- Variantes : 2, 3 ou 4 positions\n- Type : bornier femelle enfichable à vis\n- Raccordement du câble : cage de serrage à vis\n- Section courante des conducteurs : 0,2 à 2,5 mm²\n- Calibre indicatif : 28 à 12 AWG\n- Longueur de dénudage indicative : environ 7 à 8 mm\n- Vis généralement de type M3\n- Montage et démontage rapides\n- Compatible avec les conducteurs rigides et souples\n- Couleur : généralement verte\n\nSelon les versions et les certifications, les valeurs courantes sont d’environ 12 A sous 320 V selon IEC, ou 15 A sous 300 V selon UL. Elles peuvent varier entre fabricants : les valeurs imprimées sur le connecteur et la fiche du fournisseur restent prioritaires.\n\nApplications : cartes électroniques et circuits imprimés, alimentations AC ou DC, amplificateurs audio, contrôleurs industriels, automates et systèmes de commande, drivers de moteurs, équipements d’éclairage, machines et instruments de mesure, projets Arduino et domotiques.\n\nUtilisation : coupez entièrement l’alimentation, vérifiez que l’embase possède le même nombre de contacts et un pas de 5,08 mm, dénudez environ 7 à 8 mm de chaque fil, desserrez la vis de la borne souhaitée, insérez entièrement le conducteur, serrez la vis avec un tournevis plat adapté, sans excès, tirez légèrement sur le fil pour vérifier sa fixation, puis enfichez le bornier sur l’embase en respectant l’orientation et la polarité. Pour retirer le connecteur, saisissez son boîtier et tirez droit. Ne tirez jamais directement sur les câbles.\n\nExemple de branchement en courant continu, pour alimenter un appareil avec la variante 2P : borne 1, V+ de l’alimentation ; borne 2, GND ou V−. Respectez toujours les indications sérigraphiées sur l’appareil. Le connecteur n’est pas polarisé électriquement : une inversion des fils peut endommager l’équipement.\n\nCompatibilité : le pas de 5,08 mm doit correspondre exactement à celui de l’embase. Un connecteur de 5,08 mm peut ressembler à un modèle de 5,00 mm sans être parfaitement compatible. Vérifiez également le nombre de contacts, l’orientation de l’entrée des câbles, la forme du détrompeur, la profondeur d’insertion, et les valeurs de tension et de courant. L’embase mâle pour circuit imprimé peut être vendue séparément selon l’option proposée.\n\nPrécautions : ne branchez ou ne débranchez pas le connecteur sous charge, aucun cuivre dénudé ne doit rester visible, utilisez un embout de câblage adapté avec les fils multibrins lorsque nécessaire, respectez la section du câble et le courant maximal admissible par l’ensemble du circuit. Pour une utilisation sur le secteur, installez le connecteur dans un boîtier isolant fermé, et faites réaliser les installations secteur fixes par une personne qualifiée.",
+          "meta_title": "Connecteur enfichable 2EDG-5.08, 2P, 3P ou 4P",
+          "meta_description": "Bornier à vis enfichable 2EDG au pas de 5,08 mm, pour réaliser des connexions fiables et facilement démontables. Disponible en versions 2P, 3P et 4P.",
+          "meta_keywords": "Connecteur enfichable 2EDG-5.08, 2P, 3P ou 4P, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-24854",
+      "microplanet_id": 24854,
+      "locales": {
+        "ar": {
+          "name": "موصل BNC ذكر",
+          "short_description": "موصلات BNC الذكر للكابل المحوري شائعة جدًا لدى فنيي تركيب أنظمة الأمن المحترفين.",
+          "description": "موصل BNC ذكر.\n\nموصلات BNC الذكر للكابل المحوري شائعة جدًا لدى فنيي تركيب أنظمة الأمن المحترفين. يُستخدم كابل RG59 مع موصلات BNC في كاميرات CCTV وكاميرات SDI وكاميرات HD-TVI وكاميرات AHD وتركيبات الفيديو الأخرى. توفر موصلات BNC المضغوطة توصيلًا آمنًا بالكابل المحوري يدوم طويلًا عند تركيبها بشكل صحيح.",
+          "meta_title": "موصل BNC ذكر",
+          "meta_description": "موصلات BNC الذكر للكابل المحوري شائعة جدًا لدى فنيي تركيب أنظمة الأمن المحترفين.",
+          "meta_keywords": "موصل BNC ذكر, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "Male BNC Connector",
+          "short_description": "Male BNC connectors for coaxial cable are extremely popular for use by professional security installers.",
+          "description": "Male BNC connector.\n\nMale BNC connectors for coaxial cable are extremely popular for use by professional security installers. RG59 cable with BNC connectors is used in CCTV cameras, SDI cameras, HD-TVI cameras, AHD cameras and other video installations. Crimp BNC connectors provide a secure connection to the coaxial cable that will last forever when applied correctly.",
+          "meta_title": "Male BNC Connector",
+          "meta_description": "Male BNC connectors for coaxial cable are extremely popular for use by professional security installers.",
+          "meta_keywords": "Male BNC Connector, electronics, component"
+        },
+        "fr": {
+          "name": "Connecteur BNC mâle",
+          "short_description": "Les connecteurs mâles BNC pour câble coaxial sont extrêmement populaires pour une utilisation par les installateurs de sécurité professionnels.",
+          "description": "Connecteur BNC mâle.\n\nLes connecteurs mâles BNC pour câble coaxial sont extrêmement populaires pour une utilisation par les installateurs de sécurité professionnels. Le câble RG59 avec connecteurs BNC est utilisé dans les caméras CCTV, les caméras SDI, les caméras HD-TVI, les caméras AHD et d’autres installations vidéo. Les connecteurs à sertir BNC fournissent une connexion sécurisée au câble coaxial qui durera éternellement lorsqu’il est appliqué correctement.",
+          "meta_title": "Connecteur BNC mâle",
+          "meta_description": "Les connecteurs mâles BNC pour câble coaxial sont extrêmement populaires pour une utilisation par les installateurs de sécurité professionnels.",
+          "meta_keywords": "Connecteur BNC mâle, électronique, composant"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مقبس DC أنثى DC-005 يسمح بدمج مدخل تغذية مستمرة بسهولة في دوائرك الإلكترونية وعلب DIY وبطاقات التحكم والمعدات الصغيرة. يحتوي على ثلاث دبابيس، منها اتصال مبدل يمكنه فصل مصدر داخلي تلقائيا عند إدخال فيشة.\n\nالمواصفات:\n- النوع: مقبس تغذية DC أنثى\n- الموديل: DC-005\n- المقاس الشائع: 5.5 × 2.1 مم\n- عدد الدبابيس: 3\n- الجهد الاسمي: 30 فولط DC\n- التيار الاسمي: 0.5 أمبير\n- مقاومة الاتصال: 0.03 أوم أو أقل\n- مقاومة العزل: 100 ميغا أوم أو أكثر\n- الاختبار العازل: 500 فولط AC لمدة دقيقة واحدة\n- قوة الإدخال: 3 إلى 20 نيوتن\n- درجة حرارة الاستخدام: -40 درجة مئوية إلى +55 درجة مئوية\n- التركيب: لحام على دائرة مطبوعة أو أسلاك\n\nالاختبار على 500 فولط AC هو فقط اختبار عزل. يجب عدم استخدام المقبس كموصل للتيار الرئيسي.\n\nنقاط القوة:\n- توصيل وفصل سريعان للتغذية\n- اتصال مبدل مدمج\n- تركيب سهل على PCB أو في تركيب مخصص\n- مقاس مدمج للدمج داخل علبة\n- مناسب للتغذية المستمرة ذات الجهد المنخفض\n\nالاستخدامات الرئيسية:\n- بطاقات Arduino و ESP32 و Raspberry Pi\n- مصادر تغذية للدوائر الإلكترونية\n- علب تحكم ونماذج أولية\n- معدات صوتية ذات جهد منخفض\n- موجهات وشرائط LED وأجهزة صغيرة\n- مشاريع DIY وأنظمة مدمجة\n\nطريقة التوصيل: استخدم وضع الاستمرارية في جهاز قياس متعدد لتحديد الدبوس المركزي والأرضي الخارجي والاتصال المبدل. اختر قطبية تركيبك؛ القطبية الموجبة في الوسط شائعة لكن الموصل لا يفرضها. لحم الأسلاك على الدبابيس المقابلة، واعزل التوصيلات بعناية لتجنب القصر. أدخل الفيشة الذكر، ثم تحقق من الجهد والقطبية قبل توصيل دائرتك. لا تحدد الدبابيس أبدا من موقعها الفيزيائي فقط: تحقق منها بجهاز القياس المتعدد.",
+          "meta_description": "مقبس DC أنثى DC-005 ‏5.5 × 2.1 مم بثلاثة دبابيس، 30 فولط DC و 0.5 أمبير، لدوائرك الإلكترونية.",
+          "meta_keywords": "مقبس DC أنثى, DC-005, مقبس تغذية DC, ‏5.5 × 2.1 مم, Arduino ESP32",
+          "meta_title": "مقبس DC أنثى DC-005 – 5.5 × 2.1 مم",
+          "name": "مقبس DC أنثى DC-005 – 5.5 × 2.1 مم",
+          "short_description": "مقبس DC-005 أنثى 5.5 × 2.1 مم بثلاث دبابيس، لتغذية دوائرك ومعداتك الإلكترونية بسهولة."
+        },
+        "en": {
+          "description": "The DC-005 female DC socket lets you easily add a DC power input to your electronic circuits, DIY enclosures, control boards and small equipment. It has three pins, including a switched contact that can automatically disconnect an internal source when a plug is inserted.\n\nSpecifications:\n- Type: female DC power socket\n- Model: DC-005\n- Common size: 5.5 × 2.1 mm\n- Number of pins: 3\n- Rated voltage: 30 V DC\n- Rated current: 0.5 A\n- Contact resistance: 0.03 Ω or less\n- Insulation resistance: 100 MΩ or more\n- Dielectric test: 500 V AC for 1 minute\n- Insertion force: 3 to 20 N\n- Operating temperature: -40 °C to +55 °C\n- Mounting: solder on a printed circuit board or wires\n\nThe 500 V AC test is only an insulation test. The socket must not be used as a mains connector.\n\nStrong points:\n- Fast connection and disconnection of the power supply\n- Built-in switched contact\n- Easy installation on a PCB or in a custom assembly\n- Compact size for fitting inside an enclosure\n- Suited to low-voltage DC supplies\n\nMain applications:\n- Arduino, ESP32 and Raspberry Pi boards\n- Power supplies for electronic circuits\n- Control enclosures and prototypes\n- Low-voltage audio equipment\n- Routers, LED strips and small devices\n- DIY projects and embedded systems\n\nHow to wire it: use the continuity mode of a multimeter to identify the centre pin, the outer ground and the switched contact. Choose the polarity of your assembly; centre positive is common, but the connector does not impose it. Solder the wires to the matching pins and insulate the connections carefully to avoid short circuits. Insert the male plug, then check the voltage and polarity before connecting your circuit. Never identify the pins from their physical position alone: check them with a multimeter.",
+          "meta_description": "DC-005 female DC socket 5.5 × 2.1 mm, 3 pins, 30 V DC and 0.5 A, for your electronic circuits.",
+          "meta_keywords": "female DC socket, DC-005, DC power socket, 5.5 × 2.1 mm, Arduino ESP32",
+          "meta_title": "DC-005 Female DC Socket – 5.5 × 2.1 mm",
+          "name": "DC-005 Female DC Socket – 5.5 × 2.1 mm",
+          "short_description": "DC-005 female socket 5.5 × 2.1 mm with three pins, for easily powering your circuits and electronic equipment."
+        },
+        "fr": {
+          "description": "La prise DC femelle DC-005 permet d'intégrer facilement une entrée d'alimentation continue à vos circuits électroniques, boîtiers DIY, cartes de commande et petits équipements. Elle dispose de trois broches, dont un contact commuté pouvant déconnecter automatiquement une source interne lors de l'insertion d'une fiche.\n\nCaractéristiques techniques :\n- Type : prise d'alimentation DC femelle\n- Modèle : DC-005\n- Format courant : 5,5 × 2,1 mm\n- Nombre de broches : 3\n- Tension nominale : 30 V DC\n- Courant nominal : 0,5 A\n- Résistance de contact : 0,03 Ω ou moins\n- Résistance d'isolement : 100 MΩ ou plus\n- Test diélectrique : 500 V AC pendant 1 minute\n- Force d'insertion : 3 à 20 N\n- Température d'utilisation : -40 °C à +55 °C\n- Montage : soudure sur circuit imprimé ou fils\n\nLe test à 500 V AC correspond uniquement à un essai d'isolation. La prise ne doit pas être utilisée comme connecteur secteur.\n\nPoints forts :\n- Connexion et déconnexion rapides de l'alimentation\n- Contact commuté intégré\n- Installation facile sur PCB ou montage personnalisé\n- Format compact pour une intégration dans un boîtier\n- Adaptée aux alimentations continues basse tension\n\nApplications principales :\n- Cartes Arduino, ESP32 et Raspberry Pi\n- Alimentations pour circuits électroniques\n- Boîtiers de commande et prototypes\n- Équipements audio basse tension\n- Routeurs, rubans LED et petits appareils\n- Projets DIY et systèmes embarqués\n\nTutoriel de branchement : utilisez le mode continuité d'un multimètre pour identifier la broche centrale, la masse extérieure et le contact commuté. Choisissez la polarité de votre montage. Le centre positif est courant, mais il n'est pas imposé par le connecteur. Soudez les fils sur les broches correspondantes. Isolez soigneusement les connexions afin d'éviter les courts-circuits. Insérez la fiche mâle, puis contrôlez la tension et la polarité avant de connecter votre circuit. Ne déterminez jamais les broches uniquement d'après leur position physique : vérifiez-les à l'aide d'un multimètre.",
+          "meta_description": "Prise DC femelle DC-005 5,5 × 2,1 mm, 3 broches, 30 V DC et 0,5 A, pour vos circuits électroniques.",
+          "meta_keywords": "prise DC femelle, DC-005, prise d'alimentation DC, 5,5 × 2,1 mm, Arduino ESP32",
+          "meta_title": "Prise DC Femelle DC-005 – 5,5 × 2,1 mm",
+          "name": "Prise DC Femelle DC-005 – 5,5 × 2,1 mm",
+          "short_description": "Prise DC-005 femelle 5,5 × 2,1 mm à trois broches, conçue pour alimenter facilement vos circuits et équipements électroniques."
+        }
+      },
+      "microplanet_id": 3279,
+      "sku": "microplanet-3279"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "فيشة DC ذكر DC-005 مخصصة لصنع أو إصلاح كابلات تغذية الجهد المنخفض. مقاسها الشائع 5.5 × 2.1 مم يناسب العديد من الأجهزة الإلكترونية وبطاقات التطوير ومشاريع DIY.\n\nالمواصفات:\n- النوع: فيشة تغذية DC ذكر\n- الموديل: DC-005\n- أبعاد الموصل: 5.5 × 2.1 مم\n- التوصيل: أطراف لحام\n- عدد الاتصالات: 2\n- القطبية: تحدد أثناء التوصيل\n- الاستخدام: تغذية مستمرة ذات جهد منخفض\n- العلبة: حماية عازلة\n- التركيب: على كابل بموصلين\n\nنقاط القوة:\n- مثالية لصنع كابل تغذية مخصص\n- تسمح بإصلاح موصل تالف\n- مقاس مدمج وسهل التركيب\n- قابلة لإعادة الاستخدام أثناء الصيانة\n- متوافقة مع مقبس أنثى بنفس الأبعاد\n\nالاستخدامات الرئيسية:\n- كابلات لمحولات التيار DC\n- مشاريع Arduino و ESP32 و Raspberry Pi\n- شرائط ووحدات تحكم LED\n- كاميرات ومعدات إلكترونية صغيرة\n- علب تحكم\n- إصلاح تغذيات الجهد المنخفض\n\nطريقة التركيب: فك الغطاء العازل للموصل. مرر الكابل في الغطاء قبل اللحام. قشر حوالي 3 إلى 5 مم من كل موصل. حدد بجهاز القياس المتعدد الطرف المتصل بالاتصال المركزي والطرف المتصل بالجزء الخارجي. لحم الأسلاك حسب القطبية المطلوبة. تأكد من أن أي خيط نحاسي لا يسبب قصراً. أغلق الغطاء، ثم تحقق من جهد الخرج بجهاز القياس المتعدد. القطبية الموجبة في الوسط شائعة، لكن بعض الأجهزة تستخدم القطبية العكسية. تحقق دائما من الرمز المبين على الجهاز.",
+          "meta_description": "فيشة DC ذكر DC-005 ‏5.5 × 2.1 مم للحام، لصنع أو إصلاح كابل تغذية بجهد منخفض.",
+          "meta_keywords": "فيشة DC ذكر, DC-005, فيشة تغذية DC, ‏5.5 × 2.1 مم, كابل تغذية",
+          "meta_title": "فيشة DC ذكر DC-005 – 5.5 × 2.1 مم",
+          "name": "فيشة DC ذكر DC-005 – 5.5 × 2.1 مم",
+          "short_description": "فيشة DC-005 ذكر 5.5 × 2.1 مم للحام، مثالية لصنع أو إصلاح كابل تغذية بجهد منخفض."
+        },
+        "en": {
+          "description": "The DC-005 male DC plug is made for building or repairing low-voltage power cables. Its common 5.5 × 2.1 mm size suits many electronic devices, development boards and DIY projects.\n\nSpecifications:\n- Type: male DC power plug\n- Model: DC-005\n- Connector dimensions: 5.5 × 2.1 mm\n- Connection: solder terminals\n- Number of contacts: 2\n- Polarity: set during wiring\n- Use: low-voltage DC power\n- Housing: insulating protection\n- Mounting: on a two-conductor cable\n\nStrong points:\n- Ideal for building a custom power cable\n- Lets you repair a damaged connector\n- Compact size and easy to install\n- Reusable during maintenance work\n- Compatible with a female socket of the same size\n\nMain applications:\n- Cables for DC mains adapters\n- Arduino, ESP32 and Raspberry Pi projects\n- LED strips and controllers\n- Cameras and small electronic equipment\n- Control enclosures\n- Repairing low-voltage power supplies\n\nHow to fit it: unscrew the insulating cap of the connector. Pass the cable through the cap before soldering. Strip about 3 to 5 mm from each conductor. Use a multimeter to identify the terminal linked to the centre contact and the one linked to the outer part. Solder the wires to the polarity you want. Check that no copper strand creates a short circuit. Close the cap, then check the output voltage with a multimeter. Centre positive is a common convention, but some devices use reverse polarity. Always check the symbol shown on the equipment.",
+          "meta_description": "DC-005 male DC plug 5.5 × 2.1 mm for soldering, for building or repairing a low-voltage power cable.",
+          "meta_keywords": "male DC plug, DC-005, DC power plug, 5.5 × 2.1 mm, power cable",
+          "meta_title": "DC-005 Male DC Plug – 5.5 × 2.1 mm",
+          "name": "DC-005 Male DC Plug – 5.5 × 2.1 mm",
+          "short_description": "DC-005 male plug 5.5 × 2.1 mm for soldering, ideal for building or repairing a low-voltage power cable."
+        },
+        "fr": {
+          "description": "La fiche DC mâle DC-005 est destinée à la fabrication ou à la réparation de câbles d'alimentation basse tension. Son format courant 5,5 × 2,1 mm convient à de nombreux appareils électroniques, cartes de développement et projets DIY.\n\nCaractéristiques techniques :\n- Type : fiche d'alimentation DC mâle\n- Modèle : DC-005\n- Dimensions du connecteur : 5,5 × 2,1 mm\n- Connexion : bornes à souder\n- Nombre de contacts : 2\n- Polarité : définie lors du câblage\n- Utilisation : alimentation continue basse tension\n- Boîtier : protection isolante\n- Montage : sur câble à deux conducteurs\n\nPoints forts :\n- Idéale pour fabriquer un câble d'alimentation personnalisé\n- Permet de réparer un connecteur endommagé\n- Format compact et facile à installer\n- Réutilisable lors des opérations de maintenance\n- Compatible avec une prise femelle de même dimension\n\nApplications principales :\n- Câbles pour adaptateurs secteur DC\n- Projets Arduino, ESP32 et Raspberry Pi\n- Rubans et contrôleurs LED\n- Caméras et petits équipements électroniques\n- Boîtiers de commande\n- Réparation d'alimentations basse tension\n\nTutoriel de montage : dévissez le capot isolant du connecteur. Faites passer le câble dans le capot avant la soudure. Dénudez environ 3 à 5 mm de chaque conducteur. Identifiez à l'aide d'un multimètre la borne reliée au contact central et celle reliée à la partie extérieure. Soudez les fils selon la polarité souhaitée. Vérifiez qu'aucun brin de cuivre ne crée de court-circuit. Refermez le capot, puis contrôlez la tension de sortie avec un multimètre. Le centre positif est une convention fréquente, mais certains appareils utilisent la polarité inverse. Vérifiez toujours le symbole indiqué sur l'équipement.",
+          "meta_description": "Fiche DC mâle DC-005 5,5 × 2,1 mm à souder, pour fabriquer ou réparer un câble d'alimentation basse tension.",
+          "meta_keywords": "fiche DC mâle, DC-005, fiche d'alimentation DC, 5,5 × 2,1 mm, câble d'alimentation",
+          "meta_title": "Fiche DC Mâle DC-005 – 5,5 × 2,1 mm",
+          "name": "Fiche DC Mâle DC-005 – 5,5 × 2,1 mm",
+          "short_description": "Fiche DC-005 mâle 5,5 × 2,1 mm à souder, idéale pour fabriquer ou réparer un câble d'alimentation basse tension."
+        }
+      },
+      "microplanet_id": 3280,
+      "sku": "microplanet-3280"
+    },
+    {
+      "sku": "microplanet-6208",
+      "microplanet_id": 6208,
+      "locales": {
+        "ar": {
+          "name": "موصل USB أنثى من النوع A بأربع دبابيس",
+          "short_description": "موصل USB أنثى من النوع A، بأربع دبابيس، يمكن استخدامه لتغذية USB أو للاتصال عبر USB.",
+          "description": "موصل USB أنثى من النوع A.\n\nموصل USB أنثى من النوع A، بأربع دبابيس، يمكن استخدامه لتغذية USB أو للاتصال عبر USB.",
+          "meta_title": "موصل USB أنثى من النوع A بأربع دبابيس",
+          "meta_description": "موصل USB أنثى من النوع A، بأربع دبابيس، يمكن استخدامه لتغذية USB أو للاتصال عبر USB.",
+          "meta_keywords": "موصل USB أنثى من النوع A بأربع دبابيس, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "USB Female Type A Connector, 4 Pins",
+          "short_description": "USB female Type A connector, 4 pins, it can be used for USB power or communication.",
+          "description": "USB female Type A connector.\n\nUSB female Type A connector, 4 pins, it can be used for USB power or communication.",
+          "meta_title": "USB Female Type A Connector, 4 Pins",
+          "meta_description": "USB female Type A connector, 4 pins, it can be used for USB power or communication.",
+          "meta_keywords": "USB Female Type A Connector, 4 Pins, electronics, component"
+        },
+        "fr": {
+          "name": "Connecteur USB femelle type A 4 broches",
+          "short_description": "Connecteur USB femelle type A, 4 broches, il peut être utilisé pour l’alimentation ou la communication USB.",
+          "description": "Connecteur USB femelle type A.\n\nConnecteur USB femelle type A, 4 broches, il peut être utilisé pour l’alimentation ou la communication USB.",
+          "meta_title": "Connecteur USB femelle type A 4 broches",
+          "meta_description": "Connecteur USB femelle type A, 4 broches, il peut être utilisé pour l’alimentation ou la communication USB.",
+          "meta_keywords": "Connecteur USB femelle type A 4 broches, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-21113",
+      "microplanet_id": 21113,
+      "locales": {
+        "ar": {
+          "name": "موصل بطاقة SIM بستة دبابيس",
+          "short_description": "موصل PCB بستة دبابيس لدمج بطاقة SIM في وحدات GSM وLTE وأنظمة القياس عن بعد والمشاريع الإلكترونية المتصلة.",
+          "description": "موصل بطاقة SIM بستة دبابيس، للدمج في وحدات GSM وإنترنت الأشياء.\n\nيتيح هذا الموصل لبطاقة SIM بستة دبابيس دمج بطاقة SIM في لوحة إلكترونية أو مودم GSM/LTE أو جهاز اتصالات. تضمن ملامساته الربط بين بطاقة SIM والواجهة المخصصة لوحدة الهاتف الخلوي. مدمج ومصمم للتركيب على PCB، ويناسب أنظمة القياس عن بعد وأجهزة الإنذار المتصلة وأجهزة التتبع والأتمتة والمشاريع الأخرى التي تحتاج اتصالًا محمولًا.\n\nالمواصفات الرئيسية:\n- النوع: موصل أو قارئ ميكانيكي لبطاقة SIM\n- عدد الملامسات: 6\n- التركيب: على لوحة الدوائر المطبوعة\n- الواجهة الكهربائية: متوافقة مع إشارات SIM ISO/IEC 7816\n- تغذية البطاقة: يوفرها مودم GSM/LTE\n- وظيفة مودم مدمجة: لا\n- تحويل مستوى مدمج: لا\n- حماية ESD مدمجة: غير محددة\n- كشف البطاقة: غير محدد\n- بطاقة SIM مشمولة: لا\n\nيجب التحقق من الصيغة الفيزيائية لبطاقة SIM من أبعاد الموصل وشكله. عدد الدبابيس وحده لا يحدد ما إذا كان يقبل Mini-SIM أو Micro-SIM أو Nano-SIM.\n\nوظائف دبابيس SIM الستة: تستخدم واجهة SIM القياسية عادة الدبابيس التالية، C1 VCC لتغذية بطاقة SIM، وC2 RST لإعادة الضبط، وC3 CLK لإشارة الساعة، وC5 GND للأرض، وC6 VPP لجهد البرمجة القديم، وغالبًا غير مستخدم، وC7 I/O للاتصال التسلسلي ثنائي الاتجاه. الدبابيس C4 وC8 لبطاقة SIM القياسية غير مستخدمة عادة، وهذا يفسر وجود ستة اتصالات وظيفية.\n\nمبدأ العمل: الموصل نفسه لا يقرأ معلومات بطاقة SIM. إنه يوفر فقط التلامس الميكانيكي والكهربائي بين البطاقة ودائرة متوافقة. يوفر مودم GSM أو LTE الجهد المناسب لبطاقة SIM، ويولد إشارة الساعة، ويعيد ضبط البطاقة، ويتواصل معها عبر خط I/O، ثم يستخدم معلوماتها للوصول إلى الشبكة المحمولة. لا يمكن لـ Arduino وحده استغلال بطاقة SIM مباشرة دون مودم أو واجهة SIM متوافقة.\n\nالدمج: تحقق من أن صيغة البطاقة تطابق الموصل، واطلع على ورقة بيانات مودم GSM أو LTE، وحدد الدبابيس الستة للحامل بمقياس متعدد، وصِل VCC بمخرج SIM_VCC للمودم، وRST بـ SIM_RST، وCLK بـ SIM_CLK، وI/O بـ SIM_DATA أو SIM_IO، وGND بأرض المودم. اترك VPP غير موصول إذا كانت وثائق المودم لا تطلب أي ربط. أضف حماية ESD مناسبة قرب الموصل. أدخل البطاقة أو أخرجها فقط عندما تكون الدائرة مغلقة. تحقق من اتجاهها قبل أول تشغيل. أبقِ مسارات SIM قصيرة وبعيدة عن الهوائيات ومحولات التقطيع والمحركات ومصادر التشويش الأخرى.\n\nالجهد والمستويات المنطقية: تعمل بطاقات SIM الحديثة عادة بجهد يحدده المودم، غالبًا 1.8 فولط أو 3 فولط. لا توصل VCC مباشرة بـ 5 فولط لـ Arduino. لا تطبق مستويات منطقية 5 فولط مباشرة على خطوط RST أو CLK أو I/O. استخدم حصريًا مخرجات SIM المخصصة للمودم. تحقق من الجهد المقبول للبطاقة والمودم. الجهد الخاطئ قد يتلف بطاقة SIM فورًا.",
+          "meta_title": "موصل بطاقة SIM بستة دبابيس",
+          "meta_description": "موصل PCB بستة دبابيس لدمج بطاقة SIM في وحدات GSM وLTE وأنظمة القياس عن بعد والمشاريع الإلكترونية المتصلة.",
+          "meta_keywords": "موصل بطاقة SIM بستة دبابيس, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "6-Pin SIM Card Connector",
+          "short_description": "6-pin PCB connector to integrate a SIM card into GSM, LTE modules, telemetry systems and connected electronic projects.",
+          "description": "6-pin SIM card connector, integration into GSM and IoT modules.\n\nThis 6-pin SIM card connector lets you integrate a SIM card into an electronic board, a GSM/LTE modem or communication equipment. Its contacts provide the link between the SIM card and the dedicated interface of the cellular module. Compact and designed for PCB mounting, it suits telemetry systems, connected alarms, trackers, automation and other projects needing mobile communication.\n\nMain specifications:\n- Type: mechanical connector or reader for SIM card\n- Number of contacts: 6\n- Mounting: on printed circuit board\n- Electrical interface: compatible with SIM signals ISO/IEC 7816\n- Card power: supplied by the GSM/LTE module\n- Built-in modem function: no\n- Built-in level conversion: no\n- Built-in ESD protection: not specified\n- Card detection: not specified\n- SIM card included: no\n\nThe physical format of the SIM card must be checked from the dimensions and shape of the connector. The number of pins alone does not determine whether it accepts a Mini-SIM, Micro-SIM or Nano-SIM.\n\nFunctions of the six SIM contacts: a standard SIM interface generally uses the following contacts, C1 VCC for SIM card power, C2 RST for reset, C3 CLK for the clock signal, C5 GND for ground, C6 VPP for the old programming voltage, often unused, and C7 I/O for two-way serial communication. Contacts C4 and C8 of a standard SIM card are generally not used, which explains the presence of six functional connections.\n\nHow it works: the connector does not itself read the SIM card information. It only provides the mechanical and electrical contact between the card and a compatible circuit. The GSM or LTE module supplies the voltage suited to the SIM card, generates the clock signal, resets the card, communicates with it via the I/O line, then uses its information to access the mobile network. An Arduino alone cannot use the SIM card directly without a compatible modem or SIM interface.\n\nIntegration: check that the card format matches the connector, consult the datasheet of the GSM or LTE module, identify the six contacts of the holder with a multimeter, connect VCC to the SIM_VCC output of the modem, RST to SIM_RST, CLK to SIM_CLK, I/O to SIM_DATA or SIM_IO, and GND to the module ground. Leave VPP unconnected if the modem documentation asks for no connection. Add suitable ESD protection near the connector. Insert or remove the card only when the circuit is off. Check its orientation before first power-up. Keep the SIM tracks short and away from antennas, switching converters, motors and other sources of interference.\n\nVoltage and logic levels: modern SIM cards generally work with a voltage set by the modem, often 1.8 V or 3 V. Do not connect VCC directly to the 5 V of an Arduino. Do not apply 5 V logic levels directly to the RST, CLK or I/O lines. Use only the dedicated SIM outputs of the modem. Check the voltage accepted by the card and the module. A wrong voltage can damage the SIM card immediately.",
+          "meta_title": "6-Pin SIM Card Connector",
+          "meta_description": "6-pin PCB connector to integrate a SIM card into GSM, LTE modules, telemetry systems and connected electronic projects.",
+          "meta_keywords": "6-Pin SIM Card Connector, electronics, component"
+        },
+        "fr": {
+          "name": "Connecteur pour carte SIM 6 broches",
+          "short_description": "Connecteur PCB à 6 broches pour intégrer une carte SIM aux modules GSM, LTE, systèmes de télémétrie et projets électroniques connectés.",
+          "description": "Connecteur pour carte SIM 6 broches, intégration dans les modules GSM et IoT.\n\nCe connecteur pour carte SIM à 6 broches permet d’intégrer une carte SIM à une carte électronique, un modem GSM/LTE ou un équipement de communication. Ses contacts assurent la liaison entre la carte SIM et l’interface dédiée du module cellulaire. Compact et conçu pour le montage sur PCB, il convient aux systèmes de télémétrie, aux alarmes connectées, aux traceurs, aux automatismes et aux autres projets qui nécessitent une communication mobile. C’est l’élément idéal pour l’alimentation d’un module GSM ou pour l’intégration d’une carte SIM dans un équipement.\n\nCaractéristiques principales :\n- Type : connecteur ou lecteur mécanique pour carte SIM\n- Nombre de contacts : 6\n- Montage : sur circuit imprimé\n- Interface électrique : compatible avec les signaux SIM ISO/IEC 7816\n- Alimentation de la carte : fournie par le module GSM/LTE\n- Fonction modem intégrée : non\n- Conversion de niveau intégrée : non\n- Protection ESD intégrée : non spécifiée\n- Détection de carte : non spécifiée\n- Carte SIM incluse : non\n\nLe format physique de la carte SIM doit être vérifié à partir des dimensions et de la forme du connecteur. Le nombre de broches ne permet pas, à lui seul, de déterminer s’il accepte une Mini-SIM, une Micro-SIM ou une Nano-SIM.\n\nFonctions des six contacts SIM : une interface SIM standard utilise généralement les contacts suivants, C1 VCC pour l’alimentation de la carte SIM, C2 RST pour la réinitialisation, C3 CLK pour le signal d’horloge, C5 GND pour la masse, C6 VPP pour l’ancienne tension de programmation, souvent inutilisée, et C7 I/O pour la communication série bidirectionnelle. Les contacts C4 et C8 d’une carte SIM standard ne sont généralement pas utilisés, ce qui explique la présence de six connexions fonctionnelles.\n\nPrincipe de fonctionnement : le connecteur ne lit pas lui-même les informations de la carte SIM. Il assure uniquement le contact mécanique et électrique entre la carte et un circuit compatible. Le module GSM ou LTE fournit la tension adaptée à la carte SIM, génère le signal d’horloge, réinitialise la carte, communique avec elle par la ligne I/O, puis utilise ses informations pour accéder au réseau mobile. Un Arduino seul ne peut pas exploiter directement la carte SIM sans modem ou interface SIM compatible.\n\nIntégration : vérifiez que le format de la carte correspond au connecteur, consultez la fiche technique du module GSM ou LTE, identifiez les six contacts du support avec un multimètre, reliez VCC à la sortie SIM_VCC du modem, RST à SIM_RST, CLK à SIM_CLK, I/O à SIM_DATA ou SIM_IO, et GND à la masse du module. Laissez VPP non connecté si la documentation du modem ne demande aucune liaison. Ajoutez une protection ESD adaptée près du connecteur. Insérez ou retirez la carte uniquement lorsque le circuit est hors tension. Vérifiez son orientation avant la première mise sous tension. Gardez les pistes SIM courtes et éloignées des antennes, des convertisseurs à découpage, des moteurs et des autres sources de perturbations.\n\nTension et niveaux logiques : les cartes SIM modernes fonctionnent généralement avec une tension prévue par le modem, souvent 1,8 V ou 3 V. Ne connectez pas VCC directement au 5 V d’un Arduino. N’appliquez pas directement des niveaux logiques 5 V aux lignes RST, CLK ou I/O. Utilisez exclusivement les sorties SIM dédiées du modem. Vérifiez la tension acceptée par la carte et le module. Une mauvaise tension peut endommager immédiatement la carte SIM.",
+          "meta_title": "Connecteur pour carte SIM 6 broches",
+          "meta_description": "Connecteur PCB à 6 broches pour intégrer une carte SIM aux modules GSM, LTE, systèmes de télémétrie et projets électroniques connectés.",
+          "meta_keywords": "Connecteur pour carte SIM 6 broches, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-21134",
+      "microplanet_id": 21134,
+      "locales": {
+        "ar": {
+          "name": "محول فيشة AC ذكر من US إلى EU",
+          "short_description": "محول فيشة AC ذكر من US إلى EU.",
+          "description": "محول فيشة AC ذكر من US إلى EU.\n\nمحول فيشة AC ذكر من US إلى EU، لتكييف فيشة أمريكية مع مقبس أوروبي.",
+          "meta_title": "محول فيشة AC ذكر من US إلى EU",
+          "meta_description": "محول فيشة AC ذكر من US إلى EU.",
+          "meta_keywords": "محول فيشة AC ذكر من US إلى EU, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "US to EU AC Male Plug Adapter",
+          "short_description": "US to EU AC male plug adapter.",
+          "description": "US to EU AC male plug adapter.\n\nUS to EU AC male plug adapter, to adapt an American plug to a European socket.",
+          "meta_title": "US to EU AC Male Plug Adapter",
+          "meta_description": "US to EU AC male plug adapter.",
+          "meta_keywords": "US to EU AC Male Plug Adapter, electronics, component"
+        },
+        "fr": {
+          "name": "Convertisseur prise AC mâle US vers EU",
+          "short_description": "Convertisseur de prise AC mâle de US vers EU.",
+          "description": "Convertisseur prise AC mâle US vers EU.\n\nConvertisseur de prise AC mâle de US vers EU, pour adapter une fiche américaine à une prise européenne.",
+          "meta_title": "Convertisseur prise AC mâle US vers EU",
+          "meta_description": "Convertisseur de prise AC mâle de US vers EU.",
+          "meta_keywords": "Convertisseur prise AC mâle US vers EU, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-33611",
+      "microplanet_id": 33611,
+      "locales": {
+        "ar": {
+          "name": "مقبس تغذية AC بجهد 220 فولط مع مفتاح ومصهر",
+          "short_description": "مقبس تغذية ذكر AC بجهد 220 فولط مع مفتاح مدمج وحامل مصهر.",
+          "description": "مقبس تغذية AC بجهد 220 فولط مع مفتاح ومصهر.\n\nمقبس تغذية ذكر AC بجهد 220 فولط مع مفتاح مدمج وحامل مصهر. يحتوي على مقبس مصهر مدمج، دون مصهر مشمول، ومفتاح قلاب. مثالي للاستخدام في مشاريعك الخاصة، ويُستخدم على نطاق واسع في معدات المختبرات والأجهزة الطبية ومعدات اللياقة البدنية وأجهزة الأتمتة الصناعية. مزاياه سهولة التركيب وجمالية عالية، مما يزيد الجمالية العامة للتصميم.\n\nالمواصفات:\n- أقصى جهد: 250 فولط\n- تيار الموصل: 10 أمبير\n- تيار المفتاح: 6 أمبير 250 فولط AC / 10 أمبير 125 فولط AC",
+          "meta_title": "مقبس تغذية AC بجهد 220 فولط مع مفتاح ومصهر",
+          "meta_description": "مقبس تغذية ذكر AC بجهد 220 فولط مع مفتاح مدمج وحامل مصهر.",
+          "meta_keywords": "مقبس تغذية AC بجهد 220 فولط مع مفتاح ومصهر, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "AC 220 V Power Socket with Switch and Fuse",
+          "short_description": "AC 220 V male power socket with built-in switch and fuse holder.",
+          "description": "AC 220 V power socket with switch and fuse.\n\nAC 220 V male power socket with built-in switch and fuse holder. It has a built-in fuse socket, no fuse included, and a rocker switch. It is perfect for use in your own projects, and widely used in laboratory equipment, medical devices, fitness equipment and industrial automation devices. Its advantages are easy installation and high aesthetics, which increase the overall aesthetics of the design.\n\nSpecifications:\n- Maximum voltage: 250 V\n- Connector current: 10 A\n- Switch current: 6 A 250 V AC / 10 A 125 VAC",
+          "meta_title": "AC 220 V Power Socket with Switch and Fuse",
+          "meta_description": "AC 220 V male power socket with built-in switch and fuse holder.",
+          "meta_keywords": "AC 220 V Power Socket with Switch and Fuse, electronics, component"
+        },
+        "fr": {
+          "name": "Prise d’alimentation AC 220 V avec interrupteur et fusible",
+          "short_description": "Prise d’alimentation mâle AC 220 V avec interrupteur intégré et porte-fusible.",
+          "description": "Prise d’alimentation AC 220 V avec interrupteur et fusible.\n\nPrise d’alimentation mâle AC 220 V avec interrupteur intégré et porte-fusible. Elle possède une prise de fusible intégrée, sans fusible inclus, et un interrupteur à bascule. Elle est parfaite pour une utilisation dans vos propres projets, et largement utilisée dans les équipements de laboratoire, les appareils médicaux, les équipements de fitness et les appareils d’automatisation industrielle. Ses avantages sont une installation facile et une esthétique élevée, ce qui augmente l’esthétique globale de la conception.\n\nCaractéristiques :\n- Tension maximale : 250 V\n- Courant du connecteur : 10 A\n- Courant de l’interrupteur : 6 A 250 V AC / 10 A 125 VAC",
+          "meta_title": "Prise d’alimentation AC 220 V avec interrupteur et fusible",
+          "meta_description": "Prise d’alimentation mâle AC 220 V avec interrupteur intégré et porte-fusible.",
+          "meta_keywords": "Prise d’alimentation AC 220 V avec interrupteur et fusible, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-6508",
+      "microplanet_id": 6508,
+      "locales": {
+        "ar": {
+          "name": "مفتاح نهاية شوط مع ذراع بكرة بتيار 16 أمبير وجهد 250 فولط",
+          "short_description": "مفتاح نهاية شوط مع ذراع بكرة بتيار 16 أمبير وجهد 250 فولط، بثلاث دبابيس: مشترك، وملامس مفتوح عادة، وملامس مغلق عادة.",
+          "description": "مفتاح نهاية شوط مع ذراع بكرة بتيار 16 أمبير وجهد 250 فولط.\n\nمفتاح نهاية شوط مع ذراع بكرة بتيار 16 أمبير وجهد 250 فولط، بثلاث دبابيس: مشترك، وملامس مفتوح عادة، وملامس مغلق عادة.\n\nالمواصفات:\n- الحمل الاسمي: AC250 فولط 16 أمبير\n- مقاومة الجهد: AC 1000 فولط / دقيقة\n- مقاومة التلامس: 0.025 أوم كحد أقصى\n- الأبعاد: 28 × 16 × 9 مم\n- مقاومة العزل: 100 ميغا أوم كحد أدنى\n- العمر الكهربائي: 100000 دورة\n- العمر الميكانيكي: 20000000 دورة\n- مقاومة العزل الأولية، عند 500 فولط DC: 100 ملي أوم كحد أدنى\n- درجة الحرارة المحيطة: -25 إلى +85\n- تردد التشغيل: ميكانيكي 60 مرة / دقيقة، كهربائي 25 مرة / دقيقة\n- سرعة التشغيل: 0.01 مم - 1 م / ثانية\n\nتناقض محفوظ كما هو في المصدر: مقاومة العزل مذكورة في آن واحد بـ 100 ميغا أوم كحد أدنى وبـ 100 ملي أوم كحد أدنى.",
+          "meta_title": "مفتاح نهاية شوط مع ذراع بكرة بتيار 16 أمبير وجهد 250 فولط",
+          "meta_description": "مفتاح نهاية شوط مع ذراع بكرة بتيار 16 أمبير وجهد 250 فولط، بثلاث دبابيس: مشترك، وملامس مفتوح عادة، وملامس مغلق عادة.",
+          "meta_keywords": "مفتاح نهاية شوط مع ذراع بكرة بتيار 16 أمبير وجهد 250 فولط, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "Limit Switch with Roller Lever, 16 A 250 V",
+          "short_description": "Limit switch with roller lever, 16 A 250 V, 3 pins: common, normally open contact, normally closed contact.",
+          "description": "Limit switch with roller lever, 16 A 250 V.\n\nLimit switch with roller lever, 16 A 250 V, 3 pins: common, normally open contact, normally closed contact.\n\nSpecifications:\n- Rated load: AC250 V 16 A\n- Voltage resistance: AC 1000 V / min\n- Contact resistance: 0.025 Ω maximum\n- Dimensions: 28 x 16 x 9 mm\n- Insulation resistance: 100 MΩ minimum\n- Electrical lifetime: 100,000 cycles\n- Mechanical lifetime: 20,000,000 cycles\n- Initial insulation resistance, at 500 V DC: 100 mΩ minimum\n- Ambient temperature: -25 to +85\n- Operating frequency: mechanical 60 times / min, electrical 25 times / min\n- Operating speed: 0.01 mm - 1 m / s\n\nContradiction kept exactly as in the source: the insulation resistance is stated both as 100 MΩ minimum and as 100 mΩ minimum.",
+          "meta_title": "Limit Switch with Roller Lever, 16 A 250 V",
+          "meta_description": "Limit switch with roller lever, 16 A 250 V, 3 pins: common, normally open contact, normally closed contact.",
+          "meta_keywords": "Limit Switch with Roller Lever, 16 A 250 V, electronics, component"
+        },
+        "fr": {
+          "name": "Interrupteur fin de course avec levier à galet 16 A 250 V",
+          "short_description": "Interrupteur de fin de course avec levier à galet 16 A 250 V, 3 broches : commun, contact normalement ouvert, contact normalement fermé.",
+          "description": "Interrupteur fin de course avec levier à galet 16 A 250 V.\n\nInterrupteur de fin de course avec levier à galet 16 A 250 V, 3 broches : commun, contact normalement ouvert, contact normalement fermé.\n\nCaractéristiques :\n- Charge nominale : AC250 V 16 A\n- Résistance de tension : AC 1000 V / min\n- Résistance de contact : 0,025 Ω maximum\n- Dimensions : 28 x 16 x 9 mm\n- Résistance d’isolement : 100 MΩ minimum\n- Durée de vie électrique : 100 000 cycles\n- Durée de vie mécanique : 20 000 000 cycles\n- Résistance d’isolation initiale, à 500 V cc : 100 mΩ minimum\n- Température ambiante : -25 à +85\n- Fréquence de fonctionnement : mécanique 60 fois / min, électrique 25 fois / min\n- Vitesse de fonctionnement : 0.01 mm - 1 m / s\n\nContradiction gardée telle quelle dans la source : la résistance d’isolement est indiquée à la fois à 100 MΩ minimum et à 100 mΩ minimum, et la résistance de contact est écrite à la fois 0,025 Ω et sans limite dans d’autres lignes.",
+          "meta_title": "Interrupteur fin de course avec levier à galet 16 A 250 V",
+          "meta_description": "Interrupteur de fin de course avec levier à galet 16 A 250 V, 3 broches : commun, contact normalement ouvert, contact normalement fermé.",
+          "meta_keywords": "Interrupteur fin de course avec levier à galet 16 A 250 V, électronique, composant"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "زر ضغط PBS-110 بتيار 1 أمبير لتشغيل مشاريعك الصغيرة أو لإضافة مدخل مستخدم إضافي.\n\nزر ضغط PBS-110 بدبوسين واتصال مفتوح عادة (N.O)، يتيح لك تشغيل مشاريعك الصغيرة أو استقبال مدخل مستخدم إضافي بضغطة بسيطة.\n\nالمواصفات:\n- الحمل الاسمي: تيار متردد 250 فولط، 1 أمبير\n- مقاومة التلامس: 0.05 أوم كحد أقصى\n- الأبعاد: 25 × 9 مم\n- العمر الافتراضي: 10,000 دورة",
+          "meta_description": "زر ضغط PBS-110 بدبوسين، اتصال مفتوح عادة، تيار متردد 250 فولط 1 أمبير، أبعاد 25 × 9 مم.",
+          "meta_keywords": "زر ضغط PBS-110, زر ضغط, مفتاح ضغط, اتصال مفتوح عادة, مشاريع إلكترونية",
+          "meta_title": "زر ضغط PBS-110 1A",
+          "name": "زر ضغط PBS-110 1A",
+          "short_description": "زر ضغط PBS-110 بدبوسين واتصال مفتوح عادة لتشغيل مشاريعك الصغيرة أو لإضافة مدخل مستخدم."
+        },
+        "en": {
+          "description": "PBS-110 push button, 1 A, for switching on your small projects or adding an extra user input.\n\nThe PBS-110 push button has 2 pins and a normally open contact. It lets you power your small projects or receive an extra user input with a simple press.\n\nSpecifications:\n- Rated load: AC 250 V, 1 A\n- Contact resistance: 0.05 ohm maximum\n- Dimensions: 25 x 9 mm\n- Service life: 10,000 cycles",
+          "meta_description": "PBS-110 push button, 2 pins, normally open contact, AC 250 V 1 A, dimensions 25 x 9 mm.",
+          "meta_keywords": "PBS-110 push button, push button, normally open contact, 1 A switch, electronic projects",
+          "meta_title": "PBS-110 Push Button 1A",
+          "name": "PBS-110 Push Button 1A",
+          "short_description": "PBS-110 push button with 2 pins and a normally open contact, for switching on small projects or adding a user input."
+        },
+        "fr": {
+          "description": "Bouton poussoir PBS-110 1 A pour mettre sous tension vos petits projets ou ajouter une entrée utilisateur supplémentaire.\n\nLe bouton poussoir PBS-110 à 2 broches, contact normalement ouvert, vous permet de mettre sous tension vos petits projets ou tout simplement de recevoir une entrée utilisateur supplémentaire, d'une simple pression.\n\nCaractéristiques :\n- Charge nominale : AC 250 V, 1 A\n- Résistance de contact : 0,05 ohm maximum\n- Dimensions : 25 x 9 mm\n- Durée de vie : 10 000 cycles",
+          "meta_description": "Bouton poussoir PBS-110 à 2 broches, contact normalement ouvert, AC 250 V 1 A, dimensions 25 x 9 mm.",
+          "meta_keywords": "bouton poussoir PBS-110, bouton poussoir, contact normalement ouvert, interrupteur 1 A, projets électroniques",
+          "meta_title": "Bouton Poussoir PBS-110 1A",
+          "name": "Bouton Poussoir PBS-110 1A",
+          "short_description": "Bouton poussoir PBS-110 à 2 broches, contact normalement ouvert, pour mettre sous tension vos petits projets ou ajouter une entrée utilisateur."
+        }
+      },
+      "microplanet_id": 3307,
+      "sku": "microplanet-3307"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مفتاح تبديل ON/OFF من نوع G130 KCD1-101 بتيار 6 أمبير لتشغيل وإيقاف أجهزتك ومشاريعك.\n\nالمفتاح G130 KCD1-101 هو مفتاح تبديل أحادي القطب ذاتي التثبيت (ON/OFF)، مصمم لتبديل التيارات حتى 6 أمبير تحت 250 فولط تيار متردد. يركب في لوحة عبر فتحة قياسية 21 × 15 مم، ودبابيسه من النحاس المطلي بالنيكل توفر توصيلا ممتازا ومقاومة للتآكل.\n\nالمواصفات:\n- النوع: SPST (قطب واحد، وضعان ON/OFF)\n- التيار الاسمي: 6 أمبير عند 250 فولط تيار متردد (10 أمبير عند 125 فولط تيار متردد)\n- مادة الهيكل: بلاستيك صلب أسود\n- الدبابيس: نحاس مطلي بالقصدير أو نحاس مطلي بالنيكل\n- قوة التبديل: حوالي 3 نيوتن\n- العمر الميكانيكي: أكثر من 50,000 دورة\n- درجة حرارة التشغيل: من -20 درجة مئوية إلى +85 درجة مئوية\n- أبعاد الهيكل: حوالي 25 × 13 × 20 مم (طول × عرض × ارتفاع)\n- فتحة اللوحة: 21 × 15 مم\n- التثبيت: مشابك خلفية مدمجة\n\nالاستخدامات المعتادة:\n- التشغيل والإيقاف الرئيسي على مزودات الطاقة ووحدات التغذية\n- لوحات التحكم ولوحات التوزيع\n- التحكم في المراوح أو المضخات أو المحركات الصغيرة\n- مشاريع DIY (أردوينو، راسبيري باي) التي تحتاج مفتاحا متينا\n- الخزائن الكهربائية والمعدات الصناعية",
+          "meta_description": "مفتاح تبديل ON/OFF من نوع G130 KCD1-101، ‏6 أمبير عند 250 فولط تيار متردد، فتحة لوحة 21 × 15 مم.",
+          "meta_keywords": "مفتاح G130 KCD1-101, مفتاح ON OFF, مفتاح تبديل, مفتاح لوحة, 6 أمبير",
+          "meta_title": "مفتاح ON/OFF من نوع G130 KCD1-101 6A",
+          "name": "مفتاح ON/OFF من نوع G130 KCD1-101 6A",
+          "short_description": "مفتاح تبديل أحادي القطب ذاتي التثبيت G130 KCD1-101 (ON/OFF) لتبديل التيارات حتى 6 أمبير تحت 250 فولط تيار متردد."
+        },
+        "en": {
+          "description": "G130 KCD1-101 ON/OFF rocker switch, 6 A, for switching your equipment and projects on and off.\n\nThe G130 KCD1-101 is a self-latching single-pole rocker switch (ON/OFF), designed to switch currents up to 6 A at 250 V AC. It fits into a panel through a standard 21 x 15 mm cutout, and its nickel-plated brass pins offer excellent conductivity and corrosion resistance.\n\nSpecifications:\n- Type: SPST (1 pole, 2 positions ON/OFF)\n- Rated current: 6 A at 250 V AC (10 A at 125 V AC)\n- Housing material: black thermoset plastic\n- Pins: tinned copper or nickel-plated brass\n- Switching force: about 3 N\n- Mechanical life: more than 50,000 cycles\n- Operating temperature: -20 °C to +85 °C\n- Housing dimensions: about 25 x 13 x 20 mm (L x W x H)\n- Panel cutout: 21 x 15 mm\n- Fixing: integrated rear clips\n\nTypical applications:\n- Main on/off switching on power supplies and mains units\n- Control panels and distribution boards\n- Control of fans, pumps or small motors\n- DIY projects (Arduino, Raspberry Pi) needing a robust switch\n- Electrical cabinets and industrial equipment",
+          "meta_description": "G130 KCD1-101 ON/OFF rocker switch, 6 A at 250 V AC, panel cutout 21 x 15 mm.",
+          "meta_keywords": "G130 KCD1-101 switch, ON OFF switch, rocker switch, panel switch, 6 A switch",
+          "meta_title": "G130 KCD1-101 ON/OFF Switch 6A",
+          "name": "G130 KCD1-101 ON/OFF Switch 6A",
+          "short_description": "G130 KCD1-101 self-latching single-pole rocker switch (ON/OFF) for switching currents up to 6 A at 250 V AC."
+        },
+        "fr": {
+          "description": "Interrupteur ON/OFF G130 KCD1-101 6 A pour allumer et éteindre vos équipements et vos projets.\n\nLe G130 KCD1-101 est un interrupteur unipolaire à bascule auto-maintenu (ON/OFF), conçu pour commuter des courants jusqu'à 6 A sous 250 V AC. Il s'intègre dans un panneau via une découpe standard de 21 x 15 mm et dispose de broches en laiton nickelé offrant une excellente conductivité et résistance à la corrosion.\n\nCaractéristiques techniques :\n- Type : SPST (1 pôle, 2 positions ON/OFF)\n- Courant nominal : 6 A à 250 V AC (10 A à 125 V AC)\n- Matériau du boîtier : plastique thermodurci noir\n- Broches : cuivre étamé ou laiton nickelé\n- Force de commutation : environ 3 N\n- Durée de vie mécanique : plus de 50 000 cycles\n- Température de service : de -20 °C à +85 °C\n- Dimensions du boîtier : environ 25 x 13 x 20 mm (L x l x H)\n- Découpe panneau : 21 x 15 mm\n- Fixation : clips arrière intégrés\n\nApplications typiques :\n- Marche et arrêt principal sur alimentations et blocs secteur\n- Panneaux de commande et tableaux de distribution\n- Commande de ventilateurs, de pompes ou de petits moteurs\n- Projets DIY (Arduino, Raspberry Pi) nécessitant un interrupteur robuste\n- Armoires électriques et équipements industriels",
+          "meta_description": "Interrupteur ON/OFF G130 KCD1-101, 6 A à 250 V AC, découpe panneau 21 x 15 mm.",
+          "meta_keywords": "interrupteur G130 KCD1-101, interrupteur ON OFF, interrupteur à bascule, interrupteur panneau, interrupteur 6 A",
+          "meta_title": "Interrupteur ON/OFF G130 KCD1-101 6A",
+          "name": "Interrupteur ON/OFF G130 KCD1-101 6A",
+          "short_description": "Interrupteur unipolaire à bascule auto-maintenu G130 KCD1-101 (ON/OFF), conçu pour commuter des courants jusqu'à 6 A sous 250 V AC."
+        }
+      },
+      "microplanet_id": 3312,
+      "sku": "microplanet-3312"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مفتاح تبديل ON/OFF من نوع JD03-A1 بأربعة دبابيس وتيار أقصى 30 أمبير 250 فولط، لمحطة اللحام.\n\nمفتاح JD03-A1 ON/OFF من نوع Rocker switch، بأربعة دبابيس وتيار أقصى 30 أمبير 250 فولط، لمحطة اللحام.\n\nالمواصفات:\n- العمر الافتراضي: 50,000 مرة، T85/55\n- تيار وجهد التشغيل: 30 أمبير، 125 فولط / 250 فولط\n- جهد التحمل: تيار متردد 1500 فولط (50/60 هرتز) / دقيقة واحدة\n- مقاومة التلامس: 50 ملي أوم\n- مقاومة العزل: 100 ميغا أوم",
+          "meta_description": "مفتاح ON/OFF من نوع JD03-A1 بأربعة دبابيس، تيار أقصى 30 أمبير 250 فولط، لمحطة اللحام.",
+          "meta_keywords": "مفتاح JD03-A1, مفتاح ON OFF, مفتاح تبديل, مفتاح 30 أمبير, محطة لحام",
+          "meta_title": "مفتاح ON/OFF من نوع JD03-A1 بأربعة دبابيس 30A 250V",
+          "name": "مفتاح ON/OFF من نوع JD03-A1 بأربعة دبابيس 30A 250V",
+          "short_description": "مفتاح JD03-A1 ON/OFF من نوع Rocker switch، بأربعة دبابيس وتيار أقصى 30 أمبير 250 فولط، لمحطة اللحام."
+        },
+        "en": {
+          "description": "JD03-A1 ON/OFF rocker switch with 4 pins and a maximum current of 30 A 250 V, for a welding station.\n\nThe JD03-A1 ON/OFF rocker switch has 4 pins and a maximum current of 30 A 250 V, for a welding station.\n\nSpecifications:\n- Service life: 50,000 times, T85/55\n- Operating current and voltage: 30 A, 125 V / 250 V\n- Withstand voltage: AC 1500 V (50/60 Hz) / 1 min\n- Contact resistance: 50 mΩ\n- Insulation resistance: 100 MΩ",
+          "meta_description": "JD03-A1 ON/OFF switch, 4 pins, maximum current 30 A 250 V, for a welding station.",
+          "meta_keywords": "JD03-A1 switch, ON OFF switch, rocker switch, 30 A switch, welding station",
+          "meta_title": "JD03-A1 ON/OFF Switch 4 Pins 30A 250V",
+          "name": "JD03-A1 ON/OFF Switch 4 Pins 30A 250V",
+          "short_description": "JD03-A1 ON/OFF rocker switch with 4 pins and a maximum current of 30 A 250 V, for a welding station."
+        },
+        "fr": {
+          "description": "Interrupteur ON/OFF JD03-A1 à 4 broches, courant maximum de 30 A 250 V, pour poste de soudage.\n\nL'interrupteur JD03-A1 ON/OFF Rocker switch, à 4 broches avec un courant maximum de 30 A 250 V, est conçu pour un poste de soudage.\n\nCaractéristiques :\n- Durée de vie : 50 000 fois, T85/55\n- Courant et tension de fonctionnement : 30 A, 125 V / 250 V\n- Tension de tenue : AC 1500 V (50/60 Hz) / 1 min\n- Résistance de contact : 50 mΩ\n- Résistance d'isolement : 100 MΩ",
+          "meta_description": "Interrupteur ON/OFF JD03-A1 à 4 broches, courant maximum 30 A 250 V, pour poste de soudage.",
+          "meta_keywords": "interrupteur JD03-A1, interrupteur ON OFF, interrupteur à bascule, interrupteur 30 A, poste de soudage",
+          "meta_title": "Interrupteur ON/OFF JD03-A1 4 Broches 30A 250V",
+          "name": "Interrupteur ON/OFF JD03-A1 4 Broches 30A 250V",
+          "short_description": "Interrupteur JD03-A1 ON/OFF Rocker switch, à 4 broches avec un courant maximum de 30 A 250 V, pour poste de soudage."
+        }
+      },
+      "microplanet_id": 34488,
+      "sku": "microplanet-34488"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "حساس مستوى الماء بعوامة عمودية لاكتشاف مستوى السائل في خزان.\n\nحساس مستوى الماء بعوامة عمودية مزود بمفتاح يستخدم لاكتشاف مستوى السائل في خزان. يمكن للمفتاح تشغيل مضخة أو مؤشر أو إنذار أو جهاز آخر.\n\nالمواصفات:\n- القدرة القصوى: 10 واط\n- جهد التبديل: 100 فولط تيار مستمر / تيار متردد كحد أقصى\n- جهد الحمل: 220 فولط كحد أقصى\n- تيار التبديل: 0.5 أمبير\n- تيار الحمل: 1 أمبير كحد أقصى\n- مقاومة التلامس: 0.1 أوم\n- الطول (بدون السلك): 6.7 سم\n- طول الكابل: 36 سم\n- درجة حرارة التشغيل: من -10 إلى +85 درجة مئوية",
+          "meta_description": "حساس مستوى الماء بعوامة عمودية، قدرة قصوى 10 واط، جهد تبديل 100 فولط، طول الكابل 36 سم.",
+          "meta_keywords": "حساس مستوى الماء, حساس عوامة, حساس مستوى السائل, عوامة عمودية, حساس خزان",
+          "meta_title": "حساس مستوى الماء بعوامة عمودية",
+          "name": "حساس مستوى الماء بعوامة عمودية",
+          "short_description": "حساس مستوى الماء بعوامة عمودية مزود بمفتاح لاكتشاف مستوى السائل في خزان، ويمكنه تشغيل مضخة أو مؤشر أو إنذار."
+        },
+        "en": {
+          "description": "Vertical float water level sensor for detecting the liquid level in a tank.\n\nThis vertical float water level sensor has a switch used to detect the liquid level in a tank. The switch can operate a pump, an indicator, an alarm, or another device.\n\nSpecifications:\n- Maximum power: 10 W\n- Switching voltage: 100 V DC/AC maximum\n- Load voltage: 220 V maximum\n- Switching current: 0.5 A\n- Load current: 1 A maximum\n- Contact resistance: 0.1 ohm\n- Length (wire excluded): 6.7 cm\n- Cable length: 36 cm\n- Operating temperature: -10 to +85 °C",
+          "meta_description": "Vertical float water level sensor, maximum power 10 W, switching voltage 100 V, cable length 36 cm.",
+          "meta_keywords": "water level sensor, float sensor, liquid level sensor, vertical float, tank sensor",
+          "meta_title": "Vertical Float Water Level Sensor",
+          "name": "Vertical Float Water Level Sensor",
+          "short_description": "Vertical float water level sensor with a switch for detecting the liquid level in a tank, able to operate a pump, an indicator or an alarm."
+        },
+        "fr": {
+          "description": "Capteur de niveau d'eau à flotteur vertical pour détecter le niveau de liquide dans un réservoir.\n\nCe capteur de niveau d'eau à flotteur vertical est équipé d'un interrupteur utilisé pour détecter le niveau de liquide dans un réservoir. L'interrupteur peut actionner une pompe, un indicateur, une alarme, ou un autre appareil.\n\nCaractéristiques :\n- Puissance maximum : 10 W\n- Tension de commutation : 100 V DC/AC maximum\n- Tension de charge : 220 V maximum\n- Courant de commutation : 0,5 A\n- Courant de charge : 1 A maximum\n- Résistance de contact : 0,1 ohm\n- Longueur (fil exclu) : 6,7 cm\n- Longueur du câble : 36 cm\n- Température de fonctionnement : de -10 à +85 °C",
+          "meta_description": "Capteur de niveau d'eau à flotteur vertical, puissance maximum 10 W, tension de commutation 100 V, câble de 36 cm.",
+          "meta_keywords": "capteur de niveau d'eau, capteur à flotteur, capteur de niveau de liquide, flotteur vertical, capteur de réservoir",
+          "meta_title": "Capteur de Niveau d'Eau à Flotteur Vertical",
+          "name": "Capteur de Niveau d'Eau à Flotteur Vertical",
+          "short_description": "Capteur de niveau d'eau à flotteur vertical avec un interrupteur pour détecter le niveau de liquide dans un réservoir, capable d'actionner une pompe, un indicateur ou une alarme."
+        }
+      },
+      "microplanet_id": 3328,
+      "sku": "microplanet-3328"
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "حساس مستوى الماء بعوامة أفقية لاكتشاف مستوى السائل في خزان.\n\nحساس مستوى الماء بعوامة أفقية مزود بمفتاح يستخدم لاكتشاف مستوى السائل في خزان. يمكن للمفتاح تشغيل مضخة أو مؤشر أو إنذار أو جهاز آخر.\n\nالمواصفات:\n- القدرة القصوى: 10 واط\n- جهد التبديل: 100 فولط تيار مستمر / تيار متردد كحد أقصى\n- جهد الحمل: 220 فولط كحد أقصى\n- تيار التبديل: 0.5 أمبير\n- تيار الحمل: 1 أمبير كحد أقصى\n- مقاومة التلامس: 0.1 أوم\n- طول الكابل: 37.5 سم\n- درجة حرارة التشغيل: من -10 إلى +85 درجة مئوية\n- الوزن: 20 غرام",
+          "meta_description": "حساس مستوى الماء بعوامة أفقية، قدرة قصوى 10 واط، جهد تبديل 100 فولط، طول الكابل 37.5 سم، وزن 20 غرام.",
+          "meta_keywords": "حساس مستوى الماء, حساس عوامة, حساس مستوى السائل, عوامة أفقية, حساس خزان",
+          "meta_title": "حساس مستوى الماء بعوامة أفقية",
+          "name": "حساس مستوى الماء بعوامة أفقية",
+          "short_description": "حساس مستوى الماء بعوامة أفقية مزود بمفتاح لاكتشاف مستوى السائل في خزان، ويمكنه تشغيل مضخة أو مؤشر أو إنذار."
+        },
+        "en": {
+          "description": "Horizontal float water level sensor for detecting the liquid level in a tank.\n\nThis horizontal float water level sensor has a switch used to detect the liquid level in a tank. The switch can operate a pump, an indicator, an alarm, or another device.\n\nSpecifications:\n- Maximum power: 10 W\n- Switching voltage: 100 V DC/AC maximum\n- Load voltage: 220 V maximum\n- Switching current: 0.5 A\n- Load current: 1 A maximum\n- Contact resistance: 0.1 ohm\n- Cable length: 37.5 cm\n- Operating temperature: -10 to +85 °C\n- Weight: 20 g",
+          "meta_description": "Horizontal float water level sensor, maximum power 10 W, switching voltage 100 V, cable length 37.5 cm, weight 20 g.",
+          "meta_keywords": "water level sensor, float sensor, liquid level sensor, horizontal float, tank sensor",
+          "meta_title": "Horizontal Float Water Level Sensor",
+          "name": "Horizontal Float Water Level Sensor",
+          "short_description": "Horizontal float water level sensor with a switch for detecting the liquid level in a tank, able to operate a pump, an indicator or an alarm."
+        },
+        "fr": {
+          "description": "Capteur de niveau d'eau à flotteur horizontal pour détecter le niveau de liquide dans un réservoir.\n\nCe capteur de niveau d'eau à flotteur horizontal est équipé d'un interrupteur utilisé pour détecter le niveau de liquide dans un réservoir. L'interrupteur peut actionner une pompe, un indicateur, une alarme, ou un autre appareil.\n\nCaractéristiques :\n- Puissance maximum : 10 W\n- Tension de commutation : 100 V DC/AC maximum\n- Tension de charge : 220 V maximum\n- Courant de commutation : 0,5 A\n- Courant de charge : 1 A maximum\n- Résistance de contact : 0,1 ohm\n- Longueur du câble : 37,5 cm\n- Température de fonctionnement : de -10 à +85 °C\n- Poids : 20 g",
+          "meta_description": "Capteur de niveau d'eau à flotteur horizontal, puissance maximum 10 W, tension de commutation 100 V, câble de 37,5 cm, poids 20 g.",
+          "meta_keywords": "capteur de niveau d'eau, capteur à flotteur, capteur de niveau de liquide, flotteur horizontal, capteur de réservoir",
+          "meta_title": "Capteur de Niveau d'Eau à Flotteur Horizontal",
+          "name": "Capteur de Niveau d'Eau à Flotteur Horizontal",
+          "short_description": "Capteur de niveau d'eau à flotteur horizontal avec un interrupteur pour détecter le niveau de liquide dans un réservoir, capable d'actionner une pompe, un indicateur ou une alarme."
+        }
+      },
+      "microplanet_id": 3330,
+      "sku": "microplanet-3330"
+    },
+    {
+      "sku": "microplanet-42001",
+      "microplanet_id": 42001,
+      "locales": {
+        "ar": {
+          "name": "مستشعر مستوى ماء عمودي من الستانلس ستيل بعوامة",
+          "short_description": "مستشعر مستوى ماء عمودي من الستانلس ستيل SUS304 مع ملامس Reed سلبي، متوفر بأطوال 10 أو 20 أو 30 سم، للخزانات والمضخات وأحواض السمك والأنظمة الآلية.",
+          "description": "مستشعر مستوى ماء من الستانلس ستيل بعوامة عمودية، بملامس مغلق عادة.\n\nيتيح هذا المستشعر ذو العوامة العمودية كشف عتبة أو عتبتين للمستوى في خزان أو وعاء، حسب النسخة المختارة. تتحرك العوامة مع السائل وتشغّل ملامسًا داخليًا. يعمل المستشعر كمفتاح: فهو لا يقيس ارتفاع السائل باستمرار. الملامس مغلق عادة، NC. تتغير حالته عندما تتحرك العوامة. قبل استخدام هذا التغير في الحالة لتشغيل إنذار أو التحكم في جهاز، تحقق من المستوى الذي يحدث عنده في تركيبك.\n\nالنسخ المتوفرة: 10 سم مفرد بعوامة واحدة وعتبة واحدة؛ 10 سم مزدوج بعوامتين وعتبتين؛ 20 سم مزدوج بعوامتين وعتبتين؛ 30 سم مزدوج بعوامتين وعتبتين. النسخ ذات العوامتين تتيح كشف موضعين على القضيب. اختر الطول وموضع العوامات حسب المستويات المراد مراقبتها.\n\nالمواصفات التقنية:\n- النوع: مستشعر مستوى بعوامة عمودية\n- المادة: ستانلس ستيل\n- الملامس: مغلق عادة، NC\n- الأطوال المتوفرة: 10 و20 و30 سم\n- عدد العوامات: واحدة أو اثنتان حسب النسخة\n- الكشف: عتبة واحدة للنسخة المفردة، وعتبتان للنسخ المزدوجة\n- التركيب: عمودي، مع تثبيت ملولب\n\nيجب التحقق من حدود الجهد والتيار ودرجة الحرارة والضغط في ورقة بيانات النسخة المستلمة قبل التركيب.\n\nالتطبيقات: كشف مستوى مرتفع أو منخفض، ومراقبة ملء خزان، وإنذار فيضان، وحماية مضخة من التشغيل الجاف، ومشاريع Arduino وأنظمة تحكم أخرى.\n\nالتركيب: اختر النسخة المطابقة للمستويات المراد كشفها، وثبّت القضيب عموديًا في مكان مناسب، وثبّت المستشعر بعناصر التركيب المرفقة، وتحقق من أن كل عوامة يمكنها التحرك بحرية دون لمس الجدار أو عنصر آخر في الخزان، وحدد أسلاك كل ملامس بمقياس متعدد، وحرّك كل عوامة يدويًا وتحقق من تغير الحالة قبل التشغيل.\n\nالتوصيل مع Arduino: لعوامة واحدة، صِل سلكي ملامسها بـ Arduino، السلك الأول بـ D2، دخل الكشف، والسلك الثاني بـ GND، مرجع مشترك. لعوامتين موصولتين بشكل منفصل، صِل زوج أسلاك بين D2 وGND، ثم الآخر بين D3 وGND. حدد كل زوج أولًا بالمقياس المتعدد: لا تعتمد فقط على لون الأسلاك. يجب ألا يُوصل أي سلك من الملامس مباشرة بـ 5 فولط في هذا التوصيل. مع INPUT_PULLUP، يشير دخل Arduino إلى HIGH عندما يكون الملامس مفتوحًا وLOW عندما يكون مغلقًا. يستخدم الكود النموذجي عدد العوامات، 1 أو 2، والدبابيس 2 و3، وسرعة تسلسلية 9600 بود وتأخير 500 ميلي ثانية، ويعرض حالة كل ملامس. افتح المراقب التسلسلي بسرعة 9600 بود. يعرض البرنامج الحالة الكهربائية لكل ملامس. حرّك العوامات يدويًا لتحديد الحالة التي تطابق المستوى المرتفع أو المنخفض في تركيبك. الكود لا يربط تلقائيًا ملامسًا مغلقًا بمستوى تم بلوغه.\n\nاحتياطات: تحقق من توافق المادة وعناصر الإحكام مع السائل المستخدم، وتحقق من الحدود الكهربائية للنموذج المستلم قبل توصيل حمل، واستخدم مرحلًا أو موصلًا مناسبًا للتحكم في مضخة أو صمام كهربائي أو حمل تيار كهربائي، واحمِ التوصيلات الكهربائية من الماء والرطوبة، ولا توصل أبدًا جهد التيار الكهربائي بدخل Arduino، وتحقق من المتطلبات المعمول بها قبل أي استخدام مع مياه الشرب أو في تركيب أمان.",
+          "meta_title": "مستشعر مستوى ماء عمودي من الستانلس ستيل بعوامة",
+          "meta_description": "مستشعر مستوى ماء عمودي من الستانلس ستيل SUS304 مع ملامس Reed سلبي، متوفر بأطوال 10 أو 20 أو 30 سم، للخزانات والمضخات وأحواض السمك والأنظمة الآلية.",
+          "meta_keywords": "مستشعر مستوى ماء عمودي من الستانلس ستيل بعوامة, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "Vertical Stainless Steel Float Water Level Sensor",
+          "short_description": "Vertical stainless steel SUS304 water level sensor with passive Reed contact, available in 10, 20 or 30 cm lengths, for tanks, pumps, aquariums and automated systems.",
+          "description": "Vertical stainless steel float water level sensor, normally closed contact.\n\nThis vertical float sensor detects one or two level thresholds in a tank or vessel, depending on the variant chosen. Its float moves with the liquid and operates an internal contact. The sensor works like a switch: it does not measure the liquid height continuously. The contact is normally closed, NC. Its state changes when the float moves. Before using this state change to trigger an alarm or control equipment, check at which level it occurs in your installation.\n\nAvailable variants: 10 cm single with 1 float and 1 threshold; 10 cm double with 2 floats and 2 thresholds; 20 cm double with 2 floats and 2 thresholds; 30 cm double with 2 floats and 2 thresholds. The two-float versions detect two positions on the rod. Choose the length and the float positions according to the levels to monitor.\n\nTechnical specifications:\n- Type: vertical float level sensor\n- Material: stainless steel\n- Contact: normally closed, NC\n- Available lengths: 10, 20 and 30 cm\n- Number of floats: one or two depending on the variant\n- Detection: one threshold for the single version, two thresholds for the double versions\n- Mounting: vertical, with threaded fixing\n\nThe voltage, current, temperature and pressure limits must be checked on the datasheet of the variant received before installation.\n\nApplications: high or low level detection, tank filling monitoring, overflow alarm, pump dry-run protection, Arduino projects and other control systems.\n\nInstallation: choose the variant matching the levels to detect, mount the rod vertically in a suitable place, fix the sensor with the mounting parts supplied, check that each float can move freely, without touching the wall or another element of the tank, identify the wires of each contact with a multimeter, move each float by hand and check the state change before commissioning.\n\nWiring with Arduino: for one float, connect the two wires of its contact to the Arduino, the first wire to D2, detection input, and the second wire to GND, common reference. For two floats wired separately, connect one pair of wires between D2 and GND, then the other between D3 and GND. First identify each pair with a multimeter: do not rely only on the wire colours. No contact wire must be connected directly to 5 V in this wiring. With INPUT_PULLUP, the Arduino input shows HIGH when the contact is open and LOW when it is closed. The example code uses the number of floats, 1 or 2, pins 2 and 3, a serial speed of 9600 baud and a delay of 500 milliseconds, and displays the state of each contact. Open the serial monitor at 9600 baud. The program shows the electrical state of each contact. Move the floats manually to determine which state matches the high or low level in your setup. The code does not automatically link a closed contact to a level reached.\n\nPrecautions: check the compatibility of the material and sealing elements with the liquid used, check the electrical limits of the model received before connecting a load, use a suitable relay or contactor to control a pump, solenoid valve or mains load, protect the electrical connections against water and humidity, never connect a mains voltage to an Arduino input, and check the applicable requirements before any use with drinking water or in a safety installation.",
+          "meta_title": "Vertical Stainless Steel Float Water Level Sensor",
+          "meta_description": "Vertical stainless steel SUS304 water level sensor with passive Reed contact, available in 10, 20 or 30 cm lengths, for tanks, pumps, aquariums and automated systems.",
+          "meta_keywords": "Vertical Stainless Steel Float Water Level Sensor, electronics, component"
+        },
+        "fr": {
+          "name": "Capteur de niveau d’eau en inox à flotteur vertical",
+          "short_description": "Capteur de niveau d’eau vertical en inox SUS304 avec contact Reed passif, disponible en longueurs de 10, 20 ou 30 cm, pour les réservoirs, les pompes, les aquariums et les systèmes automatisés.",
+          "description": "Capteur de niveau d’eau en inox à flotteur vertical, contact normalement fermé.\n\nCe capteur à flotteur vertical permet de détecter un ou deux seuils de niveau dans un réservoir ou une cuve, selon la variante choisie. Son flotteur se déplace avec le liquide et actionne un contact interne. Le capteur fonctionne comme un interrupteur : il ne mesure pas la hauteur du liquide en continu. Le contact est normalement fermé, NC. Son état change lorsque le flotteur se déplace. Avant d’utiliser ce changement d’état pour déclencher une alarme ou commander un équipement, vérifiez à quel niveau il se produit dans votre installation.\n\nVariantes disponibles : 10 cm simple avec 1 flotteur et 1 seuil ; 10 cm double avec 2 flotteurs et 2 seuils ; 20 cm double avec 2 flotteurs et 2 seuils ; 30 cm double avec 2 flotteurs et 2 seuils. Les versions à deux flotteurs permettent de détecter deux positions sur la tige. Choisissez la longueur et la position des flotteurs en fonction des niveaux à surveiller.\n\nCaractéristiques techniques :\n- Type : capteur de niveau vertical à flotteur\n- Matériau : acier inoxydable\n- Contact : normalement fermé, NC\n- Longueurs disponibles : 10, 20 et 30 cm\n- Nombre de flotteurs : un ou deux selon la variante\n- Détection : un seuil pour la version simple, deux seuils pour les versions doubles\n- Montage : vertical, avec fixation filetée\n\nLes limites de tension, de courant, de température et de pression doivent être vérifiées sur la fiche technique de la variante reçue avant son installation.\n\nApplications : détection d’un niveau haut ou bas, surveillance du remplissage d’un réservoir, alarme de débordement, protection d’une pompe contre le fonctionnement à sec, projets Arduino et autres systèmes de commande.\n\nInstallation : choisissez la variante correspondant aux niveaux à détecter, montez la tige verticalement dans un emplacement adapté, fixez le capteur avec les éléments de montage fournis, vérifiez que chaque flotteur peut se déplacer librement, sans toucher la paroi ou un autre élément du réservoir, identifiez les fils de chaque contact à l’aide d’un multimètre, déplacez chaque flotteur à la main et vérifiez le changement d’état avant la mise en service.\n\nBranchement avec Arduino : pour un flotteur, raccordez les deux fils de son contact à l’Arduino, le premier fil à D2, entrée de détection, et le deuxième fil à GND, référence commune. Pour deux flotteurs câblés séparément, raccordez une paire de fils entre D2 et GND, puis l’autre entre D3 et GND. Identifiez d’abord chaque paire au multimètre : ne vous fiez pas uniquement à la couleur des fils. Aucun fil du contact ne doit être raccordé directement au 5 V dans ce montage. Avec INPUT_PULLUP, l’entrée Arduino indique HIGH lorsque le contact est ouvert et LOW lorsqu’il est fermé. Le code d’exemple utilise le nombre de flotteurs, 1 ou 2, les broches 2 et 3, une vitesse série de 9600 bauds et un délai de 500 millisecondes, et affiche l’état de chaque contact. Ouvrez le moniteur série à 9600 bauds. Le programme affiche l’état électrique de chaque contact. Déplacez les flotteurs manuellement pour déterminer quel état correspond au niveau haut ou bas dans votre montage. Le code n’associe pas automatiquement un contact fermé à un niveau atteint.\n\nPrécautions : vérifiez la compatibilité du matériau et des éléments d’étanchéité avec le liquide utilisé, vérifiez les limites électriques du modèle reçu avant de raccorder une charge, utilisez un relais ou un contacteur adapté pour commander une pompe, une électrovanne ou une charge secteur, protégez les raccordements électriques contre l’eau et l’humidité, ne raccordez jamais une tension secteur à une entrée Arduino, et vérifiez les exigences applicables avant toute utilisation avec de l’eau potable ou dans une installation de sécurité.",
+          "meta_title": "Capteur de niveau d’eau en inox à flotteur vertical",
+          "meta_description": "Capteur de niveau d’eau vertical en inox SUS304 avec contact Reed passif, disponible en longueurs de 10, 20 ou 30 cm, pour les réservoirs, les pompes, les aquariums et les systèmes automatisés.",
+          "meta_keywords": "Capteur de niveau d’eau en inox à flotteur vertical, électronique, composant"
+        }
+      }
+    },
+    {
+      "locales": {
+        "ar": {
+          "description": "مفتاح مغناطيسي MC-38 لكشف فتح الباب، ينبهك عند فتح الأبواب أو الأدراج أو أي نظام فتح آخر.\n\nالمفتاح المغناطيسي MC-38 لكشف فتح الباب هو مفتاح مغناطيسي صغير مصمم خصيصا لتنبيهك عند فتح الأبواب أو الأدراج أو أي نظام فتح آخر. يستخدم هذا النوع من المفاتيح أساسا في أنظمة الأمان المنزلية. يثبت نصف المجموعة على إطار النافذة أو الباب، ويثبت النصف الآخر على النافذة أو الباب نفسه. عندما ينفصل جزآ المفتاح عن بعضهما، ينقطع الاتصال ويؤدي ذلك إلى تشغيل إنذار أو حسب مشروعك.\n\nالمواصفات:\n- المادة: ABS مقاوم للحريق\n- وضع التوصيل: NC (مغلق عادة)\n- التيار الاسمي: 0.5 أمبير\n- مسافة التشغيل: أقل من 15 مم تعني اتصالا مغلقا، وأكثر من 15 مم تعني اتصالا مفتوحا\n- القدرة الاسمية: 3 واط\n- لا حاجة إلى أي تغذية خارجية.",
+          "meta_description": "مفتاح مغناطيسي MC-38 لكشف فتح الباب، مغلق عادة، تيار اسمي 0.5 أمبير، مسافة تشغيل 15 مم، ABS مقاوم للحريق.",
+          "meta_keywords": "مفتاح مغناطيسي MC-38, كاشف فتح الباب, مفتاح باب مغناطيسي, مفتاح مغلق عادة, نظام أمان منزلي",
+          "meta_title": "مفتاح مغناطيسي MC-38 لكشف فتح الباب",
+          "name": "مفتاح مغناطيسي MC-38 لكشف فتح الباب",
+          "short_description": "مفتاح مغناطيسي MC-38 صغير لكشف فتح الباب، مصمم لتنبيهك عند فتح الأبواب أو الأدراج أو أي نظام فتح آخر."
+        },
+        "en": {
+          "description": "MC-38 magnetic door opening detector switch, alerting you when doors, drawers or any other opening system opens.\n\nThe MC-38 magnetic door opening detector switch is a small magnetic switch specially designed to alert you when doors, drawers, or any other opening system opens. These switches are mainly used in residential security systems. One half of the set is fixed to a window or door frame and the other is fixed to the window or door itself. When the two parts of the switch are separated from each other, the contact breaks and this triggers an alarm or follows your project.\n\nSpecifications:\n- Material: fire-resistant ABS\n- Connection mode: NC (normally closed)\n- Rated current: 0.5 A\n- Operating distance: less than 15 mm means a closed contact, more than 15 mm means an open contact\n- Rated power: 3 W\n- No external power supply is needed.",
+          "meta_description": "MC-38 magnetic door opening detector switch, normally closed, rated current 0.5 A, operating distance 15 mm, fire-resistant ABS.",
+          "meta_keywords": "MC-38 magnetic switch, door opening detector, magnetic door switch, normally closed switch, home security system",
+          "meta_title": "MC-38 Magnetic Door Opening Detector Switch",
+          "name": "MC-38 Magnetic Door Opening Detector Switch",
+          "short_description": "Small MC-38 magnetic door opening detector switch, designed to alert you when doors, drawers or any other opening system opens."
+        },
+        "fr": {
+          "description": "Interrupteur magnétique MC-38 détecteur d'ouverture de porte, pour vous alerter lorsque des portes, des tiroirs ou tout autre système à ouverture s'ouvre.\n\nL'interrupteur magnétique MC-38 détecteur d'ouverture de porte est un petit commutateur magnétique spécialement conçu pour vous alerter lorsque des portes, des tiroirs, ou tout autre système à ouverture s'ouvre. Ces types d'interrupteurs sont principalement utilisés dans les systèmes de sécurité résidentiels. Une moitié de l'ensemble est fixée sur un châssis de fenêtre ou de porte et l'autre est fixée à la fenêtre ou à la porte elle-même. Lorsque les pièces du commutateur sont séparées l'une de l'autre, le contact est rompu et cela déclenche une alarme ou suit votre projet.\n\nCaractéristiques :\n- Matière : ABS anti-feu\n- Mode de connexion : NC (normalement fermé)\n- Courant nominal : 0,5 A\n- Distance de fonctionnement : moins de 15 mm, contact fermé ; plus de 15 mm, contact ouvert\n- Puissance nominale : 3 W\n- Aucune alimentation externe n'est nécessaire.",
+          "meta_description": "Interrupteur magnétique MC-38 détecteur d'ouverture de porte, normalement fermé, courant nominal 0,5 A, distance de fonctionnement 15 mm, ABS anti-feu.",
+          "meta_keywords": "interrupteur magnétique MC-38, détecteur d'ouverture de porte, interrupteur magnétique de porte, interrupteur normalement fermé, système de sécurité résidentiel",
+          "meta_title": "MC-38 Interrupteur Magnétique Détecteur d'Ouverture de Porte",
+          "name": "MC-38 Interrupteur Magnétique Détecteur d'Ouverture de Porte",
+          "short_description": "Interrupteur magnétique MC-38 détecteur d'ouverture de porte, petit commutateur magnétique spécialement conçu pour vous alerter lorsque des portes, des tiroirs ou tout autre système à ouverture s'ouvre."
+        }
+      },
+      "microplanet_id": 3334,
+      "sku": "microplanet-3334"
+    },
+    {
+      "sku": "microplanet-4179",
+      "microplanet_id": 4179,
+      "locales": {
+        "ar": {
+          "name": "صمام كهربائي 12 فولط DC للماء / الهواء بمقاس 1/2 بوصة NC",
+          "short_description": "الصمام الكهربائي 12 فولط DC له وصلتان بمقاس 1/2 بوصة، حوالي 1.3 سم. الصمام مغلق عادة: عند تطبيق جهد 12 فولط DC على الطرفين، يفتح الصمام ويمكن للماء أو الهواء أن يمر. لا يمكن للسائل أن يتدفق إلا في اتجاه واحد، تشير إليه سهم أسفل الصمام.",
+          "description": "صمام كهربائي 12 فولط DC للماء / الهواء بمقاس 1/2 بوصة NC.\n\nالصمام الكهربائي هو صمام يُتحكم فيه كهربائيًا. بهذا الجهاز، يمكن التأثير على تدفق سائل في دائرة بإشارة كهربائية.\n\nالصمام الكهربائي 12 فولط له وصلتان بمقاس 1/2 بوصة، حوالي 1.3 سم. الصمام مغلق عادة: عند تطبيق جهد 12 فولط DC على الطرفين، يفتح الصمام ويمكن للماء أو الهواء أن يمر. يستخدم تصميم الصمام الكهربائي ختمًا داخليًا، لذلك يلزم حد أدنى من الضغط لتفعيله، 0.02 ميغاباسكال. لا يمكن للسائل أن يتدفق إلا في اتجاه واحد، تشير إليه سهم أسفل الصمام.\n\nيمكن تفعيل الصمام من جهد 6 فولط DC لموديل 12 فولط DC، لكنه يفتح ببطء أكبر. التيار حسب الجهد: 6 فولط، 220 ميلي أمبير؛ 9 فولط، 330 ميلي أمبير؛ 12 فولط، 440 ميلي أمبير.\n\nالمواصفات:\n- المادة: معدن وبلاستيك\n- قطر البرغي: حوالي 20 مم\n- الأبعاد: 84 × 57 مم، الطول × الارتفاع\n- حجم الملف: حوالي 34 × 23 مم، الطول × الارتفاع\n- الجهد: DC 12 فولط DC\n- القدرة: 8 واط كحد أقصى\n- التيار: 0.6 أمبير كحد أقصى، لجهد 12 فولط\n- الدخل والمخرج: أنبوب بمقاس 1/2 بوصة، القطر الخارجي\n- الضغط: 0.02 - 0.8 ميغاباسكال، يلزم حد أدنى من الضغط لتفعيله، 0.02 ميغاباسكال\n- أقصى درجة حرارة للسائل: 100 درجة مئوية\n- وضع التشغيل: مغلق عادة\n- نوع الصمام: غشاء\n- الاستخدام: الماء والسوائل منخفضة اللزوجة\n\nملاحظة: لفترة تفعيل طويلة، يُوصى بجهد تغذية 8-9 فولط DC للحد من سخونة الملف.",
+          "meta_title": "صمام كهربائي 12 فولط DC للماء / الهواء بمقاس 1/2 بوصة NC",
+          "meta_description": "الصمام الكهربائي 12 فولط DC له وصلتان بمقاس 1/2 بوصة، حوالي 1.3 سم. الصمام مغلق عادة: عند تطبيق جهد 12 فولط DC على الطرفين، يفتح الصمام ويمكن للماء أو الهواء أن يمر. لا يمكن للسائل أن يتدفق إلا في اتجاه واحد، تشير إليه سهم أسفل الصمام.",
+          "meta_keywords": "صمام كهربائي 12 فولط DC للماء / الهواء بمقاس 1/2 بوصة NC, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "12 V DC Solenoid Valve for Water / Air, 1/2 Inch, NC",
+          "short_description": "The 12 V DC solenoid valve has two 1/2 inch fittings, about 1.3 cm. The valve is normally closed: when 12 V DC is applied to the two terminals, the valve opens and water or air can pass through. Liquid can only flow in one direction, shown by an arrow under the valve.",
+          "description": "12 V DC solenoid valve for water / air, 1/2 inch, NC.\n\nA solenoid valve is an electrically operated valve. With this device, you can act on the flow of a fluid in a circuit by an electrical signal.\n\nThe 12 V solenoid valve has two 1/2 inch fittings, about 1.3 cm. The valve is normally closed: when 12 V DC is applied to the two terminals, the valve opens and water or air can pass through. The solenoid valve design uses an internal seal, so a minimum pressure is needed to activate it, 0.02 MPa. Liquid can only flow in one direction, shown by an arrow under the valve.\n\nThe valve can be activated from 6 V DC for the 12 V DC model, but it opens more slowly. Current by voltage: 6 V, 220 mA; 9 V, 330 mA; 12 V, 440 mA.\n\nSpecifications:\n- Material: metal and plastic\n- Screw diameter: about 20 mm\n- Dimensions: 84 x 57 mm, length x height\n- Coil size: about 34 x 23 mm, length x height\n- Voltage: DC 12 VDC\n- Power: 8 W max\n- Current: 0.6 A max, for 12 V\n- Inlet and outlet: 1/2 inch pipe, outside diameter\n- Pressure: 0.02 - 0.8 MPa, a minimum pressure is needed to activate it, 0.02 MPa\n- Maximum fluid temperature: 100 °C\n- Operating mode: normally closed\n- Valve type: diaphragm\n- Use: water and low-viscosity fluids\n\nNote: for a long activation period, a supply voltage of 8-9 V DC is recommended to limit overheating of the coil.",
+          "meta_title": "12 V DC Solenoid Valve for Water / Air, 1/2 Inch, NC",
+          "meta_description": "The 12 V DC solenoid valve has two 1/2 inch fittings, about 1.3 cm. The valve is normally closed: when 12 V DC is applied to the two terminals, the valve opens and water or air can pass through. Liquid can only flow in one direction, shown by an arrow under the valve.",
+          "meta_keywords": "12 V DC Solenoid Valve for Water / Air, 1/2 Inch, NC, electronics, component"
+        },
+        "fr": {
+          "name": "Électrovanne 12 V DC pour eau / air 1/2 pouce NC",
+          "short_description": "L’électrovanne 12 V DC dispose de deux raccords 1/2 pouce, environ 1.3 cm. La vanne est normalement fermée : quand une tension de 12 V DC est appliquée aux deux bornes, la vanne s’ouvre et l’eau ou l’air peut passer au travers. Le liquide ne peut circuler que dans un seul sens, indiqué par une flèche sous la vanne.",
+          "description": "Électrovanne 12 V DC pour eau / air 1/2 pouce NC.\n\nUne électrovanne est une vanne commandée électriquement. Grâce à cet organe, il est possible d’agir sur le débit d’un fluide dans un circuit par un signal électrique.\n\nL’électrovanne 12 V dispose de deux raccords 1/2 pouce, environ 1.3 cm. La vanne est normalement fermée : quand une tension de 12 V DC est appliquée aux deux bornes, la vanne s’ouvre et l’eau ou l’air peut passer au travers. La conception de l’électrovanne utilise un joint interne, par conséquent, un minimum de pression est nécessaire pour l’activer, 0.02 MPa. Le liquide ne peut circuler que dans un seul sens, indiqué par une flèche sous la vanne.\n\nIl est possible d’activer la vanne à partir d’une tension de 6 V DC pour le modèle de 12 V DC, mais elle est plus lente à s’ouvrir. Courant selon la tension : 6 V, 220 mA ; 9 V, 330 mA ; 12 V, 440 mA.\n\nCaractéristiques :\n- Matériau : métal et plastique\n- Diamètre vis : environ 20 mm\n- Dimensions : 84 x 57 mm, longueur x hauteur\n- Taille de la bobine : environ 34 x 23 mm, longueur x hauteur\n- Tension : DC 12 VDC\n- Puissance : 8 W max\n- Courant : 0.6 A max, pour 12 V\n- Entrée et sortie : tuyau de 1/2 pouce, diamètre extérieur\n- Pression : 0.02 - 0.8 MPa, un minimum de pression est nécessaire pour l’activer, 0.02 MPa\n- Température maximale du fluide : 100 °C\n- Mode d’opération : normalement fermé\n- Type de soupape : diaphragme\n- Utilisation : eau et fluides à faible viscosité\n\nNote : pour une longue période d’activation, une tension d’alimentation de 8-9 V DC est recommandée pour limiter la surchauffe de la bobine.",
+          "meta_title": "Électrovanne 12 V DC pour eau / air 1/2 pouce NC",
+          "meta_description": "L’électrovanne 12 V DC dispose de deux raccords 1/2 pouce, environ 1.3 cm. La vanne est normalement fermée : quand une tension de 12 V DC est appliquée aux deux bornes, la vanne s’ouvre et l’eau ou l’air peut passer au travers. Le liquide ne peut circuler que dans un seul sens, indiqué par une flèche sous la vanne.",
+          "meta_keywords": "Électrovanne 12 V DC pour eau / air 1/2 pouce NC, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-50690",
+      "microplanet_id": 50690,
+      "locales": {
+        "ar": {
+          "name": "صمام كهربائي 220 فولط AC للماء / الهواء بمقاس 1/2 بوصة NC",
+          "short_description": "صمام كهربائي 220-240 فولط AC مغلق عادة مع وصلات بمقاس 1/2 بوصة، مصمم لأتمتة فتح وإغلاق دائرة ماء.",
+          "description": "صمام كهربائي 220 فولط AC بمقاس 1/2 بوصة مغلق عادة.\n\nيتيح هذا الصمام الكهربائي التحكم تلقائيًا في وصول الماء باستخدام مفتاح أو مؤقت أو عوامة أو مرحل. تشغيله المغلق عادة، NC، يبقي الممر مغلقًا عندما لا يكون الملف مغذى. تطبيق 220-240 فولط AC يفتح الصمام ويسمح بالتدفق. يناسب بشكل خاص أنظمة الري وملء الخزانات التلقائي وموزعات الماء ومشاريع المنزل الذكي.\n\nالمواصفات التقنية:\n- النوع: صمام كهربائي مغلق عادة\n- جهد الملف: 220-240 فولط AC\n- التردد: 50/60 هرتز\n- التشغيل: تشغيل/إيقاف، مفتوح أو مغلق\n- التوصيل الهيدروليكي: 1/2 بوصة\n- الضغط الإرشادي: 0.02 إلى 0.8 ميغاباسكال، أي 0.2 إلى 8 بار\n- السائل الموصى به: الماء والسوائل النظيفة منخفضة اللزوجة\n- أقصى درجة حرارة إرشادية للسائل: حوالي 60 درجة مئوية\n- جسم بلاستيكي بآلية كهرومغناطيسية\n- طرفان كهربائيان مسطحان\n- اتجاه التدفق مشار إليه بسهم على الجسم\n- مرشح دخل حسب السلسلة\n\nهذه القيم تطابق الموديل المشابه المذكور. تحقق دائمًا من العلامات الموجودة على ملف الوحدة المستلمة.\n\nالتشغيل: الملف غير مغذى، الممر مغلق؛ الملف مغذى بـ 220 فولط AC، الممر مفتوح؛ انقطاع التيار، إغلاق تلقائي. يخدم هذا الصمام فتح الممر أو إغلاقه بالكامل. وهو غير مصمم لضبط التدفق تدريجيًا.\n\nالتطبيقات: الري التلقائي، وملء الخزانات، والأنظمة ذات العوامة الكهربائية، وموزعات الماء، وأجهزة التنقية وتركيبات RO، والتحكم في المضخات ودوائر الماء، والآلات الأوتوماتيكية، ومشاريع المنزل الذكي، ومؤقتات الري.\n\nالتركيب الهيدروليكي: اقطع الماء وفرّغ الضغط من الأنبوب تمامًا، وحدد السهم الذي يشير إلى اتجاه التدفق على الجسم، وثبّت الدخل والمخرج في الاتجاه الصحيح، واستخدم وصلات أنثى متوافقة بمقاس 1/2 بوصة، وضع مادة إحكام مناسبة على اللولبات، وأحكم الوصلات دون قوة مفرطة على الجسم البلاستيكي، ثم أعد الضغط تدريجيًا وتحقق من عدم وجود تسرب. يعمل الموديل بغشاء معزز بالضغط. لذلك يحتاج عادة إلى حد أدنى من الضغط عند الدخل وقد لا يعمل بشكل صحيح مع خزان يُغذى فقط بجاذبية ضعيفة جدًا.\n\nالتوصيل الكهربائي: للملف طرفا تغذية AC دون قطبية، طرف إلى الطور المبدل وطرف إلى المحايد. يجب التحكم في الطور بمفتاح أو موصل أو مرحل ذي أبعاد صحيحة لـ 220-240 فولط AC. يجب ألا يُوصل Arduino أو ESP32 أو Raspberry Pi مباشرة بالملف أبدًا: مرحل تيار كهربائي معزول ضروري.\n\nاحتياطات أساسية: 220 فولط AC يشكل خطر صعق كهربائي مميت. اجعل توصيل التيار الكهربائي يقوم به شخص مؤهل. اقطع القاطع وتحقق من غياب الجهد قبل أي تدخل. ضع الأطراف الكهربائية في علبة عازلة محمية من الماء. يجب ألا يُغمر الملف وتوصيلاته. أضف حماية كهربائية مناسبة للدائرة. لا تتجاوز الضغط ودرجة الحرارة المذكورين على المنتج. لا تستخدمه للغاز أو الوقود أو سائل أكّال دون شهادة مناسبة. هذا الموديل العام غير مضمون لمياه الشرب. نظف المرشح دوريًا وامنع الجزيئات من الوصول إلى الغشاء.",
+          "meta_title": "صمام كهربائي 220 فولط AC للماء / الهواء بمقاس 1/2 بوصة NC",
+          "meta_description": "صمام كهربائي 220-240 فولط AC مغلق عادة مع وصلات بمقاس 1/2 بوصة، مصمم لأتمتة فتح وإغلاق دائرة ماء.",
+          "meta_keywords": "صمام كهربائي 220 فولط AC للماء / الهواء بمقاس 1/2 بوصة NC, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "220 V AC Solenoid Valve for Water / Air, 1/2 Inch, NC",
+          "short_description": "Normally closed 220-240 V AC solenoid valve with 1/2 inch fittings, designed to automate opening and closing a water circuit.",
+          "description": "220 V AC solenoid valve, 1/2 inch, normally closed.\n\nThis solenoid valve automatically controls the water supply using a switch, a timer, a float or a relay. Its normally closed, NC, operation keeps the passage blocked when the coil is not powered. Applying 220-240 V AC opens the valve and allows flow. It suits irrigation systems, automatic tank filling, water dispensers and home automation projects in particular.\n\nTechnical specifications:\n- Type: normally closed solenoid valve\n- Coil voltage: 220-240 V AC\n- Frequency: 50/60 Hz\n- Operation: on/off, open or closed\n- Hydraulic connection: 1/2 inch\n- Indicative pressure: 0.02 to 0.8 MPa, i.e. 0.2 to 8 bar\n- Recommended fluid: water and clean low-viscosity liquids\n- Indicative maximum liquid temperature: about 60 °C\n- Plastic body with electromagnetic mechanism\n- Two flat electrical terminals\n- Flow direction shown by an arrow on the body\n- Inlet filter depending on the series\n\nThese values match the similar model stated. Always check the markings on the coil of the unit received.\n\nOperation: coil not powered, passage closed; coil powered at 220 V AC, passage open; power cut, automatic closing. This valve opens or closes the passage completely. It is not designed to adjust the flow gradually.\n\nApplications: automatic irrigation, tank filling, systems with electric float, water dispensers, purifiers and RO installations, pump and water circuit control, automatic machines, home automation projects, watering timers.\n\nHydraulic installation: cut the water and fully depressurise the pipe, find the arrow showing the flow direction on the body, install the inlet and outlet in the right direction, use compatible female 1/2 inch fittings, apply a suitable sealant on the threads, tighten the fittings without excessive force on the plastic body, then restore pressure gradually and check for leaks. The model works with a pressure-assisted diaphragm. It therefore generally needs a minimum inlet pressure and may not work correctly with a tank fed only by very low gravity.\n\nElectrical connection: the coil has two AC supply terminals with no polarity, one terminal to the switched phase and one terminal to the neutral. The phase must be controlled by a switch, contactor or relay correctly sized for 220-240 V AC. An Arduino, ESP32 or Raspberry Pi must never be connected directly to the coil: an isolated mains relay is essential.\n\nEssential precautions: 220 V AC presents a deadly electrocution risk. Have the mains wiring done by a qualified person. Switch off the breaker and check for absence of voltage before any work. Place the electrical terminals in an insulating housing protected against water. The coil and its connections must not be immersed. Add electrical protection suited to the circuit. Do not exceed the pressure and temperature stated on the product. Do not use it for gas, fuel or a corrosive liquid without suitable certification. This generic model is not guaranteed for drinking water. Clean the filter periodically and keep particles from reaching the diaphragm.",
+          "meta_title": "220 V AC Solenoid Valve for Water / Air, 1/2 Inch, NC",
+          "meta_description": "Normally closed 220-240 V AC solenoid valve with 1/2 inch fittings, designed to automate opening and closing a water circuit.",
+          "meta_keywords": "220 V AC Solenoid Valve for Water / Air, 1/2 Inch, NC, electronics, component"
+        },
+        "fr": {
+          "name": "Électrovanne 220 V AC pour eau / air 1/2 pouce NC",
+          "short_description": "Électrovanne 220-240 V AC normalement fermée avec raccords 1/2 pouce, conçue pour automatiser l’ouverture et la fermeture d’un circuit d’eau.",
+          "description": "Électrovanne 220 V AC 1/2 pouce normalement fermée.\n\nCette électrovanne permet de commander automatiquement l’arrivée d’eau à l’aide d’un interrupteur, d’un programmateur, d’un flotteur ou d’un relais. Son fonctionnement normalement fermé, NC, maintient le passage bloqué lorsque la bobine n’est pas alimentée. L’application de 220-240 V AC ouvre la vanne et autorise l’écoulement. Elle convient notamment aux systèmes d’irrigation, au remplissage automatique de réservoirs, aux distributeurs d’eau et aux projets de domotique.\n\nCaractéristiques techniques :\n- Type : électrovanne normalement fermée\n- Tension de la bobine : 220-240 V AC\n- Fréquence : 50/60 Hz\n- Fonctionnement : tout ou rien, ouverte ou fermée\n- Raccordement hydraulique : 1/2 pouce\n- Pression indicative : 0,02 à 0,8 MPa, soit 0,2 à 8 bars\n- Fluide recommandé : eau et liquides propres à faible viscosité\n- Température maximale indicative du liquide : environ 60 °C\n- Corps en plastique avec mécanisme électromagnétique\n- Deux bornes électriques plates\n- Sens d’écoulement indiqué par une flèche sur le corps\n- Filtre d’entrée selon la série\n\nCes valeurs correspondent au modèle similaire indiqué. Vérifiez toujours les inscriptions présentes sur la bobine de l’exemplaire reçu.\n\nFonctionnement : bobine non alimentée, passage fermé ; bobine alimentée en 220 V AC, passage ouvert ; coupure de courant, fermeture automatique. Cette vanne sert à ouvrir ou fermer complètement le passage. Elle n’est pas conçue pour régler progressivement le débit.\n\nApplications : irrigation automatique, remplissage de réservoirs, systèmes avec flotteur électrique, distributeurs d’eau, purificateurs et installations RO, commande de pompes et circuits d’eau, machines automatiques, projets domotiques, minuteries d’arrosage.\n\nInstallation hydraulique : coupez l’eau et dépressurisez entièrement la conduite, repérez la flèche indiquant le sens d’écoulement sur le corps, installez l’entrée et la sortie dans le bon sens, utilisez des raccords femelles 1/2 pouce compatibles, appliquez un produit d’étanchéité approprié sur les filetages, serrez les raccords sans exercer une force excessive sur le corps en plastique, puis rétablissez progressivement la pression et vérifiez l’absence de fuite. Le modèle fonctionne avec une membrane assistée par la pression. Il nécessite donc généralement une pression minimale à l’entrée et peut ne pas fonctionner correctement avec un réservoir alimenté uniquement par une très faible gravité.\n\nBranchement électrique : la bobine possède deux bornes d’alimentation AC sans polarité, une borne vers la phase commutée et une borne vers le neutre. La phase doit être commandée par un interrupteur, un contacteur ou un relais correctement dimensionné pour 220-240 V AC. Un Arduino, ESP32 ou Raspberry Pi ne doit jamais être raccordé directement à la bobine : un relais secteur isolé est indispensable.\n\nPrécautions essentielles : le 220 V AC présente un risque mortel d’électrocution. Faites réaliser le câblage secteur par une personne qualifiée. Coupez le disjoncteur et vérifiez l’absence de tension avant toute intervention. Placez les bornes électriques dans un boîtier isolant protégé contre l’eau. La bobine et ses connexions ne doivent pas être immergées. Ajoutez une protection électrique adaptée au circuit. Ne dépassez pas la pression et la température indiquées sur le produit. Ne l’utilisez pas pour le gaz, le carburant ou un liquide corrosif sans certification appropriée. Ce modèle générique n’est pas garanti pour l’eau potable. Nettoyez périodiquement le filtre et empêchez les particules d’atteindre la membrane.",
+          "meta_title": "Électrovanne 220 V AC pour eau / air 1/2 pouce NC",
+          "meta_description": "Électrovanne 220-240 V AC normalement fermée avec raccords 1/2 pouce, conçue pour automatiser l’ouverture et la fermeture d’un circuit d’eau.",
+          "meta_keywords": "Électrovanne 220 V AC pour eau / air 1/2 pouce NC, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-5833",
+      "microplanet_id": 5833,
+      "locales": {
+        "ar": {
+          "name": "وحدة التعرف على الصوت Elechouse V3",
+          "short_description": "هذه الوحدة جهاز مدمج للتعرف على الصوت والتحكم الصوتي، متوافق مع Arduino. يمكنها دعم حتى 80 أمرًا، 7 أوامر في نفس الوقت، وهناك طريقتان لاستخدامها، باستخدام المنفذ التسلسلي أو عبر دبابيس GPIO المدمجة.",
+          "description": "وحدة التعرف على الصوت Elechouse V3.\n\nهذه الوحدة جهاز مدمج للتحكم والتعرف على الصوت، متوافق مع Arduino. يمكنها دعم حتى 80 أمرًا، 7 أوامر في نفس الوقت، وهناك طريقتان لاستخدامها، باستخدام المنفذ التسلسلي أو عبر دبابيس GPIO المدمجة. تستطيع بطاقة V3 تخزين حتى 80 أمرًا صوتيًا بمدة 1500 ميلي ثانية لكل منها. تقارن أوامرك بمجموعة أصوات مسجلة مسبقًا. لذلك لا يوجد حاجز لغوي لاستخدام هذه الوحدة. يمكنك تسجيل أمرك بأي لغة، أو حرفيًا يمكن تسجيل أي صوت واستخدامه كأمر. لذلك يجب تدريبها قبل تركها تتعرف على الأوامر الصوتية.\n\nالمواصفات:\n- الجهد: 4.5-5.5 فولط\n- التيار: أقل من 40 ميلي أمبير\n- الواجهة الرقمية: مستوى 5 فولط TTL لـ UART وGPIO\n- الواجهة التناظرية: ميكروفون أحادي القناة 3.5 مم\n- الأبعاد: 31 مم × 50 مم\n- دقة التعرف: 99%، مثالية\n- تدعم 80 أمرًا صوتيًا، 1500 ميلي ثانية، كلمتين أو 3 كلمات\n- 7 أوامر صوتية متزامنة\n- مكتبة Arduino\n- تحكم سهل: UART / GPIO\n- مخرج دبوس عام للتحكم بالمستخدم\n\nورقة البيانات والأكواد متوفرة، وفيديو تعليمي بالعربية ودليل بالإنجليزية.",
+          "meta_title": "وحدة التعرف على الصوت Elechouse V3",
+          "meta_description": "هذه الوحدة جهاز مدمج للتعرف على الصوت والتحكم الصوتي، متوافق مع Arduino. يمكنها دعم حتى 80 أمرًا، 7 أوامر في نفس الوقت، وهناك طريقتان لاستخدامها، باستخدام المنفذ التسلسلي أو عبر دبابيس GPIO المدمجة.",
+          "meta_keywords": "وحدة التعرف على الصوت Elechouse V3, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "Elechouse V3 Voice Recognition Module",
+          "short_description": "This module is a compact device for voice recognition and control, Arduino compatible. It can support up to 80 commands, 7 commands at the same time, and there are two ways to use it, using the serial port or via the built-in GPIO pins.",
+          "description": "Elechouse V3 voice recognition module.\n\nThis module is a compact device for voice control and recognition, Arduino compatible. It can support up to 80 commands, 7 commands at the same time, and there are two ways to use it, using the serial port or via the built-in GPIO pins. The V3 board can store up to 80 voice commands of 1500 milliseconds each. It compares your commands with a set of already recorded voices. There is therefore no language barrier to using this module. You can record your command in any language, or literally any sound can be recorded and used as a command. You must therefore train it before letting it recognise voice commands.\n\nSpecifications:\n- Voltage: 4.5-5.5 V\n- Current: less than 40 mA\n- Digital interface: 5 V TTL level for UART and GPIO\n- Analogue interface: mono-channel 3.5 mm microphone\n- Dimensions: 31 mm x 50 mm\n- Recognition accuracy: 99%, ideal\n- Supports 80 voice commands, 1500 ms, 2 or 3 words\n- 7 simultaneous voice commands\n- Arduino library\n- Easy control: UART / GPIO\n- General user control pin output\n\nDatasheet and codes available, video tutorial in Arabic and tutorial in English.",
+          "meta_title": "Elechouse V3 Voice Recognition Module",
+          "meta_description": "This module is a compact device for voice recognition and control, Arduino compatible. It can support up to 80 commands, 7 commands at the same time, and there are two ways to use it, using the serial port or via the built-in GPIO pins.",
+          "meta_keywords": "Elechouse V3 Voice Recognition Module, electronics, component"
+        },
+        "fr": {
+          "name": "Module de reconnaissance vocale Elechouse V3",
+          "short_description": "Ce module est un appareil compact pour la reconnaissance et le contrôle vocal, compatible Arduino. Il peut supporter jusqu’à 80 commandes, 7 commandes en même temps, et il existe deux façons de l’utiliser, en utilisant le port série ou via les broches GPIO intégrées.",
+          "description": "Module de reconnaissance vocale Elechouse V3.\n\nCe module est un appareil compact pour le contrôle et la reconnaissance vocale, compatible Arduino. Il peut supporter jusqu’à 80 commandes, 7 commandes en même temps, et il existe deux façons de l’utiliser, en utilisant le port série ou via les broches GPIO intégrées. La carte V3 a la capacité de stocker jusqu’à 80 commandes vocales d’une durée de 1500 millisecondes chacune. Elle compare vos commandes avec un ensemble de voix déjà enregistrées. Il n’y a donc pas de barrière linguistique pour utiliser ce module. Vous pouvez enregistrer votre commande dans n’importe quelle langue, ou littéralement n’importe quel son peut être enregistré et utilisé comme une commande. Vous devez donc l’entraîner avant de le laisser reconnaître les commandes vocales.\n\nCaractéristiques :\n- Tension : 4.5-5.5 V\n- Courant : moins de 40 mA\n- Interface digitale : niveau 5 V TTL pour UART et GPIO\n- Interface analogique : microphone mono-canal 3,5 mm\n- Dimensions : 31 mm x 50 mm\n- Précision de reconnaissance : 99%, idéal\n- Supporte 80 voix vocales, 1500 ms, 2 ou 3 mots\n- 7 commandes vocales simultanées\n- Bibliothèque Arduino\n- Contrôle facile : UART / GPIO\n- Sortie de broche générale de contrôle utilisateur\n\nFiche technique et codes disponibles, vidéo tutoriel en arabe et tutoriel en anglais.",
+          "meta_title": "Module de reconnaissance vocale Elechouse V3",
+          "meta_description": "Ce module est un appareil compact pour la reconnaissance et le contrôle vocal, compatible Arduino. Il peut supporter jusqu’à 80 commandes, 7 commandes en même temps, et il existe deux façons de l’utiliser, en utilisant le port série ou via les broches GPIO intégrées.",
+          "meta_keywords": "Module de reconnaissance vocale Elechouse V3, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3362",
+      "microplanet_id": 3362,
+      "locales": {
+        "ar": {
+          "name": "مقاومة 1/4 واط بدقة 1%، عبوة من 5",
+          "short_description": "مقاومات قدرة 1/4 واط، يمكنك الاختيار بين 80 قيمة من 0.22 أوم إلى 10 ميغا أوم، بدقة عالية 1%. القدرة: 1/4 واط. الدقة: 1%.",
+          "description": "مقاومة 1/4 واط، 65 قيمة، بدقة 1%، عبوة واحدة = 5 وحدات.\n\nمقاومة 1/4 واط، يمكنك الاختيار بين 80 قيمة من 0.22 أوم إلى 10 ميغا أوم، بدقة عالية 1%، تُباع في عبوات، كل منها تحتوي على 5 مقاومات.\n\nالقدرة: 1/4 واط\nالدقة: 1%\n\nالقيم: 0.22 أوم، 1 أوم، 2 أوم، 4.7 أوم، 7.5 أوم، 10 أوم، 15 أوم، 18 أوم، 22 أوم، 30 أوم، 39 أوم، 47 أوم، 68 أوم، 75 أوم، 100 أوم، 120 أوم، 150 أوم، 180 أوم، 200 أوم، 220 أوم، 270 أوم، 330 أوم، 360 أوم، 390 أوم، 470 أوم، 560 أوم، 680 أوم، 820 أوم، 1 كيلو أوم، 1.2 كيلو أوم، 1.3 كيلو أوم، 1.5 كيلو أوم، 1.8 كيلو أوم، 2 كيلو أوم، 2.2 كيلو أوم، 2.4 كيلو أوم، 2.7 كيلو أوم، 3 كيلو أوم، 3.3 كيلو أوم، 3.6 كيلو أوم، 3.9 كيلو أوم، 4.7 كيلو أوم، 5.1 كيلو أوم، 5.6 كيلو أوم، 6.8 كيلو أوم، 7.5 كيلو أوم، 8.2 كيلو أوم، 10 كيلو أوم، 12 كيلو أوم، 15 كيلو أوم، 18 كيلو أوم، 22 كيلو أوم، 27 كيلو أوم، 33 كيلو أوم، 39 كيلو أوم، 47 كيلو أوم، 56 كيلو أوم، 68 كيلو أوم، 75 كيلو أوم، 100 كيلو أوم، 130 كيلو أوم، 150 كيلو أوم، 180 كيلو أوم، 200 كيلو أوم، 220 كيلو أوم، 240 كيلو أوم، 270 كيلو أوم، 300 كيلو أوم، 330 كيلو أوم، 390 كيلو أوم، 470 كيلو أوم، 510 كيلو أوم، 560 كيلو أوم، 680 كيلو أوم، 820 كيلو أوم، 1 ميغا أوم، 2.7 ميغا أوم، 3.3 ميغا أوم، 4.7 ميغا أوم، 10 ميغا أوم.\n\nتناقض محفوظ كما هو في المصدر: العنوان يذكر 65 قيمة، والنص يذكر 80 قيمة، والقائمة تحتوي على عدد مختلف من القيم.",
+          "meta_title": "مقاومة 1/4 واط بدقة 1%، عبوة من 5",
+          "meta_description": "مقاومات قدرة 1/4 واط، يمكنك الاختيار بين 80 قيمة من 0.22 أوم إلى 10 ميغا أوم، بدقة عالية 1%. القدرة: 1/4 واط. الدقة: 1%.",
+          "meta_keywords": "مقاومة 1/4 واط بدقة 1%، عبوة من 5, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "1/4 W Resistor, 1% Precision, Pack of 5",
+          "short_description": "1/4 W power resistors, choose from 80 values from 0.22 Ω to 10 MΩ, with high 1% precision. Power: 1/4 W. Precision: 1%.",
+          "description": "1/4 W resistor, 65 values, 1% precision, 1 pack = 5 units.\n\n1/4 W resistor, choose from 80 values from 0.22 Ω to 10 MΩ, with high 1% precision, sold in packs, each containing 5 resistors.\n\nPower: 1/4 W\nPrecision: 1%\n\nValues: 0.22 Ω, 1 Ω, 2 Ω, 4.7 Ω, 7.5 Ω, 10 Ω, 15 Ω, 18 Ω, 22 Ω, 30 Ω, 39 Ω, 47 Ω, 68 Ω, 75 Ω, 100 Ω, 120 Ω, 150 Ω, 180 Ω, 200 Ω, 220 Ω, 270 Ω, 330 Ω, 360 Ω, 390 Ω, 470 Ω, 560 Ω, 680 Ω, 820 Ω, 1 KΩ, 1.2 KΩ, 1.3 KΩ, 1.5 KΩ, 1.8 KΩ, 2 KΩ, 2.2 KΩ, 2.4 KΩ, 2.7 KΩ, 3 KΩ, 3.3 KΩ, 3.6 KΩ, 3.9 KΩ, 4.7 KΩ, 5.1 KΩ, 5.6 KΩ, 6.8 KΩ, 7.5 KΩ, 8.2 KΩ, 10 KΩ, 12 KΩ, 15 KΩ, 18 KΩ, 22 KΩ, 27 KΩ, 33 KΩ, 39 KΩ, 47 KΩ, 56 KΩ, 68 KΩ, 75 KΩ, 100 KΩ, 130 KΩ, 150 KΩ, 180 KΩ, 200 KΩ, 220 KΩ, 240 KΩ, 270 KΩ, 300 KΩ, 330 KΩ, 390 KΩ, 470 KΩ, 510 KΩ, 560 KΩ, 680 KΩ, 820 KΩ, 1 MΩ, 2.7 MΩ, 3.3 MΩ, 4.7 MΩ, 10 MΩ.\n\nContradiction kept exactly as in the source: the title states 65 values, the text states 80 values, and the list contains a different number of values.",
+          "meta_title": "1/4 W Resistor, 1% Precision, Pack of 5",
+          "meta_description": "1/4 W power resistors, choose from 80 values from 0.22 Ω to 10 MΩ, with high 1% precision. Power: 1/4 W. Precision: 1%.",
+          "meta_keywords": "1/4 W Resistor, 1% Precision, Pack of 5, electronics, component"
+        },
+        "fr": {
+          "name": "Résistance 1/4 W précision 1%, paquet de 5",
+          "short_description": "Résistances de puissance 1/4 W, vous pouvez choisir entre 80 valeurs de 0.22 Ω à 10 MΩ, avec une haute précision de 1%. Puissance : 1/4 W. Précision : 1%.",
+          "description": "Résistance 1/4 W, 65 valeurs, précision 1%, 1 paquet = 5 unités.\n\nRésistance 1/4 W, vous pouvez choisir entre 80 valeurs de 0.22 Ω à 10 MΩ, avec une haute précision de 1%, vendue par paquets, chacun contient 5 résistances.\n\nPuissance : 1/4 W\nPrécision : 1%\n\nValeurs : 0.22 Ω, 1 Ω, 2 Ω, 4.7 Ω, 7.5 Ω, 10 Ω, 15 Ω, 18 Ω, 22 Ω, 30 Ω, 39 Ω, 47 Ω, 68 Ω, 75 Ω, 100 Ω, 120 Ω, 150 Ω, 180 Ω, 200 Ω, 220 Ω, 270 Ω, 330 Ω, 360 Ω, 390 Ω, 470 Ω, 560 Ω, 680 Ω, 820 Ω, 1 KΩ, 1.2 KΩ, 1.3 KΩ, 1.5 KΩ, 1.8 KΩ, 2 KΩ, 2.2 KΩ, 2.4 KΩ, 2.7 KΩ, 3 KΩ, 3.3 KΩ, 3.6 KΩ, 3.9 KΩ, 4.7 KΩ, 5.1 KΩ, 5.6 KΩ, 6.8 KΩ, 7.5 KΩ, 8.2 KΩ, 10 KΩ, 12 KΩ, 15 KΩ, 18 KΩ, 22 KΩ, 27 KΩ, 33 KΩ, 39 KΩ, 47 KΩ, 56 KΩ, 68 KΩ, 75 KΩ, 100 KΩ, 130 KΩ, 150 KΩ, 180 KΩ, 200 KΩ, 220 KΩ, 240 KΩ, 270 KΩ, 300 KΩ, 330 KΩ, 390 KΩ, 470 KΩ, 510 KΩ, 560 KΩ, 680 KΩ, 820 KΩ, 1 MΩ, 2.7 MΩ, 3.3 MΩ, 4.7 MΩ, 10 MΩ.\n\nContradiction gardée telle quelle dans la source : le titre indique 65 valeurs, le texte indique 80 valeurs, et la liste comporte un nombre différent de valeurs.",
+          "meta_title": "Résistance 1/4 W précision 1%, paquet de 5",
+          "meta_description": "Résistances de puissance 1/4 W, vous pouvez choisir entre 80 valeurs de 0.22 Ω à 10 MΩ, avec une haute précision de 1%. Puissance : 1/4 W. Précision : 1%.",
+          "meta_keywords": "Résistance 1/4 W précision 1%, paquet de 5, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3636",
+      "microplanet_id": 3636,
+      "locales": {
+        "ar": {
+          "name": "ديود تبديل سريع 1N4148 بتيار 0.2 أمبير وجهد 100 فولط",
+          "short_description": "ديود تبديل سريع 1N4148، بتيار 200 ميلي أمبير وجهد 100 فولط.",
+          "description": "ديود تبديل سريع 1N4148، بتيار 200 ميلي أمبير وجهد 100 فولط.",
+          "meta_title": "ديود تبديل سريع 1N4148 بتيار 0.2 أمبير وجهد 100 فولط",
+          "meta_description": "ديود تبديل سريع 1N4148، بتيار 200 ميلي أمبير وجهد 100 فولط.",
+          "meta_keywords": "ديود تبديل سريع 1N4148 بتيار 0.2 أمبير وجهد 100 فولط, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "1N4148 Fast Switching Diode 0.2 A 100 V",
+          "short_description": "1N4148 fast switching diode, 200 mA, 100 V.",
+          "description": "1N4148 fast switching diode, 200 mA, 100 V.",
+          "meta_title": "1N4148 Fast Switching Diode 0.2 A 100 V",
+          "meta_description": "1N4148 fast switching diode, 200 mA, 100 V.",
+          "meta_keywords": "1N4148 Fast Switching Diode 0.2 A 100 V, electronics, component"
+        },
+        "fr": {
+          "name": "Diode de commutation rapide 1N4148 0.2 A 100 V",
+          "short_description": "Diode de commutation rapide 1N4148, 200 mA, 100 V.",
+          "description": "Diode de commutation rapide 1N4148, 200 mA, 100 V.",
+          "meta_title": "Diode de commutation rapide 1N4148 0.2 A 100 V",
+          "meta_description": "Diode de commutation rapide 1N4148, 200 mA, 100 V.",
+          "meta_keywords": "Diode de commutation rapide 1N4148 0.2 A 100 V, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3637",
+      "microplanet_id": 3637,
+      "locales": {
+        "ar": {
+          "name": "ديود تبديل سريع FR107 بتيار 1 أمبير وجهد 1000 فولط",
+          "short_description": "ديود تبديل سريع FR107، بتيار 1 أمبير وجهد 1000 فولط.",
+          "description": "ديود تبديل سريع FR107، بتيار 1 أمبير وجهد 1000 فولط.",
+          "meta_title": "ديود تبديل سريع FR107 بتيار 1 أمبير وجهد 1000 فولط",
+          "meta_description": "ديود تبديل سريع FR107، بتيار 1 أمبير وجهد 1000 فولط.",
+          "meta_keywords": "ديود تبديل سريع FR107 بتيار 1 أمبير وجهد 1000 فولط, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "FR107 Fast Switching Diode 1 A 1000 V",
+          "short_description": "FR107 fast switching diode, 1 A, 1000 V.",
+          "description": "FR107 fast switching diode, 1 A, 1000 V.",
+          "meta_title": "FR107 Fast Switching Diode 1 A 1000 V",
+          "meta_description": "FR107 fast switching diode, 1 A, 1000 V.",
+          "meta_keywords": "FR107 Fast Switching Diode 1 A 1000 V, electronics, component"
+        },
+        "fr": {
+          "name": "Diode de commutation rapide FR107 1 A 1000 V",
+          "short_description": "Diode de commutation rapide FR107, 1 A, 1000 V.",
+          "description": "Diode de commutation rapide FR107, 1 A, 1000 V.",
+          "meta_title": "Diode de commutation rapide FR107 1 A 1000 V",
+          "meta_description": "Diode de commutation rapide FR107, 1 A, 1000 V.",
+          "meta_keywords": "Diode de commutation rapide FR107 1 A 1000 V, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3638",
+      "microplanet_id": 3638,
+      "locales": {
+        "ar": {
+          "name": "ديود تبديل سريع FR207 بتيار 2 أمبير وجهد 1000 فولط",
+          "short_description": "ديود تبديل سريع FR207، بتيار 2 أمبير وجهد 1000 فولط.",
+          "description": "ديود تبديل سريع FR207، بتيار 2 أمبير وجهد 1000 فولط.",
+          "meta_title": "ديود تبديل سريع FR207 بتيار 2 أمبير وجهد 1000 فولط",
+          "meta_description": "ديود تبديل سريع FR207، بتيار 2 أمبير وجهد 1000 فولط.",
+          "meta_keywords": "ديود تبديل سريع FR207 بتيار 2 أمبير وجهد 1000 فولط, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "FR207 Fast Switching Diode 2 A 1000 V",
+          "short_description": "FR207 fast switching diode, 2 A, 1000 V.",
+          "description": "FR207 fast switching diode, 2 A, 1000 V.",
+          "meta_title": "FR207 Fast Switching Diode 2 A 1000 V",
+          "meta_description": "FR207 fast switching diode, 2 A, 1000 V.",
+          "meta_keywords": "FR207 Fast Switching Diode 2 A 1000 V, electronics, component"
+        },
+        "fr": {
+          "name": "Diode de commutation rapide FR207 2 A 1000 V",
+          "short_description": "Diode de commutation rapide FR207, 2 A, 1000 V.",
+          "description": "Diode de commutation rapide FR207, 2 A, 1000 V.",
+          "meta_title": "Diode de commutation rapide FR207 2 A 1000 V",
+          "meta_description": "Diode de commutation rapide FR207, 2 A, 1000 V.",
+          "meta_keywords": "Diode de commutation rapide FR207 2 A 1000 V, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-23576",
+      "microplanet_id": 23576,
+      "locales": {
+        "ar": {
+          "name": "ترانزستور NPN TO-220 BD911 بتيار 15 أمبير وجهد 100 فولط",
+          "short_description": "ترانزستور NPN TO-220 BD911، بتيار 15 أمبير وجهد 100 فولط.",
+          "description": "ترانزستور NPN TO-220 BD911، بتيار 15 أمبير وجهد 100 فولط.",
+          "meta_title": "ترانزستور NPN TO-220 BD911 بتيار 15 أمبير وجهد 100 فولط",
+          "meta_description": "ترانزستور NPN TO-220 BD911، بتيار 15 أمبير وجهد 100 فولط.",
+          "meta_keywords": "ترانزستور NPN TO-220 BD911 بتيار 15 أمبير وجهد 100 فولط, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "BD911 NPN Transistor TO-220, 15 A 100 V",
+          "short_description": "BD911 NPN transistor TO-220, 15 A, 100 V.",
+          "description": "BD911 NPN transistor TO-220, 15 A, 100 V.",
+          "meta_title": "BD911 NPN Transistor TO-220, 15 A 100 V",
+          "meta_description": "BD911 NPN transistor TO-220, 15 A, 100 V.",
+          "meta_keywords": "BD911 NPN Transistor TO-220, 15 A 100 V, electronics, component"
+        },
+        "fr": {
+          "name": "Transistor NPN TO-220 BD911 15 A 100 V",
+          "short_description": "Transistor NPN TO-220 BD911, 15 A, 100 V.",
+          "description": "Transistor NPN TO-220 BD911, 15 A, 100 V.",
+          "meta_title": "Transistor NPN TO-220 BD911 15 A 100 V",
+          "meta_description": "Transistor NPN TO-220 BD911, 15 A, 100 V.",
+          "meta_keywords": "Transistor NPN TO-220 BD911 15 A 100 V, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-23582",
+      "microplanet_id": 23582,
+      "locales": {
+        "ar": {
+          "name": "ترانزستور NPN TO-220 TIP41C بتيار 6 أمبير وجهد 100 فولط",
+          "short_description": "ترانزستور NPN TO-220 TIP41C، بتيار 6 أمبير وجهد 100 فولط.",
+          "description": "ترانزستور NPN TO-220 TIP41C، بتيار 6 أمبير وجهد 100 فولط.",
+          "meta_title": "ترانزستور NPN TO-220 TIP41C بتيار 6 أمبير وجهد 100 فولط",
+          "meta_description": "ترانزستور NPN TO-220 TIP41C، بتيار 6 أمبير وجهد 100 فولط.",
+          "meta_keywords": "ترانزستور NPN TO-220 TIP41C بتيار 6 أمبير وجهد 100 فولط, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "TIP41C NPN Transistor TO-220, 6 A 100 V",
+          "short_description": "TIP41C NPN transistor TO-220, 6 A, 100 V.",
+          "description": "TIP41C NPN transistor TO-220, 6 A, 100 V.",
+          "meta_title": "TIP41C NPN Transistor TO-220, 6 A 100 V",
+          "meta_description": "TIP41C NPN transistor TO-220, 6 A, 100 V.",
+          "meta_keywords": "TIP41C NPN Transistor TO-220, 6 A 100 V, electronics, component"
+        },
+        "fr": {
+          "name": "Transistor NPN TO-220 TIP41C 6 A 100 V",
+          "short_description": "Transistor NPN TO-220 TIP41C, 6 A, 100 V.",
+          "description": "Transistor NPN TO-220 TIP41C, 6 A, 100 V.",
+          "meta_title": "Transistor NPN TO-220 TIP41C 6 A 100 V",
+          "meta_description": "Transistor NPN TO-220 TIP41C, 6 A, 100 V.",
+          "meta_keywords": "Transistor NPN TO-220 TIP41C 6 A 100 V, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3663",
+      "microplanet_id": 3663,
+      "locales": {
+        "ar": {
+          "name": "ترانزستور دارلينغتون PNP TO-220 TIP127 بتيار 5 أمبير وجهد 100 فولط",
+          "short_description": "ترانزستور دارلينغتون PNP TO-220 TIP127، بتيار 5 أمبير وجهد 100 فولط.",
+          "description": "ترانزستور دارلينغتون PNP TO-220 TIP127، بتيار 5 أمبير وجهد 100 فولط.",
+          "meta_title": "ترانزستور دارلينغتون PNP TO-220 TIP127 بتيار 5 أمبير وجهد 100 فولط",
+          "meta_description": "ترانزستور دارلينغتون PNP TO-220 TIP127، بتيار 5 أمبير وجهد 100 فولط.",
+          "meta_keywords": "ترانزستور دارلينغتون PNP TO-220 TIP127 بتيار 5 أمبير وجهد 100 فولط, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "TIP127 PNP Darlington Transistor TO-220, 5 A 100 V",
+          "short_description": "TIP127 PNP Darlington transistor TO-220, 5 A, 100 V.",
+          "description": "TIP127 PNP Darlington transistor TO-220, 5 A, 100 V.",
+          "meta_title": "TIP127 PNP Darlington Transistor TO-220, 5 A 100 V",
+          "meta_description": "TIP127 PNP Darlington transistor TO-220, 5 A, 100 V.",
+          "meta_keywords": "TIP127 PNP Darlington Transistor TO-220, 5 A 100 V, electronics, component"
+        },
+        "fr": {
+          "name": "Transistor Darlington PNP TO-220 TIP127 5 A 100 V",
+          "short_description": "Transistor Darlington PNP TO-220 TIP127, 5 A, 100 V.",
+          "description": "Transistor Darlington PNP TO-220 TIP127, 5 A, 100 V.",
+          "meta_title": "Transistor Darlington PNP TO-220 TIP127 5 A 100 V",
+          "meta_description": "Transistor Darlington PNP TO-220 TIP127, 5 A, 100 V.",
+          "meta_keywords": "Transistor Darlington PNP TO-220 TIP127 5 A 100 V, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3664",
+      "microplanet_id": 3664,
+      "locales": {
+        "ar": {
+          "name": "ترانزستور دارلينغتون NPN TO-220 TIP122 بتيار 5 أمبير وجهد 100 فولط",
+          "short_description": "ترانزستور دارلينغتون NPN TO-220 TIP122، بتيار 5 أمبير وجهد 100 فولط.",
+          "description": "ترانزستور دارلينغتون NPN TO-220 TIP122، بتيار 5 أمبير وجهد 100 فولط.",
+          "meta_title": "ترانزستور دارلينغتون NPN TO-220 TIP122 بتيار 5 أمبير وجهد 100 فولط",
+          "meta_description": "ترانزستور دارلينغتون NPN TO-220 TIP122، بتيار 5 أمبير وجهد 100 فولط.",
+          "meta_keywords": "ترانزستور دارلينغتون NPN TO-220 TIP122 بتيار 5 أمبير وجهد 100 فولط, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "TIP122 NPN Darlington Transistor TO-220, 5 A 100 V",
+          "short_description": "TIP122 NPN Darlington transistor TO-220, 5 A, 100 V.",
+          "description": "TIP122 NPN Darlington transistor TO-220, 5 A, 100 V.",
+          "meta_title": "TIP122 NPN Darlington Transistor TO-220, 5 A 100 V",
+          "meta_description": "TIP122 NPN Darlington transistor TO-220, 5 A, 100 V.",
+          "meta_keywords": "TIP122 NPN Darlington Transistor TO-220, 5 A 100 V, electronics, component"
+        },
+        "fr": {
+          "name": "Transistor Darlington NPN TO-220 TIP122 5 A 100 V",
+          "short_description": "Transistor Darlington NPN TO-220 TIP122, 5 A, 100 V.",
+          "description": "Transistor Darlington NPN TO-220 TIP122, 5 A, 100 V.",
+          "meta_title": "Transistor Darlington NPN TO-220 TIP122 5 A 100 V",
+          "meta_description": "Transistor Darlington NPN TO-220 TIP122, 5 A, 100 V.",
+          "meta_keywords": "Transistor Darlington NPN TO-220 TIP122 5 A 100 V, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3672",
+      "microplanet_id": 3672,
+      "locales": {
+        "ar": {
+          "name": "ثايرستور TO-220 BT151 بتيار 7.5 أمبير وجهد 800 فولط",
+          "short_description": "ثايرستور TO-220 BT151، بتيار 7.5 أمبير وجهد 800 فولط. المرجع BT151-800R حسب النص القصير في المصدر.",
+          "description": "ثايرستور TO-220 BT151، بتيار 7.5 أمبير وجهد 800 فولط. المرجع BT151-800R حسب النص القصير في المصدر.",
+          "meta_title": "ثايرستور TO-220 BT151 بتيار 7.5 أمبير وجهد 800 فولط",
+          "meta_description": "ثايرستور TO-220 BT151، بتيار 7.5 أمبير وجهد 800 فولط. المرجع BT151-800R حسب النص القصير في المصدر.",
+          "meta_keywords": "ثايرستور TO-220 BT151 بتيار 7.5 أمبير وجهد 800 فولط, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "BT151 Thyristor TO-220, 7.5 A 800 V",
+          "short_description": "BT151 thyristor TO-220, 7.5 A, 800 V. Reference BT151-800R as per the source short text.",
+          "description": "BT151 thyristor TO-220, 7.5 A, 800 V. Reference BT151-800R as per the source short text.",
+          "meta_title": "BT151 Thyristor TO-220, 7.5 A 800 V",
+          "meta_description": "BT151 thyristor TO-220, 7.5 A, 800 V. Reference BT151-800R as per the source short text.",
+          "meta_keywords": "BT151 Thyristor TO-220, 7.5 A 800 V, electronics, component"
+        },
+        "fr": {
+          "name": "Thyristor TO-220 BT151 7.5 A 800 V",
+          "short_description": "Thyristor TO-220 BT151, 7.5 A, 800 V. Référence BT151-800R selon le texte court de la source.",
+          "description": "Thyristor TO-220 BT151, 7.5 A, 800 V. Référence BT151-800R selon le texte court de la source.",
+          "meta_title": "Thyristor TO-220 BT151 7.5 A 800 V",
+          "meta_description": "Thyristor TO-220 BT151, 7.5 A, 800 V. Référence BT151-800R selon le texte court de la source.",
+          "meta_keywords": "Thyristor TO-220 BT151 7.5 A 800 V, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3674",
+      "microplanet_id": 3674,
+      "locales": {
+        "ar": {
+          "name": "ترياك TO-220 BT136 بتيار 4 أمبير وجهد 600 فولط",
+          "short_description": "ترياك TO-220 BT136، بتيار 4 أمبير وجهد 600 فولط.",
+          "description": "ترياك TO-220 BT136، بتيار 4 أمبير وجهد 600 فولط.",
+          "meta_title": "ترياك TO-220 BT136 بتيار 4 أمبير وجهد 600 فولط",
+          "meta_description": "ترياك TO-220 BT136، بتيار 4 أمبير وجهد 600 فولط.",
+          "meta_keywords": "ترياك TO-220 BT136 بتيار 4 أمبير وجهد 600 فولط, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "BT136 Triac TO-220, 4 A 600 V",
+          "short_description": "BT136 triac TO-220, 4 A, 600 V.",
+          "description": "BT136 triac TO-220, 4 A, 600 V.",
+          "meta_title": "BT136 Triac TO-220, 4 A 600 V",
+          "meta_description": "BT136 triac TO-220, 4 A, 600 V.",
+          "meta_keywords": "BT136 Triac TO-220, 4 A 600 V, electronics, component"
+        },
+        "fr": {
+          "name": "Triac TO-220 BT136 4 A 600 V",
+          "short_description": "Triac TO-220 BT136, 4 A, 600 V.",
+          "description": "Triac TO-220 BT136, 4 A, 600 V.",
+          "meta_title": "Triac TO-220 BT136 4 A 600 V",
+          "meta_description": "Triac TO-220 BT136, 4 A, 600 V.",
+          "meta_keywords": "Triac TO-220 BT136 4 A 600 V, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-6117",
+      "microplanet_id": 6117,
+      "locales": {
+        "ar": {
+          "name": "ترياك TO-220 BTA24 بتيار 25 أمبير وجهد 600 فولط",
+          "short_description": "ترياك TO-220 BTA24، بتيار 25 أمبير وجهد 600 فولط. ترياك بتيار مرتفع، ومقاومة حرارية منخفضة مع ربط بالمشبك، وتبديل مرتفع، 4 أرباع، أو تبديل مرتفع جدًا، 3 أرباع.",
+          "description": "ترياك TO-220 BTA24، بتيار 25 أمبير وجهد 600 فولط. ترياك بتيار مرتفع، ومقاومة حرارية منخفضة مع ربط بالمشبك، وتبديل مرتفع، 4 أرباع، أو تبديل مرتفع جدًا، 3 أرباع.",
+          "meta_title": "ترياك TO-220 BTA24 بتيار 25 أمبير وجهد 600 فولط",
+          "meta_description": "ترياك TO-220 BTA24، بتيار 25 أمبير وجهد 600 فولط. ترياك بتيار مرتفع، ومقاومة حرارية منخفضة مع ربط بالمشبك، وتبديل مرتفع، 4 أرباع، أو تبديل مرتفع جدًا، 3 أرباع.",
+          "meta_keywords": "ترياك TO-220 BTA24 بتيار 25 أمبير وجهد 600 فولط, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "BTA24 Triac TO-220, 25 A 600 V",
+          "short_description": "BTA24 triac TO-220, 25 A, 600 V. High-current triac, low thermal resistance with clip bonding, high switching, 4 quadrants, or very high switching, 3 quadrants.",
+          "description": "BTA24 triac TO-220, 25 A, 600 V. High-current triac, low thermal resistance with clip bonding, high switching, 4 quadrants, or very high switching, 3 quadrants.",
+          "meta_title": "BTA24 Triac TO-220, 25 A 600 V",
+          "meta_description": "BTA24 triac TO-220, 25 A, 600 V. High-current triac, low thermal resistance with clip bonding, high switching, 4 quadrants, or very high switching, 3 quadrants.",
+          "meta_keywords": "BTA24 Triac TO-220, 25 A 600 V, electronics, component"
+        },
+        "fr": {
+          "name": "Triac TO-220 BTA24 25 A 600 V",
+          "short_description": "Triac TO-220 BTA24, 25 A, 600 V. Triac de courant élevé, faible résistance thermique avec liaison par clip, commutation élevée, 4 quadrants, ou très élevée, commutation, 3 quadrants.",
+          "description": "Triac TO-220 BTA24, 25 A, 600 V. Triac de courant élevé, faible résistance thermique avec liaison par clip, commutation élevée, 4 quadrants, ou très élevée, commutation, 3 quadrants.",
+          "meta_title": "Triac TO-220 BTA24 25 A 600 V",
+          "meta_description": "Triac TO-220 BTA24, 25 A, 600 V. Triac de courant élevé, faible résistance thermique avec liaison par clip, commutation élevée, 4 quadrants, ou très élevée, commutation, 3 quadrants.",
+          "meta_keywords": "Triac TO-220 BTA24 25 A 600 V, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-20818",
+      "microplanet_id": 20818,
+      "locales": {
+        "ar": {
+          "name": "ترياك TO-220 BTA16 بتيار 16 أمبير وجهد 600 فولط",
+          "short_description": "ترياك TO-220 BTA16، بتيار 16 أمبير وجهد 600 فولط. ترياك بتيار مرتفع، ومقاومة حرارية منخفضة مع ربط بالمشبك، وتبديل مرتفع، 4 أرباع، أو تبديل مرتفع جدًا، 3 أرباع.",
+          "description": "ترياك TO-220 BTA16، بتيار 16 أمبير وجهد 600 فولط. ترياك بتيار مرتفع، ومقاومة حرارية منخفضة مع ربط بالمشبك، وتبديل مرتفع، 4 أرباع، أو تبديل مرتفع جدًا، 3 أرباع.",
+          "meta_title": "ترياك TO-220 BTA16 بتيار 16 أمبير وجهد 600 فولط",
+          "meta_description": "ترياك TO-220 BTA16، بتيار 16 أمبير وجهد 600 فولط. ترياك بتيار مرتفع، ومقاومة حرارية منخفضة مع ربط بالمشبك، وتبديل مرتفع، 4 أرباع، أو تبديل مرتفع جدًا، 3 أرباع.",
+          "meta_keywords": "ترياك TO-220 BTA16 بتيار 16 أمبير وجهد 600 فولط, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "BTA16 Triac TO-220, 16 A 600 V",
+          "short_description": "BTA16 triac TO-220, 16 A, 600 V. High-current triac, low thermal resistance with clip bonding, high switching, 4 quadrants, or very high switching, 3 quadrants.",
+          "description": "BTA16 triac TO-220, 16 A, 600 V. High-current triac, low thermal resistance with clip bonding, high switching, 4 quadrants, or very high switching, 3 quadrants.",
+          "meta_title": "BTA16 Triac TO-220, 16 A 600 V",
+          "meta_description": "BTA16 triac TO-220, 16 A, 600 V. High-current triac, low thermal resistance with clip bonding, high switching, 4 quadrants, or very high switching, 3 quadrants.",
+          "meta_keywords": "BTA16 Triac TO-220, 16 A 600 V, electronics, component"
+        },
+        "fr": {
+          "name": "Triac TO-220 BTA16 16 A 600 V",
+          "short_description": "Triac TO-220 BTA16, 16 A, 600 V. Triac de courant élevé, faible résistance thermique avec liaison par clip, commutation élevée, 4 quadrants, ou très élevée, commutation, 3 quadrants.",
+          "description": "Triac TO-220 BTA16, 16 A, 600 V. Triac de courant élevé, faible résistance thermique avec liaison par clip, commutation élevée, 4 quadrants, ou très élevée, commutation, 3 quadrants.",
+          "meta_title": "Triac TO-220 BTA16 16 A 600 V",
+          "meta_description": "Triac TO-220 BTA16, 16 A, 600 V. Triac de courant élevé, faible résistance thermique avec liaison par clip, commutation élevée, 4 quadrants, ou très élevée, commutation, 3 quadrants.",
+          "meta_keywords": "Triac TO-220 BTA16 16 A 600 V, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-7134",
+      "microplanet_id": 7134,
+      "locales": {
+        "ar": {
+          "name": "محول AC-DC TNY178PN بقدرة 16 واط",
+          "short_description": "محول AC-DC TNY178PN، بقدرة 16 واط، 85-265 فولط AC، DIP8.",
+          "description": "محول AC-DC TNY178PN، بقدرة 16 واط، 85-265 فولط AC، DIP8.",
+          "meta_title": "محول AC-DC TNY178PN بقدرة 16 واط",
+          "meta_description": "محول AC-DC TNY178PN، بقدرة 16 واط، 85-265 فولط AC، DIP8.",
+          "meta_keywords": "محول AC-DC TNY178PN بقدرة 16 واط, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "TNY178PN AC-DC Converter, 16 W",
+          "short_description": "TNY178PN AC-DC converter, 16 W, 85-265 VAC, DIP8.",
+          "description": "TNY178PN AC-DC converter, 16 W, 85-265 VAC, DIP8.",
+          "meta_title": "TNY178PN AC-DC Converter, 16 W",
+          "meta_description": "TNY178PN AC-DC converter, 16 W, 85-265 VAC, DIP8.",
+          "meta_keywords": "TNY178PN AC-DC Converter, 16 W, electronics, component"
+        },
+        "fr": {
+          "name": "Convertisseur AC-DC TNY178PN 16 W",
+          "short_description": "Convertisseur AC-DC TNY178PN, 16 W, 85-265 VAC, DIP8.",
+          "description": "Convertisseur AC-DC TNY178PN, 16 W, 85-265 VAC, DIP8.",
+          "meta_title": "Convertisseur AC-DC TNY178PN 16 W",
+          "meta_description": "Convertisseur AC-DC TNY178PN, 16 W, 85-265 VAC, DIP8.",
+          "meta_keywords": "Convertisseur AC-DC TNY178PN 16 W, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-7145",
+      "microplanet_id": 7145,
+      "locales": {
+        "ar": {
+          "name": "محول AC-DC LNK305PN",
+          "short_description": "محول AC-DC LNK305PN، 85-265 فولط AC، DIP8.",
+          "description": "محول AC-DC LNK305PN، 85-265 فولط AC، DIP8.",
+          "meta_title": "محول AC-DC LNK305PN",
+          "meta_description": "محول AC-DC LNK305PN، 85-265 فولط AC، DIP8.",
+          "meta_keywords": "محول AC-DC LNK305PN, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "LNK305PN AC-DC Converter",
+          "short_description": "LNK305PN AC-DC converter, 85-265 VAC, DIP8.",
+          "description": "LNK305PN AC-DC converter, 85-265 VAC, DIP8.",
+          "meta_title": "LNK305PN AC-DC Converter",
+          "meta_description": "LNK305PN AC-DC converter, 85-265 VAC, DIP8.",
+          "meta_keywords": "LNK305PN AC-DC Converter, electronics, component"
+        },
+        "fr": {
+          "name": "Convertisseur AC-DC LNK305PN",
+          "short_description": "Convertisseur AC-DC LNK305PN, 85-265 VAC, DIP8.",
+          "description": "Convertisseur AC-DC LNK305PN, 85-265 VAC, DIP8.",
+          "meta_title": "Convertisseur AC-DC LNK305PN",
+          "meta_description": "Convertisseur AC-DC LNK305PN, 85-265 VAC, DIP8.",
+          "meta_keywords": "Convertisseur AC-DC LNK305PN, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-5964",
+      "microplanet_id": 5964,
+      "locales": {
+        "ar": {
+          "name": "منظم جهد TO-220 LM338 بجهد 1.2 فولط-32 فولط وتيار 5 أمبير",
+          "short_description": "منظم جهد TO-220 LM338، بجهد 1.2 فولط-32 فولط وتيار 5 أمبير.",
+          "description": "منظم جهد TO-220 LM338، بجهد 1.2 فولط-32 فولط وتيار 5 أمبير.",
+          "meta_title": "منظم جهد TO-220 LM338 بجهد 1.2 فولط-32 فولط وتيار 5 أمبير",
+          "meta_description": "منظم جهد TO-220 LM338، بجهد 1.2 فولط-32 فولط وتيار 5 أمبير.",
+          "meta_keywords": "منظم جهد TO-220 LM338 بجهد 1.2 فولط-32 فولط وتيار 5 أمبير, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "LM338 Voltage Regulator TO-220, 1.2 V-32 V, 5 A",
+          "short_description": "LM338 voltage regulator TO-220, 1.2 V-32 V, 5 A.",
+          "description": "LM338 voltage regulator TO-220, 1.2 V-32 V, 5 A.",
+          "meta_title": "LM338 Voltage Regulator TO-220, 1.2 V-32 V, 5 A",
+          "meta_description": "LM338 voltage regulator TO-220, 1.2 V-32 V, 5 A.",
+          "meta_keywords": "LM338 Voltage Regulator TO-220, 1.2 V-32 V, 5 A, electronics, component"
+        },
+        "fr": {
+          "name": "Régulateur de tension TO-220 LM338 1.2 V-32 V 5 A",
+          "short_description": "Régulateur de tension TO-220 LM338, 1.2 V-32 V, 5 A.",
+          "description": "Régulateur de tension TO-220 LM338, 1.2 V-32 V, 5 A.",
+          "meta_title": "Régulateur de tension TO-220 LM338 1.2 V-32 V 5 A",
+          "meta_description": "Régulateur de tension TO-220 LM338, 1.2 V-32 V, 5 A.",
+          "meta_keywords": "Régulateur de tension TO-220 LM338 1.2 V-32 V 5 A, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3693",
+      "microplanet_id": 3693,
+      "locales": {
+        "ar": {
+          "name": "منظم جهد TO-220 LM1117T بجهد 3.3 فولط وتيار 0.8 أمبير",
+          "short_description": "منظم جهد TO-220 LM1117T، بجهد 3.3 فولط وتيار 0.8 أمبير.",
+          "description": "منظم جهد TO-220 LM1117T، بجهد 3.3 فولط وتيار 0.8 أمبير.",
+          "meta_title": "منظم جهد TO-220 LM1117T بجهد 3.3 فولط وتيار 0.8 أمبير",
+          "meta_description": "منظم جهد TO-220 LM1117T، بجهد 3.3 فولط وتيار 0.8 أمبير.",
+          "meta_keywords": "منظم جهد TO-220 LM1117T بجهد 3.3 فولط وتيار 0.8 أمبير, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "LM1117T Voltage Regulator TO-220, 3.3 V, 0.8 A",
+          "short_description": "LM1117T voltage regulator TO-220, 3.3 V, 0.8 A.",
+          "description": "LM1117T voltage regulator TO-220, 3.3 V, 0.8 A.",
+          "meta_title": "LM1117T Voltage Regulator TO-220, 3.3 V, 0.8 A",
+          "meta_description": "LM1117T voltage regulator TO-220, 3.3 V, 0.8 A.",
+          "meta_keywords": "LM1117T Voltage Regulator TO-220, 3.3 V, 0.8 A, electronics, component"
+        },
+        "fr": {
+          "name": "Régulateur de tension TO-220 LM1117T 3.3 V 0.8 A",
+          "short_description": "Régulateur de tension TO-220 LM1117T, 3.3 V, 0.8 A.",
+          "description": "Régulateur de tension TO-220 LM1117T, 3.3 V, 0.8 A.",
+          "meta_title": "Régulateur de tension TO-220 LM1117T 3.3 V 0.8 A",
+          "meta_description": "Régulateur de tension TO-220 LM1117T, 3.3 V, 0.8 A.",
+          "meta_keywords": "Régulateur de tension TO-220 LM1117T 3.3 V 0.8 A, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3694",
+      "microplanet_id": 3694,
+      "locales": {
+        "ar": {
+          "name": "منظم جهد TO-220 L7805 بجهد 5 فولط وتيار 1.5 أمبير",
+          "short_description": "منظم جهد TO-220 L7805، بجهد 5 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "description": "منظم جهد TO-220 L7805، بجهد 5 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_title": "منظم جهد TO-220 L7805 بجهد 5 فولط وتيار 1.5 أمبير",
+          "meta_description": "منظم جهد TO-220 L7805، بجهد 5 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_keywords": "منظم جهد TO-220 L7805 بجهد 5 فولط وتيار 1.5 أمبير, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "L7805 Voltage Regulator TO-220, 5 V, 1.5 A",
+          "short_description": "L7805 voltage regulator TO-220, 5 V, 1.5 A. Brand: STMicroelectronics.",
+          "description": "L7805 voltage regulator TO-220, 5 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_title": "L7805 Voltage Regulator TO-220, 5 V, 1.5 A",
+          "meta_description": "L7805 voltage regulator TO-220, 5 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_keywords": "L7805 Voltage Regulator TO-220, 5 V, 1.5 A, electronics, component"
+        },
+        "fr": {
+          "name": "Régulateur de tension TO-220 L7805 5 V 1.5 A",
+          "short_description": "Régulateur de tension TO-220 L7805, 5 V, 1.5 A. Marque : STMicroelectronics.",
+          "description": "Régulateur de tension TO-220 L7805, 5 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_title": "Régulateur de tension TO-220 L7805 5 V 1.5 A",
+          "meta_description": "Régulateur de tension TO-220 L7805, 5 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_keywords": "Régulateur de tension TO-220 L7805 5 V 1.5 A, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3695",
+      "microplanet_id": 3695,
+      "locales": {
+        "ar": {
+          "name": "منظم جهد TO-220 L7806 بجهد 6 فولط وتيار 1.5 أمبير",
+          "short_description": "منظم جهد TO-220 L7806، بجهد 6 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "description": "منظم جهد TO-220 L7806، بجهد 6 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_title": "منظم جهد TO-220 L7806 بجهد 6 فولط وتيار 1.5 أمبير",
+          "meta_description": "منظم جهد TO-220 L7806، بجهد 6 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_keywords": "منظم جهد TO-220 L7806 بجهد 6 فولط وتيار 1.5 أمبير, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "L7806 Voltage Regulator TO-220, 6 V, 1.5 A",
+          "short_description": "L7806 voltage regulator TO-220, 6 V, 1.5 A. Brand: STMicroelectronics.",
+          "description": "L7806 voltage regulator TO-220, 6 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_title": "L7806 Voltage Regulator TO-220, 6 V, 1.5 A",
+          "meta_description": "L7806 voltage regulator TO-220, 6 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_keywords": "L7806 Voltage Regulator TO-220, 6 V, 1.5 A, electronics, component"
+        },
+        "fr": {
+          "name": "Régulateur de tension TO-220 L7806 6 V 1.5 A",
+          "short_description": "Régulateur de tension TO-220 L7806, 6 V, 1.5 A. Marque : STMicroelectronics.",
+          "description": "Régulateur de tension TO-220 L7806, 6 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_title": "Régulateur de tension TO-220 L7806 6 V 1.5 A",
+          "meta_description": "Régulateur de tension TO-220 L7806, 6 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_keywords": "Régulateur de tension TO-220 L7806 6 V 1.5 A, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3696",
+      "microplanet_id": 3696,
+      "locales": {
+        "ar": {
+          "name": "منظم جهد TO-220 L7808 بجهد 8 فولط وتيار 1.5 أمبير",
+          "short_description": "منظم جهد TO-220 L7808، بجهد 8 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "description": "منظم جهد TO-220 L7808، بجهد 8 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_title": "منظم جهد TO-220 L7808 بجهد 8 فولط وتيار 1.5 أمبير",
+          "meta_description": "منظم جهد TO-220 L7808، بجهد 8 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_keywords": "منظم جهد TO-220 L7808 بجهد 8 فولط وتيار 1.5 أمبير, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "L7808 Voltage Regulator TO-220, 8 V, 1.5 A",
+          "short_description": "L7808 voltage regulator TO-220, 8 V, 1.5 A. Brand: STMicroelectronics.",
+          "description": "L7808 voltage regulator TO-220, 8 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_title": "L7808 Voltage Regulator TO-220, 8 V, 1.5 A",
+          "meta_description": "L7808 voltage regulator TO-220, 8 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_keywords": "L7808 Voltage Regulator TO-220, 8 V, 1.5 A, electronics, component"
+        },
+        "fr": {
+          "name": "Régulateur de tension TO-220 L7808 8 V 1.5 A",
+          "short_description": "Régulateur de tension TO-220 L7808, 8 V, 1.5 A. Marque : STMicroelectronics.",
+          "description": "Régulateur de tension TO-220 L7808, 8 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_title": "Régulateur de tension TO-220 L7808 8 V 1.5 A",
+          "meta_description": "Régulateur de tension TO-220 L7808, 8 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_keywords": "Régulateur de tension TO-220 L7808 8 V 1.5 A, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3697",
+      "microplanet_id": 3697,
+      "locales": {
+        "ar": {
+          "name": "منظم جهد TO-220 L7809 بجهد 9 فولط وتيار 1.5 أمبير",
+          "short_description": "منظم جهد TO-220 L7809، بجهد 9 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "description": "منظم جهد TO-220 L7809، بجهد 9 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_title": "منظم جهد TO-220 L7809 بجهد 9 فولط وتيار 1.5 أمبير",
+          "meta_description": "منظم جهد TO-220 L7809، بجهد 9 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_keywords": "منظم جهد TO-220 L7809 بجهد 9 فولط وتيار 1.5 أمبير, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "L7809 Voltage Regulator TO-220, 9 V, 1.5 A",
+          "short_description": "L7809 voltage regulator TO-220, 9 V, 1.5 A. Brand: STMicroelectronics.",
+          "description": "L7809 voltage regulator TO-220, 9 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_title": "L7809 Voltage Regulator TO-220, 9 V, 1.5 A",
+          "meta_description": "L7809 voltage regulator TO-220, 9 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_keywords": "L7809 Voltage Regulator TO-220, 9 V, 1.5 A, electronics, component"
+        },
+        "fr": {
+          "name": "Régulateur de tension TO-220 L7809 9 V 1.5 A",
+          "short_description": "Régulateur de tension TO-220 L7809, 9 V, 1.5 A. Marque : STMicroelectronics.",
+          "description": "Régulateur de tension TO-220 L7809, 9 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_title": "Régulateur de tension TO-220 L7809 9 V 1.5 A",
+          "meta_description": "Régulateur de tension TO-220 L7809, 9 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_keywords": "Régulateur de tension TO-220 L7809 9 V 1.5 A, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3698",
+      "microplanet_id": 3698,
+      "locales": {
+        "ar": {
+          "name": "منظم جهد TO-220 L7812 بجهد 12 فولط وتيار 1.5 أمبير",
+          "short_description": "منظم جهد TO-220 L7812، بجهد 12 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "description": "منظم جهد TO-220 L7812، بجهد 12 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_title": "منظم جهد TO-220 L7812 بجهد 12 فولط وتيار 1.5 أمبير",
+          "meta_description": "منظم جهد TO-220 L7812، بجهد 12 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_keywords": "منظم جهد TO-220 L7812 بجهد 12 فولط وتيار 1.5 أمبير, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "L7812 Voltage Regulator TO-220, 12 V, 1.5 A",
+          "short_description": "L7812 voltage regulator TO-220, 12 V, 1.5 A. Brand: STMicroelectronics.",
+          "description": "L7812 voltage regulator TO-220, 12 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_title": "L7812 Voltage Regulator TO-220, 12 V, 1.5 A",
+          "meta_description": "L7812 voltage regulator TO-220, 12 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_keywords": "L7812 Voltage Regulator TO-220, 12 V, 1.5 A, electronics, component"
+        },
+        "fr": {
+          "name": "Régulateur de tension TO-220 L7812 12 V 1.5 A",
+          "short_description": "Régulateur de tension TO-220 L7812, 12 V, 1.5 A. Marque : STMicroelectronics.",
+          "description": "Régulateur de tension TO-220 L7812, 12 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_title": "Régulateur de tension TO-220 L7812 12 V 1.5 A",
+          "meta_description": "Régulateur de tension TO-220 L7812, 12 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_keywords": "Régulateur de tension TO-220 L7812 12 V 1.5 A, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3700",
+      "microplanet_id": 3700,
+      "locales": {
+        "ar": {
+          "name": "منظم جهد TO-220 L7824 بجهد 24 فولط وتيار 1.5 أمبير",
+          "short_description": "منظم جهد TO-220 L7824، بجهد 24 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "description": "منظم جهد TO-220 L7824، بجهد 24 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_title": "منظم جهد TO-220 L7824 بجهد 24 فولط وتيار 1.5 أمبير",
+          "meta_description": "منظم جهد TO-220 L7824، بجهد 24 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_keywords": "منظم جهد TO-220 L7824 بجهد 24 فولط وتيار 1.5 أمبير, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "L7824 Voltage Regulator TO-220, 24 V, 1.5 A",
+          "short_description": "L7824 voltage regulator TO-220, 24 V, 1.5 A. Brand: STMicroelectronics.",
+          "description": "L7824 voltage regulator TO-220, 24 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_title": "L7824 Voltage Regulator TO-220, 24 V, 1.5 A",
+          "meta_description": "L7824 voltage regulator TO-220, 24 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_keywords": "L7824 Voltage Regulator TO-220, 24 V, 1.5 A, electronics, component"
+        },
+        "fr": {
+          "name": "Régulateur de tension TO-220 L7824 24 V 1.5 A",
+          "short_description": "Régulateur de tension TO-220 L7824, 24 V, 1.5 A. Marque : STMicroelectronics.",
+          "description": "Régulateur de tension TO-220 L7824, 24 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_title": "Régulateur de tension TO-220 L7824 24 V 1.5 A",
+          "meta_description": "Régulateur de tension TO-220 L7824, 24 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_keywords": "Régulateur de tension TO-220 L7824 24 V 1.5 A, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3701",
+      "microplanet_id": 3701,
+      "locales": {
+        "ar": {
+          "name": "منظم جهد TO-220 L7905 بجهد -5 فولط وتيار 1.5 أمبير",
+          "short_description": "منظم جهد TO-220 L7905، بجهد -5 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "description": "منظم جهد TO-220 L7905، بجهد -5 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_title": "منظم جهد TO-220 L7905 بجهد -5 فولط وتيار 1.5 أمبير",
+          "meta_description": "منظم جهد TO-220 L7905، بجهد -5 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_keywords": "منظم جهد TO-220 L7905 بجهد -5 فولط وتيار 1.5 أمبير, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "L7905 Voltage Regulator TO-220, -5 V, 1.5 A",
+          "short_description": "L7905 voltage regulator TO-220, -5 V, 1.5 A. Brand: STMicroelectronics.",
+          "description": "L7905 voltage regulator TO-220, -5 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_title": "L7905 Voltage Regulator TO-220, -5 V, 1.5 A",
+          "meta_description": "L7905 voltage regulator TO-220, -5 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_keywords": "L7905 Voltage Regulator TO-220, -5 V, 1.5 A, electronics, component"
+        },
+        "fr": {
+          "name": "Régulateur de tension TO-220 L7905 -5 V 1.5 A",
+          "short_description": "Régulateur de tension TO-220 L7905, -5 V, 1.5 A. Marque : STMicroelectronics.",
+          "description": "Régulateur de tension TO-220 L7905, -5 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_title": "Régulateur de tension TO-220 L7905 -5 V 1.5 A",
+          "meta_description": "Régulateur de tension TO-220 L7905, -5 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_keywords": "Régulateur de tension TO-220 L7905 -5 V 1.5 A, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3703",
+      "microplanet_id": 3703,
+      "locales": {
+        "ar": {
+          "name": "منظم جهد TO-220 L7906 بجهد -6 فولط وتيار 1.5 أمبير",
+          "short_description": "منظم جهد TO-220 L7906، بجهد -6 فولط وتيار 1.5 أمبير.",
+          "description": "منظم جهد TO-220 L7906، بجهد -6 فولط وتيار 1.5 أمبير.",
+          "meta_title": "منظم جهد TO-220 L7906 بجهد -6 فولط وتيار 1.5 أمبير",
+          "meta_description": "منظم جهد TO-220 L7906، بجهد -6 فولط وتيار 1.5 أمبير.",
+          "meta_keywords": "منظم جهد TO-220 L7906 بجهد -6 فولط وتيار 1.5 أمبير, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "L7906 Voltage Regulator TO-220, -6 V, 1.5 A",
+          "short_description": "L7906 voltage regulator TO-220, -6 V, 1.5 A.",
+          "description": "L7906 voltage regulator TO-220, -6 V, 1.5 A.",
+          "meta_title": "L7906 Voltage Regulator TO-220, -6 V, 1.5 A",
+          "meta_description": "L7906 voltage regulator TO-220, -6 V, 1.5 A.",
+          "meta_keywords": "L7906 Voltage Regulator TO-220, -6 V, 1.5 A, electronics, component"
+        },
+        "fr": {
+          "name": "Régulateur de tension TO-220 L7906 -6 V 1.5 A",
+          "short_description": "Régulateur de tension TO-220 L7906, -6 V, 1.5 A.",
+          "description": "Régulateur de tension TO-220 L7906, -6 V, 1.5 A.",
+          "meta_title": "Régulateur de tension TO-220 L7906 -6 V 1.5 A",
+          "meta_description": "Régulateur de tension TO-220 L7906, -6 V, 1.5 A.",
+          "meta_keywords": "Régulateur de tension TO-220 L7906 -6 V 1.5 A, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3704",
+      "microplanet_id": 3704,
+      "locales": {
+        "ar": {
+          "name": "منظم جهد TO-220 L7908 بجهد -8 فولط وتيار 1.5 أمبير",
+          "short_description": "منظم جهد TO-220 L7908، بجهد -8 فولط وتيار 1.5 أمبير.",
+          "description": "منظم جهد TO-220 L7908، بجهد -8 فولط وتيار 1.5 أمبير.",
+          "meta_title": "منظم جهد TO-220 L7908 بجهد -8 فولط وتيار 1.5 أمبير",
+          "meta_description": "منظم جهد TO-220 L7908، بجهد -8 فولط وتيار 1.5 أمبير.",
+          "meta_keywords": "منظم جهد TO-220 L7908 بجهد -8 فولط وتيار 1.5 أمبير, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "L7908 Voltage Regulator TO-220, -8 V, 1.5 A",
+          "short_description": "L7908 voltage regulator TO-220, -8 V, 1.5 A.",
+          "description": "L7908 voltage regulator TO-220, -8 V, 1.5 A.",
+          "meta_title": "L7908 Voltage Regulator TO-220, -8 V, 1.5 A",
+          "meta_description": "L7908 voltage regulator TO-220, -8 V, 1.5 A.",
+          "meta_keywords": "L7908 Voltage Regulator TO-220, -8 V, 1.5 A, electronics, component"
+        },
+        "fr": {
+          "name": "Régulateur de tension TO-220 L7908 -8 V 1.5 A",
+          "short_description": "Régulateur de tension TO-220 L7908, -8 V, 1.5 A.",
+          "description": "Régulateur de tension TO-220 L7908, -8 V, 1.5 A.",
+          "meta_title": "Régulateur de tension TO-220 L7908 -8 V 1.5 A",
+          "meta_description": "Régulateur de tension TO-220 L7908, -8 V, 1.5 A.",
+          "meta_keywords": "Régulateur de tension TO-220 L7908 -8 V 1.5 A, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3705",
+      "microplanet_id": 3705,
+      "locales": {
+        "ar": {
+          "name": "منظم جهد TO-220 L7909 بجهد -9 فولط وتيار 1.5 أمبير",
+          "short_description": "منظم جهد TO-220 L7909، بجهد -9 فولط وتيار 1.5 أمبير.",
+          "description": "منظم جهد TO-220 L7909، بجهد -9 فولط وتيار 1.5 أمبير.",
+          "meta_title": "منظم جهد TO-220 L7909 بجهد -9 فولط وتيار 1.5 أمبير",
+          "meta_description": "منظم جهد TO-220 L7909، بجهد -9 فولط وتيار 1.5 أمبير.",
+          "meta_keywords": "منظم جهد TO-220 L7909 بجهد -9 فولط وتيار 1.5 أمبير, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "L7909 Voltage Regulator TO-220, -9 V, 1.5 A",
+          "short_description": "L7909 voltage regulator TO-220, -9 V, 1.5 A.",
+          "description": "L7909 voltage regulator TO-220, -9 V, 1.5 A.",
+          "meta_title": "L7909 Voltage Regulator TO-220, -9 V, 1.5 A",
+          "meta_description": "L7909 voltage regulator TO-220, -9 V, 1.5 A.",
+          "meta_keywords": "L7909 Voltage Regulator TO-220, -9 V, 1.5 A, electronics, component"
+        },
+        "fr": {
+          "name": "Régulateur de tension TO-220 L7909 -9 V 1.5 A",
+          "short_description": "Régulateur de tension TO-220 L7909, -9 V, 1.5 A.",
+          "description": "Régulateur de tension TO-220 L7909, -9 V, 1.5 A.",
+          "meta_title": "Régulateur de tension TO-220 L7909 -9 V 1.5 A",
+          "meta_description": "Régulateur de tension TO-220 L7909, -9 V, 1.5 A.",
+          "meta_keywords": "Régulateur de tension TO-220 L7909 -9 V 1.5 A, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3706",
+      "microplanet_id": 3706,
+      "locales": {
+        "ar": {
+          "name": "منظم جهد TO-220 L7912 بجهد -12 فولط وتيار 1.5 أمبير",
+          "short_description": "منظم جهد TO-220 L7912، بجهد -12 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "description": "منظم جهد TO-220 L7912، بجهد -12 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_title": "منظم جهد TO-220 L7912 بجهد -12 فولط وتيار 1.5 أمبير",
+          "meta_description": "منظم جهد TO-220 L7912، بجهد -12 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_keywords": "منظم جهد TO-220 L7912 بجهد -12 فولط وتيار 1.5 أمبير, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "L7912 Voltage Regulator TO-220, -12 V, 1.5 A",
+          "short_description": "L7912 voltage regulator TO-220, -12 V, 1.5 A. Brand: STMicroelectronics.",
+          "description": "L7912 voltage regulator TO-220, -12 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_title": "L7912 Voltage Regulator TO-220, -12 V, 1.5 A",
+          "meta_description": "L7912 voltage regulator TO-220, -12 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_keywords": "L7912 Voltage Regulator TO-220, -12 V, 1.5 A, electronics, component"
+        },
+        "fr": {
+          "name": "Régulateur de tension TO-220 L7912 -12 V 1.5 A",
+          "short_description": "Régulateur de tension TO-220 L7912, -12 V, 1.5 A. Marque : STMicroelectronics.",
+          "description": "Régulateur de tension TO-220 L7912, -12 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_title": "Régulateur de tension TO-220 L7912 -12 V 1.5 A",
+          "meta_description": "Régulateur de tension TO-220 L7912, -12 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_keywords": "Régulateur de tension TO-220 L7912 -12 V 1.5 A, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3707",
+      "microplanet_id": 3707,
+      "locales": {
+        "ar": {
+          "name": "منظم جهد TO-220 L7915 بجهد -15 فولط وتيار 1.5 أمبير",
+          "short_description": "منظم جهد TO-220 L7915، بجهد -15 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "description": "منظم جهد TO-220 L7915، بجهد -15 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_title": "منظم جهد TO-220 L7915 بجهد -15 فولط وتيار 1.5 أمبير",
+          "meta_description": "منظم جهد TO-220 L7915، بجهد -15 فولط وتيار 1.5 أمبير. العلامة: STMicroelectronics.",
+          "meta_keywords": "منظم جهد TO-220 L7915 بجهد -15 فولط وتيار 1.5 أمبير, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "L7915 Voltage Regulator TO-220, -15 V, 1.5 A",
+          "short_description": "L7915 voltage regulator TO-220, -15 V, 1.5 A. Brand: STMicroelectronics.",
+          "description": "L7915 voltage regulator TO-220, -15 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_title": "L7915 Voltage Regulator TO-220, -15 V, 1.5 A",
+          "meta_description": "L7915 voltage regulator TO-220, -15 V, 1.5 A. Brand: STMicroelectronics.",
+          "meta_keywords": "L7915 Voltage Regulator TO-220, -15 V, 1.5 A, electronics, component"
+        },
+        "fr": {
+          "name": "Régulateur de tension TO-220 L7915 -15 V 1.5 A",
+          "short_description": "Régulateur de tension TO-220 L7915, -15 V, 1.5 A. Marque : STMicroelectronics.",
+          "description": "Régulateur de tension TO-220 L7915, -15 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_title": "Régulateur de tension TO-220 L7915 -15 V 1.5 A",
+          "meta_description": "Régulateur de tension TO-220 L7915, -15 V, 1.5 A. Marque : STMicroelectronics.",
+          "meta_keywords": "Régulateur de tension TO-220 L7915 -15 V 1.5 A, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-3709",
+      "microplanet_id": 3709,
+      "locales": {
+        "ar": {
+          "name": "منظم جهد TO-220 LM317 بجهد 1.2 فولط-37 فولط وتيار 1.5 أمبير",
+          "short_description": "منظم جهد TO-220 LM317، بجهد 1.2 فولط-37 فولط وتيار 1.5 أمبير.",
+          "description": "منظم جهد TO-220 LM317، بجهد 1.2 فولط-37 فولط وتيار 1.5 أمبير.",
+          "meta_title": "منظم جهد TO-220 LM317 بجهد 1.2 فولط-37 فولط وتيار 1.5 أمبير",
+          "meta_description": "منظم جهد TO-220 LM317، بجهد 1.2 فولط-37 فولط وتيار 1.5 أمبير.",
+          "meta_keywords": "منظم جهد TO-220 LM317 بجهد 1.2 فولط-37 فولط وتيار 1.5 أمبير, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "LM317 Voltage Regulator TO-220, 1.2 V-37 V, 1.5 A",
+          "short_description": "LM317 voltage regulator TO-220, 1.2 V-37 V, 1.5 A.",
+          "description": "LM317 voltage regulator TO-220, 1.2 V-37 V, 1.5 A.",
+          "meta_title": "LM317 Voltage Regulator TO-220, 1.2 V-37 V, 1.5 A",
+          "meta_description": "LM317 voltage regulator TO-220, 1.2 V-37 V, 1.5 A.",
+          "meta_keywords": "LM317 Voltage Regulator TO-220, 1.2 V-37 V, 1.5 A, electronics, component"
+        },
+        "fr": {
+          "name": "Régulateur de tension TO-220 LM317 1.2 V-37 V 1.5 A",
+          "short_description": "Régulateur de tension TO-220 LM317, 1.2 V-37 V, 1.5 A.",
+          "description": "Régulateur de tension TO-220 LM317, 1.2 V-37 V, 1.5 A.",
+          "meta_title": "Régulateur de tension TO-220 LM317 1.2 V-37 V 1.5 A",
+          "meta_description": "Régulateur de tension TO-220 LM317, 1.2 V-37 V, 1.5 A.",
+          "meta_keywords": "Régulateur de tension TO-220 LM317 1.2 V-37 V 1.5 A, électronique, composant"
+        }
+      }
+    },
+    {
+      "sku": "microplanet-10726",
+      "microplanet_id": 10726,
+      "locales": {
+        "ar": {
+          "name": "طقم بداية كامل Uno مع RFID، 70 في 1",
+          "short_description": "طقم بداية Arduino Uno كامل، 70 في 1، يحتوي على كل ما يلزم المبتدئين الذين يرغبون في البدء في الإلكترونيات.",
+          "description": "طقم Arduino Uno كامل.\n\nطقم بداية Arduino Uno كامل، 70 في 1، يحتوي على كل ما يلزم المبتدئين الذين يرغبون في البدء في الإلكترونيات والبرمجيات المدمجة ونظام RFID. يحتوي على عناصر بسيطة لإنجاز العديد من التركيبات DIY.\n\nيتضمن الطقم:\n- Arduino Uno R3 وكابل X1\n- محرك سيرفو SG90 X1\n- محرك خطوة 5 فولط 28BYJ-48 X1\n- مشغل محرك خطوة ULN2003 X1\n- محرك DC بجهد 3 فولط X1\n- شفرة مروحة X1\n- وحدة توسعة لـ Arduino Uno X1\n- وحدة قارئ RFID RC522 X1\n- وحدة فوق صوتية SR04 X1\n- وحدة كاشف حركة HC-SR501 X1\n- وحدة كاشف عائق بالأشعة تحت الحمراء X1\n- جهاز تحكم عن بعد بالأشعة تحت الحمراء X1\n- وحدة مستقبل بالأشعة تحت الحمراء X1\n- وحدة جيروسكوب MPU6050 X1\n- وحدة مستشعر أصوات X1\n- وحدة عصا تحكم X1\n- وحدة مستشعر مستوى ماء X1\n- وحدة ساعة RTC DS3231 X1\n- وحدة مستشعر حرارة DHT11 X1\n- وحدة لوحة مفاتيح 4×4 X1\n- وحدة لمس سعوية بزر واحد TTP223 X1\n- وحدة مشفر دوار X1\n- مستشعر ميلان SW-520D X1\n- مستشعر ضوء LDR X2\n- ثرمستور X1\n- مرحل 5 فولط 10 أمبير X1\n- مصدر تغذية 9 فولط 1 أمبير X1\n- مصدر تغذية 3.3-5 فولط للوحة التجارب MB102 X1\n- لوحة تجارب 830 نقطة X1\n- كابل Dupont ذكر-أنثى X20\n- كابل ذكر-ذكر X65\n- بطارية 9 فولط X1\n- موصل مع فيشة 9 فولط X1\n- زر ضاغط X5\n- مفتاح منزلق بموضعين X1\n- شاشة مصفوفة LED 8×8 X1\n- شاشة 7 أجزاء 1 بت X1\n- شاشة 7 أجزاء 4 بت X1\n- شاشة LCD 16×02 X1\n- LED أبيض 5 مم X5\n- LED أصفر 5 مم X5\n- LED أزرق 5 مم X5\n- LED أخضر 5 مم X5\n- LED أحمر 5 مم X5\n- LED برتقالي 5 مم X5\n- LED RGB X1\n- LED UV فوق بنفسجي 5 مم X1\n- مكثف سيراميك 22 بيكوفاراد X5\n- مكثف سيراميك 100 نانوفاراد X5\n- مكثف إلكتروليتي 10 ميكروفاراد 50 فولط X2\n- مكثف إلكتروليتي 100 ميكروفاراد 50 فولط X2\n- ديود 1N4007 X5\n- ترانزستور NPN PN2222 X5\n- ترانزستور NPN S8050 X5\n- دائرة متكاملة L293D X1\n- سجل إزاحة 74HC595 X1\n- جرس سلبي X1\n- جرس نشط X1\n- مقياس جهد 10 كيلو X1\n- مقاومة 10 أوم X10\n- مقاومة 100 أوم X10\n- مقاومة 220 أوم X10\n- مقاومة 330 أوم X10\n- مقاومة 1 كيلو X10\n- مقاومة 2 كيلو X10\n- مقاومة 5 كيلو1 X10\n- مقاومة 10 كيلو X10\n- مقاومة 100 كيلو X10\n- مقاومة 1 ميغا X10\n- قرص CD X1، التثبيت والتعريفات وبرنامج المحاكاة ودروس مفصلة",
+          "meta_title": "طقم بداية كامل Uno مع RFID، 70 في 1",
+          "meta_description": "طقم بداية Arduino Uno كامل، 70 في 1، يحتوي على كل ما يلزم المبتدئين الذين يرغبون في البدء في الإلكترونيات.",
+          "meta_keywords": "طقم بداية كامل Uno مع RFID، 70 في 1, إلكترونيات, مكون إلكتروني"
+        },
+        "en": {
+          "name": "Complete Uno Starter Kit, RFID, 70 in 1",
+          "short_description": "A complete Arduino Uno starter kit, 70 in 1, containing everything beginners need to get started in electronics.",
+          "description": "Complete Arduino Uno kit.\n\nA complete Arduino Uno starter kit, 70 in 1, containing everything beginners need to get started in electronics and embedded software and the RFID system. It contains simple parts to build many DIY projects.\n\nThe kit includes:\n- Arduino Uno R3 and cable X1\n- SG90 servo motor X1\n- 5 V stepper motor 28BYJ-48 X1\n- ULN2003 stepper motor driver X1\n- 3 V DC motor X1\n- Fan blade X1\n- Extension module for Arduino Uno X1\n- RC522 RFID reader module X1\n- SR04 ultrasonic module X1\n- HC-SR501 motion detector module X1\n- Infrared obstacle detector module X1\n- Infrared remote control X1\n- Infrared receiver module X1\n- MPU6050 gyroscope module X1\n- Sound and voice sensor module X1\n- Joystick module X1\n- Water level sensor module X1\n- DS3231 RTC clock module X1\n- DHT11 temperature sensor module X1\n- 4×4 keypad module X1\n- 1-button capacitive touch module TTP223 X1\n- Rotary encoder module X1\n- SW-520D tilt sensor X1\n- LDR light sensor X2\n- Thermistor X1\n- 5 V 10 A relay X1\n- 9 V 1 A power supply X1\n- 3.3-5 V breadboard power supply MB102 X1\n- 830-point breadboard X1\n- Male-female Dupont cable X20\n- Male-male cable X65\n- 9 V battery X1\n- Connector with 9 V plug X1\n- Push button X5\n- 2-position sliding switch X1\n- 8×8 LED matrix display X1\n- 1-bit 7-segment display X1\n- 4-bit 7-segment display X1\n- 16×02 LCD display X1\n- White 5 mm LED X5\n- Yellow 5 mm LED X5\n- Blue 5 mm LED X5\n- Green 5 mm LED X5\n- Red 5 mm LED X5\n- Orange 5 mm LED X5\n- RGB LED X1\n- UV ultraviolet 5 mm LED X1\n- 22 pf ceramic capacitor X5\n- 100 nf ceramic capacitor X5\n- 10 UF 50 V electrolytic capacitor X2\n- 100 UF 50 V electrolytic capacitor X2\n- 1N4007 diode X5\n- PN2222 NPN transistor X5\n- S8050 NPN transistor X5\n- L293D integrated circuit X1\n- 74HC595 shift register X1\n- Passive buzzer X1\n- Active buzzer X1\n- 10 k potentiometer X1\n- 10 R resistor X10\n- 100 R resistor X10\n- 220 R resistor X10\n- 330 R resistor X10\n- 1 K resistor X10\n- 2 K resistor X10\n- 5 K1 resistor X10\n- 10 K resistor X10\n- 100 K resistor X10\n- 1 M resistor X10\n- CD X1, installation, drivers, simulation software, detailed tutorials",
+          "meta_title": "Complete Uno Starter Kit, RFID, 70 in 1",
+          "meta_description": "A complete Arduino Uno starter kit, 70 in 1, containing everything beginners need to get started in electronics.",
+          "meta_keywords": "Complete Uno Starter Kit, RFID, 70 in 1, electronics, component"
+        },
+        "fr": {
+          "name": "Kit de démarrage complet Uno, RFID, 70 en 1",
+          "short_description": "Un kit de démarrage Arduino Uno complet, 70 en 1, contenant tout le nécessaire pour les débutants qui souhaitent se lancer en électronique.",
+          "description": "Kit complet Arduino Uno.\n\nUn kit de démarrage Arduino Uno complet, 70 en 1, contenant tout le nécessaire pour les débutants qui souhaitent se lancer en électronique et dans le logiciel embarqué et le système RFID. On y retrouve des éléments simples pour pouvoir réaliser une multitude de montages DIY.\n\nLe kit comprend :\n- Arduino Uno R3 et câble X1\n- Servo moteur SG90 X1\n- Moteur pas à pas 5 V 28BYJ-48 X1\n- Driver moteur pas à pas ULN2003 X1\n- Moteur DC 3 V X1\n- Lame de ventilation X1\n- Module d’extension pour Arduino Uno X1\n- Module lecteur RFID RC522 X1\n- Module ultrasonique SR04 X1\n- Module détecteur de mouvement HC-SR501 X1\n- Module infrarouge détecteur d’obstacle X1\n- Télécommande infrarouge X1\n- Module récepteur infrarouge X1\n- Module gyroscope MPU6050 X1\n- Module capteur de sons et de voix X1\n- Module joystick X1\n- Module capteur de niveau d’eau X1\n- Module horloge RTC DS3231 X1\n- Module capteur de température DHT11 X1\n- Module clavier keypad 4×4 X1\n- Module tactile capacitif 1 bouton TTP223 X1\n- Module encodeur rotatif X1\n- Capteur d’inclinaison SW-520D X1\n- Capteur de lumière LDR X2\n- Thermistance X1\n- Relais 5 V 10 A X1\n- Alimentation 9 V 1 A X1\n- Alimentation 3.3-5 V pour breadboard MB102 X1\n- Breadboard 830 points X1\n- Câble Dupont mâle-femelle X20\n- Câble mâle-mâle X65\n- Pile 9 V X1\n- Connecteur avec prise 9 V X1\n- Bouton poussoir X5\n- Interrupteur coulissant 2 positions X1\n- Afficheur à LED matrice 8×8 X1\n- Afficheur 7 segments 1 bit X1\n- Afficheur 7 segments 4 bits X1\n- Afficheur LCD 16×02 X1\n- LED blanche 5 mm X5\n- LED jaune 5 mm X5\n- LED bleue 5 mm X5\n- LED verte 5 mm X5\n- LED rouge 5 mm X5\n- LED orange 5 mm X5\n- LED RGB X1\n- LED UV ultraviolet 5 mm X1\n- Condensateur céramique 22 pf X5\n- Condensateur céramique 100 nf X5\n- Condensateur électrolytique 10 UF 50 V X2\n- Condensateur électrolytique 100 UF 50 V X2\n- Diode 1N4007 X5\n- Transistor NPN PN2222 X5\n- Transistor NPN S8050 X5\n- Circuit intégré L293D X1\n- Registre à décalage 74HC595 X1\n- Buzzer passif X1\n- Buzzer actif X1\n- Potentiomètre 10 k X1\n- Résistance 10 R X10\n- Résistance 100 R X10\n- Résistance 220 R X10\n- Résistance 330 R X10\n- Résistance 1 K X10\n- Résistance 2 K X10\n- Résistance 5 K1 X10\n- Résistance 10 K X10\n- Résistance 100 K X10\n- Résistance 1 M X10\n- CD X1, installation, drivers, logiciel de simulation, tutoriels détaillés",
+          "meta_title": "Kit de démarrage complet Uno, RFID, 70 en 1",
+          "meta_description": "Un kit de démarrage Arduino Uno complet, 70 en 1, contenant tout le nécessaire pour les débutants qui souhaitent se lancer en électronique.",
+          "meta_keywords": "Kit de démarrage complet Uno, RFID, 70 en 1, électronique, composant"
+        }
+      }
+    }
+  ]
+}

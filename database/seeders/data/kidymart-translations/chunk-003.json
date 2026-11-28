@@ -1,0 +1,1513 @@
+{
+  "chunk": 3,
+  "source_batches": [
+    "bulk-011",
+    "bulk-012",
+    "bulk-013",
+    "bulk-014",
+    "bulk-015"
+  ],
+  "count": 50,
+  "products": [
+    {
+      "kidymart_id": 4862,
+      "locales": {
+        "ar": {
+          "description": "لعبة تعليمية مصمّمة لمرافقة الأطفال في تعلّم القراءة خطوة بخطوة.\n\nمميزاتها الرئيسية:\n\n• أنشطة حول الحروف والكلمات.\n• تمارين متدرّجة مناسبة للأطفال.\n• وسائل ملوّنة وجذّابة.\n\nفوائدها:\n\n• تطوّر المفردات والقراءة.\n• تشجّع التعلّم الذاتي.\n• نشاط تربوي ممتع.\n\nنصائح للاستعمال:\n\n• اقرأوا الكلمات بصوت عالٍ مع الطفل.\n• شجّعوا تكرار التمارين.",
+          "meta_description": "لعبة تعليمية لتعليم القراءة للأطفال: أنشطة حول الحروف والكلمات، تمارين متدرّجة ووسائل ملوّنة جذّابة.",
+          "meta_keywords": "ألعاب القراءة, لعبة تعليمية, تعلم القراءة للأطفال, ألعاب الحروف والكلمات, لعبة تربوية",
+          "meta_title": "ألعاب القراءة للأطفال | لعبة تعليمية ممتعة",
+          "name": "ألعاب القراءة",
+          "short_description": "لعبة تعليمية تساعد الأطفال على تعلّم القراءة بطريقة ممتعة."
+        },
+        "en": {
+          "description": "An educational game designed to support children as they learn to read, step by step.\n\nKey features:\n\n• Activities built around letters and words.\n• Progressive exercises suited to children.\n• Attractive illustrated materials.\n\nBenefits:\n\n• Builds vocabulary and reading skills.\n• Encourages independent learning.\n• A fun, educational activity.\n\nTips for use:\n\n• Read the words out loud with your child.\n• Encourage them to repeat the exercises.",
+          "meta_description": "Educational reading game for children: letter and word activities, progressive exercises and attractive illustrated materials.",
+          "meta_keywords": "reading games, educational game, learn to read, letter and word games, kids learning game",
+          "meta_title": "Reading Games for Kids | Fun Educational Game",
+          "name": "Reading Games",
+          "short_description": "An educational game that helps children learn to read in a fun way."
+        },
+        "fr": {
+          "description": "Un jeu éducatif conçu pour accompagner les enfants dans l'apprentissage de la lecture, étape par étape.\n\nCaractéristiques principales :\n\n• Des activités autour des lettres et des mots.\n• Des exercices progressifs adaptés aux enfants.\n• Des supports illustrés et attrayants.\n\nAvantages :\n\n• Développe le vocabulaire et la lecture.\n• Favorise l'apprentissage autonome.\n• Une activité pédagogique et ludique.\n\nConseils d'utilisation :\n\n• Lisez les mots à voix haute avec l'enfant.\n• Encouragez la répétition des exercices.",
+          "meta_description": "Jeu éducatif pour apprendre à lire : activités autour des lettres et des mots, exercices progressifs et supports illustrés attrayants.",
+          "meta_keywords": "jeux de lecture, jeu éducatif, apprendre à lire, jeux de lettres et de mots, jeu pédagogique enfant",
+          "meta_title": "Jeux de lecture pour enfants | Jeu éducatif amusant",
+          "name": "Jeux de lecture",
+          "short_description": "Un jeu éducatif qui aide les enfants à apprendre à lire en s'amusant."
+        }
+      },
+      "sku": "kidymart-4862"
+    },
+    {
+      "kidymart_id": 4861,
+      "locales": {
+        "ar": {
+          "description": "أنشطة تعليمية تمكّن الأطفال من تعلّم أساسيات الكتابة بطريقة ممتعة.\n\nمميزاتها الرئيسية:\n\n• تمارين في التخطيط والكتابة.\n• وسائل تعليمية مناسبة للأطفال.\n• نشاط تربوي متدرّج.\n\nفوائدها:\n\n• تطوّر المهارات الحركية الدقيقة.\n• تسهّل تعلّم الكتابة.\n• نشاط تعليمي ممتع.\n\nنصائح للاستعمال:\n\n• شجّعوا الطفل على الكتابة بانتظام.\n• هنّئوه على التقدّم الذي يحرزه.",
+          "meta_description": "أنشطة تعليمية لتعلم الكتابة للأطفال: تمارين في التخطيط والكتابة ووسائل تعليمية مناسبة.",
+          "meta_keywords": "ألعاب الكتابة, تعلم الكتابة للأطفال, لعبة تعليمية, تمارين التخطيط, لعبة تربوية",
+          "meta_title": "ألعاب الكتابة للأطفال | تعلّم الكتابة بطريقة ممتعة",
+          "name": "ألعاب الكتابة",
+          "short_description": "أنشطة تعليمية تساعد الأطفال على تعلّم أساسيات الكتابة بطريقة ممتعة."
+        },
+        "en": {
+          "description": "Educational activities that help children learn the basics of writing in a playful way.\n\nKey features:\n\n• Tracing and writing exercises.\n• Educational materials suited to children.\n• A progressive learning activity.\n\nBenefits:\n\n• Develops fine motor skills.\n• Makes learning to write easier.\n• An educational and fun activity.\n\nTips for use:\n\n• Encourage your child to write regularly.\n• Celebrate the progress they make.",
+          "meta_description": "Educational writing activities for children: tracing and writing exercises with child-friendly learning materials.",
+          "meta_keywords": "writing games, learn to write, kids writing activity, tracing exercises, educational game",
+          "meta_title": "Writing Games for Kids | Learn to Write the Fun Way",
+          "name": "Writing Games",
+          "short_description": "Educational activities that help children learn the basics of writing in a fun way."
+        },
+        "fr": {
+          "description": "Des activités éducatives qui permettent aux enfants d'apprendre les bases de l'écriture de façon ludique.\n\nCaractéristiques principales :\n\n• Des exercices de graphisme et d'écriture.\n• Des supports éducatifs adaptés aux enfants.\n• Une activité pédagogique progressive.\n\nAvantages :\n\n• Développe la motricité fine.\n• Facilite l'apprentissage de l'écriture.\n• Une activité éducative et amusante.\n\nConseils d'utilisation :\n\n• Encouragez l'enfant à écrire régulièrement.\n• Félicitez-le pour ses progrès.",
+          "meta_description": "Activités éducatives pour apprendre à écrire : exercices de graphisme et d'écriture avec des supports adaptés aux enfants.",
+          "meta_keywords": "jeux d'écriture, apprendre à écrire, graphisme enfant, jeu éducatif, activité pédagogique",
+          "meta_title": "Jeux d'écriture pour enfants | Apprendre à écrire en s'amusant",
+          "name": "Jeux d'écriture",
+          "short_description": "Des activités éducatives pour apprendre les bases de l'écriture en s'amusant."
+        }
+      },
+      "sku": "kidymart-4861"
+    },
+    {
+      "kidymart_id": 4860,
+      "locales": {
+        "ar": {
+          "description": "صندوق يجمع عدة أنشطة تعليمية مستوحاة من منهج مونتيسوري التربوي.\n\nمميزاته الرئيسية:\n\n• عدة ألعاب تعليمية في صندوق واحد.\n• أنشطة مناسبة للأطفال الصغار.\n• منهج تربوي مستوحى من مونتيسوري.\n\nفوائده:\n\n• يشجّع التعلّم الذاتي.\n• يطوّر المنطق والملاحظة.\n• أنشطة متنوّعة وممتعة.\n\nنصائح للاستعمال:\n\n• قوموا بالأنشطة تدريجياً.\n• شجّعوا الطفل على التجربة بنفسه.",
+          "meta_description": "صندوق ألعاب مونتيسوري يجمع عدة أنشطة تعليمية في صندوق واحد: تعلم ذاتي، منطق وملاحظة، وأنشطة متنوعة وممتعة.",
+          "meta_keywords": "صندوق ألعاب مونتيسوري, ألعاب مونتيسوري, لعبة تعليمية, أنشطة مونتيسوري للأطفال, صندوق ألعاب تعليمية",
+          "meta_title": "صندوق ألعاب مونتيسوري | أنشطة تعليمية متنوعة للأطفال",
+          "name": "صندوق ألعاب مونتيسوري",
+          "short_description": "صندوق كامل يجمع عدة أنشطة تعليمية مستوحاة من منهج مونتيسوري."
+        },
+        "en": {
+          "description": "A box bringing together several educational activities inspired by the Montessori teaching method.\n\nKey features:\n\n• Several educational games in a single box.\n• Activities suited to young children.\n• The Montessori teaching method.\n\nBenefits:\n\n• Encourages independent learning.\n• Develops logic and observation.\n• Varied, fun activities.\n\nTips for use:\n\n• Work through the activities gradually.\n• Encourage your child to experiment on their own.",
+          "meta_description": "A Montessori games box with several educational activities in one box: independent learning, logic and observation, varied and fun.",
+          "meta_keywords": "Montessori games box, Montessori toys, educational games, Montessori activities, kids learning box",
+          "meta_title": "My Montessori Games Box | Educational Activities for Kids",
+          "name": "My Montessori Games Box",
+          "short_description": "A complete box of educational activities inspired by the Montessori method."
+        },
+        "fr": {
+          "description": "Un coffret qui regroupe plusieurs activités éducatives inspirées de la pédagogie Montessori.\n\nCaractéristiques principales :\n\n• Plusieurs jeux éducatifs dans un seul coffret.\n• Des activités adaptées aux jeunes enfants.\n• La méthode pédagogique Montessori.\n\nAvantages :\n\n• Favorise l'apprentissage autonome.\n• Développe la logique et l'observation.\n• Des activités variées et amusantes.\n\nConseils d'utilisation :\n\n• Réalisez les activités progressivement.\n• Encouragez l'enfant à expérimenter seul.",
+          "meta_description": "Coffret de jeux Montessori : plusieurs activités éducatives dans un seul coffret, apprentissage autonome, logique et observation.",
+          "meta_keywords": "coffret jeux Montessori, jeux Montessori, jeu éducatif, activités Montessori, coffret éducatif enfant",
+          "meta_title": "Mon coffret de jeux Montessori | Activités éducatives pour enfants",
+          "name": "Mon coffret de jeux Montessori",
+          "short_description": "Un coffret complet d'activités éducatives inspirées de la pédagogie Montessori."
+        }
+      },
+      "sku": "kidymart-4860"
+    },
+    {
+      "kidymart_id": 4859,
+      "locales": {
+        "ar": {
+          "description": "لعبة تعليمية مونتيسوري تمكّن الأطفال من اكتشاف مختلف أجزاء جسم الإنسان بطريقة ممتعة.\n\nمميزاتها الرئيسية:\n\n• نشاط تربوي حول جسم الإنسان.\n• منهج مستوحى من مونتيسوري.\n• وسائل تعليمية ملوّنة.\n\nفوائدها:\n\n• تطوّر المعارف العلمية.\n• تسهّل التعلّم البصري.\n• نشاط تعليمي تفاعلي.\n\nنصائح للاستعمال:\n\n• سمّوا أجزاء الجسم مع الطفل.\n• استعملوا أمثلة من الحياة اليومية.",
+          "meta_description": "لعبة تعليمية مونتيسوري لاكتشاف أجزاء جسم الإنسان: وسائل ملوّنة ونشاط تفاعلي ممتع للأطفال.",
+          "meta_keywords": "جسم الإنسان مونتيسوري, لعبة جسم الإنسان, لعبة تعليمية, ألعاب مونتيسوري, لعبة علمية للأطفال",
+          "meta_title": "جسم الإنسان مونتيسوري | لعبة تعليمية للأطفال",
+          "name": "جسم الإنسان مونتيسوري",
+          "short_description": "لعبة تعليمية مونتيسوري لاكتشاف أجزاء جسم الإنسان بطريقة ممتعة."
+        },
+        "en": {
+          "description": "A Montessori educational game that lets children discover the different parts of the human body in a fun way.\n\nKey features:\n\n• An educational activity about the human body.\n• A method inspired by Montessori.\n• Illustrated educational materials.\n\nBenefits:\n\n• Builds scientific knowledge.\n• Supports visual learning.\n• An interactive educational activity.\n\nTips for use:\n\n• Name the body parts together with your child.\n• Use examples from everyday life.",
+          "meta_description": "Montessori educational game about the human body: illustrated materials and an interactive activity for discovering body parts.",
+          "meta_keywords": "human body Montessori, human body game, educational game, Montessori toys, science game for kids",
+          "meta_title": "The Human Body Montessori | Educational Game for Kids",
+          "name": "The Human Body Montessori",
+          "short_description": "A Montessori educational game for discovering the parts of the human body in a fun way."
+        },
+        "fr": {
+          "description": "Un jeu éducatif Montessori qui permet de découvrir les différentes parties du corps humain de façon ludique.\n\nCaractéristiques principales :\n\n• Une activité pédagogique sur le corps humain.\n• Une méthode inspirée de Montessori.\n• Des supports éducatifs illustrés.\n\nAvantages :\n\n• Développe les connaissances scientifiques.\n• Facilite l'apprentissage visuel.\n• Une activité éducative et interactive.\n\nConseils d'utilisation :\n\n• Nommez les parties du corps avec l'enfant.\n• Utilisez des exemples du quotidien.",
+          "meta_description": "Jeu éducatif Montessori sur le corps humain : supports illustrés et activité interactive pour découvrir les parties du corps.",
+          "meta_keywords": "corps humain Montessori, jeu corps humain, jeu éducatif, jeux Montessori, jeu scientifique enfant",
+          "meta_title": "Le corps humain Montessori | Jeu éducatif pour enfants",
+          "name": "Le corps humain Montessori",
+          "short_description": "Un jeu éducatif Montessori pour découvrir les parties du corps humain en s'amusant."
+        }
+      },
+      "sku": "kidymart-4859"
+    },
+    {
+      "kidymart_id": 4858,
+      "locales": {
+        "ar": {
+          "description": "لعبة مونتيسوري لمسية تمكّن الأطفال من اكتشاف الأرقام عن طريق اللمس والملاحظة.\n\nمميزاتها الرئيسية:\n\n• أرقام لمسية مستوحاة من مونتيسوري.\n• نشاط حسّي وتعليمي.\n• مناسب للأطفال الصغار.\n\nفوائدها:\n\n• تنشّط الذاكرة اللمسية.\n• تسهّل تعلّم الأرقام.\n• تطوّر التنسيق والانتباه.\n\nنصائح للاستعمال:\n\n• اجعلوا الطفل يتتبّع الأرقام بإصبعه.\n• اربطوا الأرقام بكميات بسيطة.",
+          "meta_description": "لعبة مونتيسوري لمسية لاكتشاف الأرقام باللمس والملاحظة: تنشط الذاكرة اللمسية وتطور التنسيق والانتباه.",
+          "meta_keywords": "الأرقام اللمسية مونتيسوري, تعلم الأرقام, ألعاب مونتيسوري, لعبة لمسية, لعبة تعليمية للأطفال",
+          "meta_title": "الأرقام اللمسية مونتيسوري | تعلّم الأرقام باللمس",
+          "name": "الأرقام اللمسية مونتيسوري",
+          "short_description": "اكتشاف الأرقام باللمس والملاحظة على طريقة مونتيسوري."
+        },
+        "en": {
+          "description": "A Montessori touch game that lets children discover numbers through touch and observation.\n\nKey features:\n\n• Touch numbers inspired by Montessori.\n• A sensory and educational activity.\n• Suited to young children.\n\nBenefits:\n\n• Stimulates tactile memory.\n• Makes learning numbers easier.\n• Develops coordination and attention.\n\nTips for use:\n\n• Have your child trace the numbers with a finger.\n• Link the numbers to simple quantities.",
+          "meta_description": "Montessori touch numbers game: children discover numbers by touch and observation, stimulating tactile memory, coordination and attention.",
+          "meta_keywords": "Montessori touch numbers, learn numbers, Montessori toys, tactile learning game, educational game for kids",
+          "meta_title": "Montessori Touch Numbers | Learn Numbers by Touch",
+          "name": "Montessori Touch Numbers",
+          "short_description": "Discover numbers by touch and observation, the Montessori way."
+        },
+        "fr": {
+          "description": "Un jeu Montessori tactile qui permet aux enfants de découvrir les chiffres grâce au toucher et à l'observation.\n\nCaractéristiques principales :\n\n• Des chiffres tactiles inspirés de Montessori.\n• Une activité sensorielle et éducative.\n• Adapté aux jeunes enfants.\n\nAvantages :\n\n• Stimule la mémoire tactile.\n• Facilite l'apprentissage des chiffres.\n• Développe la coordination et l'attention.\n\nConseils d'utilisation :\n\n• Faites suivre les chiffres avec le doigt.\n• Associez les chiffres à des quantités simples.",
+          "meta_description": "Jeu Montessori tactile pour découvrir les chiffres par le toucher et l'observation : mémoire tactile, coordination et attention.",
+          "meta_keywords": "chiffres tactiles Montessori, apprendre les chiffres, jeux Montessori, jeu tactile, jeu éducatif enfant",
+          "meta_title": "Les chiffres tactiles Montessori | Apprendre les chiffres par le toucher",
+          "name": "Les chiffres tactiles Montessori",
+          "short_description": "La découverte tactile des chiffres, selon la méthode Montessori."
+        }
+      },
+      "sku": "kidymart-4858"
+    },
+    {
+      "kidymart_id": 4855,
+      "locales": {
+        "ar": {
+          "description": "صندوق ألعاب متعددة يجمع عدة أنشطة تعليمية وممتعة لتسلية الأطفال.\n\nمميزاته الرئيسية:\n\n• 8 ألعاب مختلفة في صندوق واحد.\n• أنشطة متنوّعة وتعليمية.\n• مناسب للأطفال وللعائلة.\n\nفوائده:\n\n• يقدّم عدة طرق للعب.\n• ينشّط التفكير والتعلّم.\n• نشاط عائلي ممتع للجميع.\n\nنصائح للاستعمال:\n\n• اقرأوا القواعد قبل كل لعبة.\n• رتّبوا القطع بعد الاستعمال.",
+          "meta_description": "صندوق 8 ألعاب في 1: ثماني ألعاب مختلفة في صندوق واحد، أنشطة متنوعة وتعليمية ممتعة للأطفال والعائلة.",
+          "meta_keywords": "8 ألعاب في 1, صندوق ألعاب متعددة, ألعاب تعليمية, ألعاب عائلية, لعبة أطفال",
+          "meta_title": "8 ألعاب في 1 | صندوق ألعاب متعددة للأطفال والعائلة",
+          "name": "8 ألعاب في 1",
+          "short_description": "صندوق ألعاب متعددة يجمع أنشطة تعليمية وممتعة للأطفال."
+        },
+        "en": {
+          "description": "A multi-game box bringing together several educational and fun activities to entertain children.\n\nKey features:\n\n• 8 different games in a single box.\n• Varied, educational activities.\n• Suited to children and the whole family.\n\nBenefits:\n\n• Offers many ways to play.\n• Stimulates thinking and learning.\n• A friendly activity for the whole family.\n\nTips for use:\n\n• Read the rules before each game.\n• Put the pieces away after use.",
+          "meta_description": "8 games in 1 box: eight different games in a single box, varied educational activities and family fun.",
+          "meta_keywords": "8 games in 1, multi-game box, educational games, family games, kids games",
+          "meta_title": "8 Games in 1 | Multi-Game Box for Kids and Family",
+          "name": "8 Games in 1",
+          "short_description": "A multi-game box with educational and fun activities for children."
+        },
+        "fr": {
+          "description": "Un coffret multi-jeux qui regroupe plusieurs activités éducatives et amusantes pour divertir les enfants.\n\nCaractéristiques principales :\n\n• 8 jeux différents dans un seul coffret.\n• Des activités variées et éducatives.\n• Adapté aux enfants et à toute la famille.\n\nAvantages :\n\n• Offre plusieurs façons de jouer.\n• Stimule la réflexion et l'apprentissage.\n• Une activité conviviale pour toute la famille.\n\nConseils d'utilisation :\n\n• Lisez les règles avant chaque jeu.\n• Rangez les pièces après utilisation.",
+          "meta_description": "Coffret 8 jeux en 1 : huit jeux différents dans un seul coffret, des activités variées et éducatives pour toute la famille.",
+          "meta_keywords": "8 jeux en 1, coffret multi-jeux, jeux éducatifs, jeux de famille, jeux enfants",
+          "meta_title": "8 jeux en 1 | Coffret multi-jeux pour enfants et famille",
+          "name": "8 jeux en 1",
+          "short_description": "Un coffret multi-jeux avec des activités éducatives et amusantes pour les enfants."
+        }
+      },
+      "sku": "kidymart-4855"
+    },
+    {
+      "kidymart_id": 4854,
+      "locales": {
+        "ar": {
+          "description": "لعبة تربوية تساعد على تعلّم قراءة الساعة من خلال تمارين ممتعة وتفاعلية.\n\nمميزاتها الرئيسية:\n\n• نشاط تعليمي حول تعلّم الساعة.\n• تمارين متدرّجة مناسبة للأطفال.\n• وسائل بصرية سهلة الفهم.\n\nفوائدها:\n\n• تسهّل فهم الوقت.\n• تطوّر المنطق والاستقلالية.\n• نشاط تعليمي ممتع.\n\nنصائح للاستعمال:\n\n• ابدأوا بالساعات الكاملة.\n• استعملوا ساعة حقيقية لإكمال التعلّم.",
+          "meta_description": "لعبة تعليمية لتعلم قراءة الساعة: تمارين متدرجة ووسائل بصرية سهلة الفهم للأطفال.",
+          "meta_keywords": "لعبة الساعة, تعلم قراءة الساعة, لعبة تعليمية, تعلم الوقت للأطفال, لعبة تربوية",
+          "meta_title": "لعبة الساعة للأطفال | تعلّم قراءة الساعة",
+          "name": "الساعة",
+          "short_description": "لعبة تعليمية لتعليم قراءة الساعة."
+        },
+        "en": {
+          "description": "An educational game for learning to tell the time through fun, interactive exercises.\n\nKey features:\n\n• An educational activity about learning to tell the time.\n• Progressive exercises suited to children.\n• Visual materials that are easy to understand.\n\nBenefits:\n\n• Makes understanding time easier.\n• Develops logic and independence.\n• A fun, educational activity.\n\nTips for use:\n\n• Start with whole hours.\n• Use a real clock to complete the learning.",
+          "meta_description": "Educational game for learning to tell the time: progressive exercises and easy-to-understand visual materials for children.",
+          "meta_keywords": "telling the time game, learn to tell time, educational game, clock game for kids, learning time",
+          "meta_title": "Telling the Time Game for Kids | Learn to Read the Clock",
+          "name": "Telling the Time",
+          "short_description": "An educational game for learning to tell the time."
+        },
+        "fr": {
+          "description": "Un jeu pédagogique pour apprendre à lire l'heure grâce à des exercices ludiques et interactifs.\n\nCaractéristiques principales :\n\n• Une activité éducative sur l'apprentissage de l'heure.\n• Des exercices progressifs adaptés aux enfants.\n• Des supports visuels faciles à comprendre.\n\nAvantages :\n\n• Facilite la compréhension du temps.\n• Développe la logique et l'autonomie.\n• Une activité éducative et amusante.\n\nConseils d'utilisation :\n\n• Commencez par les'heures pleines.\n• Utilisez une vraie horloge pour compléter l'apprentissage.",
+          "meta_description": "Jeu éducatif pour apprendre à lire l'heure : exercices progressifs et supports visuels faciles à comprendre.",
+          "meta_keywords": "jeu l'heure, apprendre à lire l'heure, jeu éducatif, horloge enfant, apprentissage du temps",
+          "meta_title": "L'heure | Jeu éducatif pour apprendre à lire l'heure",
+          "name": "L'heure",
+          "short_description": "Un jeu éducatif pour apprendre à lire l'heure."
+        }
+      },
+      "sku": "kidymart-4854"
+    },
+    {
+      "kidymart_id": 4852,
+      "locales": {
+        "ar": {
+          "description": "لعبة تعليمية تساعد على تعلّم المفاهيم المتضادة من خلال رسوم ممتعة.\n\nمميزاتها الرئيسية:\n\n• نشاط تربوي حول الأضداد.\n• رسوم ملوّنة وسهلة الفهم.\n• مناسب للأطفال الصغار.\n\nفوائدها:\n\n• تطوّر اللغة والمنطق.\n• تسهّل فهم المتضادات.\n• نشاط ممتع وتعليمي.\n\nنصائح للاستعمال:\n\n• وضّحوا المفاهيم بأمثلة من الحياة اليومية.\n• شجّعوا الطفل على وصف الصور.",
+          "meta_description": "لعبة تعليمية حول الأضداد: رسوم ملونة وسهلة الفهم لتعلم المفاهيم المتضادة وتطوير اللغة والمنطق.",
+          "meta_keywords": "لعبة الأضداد, تعلم الأضداد, لعبة تعليمية, مفاهيم متضادة للأطفال, لعبة تربوية",
+          "meta_title": "لعبة الأضداد للأطفال | تعلّم المفاهيم المتضادة",
+          "name": "الأضداد",
+          "short_description": "لعبة تعليمية حول المفاهيم المتضادة."
+        },
+        "en": {
+          "description": "An educational game for learning opposite concepts through fun illustrations.\n\nKey features:\n\n• An educational activity about opposites.\n• Colourful illustrations that are easy to understand.\n• Suited to young children.\n\nBenefits:\n\n• Develops language and logic.\n• Makes understanding opposites easier.\n• A fun, educational activity.\n\nTips for use:\n\n• Illustrate the concepts with examples from everyday life.\n• Encourage your child to describe the pictures.",
+          "meta_description": "Educational game about opposites: colourful, easy-to-understand illustrations to learn opposite concepts and build language and logic.",
+          "meta_keywords": "opposites game, learn opposites, educational game, opposite concepts, kids learning game",
+          "meta_title": "Opposites Game for Kids | Learn Opposite Concepts",
+          "name": "Opposites",
+          "short_description": "An educational game about opposite concepts."
+        },
+        "fr": {
+          "description": "Un jeu éducatif pour apprendre les notions opposées grâce à des illustrations amusantes.\n\nCaractéristiques principales :\n\n• Une activité pédagogique sur les contraires.\n• Des illustrations colorées et faciles à comprendre.\n• Adapté aux jeunes enfants.\n\nAvantages :\n\n• Développe le langage et la logique.\n• Facilite la compréhension des opposés.\n• Une activité ludique et éducative.\n\nConseils d'utilisation :\n\n• Illustrez les notions avec des exemples du quotidien.\n• Encouragez l'enfant à décrire les images.",
+          "meta_description": "Jeu éducatif autour des contraires : des illustrations colorées et faciles à comprendre pour apprendre les notions opposées.",
+          "meta_keywords": "jeu les contraires, apprendre les opposés, jeu éducatif, notions opposées, jeu pédagogique enfant",
+          "meta_title": "Les contraires | Jeu éducatif pour apprendre les opposés",
+          "name": "Les contraires",
+          "short_description": "Un jeu éducatif autour des notions opposées."
+        }
+      },
+      "sku": "kidymart-4852"
+    },
+    {
+      "kidymart_id": 4850,
+      "locales": {
+        "ar": {
+          "description": "لعبة تربوية مصمّمة لتعليم الأعداد وأول مفاهيم الحساب.\n\nمميزاتها الرئيسية:\n\n• نشاط تعليمي حول الأرقام.\n• تمارين متدرّجة مناسبة للأطفال.\n• وسائل بصرية ملوّنة.\n\nفوائدها:\n\n• تسهّل تعلّم الأعداد.\n• تطوّر المنطق والتركيز.\n• نشاط تعليمي ممتع.\n\nنصائح للاستعمال:\n\n• ابدأوا بالأرقام البسيطة.\n• اربطوا الأعداد بأشياء من الحياة اليومية.",
+          "meta_description": "لعبة تربوية لتعلم الأعداد وأول مفاهيم الحساب: تمارين متدرجة ووسائل بصرية ملونة للأطفال.",
+          "meta_keywords": "لعبة الأعداد, تعلم الأعداد, تعلم الحساب للأطفال, لعبة تعليمية, أرقام للأطفال",
+          "meta_title": "لعبة الأعداد للأطفال | تعلّم الأعداد والحساب",
+          "name": "الأعداد",
+          "short_description": "لعبة تربوية لتعليم الأعداد وأول مفاهيم الحساب."
+        },
+        "en": {
+          "description": "An educational game designed for learning numbers and the first concepts of counting.\n\nKey features:\n\n• An educational activity built around numbers.\n• Progressive exercises suited to children.\n• Colourful visual materials.\n\nBenefits:\n\n• Makes learning numbers easier.\n• Develops logic and concentration.\n• A fun, educational activity.\n\nTips for use:\n\n• Start with simple numbers.\n• Link the numbers to everyday objects.",
+          "meta_description": "Educational game for learning numbers and first counting concepts: progressive exercises and colourful visual materials.",
+          "meta_keywords": "numbers game, learn numbers, counting for kids, educational game, numbers for children",
+          "meta_title": "Numbers Game for Kids | Learn Numbers and Counting",
+          "name": "Numbers",
+          "short_description": "An educational game for learning numbers and first counting concepts."
+        },
+        "fr": {
+          "description": "Un jeu pédagogique conçu pour apprendre les nombres et les premières notions de calcul.\n\nCaractéristiques principales :\n\n• Une activité éducative autour des chiffres.\n• Des exercices progressifs adaptés aux enfants.\n• Des supports visuels colorés.\n\nAvantages :\n\n• Facilite l'apprentissage des nombres.\n• Développe la logique et la concentration.\n• Une activité éducative et amusante.\n\nConseils d'utilisation :\n\n• Commencez avec les chiffres simples.\n• Associez les nombres à des objets du quotidien.",
+          "meta_description": "Jeu pédagogique pour apprendre les nombres et les premières notions de calcul : exercices progressifs et supports visuels colorés.",
+          "meta_keywords": "jeu les nombres, apprendre les nombres, premières notions de calcul, jeu éducatif, jeu pédagogique enfant",
+          "meta_title": "Les nombres | Jeu pédagogique pour apprendre les nombres",
+          "name": "Les nombres",
+          "short_description": "Un jeu pédagogique pour apprendre les nombres et les premières notions de calcul."
+        }
+      },
+      "sku": "kidymart-4850"
+    },
+    {
+      "kidymart_id": 4847,
+      "locales": {
+        "ar": {
+          "description": "ميكروسكوب علمي مصمّم لتعريف الأطفال بالملاحظة والاكتشافات المجهرية.\n\nمميزاته الرئيسية:\n\n• ميكروسكوب تعليمي كامل.\n• إكسسوارات وعيّنات مرفقة.\n• استعمال مناسب للمبتدئين.\n\nفوائده:\n\n• يطوّر الروح العلمية.\n• يشجّع الملاحظة والتحليل.\n• نشاط تعليمي ممتع.\n\nنصائح للاستعمال:\n\n• اقرأوا التعليمات قبل الاستعمال.\n• استعملوه على سطح ثابت.",
+          "meta_description": "ميكروسكوب علمي للأطفال مع إكسسوارات وعينات مرفقة: نشاط تعليمي ممتع لتعريف الصغار بالملاحظة والاكتشاف.",
+          "meta_keywords": "ميكروسكوب سوبر, ميكروسكوب للأطفال, ميكروسكوب علمي, لعبة علمية, ميكروسكوب تعليمي",
+          "meta_title": "ميكروسكوب سوبر للأطفال | ميكروسكوب علمي تعليمي",
+          "name": "ميكروسكوب سوبر",
+          "short_description": "ميكروسكوب علمي للمستكشفين الصغار."
+        },
+        "en": {
+          "description": "A science microscope designed to introduce children to observation and microscopic discoveries.\n\nKey features:\n\n• A complete educational microscope.\n• Accessories and samples included.\n• Use suited to beginners.\n\nBenefits:\n\n• Develops a scientific mind.\n• Encourages observation and analysis.\n• A fun, educational activity.\n\nTips for use:\n\n• Read the instructions before use.\n• Use on a stable surface.",
+          "meta_description": "Science microscope for kids with accessories and samples included: a fun educational activity introducing young explorers to observation.",
+          "meta_keywords": "super microscope, microscope for kids, science microscope, educational microscope, science toy",
+          "meta_title": "Super Microscope for Kids | Educational Science Microscope",
+          "name": "Super Microscope",
+          "short_description": "A science microscope for young explorers."
+        },
+        "fr": {
+          "description": "Un microscope scientifique conçu pour initier les enfants à l'observation et aux découvertes microscopiques.\n\nCaractéristiques principales :\n\n• Un microscope éducatif complet.\n• Des accessoires et des échantillons inclus.\n• Une utilisation adaptée aux débutants.\n\nAvantages :\n\n• Développe l'esprit scientifique.\n• Encourage l'observation et l'analyse.\n• Une activité éducative et amusante.\n\nConseils d'utilisation :\n\n• Lisez les instructions avant utilisation.\n• Utilisez-le sur une surface stable.",
+          "meta_description": "Microscope scientifique pour enfants, avec accessoires et échantillons inclus : une activité éducative pour initier les jeunes explorateurs à l'observation.",
+          "meta_keywords": "microscope Super, microscope enfant, microscope scientifique, microscope éducatif, jeu scientifique",
+          "meta_title": "Microscope Super | Microscope scientifique éducatif pour enfants",
+          "name": "Microscope Super",
+          "short_description": "Un microscope scientifique pour les jeunes explorateurs."
+        }
+      },
+      "sku": "kidymart-4847"
+    },
+    {
+      "kidymart_id": 4846,
+      "locales": {
+        "ar": {
+          "description": "اكتشف العالم المجهري مع هذا الميكروسكوب التعليمي ديلوكس، المصمم ليقرب الأطفال من العلوم بطريقة ممتعة وتفاعلية، مع تكبير متقدم يصل إلى 1200x.\n\nالمميزات الرئيسية:\n- تكبير يصل إلى 1200x لمراقبة التفاصيل الدقيقة\n- إكسسوارات علمية مرفقة لبدء التجارب مباشرة\n- نشاط مثالي للأطفال الشغوفين بالعلوم\n\nالمزايا:\n- يحفز الفضول العلمي وحب الاكتشاف\n- يتيح إجراء العديد من الملاحظات والتجارب\n- تجربة تعليمية غامرة وممتعة\n\nنصائح الاستعمال:\n- تعامل مع الجهاز بحذر\n- نظف العدسات بعد كل استعمال",
+          "meta_description": "ميكروسكوب تعليمي ديلوكس بتكبير حتى 1200x مع إكسسوارات علمية. نشاط مثالي للأطفال الشغوفين بالعلوم.",
+          "meta_keywords": "ميكروسكوب تعليمي, ميكروسكوب أطفال, تكبير 1200x, علوم للأطفال, تجارب علمية, لعبة تعليمية",
+          "meta_title": "ميكروسكوب تعليمي ديلوكس 1200x | اكتشف العالم المجهري",
+          "name": "ميكروسكوب تعليمي ديلوكس بتكبير حتى 1200x",
+          "short_description": "ميكروسكوب تعليمي ديلوكس بتكبير متقدم يصل إلى 1200x، مع إكسسوارات علمية، لاكتشاف العالم المجهري."
+        },
+        "en": {
+          "description": "Discover the microscopic world with this deluxe educational microscope, designed to bring children closer to science in a fun and interactive way, with advanced magnification up to 1200x.\n\nKey features:\n- Magnification up to 1200x to observe the smallest details\n- Science accessories included to start experimenting right away\n- An ideal activity for young science enthusiasts\n\nBenefits:\n- Sparks scientific curiosity and a love of discovery\n- Allows many different observations and experiments\n- An immersive and enjoyable learning experience\n\nUsage tips:\n- Handle with care\n- Clean the lenses after each use",
+          "meta_description": "Deluxe educational microscope with magnification up to 1200x and science accessories included. Ideal for young science enthusiasts.",
+          "meta_keywords": "educational microscope, kids microscope, 1200x magnification, science for kids, science experiments, educational toy",
+          "meta_title": "Deluxe Educational Microscope 1200x | Discover the Microscopic World",
+          "name": "Deluxe Educational Microscope with Magnification up to 1200x",
+          "short_description": "Deluxe educational microscope with advanced magnification up to 1200x and science accessories, for discovering the microscopic world."
+        },
+        "fr": {
+          "description": "Découvrez le monde microscopique avec ce microscope éducatif deluxe, conçu pour rapprocher les enfants des sciences de façon ludique et interactive, avec un grossissement avancé jusqu’à 1200x.\n\nCaractéristiques principales :\n- Grossissement jusqu’à 1200x pour observer les plus petits détails\n- Accessoires scientifiques inclus pour commencer les expériences tout de suite\n- Activité idéale pour les jeunes passionnés de science\n\nAvantages :\n- Stimule la curiosité scientifique et le goût de la découverte\n- Permet de réaliser de nombreuses observations\n- Expérience éducative immersive et amusante\n\nConseils d’utilisation :\n- Manipuler avec précaution\n- Nettoyer les lentilles après chaque utilisation",
+          "meta_description": "Microscope éducatif deluxe avec grossissement jusqu’à 1200x et accessoires scientifiques inclus. Idéal pour les jeunes passionnés de science.",
+          "meta_keywords": "microscope éducatif, microscope enfant, grossissement 1200x, science pour enfants, expériences scientifiques, jouet éducatif",
+          "meta_title": "Microscope Éducatif Deluxe 1200x | Découvrez le Monde Microscopique",
+          "name": "Microscope Éducatif Deluxe avec Grossissement jusqu’à 1200x",
+          "short_description": "Microscope éducatif deluxe avec grossissement avancé jusqu’à 1200x et accessoires scientifiques, pour observer le monde microscopique."
+        }
+      },
+      "sku": "kidymart-4846"
+    },
+    {
+      "kidymart_id": 4845,
+      "locales": {
+        "ar": {
+          "description": "ورشة إبداعية ممتعة تتيح للأطفال صنع وشوم مؤقتة ملونة ومسلية، ليعيشوا لحظات من الإبداع والمرح مع أصدقائهم.\n\nالمميزات الرئيسية:\n- علبة إبداعية مع إكسسوارات مرفقة\n- وشوم مؤقتة سهلة التطبيق\n- نشاط مناسب للأطفال المبدعين\n\nالمزايا:\n- ينمي الخيال الفني والإبداع\n- نشاط ممتع يمكن مشاركته مع الأصدقاء\n- يتيح ابتكار أنماط وأشكال مختلفة\n\nنصائح الاستعمال:\n- ضع الوشم على بشرة نظيفة وجافة\n- أغلق الإكسسوارات بعد الاستعمال",
+          "meta_description": "ورشة إبداعية لصنع وشوم مؤقتة ملونة وممتعة، مع إكسسوارات مرفقة. نشاط فني ممتع للأطفال.",
+          "meta_keywords": "وشوم مؤقتة, ورشة إبداعية, ألعاب فنية, نشاط إبداعي للأطفال, تاتو مؤقت, لعبة فنية",
+          "meta_title": "ورشة الوشوم المؤقتة للأطفال | نشاط إبداعي ممتع",
+          "name": "ورشة الوشوم المؤقتة للأطفال",
+          "short_description": "ورشة إبداعية لصنع وشوم مؤقتة ملونة وممتعة، مع إكسسوارات مرفقة."
+        },
+        "en": {
+          "description": "A fun creative workshop that lets children make colourful and amusing temporary tattoos, for moments of creativity and fun shared with friends.\n\nKey features:\n- Creative kit with accessories included\n- Temporary tattoos that are easy to apply\n- An activity suited to creative children\n\nBenefits:\n- Develops artistic imagination and creativity\n- A fun activity to share with friends\n- Lets children create many different styles\n\nUsage tips:\n- Apply on clean, dry skin\n- Close the accessories after use",
+          "meta_description": "Creative workshop for making fun, colourful temporary tattoos, with accessories included. A fun artistic activity for children.",
+          "meta_keywords": "temporary tattoos, creative workshop, art toys, creative activity for kids, temporary tattoo kit, art game",
+          "meta_title": "Kids Temporary Tattoo Workshop | A Fun Creative Activity",
+          "name": "Kids Temporary Tattoo Workshop",
+          "short_description": "Creative workshop for making colourful, fun temporary tattoos, with accessories included."
+        },
+        "fr": {
+          "description": "Atelier créatif et amusant qui permet aux enfants de réaliser des tatouages temporaires colorés, pour des moments de créativité et de partage entre amis.\n\nCaractéristiques principales :\n- Coffret créatif avec accessoires inclus\n- Tatouages temporaires faciles à appliquer\n- Activité adaptée aux enfants créatifs\n\nAvantages :\n- Développe l’imagination artistique et la créativité\n- Activité amusante à partager entre amis\n- Permet de créer différents styles\n\nConseils d’utilisation :\n- Appliquer sur une peau propre et sèche\n- Refermer les accessoires après utilisation",
+          "meta_description": "Atelier créatif pour réaliser des tatouages temporaires colorés et amusants, avec accessoires inclus. Activité artistique pour enfants.",
+          "meta_keywords": "tatouages temporaires, atelier créatif, jouets artistiques, activité créative enfant, kit tatouage temporaire, jeu artistique",
+          "meta_title": "L’Atelier du Tatouage pour Enfants | Activité Créative et Amusante",
+          "name": "L’Atelier du Tatouage pour Enfants",
+          "short_description": "Atelier créatif pour réaliser des tatouages temporaires colorés et amusants, avec accessoires inclus."
+        }
+      },
+      "sku": "kidymart-4845"
+    },
+    {
+      "kidymart_id": 4844,
+      "locales": {
+        "ar": {
+          "description": "طقم علمي مستوحى من مهمات ناسا الفضائية، يأخذ الأطفال في رحلة لاكتشاف استكشاف كوكب المريخ والتعلم أثناء اللعب.\n\nالمميزات الرئيسية:\n- نشاط علمي وتعليمي ممتع\n- مستوحى من عالم الفضاء ومهمات ناسا\n- تجارب مناسبة للأطفال الشغوفين بالفضاء\n\nالمزايا:\n- ينمي الفضول العلمي وحب الاستكشاف\n- يتيح التعلم أثناء اللعب\n- عالم شيق للمستكشفين الصغار\n\nنصائح الاستعمال:\n- اقرأ التعليمات قبل بدء التجارب\n- استعمل الطقم تحت إشراف شخص بالغ",
+          "meta_description": "طقم علمي مستوحى من مهمات ناسا لاكتشاف كوكب المريخ. نشاط تعليمي ممتع للأطفال الشغوفين بالفضاء.",
+          "meta_keywords": "استكشاف المريخ, ناسا, فضاء للأطفال, طقم علمي, تجارب علمية, لعبة تعليمية",
+          "meta_title": "استكشاف المريخ ناسا | طقم علمي للأطفال الشغوفين بالفضاء",
+          "name": "طقم استكشاف المريخ ناسا للأطفال",
+          "short_description": "طقم علمي مستوحى من مهمات ناسا الفضائية لاكتشاف كوكب المريخ والتعلم أثناء اللعب."
+        },
+        "en": {
+          "description": "A science kit inspired by NASA space missions, taking children on a journey to discover the exploration of Mars while learning through play.\n\nKey features:\n- A fun science and educational activity\n- Inspired by the world of space and NASA\n- Experiments suited to children who love space\n\nBenefits:\n- Develops scientific curiosity and a love of exploration\n- Lets children learn while having fun\n- A fascinating world for young explorers\n\nUsage tips:\n- Read the instructions before starting the experiments\n- Use under adult supervision",
+          "meta_description": "Science kit inspired by NASA missions to discover the exploration of Mars. A fun educational activity for children who love space.",
+          "meta_keywords": "Mars exploration, NASA, space for kids, science kit, science experiments, educational toy",
+          "meta_title": "Mars Exploration NASA | Science Kit for Young Space Lovers",
+          "name": "NASA Mars Exploration Science Kit for Kids",
+          "short_description": "Science kit inspired by NASA space missions, for discovering the exploration of Mars while learning through play."
+        },
+        "fr": {
+          "description": "Kit scientifique inspiré des missions spatiales de la NASA, qui emmène les enfants à la découverte de l’exploration de Mars tout en apprenant en s’amusant.\n\nCaractéristiques principales :\n- Activité scientifique et éducative\n- Inspiré de l’univers spatial et de la NASA\n- Expériences adaptées aux enfants passionnés d’espace\n\nAvantages :\n- Développe la curiosité scientifique et le goût de l’exploration\n- Permet d’apprendre en s’amusant\n- Univers fascinant pour les jeunes explorateurs\n\nConseils d’utilisation :\n- Lire les instructions avant les expériences\n- Utiliser sous la supervision d’un adulte",
+          "meta_description": "Kit scientifique inspiré des missions de la NASA pour découvrir l’exploration de Mars. Activité éducative et ludique pour les enfants passionnés d’espace.",
+          "meta_keywords": "exploration Mars, NASA, espace pour enfants, kit scientifique, expériences scientifiques, jouet éducatif",
+          "meta_title": "Exploration sur Mars NASA | Kit Scientifique pour Enfants",
+          "name": "Exploration sur Mars NASA – Kit Scientifique pour Enfants",
+          "short_description": "Kit scientifique inspiré des missions spatiales de la NASA, pour découvrir l’exploration de Mars en apprenant en s’amusant."
+        }
+      },
+      "sku": "kidymart-4844"
+    },
+    {
+      "kidymart_id": 4843,
+      "locales": {
+        "ar": {
+          "description": "راوي قصص تفاعلي من ديزني يتيح للأطفال الاستماع إلى قصص رائعة واكتشافها مع شخصياتهم المفضلة، في لحظات هادئة وممتعة.\n\nالمميزات الرئيسية:\n- قصص مستوحاة من عالم ديزني\n- صيغة تفاعلية وتعليمية\n- استعمال بسيط مناسب للأطفال\n\nالمزايا:\n- يحفز الخيال وحسن الاستماع\n- يساعد على تعلم اللغة\n- نشاط هادئ وممتع\n\nنصائح الاستعمال:\n- استعمله في مكان هادئ\n- رافق الأطفال الصغار أثناء الاستماع",
+          "meta_description": "راوي قصص تفاعلي من ديزني بقصص رائعة مع الشخصيات المفضلة للأطفال. نشاط هادئ وممتع يحفز الخيال.",
+          "meta_keywords": "راوي قصص, ديزني, قصص أطفال, لعبة تفاعلية, قصص قبل النوم, لعبة تعليمية",
+          "meta_title": "راوي قصص ديزني التفاعلي للأطفال | قصص رائعة مع الشخصيات المفضلة",
+          "name": "راوي قصص ديزني التفاعلي للأطفال",
+          "short_description": "راوي قصص تفاعلي من ديزني يتيح للأطفال الاستماع إلى قصص رائعة مع شخصياتهم المفضلة."
+        },
+        "en": {
+          "description": "An interactive Disney storyteller that lets children listen to and discover wonderful stories with their favourite characters, for calm and enjoyable moments.\n\nKey features:\n- Stories inspired by the Disney universe\n- Interactive and educational format\n- Simple to use, suited to children\n\nBenefits:\n- Stimulates imagination and listening skills\n- Encourages language learning\n- A calm and entertaining activity\n\nUsage tips:\n- Use in a quiet environment\n- Stay with younger children while they listen",
+          "meta_description": "Interactive Disney storyteller with wonderful stories featuring children's favourite characters. A calm, fun activity that sparks imagination.",
+          "meta_keywords": "storyteller, Disney, kids stories, interactive toy, bedtime stories, educational toy",
+          "meta_title": "Interactive Disney Storyteller for Kids | Wonderful Stories with Favourite Characters",
+          "name": "Interactive Disney Storyteller for Kids",
+          "short_description": "Interactive Disney storyteller that lets children listen to wonderful stories with their favourite characters."
+        },
+        "fr": {
+          "description": "Conteur interactif Disney qui permet aux enfants d’écouter et de découvrir de merveilleuses'histoires avec leurs personnages préférés, pour des moments calmes et divertissants.\n\nCaractéristiques principales :\n- Histoires inspirées de l’univers Disney\n- Format interactif et éducatif\n- Utilisation simple adaptée aux enfants\n\nAvantages :\n- Stimule l’imagination et l’écoute\n- Favorise l’apprentissage du langage\n- Activité calme et divertissante\n\nConseils d’utilisation :\n- Utiliser dans un environnement calme\n- Accompagner les plus jeunes pendant l’écoute",
+          "meta_description": "Conteur interactif Disney avec de merveilleuses'histoires et les personnages préférés des enfants. Activité calme et divertissante qui stimule l’imagination.",
+          "meta_keywords": "conteur histoires, Disney, histoires enfants, jouet interactif, histoires du soir, jouet éducatif",
+          "meta_title": "Mon Conteur d’Histoires Disney | Histoires Interactives pour Enfants",
+          "name": "Mon Conteur d’Histoires Disney",
+          "short_description": "Conteur interactif Disney qui permet aux enfants d’écouter de merveilleuses'histoires avec leurs personnages préférés."
+        }
+      },
+      "sku": "kidymart-4843"
+    },
+    {
+      "kidymart_id": 4842,
+      "locales": {
+        "ar": {
+          "description": "رفيق تفاعلي لطيف مستوحى من قرد الأويستيتي، صُمم ليُسلي الأطفال ويحفز خيالهم ويلعب معهم.\n\nالمميزات الرئيسية:\n- لعبة تفاعلية ممتعة وتعليمية\n- تصميم مستوحى من الأويستيتي بتفاصيل واقعية\n- نشاط مناسب للأطفال الصغار\n\nالمزايا:\n- يحفز الخيال والمودة\n- يشجع اللعب التفاعلي\n- رفيق مرح للأطفال\n\nنصائح الاستعمال:\n- استعمله تحت مراقبة شخص بالغ\n- ضعه في مكان نظيف بعد الاستعمال",
+          "meta_description": "رفيق تفاعلي لطيف مستوحى من قرد الأويستيتي، بتصميم واقعي. لعبة ممتعة وتعليمية للأطفال الصغار.",
+          "meta_keywords": "لعبة تفاعلية, أويستيتي, رفيق أطفال, لعبة حيوان, لعبة تعليمية, هدية أطفال",
+          "meta_title": "صديقي الأويستيتي | رفيق تفاعلي لطيف للأطفال",
+          "name": "صديقي الأويستيتي – رفيق تفاعلي للأطفال",
+          "short_description": "رفيق تفاعلي لطيف مستوحى من قرد الأويستيتي، بتصميم واقعي، يسلي الأطفال ويحفز خيالهم."
+        },
+        "en": {
+          "description": "Meet an adorable interactive companion inspired by the marmoset, designed to entertain children and spark their imagination.\n\nKey features:\n- A fun and educational interactive toy\n- Marmoset-inspired design with realistic details\n- An activity suited to young children\n\nBenefits:\n- Stimulates imagination and affection\n- Encourages interactive play\n- A playful companion for children\n\nUsage tips:\n- Use under adult supervision\n- Store in a clean place after use",
+          "meta_description": "Adorable interactive companion inspired by the marmoset, with a realistic design. A fun, educational toy for young children.",
+          "meta_keywords": "interactive toy, marmoset, kids companion, animal toy, educational toy, kids gift",
+          "meta_title": "My Friend the Marmoset | Adorable Interactive Companion for Kids",
+          "name": "My Friend the Marmoset – Interactive Companion for Kids",
+          "short_description": "Adorable interactive companion inspired by the marmoset, with realistic details, to entertain children and spark their imagination."
+        },
+        "fr": {
+          "description": "Découvrez un adorable compagnon interactif inspiré du ouistiti, conçu pour divertir les enfants et stimuler leur imagination.\n\nCaractéristiques principales :\n- Jouet interactif amusant et éducatif\n- Design inspiré du ouistiti avec des détails réalistes\n- Activité adaptée aux jeunes enfants\n\nAvantages :\n- Stimule l’imagination et l’affection\n- Favorise le jeu interactif\n- Compagnon ludique pour les enfants\n\nConseils d’utilisation :\n- Utiliser sous la surveillance d’un adulte\n- Ranger dans un endroit propre après utilisation",
+          "meta_description": "Adorable compagnon interactif inspiré du ouistiti, avec des détails réalistes. Jouet amusant et éducatif pour les jeunes enfants.",
+          "meta_keywords": "jouet interactif, ouistiti, compagnon enfant, jouet animal, jouet éducatif, cadeau enfant",
+          "meta_title": "Mon Ami l’Ouistiti | Compagnon Interactif Adorable pour Enfants",
+          "name": "Mon Ami l’Ouistiti",
+          "short_description": "Adorable compagnon interactif inspiré du ouistiti, avec des détails réalistes, pour divertir les enfants et stimuler leur imagination."
+        }
+      },
+      "sku": "kidymart-4842"
+    },
+    {
+      "kidymart_id": 4841,
+      "locales": {
+        "ar": {
+          "description": "لعبة تعليمية تفاعلية تتيح للأطفال اكتشاف الأرقام وأولى مفاهيم الحساب أثناء اللعب والمتعة.\n\nالمميزات الرئيسية:\n- لعبة تعليمية حول الأرقام والحساب\n- أنشطة مناسبة للأطفال في مرحلة التعلم\n- رسوم وتمارين مرحة وملونة\n\nالمزايا:\n- تساعد على تعلم الأرقام والكميات\n- تنمي المنطق والتركيز\n- نشاط تعليمي مثالي للتعلم باللعب\n\nنصائح الاستعمال:\n- نفذ التمارين تدريجيا مع الطفل\n- اربط الأرقام بأشياء من الحياة اليومية لتسهيل التعلم",
+          "meta_description": "لعبة تعليمية تفاعلية لاكتشاف الأرقام وأولى مفاهيم الحساب، برسوم وتمارين مرحة وملونة. التعلم باللعب.",
+          "meta_keywords": "تعلم الأرقام, الحساب للأطفال, لعبة تعليمية, أرقام للأطفال, تعلم باللعب, لعبة أطفال",
+          "meta_title": "ألعب مع الأرقام | لعبة تعليمية لاكتشاف الأرقام والحساب",
+          "name": "ألعب مع الأرقام – لعبة تعليمية للأطفال",
+          "short_description": "لعبة تعليمية تفاعلية لاكتشاف الأرقام وأولى مفاهيم الحساب، برسوم وتمارين مرحة وملونة."
+        },
+        "en": {
+          "description": "An interactive educational game that lets children discover numbers and their first notions of counting and arithmetic while having fun.\n\nKey features:\n- An educational game built around numbers and counting\n- Activities suited to children who are learning\n- Playful, colourful illustrations and exercises\n\nBenefits:\n- Helps children learn numbers and quantities\n- Develops logic and concentration\n- An ideal educational activity for learning through play\n\nUsage tips:\n- Work through the exercises gradually with your child\n- Link numbers to everyday objects to make learning easier",
+          "meta_description": "Interactive educational game for discovering numbers and first notions of counting, with playful, colourful illustrations. Learning through play.",
+          "meta_keywords": "learning numbers, counting for kids, educational game, numbers for kids, learning through play, kids game",
+          "meta_title": "Playing with Numbers | Educational Game to Discover Numbers and Counting",
+          "name": "Playing with Numbers – Educational Game for Kids",
+          "short_description": "Interactive educational game for discovering numbers and first notions of counting, with playful, colourful illustrations."
+        },
+        "fr": {
+          "description": "Jeu éducatif interactif qui permet aux enfants de découvrir les chiffres et les premières notions de calcul tout en s’amusant.\n\nCaractéristiques principales :\n- Jeu pédagogique autour des nombres et du calcul\n- Activités adaptées aux enfants en phase d’apprentissage\n- Illustrations et exercices ludiques et colorés\n\nAvantages :\n- Favorise l’apprentissage des chiffres et des quantités\n- Développe les capacités de logique et de concentration\n- Activité éducative idéale pour apprendre en jouant\n\nConseils d’utilisation :\n- Réaliser les exercices progressivement avec l’enfant\n- Associer les chiffres à des objets du quotidien pour faciliter l’apprentissage",
+          "meta_description": "Jeu éducatif interactif pour découvrir les chiffres et les premières notions de calcul, avec des illustrations ludiques et colorées. Apprendre en jouant.",
+          "meta_keywords": "apprendre les chiffres, calcul pour enfants, jeu éducatif, nombres pour enfants, apprendre en jouant, jeu enfant",
+          "meta_title": "Je Joue avec les Nombres | Jeu Éducatif pour Découvrir les Chiffres",
+          "name": "Je Joue avec les Nombres",
+          "short_description": "Jeu éducatif interactif pour découvrir les chiffres et les premières notions de calcul, avec des illustrations ludiques et colorées."
+        }
+      },
+      "sku": "kidymart-4841"
+    },
+    {
+      "kidymart_id": 4840,
+      "locales": {
+        "ar": {
+          "description": "لعبة تعليمية مصممة لتعلم العمليات الحسابية وجداول الضرب بطريقة مرحة وتفاعلية.\n\nالمميزات الرئيسية:\n- نشاط تعليمي حول الحساب والضرب\n- تمارين متدرجة مناسبة للأطفال في مرحلة التعلم\n- صيغة مرحة تساعد على حفظ الجداول\n\nالمزايا:\n- يسهل تعلم الرياضيات\n- ينمي المنطق وسرعة الحساب\n- يجعل التمارين المدرسية أكثر متعة\n\nنصائح الاستعمال:\n- ابدأ بالعمليات الأبسط\n- شجع الطفل على حل التمارين بصوت مرتفع",
+          "meta_description": "لعبة تعليمية لتعلم العمليات الحسابية وجداول الضرب بطريقة مرحة وتفاعلية. الرياضيات باللعب.",
+          "meta_keywords": "الرياضيات للأطفال, جداول الضرب, العمليات الحسابية, لعبة تعليمية, تعلم باللعب, لعبة أطفال",
+          "meta_title": "مهمة الرياضيات | لعبة تعليمية لتعلم الضرب والعمليات الحسابية",
+          "name": "مهمة الرياضيات – لعبة تعليمية لجداول الضرب",
+          "short_description": "لعبة تعليمية لتعلم العمليات الحسابية وجداول الضرب بطريقة مرحة وتفاعلية."
+        },
+        "en": {
+          "description": "An educational game designed for learning arithmetic operations and multiplication tables in a fun and interactive way.\n\nKey features:\n- An educational activity built around counting and multiplication\n- Progressive exercises suited to children who are learning\n- A playful format that helps memorise the tables\n\nBenefits:\n- Makes learning mathematics easier\n- Develops logic and speed of calculation\n- Makes school exercises more fun\n\nUsage tips:\n- Start with the simplest operations\n- Encourage your child to solve the exercises out loud",
+          "meta_description": "Educational game for learning arithmetic operations and multiplication tables in a fun, interactive way. Maths through play.",
+          "meta_keywords": "maths for kids, multiplication tables, arithmetic, educational game, learning through play, kids game",
+          "meta_title": "Maths Mission | Educational Game for Multiplication Tables and Arithmetic",
+          "name": "Maths Mission – Educational Game for Multiplication Tables",
+          "short_description": "Educational game for learning arithmetic operations and multiplication tables in a fun and interactive way."
+        },
+        "fr": {
+          "description": "Jeu éducatif conçu pour apprendre les opérations mathématiques et les tables de multiplication de manière ludique et interactive.\n\nCaractéristiques principales :\n- Activité éducative autour des calculs et des multiplications\n- Exercices progressifs adaptés aux enfants en apprentissage\n- Format ludique favorisant la mémorisation des tables\n\nAvantages :\n- Facilite l’apprentissage des mathématiques\n- Développe la logique et la rapidité de calcul\n- Rend les exercices scolaires plus amusants\n\nConseils d’utilisation :\n- Commencer par les opérations les plus simples\n- Encourager l’enfant à résoudre les exercices à voix haute",
+          "meta_description": "Jeu éducatif pour apprendre les opérations mathématiques et les tables de multiplication de manière ludique et interactive. Les maths en jouant.",
+          "meta_keywords": "mathématiques pour enfants, tables de multiplication, opérations, jeu éducatif, apprendre en jouant, jeu enfant",
+          "meta_title": "Mission Mathématiques | Jeu Éducatif pour les Tables de Multiplication",
+          "name": "Mission Mathématiques",
+          "short_description": "Jeu éducatif pour apprendre les opérations mathématiques et les tables de multiplication de manière ludique et interactive."
+        }
+      },
+      "sku": "kidymart-4840"
+    },
+    {
+      "kidymart_id": 4839,
+      "locales": {
+        "ar": {
+          "description": "عالم ملون وتعليمي مصمم لمساعدة الأطفال على التعرف على الألوان، مع تنمية حس الملاحظة والإبداع لديهم.\n\nالمميزات الرئيسية:\n- لعبة تعليمية حول الألوان والروابط البصرية\n- رسوم ملونة مناسبة للأطفال الصغار\n- نشاط تعليمي يشجع التعلم باللعب\n\nالمزايا:\n- ينمي التعرف على الألوان والانتباه البصري\n- يحفز المنطق والملاحظة\n- نشاط ممتع مثالي للأطفال الصغار\n\nنصائح الاستعمال:\n- سمّ الألوان مع الطفل أثناء اللعب\n- شجع الطفل على وصف الصور التي يراها",
+          "meta_description": "لعبة تعليمية في عالم ملون لمساعدة الأطفال على التعرف على الألوان وتنمية الملاحظة والإبداع.",
+          "meta_keywords": "تعلم الألوان, ألوان للأطفال, لعبة تعليمية, الملاحظة للأطفال, لعبة أطفال صغار, تعلم باللعب",
+          "meta_title": "عالم مليء بالألوان | لعبة تعليمية للتعرف على الألوان",
+          "name": "عالم مليء بالألوان – لعبة تعليمية للأطفال",
+          "short_description": "لعبة تعليمية في عالم ملون تساعد الأطفال على التعرف على الألوان وتنمية الملاحظة والإبداع."
+        },
+        "en": {
+          "description": "A colourful and educational world designed to help children recognise colours while developing their sense of observation and creativity.\n\nKey features:\n- An educational game built around colours and visual associations\n- Colourful illustrations suited to young children\n- An educational activity that encourages learning through play\n\nBenefits:\n- Develops colour recognition and visual attention\n- Stimulates logic and observation\n- A fun activity ideal for toddlers\n\nUsage tips:\n- Name the colours with your child while playing\n- Encourage your child to describe the pictures they see",
+          "meta_description": "Educational game in a colourful world to help children recognise colours and develop observation and creativity.",
+          "meta_keywords": "learning colours, colours for kids, educational game, observation for kids, toddler game, learning through play",
+          "meta_title": "A World Full of Colours | Educational Game for Learning Colours",
+          "name": "A World Full of Colours – Educational Game for Kids",
+          "short_description": "Educational game in a colourful world that helps children recognise colours while developing observation and creativity."
+        },
+        "fr": {
+          "description": "Découvrez un univers coloré et éducatif conçu pour aider les enfants à reconnaître les couleurs, tout en développant leur sens de l’observation et leur créativité.\n\nCaractéristiques principales :\n- Jeu éducatif autour des couleurs et des associations visuelles\n- Illustrations colorées adaptées aux jeunes enfants\n- Activité pédagogique favorisant l’apprentissage par le jeu\n\nAvantages :\n- Développe la reconnaissance des couleurs et l’attention visuelle\n- Stimule la logique et l’observation\n- Activité amusante idéale pour les tout-petits\n\nConseils d’utilisation :\n- Nommer les couleurs avec l’enfant pendant le jeu\n- Encourager l’enfant à décrire les images observées",
+          "meta_description": "Jeu éducatif dans un univers coloré pour aider les enfants à reconnaître les couleurs et développer l’observation et la créativité.",
+          "meta_keywords": "apprendre les couleurs, couleurs pour enfants, jeu éducatif, observation pour enfants, jeu tout-petit, apprendre en jouant",
+          "meta_title": "Un Monde Tout en Couleurs | Jeu Éducatif pour Apprendre les Couleurs",
+          "name": "Un Monde Tout en Couleurs",
+          "short_description": "Jeu éducatif dans un univers coloré qui aide les enfants à reconnaître les couleurs et à développer l’observation et la créativité."
+        }
+      },
+      "sku": "kidymart-4839"
+    },
+    {
+      "kidymart_id": 4838,
+      "locales": {
+        "ar": {
+          "description": "مختبر علمي كامل يتيح إجراء تجارب كيميائية مختلفة للتعلم أثناء اللعب والمتعة.\n\nالمميزات الرئيسية:\n- علبة علمية مع عدة تجارب كيميائية\n- تحتوي على أدوات وإكسسوارات المختبر\n- نشاط تعليمي مثالي للأطفال الشغوفين بالعلوم\n\nالمزايا:\n- يحفز الفضول العلمي والتعلم\n- ينمي المنطق والملاحظة\n- تجارب متنوعة وتفاعلية\n\nنصائح الاستعمال:\n- استعمله في مكان نظيف وآمن\n- اتبع دائما التعليمات المرفقة في العلبة",
+          "meta_description": "مختبر علمي كامل لتجارب الكيمياء، مع أدوات وإكسسوارات المختبر. نشاط تعليمي ممتع للأطفال الشغوفين بالعلوم.",
+          "meta_keywords": "كيمياء للأطفال, مختبر علمي, تجارب كيميائية, علوم للأطفال, طقم علمي, لعبة تعليمية",
+          "meta_title": "الكيمياء الخاصة بي | مختبر علمي لتجارب الكيمياء للأطفال",
+          "name": "الكيمياء الخاصة بي – مختبر علمي للأطفال",
+          "short_description": "مختبر علمي كامل لإجراء تجارب كيميائية مختلفة والتعلم أثناء اللعب."
+        },
+        "en": {
+          "description": "A complete science laboratory for carrying out different chemistry experiments while learning and having fun.\n\nKey features:\n- A science kit with several chemistry experiments\n- Contains laboratory instruments and accessories\n- An ideal educational activity for young science enthusiasts\n\nBenefits:\n- Stimulates scientific curiosity and learning\n- Develops logic and observation\n- Varied and interactive experiments\n\nUsage tips:\n- Use in a clean, safe space\n- Always follow the instructions supplied in the kit",
+          "meta_description": "Complete science laboratory for chemistry experiments, with lab instruments and accessories. A fun educational activity for young science lovers.",
+          "meta_keywords": "chemistry for kids, science laboratory, chemistry experiments, science for kids, science kit, educational toy",
+          "meta_title": "My Chemistry | Science Laboratory for Kids Chemistry Experiments",
+          "name": "My Chemistry – Science Laboratory for Kids",
+          "short_description": "Complete science laboratory for carrying out different chemistry experiments while learning and having fun."
+        },
+        "fr": {
+          "description": "Laboratoire scientifique complet permettant de réaliser différentes expériences de chimie pour apprendre tout en s’amusant.\n\nCaractéristiques principales :\n- Coffret scientifique avec plusieurs expériences chimiques\n- Contient instruments et accessoires de laboratoire\n- Activité éducative idéale pour les jeunes passionnés de science\n\nAvantages :\n- Stimule la curiosité scientifique et l’apprentissage\n- Développe l’esprit logique et l’observation\n- Expériences variées et interactives\n\nConseils d’utilisation :\n- Utiliser dans un espace propre et sécurisé\n- Toujours suivre les instructions fournies dans le coffret",
+          "meta_description": "Laboratoire scientifique complet pour réaliser des expériences de chimie, avec instruments et accessoires de laboratoire. Activité éducative et amusante pour les jeunes passionnés de science.",
+          "meta_keywords": "chimie pour enfants, laboratoire scientifique, expériences de chimie, science pour enfants, coffret scientifique, jouet éducatif",
+          "meta_title": "Ma Chimie | Laboratoire Scientifique pour Expériences de Chimie",
+          "name": "Ma Chimie",
+          "short_description": "Laboratoire scientifique complet pour réaliser différentes expériences de chimie et apprendre tout en s’amusant."
+        }
+      },
+      "sku": "kidymart-4838"
+    },
+    {
+      "kidymart_id": 4837,
+      "locales": {
+        "ar": {
+          "description": "اكتشف أساسيات الكيمياء مع هذا المختبر العلمي المصمم لتعريف الأطفال بأولى التجارب الممتعة والتعليمية.\n\nالمميزات الرئيسية:\n- علبة علمية للتعريف بالكيمياء\n- تحتوي على إكسسوارات وتجارب مناسبة للمبتدئين\n- نشاط تعليمي مصمم للأطفال الفضوليين تجاه العلوم\n\nالمزايا:\n- يتيح اكتشاف التفاعلات الكيميائية بطريقة مرحة\n- ينمي الملاحظة والمنطق العلمي\n- تجربة تعليمية تفاعلية وممتعة\n\nنصائح الاستعمال:\n- نفذ التجارب تحت مراقبة شخص بالغ\n- اقرأ التعليمات بعناية قبل كل تجربة",
+          "meta_description": "مختبر علمي لتعريف الأطفال بأساسيات الكيمياء وأولى التجارب الممتعة، مع إكسسوارات مناسبة للمبتدئين.",
+          "meta_keywords": "الكيمياء الأولى, كيمياء للأطفال, مختبر علمي, تجارب للمبتدئين, علوم للأطفال, لعبة تعليمية",
+          "meta_title": "كيميائي الأولى | مختبر علمي لتعريف الأطفال بالكيمياء",
+          "name": "كيميائي الأولى – مختبر علمي للمبتدئين",
+          "short_description": "مختبر علمي لتعريف الأطفال بأساسيات الكيمياء عبر أولى التجارب الممتعة والتعليمية."
+        },
+        "en": {
+          "description": "Discover the basics of chemistry with this science laboratory designed to introduce children to their first fun and educational experiments.\n\nKey features:\n- A science kit introducing chemistry\n- Contains accessories and experiments suited to beginners\n- An educational activity designed for children curious about science\n\nBenefits:\n- Lets children discover chemical reactions in a playful way\n- Develops observation and scientific logic\n- An interactive and fun learning experience\n\nUsage tips:\n- Carry out the experiments under adult supervision\n- Read the instructions carefully before each experiment",
+          "meta_description": "Science laboratory introducing children to the basics of chemistry and first fun experiments, with accessories suited to beginners.",
+          "meta_keywords": "first chemistry, chemistry for kids, science laboratory, beginner experiments, science for kids, educational toy",
+          "meta_title": "My First Chemistry | Science Laboratory Introducing Kids to Chemistry",
+          "name": "My First Chemistry – Science Laboratory for Beginners",
+          "short_description": "Science laboratory introducing children to the basics of chemistry through first fun and educational experiments."
+        },
+        "fr": {
+          "description": "Découvrez les bases de la chimie grâce à ce laboratoire scientifique conçu pour initier les enfants aux premières expériences amusantes et éducatives.\n\nCaractéristiques principales :\n- Coffret scientifique d’initiation à la chimie\n- Contient accessoires et expériences adaptées aux débutants\n- Activité éducative conçue pour les enfants curieux de science\n\nAvantages :\n- Permet de découvrir les réactions chimiques de façon ludique\n- Développe l’observation et la logique scientifique\n- Expérience éducative interactive et amusante\n\nConseils d’utilisation :\n- Réaliser les expériences sous la surveillance d’un adulte\n- Lire attentivement les consignes avant chaque manipulation",
+          "meta_description": "Laboratoire scientifique pour initier les enfants aux bases de la chimie et aux premières expériences amusantes, avec des accessoires adaptés aux débutants.",
+          "meta_keywords": "première chimie, chimie pour enfants, laboratoire scientifique, expériences débutants, science pour enfants, jouet éducatif",
+          "meta_title": "Ma 1ère Chimie | Laboratoire Scientifique d’Initiation à la Chimie",
+          "name": "Ma 1ère Chimie",
+          "short_description": "Laboratoire scientifique pour initier les enfants aux bases de la chimie grâce aux premières expériences amusantes et éducatives."
+        }
+      },
+      "sku": "kidymart-4837"
+    },
+    {
+      "kidymart_id": 4836,
+      "locales": {
+        "ar": {
+          "description": "اصنعي العديد من أساور الصداقة العصرية مع هذا الطقم الإبداعي الكامل، الذي يجمع خيوطا ملونة وإكسسوارات زخرفية وتركيبات أصلية لابتكار أساور فريدة ومخصصة.\n\nالمزايا الرئيسية:\n- طقم إبداعي كامل لصنع عدة أساور.\n- يحتوي على خيوط وخرز وإكسسوارات زخرفية متنوعة.\n- نشاط يدوي مناسب للأطفال ابتداء من 7 سنوات.\n\nلماذا سيعجبك:\n- يحفز الإبداع والصبر.\n- يتيح ابتكار إكسسوارات مخصصة وفريدة.\n- نشاط مثالي للمشاركة بين الأصدقاء.\n\nنصائح للاستعمال:\n- رتبي الإكسسوارات قبل البدء في الإبداع.\n- خزني الخيوط والخرز بعد الاستعمال لتجنب ضياعها.",
+          "meta_description": "طقم كامل لصنع العديد من أساور الصداقة العصرية: خيوط ملونة وخرز وإكسسوارات زخرفية. مناسب للأطفال ابتداء من 7 سنوات.",
+          "meta_keywords": "أساور الصداقة, طقم إبداعي, أساور يدوية, أنشطة إبداعية, خرز, أساور مخصصة",
+          "meta_title": "طقم أساور الصداقة مانيا | أساور عصرية يدوية",
+          "name": "طقم أساور الصداقة مانيا – أساور عصرية مخصصة",
+          "short_description": "طقم إبداعي كامل لصنع العديد من أساور الصداقة العصرية، بخيوط ملونة وخرز وإكسسوارات زخرفية."
+        },
+        "en": {
+          "description": "Make lots of trendy friendship bracelets with this complete creative kit, bringing together colourful threads, decorative accessories and original combinations to create unique, personalised bracelets.\n\nKey features:\n- Complete creative kit for making several bracelets.\n- Includes threads, beads and assorted decorative accessories.\n- Hands-on activity suitable for children aged 7 and over.\n\nWhy you will love it:\n- Stimulates creativity and patience.\n- Lets you create unique, personalised accessories.\n- An ideal activity to share with friends.\n\nTips:\n- Sort the accessories before starting your creations.\n- Put the threads and beads away after use so nothing gets lost.",
+          "meta_description": "Complete kit for making lots of trendy friendship bracelets: colourful threads, beads and decorative accessories. For children aged 7 and over.",
+          "meta_keywords": "friendship bracelets, creative kit, friendship bracelets mania, craft activity, beads, DIY bracelets",
+          "meta_title": "Friendship Bracelets Mania Kit | Trendy DIY Bracelets",
+          "name": "Friendship Bracelets Mania Kit – Trendy Friendship Bracelets",
+          "short_description": "Complete creative kit for making lots of trendy friendship bracelets, with colourful threads, beads and decorative accessories."
+        },
+        "fr": {
+          "description": "Réalisez de nombreux bracelets d'amitié tendance avec ce coffret créatif complet, qui réunit des fils colorés, des accessoires décoratifs et des combinaisons originales pour créer des bracelets uniques et personnalisés.\n\nCaractéristiques principales :\n- Kit créatif complet pour fabriquer plusieurs bracelets.\n- Contient des fils, des perles et des accessoires décoratifs variés.\n- Activité manuelle adaptée aux enfants dès 7 ans.\n\nPourquoi on l'aime :\n- Stimule la créativité et la patience.\n- Permet de créer des accessoires personnalisés uniques.\n- Activité idéale à partager entre amis.\n\nConseils d'utilisation :\n- Trier les accessoires avant de commencer les créations.\n- Ranger les fils et les perles après utilisation pour éviter les pertes.",
+          "meta_description": "Coffret complet pour créer de nombreux bracelets d'amitié tendance : fils colorés, perles et accessoires décoratifs. Dès 7 ans.",
+          "meta_keywords": "bracelets d'amitié, coffret créatif, friendship bracelets, loisirs créatifs, perles, bracelets DIY",
+          "meta_title": "Coffret Friendship Bracelets Mania | Bracelets d'amitié DIY",
+          "name": "Coffret Friendship Bracelets Mania – bracelets d'amitié tendance",
+          "short_description": "Coffret créatif complet pour réaliser de nombreux bracelets d'amitié tendance, avec des fils colorés, des perles et des accessoires décoratifs."
+        }
+      },
+      "sku": "kidymart-4836"
+    },
+    {
+      "kidymart_id": 4835,
+      "locales": {
+        "ar": {
+          "description": "أضيفي لمسة من البريق إلى إبداعاتك مع هذا الطقم الإبداعي اللامع، الذي يتيح صنع زينة براقة وأصلية بفضل إكسسوارات ملونة ولامعة.\n\nالمزايا الرئيسية:\n- نشاط إبداعي بعناصر لامعة وزخرفية.\n- يحتوي على إكسسوارات وزينة ومواد براقة.\n- مناسب للأطفال محبي الأنشطة الإبداعية.\n\nلماذا سيعجبك:\n- ينمي الخيال والحس الفني.\n- يتيح صنع زينة مخصصة.\n- نشاط ممتع ومريح.\n\nنصائح للاستعمال:\n- استعمليه على سطح نظيف ومحمي.\n- أغلقي الإكسسوارات بعد الاستعمال للحفاظ على اللمعان.",
+          "meta_description": "طقم إبداعي لامع لصنع زينة براقة وأصلية بإكسسوارات ملونة ولامعة. نشاط ممتع ينمي الخيال والحس الفني.",
+          "meta_keywords": "طقم إبداعي, سباركلي كرييشن, زينة لامعة, أنشطة إبداعية, لمعان, زينة مخصصة",
+          "meta_title": "طقم إبداعي لامع سباركلي كرييشن | زينة براقة",
+          "name": "طقم إبداعي لامع سباركلي كرييشن – زينة براقة",
+          "short_description": "طقم إبداعي لامع لصنع زينة براقة وأصلية، بإكسسوارات ملونة ولامعة."
+        },
+        "en": {
+          "description": "Add a touch of sparkle to your creations with this glittering creative kit, made for crafting bright, original decorations with colourful, sparkling accessories.\n\nKey features:\n- Creative activity with shiny, decorative elements.\n- Includes accessories, decorations and sparkling materials.\n- Suited to children who love arts and crafts.\n\nWhy you will love it:\n- Develops imagination and artistic sense.\n- Lets you create personalised decorations.\n- A fun and relaxing activity.\n\nTips:\n- Use on a clean, protected surface.\n- Close the accessories after use to keep the glitter in good condition.",
+          "meta_description": "Sparkling creative kit for making bright, original decorations with colourful, glittery accessories. A fun activity that develops imagination and artistic sense.",
+          "meta_keywords": "creative kit, sparkly creation, glittery decorations, arts and crafts, glitter, personalised decorations",
+          "meta_title": "Sparkly Creation Craft Kit | Glittery Decorations",
+          "name": "Sparkly Creation Craft Kit – Glittery Decorations IDEA",
+          "short_description": "Sparkling creative kit for making bright, original decorations with colourful, glittery accessories."
+        },
+        "fr": {
+          "description": "Ajoutez une touche d'éclat à vos créations avec ce coffret créatif scintillant, conçu pour réaliser des décorations brillantes et originales grâce à des accessoires colorés et pailletés.\n\nCaractéristiques principales :\n- Activité créative avec des éléments brillants et décoratifs.\n- Contient des accessoires, des décorations et des matériaux scintillants.\n- Adapté aux enfants qui aiment les loisirs créatifs.\n\nPourquoi on l'aime :\n- Développe l'imagination et le sens artistique.\n- Permet de créer des décorations personnalisées.\n- Activité amusante et relaxante.\n\nConseils d'utilisation :\n- Utiliser sur une surface propre et protégée.\n- Refermer les accessoires après usage pour préserver les paillettes.",
+          "meta_description": "Coffret créatif scintillant pour réaliser des décorations brillantes et originales, avec des accessoires colorés et pailletés. Activité amusante et relaxante.",
+          "meta_keywords": "coffret créatif, sparkly creation, décorations brillantes, loisirs créatifs, paillettes, IDEA",
+          "meta_title": "Coffret créatif Sparkly Creation | Décorations brillantes",
+          "name": "Coffret créatif Sparkly Creation – décorations brillantes IDEA",
+          "short_description": "Coffret créatif scintillant pour réaliser des décorations brillantes et originales, avec des accessoires colorés et pailletés."
+        }
+      },
+      "sku": "kidymart-4835"
+    },
+    {
+      "kidymart_id": 4834,
+      "locales": {
+        "ar": {
+          "description": "اصنعي أساور صداقة جميلة ومخصصة مع هذا الطقم الإبداعي، الذي يجمع خيوطا ملونة وإكسسوارات زخرفية لابتكار أساور فريدة تعبر عن صداقتك.\n\nالمزايا الرئيسية:\n- طقم كامل لصنع أساور الصداقة.\n- يشمل خيوطا ملونة وعناصر زخرفية متنوعة.\n- نشاط إبداعي مناسب للأطفال ابتداء من 7 سنوات.\n\nلماذا سيعجبك:\n- يعزز الإبداع والصبر.\n- يتيح صنع إكسسوارات فريدة ومخصصة.\n- نشاط مثالي للمشاركة بين الأصدقاء.\n\nنصائح للاستعمال:\n- نظمي الخيوط حسب اللون قبل البدء.\n- خزني الإكسسوارات بعد الاستعمال لتجنب ضياعها.",
+          "meta_description": "طقم إبداعي لصنع أساور صداقة جميلة ومخصصة بخيوط ملونة وإكسسوارات زخرفية. مناسب للأطفال ابتداء من 7 سنوات.",
+          "meta_keywords": "أساور الصداقة, طقم إبداعي, أساور مخصصة, أنشطة إبداعية, أساور يدوية, هدية للأصدقاء",
+          "meta_title": "طقم أساور الصداقة | أساور مخصصة يدوية",
+          "name": "طقم أساور الصداقة – أساور مخصصة",
+          "short_description": "طقم إبداعي لصنع أساور صداقة جميلة ومخصصة، بخيوط ملونة وإكسسوارات زخرفية."
+        },
+        "en": {
+          "description": "Make beautiful, personalised friendship bracelets with this creative kit, bringing together colourful threads and decorative accessories to create unique bracelets that say something about your friendship.\n\nKey features:\n- Complete kit for making friendship bracelets.\n- Includes colourful threads and assorted decorative elements.\n- Creative activity suitable for children aged 7 and over.\n\nWhy you will love it:\n- Encourages creativity and patience.\n- Lets you create unique, personalised accessories.\n- An ideal activity to share with friends.\n\nTips:\n- Organise the threads by colour before starting.\n- Put the accessories away after use so nothing gets lost.",
+          "meta_description": "Creative kit for making beautiful, personalised friendship bracelets with colourful threads and decorative accessories. For children aged 7 and over.",
+          "meta_keywords": "friendship bracelets, creative kit, personalised bracelets, arts and crafts, DIY bracelets, gift for friends",
+          "meta_title": "Friendship Bracelets Kit | Personalised DIY Bracelets",
+          "name": "Friendship Bracelets Kit – Personalised Friendship Bracelets",
+          "short_description": "Creative kit for making beautiful, personalised friendship bracelets with colourful threads and decorative accessories."
+        },
+        "fr": {
+          "description": "Fabriquez de magnifiques bracelets d'amitié personnalisés avec ce kit créatif, qui réunit des fils colorés et des accessoires décoratifs pour créer des bracelets uniques, à l'image de votre amitié.\n\nCaractéristiques principales :\n- Coffret complet pour créer des bracelets d'amitié.\n- Inclut des fils colorés et des éléments décoratifs variés.\n- Activité créative adaptée aux enfants dès 7 ans.\n\nPourquoi on l'aime :\n- Favorise la créativité et la patience.\n- Permet de créer des accessoires uniques et personnalisés.\n- Activité idéale à partager entre amis.\n\nConseils d'utilisation :\n- Organiser les fils par couleur avant de commencer.\n- Ranger les accessoires après utilisation pour éviter les pertes.",
+          "meta_description": "Kit créatif pour fabriquer de magnifiques bracelets d'amitié personnalisés, avec des fils colorés et des accessoires décoratifs. Dès 7 ans.",
+          "meta_keywords": "bracelets d'amitié, kit créatif, bracelets personnalisés, loisirs créatifs, bracelets DIY, cadeau entre amis",
+          "meta_title": "Kit Friendship Bracelets | Bracelets d'amitié personnalisés",
+          "name": "Kit Friendship Bracelets – bracelets d'amitié personnalisés",
+          "short_description": "Kit créatif pour fabriquer de magnifiques bracelets d'amitié personnalisés, avec des fils colorés et des accessoires décoratifs."
+        }
+      },
+      "sku": "kidymart-4834"
+    },
+    {
+      "kidymart_id": 4833,
+      "locales": {
+        "ar": {
+          "description": "اكتشفي عالم الرسم مع ورشة الرسم الإبداعية من كليمنتوني، التي تتيح للأطفال تجربة تقنيات فنية مختلفة مع تنمية الخيال وحس الإبداع.\n\nالمزايا الرئيسية:\n- طقم إبداعي مخصص للرسم والأنشطة الفنية.\n- يحتوي على عدة إكسسوارات لتنفيذ إبداعات مختلفة.\n- نشاط تعليمي مناسب للأطفال الشغوفين بالفن.\n\nلماذا سيعجبك:\n- يحفز الإبداع والتعبير الفني.\n- ينمي التركيز والمهارات الحركية الدقيقة.\n- يتيح اكتشاف عالم الرسم بطريقة ممتعة.\n\nنصائح للاستعمال:\n- ضعي غطاء حماية على الطاولة قبل النشاط.\n- نظفي الإكسسوارات بعد كل استعمال.",
+          "meta_description": "ورشة رسم إبداعية من كليمنتوني لاكتشاف تقنيات فنية مختلفة وتنمية الخيال. طقم فني تعليمي للأطفال الشغوفين بالفن.",
+          "meta_keywords": "ورشة رسم, طقم فني, كليمنتوني, أنشطة إبداعية, رسم للأطفال, أيديا",
+          "meta_title": "ورشة الرسم أيديا كليمنتوني | طقم فني إبداعي",
+          "name": "ورشة الرسم أيديا – طقم إبداعي كليمنتوني",
+          "short_description": "ورشة رسم إبداعية من كليمنتوني لاكتشاف تقنيات فنية مختلفة وتنمية الخيال والإبداع."
+        },
+        "en": {
+          "description": "Discover the world of painting with this creative painting workshop from Clementoni, letting children try out different artistic techniques while developing their imagination and creative sense.\n\nKey features:\n- Creative kit dedicated to painting and artistic activities.\n- Includes several accessories for making different creations.\n- Educational activity suited to children who love art.\n\nWhy you will love it:\n- Stimulates creativity and artistic expression.\n- Develops concentration and fine motor skills.\n- A playful way to discover the world of painting.\n\nTips:\n- Protect the table before starting the activity.\n- Clean the accessories after each use.",
+          "meta_description": "Creative painting workshop from Clementoni for discovering different artistic techniques and developing imagination. An educational art kit for children who love art.",
+          "meta_keywords": "painting workshop, art kit, Clementoni, creative activities, painting for children, IDEA",
+          "meta_title": "IDEA Painting Workshop Clementoni | Creative Art Kit",
+          "name": "IDEA Painting Workshop – Clementoni Creative Art Set",
+          "short_description": "Creative painting workshop from Clementoni for discovering different artistic techniques and developing imagination."
+        },
+        "fr": {
+          "description": "Découvrez l'univers de la peinture avec cet atelier de peinture créatif Clementoni, qui permet aux enfants d'essayer différentes techniques artistiques tout en développant leur imagination et leur sens de la créativité.\n\nCaractéristiques principales :\n- Coffret créatif dédié à la peinture et aux activités artistiques.\n- Contient plusieurs accessoires pour réaliser différentes créations.\n- Activité éducative adaptée aux enfants passionnés d'art.\n\nPourquoi on l'aime :\n- Stimule la créativité et l'expression artistique.\n- Développe la concentration et la motricité fine.\n- Permet de découvrir l'univers de la peinture de façon ludique.\n\nConseils d'utilisation :\n- Utiliser une protection sur la table avant l'activité.\n- Nettoyer les accessoires après chaque utilisation.",
+          "meta_description": "Atelier de peinture créatif Clementoni pour découvrir différentes techniques artistiques et développer l'imagination. Coffret éducatif pour les enfants passionnés d'art.",
+          "meta_keywords": "atelier de peinture, coffret créatif, Clementoni, loisirs créatifs, peinture enfants, IDEA",
+          "meta_title": "Atelier de peinture IDEA Clementoni | Coffret créatif",
+          "name": "Atelier de peinture IDEA – coffret créatif Clementoni",
+          "short_description": "Atelier de peinture créatif Clementoni pour découvrir différentes techniques artistiques et développer son imagination."
+        }
+      },
+      "sku": "kidymart-4833"
+    },
+    {
+      "kidymart_id": 4832,
+      "locales": {
+        "ar": {
+          "description": "اصنعي أساور مخصصة تحمل رسائل فريدة مع هذا الطقم الإبداعي، الذي يجمع خرزا وخيوطا وإكسسوارات ملونة لابتكار أساور تعبر عنك.\n\nالمزايا الرئيسية:\n- طقم كامل لصنع أساور برسائل.\n- يحتوي على خرز وخيوط وإكسسوارات زخرفية.\n- نشاط إبداعي مناسب للأطفال ابتداء من 7 سنوات.\n\nلماذا سيعجبك:\n- يحفز الإبداع والخيال.\n- يتيح صنع إكسسوارات مخصصة.\n- نشاط ممتع للمشاركة بين الأصدقاء.\n\nنصائح للاستعمال:\n- رتبي الإكسسوارات قبل البدء.\n- خزني الخرز بعد الاستعمال لتجنب ضياعه.",
+          "meta_description": "طقم إبداعي لصنع أساور مخصصة برسائل فريدة وزينة ملونة: خرز وخيوط وإكسسوارات زخرفية. مناسب للأطفال ابتداء من 7 سنوات.",
+          "meta_keywords": "أساور الرسائل, أساور مخصصة, طقم إبداعي, أساور يدوية, خرز, أنشطة إبداعية",
+          "meta_title": "طقم أساور الرسائل | أساور مخصصة برسائل",
+          "name": "طقم أساور الرسائل – أساور برسائل مخصصة",
+          "short_description": "طقم إبداعي لصنع أساور مخصصة برسائل فريدة وزينة ملونة."
+        },
+        "en": {
+          "description": "Make personalised bracelets carrying unique messages with this creative kit, bringing together beads, threads and colourful decorations to create bracelets that speak for you.\n\nKey features:\n- Complete kit for making message bracelets.\n- Includes beads, threads and decorative accessories.\n- Creative activity suitable for children aged 7 and over.\n\nWhy you will love it:\n- Stimulates creativity and imagination.\n- Lets you create personalised accessories.\n- A fun activity to share with friends.\n\nTips:\n- Sort the accessories before starting.\n- Put the beads away after use so none get lost.",
+          "meta_description": "Creative kit for making personalised bracelets with unique messages and colourful decorations: beads, threads and decorative accessories. For children aged 7 and over.",
+          "meta_keywords": "message bracelets, personalised bracelets, creative kit, DIY bracelets, beads, craft activities",
+          "meta_title": "Message Bracelets Kit | Personalised Message Bracelets",
+          "name": "Message Bracelets Kit – Personalised Message Bracelets",
+          "short_description": "Creative kit for making personalised bracelets with unique messages and colourful decorations."
+        },
+        "fr": {
+          "description": "Réalisez des bracelets personnalisés porteurs de messages uniques avec ce coffret créatif, qui réunit des perles, des fils et des décorations colorées pour créer des bracelets qui vous ressemblent.\n\nCaractéristiques principales :\n- Kit complet pour créer des bracelets à message.\n- Contient des perles, des fils et des accessoires décoratifs.\n- Activité créative adaptée aux enfants dès 7 ans.\n\nPourquoi on l'aime :\n- Stimule la créativité et l'imagination.\n- Permet de créer des accessoires personnalisés.\n- Activité ludique à partager entre amis.\n\nConseils d'utilisation :\n- Trier les accessoires avant de commencer.\n- Ranger les perles après utilisation pour éviter les pertes.",
+          "meta_description": "Coffret créatif pour personnaliser des bracelets à message : perles, fils et accessoires décoratifs colorés. Dès 7 ans.",
+          "meta_keywords": "bracelets à message, bracelets personnalisés, coffret créatif, bracelets DIY, perles, loisirs créatifs",
+          "meta_title": "Coffret Message Bracelets | Bracelets à message DIY",
+          "name": "Coffret Message Bracelets – bracelets à message personnalisés",
+          "short_description": "Coffret créatif pour réaliser des bracelets personnalisés avec des messages uniques et des décorations colorées."
+        }
+      },
+      "sku": "kidymart-4832"
+    },
+    {
+      "kidymart_id": 4831,
+      "locales": {
+        "ar": {
+          "description": "دمية دب لطيفة ومحمولة، مصممة لترافق الأطفال أينما ذهبوا بفضل حجمها العملي وملمسها الناعم جدا.\n\nالمزايا الرئيسية:\n- دمية دب ناعمة ومريحة عند اللمس.\n- حجم صغير مثالي للتنقل.\n- رفيق مطمئن للأطفال منذ الصغر.\n\nلماذا سيعجبك:\n- تمنح الأطفال الراحة والطمأنينة.\n- سهلة الحمل في السفر أو الخروج.\n- خامات ناعمة مناسبة للأطفال.\n\nنصائح للاستعمال:\n- يفضل الغسل بلطف.\n- احفظيها في مكان نظيف وجاف.",
+          "meta_description": "دمية دب محمولة ناعمة جدا بحجم صغير مثالي للتنقل، رفيق مطمئن للأطفال في السفر والخروج.",
+          "meta_keywords": "دمية دب, دمية ناعمة, دب محمول, BC4U, دمية سفر, لعبة للأطفال",
+          "meta_title": "دمية دب محمولة أون ذا غو BC4U | دمية ناعمة",
+          "name": "دمية دب محمولة أون ذا غو – BC4U",
+          "short_description": "دمية دب لطيفة وناعمة جدا بحجم عملي، مصممة لترافق الأطفال أينما ذهبوا."
+        },
+        "en": {
+          "description": "An adorable travel teddy bear, made to go everywhere with children thanks to its handy size and ultra-soft touch.\n\nKey features:\n- Soft teddy bear, lovely to touch.\n- Compact size, ideal for travelling.\n- A reassuring companion for children from a young age.\n\nWhy you will love it:\n- Brings comfort and reassurance to children.\n- Easy to carry on trips and outings.\n- Soft materials suited to children.\n\nTips:\n- Gentle washing recommended.\n- Keep in a clean, dry place.",
+          "meta_description": "Adorable ultra-soft travel teddy bear in a compact size, ideal for trips — a reassuring companion for children.",
+          "meta_keywords": "teddy bear, soft plush, travel teddy, BC4U, plush toy, comfort toy",
+          "meta_title": "On The Go Plush Bear BC4U | Soft Travel Teddy",
+          "name": "On The Go Plush Bear – BC4U Soft Travel Teddy",
+          "short_description": "Adorable ultra-soft teddy bear in a handy size, made to accompany children wherever they go."
+        },
+        "fr": {
+          "description": "Adorable peluche ours nomade, conçue pour accompagner les enfants partout grâce à son format pratique et son toucher ultra doux.\n\nCaractéristiques principales :\n- Peluche ours douce et agréable au toucher.\n- Format compact idéal pour les déplacements.\n- Compagnon rassurant pour les enfants dès le plus jeune âge.\n\nPourquoi on l'aime :\n- Apporte confort et réconfort aux enfants.\n- Facile à transporter en voyage ou en sortie.\n- Matières douces adaptées aux enfants.\n\nConseils d'utilisation :\n- Lavage délicat recommandé.\n- Conserver dans un endroit propre et sec.",
+          "meta_description": "Adorable peluche ours nomade ultra douce, au format compact idéal pour les déplacements. Compagnon rassurant pour les enfants.",
+          "meta_keywords": "peluche ours, peluche douce, ours nomade, BC4U, peluche voyage, doudou",
+          "meta_title": "Peluche ours nomade On The Go BC4U | Peluche douce",
+          "name": "Peluche ours nomade On The Go – BC4U",
+          "short_description": "Adorable peluche ours ultra douce au format compact, conçue pour accompagner les enfants partout."
+        }
+      },
+      "sku": "kidymart-4831"
+    },
+    {
+      "kidymart_id": 4830,
+      "locales": {
+        "ar": {
+          "description": "خشخاشة على شكل قطة مصممة خصيصا لإيقاظ حواس الرضع، بألوان ناعمة وقوامات متنوعة وأصوات ممتعة.\n\nالمزايا الرئيسية:\n- خشخاشة مريحة يسهل على الأيدي الصغيرة الإمساك بها.\n- تصميم على شكل قطة بألوان جذابة.\n- تحفز الإيقاظ الحسي وتنسيق حركات الرضيع.\n\nلماذا سيعجبك:\n- يعزز تنمية المهارات الحركية الدقيقة.\n- يحفز السمع والبصر واللمس.\n- خفيفة ومناسبة للصغار جدا.\n\nنصائح للاستعمال:\n- نظفيها بانتظام بقطعة قماش ناعمة.\n- تستعمل تحت إشراف شخص بالغ.",
+          "meta_description": "خشخاشة على شكل قطة لإيقاظ حواس الرضيع: ألوان ناعمة وقوامات متنوعة وأصوات ممتعة. خفيفة وسهلة الإمساك.",
+          "meta_keywords": "خشخاشة قطة, لعبة رضيع, تحفيز حسي, لعبة إيقاظ, خشخاشة, لعبة أطفال",
+          "meta_title": "خشخاشة قطة للرضع | لعبة تحفيز حسي",
+          "name": "خشخاشة قطة – لعبة تحفيز حسي للرضع",
+          "short_description": "خشخاشة على شكل قطة لإيقاظ حواس الرضع، بألوان ناعمة وقوامات متنوعة وأصوات ممتعة."
+        },
+        "en": {
+          "description": "A cat-shaped rattle specially made to awaken babies' senses, with soft colours, varied textures and fun sounds.\n\nKey features:\n- Ergonomic rattle, easy for little hands to hold.\n- Cat-shaped design with attractive colours.\n- Stimulates sensory awakening and the baby's coordination.\n\nWhy you will love it:\n- Encourages the development of fine motor skills.\n- Stimulates hearing, sight and touch.\n- Lightweight and suited to the very young.\n\nTips:\n- Clean regularly with a soft cloth.\n- Use under adult supervision.",
+          "meta_description": "Cat-shaped rattle for awakening babies' senses: soft colours, varied textures and fun sounds. Lightweight and easy to hold.",
+          "meta_keywords": "cat rattle, baby toy, sensory awakening, baby rattle, early learning toy, baby gift",
+          "meta_title": "Cat Rattle for Babies | Sensory Awakening Toy",
+          "name": "Cat Rattle – Sensory Awakening Toy for Babies",
+          "short_description": "Cat-shaped rattle for awakening babies' senses, with soft colours, varied textures and fun sounds."
+        },
+        "fr": {
+          "description": "Hochet en forme de chat spécialement conçu pour éveiller les sens des bébés, grâce à ses couleurs douces, ses textures variées et ses sons amusants.\n\nCaractéristiques principales :\n- Hochet ergonomique facile à saisir par les petites mains.\n- Design en forme de chat avec des couleurs attractives.\n- Stimule l'éveil sensoriel et la coordination du bébé.\n\nPourquoi on l'aime :\n- Favorise le développement de la motricité fine.\n- Stimule l'ouïe, la vue et le toucher.\n- Léger et adapté aux tout-petits.\n\nConseils d'utilisation :\n- Nettoyer régulièrement avec un chiffon doux.\n- Utiliser sous la surveillance d'un adulte.",
+          "meta_description": "Hochet en forme de chat pour éveiller les sens de bébé : couleurs douces, textures variées et sons amusants. Léger et facile à saisir.",
+          "meta_keywords": "hochet chat, jouet bébé, éveil sensoriel, hochet, jouet d'éveil, cadeau bébé",
+          "meta_title": "Hochet chat pour bébé | Jouet d'éveil sensoriel",
+          "name": "Hochet chat – jouet d'éveil sensoriel pour bébé",
+          "short_description": "Hochet en forme de chat pour éveiller les sens de bébé, avec des couleurs douces, des textures variées et des sons amusants."
+        }
+      },
+      "sku": "kidymart-4830"
+    },
+    {
+      "kidymart_id": 4829,
+      "locales": {
+        "ar": {
+          "description": "لعبة تكديس تعليمية مكونة من فواكه ملونة، تتيح للصغار تنمية التنسيق والمهارات الحركية الدقيقة أثناء اللعب.\n\nالمزايا الرئيسية:\n- لعبة تكديس بفواكه ملونة.\n- تنمي التنسيق بين العين واليد والتوازن.\n- قطع مناسبة لأيدي الأطفال الصغيرة.\n\nلماذا سيعجبك:\n- يعزز تعلم الأشكال والألوان.\n- يحفز المهارات الحركية الدقيقة والمنطق.\n- نشاط إيقاظ ممتع وتعليمي.\n\nنصائح للاستعمال:\n- كدسي القطع على سطح ثابت.\n- رافقي الطفل في التعرف على الألوان والفواكه.",
+          "meta_description": "لعبة تكديس تعليمية بفواكه ملونة لتنمية التنسيق والمهارات الحركية الدقيقة لدى الصغار. قطع مناسبة للأيدي الصغيرة.",
+          "meta_keywords": "لعبة تكديس, فواكه ملونة, لعبة تعليمية, مهارات حركية دقيقة, لعبة رضيع, تعلم الألوان",
+          "meta_title": "لعبة تكديس الفواكه الملونة | لعبة تعليمية للصغار",
+          "name": "لعبة تكديس الفواكه الملونة – تنمية المهارات الحركية",
+          "short_description": "لعبة تكديس تعليمية مكونة من فواكه ملونة لتنمية التنسيق والمهارات الحركية الدقيقة لدى الصغار."
+        },
+        "en": {
+          "description": "An educational stacking game made of colourful fruits, helping little ones develop coordination and fine motor skills while they play.\n\nKey features:\n- Stacking game with colourful fruits.\n- Develops hand-eye coordination and balance.\n- Pieces sized for small children's hands.\n\nWhy you will love it:\n- Encourages learning shapes and colours.\n- Stimulates fine motor skills and logic.\n- A playful, educational awakening activity.\n\nTips:\n- Stack the pieces on a stable surface.\n- Help your child recognise the colours and the fruits.",
+          "meta_description": "Educational stacking game with colourful fruits for developing coordination and fine motor skills in little ones. Pieces sized for small hands.",
+          "meta_keywords": "stacking game, colourful fruits, educational toy, fine motor skills, baby toy, learning colours",
+          "meta_title": "Colourful Fruit Stacking Game | Educational Toy for Toddlers",
+          "name": "Colourful Fruit Stacking Game – Fine Motor Skills Toy",
+          "short_description": "Educational stacking game made of colourful fruits for developing coordination and fine motor skills in little ones."
+        },
+        "fr": {
+          "description": "Jeu d'empilage éducatif composé de fruits colorés, permettant aux tout-petits de développer leur coordination et leur motricité fine tout en jouant.\n\nCaractéristiques principales :\n- Jeu d'empilage avec des fruits colorés.\n- Développe la coordination œil-main et l'équilibre.\n- Pièces adaptées aux petites mains des enfants.\n\nPourquoi on l'aime :\n- Favorise l'apprentissage des formes et des couleurs.\n- Stimule la motricité fine et la logique.\n- Activité d'éveil ludique et éducative.\n\nConseils d'utilisation :\n- Empiler les pièces sur une surface stable.\n- Accompagner l'enfant dans la reconnaissance des couleurs et des fruits.",
+          "meta_description": "Jeu d'empilage éducatif avec des fruits colorés pour développer la coordination et la motricité fine des tout-petits. Pièces adaptées aux petites mains.",
+          "meta_keywords": "jeu d'empilage, fruits colorés, jouet éducatif, motricité fine, jouet bébé, apprentissage des couleurs",
+          "meta_title": "Jeu d'empilage fruits colorés | Jouet éducatif bébé",
+          "name": "Jeu d'empilage de fruits colorés – motricité fine",
+          "short_description": "Jeu d'empilage éducatif composé de fruits colorés pour développer la coordination et la motricité fine des tout-petits."
+        }
+      },
+      "sku": "kidymart-4829"
+    },
+    {
+      "kidymart_id": 4828,
+      "locales": {
+        "ar": {
+          "description": "اكتشف حصالة تعليمية وتفاعلية تتيح للأطفال تعلم الادخار أثناء اللعب، في عالم مستوحى من الغرب الأمريكي.\n\nالمزايا الرئيسية:\n- حصالة تعليمية بتصميم الغرب الأمريكي.\n- حجم صغير مناسب للأطفال.\n- تشجع على تعلم الادخار والتنظيم.\n\nلماذا سيعجبك:\n- توعي الأطفال بإدارة المال.\n- تصميم ممتع وجذاب.\n- نشاط تعليمي مثالي للاستعمال اليومي.\n\nنصائح للاستعمال:\n- شجعي الطفل على تحديد أهداف للادخار.\n- رتبي القطع النقدية بانتظام لتجنب الامتلاء.",
+          "meta_description": "حصالة تعليمية وتفاعلية بتصميم الغرب الأمريكي لتعليم الأطفال الادخار أثناء اللعب. تصميم ممتع وجذاب.",
+          "meta_keywords": "حصالة, حصالة تعليمية, الغرب الأمريكي, تعليم الادخار, حصالة طائر, لعبة تعليمية",
+          "meta_title": "حصالة طائر الغرب الأمريكي | حصالة تعليمية",
+          "name": "حصالة طائر الغرب الأمريكي – بيرد كوينز بوكس",
+          "short_description": "حصالة تعليمية وتفاعلية بتصميم الغرب الأمريكي، لتعلم الادخار أثناء اللعب."
+        },
+        "en": {
+          "description": "Discover an educational, interactive piggy bank that lets children learn to save while having fun, in a world inspired by the Far West.\n\nKey features:\n- Educational piggy bank with a Western theme.\n- Compact size suited to children.\n- Encourages learning to save and stay organised.\n\nWhy you will love it:\n- Introduces children to managing money.\n- Fun, attractive design.\n- An ideal educational activity for everyday use.\n\nTips:\n- Encourage your child to set savings goals.\n- Tidy the coins away regularly to avoid overflow.",
+          "meta_description": "Educational, interactive Far West piggy bank for teaching children to save while having fun. Fun, attractive design.",
+          "meta_keywords": "piggy bank, educational piggy bank, Far West, learn to save, bird coins box, educational toy",
+          "meta_title": "Bird Coins Box Piggy Bank – Far West Theme",
+          "name": "Bird Coins Box Piggy Bank – Far West Theme",
+          "short_description": "Educational, interactive piggy bank with a Far West theme, for learning to save while having fun."
+        },
+        "fr": {
+          "description": "Découvrez une tirelire éducative et interactive permettant aux enfants d'apprendre à économiser tout en s'amusant, grâce à un univers inspiré du Far West.\n\nCaractéristiques principales :\n- Tirelire éducative au thème Western.\n- Format compact adapté aux enfants.\n- Encourage l'apprentissage de l'épargne et de l'organisation.\n\nPourquoi on l'aime :\n- Sensibilise les enfants à la gestion de l'argent.\n- Design amusant et attractif.\n- Activité éducative idéale pour un usage quotidien.\n\nConseils d'utilisation :\n- Encourager l'enfant à fixer des objectifs d'épargne.\n- Ranger les pièces régulièrement pour éviter le débordement.",
+          "meta_description": "Tirelire éducative et interactive au thème Far West, pour apprendre à économiser tout en s'amusant. Design amusant et attractif.",
+          "meta_keywords": "tirelire, tirelire éducative, Far West, épargne enfants, bird coins box, jouet éducatif",
+          "meta_title": "Tirelire oiseau Far West | Bird Coins Box éducative",
+          "name": "Tirelire oiseau Far West – Bird Coins Box",
+          "short_description": "Tirelire éducative et interactive au thème Far West, pour apprendre à économiser tout en s'amusant."
+        }
+      },
+      "sku": "kidymart-4828"
+    },
+    {
+      "kidymart_id": 4827,
+      "locales": {
+        "ar": {
+          "description": "اصنعي أساور ملونة ومخصصة مع هذا الطقم الإبداعي من كليمنتوني، المصمم خصيصا للأطفال الشغوفين بالأنشطة الإبداعية والموضة.\n\nالمزايا الرئيسية:\n- طقم كامل لصنع أساور متعددة الألوان.\n- الإكسسوارات المرفقة: خيوط وخرز وعناصر زخرفية.\n- نشاط إبداعي مناسب للأطفال ابتداء من 7 سنوات.\n\nلماذا سيعجبك:\n- يحفز الإبداع والمهارات الحركية الدقيقة.\n- يتيح صنع إكسسوارات مخصصة.\n- نشاط ممتع للمشاركة بين الأصدقاء.\n\nنصائح للاستعمال:\n- نظمي الإكسسوارات قبل البدء في الإبداع.\n- احفظي الخرز في أقسام منفصلة بعد الاستعمال.",
+          "meta_description": "طقم إبداعي من كليمنتوني لصنع أساور ملونة ومخصصة: خيوط وخرز وعناصر زخرفية. مناسب للأطفال ابتداء من 7 سنوات.",
+          "meta_keywords": "أساور ملونة, طقم إبداعي, كليمنتوني, أساور مخصصة, أنشطة إبداعية, أساور يدوية",
+          "meta_title": "طقم الأساور متعددة الألوان كليمنتوني | أساور إبداعية",
+          "name": "طقم الأساور متعددة الألوان كليمنتوني – أساور إبداعية",
+          "short_description": "طقم إبداعي من كليمنتوني لصنع أساور ملونة ومخصصة، بخيوط وخرز وعناصر زخرفية."
+        },
+        "en": {
+          "description": "Create colourful, personalised bracelets with this creative kit from Clementoni, specially made for children who love arts, crafts and fashion.\n\nKey features:\n- Complete kit for making multicoloured bracelets.\n- Accessories included: threads, beads and decorative elements.\n- Creative activity suitable for children aged 7 and over.\n\nWhy you will love it:\n- Stimulates creativity and fine motor skills.\n- Lets you create personalised accessories.\n- A fun activity to share with friends.\n\nTips:\n- Organise the accessories before starting your creation.\n- Keep the beads in separate compartments after use.",
+          "meta_description": "Creative kit from Clementoni for making colourful, personalised bracelets: threads, beads and decorative elements. For children aged 7 and over.",
+          "meta_keywords": "multicoloured bracelets, creative kit, Clementoni, personalised bracelets, craft activities, DIY bracelets",
+          "meta_title": "Multicoloured Bracelets Kit Clementoni | Creative Bracelets",
+          "name": "Multicoloured Bracelets Kit – Clementoni Creative Bracelets",
+          "short_description": "Creative kit from Clementoni for making colourful, personalised bracelets with threads, beads and decorative elements."
+        },
+        "fr": {
+          "description": "Créez des bracelets colorés et personnalisés avec ce coffret créatif Clementoni, spécialement conçu pour les enfants passionnés de loisirs créatifs et de mode.\n\nCaractéristiques principales :\n- Kit complet pour fabriquer des bracelets multicolores.\n- Accessoires inclus : fils, perles et éléments décoratifs.\n- Activité créative adaptée aux enfants dès 7 ans.\n\nPourquoi on l'aime :\n- Stimule la créativité et la motricité fine.\n- Permet de créer des accessoires personnalisés.\n- Activité ludique à partager entre amis.\n\nConseils d'utilisation :\n- Organisez les accessoires avant de commencer la création.\n- Conservez les perles dans des compartiments séparés après utilisation.",
+          "meta_description": "Coffret créatif Clementoni pour créer des bracelets colorés et personnalisés : fils, perles et éléments décoratifs. Dès 7 ans.",
+          "meta_keywords": "bracelets multicolores, coffret créatif, Clementoni, bracelets personnalisés, loisirs créatifs, bracelets DIY",
+          "meta_title": "Coffret Bracelets multicolores Clementoni | Loisirs créatifs",
+          "name": "Coffret Bracelets multicolores Clementoni – bracelets créatifs",
+          "short_description": "Coffret créatif Clementoni pour créer des bracelets colorés et personnalisés, avec fils, perles et éléments décoratifs."
+        }
+      },
+      "sku": "kidymart-4827"
+    },
+    {
+      "kidymart_id": 4826,
+      "locales": {
+        "ar": {
+          "description": "سلة كليمي مع 15 مكعبا طريا وأنشطة ميكانيكية ممتعة: تروس وميزان وباب صغير على الغطاء. المكعبات آمنة وملونة وقابلة للتكديس، ويمكن للطفل الصغير أن يعضها أو يضغط عليها دون خطر.\n\nالمزايا الرئيسية:\n- 15 مكعبا طريا من كليمي\n- سلة تخزين مع أنشطة على الغطاء (تروس، ميزان، باب)\n- مادة غير سامة وقابلة للغسل\n\nالفوائد:\n- تحفز المهارات الحركية الدقيقة والتنسيق بين اليد والعين\n- أمان عال للأطفال الصغار\n- تنمي الخيال من خلال البناء\n\nنصائح الاستعمال:\n- المكعبات قابلة للغسل في الغسالة\n- يستعمل تحت إشراف شخص بالغ",
+          "meta_description": "سلة كليمي مع 15 مكعبا طريا وأنشطة ميكانيكية على الغطاء. مادة غير سامة وقابلة للغسل، مثالية للأطفال الصغار.",
+          "meta_keywords": "كليمي, مكعبات طرية, لعبة إيقاظ, ألعاب أطفال, سلة مكعبات, Clemmy",
+          "meta_title": "سلة كليمي 15 مكعبا طريا | لعبة إيقاظ للأطفال",
+          "name": "سلة كليمي مع 15 مكعبا طريا – لعبة إيقاظ للأطفال الصغار",
+          "short_description": "سلة تحتوي على 15 مكعبا طريا من كليمي مع أنشطة ميكانيكية على الغطاء، آمنة وملونة وقابلة للتكديس، مثالية للأطفال الصغار."
+        },
+        "en": {
+          "description": "A Clemmy basket with 15 soft cubes and fun mechanical activities: gears, a balance and a trapdoor on the lid. The cubes are safe, colourful and stackable, and little ones can bite or squash them without risk.\n\nKey features:\n- 15 soft Clemmy cubes included\n- Storage basket with activities on the lid (gears, balance, trapdoor)\n- Non-toxic and washable material\n\nBenefits:\n- Stimulates fine motor skills and coordination\n- Maximum safety for babies\n- Develops imagination through building\n\nTips:\n- Cubes are machine washable\n- Use under adult supervision",
+          "meta_description": "Clemmy basket with 15 soft cubes and mechanical activities on the lid. Non-toxic, washable material, ideal for toddlers.",
+          "meta_keywords": "Clemmy, soft cubes, sensory toy, baby toy, building cubes, toddler toy",
+          "meta_title": "Clemmy Basket 15 Soft Cubes | Sensory Toy for Toddlers",
+          "name": "Clemmy Basket with 15 Soft Cubes – Sensory Play Set for Toddlers",
+          "short_description": "A basket with 15 soft Clemmy cubes and mechanical activities on the lid — safe, colourful and stackable, perfect for toddlers."
+        },
+        "fr": {
+          "description": "Un panier Clemmy avec 15 cubes souples et des activités mécaniques amusantes : engrenages, balance et trappe sur le couvercle. Les cubes sont sûrs, colorés et empilables, et les tout-petits peuvent les mordre ou les écraser sans risque.\n\nCaractéristiques principales :\n- 15 cubes souples Clemmy inclus\n- Panier de rangement avec activités sur le couvercle (engrenages, balance, trappe)\n- Matériau non toxique et lavable\n\nAvantages :\n- Stimule la motricité fine et la coordination\n- Sécurité maximale pour les bébés\n- Développe l’imagination par la construction\n\nConseils d’utilisation :\n- Cubes lavables en machine\n- À utiliser sous la surveillance d’un adulte",
+          "meta_description": "Panier Clemmy avec 15 cubes souples et activités mécaniques sur le couvercle. Matériau non toxique et lavable, idéal pour les tout-petits.",
+          "meta_keywords": "Clemmy, cubes souples, jeu d’éveil, jouet bébé, cubes à empiler, panier Clemmy",
+          "meta_title": "Clemmy – Panier 15 cubes souples | Jeu d’éveil pour tout-petits",
+          "name": "Clemmy – Panier avec 15 cubes souples et activités",
+          "short_description": "Un panier avec 15 cubes souples Clemmy et des activités mécaniques sur le couvercle : sûrs, colorés et empilables, parfaits pour les tout-petits."
+        }
+      },
+      "sku": "kidymart-4826"
+    },
+    {
+      "kidymart_id": 4381,
+      "locales": {
+        "ar": {
+          "description": "بازل ثلاثي الأبعاد مستوحى من عالم Star Wars يتيح إعادة إنشاء نموذج أيقوني من السلسلة.\n\nالمواصفات الرئيسية:\n- بازل ثلاثي الأبعاد مفصل.\n- ترخيص رسمي من Star Wars.\n- بناء غامر وزخرفي.\n\nالمزايا:\n- مثالي لعشاق Star Wars.\n- يطوّر التركيز.\n- قطعة زخرفية بعد التركيب.\n\nنصائح الاستخدام:\n- اقرأ التعليمات قبل التركيب.\n- تعامل مع القطع بحذر.",
+          "meta_description": "بازل Star Wars ثلاثي الأبعاد بترخيص رسمي لإعادة إنشاء نموذج أيقوني من السلسلة. قطعة زخرفية لعشاق Star Wars.",
+          "meta_keywords": "Star Wars, بازل ثلاثي الأبعاد, بازل, لعبة تركيب",
+          "meta_title": "Star Wars – بازل ثلاثي الأبعاد",
+          "name": "Star Wars بازل ثلاثي الأبعاد",
+          "short_description": "بازل Star Wars ثلاثي الأبعاد يتيح إعادة إنشاء عالم أيقوني من السلسلة."
+        },
+        "en": {
+          "description": "A 3D puzzle inspired by the Star Wars universe, letting you recreate an iconic model from the saga.\n\nKey features:\n- A detailed 3D puzzle.\n- An official Star Wars licence.\n- An immersive, decorative build.\n\nBenefits:\n- Ideal for Star Wars fans.\n- Develops concentration.\n- A decorative piece once assembled.\n\nUsage tips:\n- Read the instructions before assembly.\n- Handle the pieces with care.",
+          "meta_description": "Officially licensed Star Wars 3D puzzle to recreate an iconic model from the saga. A decorative piece for Star Wars fans.",
+          "meta_keywords": "Star Wars, 3D puzzle, puzzle, construction toy",
+          "meta_title": "Star Wars 3D Puzzle",
+          "name": "Star Wars 3D",
+          "short_description": "A Star Wars 3D puzzle that lets you recreate an iconic universe from the saga."
+        },
+        "fr": {
+          "description": "Puzzle 3D inspiré de l’univers Star Wars, permettant de recréer un modèle emblématique de la saga.\n\nCaractéristiques principales :\n- Puzzle 3D détaillé.\n- Licence officielle Star Wars.\n- Construction immersive et décorative.\n\nAvantages :\n- Idéal pour les fans de Star Wars.\n- Développe la concentration.\n- Objet décoratif après assemblage.\n\nConseils d’utilisation :\n- Lire les instructions avant assemblage.\n- Manipuler les pièces avec précaution.",
+          "meta_description": "Puzzle 3D Star Wars sous licence officielle pour recréer un modèle emblématique de la saga. Objet décoratif pour les fans de Star Wars.",
+          "meta_keywords": "Star Wars, puzzle 3D, puzzle, jeu de construction",
+          "meta_title": "Star Wars – Puzzle 3D",
+          "name": "Star Wars 3D",
+          "short_description": "Puzzle 3D Star Wars permettant de recréer un univers emblématique de la saga."
+        }
+      },
+      "sku": "kidymart-4381"
+    },
+    {
+      "kidymart_id": 4379,
+      "locales": {
+        "ar": {
+          "description": "طقم إبداعي يتيح تخصيص الدمى بأزياء عصرية مريحة وأنيقة، مع إكسسوارات متنوعة لتجربة تركيبات مختلفة من الإطلالات.\n\nالمزايا الرئيسية:\n- نشاط تنسيق أزياء عصري\n- إكسسوارات متنوعة مرفقة\n- طابع كاجوال رائج\n\nالفوائد:\n- ينمي الإبداع\n- يشجع التعبير عن الذات\n- نشاط يدوي ممتع\n\nنصائح الاستعمال:\n- جرب تركيبات مختلفة من الإطلالات\n- رتب الإكسسوارات بعد الاستعمال",
+          "meta_description": "طقم إبداعي لتخصيص الدمى بأزياء كاجوال عصرية مع إكسسوارات متنوعة. نشاط يدوي ممتع ينمي الإبداع والتعبير عن الذات.",
+          "meta_keywords": "تصميم دمى, أزياء دمى, طقم إبداعي, تنسيق أزياء, ألعاب إبداعية, دمى",
+          "meta_title": "طقم تصميم دمى كاجوال | تنسيق أزياء للدمى",
+          "name": "طقم تصميم دمى بأسلوب كاجوال – إبداع وتنسيق أزياء",
+          "short_description": "طقم إبداعي لتخصيص الدمى بأزياء عصرية مريحة، مع إكسسوارات متنوعة لابتكار إطلالات مختلفة."
+        },
+        "en": {
+          "description": "A creative kit for customising dolls with modern, casual styles, with varied accessories to try out different outfit combinations.\n\nKey features:\n- Modern styling activity\n- Varied accessories included\n- Trendy casual theme\n\nBenefits:\n- Develops creativity\n- Encourages self-expression\n- Fun hands-on activity\n\nTips:\n- Try different combinations of looks\n- Tidy the accessories away after use",
+          "meta_description": "Creative kit to customise dolls with trendy casual outfits and varied accessories. A fun hands-on activity that builds creativity and self-expression.",
+          "meta_keywords": "doll design, doll styling, creative kit, doll fashion, doll accessories, My Model Doll",
+          "meta_title": "My Model Doll Design Casual | Creative Doll Styling Kit",
+          "name": "My Model Doll Design Casual – Creative Doll Styling Kit",
+          "short_description": "A creative kit to customise dolls with modern, casual outfits and varied accessories for trying out different looks."
+        },
+        "fr": {
+          "description": "Un coffret créatif pour personnaliser des poupées avec des styles décontractés et modernes, et des accessoires variés pour essayer différentes combinaisons de tenues.\n\nCaractéristiques principales :\n- Activité de stylisme moderne\n- Accessoires variés inclus\n- Thème casual tendance\n\nAvantages :\n- Développe la créativité\n- Encourage l’expression personnelle\n- Activité manuelle divertissante\n\nConseils d’utilisation :\n- Tester différentes combinaisons de looks\n- Ranger les accessoires après utilisation",
+          "meta_description": "Coffret créatif pour personnaliser des poupées avec des tenues casual tendance et des accessoires variés. Une activité manuelle qui développe la créativité.",
+          "meta_keywords": "My Model Doll, stylisme poupée, coffret créatif, mode poupée, accessoires poupée, activité créative",
+          "meta_title": "My Model Doll Design Casual | Coffret créatif de stylisme",
+          "name": "My Model Doll Design Casual – Coffret créatif de stylisme pour poupées",
+          "short_description": "Un coffret créatif pour personnaliser des poupées avec des tenues décontractées et modernes, et des accessoires variés pour essayer différents looks."
+        }
+      },
+      "sku": "kidymart-4379"
+    },
+    {
+      "kidymart_id": 4378,
+      "locales": {
+        "ar": {
+          "description": "طقم إبداعي بطابع الاحتفال يتيح تنسيق الدمى بأزياء أنيقة للحفلات، مع إكسسوارات موضة متنوعة وتركيبات متعددة من الإطلالات.\n\nالمزايا الرئيسية:\n- نشاط إبداعي بطابع الاحتفال\n- إكسسوارات موضة مرفقة\n- تركيبات متعددة من الإطلالات ممكنة\n\nالفوائد:\n- يحفز الإبداع\n- ينمي الحس الفني\n- نشاط مثالي لعشاق الموضة\n\nنصائح الاستعمال:\n- جهز الإكسسوارات قبل البدء\n- احتفظ بالإبداعات التي أنجزتها",
+          "meta_description": "طقم إبداعي بطابع الاحتفال لتنسيق الدمى بأزياء أنيقة مع إكسسوارات موضة. نشاط مثالي لعشاق الموضة ينمي الإبداع والحس الفني.",
+          "meta_keywords": "تصميم دمى, أزياء حفلات, طقم إبداعي, تنسيق أزياء, ألعاب إبداعية, دمى",
+          "meta_title": "طقم تصميم دمى للاحتفالات | أزياء حفلات للدمى",
+          "name": "طقم تصميم دمى للاحتفالات – أزياء أنيقة للحفلات",
+          "short_description": "طقم إبداعي بطابع الاحتفال لتنسيق الدمى بأزياء أنيقة، مع إكسسوارات موضة وتركيبات متعددة من الإطلالات."
+        },
+        "en": {
+          "description": "A creative party-themed kit for styling dolls with elegant outfits, with fashion accessories included and many possible style combinations.\n\nKey features:\n- Creative celebration-themed activity\n- Fashion accessories included\n- Many style combinations possible\n\nBenefits:\n- Stimulates creativity\n- Develops artistic sense\n- Ideal activity for fashion lovers\n\nTips:\n- Prepare the accessories before starting\n- Keep the creations you make",
+          "meta_description": "Creative celebration-themed kit to style dolls with elegant party outfits and fashion accessories. Ideal for fashion lovers, it builds creativity and artistic sense.",
+          "meta_keywords": "doll design, party doll fashion, creative kit, doll styling, doll accessories, My Model Doll",
+          "meta_title": "My Model Doll Design Celebration | Party Doll Styling Kit",
+          "name": "My Model Doll Design Celebration – Party Styling Kit for Dolls",
+          "short_description": "A creative party-themed kit to style dolls with elegant outfits, fashion accessories and many possible look combinations."
+        },
+        "fr": {
+          "description": "Un coffret créatif sur le thème de la fête pour styliser des poupées avec des tenues élégantes, avec des accessoires de mode inclus et plusieurs combinaisons de styles possibles.\n\nCaractéristiques principales :\n- Activité créative sur le thème de la célébration\n- Accessoires de mode inclus\n- Plusieurs combinaisons de styles possibles\n\nAvantages :\n- Stimule la créativité\n- Développe le sens artistique\n- Activité idéale pour les passionnés de mode\n\nConseils d’utilisation :\n- Préparer les accessoires avant de commencer\n- Conserver les créations réalisées",
+          "meta_description": "Coffret créatif sur le thème de la fête pour styliser des poupées avec des tenues élégantes et des accessoires de mode. Idéal pour les passionnés de mode.",
+          "meta_keywords": "My Model Doll, stylisme poupée fête, coffret créatif, mode poupée, tenues élégantes, activité créative",
+          "meta_title": "My Model Doll Design Celebration | Coffret créatif de fête",
+          "name": "My Model Doll Design Celebration – Coffret créatif de stylisme de fête",
+          "short_description": "Un coffret créatif sur le thème de la fête pour styliser des poupées avec des tenues élégantes, des accessoires de mode et de nombreuses combinaisons possibles."
+        }
+      },
+      "sku": "kidymart-4378"
+    },
+    {
+      "kidymart_id": 4377,
+      "locales": {
+        "ar": {
+          "description": "طقم إبداعي يتيح ابتكار إطلالات خيالية وأصلية للدمى، مع إكسسوارات وزخارف بطابع فانتازيا ملون.\n\nالمزايا الرئيسية:\n- نشاط تنسيق أزياء إبداعي\n- إكسسوارات وزخارف مرفقة\n- طابع فانتازيا ملون\n\nالفوائد:\n- ينمي الخيال\n- يشجع الإبداع\n- نشاط فني ممتع\n\nنصائح الاستعمال:\n- نظم الإكسسوارات قبل الاستعمال\n- رتبها بعناية بعد النشاط",
+          "meta_description": "طقم إبداعي لابتكار إطلالات خيالية ملونة للدمى مع إكسسوارات وزخارف. نشاط فني ممتع ينمي الخيال والإبداع.",
+          "meta_keywords": "تصميم دمى, فانتازيا, طقم إبداعي, تنسيق أزياء, ألعاب إبداعية, دمى",
+          "meta_title": "طقم تصميم دمى فانتازيا | إطلالات خيالية ملونة",
+          "name": "طقم تصميم دمى خيالي – إطلالات فانتازيا ملونة",
+          "short_description": "طقم إبداعي لابتكار إطلالات خيالية وأصلية للدمى، مع إكسسوارات وزخارف بطابع فانتازيا ملون."
+        },
+        "en": {
+          "description": "A creative kit for creating fantastic, original doll looks, with accessories and decorations in a colourful fantasy theme.\n\nKey features:\n- Creative styling activity\n- Accessories and decorations included\n- Colourful fantasy theme\n\nBenefits:\n- Develops imagination\n- Encourages creativity\n- Fun artistic activity\n\nTips:\n- Organise the accessories before use\n- Tidy them away carefully after the activity",
+          "meta_description": "Creative kit to create fantastic, colourful doll looks with accessories and decorations. A fun artistic activity that builds imagination and creativity.",
+          "meta_keywords": "doll design, fantasy doll fashion, creative kit, doll styling, doll accessories, My Model Doll",
+          "meta_title": "My Model Doll Design Fantasy | Fantasy Doll Styling Kit",
+          "name": "My Model Doll Design Fantasy – Colourful Fantasy Doll Styling Kit",
+          "short_description": "A creative kit to create fantastic, original looks for dolls, with accessories and decorations in a colourful fantasy theme."
+        },
+        "fr": {
+          "description": "Un coffret créatif pour créer des looks fantastiques et originaux pour poupées, avec des accessoires et des décorations au thème fantasy coloré.\n\nCaractéristiques principales :\n- Activité de stylisme créatif\n- Accessoires et décorations inclus\n- Thème fantasy coloré\n\nAvantages :\n- Développe l’imagination\n- Encourage la créativité\n- Activité artistique amusante\n\nConseils d’utilisation :\n- Organiser les accessoires avant utilisation\n- Ranger soigneusement après l’activité",
+          "meta_description": "Coffret créatif pour créer des tenues fantastiques et colorées pour poupées, avec accessoires et décorations. Une activité artistique qui développe l’imagination.",
+          "meta_keywords": "My Model Doll, stylisme poupée fantasy, coffret créatif, mode poupée, thème fantasy, activité créative",
+          "meta_title": "My Model Doll Design Fantasy | Coffret créatif fantasy",
+          "name": "My Model Doll Design Fantasy – Coffret créatif de stylisme fantastique",
+          "short_description": "Un coffret créatif pour créer des looks fantastiques et originaux pour poupées, avec des accessoires et des décorations au thème fantasy coloré."
+        }
+      },
+      "sku": "kidymart-4377"
+    },
+    {
+      "kidymart_id": 4373,
+      "locales": {
+        "ar": {
+          "description": "نسخة الأطفال من لعبة البينغو الشهيرة، للتعلم والمتعة مع العائلة. لعبة جماعية ودودة ببطاقات مصورة مناسبة للأطفال وقواعد بسيطة سهلة الفهم.\n\nالمزايا الرئيسية:\n- لعبة جماعية ودودة\n- بطاقات مصورة مناسبة للأطفال\n- قواعد بسيطة وسهلة الفهم\n\nالفوائد:\n- تنمي التركيز\n- تشجع التفاعل العائلي\n- نشاط ممتع وتعليمي\n\nنصائح الاستعمال:\n- وزع البطاقات بالتساوي بين اللاعبين\n- العب في مكان هادئ",
+          "meta_description": "لعبة بينغو للأطفال ببطاقات مصورة وقواعد بسيطة. لعبة جماعية ممتعة وتعليمية تنمي التركيز وتشجع التفاعل العائلي.",
+          "meta_keywords": "بينغو, لعبة بينغو, ألعاب أطفال, لعبة عائلية, لعبة تعليمية, Bingo",
+          "meta_title": "لعبة بينغو للأطفال | لعبة عائلية تعليمية",
+          "name": "لعبة بينغو للأطفال – لعبة عائلية تعليمية ممتعة",
+          "short_description": "نسخة الأطفال من لعبة البينغو الشهيرة، ببطاقات مصورة وقواعد بسيطة، للتعلم والمتعة مع العائلة."
+        },
+        "en": {
+          "description": "The kids' version of the famous bingo game, for learning while having fun as a family. A friendly multiplayer game with illustrated cards made for children and simple, easy-to-understand rules.\n\nKey features:\n- Friendly multiplayer game\n- Illustrated cards adapted for children\n- Simple, easy-to-understand rules\n\nBenefits:\n- Develops concentration\n- Encourages family interaction\n- Fun, educational activity\n\nTips:\n- Deal the cards out evenly\n- Play in a calm environment",
+          "meta_description": "Kids' bingo game with illustrated cards and simple rules. A fun, educational multiplayer game that builds concentration and family interaction.",
+          "meta_keywords": "bingo, kids bingo, family game, educational game, board game, children game",
+          "meta_title": "Bingo for Kids | Fun Educational Family Game",
+          "name": "Bingo for Kids – Fun Educational Family Game",
+          "short_description": "The kids' version of the famous bingo game, with illustrated cards and simple rules — learning and fun for the whole family."
+        },
+        "fr": {
+          "description": "La version enfant du célèbre jeu de bingo, pour apprendre tout en s’amusant en famille. Un jeu multijoueur convivial, avec des cartes illustrées adaptées aux enfants et des règles simples et faciles à comprendre.\n\nCaractéristiques principales :\n- Jeu multijoueur convivial\n- Cartes illustrées adaptées aux enfants\n- Règles simples et faciles à comprendre\n\nAvantages :\n- Développe la concentration\n- Favorise les interactions familiales\n- Activité ludique et éducative\n\nConseils d’utilisation :\n- Distribuer les cartes équitablement\n- Jouer dans un environnement calme",
+          "meta_description": "Jeu de bingo pour enfants avec des cartes illustrées et des règles simples. Un jeu multijoueur ludique et éducatif qui développe la concentration.",
+          "meta_keywords": "bingo, bingo enfants, jeu familial, jeu éducatif, jeu de société, jeu pour enfants",
+          "meta_title": "Bingo pour enfants | Jeu familial ludique et éducatif",
+          "name": "Bingo pour enfants – Jeu familial ludique et éducatif",
+          "short_description": "La version enfant du célèbre jeu de bingo, avec des cartes illustrées et des règles simples, pour apprendre tout en s’amusant en famille."
+        }
+      },
+      "sku": "kidymart-4373"
+    },
+    {
+      "kidymart_id": 4372,
+      "locales": {
+        "ar": {
+          "description": "لعبة تعليمية مستوحاة من عالم بي جي ماسكس تساعد الأطفال الصغار على تعلم الألوان بطريقة ممتعة، مع رسوم ملونة وجذابة.\n\nالمزايا الرئيسية:\n- ترخيص رسمي من بي جي ماسكس\n- نشاط تعليمي مناسب للأطفال الصغار\n- رسوم ملونة وجذابة\n\nالفوائد:\n- يسهل تعلم الألوان\n- يحفز الانتباه البصري\n- نشاط ممتع وتعليمي\n\nنصائح الاستعمال:\n- كرر أسماء الألوان بصوت عال مع الطفل\n- اربط الألوان بأشياء من الحياة اليومية",
+          "meta_description": "لعبة تعليمية بترخيص رسمي من بي جي ماسكس لتعلم الألوان بطريقة ممتعة. رسوم ملونة جذابة تناسب الأطفال الصغار.",
+          "meta_keywords": "بي جي ماسكس, تعلم الألوان, لعبة تعليمية, ألعاب أطفال, PJ Masks, ألوان",
+          "meta_title": "لعبة تعلم الألوان بي جي ماسكس | لعبة تعليمية للأطفال",
+          "name": "لعبة تعلم الألوان مع بي جي ماسكس – لعبة تعليمية للأطفال",
+          "short_description": "لعبة تعليمية من عالم بي جي ماسكس تساعد الأطفال الصغار على تعلم الألوان بطريقة ممتعة، مع رسوم ملونة جذابة."
+        },
+        "en": {
+          "description": "An educational game inspired by PJ Masks that helps young children learn colours in a fun way, with bright, attractive illustrations.\n\nKey features:\n- Official PJ Masks licence\n- Educational activity adapted for young children\n- Colourful, attractive illustrations\n\nBenefits:\n- Makes learning colours easier\n- Stimulates visual attention\n- Fun and educational activity\n\nTips:\n- Repeat the colours out loud with your child\n- Link colours to everyday objects",
+          "meta_description": "Officially licensed PJ Masks educational game to learn colours in a fun way. Bright, attractive illustrations for young children.",
+          "meta_keywords": "PJ Masks, colours game, learn colours, educational game, kids game, colours",
+          "meta_title": "PJ Masks Colours Game | Educational Game for Kids",
+          "name": "PJ Masks Colours Game – Educational Game for Learning Colours",
+          "short_description": "An educational game from the PJ Masks world that helps young children learn colours in a fun way, with bright, attractive illustrations."
+        },
+        "fr": {
+          "description": "Un jeu éducatif inspiré de PJ Masks pour apprendre les couleurs de manière ludique, avec des illustrations colorées et attractives.\n\nCaractéristiques principales :\n- Licence officielle PJ Masks\n- Activité éducative adaptée aux jeunes enfants\n- Illustrations colorées et attractives\n\nAvantages :\n- Facilite l’apprentissage des couleurs\n- Stimule l’attention visuelle\n- Activité amusante et pédagogique\n\nConseils d’utilisation :\n- Répéter les couleurs à voix haute avec l’enfant\n- Associer les couleurs à des objets du quotidien",
+          "meta_description": "Jeu éducatif sous licence officielle PJ Masks pour apprendre les couleurs en s’amusant. Des illustrations colorées adaptées aux jeunes enfants.",
+          "meta_keywords": "PJ Masks, couleurs, apprendre les couleurs, jeu éducatif, jeu pour enfants, couleurs PJ Masks",
+          "meta_title": "Les couleurs PJ Masks | Jeu éducatif pour enfants",
+          "name": "Les couleurs PJ Masks – Jeu éducatif pour apprendre les couleurs",
+          "short_description": "Un jeu éducatif inspiré de PJ Masks pour apprendre les couleurs de manière ludique, avec des illustrations colorées et attractives."
+        }
+      },
+      "sku": "kidymart-4372"
+    },
+    {
+      "kidymart_id": 4371,
+      "locales": {
+        "ar": {
+          "description": "لعبة ديناميكية يجب فيها على اللاعبين تجنب أسماك البيرانا مع إنجاز تحديات ممتعة. جولات سريعة وقصيرة بأجواء تنافسية مرحة.\n\nالمزايا الرئيسية:\n- لعبة سريعة وتفاعلية\n- قواعد بسيطة مناسبة للأطفال\n- جولات قصيرة وممتعة\n\nالفوائد:\n- تنمي سرعة البديهة\n- تشجع التفاعل الاجتماعي\n- أجواء تنافسية ومرحة\n\nنصائح الاستعمال:\n- العب على سطح مستو\n- احترم القواعد لجولات متوازنة",
+          "meta_description": "لعبة بيرانا غو السريعة والديناميكية: تجنب أسماك البيرانا وأنجز تحديات ممتعة في جولات قصيرة. قواعد بسيطة وأجواء تنافسية مرحة.",
+          "meta_keywords": "بيرانا غو, لعبة أطفال, لعبة سريعة, لعبة عائلية, ألعاب أطفال, Piranha Go",
+          "meta_title": "لعبة بيرانا غو | لعبة سريعة للأطفال",
+          "name": "لعبة بيرانا غو – لعبة سريعة وديناميكية للأطفال",
+          "short_description": "لعبة سريعة وديناميكية يجب فيها على اللاعبين تجنب أسماك البيرانا مع إنجاز تحديات ممتعة، في جولات قصيرة وممتعة."
+        },
+        "en": {
+          "description": "A dynamic game where players must avoid the piranhas while taking on fun challenges. Fast, short rounds with a playful, competitive atmosphere.\n\nKey features:\n- Fast, interactive game\n- Simple rules adapted for children\n- Short, fun rounds\n\nBenefits:\n- Develops reflexes\n- Encourages social interaction\n- Competitive and playful atmosphere\n\nTips:\n- Play on a flat surface\n- Follow the rules for balanced rounds",
+          "meta_description": "Piranha Go: a fast, dynamic game where players avoid the piranhas and take on fun challenges. Simple rules and short, entertaining rounds.",
+          "meta_keywords": "Piranha Go, kids game, fast game, family game, board game, children game",
+          "meta_title": "Piranha Go | Fast Game for Kids",
+          "name": "Piranha Go – Fast and Dynamic Game for Kids",
+          "short_description": "A fast, dynamic game where players must avoid the piranhas while taking on fun challenges, in short, entertaining rounds."
+        },
+        "fr": {
+          "description": "Un jeu dynamique où les joueurs doivent éviter les piranhas tout en relevant des défis amusants. Des parties rapides et courtes, dans une ambiance compétitive et ludique.\n\nCaractéristiques principales :\n- Jeu rapide et interactif\n- Règles simples adaptées aux enfants\n- Parties courtes et amusantes\n\nAvantages :\n- Développe les réflexes\n- Favorise l’interaction sociale\n- Ambiance compétitive et ludique\n\nConseils d’utilisation :\n- Jouer sur une surface plane\n- Respecter les règles pour des parties équilibrées",
+          "meta_description": "Piranha Go : un jeu rapide et dynamique où les joueurs évitent les piranhas et relèvent des défis amusants. Règles simples et parties courtes.",
+          "meta_keywords": "Piranha Go, jeu rapide, jeu pour enfants, jeu familial, jeu de société, jeu dynamique",
+          "meta_title": "Piranha Go | Jeu rapide pour enfants",
+          "name": "Piranha Go – Jeu rapide et dynamique pour enfants",
+          "short_description": "Un jeu rapide et dynamique où les joueurs doivent éviter les piranhas tout en relevant des défis amusants, en parties courtes et divertissantes."
+        }
+      },
+      "sku": "kidymart-4371"
+    },
+    {
+      "kidymart_id": 4370,
+      "locales": {
+        "ar": {
+          "description": "لعبة ذاكرة ممتعة مع وحوش ملونة تنمي تركيز الأطفال. بطاقات مصورة وجولات سريعة سهلة الفهم، بحجم عملي يتيح اللعب في أي مكان.\n\nالمزايا الرئيسية:\n- لعبة ذاكرة ببطاقات مصورة\n- وحوش ممتعة وملونة\n- جولات سريعة وسهلة الفهم\n\nالفوائد:\n- تنمي الذاكرة والانتباه\n- تحفز المنطق\n- حجم عملي للعب في أي مكان\n\nنصائح الاستعمال:\n- اخلط البطاقات قبل كل جولة\n- ابدأ بعدد قليل من البطاقات مع الأطفال الأصغر سنا",
+          "meta_description": "لعبة ذاكرة ممتعة مع وحوش ملونة ومضحكة تنمي تركيز الأطفال وذاكرتهم. بطاقات مصورة وجولات سريعة سهلة الفهم.",
+          "meta_keywords": "لعبة ذاكرة, وحوش, ألعاب أطفال, لعبة تعليمية, لعبة بطاقات, Monsters Memo",
+          "meta_title": "لعبة ذاكرة الوحوش | لعبة ذاكرة للأطفال",
+          "name": "لعبة ذاكرة الوحوش – لعبة ذاكرة ممتعة للأطفال",
+          "short_description": "لعبة ذاكرة ممتعة مع وحوش ملونة ومضحكة، تنمي تركيز الأطفال في جولات سريعة وسهلة الفهم."
+        },
+        "en": {
+          "description": "A fun memory game with colourful monsters that builds children's concentration. Illustrated cards and fast rounds that are easy to understand, in a handy format for playing anywhere.\n\nKey features:\n- Memory game with illustrated cards\n- Fun, colourful monsters\n- Fast rounds that are easy to understand\n\nBenefits:\n- Develops memory and attention\n- Stimulates logic\n- Handy format for playing anywhere\n\nTips:\n- Shuffle the cards before each round\n- Start with few cards for younger children",
+          "meta_description": "Fun memory game with colourful, funny monsters that builds children's memory and concentration. Illustrated cards and fast, easy rounds.",
+          "meta_keywords": "Monsters Memo, memory game, kids game, educational game, card game, monsters",
+          "meta_title": "Monsters Memo | Fun Memory Game for Kids",
+          "name": "Monsters Memo – Fun Memory Game for Kids",
+          "short_description": "A fun memory game with colourful, funny monsters that builds children's concentration, in fast rounds that are easy to understand."
+        },
+        "fr": {
+          "description": "Un jeu de mémoire amusant avec des monstres colorés pour développer la concentration des enfants. Des cartes illustrées et des parties rapides et faciles à comprendre, dans un format pratique pour jouer partout.\n\nCaractéristiques principales :\n- Jeu de mémoire avec cartes illustrées\n- Monstres amusants et colorés\n- Parties rapides et faciles à comprendre\n\nAvantages :\n- Développe la mémoire et l’attention\n- Stimule la logique\n- Format pratique pour jouer partout\n\nConseils d’utilisation :\n- Mélanger les cartes avant chaque partie\n- Commencer avec peu de cartes pour les plus jeunes",
+          "meta_description": "Jeu de mémoire amusant avec des monstres colorés et rigolos pour développer la mémoire et la concentration des enfants. Cartes illustrées et parties rapides.",
+          "meta_keywords": "Monsters Memo, jeu de mémoire, jeu pour enfants, jeu éducatif, jeu de cartes, monstres",
+          "meta_title": "Monsters Memo | Jeu de mémoire amusant pour enfants",
+          "name": "Monsters Memo – Jeu de mémoire amusant pour enfants",
+          "short_description": "Un jeu de mémoire amusant avec des monstres colorés et rigolos, pour développer la concentration des enfants en parties rapides et faciles à comprendre."
+        }
+      },
+      "sku": "kidymart-4370"
+    },
+    {
+      "kidymart_id": 4369,
+      "locales": {
+        "ar": {
+          "description": "لعبة تعليمية ممتعة تساعد الأطفال على التعرف على الحيوانات الأليفة. لعبة لوتو برسوم ملونة مناسبة للأطفال، تشجع التعلم من خلال اللعب.\n\nالمزايا الرئيسية:\n- لعبة لوتو تعليمية\n- رسوم ملونة مناسبة للأطفال\n- نشاط يشجع التعلم من خلال اللعب\n\nالفوائد:\n- تحفز الذاكرة البصرية\n- تنمي الملاحظة\n- نشاط ودود مع العائلة\n\nنصائح الاستعمال:\n- العب ضمن مجموعة لتشجيع التفاعل\n- شجع الطفل على تسمية الحيوانات",
+          "meta_description": "لعبة لوتو تعليمية ممتعة تساعد الأطفال على التعرف على الحيوانات الأليفة. رسوم ملونة ونشاط عائلي ودود ينمي الملاحظة والذاكرة البصرية.",
+          "meta_keywords": "لوتو, حيوانات أليفة, لعبة تعليمية, ألعاب أطفال, لعبة عائلية, Loto Pets",
+          "meta_title": "لعبة لوتو الحيوانات الأليفة | لعبة تعليمية للأطفال",
+          "name": "لعبة لوتو الحيوانات الأليفة – لعبة تعليمية للأطفال",
+          "short_description": "لعبة لوتو تعليمية ممتعة تساعد الأطفال على التعرف على الحيوانات الأليفة، مع رسوم ملونة مناسبة للأطفال."
+        },
+        "en": {
+          "description": "A fun educational game that helps children learn to recognise pets. An educational lotto game with colourful illustrations made for children, encouraging learning through play.\n\nKey features:\n- Educational lotto game\n- Colourful illustrations adapted for children\n- Activity that encourages learning through play\n\nBenefits:\n- Stimulates visual memory\n- Develops observation\n- Friendly family activity\n\nTips:\n- Play in a group to encourage interaction\n- Encourage your child to name the animals",
+          "meta_description": "Fun educational lotto game that helps children learn to recognise pets. Colourful illustrations and a friendly family activity that builds observation.",
+          "meta_keywords": "Loto Pets, lotto game, pets, educational game, kids game, family game",
+          "meta_title": "Loto Pets | Educational Lotto Game for Kids",
+          "name": "Loto Pets – Educational Lotto Game for Learning Pets",
+          "short_description": "A fun educational lotto game that helps children learn to recognise pets, with colourful illustrations made for kids."
+        },
+        "fr": {
+          "description": "Un jeu éducatif amusant pour apprendre à reconnaître les animaux de compagnie. Un jeu de loto éducatif aux illustrations colorées adaptées aux enfants, qui favorise l’apprentissage par le jeu.\n\nCaractéristiques principales :\n- Jeu de loto éducatif\n- Illustrations colorées adaptées aux enfants\n- Activité favorisant l’apprentissage par le jeu\n\nAvantages :\n- Stimule la mémoire visuelle\n- Développe l’observation\n- Activité conviviale en famille\n\nConseils d’utilisation :\n- Jouer en groupe pour favoriser l’interaction\n- Encourager l’enfant à nommer les animaux",
+          "meta_description": "Jeu éducatif de loto amusant pour apprendre à reconnaître les animaux de compagnie. Illustrations colorées et activité conviviale en famille.",
+          "meta_keywords": "Loto Pets, loto, animaux de compagnie, jeu éducatif, jeu pour enfants, jeu familial",
+          "meta_title": "Loto Pets | Jeu éducatif de loto pour enfants",
+          "name": "Loto Pets – Jeu éducatif de loto sur les animaux de compagnie",
+          "short_description": "Un jeu éducatif de loto amusant pour apprendre à reconnaître les animaux de compagnie, avec des illustrations colorées adaptées aux enfants."
+        }
+      },
+      "sku": "kidymart-4369"
+    },
+    {
+      "kidymart_id": 4368,
+      "locales": {
+        "ar": {
+          "description": "انغمس في الأناقة الإيطالية مع لغز Educa من 2000 قطعة، مستوحى من المناظر المتوسطية والأسلوب الإيطالي.\n\nالمزايا الرئيسية:\n- لغز فاخر من 2000 قطعة\n- رسم فنّي مفصّل\n- تشطيب عالي الجودة\n\nالفوائد:\n- نشاط مريح ومحفّز\n- جودة طباعة ممتازة\n- مثالي لهواة جمع الألغاز\n\nنصائح للاستعمال:\n- استعمل بساط الألغاز لتسهيل التخزين\n- ركّب اللغز في مكان مضيء جيدا",
+          "meta_description": "لغز Educa من 2000 قطعة مستوحى من إيطاليا والبحر المتوسط. رسم مفصّل وجودة طباعة عالية، لنشاط مريح ومحفّز.",
+          "meta_keywords": "لغز 2000 قطعة, لغز Educa, لغز إيطاليا, لغز مناظر متوسطية, ألغاز للكبار",
+          "meta_title": "لغز 2000 قطعة سحر إيطاليا – Educa",
+          "name": "لغز 2000 قطعة – سحر إيطاليا – Educa",
+          "short_description": "لغز Educa من 2000 قطعة مستوحى من المناظر المتوسطية وسحر إيطاليا وأناقتها، لنشاط مريح ومحفّز."
+        },
+        "en": {
+          "description": "Immerse yourself in Italian elegance with this Educa 2000-piece puzzle, inspired by Mediterranean landscapes and Italian style.\n\nKey features:\n- Premium 2000-piece puzzle\n- Detailed artistic illustration\n- High-quality finish\n\nBenefits:\n- A relaxing and stimulating activity\n- Excellent print quality\n- Ideal for puzzle collectors\n\nTips:\n- Use a puzzle mat to make storage easier\n- Assemble in a well-lit place",
+          "meta_description": "Educa 2000-piece puzzle inspired by Italy and the Mediterranean. Detailed artwork and high-quality printing, for a relaxing and stimulating activity.",
+          "meta_keywords": "2000 piece puzzle, Educa puzzle, Italy puzzle, Mediterranean landscape puzzle, adult puzzle",
+          "meta_title": "2000-Piece Puzzle Italian Fascino – Educa",
+          "name": "2000-Piece Puzzle – Italian Fascino – Educa",
+          "short_description": "Educa 2000-piece puzzle inspired by Mediterranean landscapes and Italian charm and elegance, for a relaxing and stimulating activity."
+        },
+        "fr": {
+          "description": "Plongez dans l'élégance italienne avec ce puzzle Educa de 2000 pièces, inspiré des paysages méditerranéens et du style italien.\n\nCaractéristiques principales :\n- Puzzle premium de 2000 pièces\n- Illustration artistique détaillée\n- Finition de haute qualité\n\nAvantages :\n- Activité relaxante et stimulante\n- Excellente qualité d'impression\n- Idéal pour les collectionneurs de puzzles\n\nConseils d'utilisation :\n- Utiliser un tapis de puzzle pour faciliter le rangement\n- Assembler dans un endroit bien éclairé",
+          "meta_description": "Puzzle Educa de 2000 pièces inspiré de l'Italie et de la Méditerranée. Illustration détaillée et impression de haute qualité, pour une activité relaxante et stimulante.",
+          "meta_keywords": "puzzle 2000 pièces, puzzle Educa, puzzle Italie, puzzle paysage méditerranéen, puzzle adulte",
+          "meta_title": "Puzzle 2000 pièces Italian Fascino – Educa",
+          "name": "Puzzle 2000 pièces – Italian Fascino – Educa",
+          "short_description": "Puzzle Educa de 2000 pièces inspiré des paysages méditerranéens et du charme de l'élégance italienne, pour une activité relaxante et stimulante."
+        }
+      },
+      "sku": "kidymart-4368"
+    },
+    {
+      "kidymart_id": 4367,
+      "locales": {
+        "ar": {
+          "description": "اكتشف سحر أمستردام الرومانسي مع لغز Educa من 2000 قطعة. يعرض هذا الرسم المفصّل قنوات المدينة الشهيرة وأجواءها الدافئة، لتجربة غامرة ومريحة.\n\nالمزايا الرئيسية:\n- لغز من 2000 قطعة بطباعة عالية الدقة\n- رسم مفصّل لقنوات أمستردام الشهيرة\n- حجم كبير بعد التركيب\n\nالفوائد:\n- يطوّر التركيز والصبر\n- رسم غني بالتفاصيل والألوان الزاهية\n- مناسب لمحبّي الألغاز المعقّدة\n\nنصائح للاستعمال:\n- فرّز القطع حسب اللون قبل التركيب\n- ركّب على سطح مستوٍ وثابت",
+          "meta_description": "لغز Educa من 2000 قطعة يصوّر مشهدا رومانسيا وملوّنا لأمستردام وقنواتها. طباعة عالية الدقة وألوان زاهية.",
+          "meta_keywords": "لغز 2000 قطعة, لغز Educa, لغز أمستردام, لغز قنوات, ألغاز للكبار",
+          "meta_title": "لغز 2000 قطعة أمستردام بحب – Educa",
+          "name": "لغز 2000 قطعة – أمستردام بحب – Educa",
+          "short_description": "لغز Educa من 2000 قطعة يصوّر مشهدا رومانسيا وملوّنا لأمستردام وقنواتها الشهيرة، لتجربة غامرة ومريحة."
+        },
+        "en": {
+          "description": "Discover the romantic charm of Amsterdam with this Educa 2000-piece puzzle. Its detailed illustration shows the city's famous canals and warm atmosphere, for an immersive and relaxing experience.\n\nKey features:\n- 2000-piece puzzle with high-definition printing\n- Detailed illustration of Amsterdam's famous canals\n- Large size once assembled\n\nBenefits:\n- Develops concentration and patience\n- Illustration rich in detail and vibrant colours\n- Suited to fans of complex puzzles\n\nTips:\n- Sort the pieces by colour before assembling\n- Assemble on a flat, stable surface",
+          "meta_description": "Educa 2000-piece puzzle showing a romantic and colourful scene of Amsterdam and its canals. High-definition printing and vibrant colours.",
+          "meta_keywords": "2000 piece puzzle, Educa puzzle, Amsterdam puzzle, canals puzzle, adult puzzle",
+          "meta_title": "2000-Piece Puzzle Amsterdam with Love – Educa",
+          "name": "2000-Piece Puzzle – Amsterdam with Love – Educa",
+          "short_description": "Educa 2000-piece puzzle showing a romantic and colourful scene of Amsterdam and its famous canals, for an immersive and relaxing experience."
+        },
+        "fr": {
+          "description": "Découvrez le charme romantique d'Amsterdam avec ce puzzle Educa de 2000 pièces. Cette illustration détaillée met en scène les célèbres canaux et l'ambiance chaleureuse de la ville, pour une expérience immersive et relaxante.\n\nCaractéristiques principales :\n- Puzzle de 2000 pièces avec impression haute définition\n- Illustration détaillée des célèbres canaux d'Amsterdam\n- Grande taille une fois assemblé\n\nAvantages :\n- Développe la concentration et la patience\n- Illustration riche en détails et en couleurs vibrantes\n- Convient aux amateurs de puzzles complexes\n\nConseils d'utilisation :\n- Trier les pièces par couleur avant l'assemblage\n- Assembler sur une surface plane et stable",
+          "meta_description": "Puzzle Educa de 2000 pièces représentant une scène romantique et colorée d'Amsterdam et de ses canaux. Impression haute définition et couleurs vibrantes.",
+          "meta_keywords": "puzzle 2000 pièces, puzzle Educa, puzzle Amsterdam, puzzle canaux, puzzle adulte",
+          "meta_title": "Puzzle 2000 pièces Amsterdam with Love – Educa",
+          "name": "Puzzle 2000 pièces – Amsterdam with Love – Educa",
+          "short_description": "Puzzle Educa de 2000 pièces représentant une scène romantique et colorée d'Amsterdam et de ses célèbres canaux, pour une expérience immersive et relaxante."
+        }
+      },
+      "sku": "kidymart-4367"
+    },
+    {
+      "kidymart_id": 4366,
+      "locales": {
+        "ar": {
+          "description": "قارن الأحجام (صغير، متوسط، كبير) وتعلّم الأحجام بطريقة ممتعة.\n\nالمزايا الرئيسية:\n- الموضوع: الرياضيات والنِّسَب\n- الشكل: ألغاز مقارنة\n- الهدف: فهم الأحجام والأحجام الثلاثية الأبعاد\n\nالفوائد:\n- يساعد على تنظيم التفكير المنطقي\n- مقاربة بصرية ملموسة للمفاهيم المجرّدة\n\nنصائح للاستعمال:\n- استعمل أغراضا من المنزل لتوضيح النِّسَب في اللعبة",
+          "meta_description": "لعبة تعليمية لبدء الأطفال في مفاهيم الأحجام والنِّسَب من خلال ألغاز المقارنة. تفكير منطقي ومقاربة بصرية ملموسة.",
+          "meta_keywords": "لعبة تعليمية, النسب والأحجام, رياضيات للأطفال, ألغاز مقارنة, تفكير منطقي",
+          "meta_title": "النِّسَب والأحجام – لعبة تعليمية لمقارنة الأحجام",
+          "name": "النِّسَب والأحجام – لعبة تعليمية لمقارنة الأحجام",
+          "short_description": "عرّف الأطفال على مفاهيم الأحجام والنِّسَب من خلال هذه اللعبة التعليمية القائمة على المقارنة."
+        },
+        "en": {
+          "description": "Compare sizes (small, medium, large) and learn about volumes while having fun.\n\nKey features:\n- Theme: Mathematics / Proportions\n- Format: Comparison puzzles\n- Goal: Understanding sizes and volumes\n\nBenefits:\n- Helps structure logical thinking\n- A concrete visual approach to abstract concepts\n\nTips:\n- Use objects from around the house to illustrate the proportions in the game",
+          "meta_description": "Educational game to introduce children to sizes and proportions through comparison puzzles. Logical thinking and a concrete visual approach.",
+          "meta_keywords": "educational game, proportions, maths for children, comparison puzzles, logical thinking",
+          "meta_title": "Proportions – Educational Size Comparison Game",
+          "name": "Proportions – Educational Size Comparison Game",
+          "short_description": "Introduce children to sizes and proportions with this educational comparison game."
+        },
+        "fr": {
+          "description": "Comparez les tailles (petit, moyen, grand) et apprenez les volumes en vous amusant.\n\nCaractéristiques principales :\n- Thème : Mathématiques / Proportions\n- Format : Puzzles de comparaison\n- Objectif : Compréhension des tailles et des volumes\n\nAvantages :\n- Aide à la structuration de la pensée logique\n- Approche visuelle concrète des concepts abstraits\n\nConseils d'utilisation :\n- Utilisez des objets de la maison pour illustrer les proportions du jeu",
+          "meta_description": "Jeu éducatif pour initier les enfants aux tailles et aux proportions grâce à des puzzles de comparaison. Pensée logique et approche visuelle concrète.",
+          "meta_keywords": "jeu éducatif, proportions, mathématiques enfants, puzzles de comparaison, pensée logique",
+          "meta_title": "Les Proportions – Jeu éducatif de comparaison des tailles",
+          "name": "Les Proportions – Jeu éducatif de comparaison des tailles",
+          "short_description": "Initiez les enfants aux concepts de tailles et de proportions avec ce jeu éducatif de comparaison."
+        }
+      },
+      "sku": "kidymart-4366"
+    },
+    {
+      "kidymart_id": 4365,
+      "locales": {
+        "ar": {
+          "description": "ابحث عن الأزواج المخفية في لعبة الذاكرة الكلاسيكية هذه برسومها العصرية.\n\nالمزايا الرئيسية:\n- النوع: لعبة ذاكرة (Memory)\n- الجمهور: من سن 3 سنوات\n- المحتوى: بطاقات ملوّنة مرسومة\n\nالفوائد:\n- تحسّن الذاكرة قصيرة المدى والتركيز\n- تشجّع احترام قواعد اللعب الجماعي\n\nنصائح للاستعمال:\n- ابدأ بعدد قليل من الأزواج مع الأصغر سنا، ثم زد الصعوبة تدريجيا",
+          "meta_description": "لعبة ذاكرة بصرية بصور ملوّنة لتحفيز تركيز الأطفال من سن 3 سنوات. ابحث عن الأزواج المخفية وتدرّب على الذاكرة.",
+          "meta_keywords": "لعبة ذاكرة, Memory, لعبة أطفال من 3 سنوات, بطاقات ملوّنة, تركيز الأطفال",
+          "meta_title": "أتذكّر الصور – لعبة الذاكرة للأطفال",
+          "name": "أتذكّر الصور – لعبة الذاكرة",
+          "short_description": "لعبة ذاكرة بصرية بصور ملوّنة لتحفيز تركيز الأطفال، من سن 3 سنوات."
+        },
+        "en": {
+          "description": "Find the hidden pairs in this classic memory game with modern illustrations.\n\nKey features:\n- Type: Memory game\n- Age: From 3 years\n- Contents: Colourful illustrated cards\n\nBenefits:\n- Improves short-term memory and concentration\n- Encourages respecting the rules when playing with others\n\nTips:\n- Start with few pairs for the youngest players and increase the difficulty",
+          "meta_description": "Visual memory game with colourful pictures to stimulate children's concentration, from 3 years. Find the hidden pairs and train your memory.",
+          "meta_keywords": "memory game, memory game for children, game from 3 years, colourful cards, children concentration",
+          "meta_title": "I Memorise the Pictures – Memory Game for Children",
+          "name": "I Memorise the Pictures – Memory Game",
+          "short_description": "A visual memory game with colourful pictures to stimulate children's concentration, from 3 years."
+        },
+        "fr": {
+          "description": "Retrouvez les paires cachées dans ce memory classique aux illustrations modernes.\n\nCaractéristiques principales :\n- Type : Jeu de mémoire (Memory)\n- Public : Dès 3 ans\n- Contenu : Cartes illustrées colorées\n\nAvantages :\n- Améliore la mémoire à court terme et la concentration\n- Favorise le respect des règles de jeu à plusieurs\n\nConseils d'utilisation :\n- Commencez avec peu de paires pour les plus jeunes et augmentez la difficulté",
+          "meta_description": "Jeu de mémoire visuelle avec des images colorées pour stimuler la concentration des enfants, dès 3 ans. Retrouvez les paires cachées et entraînez la mémoire.",
+          "meta_keywords": "jeu de mémoire, memory, jeu enfant dès 3 ans, cartes colorées, concentration enfants",
+          "meta_title": "Je mémorise les images – Jeu de mémoire pour enfants",
+          "name": "Je mémorise les images – Jeu de mémoire",
+          "short_description": "Un jeu de mémoire visuelle avec des images colorées pour stimuler la concentration des enfants, dès 3 ans."
+        }
+      },
+      "sku": "kidymart-4365"
+    },
+    {
+      "kidymart_id": 4364,
+      "locales": {
+        "ar": {
+          "description": "تعرّف على الدوائر والمربعات والمثلثات من خلال بازلات مناسبة للصغار جدا.\n\nالمواصفات الرئيسية:\n- العمر: من 2 إلى 4 سنوات.\n- النوع: إيقاظ حسي.\n- الشكل: بازلات تعليمية مناسبة للأيدي الصغيرة.\n\nالمزايا:\n- يطوّر الملاحظة والمقارنة البصرية.\n- قطع كبيرة لمعالجة سهلة.\n\nنصائح الاستخدام:\n- سمِّ الأشكال بينما يركّبها الطفل.",
+          "meta_description": "لعبة تعلم الأشكال للأطفال من 2 إلى 4 سنوات: دوائر ومربعات ومثلثات بقطع كبيرة مناسبة للأيدي الصغيرة.",
+          "meta_keywords": "تعلم الأشكال, بازل أطفال, إيقاظ حسي, 2 إلى 4 سنوات",
+          "meta_title": "أتعرّف على الأشكال – لعبة تعليمية",
+          "name": "أتعرّف على الأشكال",
+          "short_description": "لعبة تركيب بسيطة لتعلم التعرف على الأشكال الأساسية: الدائرة والمربع والمثلث."
+        },
+        "en": {
+          "description": "Identify circles, squares and triangles through puzzles suited to very young children.\n\nKey features:\n- Age: 2 to 4 years.\n- Type: Sensory awakening.\n- Format: Educational puzzles suited to little hands.\n\nBenefits:\n- Develops observation and visual comparison.\n- Large pieces for easy handling.\n\nUsage tips:\n- Name the shapes as the child assembles them.",
+          "meta_description": "Shape-learning game for children aged 2 to 4 years: circles, squares and triangles with large pieces suited to little hands.",
+          "meta_keywords": "learn shapes, children puzzle, sensory awakening, 2 to 4 years",
+          "meta_title": "I Recognise Shapes – Educational Game",
+          "name": "I Recognise Shapes",
+          "short_description": "A simple fitting game to learn to recognise the basic shapes: circle, square and triangle."
+        },
+        "fr": {
+          "description": "Identifiez les cercles, carrés et triangles à travers des puzzles adaptés aux tout-petits.\n\nCaractéristiques principales :\n- Âge : 2 à 4 ans.\n- Type : Éveil sensoriel.\n- Format : Puzzles éducatifs adaptés aux petites mains.\n\nAvantages :\n- Développe l’observation et la comparaison visuelle.\n- Pièces larges pour une manipulation aisée.\n\nConseils d’utilisation :\n- Nommez les formes à mesure que l’enfant les assemble.",
+          "meta_description": "Jeu d’apprentissage des formes pour les enfants de 2 à 4 ans : cercles, carrés et triangles, aux pièces larges adaptées aux petites mains.",
+          "meta_keywords": "apprendre les formes, puzzle enfant, éveil sensoriel, 2 à 4 ans",
+          "meta_title": "Je reconnais les formes – Jeu éducatif",
+          "name": "Je reconnais les formes",
+          "short_description": "Un jeu d’encastrement simple pour apprendre à reconnaître les formes de base : cercle, carré et triangle."
+        }
+      },
+      "sku": "kidymart-4364"
+    },
+    {
+      "kidymart_id": 4363,
+      "locales": {
+        "ar": {
+          "description": "كلاسيكية لا غنى عنها لاكتشاف الحروف وإثراء المفردات.\n\nالمواصفات الرئيسية:\n- الموضوع: الأبجدية والقراءة.\n- المادة: كرتون FSC صديق للبيئة.\n- الهدف: تعلم الحروف والأصوات.\n\nالمزايا:\n- نظام تصحيح ذاتي لتعلم مستقل.\n- رسوم ملونة وجذابة.\n\nنصائح الاستخدام:\n- انطق أصوات الحروف بصوت عالٍ مع الطفل.",
+          "meta_description": "لعبة الأبجدية من Educa: تعلم الحروف بربط الأصوات بالصور، بكرتون FSC صديق للبيئة ونظام تصحيح ذاتي.",
+          "meta_keywords": "الأبجدية, تعلم الحروف, Educa, لعبة تعليمية, FSC",
+          "meta_title": "الأبجدية – لعبة تعلم الحروف",
+          "name": "الأبجدية – ACA FSC(R)",
+          "short_description": "تعلّم حروف الأبجدية بربط الأصوات بالصور مع Educa."
+        },
+        "en": {
+          "description": "An essential classic for discovering letters and enriching vocabulary.\n\nKey features:\n- Theme: Alphabet and reading.\n- Material: Eco-friendly FSC cardboard.\n- Goal: Learning letters and sounds.\n\nBenefits:\n- A self-correction system for independent learning.\n- Colourful, attractive illustrations.\n\nUsage tips:\n- Say the letter sounds out loud with the child.",
+          "meta_description": "Educa alphabet game: learn the letters by associating sounds and images, in eco-friendly FSC cardboard with a self-correction system.",
+          "meta_keywords": "alphabet, learn letters, Educa, educational game, FSC",
+          "meta_title": "The Alphabet – Letter Learning Game",
+          "name": "The Alphabet – ACA FSC(R)",
+          "short_description": "Learn the letters of the alphabet by associating sounds and images with Educa."
+        },
+        "fr": {
+          "description": "Un classique indispensable pour découvrir les lettres et enrichir son vocabulaire.\n\nCaractéristiques principales :\n- Thème : Alphabet et lecture.\n- Matériau : Carton FSC éco-responsable.\n- Objectif : Apprentissage des lettres et des sons.\n\nAvantages :\n- Système d’autocorrection pour un apprentissage autonome.\n- Illustrations colorées et attrayantes.\n\nConseils d’utilisation :\n- Prononcez les sons des lettres à haute voix avec l’enfant.",
+          "meta_description": "Jeu de l’alphabet Educa : apprenez les lettres en associant sons et images, en carton FSC éco-responsable avec système d’autocorrection.",
+          "meta_keywords": "alphabet, apprendre les lettres, Educa, jeu éducatif, FSC",
+          "meta_title": "L’alphabet – Jeu d’apprentissage des lettres",
+          "name": "L’alphabet – ACA FSC(R)",
+          "short_description": "Apprenez les lettres de l’alphabet en associant sons et images avec Educa."
+        }
+      },
+      "sku": "kidymart-4363"
+    },
+    {
+      "kidymart_id": 4362,
+      "locales": {
+        "ar": {
+          "description": "استعدّ لدخول المدرسة مع تمارين مرحة في الرسم والكتابة.\n\nالمزايا الرئيسية:\n- النوع: تعليمي / ما قبل المدرسة\n- المعدّات: ألواح قابلة للمسح وقلم لبّاد\n- الهدف: تطوير الكتابة والمهارات الحركية الدقيقة\n\nالفوائد:\n- يسمح بالتدرّب بلا حدود بفضل الدعم القابل للمسح\n- يطوّر المهارات الحركية الدقيقة وإمساك القلم\n\nنصائح للاستعمال:\n- هنّئ الطفل على كل تقدّم لتشجيع استقلاليته",
+          "meta_description": "علبة تعليمية لمرافقة الطفل في تعلّم الكتابة قبل المدرسة، مع ألواح قابلة للمسح وقلم لبّاد للتدرّب بلا حدود.",
+          "meta_keywords": "تعلم الكتابة, ما قبل المدرسة, ألواح قابلة للمسح, مهارات حركية دقيقة, لعبة تعليمية",
+          "meta_title": "أولى الكتابات – علبة تعليمية لما قبل المدرسة",
+          "name": "أولى الكتابات – علبة تعليمية لما قبل المدرسة",
+          "short_description": "علبة تعليمية لمرافقة الطفل في تعلّم الكتابة، مع ألواح قابلة للمسح وقلم لبّاد."
+        },
+        "en": {
+          "description": "Prepare for starting school with fun graphics and writing exercises.\n\nKey features:\n- Type: Educational / Pre-school\n- Material: Erasable slates and felt pen\n- Goal: Developing writing and fine motor skills\n\nBenefits:\n- Practise endlessly thanks to the erasable support\n- Develops fine motor skills and pencil grip\n\nTips:\n- Praise every bit of progress to encourage the child's independence",
+          "meta_description": "Educational set to support children learning to write before school, with erasable slates and a felt pen for endless practice.",
+          "meta_keywords": "learning to write, pre-school, erasable slates, fine motor skills, educational game",
+          "meta_title": "First Writings – Preschool Educational Set",
+          "name": "First Writings – Preschool Educational Set",
+          "short_description": "An educational set to support children learning to write, with erasable slates and a felt pen."
+        },
+        "fr": {
+          "description": "Préparez l'entrée à l'école avec des exercices ludiques de graphisme et d'écriture.\n\nCaractéristiques principales :\n- Type : Éducatif / Pré-scolaire\n- Matériel : Ardoises effaçables et feutre\n- Objectif : Développement de l'écriture et de la motricité fine\n\nAvantages :\n- Permet de s'entraîner à l'infini grâce au support effaçable\n- Développe la motricité fine et la tenue du crayon\n\nConseils d'utilisation :\n- Félicitez chaque progrès pour encourager l'autonomie de l'enfant",
+          "meta_description": "Coffret éducatif pour accompagner l'enfant dans l'apprentissage de l'écriture avant l'école, avec des ardoises effaçables et un feutre pour s'entraîner sans limite.",
+          "meta_keywords": "apprendre à écrire, pré-scolaire, ardoises effaçables, motricité fine, jeu éducatif",
+          "meta_title": "Premières écritures – Coffret éducatif préscolaire",
+          "name": "Premières écritures – Coffret éducatif préscolaire",
+          "short_description": "Un coffret éducatif pour accompagner l'enfant dans l'apprentissage de l'écriture, avec des ardoises effaçables et un feutre."
+        }
+      },
+      "sku": "kidymart-4362"
+    },
+    {
+      "kidymart_id": 4361,
+      "locales": {
+        "ar": {
+          "description": "اجعل الآخرين يخمّنون الأفعال أو الحيوانات أو الأشياء دون أن تنطق بكلمة واحدة!\n\nالمواصفات الرئيسية:\n- النوع: لعبة أجواء / تمثيل صامت.\n- اللاعبون: 3 لاعبين فأكثر.\n- الجولات: سريعة وممتعة.\n\nالمزايا:\n- تحفّز الإبداع والتعبير الجسدي.\n- ضحك مضمون للصغار والكبار.\n\nنصائح الاستخدام:\n- حدّد مساحة للتمثيل لترك حرية الحركة.",
+          "meta_description": "لعبة تمثيل صامت مرحة لكل العائلة: خمّن الأفعال والحيوانات والأشياء دون كلام، لـ 3 لاعبين فأكثر.",
+          "meta_keywords": "لعبة تمثيل, لعبة عائلية, لعبة أجواء, تمثيل صامت",
+          "meta_title": "خمّن ما أمثّله بجنون – لعبة عائلية",
+          "name": "خمّن ما أمثّله بجنون",
+          "short_description": "لعبة تمثيل صامت مرحة لكل العائلة، حيث لا حدود للخيال."
+        },
+        "en": {
+          "description": "Get others to guess actions, animals or objects without saying a word!\n\nKey features:\n- Type: Party game / Mime.\n- Players: 3 players and more.\n- Rounds: Quick and fun.\n\nBenefits:\n- Stimulates creativity and body expression.\n- Guaranteed laughs for young and old.\n\nUsage tips:\n- Set out a stage area to leave free rein to movement.",
+          "meta_description": "A hilarious mime game for the whole family: guess actions, animals and objects without a word, for 3 players and more.",
+          "meta_keywords": "mime game, family game, party game, mime",
+          "meta_title": "Guess What I Mime – Family Game",
+          "name": "Guess What I Mime in Madness",
+          "short_description": "A hilarious mime game for the whole family, where imagination knows no limits."
+        },
+        "fr": {
+          "description": "Faites deviner des actions, des animaux ou des objets sans dire un mot !\n\nCaractéristiques principales :\n- Type : Jeu d’ambiance / Mime.\n- Joueurs : 3 joueurs et plus.\n- Parties : Rapides et amusantes.\n\nAvantages :\n- Stimule la créativité et l’expression corporelle.\n- Fous rires garantis pour petits et grands.\n\nConseils d’utilisation :\n- Délimitez un espace scénique pour laisser libre cours aux mouvements.",
+          "meta_description": "Un jeu de mime hilarant pour toute la famille : devinez actions, animaux et objets sans un mot, pour 3 joueurs et plus.",
+          "meta_keywords": "jeu de mime, jeu familial, jeu d’ambiance, mime",
+          "meta_title": "Devine ce que je mime en folie – Jeu familial",
+          "name": "Devine ce que je mime en folie",
+          "short_description": "Un jeu de mime hilarant pour toute la famille où l’imagination n’a pas de limites."
+        }
+      },
+      "sku": "kidymart-4361"
+    },
+    {
+      "kidymart_id": 4360,
+      "locales": {
+        "ar": {
+          "description": "لعبة جماعية لتصبح خبيرا صغيرا في إعادة التدوير وحماية الكوكب.\n\nالمزايا الرئيسية:\n- الموضوع: البيئة والإيكولوجيا\n- الشكل: بطاقات وقطع للفرز\n- الجمهور: مناسبة للأطفال والعائلات\n\nالفوائد:\n- تعلّم أساسيات الفرز الانتقائي بطريقة مرحة\n- تطوّر الوعي المدني منذ الصغر\n\nنصائح للاستعمال:\n- استعمل أمثلة اللعبة لفرز النفايات الحقيقية في المنزل",
+          "meta_description": "تعلّم الفرز الانتقائي والإيكولوجيا مع هذه اللعبة المرحة حول إعادة التدوير، ببطاقات وقطع فرز للأطفال والعائلات.",
+          "meta_keywords": "لعبة إعادة التدوير, فرز انتقائي, لعبة بيئة للأطفال, لعبة جماعية, إيكولوجيا",
+          "meta_title": "إعادة التدوير – لعبة جماعية حول الفرز والبيئة",
+          "name": "إعادة التدوير – لعبة جماعية حول الفرز والبيئة",
+          "short_description": "تعلّم الفرز الانتقائي والإيكولوجيا مع هذه اللعبة المرحة حول إعادة التدوير."
+        },
+        "en": {
+          "description": "A board game to become a little expert in recycling and protecting the planet.\n\nKey features:\n- Theme: Environment and ecology\n- Format: Sorting cards and tokens\n- Audience: Suited to children and families\n\nBenefits:\n- Teaches the basics of selective sorting in a fun way\n- Develops civic awareness from a young age\n\nTips:\n- Use the game's examples to sort real waste at home",
+          "meta_description": "Learn selective sorting and ecology with this fun game about recycling, with sorting cards and tokens for children and families.",
+          "meta_keywords": "recycling game, selective sorting, environment game for children, board game, ecology",
+          "meta_title": "Re-Cycle – Board Game about Sorting and Recycling",
+          "name": "Re-Cycle – Board Game about Sorting and Recycling",
+          "short_description": "Learn selective sorting and ecology with this fun game about recycling."
+        },
+        "fr": {
+          "description": "Un jeu de société pour devenir un petit expert du recyclage et de la protection de la planète.\n\nCaractéristiques principales :\n- Thème : Environnement et écologie\n- Format : Cartes et jetons de tri\n- Public : Adapté aux enfants et aux familles\n\nAvantages :\n- Enseigne les bases du tri sélectif de façon ludique\n- Développe la conscience citoyenne dès le plus jeune âge\n\nConseils d'utilisation :\n- Utilisez les exemples du jeu pour trier les vrais déchets à la maison",
+          "meta_description": "Apprenez le tri sélectif et l'écologie avec ce jeu ludique sur le recyclage, avec des cartes et des jetons de tri pour enfants et familles.",
+          "meta_keywords": "jeu recyclage, tri sélectif, jeu environnement enfants, jeu de société, écologie",
+          "meta_title": "Re-Cycle – Jeu de société sur le tri et le recyclage",
+          "name": "Re-Cycle – Jeu de société sur le tri et le recyclage",
+          "short_description": "Apprenez le tri sélectif et l'écologie avec ce jeu ludique sur le recyclage."
+        }
+      },
+      "sku": "kidymart-4360"
+    },
+    {
+      "kidymart_id": 4359,
+      "locales": {
+        "ar": {
+          "description": "اكتشف عالم رجال الإطفاء مع هذه اللعبة التفاعلية والتعليمية.\n\nالمزايا الرئيسية:\n- الموضوع: السلامة والإنقاذ\n- الجمهور: الأطفال من سن 4 سنوات\n- الشكل: لعبة تعليمية تفاعلية\n\nالفوائد:\n- توعية بإجراءات السلامة الأساسية\n- تشجّع لعب الأدوار والتعاطف\n\nنصائح للاستعمال:\n- مثالية للحديث عن السلامة في المنزل مع الأطفال",
+          "meta_description": "لعبة تعليمية شيّقة لتوعية الأطفال من سن 4 سنوات بمخاطر النار ورجال الإطفاء وإجراءات السلامة الأساسية.",
+          "meta_keywords": "لعبة رجال الإطفاء, لعبة سلامة للأطفال, لعبة تعليمية من 4 سنوات, لعب أدوار, إطفاء",
+          "meta_title": "النار ورجال الإطفاء – لعبة تعليمية حول السلامة",
+          "name": "النار ورجال الإطفاء – لعبة تعليمية حول السلامة",
+          "short_description": "لعبة تعليمية شيّقة لتوعية الأطفال بمخاطر النار ورجال الإطفاء، من سن 4 سنوات."
+        },
+        "en": {
+          "description": "Discover the world of firefighters with this interactive and educational game.\n\nKey features:\n- Theme: Safety and rescue\n- Audience: Children from 4 years\n- Format: Interactive educational game\n\nBenefits:\n- Raises awareness of basic safety gestures\n- Encourages role play and empathy\n\nTips:\n- Perfect for talking about safety at home with children",
+          "meta_description": "A captivating educational game to teach children from 4 years about the dangers of fire, firefighters and basic safety gestures.",
+          "meta_keywords": "firefighters game, safety game for children, educational game from 4 years, role play, fire",
+          "meta_title": "Fire – Educational Game about Firefighters and Safety",
+          "name": "Fire – Educational Game about Firefighters and Safety",
+          "short_description": "A captivating educational game to teach children about the dangers of fire and firefighters, from 4 years."
+        },
+        "fr": {
+          "description": "Découvrez l'univers des pompiers avec ce jeu interactif et éducatif.\n\nCaractéristiques principales :\n- Thème : Sécurité et secours\n- Public : Enfants dès 4 ans\n- Format : Jeu éducatif interactif\n\nAvantages :\n- Sensibilise aux gestes de sécurité de base\n- Favorise le jeu de rôle et l'empathie\n\nConseils d'utilisation :\n- Parfait pour discuter de la sécurité domestique avec les enfants",
+          "meta_description": "Un jeu éducatif captivant pour sensibiliser les enfants, dès 4 ans, aux dangers du feu, aux pompiers et aux gestes de sécurité de base.",
+          "meta_keywords": "jeu pompiers, jeu sécurité enfants, jeu éducatif dès 4 ans, jeu de rôle, feu",
+          "meta_title": "Fire – Jeu éducatif sur les pompiers et la sécurité",
+          "name": "Fire – Jeu éducatif sur les pompiers et la sécurité",
+          "short_description": "Un jeu éducatif captivant pour sensibiliser les enfants aux dangers du feu et aux pompiers, dès 4 ans."
+        }
+      },
+      "sku": "kidymart-4359"
+    }
+  ]
+}

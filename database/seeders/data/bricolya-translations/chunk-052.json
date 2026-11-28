@@ -1,0 +1,1513 @@
+{
+ "chunk": 52,
+ "source_batches": [
+  "bulk-256",
+  "bulk-257",
+  "bulk-258",
+  "bulk-259",
+  "bulk-260"
+ ],
+ "count": 50,
+ "products": [
+  {
+   "bricolya_id": 161616,
+   "locales": {
+    "ar": {
+     "description": "كابل بطارية Zendure SolarFlow بطول 3 أمتار، يربط البطاريات بمحول SolarFlow 800. موصلاته مصممة لتقفل تلقائياً، ونقرة مسموعة تؤكد أن الكابل مثبت بإحكام في البطاريات. حل عملي لتركيب نظام الطاقة الشمسية المنزلي بثقة وأمان.",
+     "meta_description": "كابل بطارية Zendure SolarFlow بطول 3 أمتار لمحول SolarFlow 800، بموصلات تقفل تلقائياً ونقرة تأكيد مسموعة.",
+     "meta_keywords": "كابل بطارية, Zendure, SolarFlow, طاقة شمسية, SolarFlow 800",
+     "meta_title": "كابل بطارية Zendure SolarFlow – 3 أمتار",
+     "name": "كابل بطارية Zendure SolarFlow – 3 أمتار",
+     "short_description": "كابل بطارية Zendure SolarFlow بطول 3 أمتار يربط البطاريات بمحول SolarFlow 800، بموصلات تقفل تلقائياً ونقرة مسموعة تؤكد التثبيت المحكم."
+    },
+    "en": {
+     "description": "Zendure SolarFlow battery cable, 3 m long, connecting your batteries to the SolarFlow 800 inverter. Its connectors are designed to lock automatically, and an audible click confirms the cable is firmly attached to your batteries. A practical solution for installing your home solar energy system with confidence.",
+     "meta_description": "Zendure SolarFlow battery cable, 3 m, for the SolarFlow 800 inverter, with self-locking connectors and an audible click.",
+     "meta_keywords": "battery cable, Zendure, SolarFlow, solar energy, SolarFlow 800",
+     "meta_title": "Zendure SolarFlow Battery Cable – 3 m",
+     "name": "Zendure SolarFlow Battery Cable – 3 m",
+     "short_description": "Zendure SolarFlow battery cable, 3 m, connecting batteries to the SolarFlow 800 inverter, with self-locking connectors and an audible click confirming a firm connection."
+    },
+    "fr": {
+     "description": "Câble de batterie Zendure SolarFlow de 3 m, pour relier vos batteries à votre onduleur SolarFlow 800. Ses connecteurs sont conçus pour se verrouiller automatiquement, et un clic audible confirme que le câble est solidement fixé à vos batteries. Une solution pratique pour installer votre système d’énergie solaire domestique en toute confiance.",
+     "meta_description": "Câble de batterie Zendure SolarFlow 3 m pour onduleur SolarFlow 800, connecteurs à verrouillage automatique et clic audible.",
+     "meta_keywords": "câble de batterie, Zendure, SolarFlow, énergie solaire, SolarFlow 800",
+     "meta_title": "Câble de batterie Zendure SolarFlow – 3 m",
+     "name": "Câble de batterie Zendure SolarFlow – 3 m",
+     "short_description": "Câble de batterie Zendure SolarFlow de 3 m pour relier vos batteries à l’onduleur SolarFlow 800, avec des connecteurs à verrouillage automatique et un clic audible confirmant la fixation."
+    }
+   },
+   "sku": "bricolya-161616"
+  },
+  {
+   "bricolya_id": 161617,
+   "locales": {
+    "ar": {
+     "description": "كابل بطارية Zendure SolarFlow بطول 5 أمتار، يربط البطاريات بمحول SolarFlow 800. موصلاته مصممة لتقفل تلقائياً، ونقرة مسموعة تؤكد أن الكابل مثبت بإحكام في البطاريات. الطول الإضافي يمنح مرونة أكبر في وضع البطاريات والمحول.",
+     "meta_description": "كابل بطارية Zendure SolarFlow بطول 5 أمتار لمحول SolarFlow 800، بموصلات تقفل تلقائياً ونقرة تأكيد مسموعة.",
+     "meta_keywords": "كابل بطارية, Zendure, SolarFlow, طاقة شمسية, SolarFlow 800",
+     "meta_title": "كابل بطارية Zendure SolarFlow – 5 أمتار",
+     "name": "كابل بطارية Zendure SolarFlow – 5 أمتار",
+     "short_description": "كابل بطارية Zendure SolarFlow بطول 5 أمتار يربط البطاريات بمحول SolarFlow 800، بموصلات تقفل تلقائياً ونقرة مسموعة تؤكد التثبيت المحكم."
+    },
+    "en": {
+     "description": "Zendure SolarFlow battery cable, 5 m long, connecting your batteries to the SolarFlow 800 inverter. Its connectors are designed to lock automatically, and an audible click confirms the cable is firmly attached to your batteries. The extra length gives more flexibility in positioning the batteries and the inverter.",
+     "meta_description": "Zendure SolarFlow battery cable, 5 m, for the SolarFlow 800 inverter, with self-locking connectors and an audible click.",
+     "meta_keywords": "battery cable, Zendure, SolarFlow, solar energy, SolarFlow 800",
+     "meta_title": "Zendure SolarFlow Battery Cable – 5 m",
+     "name": "Zendure SolarFlow Battery Cable – 5 m",
+     "short_description": "Zendure SolarFlow battery cable, 5 m, connecting batteries to the SolarFlow 800 inverter, with self-locking connectors and an audible click confirming a firm connection."
+    },
+    "fr": {
+     "description": "Câble de batterie Zendure SolarFlow de 5 m, pour relier vos batteries à votre onduleur SolarFlow 800. Ses connecteurs sont conçus pour se verrouiller automatiquement, et un clic audible confirme que le câble est solidement fixé à vos batteries. La longueur supplémentaire offre plus de souplesse pour placer les batteries et l’onduleur.",
+     "meta_description": "Câble de batterie Zendure SolarFlow 5 m pour onduleur SolarFlow 800, connecteurs à verrouillage automatique et clic audible.",
+     "meta_keywords": "câble de batterie, Zendure, SolarFlow, énergie solaire, SolarFlow 800",
+     "meta_title": "Câble de batterie Zendure SolarFlow – 5 m",
+     "name": "Câble de batterie Zendure SolarFlow – 5 m",
+     "short_description": "Câble de batterie Zendure SolarFlow de 5 m pour relier vos batteries à l’onduleur SolarFlow 800, avec des connecteurs à verrouillage automatique et un clic audible confirmant la fixation."
+    }
+   },
+   "sku": "bricolya-161617"
+  },
+  {
+   "bricolya_id": 161646,
+   "locales": {
+    "ar": {
+     "description": "نظام SolarFlow 2400 AC حل ذكي لتخزين الطاقة المنزلية: نهاراً يغذي المنزل بالطاقة الشمسية ويخزن الفائض في البطارية، ومساءً تعيد البطارية الطاقة إلى المنزل عبر النظام، ما يقلل الاعتماد على الشبكة. نظام تخزين منزلي ثلاثي الأطوار بسعة بطارية تتكيف مع الحاجة، وبطارية 48 فولط تقلل فقدان الطاقة مقارنة بنظام 16 فولط، حسب المصدر. يوفر حتى 2400 واط كطاقة احتياطية خارج الشبكة للأجهزة الأساسية عند انقطاع الكهرباء. نظام إدارة الطاقة HEMS، المدعوم بالذكاء الاصطناعي مع نظام Zen+ OS، يتعلم عادات الاستهلاك ويتكيف معها. الكفاءة والتوفير المذكوران في المصدر مبنيان على اختبارات مختبر Zendure، والنتائج الفعلية قد تختلف. ملاحظة المصدر: إذا تجاوزت القدرة المستخدمة 2400 واط أو تجاوزت سعة جهاز واحد 15 كيلوواط ساعة، استشر كهربائياً مؤهلاً.",
+     "meta_description": "نظام SolarFlow 2400 AC لتخزين الطاقة الشمسية المنزلية، بطارية 48 فولط وطاقة احتياطية 2400 واط وإدارة ذكية HEMS.",
+     "meta_keywords": "SolarFlow 2400 AC, Zendure, تخزين طاقة, طاقة شمسية, بطارية منزلية",
+     "meta_title": "Zendure SolarFlow 2400 AC – نظام تخزين الطاقة المنزلية",
+     "name": "Zendure SolarFlow 2400 AC – نظام تخزين الطاقة المنزلية",
+     "short_description": "نظام SolarFlow 2400 AC لتخزين الطاقة الشمسية المنزلية: يخزن فائض النهار ويعيد الطاقة مساءً، ببطارية 48 فولط وطاقة احتياطية 2400 واط وإدارة ذكية HEMS."
+    },
+    "en": {
+     "description": "The SolarFlow 2400 AC is a smart home energy storage solution: during the day it powers your home with solar energy and stores the surplus in the battery, and in the evening the battery supplies energy back to your home through the system, reducing dependence on the grid. It is a three-phase home storage system with battery capacity adapted to your needs, and a 48 V battery that reduces energy losses compared with a 16 V system, according to the source. It provides up to 2400 W of off-grid backup power for essential appliances during an outage. The AI-driven HEMS energy management system, with Zen+ OS, learns your consumption habits and adapts to them. The efficiency and savings figures in the source are based on Zendure laboratory tests, and actual results may vary. Source note: if the power used exceeds 2400 W, or the capacity of a single appliance exceeds 15 kWh, consult a qualified electrician.",
+     "meta_description": "SolarFlow 2400 AC home solar energy storage system, 48 V battery, 2400 W backup power and smart HEMS management.",
+     "meta_keywords": "SolarFlow 2400 AC, Zendure, energy storage, solar energy, home battery",
+     "meta_title": "Zendure SolarFlow 2400 AC – Home Energy Storage System",
+     "name": "Zendure SolarFlow 2400 AC – Home Energy Storage System",
+     "short_description": "SolarFlow 2400 AC home solar energy storage: stores daytime surplus and returns energy in the evening, with a 48 V battery, 2400 W backup power and smart HEMS management."
+    },
+    "fr": {
+     "description": "Le SolarFlow 2400 AC est une solution intelligente de stockage d’énergie domestique : le jour, il alimente votre maison en énergie solaire et stocke l’excédent dans la batterie ; le soir, la batterie fournit de l’énergie à votre maison via le système, ce qui réduit votre dépendance au réseau. Il s’agit d’un système de stockage domestique triphasé, avec une capacité de batterie adaptée à vos besoins, et une batterie 48 V qui réduit les pertes d’énergie par rapport à un système 16 V, selon la source. Il offre jusqu’à 2 400 W de secours hors réseau pour vos appareils essentiels en cas de panne. Le système de gestion énergétique HEMS, piloté par l’IA avec Zen+ OS, apprend vos habitudes de consommation et s’y adapte. Les chiffres d’efficacité et d’économies indiqués dans la source reposent sur des tests en laboratoire de Zendure, et les résultats réels peuvent varier. Note de la source : si la puissance utilisée dépasse 2 400 W ou si la capacité d’un appareil individuel dépasse 15 kWh, consultez un électricien qualifié.",
+     "meta_description": "SolarFlow 2400 AC, stockage d’énergie solaire domestique, batterie 48 V, secours 2 400 W et gestion intelligente HEMS.",
+     "meta_keywords": "SolarFlow 2400 AC, Zendure, stockage énergie, énergie solaire, batterie domestique",
+     "meta_title": "Zendure SolarFlow 2400 AC – Stockage d’énergie domestique",
+     "name": "Zendure SolarFlow 2400 AC – Stockage d’énergie domestique",
+     "short_description": "SolarFlow 2400 AC, stockage d’énergie solaire domestique : il stocke l’excédent du jour et restitue l’énergie le soir, avec une batterie 48 V, un secours de 2 400 W et une gestion intelligente HEMS."
+    }
+   },
+   "sku": "bricolya-161646"
+  },
+  {
+   "bricolya_id": 161668,
+   "locales": {
+    "ar": {
+     "description": "مجموعة SolarFlow 800: محول شمسي 800 واط مع بطارية AB1000S واحدة وكابل 0.7 متر وجهاز Shelly. حل plug-and-play لإنتاج وتخزين الكهرباء الشمسية، مناسب للمالكين والمستأجرين، في الشرفة أو على السطح أو الواجهة. المحول الهجين من الجيل الجديد يولد، حسب المصدر، حتى 50 في المئة طاقة إضافية مقارنة بالأنظمة التقليدية، بفضل نظام التيار المتناوب ثنائي الاتجاه الذي يدير الإنتاج والتخزين والاستهلاك الذاتي. منظم MPPT بقدرة 1200 واط (2 × 600 واط) وعتبة تشغيل منخفضة 14 فولط تلتقط طاقة إضافية من الفجر حتى الغسق، حتى في الطقس الغائم. مع بطاريات Zendure 48 فولط، يقل فقدان الطاقة بنسبة 25 في المئة مقارنة ببطاريات 16 فولط. حسب التركيب والاستهلاك، قد يصل التوفير إلى 1100 كغ من ثاني أكسيد الكربون في السنة.",
+     "meta_description": "مجموعة SolarFlow 800: محول 800 واط مع بطارية AB1000S وكابل 0.7 متر وShelly، لإنتاج وتخزين الطاقة الشمسية.",
+     "meta_keywords": "SolarFlow 800, Zendure, محول شمسي, بطارية AB1000S, طاقة شمسية",
+     "meta_title": "مجموعة SolarFlow 800 واط + بطارية AB1000S + كابل + Shelly",
+     "name": "محول SolarFlow 800 واط + بطارية AB1000S + كابل 0.7 م + Shelly",
+     "short_description": "مجموعة SolarFlow 800 لإنتاج وتخزين الطاقة الشمسية: محول 800 واط مع بطارية AB1000S وكابل 0.7 متر وShelly، للشرفة أو السطح أو الواجهة."
+    },
+    "en": {
+     "description": "SolarFlow 800 kit: 800 W inverter with one AB1000S battery, a 0.7 m cable and a Shelly device. A plug-and-play solution for producing and storing your own solar electricity, suitable for owners and tenants, on a balcony, roof or facade. The new-generation hybrid micro-inverter generates, according to the source, up to 50 per cent more power than conventional systems, thanks to a bidirectional AC system that manages production, storage and self-consumption. A 1200 W MPPT controller (2 x 600 W) and a low 14 V start-up threshold capture extra energy from dawn to dusk, even in cloudy weather. With Zendure 48 V batteries, energy losses are 25 per cent lower than with 16 V batteries. Depending on your installation and consumption, savings can reach up to 1100 kg of CO2 per year.",
+     "meta_description": "SolarFlow 800 kit: 800 W inverter with AB1000S battery, 0.7 m cable and Shelly, for producing and storing solar energy.",
+     "meta_keywords": "SolarFlow 800, Zendure, solar inverter, AB1000S battery, solar energy",
+     "meta_title": "SolarFlow 800 W Kit + AB1000S Battery + Cable + Shelly",
+     "name": "SolarFlow 800 W Inverter + AB1000S Battery + 0.7 m Cable + Shelly",
+     "short_description": "SolarFlow 800 solar energy kit: 800 W inverter with AB1000S battery, 0.7 m cable and Shelly, for balcony, roof or facade."
+    },
+    "fr": {
+     "description": "Kit SolarFlow 800 : onduleur 800 W avec une batterie AB1000S, un câble de 0,7 m et un appareil Shelly. Une solution plug-and-play pour produire et stocker votre propre électricité solaire, adaptée aux propriétaires comme aux locataires, sur un balcon, une toiture ou une façade. Le micro-onduleur hybride de nouvelle génération génère, selon la source, jusqu’à 50 pour cent de puissance en plus que les systèmes conventionnels, grâce à un système AC bidirectionnel qui gère production, stockage et autoconsommation. Un régulateur MPPT de 1 200 W (2 × 600 W) et un seuil de démarrage bas de 14 V captent de l’énergie supplémentaire de l’aube au crépuscule, même par temps couvert. Avec les batteries Zendure 48 V, les pertes d’énergie sont réduites de 25 pour cent par rapport aux batteries 16 V. Selon votre installation et votre consommation, les économies peuvent atteindre jusqu’à 1 100 kg de CO2 par an.",
+     "meta_description": "Kit SolarFlow 800 : onduleur 800 W avec batterie AB1000S, câble 0,7 m et Shelly, pour produire et stocker l’énergie solaire.",
+     "meta_keywords": "SolarFlow 800, Zendure, onduleur solaire, batterie AB1000S, énergie solaire",
+     "meta_title": "Kit SolarFlow 800 W + batterie AB1000S + câble + Shelly",
+     "name": "Onduleur SolarFlow 800 W + batterie AB1000S + câble 0,7 m + Shelly",
+     "short_description": "Kit SolarFlow 800 pour produire et stocker l’énergie solaire : onduleur 800 W avec batterie AB1000S, câble de 0,7 m et Shelly, pour balcon, toiture ou façade."
+    }
+   },
+   "sku": "bricolya-161668"
+  },
+  {
+   "bricolya_id": 162170,
+   "locales": {
+    "ar": {
+     "description": "رشاش يعمل بالبطارية INGCO HSPP3701 بسعة 1 لتر وبطارية ليثيوم مدمجة 4 فولط، يرش باستمرار دون ضخ يدوي. ضغط العمل 1.4 بار، واستقلالية تصل إلى 90 دقيقة، وفوهة قابلة للتعديل بين الرذاذ الناعم والرش المباشر، وشحن عبر USB، ووزن حوالي 0.4 كغ. تصميم مدمج وخفيف ومريح، للاستعمال بيد واحدة، مثالي للنباتات الداخلية والزهور والشرفات والحدائق الصغيرة، ولرش الأسمدة السائلة ومنتجات العناية بالنباتات وتنظيف الأسطح.",
+     "meta_description": "رشاش بطارية INGCO HSPP3701 سعة 1 لتر وبطارية 4 فولط، استقلالية حتى 90 دقيقة وفوهة قابلة للتعديل وشحن USB.",
+     "meta_keywords": "رشاش, INGCO, HSPP3701, حديقة, نباتات, بطارية",
+     "meta_title": "رشاش بطارية INGCO HSPP3701 – 4 فولط، 1 لتر",
+     "name": "رشاش بطارية INGCO HSPP3701 – 4 فولط، 1 لتر",
+     "short_description": "رشاش بطارية INGCO HSPP3701 بسعة 1 لتر وبطارية ليثيوم 4 فولط، يرش دون ضخ يدوي، باستقلالية حتى 90 دقيقة وفوهة قابلة للتعديل وشحن USB."
+    },
+    "en": {
+     "description": "INGCO HSPP3701 battery sprayer with a 1 L tank and a built-in 4 V lithium battery, spraying continuously without manual pumping. Working pressure 1.4 bar, autonomy up to 90 minutes, adjustable nozzle switching between fine mist and direct jet, USB charging, and a weight of about 0.4 kg. Compact, light and ergonomic, for one-handed use, ideal for indoor plants, flowers, balconies and small gardens, and for applying liquid fertiliser, plant care products and cleaning surfaces.",
+     "meta_description": "INGCO HSPP3701 battery sprayer, 1 L, 4 V battery, up to 90 minutes autonomy, adjustable nozzle and USB charging.",
+     "meta_keywords": "sprayer, INGCO, HSPP3701, garden, plants, battery",
+     "meta_title": "INGCO HSPP3701 Battery Sprayer – 4 V, 1 L",
+     "name": "INGCO HSPP3701 Battery Sprayer – 4 V, 1 L",
+     "short_description": "INGCO HSPP3701 battery sprayer, 1 L tank with built-in 4 V lithium battery, spraying without manual pumping, up to 90 minutes autonomy, adjustable nozzle and USB charging."
+    },
+    "fr": {
+     "description": "Pulvérisateur à batterie INGCO HSPP3701 avec un réservoir de 1 L et une batterie lithium intégrée de 4 V, pour une pulvérisation continue sans pompage manuel. Pression de travail de 1,4 bar, autonomie jusqu’à 90 minutes, buse réglable passant d’une fine brume à un jet direct, recharge USB et poids d’environ 0,4 kg. Compact, léger et ergonomique, utilisable d’une seule main, il est idéal pour les plantes d’intérieur, les fleurs, les balcons et les petits jardins, ainsi que pour l’application d’engrais liquides, de produits d’entretien des plantes et le nettoyage des surfaces.",
+     "meta_description": "Pulvérisateur à batterie INGCO HSPP3701, 1 L, batterie 4 V, autonomie jusqu’à 90 minutes, buse réglable et recharge USB.",
+     "meta_keywords": "pulvérisateur, INGCO, HSPP3701, jardin, plantes, batterie",
+     "meta_title": "Pulvérisateur à batterie INGCO HSPP3701 – 4 V, 1 L",
+     "name": "Pulvérisateur à batterie INGCO HSPP3701 – 4 V, 1 L",
+     "short_description": "Pulvérisateur à batterie INGCO HSPP3701, réservoir de 1 L et batterie lithium 4 V, pulvérisation sans pompage manuel, autonomie jusqu’à 90 minutes, buse réglable et recharge USB."
+    }
+   },
+   "sku": "bricolya-162170"
+  },
+  {
+   "bricolya_id": 162703,
+   "locales": {
+    "ar": {
+     "description": "بكرة خرطوم يدوية جدارية بطول 25 متراً وقطر 11 مم، للتركيب على الأرض أو على الجدار. حل عملي لتخزين الخرطوم وتنظيمه في الحديقة أو الورشة، ويبقيه جاهزاً للاستعمال ومحمياً من التشابك. المصدر لا يذكر حماية ضد التجمد لهذا النموذج.",
+     "meta_description": "بكرة خرطوم يدوية جدارية 25 متراً، قطر 11 مم، للتركيب على الأرض أو على الجدار.",
+     "meta_keywords": "بكرة خرطوم, جدارية, حديقة, خرطوم, 25 متر",
+     "meta_title": "بكرة خرطوم يدوية جدارية – 25 متر",
+     "name": "بكرة خرطوم يدوية جدارية – 25 متر، للأرض أو الجدار",
+     "short_description": "بكرة خرطوم يدوية جدارية بطول 25 متراً وقطر 11 مم، للتركيب على الأرض أو على الجدار، لتخزين الخرطوم وتنظيمه."
+    },
+    "en": {
+     "description": "Manual wall hose reel with a 25 m hose, 11 mm diameter, for floor or wall installation. A practical solution for storing and organising the hose in the garden or workshop, keeping it ready to use and protected from tangling. The source does not mention frost protection for this model.",
+     "meta_description": "Manual wall hose reel, 25 m, 11 mm diameter, for floor or wall installation.",
+     "meta_keywords": "hose reel, wall-mounted, garden, hose, 25 m",
+     "meta_title": "Manual Wall Hose Reel – 25 m",
+     "name": "Manual Wall Hose Reel – 25 m, Floor or Wall Installation",
+     "short_description": "Manual wall hose reel, 25 m hose with 11 mm diameter, for floor or wall installation, for tidy hose storage."
+    },
+    "fr": {
+     "description": "Dévidoir manuel mural avec un tuyau de 25 m et un diamètre de 11 mm, pour une installation au sol ou au mur. Une solution pratique pour ranger et organiser le tuyau au jardin ou à l’atelier, en le gardant prêt à l’emploi et protégé des enchevêtrements. La source ne mentionne pas de protection contre le gel pour ce modèle.",
+     "meta_description": "Dévidoir manuel mural, tuyau 25 m, diamètre 11 mm, installation au sol ou au mur.",
+     "meta_keywords": "dévidoir, mural, jardin, tuyau, 25 m",
+     "meta_title": "Dévidoir manuel mural – 25 m",
+     "name": "Dévidoir manuel mural 25 m pour installation au sol ou au mur",
+     "short_description": "Dévidoir manuel mural, tuyau de 25 m et diamètre de 11 mm, pour une installation au sol ou au mur, pour ranger le tuyau proprement."
+    }
+   },
+   "sku": "bricolya-162703"
+  },
+  {
+   "bricolya_id": 162896,
+   "locales": {
+    "ar": {
+     "description": "مقص أغصان تلسكوبي Gardena StarCut Pro L مع منشار، مجموعة كاملة للتقليم في الأعالي دون سلم ودون جهد. مقبض تلسكوبي قابل للتعديل من 175 إلى 400 سم، بمدى إجمالي يصل إلى 6.5 أمتار، وناقل حركة معدني يضاعف قوة القطع حتى 12 مرة، وشفرات PowerCoating ومنشار مرفق بشحذ ثلاثي. يقطع أغصاناً حتى قطر 32 مم، وزاوية القطع قابلة للتعديل حتى 200 درجة من الأرض. المنشار، بشفرة 34 سم، يثبت بنقرة واحدة ويستعمل أيضاً بشكل مستقل كمنشار يدوي. صنع في ألمانيا، مع ضمان تجاري 25 سنة حسب المصدر.",
+     "meta_description": "مقص أغصان تلسكوبي Gardena StarCut Pro L مع منشار، مدى حتى 6.5 أمتار وقطع حتى 32 مم وقوة مضاعفة 12 مرة.",
+     "meta_keywords": "مقص أغصان, Gardena, StarCut Pro, تلسكوبي, تقليم, منشار",
+     "meta_title": "مقص أغصان تلسكوبي Gardena StarCut Pro L + منشار",
+     "name": "مقص أغصان تلسكوبي Gardena StarCut Pro L + منشار",
+     "short_description": "مقص أغصان تلسكوبي Gardena StarCut Pro L مع منشار، للتقليم في الأعالي دون سلم، بمدى حتى 6.5 أمتار وقطع حتى 32 مم."
+    },
+    "en": {
+     "description": "Gardena StarCut Pro L telescopic lopper with saw, a complete kit for pruning high branches without a ladder and without effort. Telescopic handle adjustable from 175 to 400 cm, with a total reach of up to 6.5 m, a metal gear transmission multiplying cutting power by 12, PowerCoating blades and an included triple-sharpened saw. It cuts branches up to 32 mm in diameter, and the cutting angle adjusts up to 200 degrees from the ground. The saw, with a 34 cm blade, clicks on in one step and can also be used on its own as a hand saw. Made in Germany, with a 25-year commercial warranty according to the source.",
+     "meta_description": "Gardena StarCut Pro L telescopic lopper with saw, reach up to 6.5 m, cuts up to 32 mm, power multiplied by 12.",
+     "meta_keywords": "lopper, Gardena, StarCut Pro, telescopic, pruning, saw",
+     "meta_title": "Gardena StarCut Pro L Telescopic Lopper + Saw",
+     "name": "Gardena StarCut Pro L Telescopic Lopper + Saw",
+     "short_description": "Gardena StarCut Pro L telescopic lopper with saw, for high pruning without a ladder, reach up to 6.5 m and cuts up to 32 mm."
+    },
+    "fr": {
+     "description": "Coupe-branches télescopique GARDENA StarCut Pro L avec scie, le kit complet pour élaguer en hauteur sans échelle et sans effort. Manche télescopique réglable de 175 à 400 cm, avec une portée totale allant jusqu’à 6,5 m, une transmission métallique démultipliant la puissance de coupe par 12, des lames PowerCoating et une scie incluse à triple affûtage. Il coupe des branches jusqu’à 32 mm de diamètre, et l’angle de coupe est réglable jusqu’à 200 degrés depuis le sol. La scie, avec une lame de 34 cm, se fixe en un clic et s’utilise aussi seule comme scie manuelle. Fabriqué en Allemagne, avec une garantie commerciale de 25 ans selon la source.",
+     "meta_description": "Coupe-branches télescopique GARDENA StarCut Pro L avec scie, portée jusqu’à 6,5 m, coupe jusqu’à 32 mm, puissance multipliée par 12.",
+     "meta_keywords": "coupe-branches, Gardena, StarCut Pro, télescopique, élagage, scie",
+     "meta_title": "Coupe-branches télescopique GARDENA StarCut Pro L + scie",
+     "name": "Coupe-branches télescopique StarCut Pro L + scie Gardena",
+     "short_description": "Coupe-branches télescopique GARDENA StarCut Pro L avec scie, pour élaguer en hauteur sans échelle, portée jusqu’à 6,5 m et coupe jusqu’à 32 mm."
+    }
+   },
+   "sku": "bricolya-162896"
+  },
+  {
+   "bricolya_id": 163658,
+   "locales": {
+    "ar": {
+     "description": "ليزر خطوط Bosch Professional GLL 12V-100-33 CG بثلاثة خطوط خضراء 360 درجة: خط أفقي وخطان عموديان، لضبط المستوى الأفقي والعمودي في نفس الوقت من موضع واحد. دقة زائد أو ناقص 0.3 مم/م، ومدى 30 متراً (حتى 100 متر مع خلية الاستقبال)، والخطوط الخضراء أوضح حتى 4 مرات من الليزر الأحمر التقليدي. حماية IP65 وهيكل مطاطي مقاوم لظروف الورشة، وتسوية تلقائية زائد أو ناقص 4 درجات في 4 ثوانٍ، وتحكم عن بعد عبر تطبيق Levelling Remote. تغذية مزدوجة: بطارية ليثيوم-أيون 12 فولط أو بطاريات AA.",
+     "meta_description": "ليزر خطوط Bosch GLL 12V-100-33 CG بثلاثة خطوط خضراء 360 درجة، دقة 0.3 مم/م ومدى حتى 100 متر مع الخلية وحماية IP65.",
+     "meta_keywords": "ليزر, Bosch, GLL 12V-100-33 CG, مستوى ليزر, خطوط خضراء",
+     "meta_title": "مستوى ليزر Bosch GLL 12V-100-33 CG – 3 × 360 درجة",
+     "name": "مستوى ليزر Bosch GLL 12V-100-33 CG",
+     "short_description": "ليزر خطوط Bosch GLL 12V-100-33 CG بثلاثة خطوط خضراء 360 درجة، دقة 0.3 مم/م ومدى 30 متراً (حتى 100 متر مع الخلية) وحماية IP65."
+    },
+    "en": {
+     "description": "Bosch Professional GLL 12V-100-33 CG line laser with three green 360-degree lines: one horizontal and two vertical, for simultaneous horizontal and vertical levelling from a single position. Accuracy plus or minus 0.3 mm per m, range 30 m (up to 100 m with a receiver cell), and green lines up to 4 times more visible than classic red lasers. IP65 protection and a rubber-reinforced housing built for site conditions, automatic levelling of plus or minus 4 degrees in 4 seconds, and remote control via the Levelling Remote app. Dual power: 12 V lithium-ion battery or AA batteries.",
+     "meta_description": "Bosch GLL 12V-100-33 CG line laser, three green 360-degree lines, 0.3 mm per m accuracy, range up to 100 m with receiver, IP65.",
+     "meta_keywords": "laser, Bosch, GLL 12V-100-33 CG, line laser, green lines",
+     "meta_title": "Bosch GLL 12V-100-33 CG Laser Level – 3 x 360 Degrees",
+     "name": "Bosch GLL 12V-100-33 CG Laser Level",
+     "short_description": "Bosch GLL 12V-100-33 CG line laser with three green 360-degree lines, 0.3 mm per m accuracy, 30 m range (up to 100 m with receiver) and IP65 protection."
+    },
+    "fr": {
+     "description": "Laser lignes Bosch Professional GLL 12V-100-33 CG avec 3 lignes vertes à 360 degrés : une horizontale et deux verticales, pour réaliser simultanément des mises à niveau horizontales et verticales depuis un seul emplacement. Précision de plus ou moins 0,3 mm par m, portée de 30 m (jusqu’à 100 m avec une cellule de réception), et lignes vertes jusqu’à 4 fois plus visibles que les lasers rouges classiques. Protection IP65 et boîtier renforcé caoutchouc conçu pour les conditions de chantier, mise à niveau automatique de plus ou moins 4 degrés en 4 secondes, et pilotage à distance via l’application Levelling Remote. Double alimentation : batterie lithium-ion 12 V ou piles AA.",
+     "meta_description": "Laser lignes Bosch GLL 12V-100-33 CG, 3 lignes vertes 360 degrés, précision 0,3 mm par m, portée jusqu’à 100 m avec cellule, IP65.",
+     "meta_keywords": "laser, Bosch, GLL 12V-100-33 CG, niveau laser, lignes vertes",
+     "meta_title": "Niveau laser Bosch GLL 12V-100-33 CG – 3 × 360 degrés",
+     "name": "Niveau laser Bosch GLL 12V-100-33 CG",
+     "short_description": "Laser lignes Bosch GLL 12V-100-33 CG avec 3 lignes vertes à 360 degrés, précision de 0,3 mm par m, portée de 30 m (jusqu’à 100 m avec cellule) et protection IP65."
+    }
+   },
+   "sku": "bricolya-163658"
+  },
+  {
+   "bricolya_id": 163662,
+   "locales": {
+    "ar": {
+     "description": "ليزر خطوط Bosch Professional GLL 18V-120-33 CG بثلاثة خطوط خضراء 360 درجة: خط أفقي وخطان عموديان، لضبط المستوى من موضع واحد في القاعات الكبيرة والورشات الخارجية. دقة زائد أو ناقص 0.3 مم/م، ومدى 35 متراً (حتى 120 متراً مع خلية الاستقبال)، والخطوط الخضراء أوضح حتى 4 مرات من الليزر الأحمر. استقلالية حتى 20 ساعة، وتغذية ثلاثية Triple Power: بطارية 18 فولط أو بطارية 12 فولط أو 4 بطاريات قلوية C. حماية IP65، ودعم مغناطيسي مدمج للتثبيت على الأسطح المعدنية، وضبط ميكرومتري للخط العمودي، وأزرار بإضاءة خلفية، وتحكم عبر تطبيق Levelling Remote.",
+     "meta_description": "ليزر خطوط Bosch GLL 18V-120-33 CG بثلاثة خطوط خضراء 360 درجة، مدى حتى 120 متراً مع الخلية واستقلالية حتى 20 ساعة.",
+     "meta_keywords": "ليزر, Bosch, GLL 18V-120-33 CG, مستوى ليزر, خطوط خضراء",
+     "meta_title": "مستوى ليزر Bosch GLL 18V-120-33 CG – 3 × 360 درجة",
+     "name": "مستوى ليزر Bosch GLL 18V-120-33 CG",
+     "short_description": "ليزر خطوط Bosch GLL 18V-120-33 CG بثلاثة خطوط خضراء 360 درجة، دقة 0.3 مم/م ومدى 35 متراً (حتى 120 متراً مع الخلية) واستقلالية حتى 20 ساعة."
+    },
+    "en": {
+     "description": "Bosch Professional GLL 18V-120-33 CG line laser with three green 360-degree lines: one horizontal and two vertical, for levelling from a single position in large halls and outdoor sites. Accuracy plus or minus 0.3 mm per m, range 35 m (up to 120 m with a receiver cell), and green lines up to 4 times more visible than red lasers. Autonomy up to 20 hours, and Triple Power supply: 18 V battery, 12 V battery, or 4 alkaline C batteries. IP65 protection, built-in magnetic support for fixing to metal surfaces, micrometric adjustment of the vertical line, backlit buttons, and control via the Levelling Remote app.",
+     "meta_description": "Bosch GLL 18V-120-33 CG line laser, three green 360-degree lines, range up to 120 m with receiver, autonomy up to 20 hours.",
+     "meta_keywords": "laser, Bosch, GLL 18V-120-33 CG, line laser, green lines",
+     "meta_title": "Bosch GLL 18V-120-33 CG Laser Level – 3 x 360 Degrees",
+     "name": "Bosch GLL 18V-120-33 CG Laser Level",
+     "short_description": "Bosch GLL 18V-120-33 CG line laser with three green 360-degree lines, 0.3 mm per m accuracy, 35 m range (up to 120 m with receiver) and up to 20 hours autonomy."
+    },
+    "fr": {
+     "description": "Laser lignes Bosch Professional GLL 18V-120-33 CG avec 3 lignes vertes à 360 degrés : une horizontale et deux verticales, pour réaliser les mises à niveau depuis un seul emplacement dans les grands halls et sur les chantiers extérieurs. Précision de plus ou moins 0,3 mm par m, portée de 35 m (jusqu’à 120 m avec une cellule de réception), et lignes vertes jusqu’à 4 fois plus visibles que les lasers rouges. Autonomie jusqu’à 20 heures, et alimentation Triple Power : batterie 18 V, batterie 12 V ou 4 piles alcalines C. Protection IP65, support magnétique intégré pour se fixer sur les surfaces métalliques, réglage micrométrique de la ligne verticale, touches rétroéclairées et pilotage via l’application Levelling Remote.",
+     "meta_description": "Laser lignes Bosch GLL 18V-120-33 CG, 3 lignes vertes 360 degrés, portée jusqu’à 120 m avec cellule, autonomie jusqu’à 20 heures.",
+     "meta_keywords": "laser, Bosch, GLL 18V-120-33 CG, niveau laser, lignes vertes",
+     "meta_title": "Niveau laser Bosch GLL 18V-120-33 CG – 3 × 360 degrés",
+     "name": "Niveau laser Bosch GLL 18V-120-33 CG",
+     "short_description": "Laser lignes Bosch GLL 18V-120-33 CG avec 3 lignes vertes à 360 degrés, précision de 0,3 mm par m, portée de 35 m (jusqu’à 120 m avec cellule) et autonomie jusqu’à 20 heures."
+    }
+   },
+   "sku": "bricolya-163662"
+  },
+  {
+   "bricolya_id": 163879,
+   "locales": {
+    "ar": {
+     "description": "مثقاب-مفك لاسلكي INGCO CDLI205062 بمحرك Brushless بدون فحمات وبطارية 20 فولط، للثقب والبراغي المكثفة في الورشة والورشة المتنقلة. عزم أقصى 50 نيوتن متر، وظرف معدني 13 مم، و20+1 وضعية عزم، وسرعتان: 0–500 و0–2000 دورة في الدقيقة، وبطاريتان 2.0 أمبير ساعة مرفقتان. المحرك بدون فحمات يعطي حرارة أقل واحتكاكاً أقل وعمراً أطول واستقلالية أكبر. البطاريات متوافقة مع منصة INGCO SHARE 20V، ولكل بطارية مؤشر شحن LED وحماية من السخونة الزائدة.",
+     "meta_description": "مثقاب-مفك لاسلكي INGCO CDLI205062 بمحرك Brushless 20 فولط وعزم 50 نيوتن متر وبطاريتين 2.0 أمبير ساعة.",
+     "meta_keywords": "مثقاب, INGCO, CDLI205062, Brushless, مفك, 20 فولط",
+     "meta_title": "مثقاب-مفك لاسلكي INGCO CDLI205062 – Brushless 20 فولط، 50 نيوتن متر",
+     "name": "مثقاب-مفك لاسلكي INGCO CDLI205062 – Brushless 20 فولط، 50 نيوتن متر",
+     "short_description": "مثقاب-مفك لاسلكي INGCO CDLI205062 بمحرك Brushless 20 فولط، عزم أقصى 50 نيوتن متر، ظرف معدني 13 مم وبطاريتان 2.0 أمبير ساعة."
+    },
+    "en": {
+     "description": "INGCO CDLI205062 cordless drill driver with a brushless motor and 20 V battery, for intensive drilling and screwing in the workshop and on site. Maximum torque 50 Nm, 13 mm metal chuck, 20 plus 1 torque settings, two speeds: 0 to 500 and 0 to 2000 rpm, and two 2.0 Ah batteries included. The brushless motor produces less heat and less friction, with a longer life and greater autonomy. The batteries are compatible with the INGCO SHARE 20 V platform, and each battery has an LED charge indicator and overheating protection.",
+     "meta_description": "INGCO CDLI205062 cordless drill driver, brushless 20 V, 50 Nm torque, two 2.0 Ah batteries included.",
+     "meta_keywords": "drill driver, INGCO, CDLI205062, brushless, screwdriver, 20 V",
+     "meta_title": "INGCO CDLI205062 Cordless Drill Driver – Brushless 20 V, 50 Nm",
+     "name": "INGCO CDLI205062 Cordless Drill Driver – Brushless 20 V, 50 Nm",
+     "short_description": "INGCO CDLI205062 cordless drill driver, brushless 20 V, maximum torque 50 Nm, 13 mm metal chuck and two 2.0 Ah batteries."
+    },
+    "fr": {
+     "description": "Perceuse-visseuse sans fil INGCO CDLI205062 avec moteur Brushless et batterie 20 V, pour les travaux de perçage et de vissage intensifs, en atelier comme sur chantier. Couple maximal de 50 Nm, mandrin métal de 13 mm, 20+1 positions de couple, 2 vitesses : 0 à 500 et 0 à 2 000 tr/min, et 2 batteries 2,0 Ah incluses. Le moteur sans balais génère moins de chaleur et moins de friction, avec une durée de vie plus longue et une autonomie accrue. Les batteries sont compatibles avec la plateforme INGCO SHARE 20 V, et chaque batterie dispose d’un indicateur de charge LED et d’une protection contre la surchauffe.",
+     "meta_description": "Perceuse-visseuse sans fil INGCO CDLI205062, Brushless 20 V, couple 50 Nm, 2 batteries 2,0 Ah incluses.",
+     "meta_keywords": "perceuse-visseuse, INGCO, CDLI205062, Brushless, visseuse, 20 V",
+     "meta_title": "Perceuse-visseuse sans fil INGCO CDLI205062 – Brushless 20 V, 50 Nm",
+     "name": "Perceuse-visseuse sans fil INGCO CDLI205062 – Brushless 20 V, 50 Nm",
+     "short_description": "Perceuse-visseuse sans fil INGCO CDLI205062, moteur Brushless 20 V, couple maximal de 50 Nm, mandrin métal de 13 mm et 2 batteries 2,0 Ah."
+    }
+   },
+   "sku": "bricolya-163879"
+  },
+  {
+   "bricolya_id": 164034,
+   "locales": {
+    "ar": {
+     "description": "طقم لاسلكي مدمج INGCO CKLI202598 يجمع ثلاثة من أكثر الأدوات الكهربائية استعمالاً في الورش في حقيبة متينة واحدة، على منصة INGCO P20S 20 فولط. يشمل مثقاب-مفك طرقي Brushless بعزم 66 نيوتن متر وظرف 13 مم، وجلاخة زاوية Brushless بقطر 115 مم وخيط M14، ومطرقة ثاقبة SDS Plus Brushless بقوة 2.5 جول وسعة خرسانة 26 مم. يأتي مع بطاريتين ليثيوم-أيون 4.0 أمبير ساعة وشاحن سريع 4 أمبير، في حقيبة صلبة عالية المقاومة. مثالي لأعمال البناء والصيانة والتجديد، وقطع المعدن والبلاط وثقب الخرسانة والفولاذ والخشب.",
+     "meta_description": "طقم لاسلكي INGCO CKLI202598 بثلاث أدوات Brushless 20 فولط، بطاريتين 4.0 أمبير ساعة وشاحن سريع 4 أمبير.",
+     "meta_keywords": "طقم أدوات, INGCO, CKLI202598, مثقاب, جلاخة, مطرقة ثاقبة",
+     "meta_title": "طقم لاسلكي مدمج INGCO CKLI202598 – 3 أدوات Brushless 20 فولط",
+     "name": "طقم لاسلكي مدمج INGCO CKLI202598 – 3 أدوات Brushless 20 فولط",
+     "short_description": "طقم لاسلكي INGCO CKLI202598 بثلاث أدوات Brushless 20 فولط: مثقاب-مفك 66 نيوتن متر، جلاخة 115 مم، ومطرقة ثاقبة SDS Plus 2.5 جول، مع بطاريتين 4.0 أمبير ساعة وشاحن سريع."
+    },
+    "en": {
+     "description": "INGCO CKLI202598 cordless combo kit bringing together three of the most used power tools on site in a single robust case, on the INGCO P20S 20 V platform. It includes a brushless percussion drill driver with 66 Nm torque and a 13 mm chuck, a brushless angle grinder 115 mm with M14 thread, and a brushless SDS Plus rotary hammer with 2.5 J impact energy and 26 mm concrete capacity. Supplied with two 4.0 Ah lithium-ion batteries and a 4 A fast charger, in a high-resistance rigid case. Ideal for construction, maintenance and renovation work, cutting metal and tiles and drilling concrete, steel and wood.",
+     "meta_description": "INGCO CKLI202598 cordless combo kit, three brushless 20 V tools, two 4.0 Ah batteries and 4 A fast charger.",
+     "meta_keywords": "combo kit, INGCO, CKLI202598, drill, grinder, rotary hammer",
+     "meta_title": "INGCO CKLI202598 Cordless Combo Kit – 3 Brushless 20 V Tools",
+     "name": "INGCO CKLI202598 Cordless Combo Kit – 3 Brushless 20 V Tools",
+     "short_description": "INGCO CKLI202598 cordless combo kit with three brushless 20 V tools: 66 Nm drill driver, 115 mm grinder and 2.5 J SDS Plus rotary hammer, with two 4.0 Ah batteries and fast charger."
+    },
+    "fr": {
+     "description": "Kit combiné sans fil INGCO CKLI202598 réunissant trois des outils électroportatifs les plus utilisés sur les chantiers dans une seule mallette robuste, sur la plateforme INGCO P20S 20 V. Il comprend une perceuse-visseuse à percussion Brushless de 66 Nm avec mandrin de 13 mm, une meuleuse d’angle Brushless de 115 mm avec filetage M14, et un marteau perforateur SDS Plus Brushless de 2,5 J avec une capacité béton de 26 mm. Livré avec 2 batteries lithium-ion de 4,0 Ah et un chargeur rapide de 4 A, dans une mallette rigide haute résistance. Idéal pour les travaux de construction, de maintenance et de rénovation, la découpe du métal et du carrelage, et le perçage du béton, de l’acier et du bois.",
+     "meta_description": "Kit combiné sans fil INGCO CKLI202598, 3 outils Brushless 20 V, 2 batteries 4,0 Ah et chargeur rapide 4 A.",
+     "meta_keywords": "kit combiné, INGCO, CKLI202598, perceuse, meuleuse, perforateur",
+     "meta_title": "Kit combiné sans fil INGCO CKLI202598 – 3 outils Brushless 20 V",
+     "name": "Kit combiné sans fil INGCO CKLI202598",
+     "short_description": "Kit combiné sans fil INGCO CKLI202598 avec 3 outils Brushless 20 V : perceuse-visseuse 66 Nm, meuleuse 115 mm et perforateur SDS Plus 2,5 J, avec 2 batteries 4,0 Ah et chargeur rapide."
+    }
+   },
+   "sku": "bricolya-164034"
+  },
+  {
+   "bricolya_id": 164055,
+   "locales": {
+    "ar": {
+     "description": "مطرقة ثاقبة لاسلكية JADEVER JDLM1528 بمحرك Brushless 20 فولط وظرف SDS Plus، لأعمال الثقب والتكسير المكثفة في الخرسانة والطوب والحجر. طاقة ضرب 4.5 جول، وسرعة حتى 930 دورة في الدقيقة، وتردد ضرب حتى 4400 ضربة في الدقيقة. سعة الخرسانة 28 مم، والفولاذ 13 مم، والخشب 40 مم، والوزن حوالي 4 كغ. تغيير سريع للريش والأزاميل دون أدوات. البطارية والشاحن يباعان بشكل منفصل. تشمل المجموعة 3 ريش SDS Plus (8 و10 و12 مم) وأزميلاً وأنبوب شحم ومفتاح خدمة.",
+     "meta_description": "مطرقة ثاقبة لاسلكية JADEVER JDLM1528 بمحرك Brushless 20 فولط وطاقة ضرب 4.5 جول، بدون بطارية وبدون شاحن.",
+     "meta_keywords": "مطرقة ثاقبة, JADEVER, JDLM1528, Brushless, SDS Plus, خرسانة",
+     "meta_title": "مطرقة ثاقبة لاسلكية JADEVER JDLM1528 – Brushless 20 فولط، 28 مم",
+     "name": "مطرقة ثاقبة لاسلكية JADEVER JDLM1528 – Brushless 20 فولط، 28 مم، بدون بطارية وبدون شاحن",
+     "short_description": "مطرقة ثاقبة لاسلكية JADEVER JDLM1528 بمحرك Brushless 20 فولط وطاقة ضرب 4.5 جول وظرف SDS Plus، للخرسانة حتى 28 مم، بدون بطارية وبدون شاحن."
+    },
+    "en": {
+     "description": "JADEVER JDLM1528 cordless rotary hammer with a brushless 20 V motor and SDS Plus chuck, for intensive drilling and chiselling in concrete, brick and stone. Impact energy 4.5 J, speed up to 930 rpm, and impact rate up to 4400 blows per minute. Concrete capacity 28 mm, steel 13 mm, wood 40 mm, and weight about 4 kg. Quick tool-free change of drill bits and chisels. Battery and charger sold separately. The kit includes 3 SDS Plus drill bits (8, 10 and 12 mm), a chisel, a grease tube and a service key.",
+     "meta_description": "JADEVER JDLM1528 cordless rotary hammer, brushless 20 V, 4.5 J impact energy, battery and charger not included.",
+     "meta_keywords": "rotary hammer, JADEVER, JDLM1528, brushless, SDS Plus, concrete",
+     "meta_title": "JADEVER JDLM1528 Cordless Rotary Hammer – Brushless 20 V, 28 mm",
+     "name": "JADEVER JDLM1528 Cordless Rotary Hammer – Brushless 20 V, 28 mm, Without Battery and Charger",
+     "short_description": "JADEVER JDLM1528 cordless rotary hammer, brushless 20 V motor, 4.5 J impact energy and SDS Plus chuck, for concrete up to 28 mm, battery and charger not included."
+    },
+    "fr": {
+     "description": "Marteau perforateur sans fil JADEVER JDLM1528 avec moteur Brushless 20 V et mandrin SDS Plus, pour les travaux intensifs de perçage et de burinage dans le béton, la brique et la pierre. Énergie de frappe de 4,5 J, vitesse jusqu’à 930 tr/min et cadence de frappe jusqu’à 4 400 coups par minute. Capacité béton de 28 mm, acier de 13 mm, bois de 40 mm, et poids d’environ 4 kg. Changement rapide des forets et burins sans outil. Batterie et chargeur vendus séparément. Le coffret comprend 3 forets SDS Plus (8, 10 et 12 mm), un burin, un tube de graisse et une clé de service.",
+     "meta_description": "Marteau perforateur sans fil JADEVER JDLM1528, Brushless 20 V, énergie de frappe 4,5 J, sans batterie ni chargeur.",
+     "meta_keywords": "marteau perforateur, JADEVER, JDLM1528, Brushless, SDS Plus, béton",
+     "meta_title": "Marteau perforateur sans fil JADEVER JDLM1528 – Brushless 20 V, 28 mm",
+     "name": "Marteau perforateur sans fil JADEVER JDLM1528 – Brushless 20 V, 28 mm, sans batterie ni chargeur",
+     "short_description": "Marteau perforateur sans fil JADEVER JDLM1528, moteur Brushless 20 V, énergie de frappe de 4,5 J et mandrin SDS Plus, pour le béton jusqu’à 28 mm, sans batterie ni chargeur."
+    }
+   },
+   "sku": "bricolya-164055"
+  },
+  {
+   "bricolya_id": 164065,
+   "locales": {
+    "ar": {
+     "description": "محرك هزاز كهربائي للخرسانة JADEVER JDECV2A15 (نوع HEX) بقدرة 1500 واط (2 حصان) وسرعة 2850 دورة في الدقيقة، لدمك سريع ومتجانس للخرسانة في أعمال البناء. يزيل فقاعات الهواء للحصول على خرسانة أكثر كثافة ومقاومة وتجانساً، في الأساسات والألواح والأعمدة والعوارض والجدران المسلحة. يعمل على 220–240 فولط أحادي الطور 50 هرتز، ومتوافق مع الخراطيم الهزازة JADEVER JDVRP2A38 وJDVRP2A45 وJDVRP2A60 عبر وصلة HEX. الخرطوم الهزاز يباع بشكل منفصل.",
+     "meta_description": "محرك هزاز خرسانة JADEVER JDECV2A15 بقدرة 1500 واط وسرعة 2850 دورة في الدقيقة، وصلة HEX.",
+     "meta_keywords": "هزاز خرسانة, JADEVER, JDECV2A15, محرك هزاز, بناء, HEX",
+     "meta_title": "محرك هزاز كهربائي للخرسانة JADEVER JDECV2A15 – 1500 واط",
+     "name": "محرك هزاز كهربائي للخرسانة JADEVER JDECV2A15 – نوع HEX، 1500 واط",
+     "short_description": "محرك هزاز كهربائي للخرسانة JADEVER JDECV2A15 بقدرة 1500 واط وسرعة 2850 دورة في الدقيقة، لدمك متجانس للخرسانة، وصلة HEX."
+    },
+    "en": {
+     "description": "JADEVER JDECV2A15 electric concrete vibrator motor (HEX type), 1500 W (2 HP) at 2850 rpm, for fast and even compaction of concrete in construction work. It removes air bubbles for denser, stronger and more uniform concrete, in foundations, slabs, columns, beams and reinforced walls. Runs on 220 to 240 V single-phase 50 Hz, and is compatible with JADEVER vibrating hoses JDVRP2A38, JDVRP2A45 and JDVRP2A60 via the HEX connection. Vibrating hose sold separately.",
+     "meta_description": "JADEVER JDECV2A15 electric concrete vibrator motor, 1500 W, 2850 rpm, HEX connection.",
+     "meta_keywords": "concrete vibrator, JADEVER, JDECV2A15, vibrator motor, construction, HEX",
+     "meta_title": "JADEVER JDECV2A15 Electric Concrete Vibrator Motor – 1500 W",
+     "name": "JADEVER JDECV2A15 Electric Concrete Vibrator Motor – HEX Type, 1500 W",
+     "short_description": "JADEVER JDECV2A15 electric concrete vibrator motor, 1500 W at 2850 rpm, for even concrete compaction, HEX connection."
+    },
+    "fr": {
+     "description": "Moteur de vibreur à béton électrique JADEVER JDECV2A15 (type HEX), 1 500 W (2 HP) à 2 850 tr/min, pour un compactage rapide et homogène du béton lors des travaux de construction. Il élimine les bulles d’air pour obtenir un béton plus dense, plus résistant et parfaitement uniforme, dans les fondations, dalles, poteaux, poutres et voiles en béton armé. Il fonctionne en 220 à 240 V monophasé 50 Hz, et il est compatible avec les flexibles vibrants JADEVER JDVRP2A38, JDVRP2A45 et JDVRP2A60 grâce à son raccord HEX. Flexible vibrant vendu séparément.",
+     "meta_description": "Moteur de vibreur à béton JADEVER JDECV2A15, 1 500 W, 2 850 tr/min, raccord HEX.",
+     "meta_keywords": "vibreur béton, JADEVER, JDECV2A15, moteur vibreur, construction, HEX",
+     "meta_title": "Moteur vibreur électrique à béton JADEVER JDECV2A15 – 1 500 W",
+     "name": "Moteur vibreur électrique à béton JADEVER JDECV2A15 – type HEX, 1 500 W",
+     "short_description": "Moteur vibreur électrique à béton JADEVER JDECV2A15, 1 500 W à 2 850 tr/min, pour un compactage homogène du béton, raccord HEX."
+    }
+   },
+   "sku": "bricolya-164065"
+  },
+  {
+   "bricolya_id": 164307,
+   "locales": {
+    "ar": {
+     "description": "مثقاب طرقي لاسلكي مدمج JADEVER JDCDP5282 بمحرك Brushless 20 فولط وعزم أقصى 52 نيوتن متر، للثقب في الخشب والمعدن والبناء الخفيف والبراغي الدقيقة. تردد طرق حتى 30000 ضربة في الدقيقة، و22 وضعية عزم، وعلبة سرعات ميكانيكية بسرعتين 0–500 و0–2000 دورة في الدقيقة، وظرف 13 مم بدون مفتاح مع قفل المغزل، وإضاءة LED ومؤشر LED لمستوى شحن البطارية. يأتي مع بطارية واحدة 2.0 أمبير ساعة وشاحن ورأس Cr-V و3 ريش خرسانة، جاهزاً للاستعمال.",
+     "meta_description": "مثقاب طرقي لاسلكي JADEVER JDCDP5282 بمحرك Brushless 20 فولط وعزم 52 نيوتن متر، مع بطارية 2.0 أمبير ساعة وشاحن.",
+     "meta_keywords": "مثقاب طرقي, JADEVER, JDCDP5282, Brushless, 20 فولط, 52 نيوتن متر",
+     "meta_title": "مثقاب طرقي لاسلكي JADEVER JDCDP5282 – Brushless 20 فولط، 52 نيوتن متر",
+     "name": "مثقاب طرقي لاسلكي مدمج JADEVER JDCDP5282 – Brushless 20 فولط، 52 نيوتن متر",
+     "short_description": "مثقاب طرقي لاسلكي مدمج JADEVER JDCDP5282 بمحرك Brushless 20 فولط وعزم 52 نيوتن متر، مع بطارية 2.0 أمبير ساعة وشاحن وريش خرسانة."
+    },
+    "en": {
+     "description": "JADEVER JDCDP5282 compact cordless percussion drill with a brushless 20 V motor and maximum torque of 52 Nm, for drilling wood, metal and light masonry and for precise screwing. Impact rate up to 30000 blows per minute, 22 torque settings, two-speed mechanical gearbox at 0 to 500 and 0 to 2000 rpm, 13 mm keyless chuck with spindle lock, LED work light and LED battery charge indicator. Supplied with one 2.0 Ah battery, a charger, a Cr-V bit and 3 concrete drill bits, ready to use.",
+     "meta_description": "JADEVER JDCDP5282 compact cordless percussion drill, brushless 20 V, 52 Nm torque, with 2.0 Ah battery and charger.",
+     "meta_keywords": "percussion drill, JADEVER, JDCDP5282, brushless, 20 V, 52 Nm",
+     "meta_title": "JADEVER JDCDP5282 Compact Cordless Percussion Drill – Brushless 20 V, 52 Nm",
+     "name": "JADEVER JDCDP5282 Compact Cordless Percussion Drill – Brushless 20 V, 52 Nm",
+     "short_description": "JADEVER JDCDP5282 compact cordless percussion drill, brushless 20 V motor, 52 Nm torque, with 2.0 Ah battery, charger and concrete bits."
+    },
+    "fr": {
+     "description": "Perceuse à percussion sans fil compacte JADEVER JDCDP5282 avec moteur Brushless 20 V et couple maximal de 52 Nm, pour percer le bois, le métal et la maçonnerie légère et pour visser avec précision. Fréquence de percussion jusqu’à 30 000 coups par minute, 22 réglages de couple, boîte de vitesses mécanique à 2 rapports de 0 à 500 et de 0 à 2 000 tr/min, mandrin de 13 mm sans clé avec blocage de broche, éclairage LED et indicateur LED du niveau de charge de la batterie. Livrée avec 1 batterie de 2,0 Ah, un chargeur, un embout Cr-V et 3 forets à béton, prête à l’emploi.",
+     "meta_description": "Perceuse à percussion sans fil JADEVER JDCDP5282, Brushless 20 V, couple 52 Nm, avec batterie 2,0 Ah et chargeur.",
+     "meta_keywords": "perceuse à percussion, JADEVER, JDCDP5282, Brushless, 20 V, 52 Nm",
+     "meta_title": "Perceuse à percussion sans fil compacte JADEVER JDCDP5282 – Brushless 20 V, 52 Nm",
+     "name": "Perceuse à percussion sans fil compacte JADEVER JDCDP5282 – Brushless 20 V, 52 Nm",
+     "short_description": "Perceuse à percussion sans fil compacte JADEVER JDCDP5282, moteur Brushless 20 V, couple de 52 Nm, avec batterie de 2,0 Ah, chargeur et forets à béton."
+    }
+   },
+   "sku": "bricolya-164307"
+  },
+  {
+   "bricolya_id": 164474,
+   "locales": {
+    "ar": {
+     "description": "مقياس مسافة ليزري INGCO HLDD0355 مدمج ودقيق، يقيس المسافات من 0.05 إلى 35 متراً بدقة زائد أو ناقص 2 مم، ويغني عن شريط القياس التقليدي. ليزر فئة 2 بطول موجي 635 نانومتر، ويحسب المساحة والحجم والارتفاعات عبر نظرية فيثاغورس البسيطة والمزدوجة، مع قياس مفرد ومستمر وغير مباشر. شاشة LCD واضحة، ويعمل ببطاريتين AAA مرفقتين، ودرجة حرارة التشغيل من 0 إلى 50 درجة مئوية. مثالي لأعمال البناء والتجديد والديكور وتركيب المطابخ والأثاث والدهان والبلاط.",
+     "meta_description": "مقياس مسافة ليزري INGCO HLDD0355 حتى 35 متراً بدقة 2 مم، مع حساب المساحة والحجم وفيثاغورس.",
+     "meta_keywords": "مقياس ليزر, INGCO, HLDD0355, قياس مسافة, مساحة, حجم",
+     "meta_title": "مقياس مسافة ليزري INGCO HLDD0355 – حتى 35 متراً",
+     "name": "مقياس مسافة ليزري INGCO HLDD0355 – حتى 35 متراً",
+     "short_description": "مقياس مسافة ليزري INGCO HLDD0355 يقيس من 0.05 إلى 35 متراً بدقة 2 مم، مع حساب المساحة والحجم وقياسات فيثاغورس."
+    },
+    "en": {
+     "description": "INGCO HLDD0355 compact and accurate laser distance meter, measuring distances from 0.05 to 35 m with an accuracy of plus or minus 2 mm, replacing the traditional tape measure. Class 2 laser at 635 nm, calculating area, volume and heights using single and double Pythagoras functions, with single, continuous and indirect measurement modes. Clear LCD screen, powered by two AAA batteries included, operating temperature from 0 to 50 degrees C. Ideal for construction and renovation, decoration, kitchen and furniture installation, painting and tiling.",
+     "meta_description": "INGCO HLDD0355 laser distance meter up to 35 m, 2 mm accuracy, area and volume calculation and Pythagoras functions.",
+     "meta_keywords": "laser meter, INGCO, HLDD0355, distance measurement, area, volume",
+     "meta_title": "INGCO HLDD0355 Laser Distance Meter – Up to 35 m",
+     "name": "INGCO HLDD0355 Laser Distance Meter – Up to 35 m",
+     "short_description": "INGCO HLDD0355 laser distance meter, measuring 0.05 to 35 m with 2 mm accuracy, with area and volume calculation and Pythagoras functions."
+    },
+    "fr": {
+     "description": "Télémètre laser INGCO HLDD0355, compact et précis, mesurant des distances de 0,05 à 35 m avec une précision de plus ou moins 2 mm, en remplacement du mètre ruban traditionnel. Laser de classe 2 à 635 nm, calculant les surfaces, les volumes et les hauteurs grâce aux fonctions Pythagore simple et double, avec des modes de mesure unique, continue et indirecte. Écran LCD clair, alimenté par 2 piles AAA incluses, température d’utilisation de 0 à 50 degrés C. Idéal pour la construction et la rénovation, la décoration, l’installation de cuisines et de meubles, la peinture et le carrelage.",
+     "meta_description": "Télémètre laser INGCO HLDD0355 jusqu’à 35 m, précision de 2 mm, calcul de surface et de volume et fonctions Pythagore.",
+     "meta_keywords": "télémètre laser, INGCO, HLDD0355, mesure de distance, surface, volume",
+     "meta_title": "Télémètre laser INGCO HLDD0355 – jusqu’à 35 m",
+     "name": "Télémètre laser INGCO HLDD0355",
+     "short_description": "Télémètre laser INGCO HLDD0355 mesurant de 0,05 à 35 m avec une précision de 2 mm, avec calcul de surface et de volume et mesures Pythagore."
+    }
+   },
+   "sku": "bricolya-164474"
+  },
+  {
+   "bricolya_id": 164477,
+   "locales": {
+    "ar": {
+     "description": "مقياس مسافة ليزري INGCO HLDD05086 يقيس من 0.05 إلى 55 متراً بدقة زائد أو ناقص 2 مم، بليزر فئة 2 بطول موجي 635 نانومتر. يحسب المساحة والحجم والارتفاعات عبر فيثاغورس البسيط والمزدوج، مع قياس مستمر وغير مباشر، وشاشة LCD مضيئة للقراءة في الأماكن قليلة الإضاءة. يعمل ببطاريتين AAA مرفقتين، واستقلالية حوالي 5000 قياس حسب المصدر، ووحدات بالمتر والقدم والبوصة. تصميم مدمج للاستعمال بيد واحدة، مثالي للبناء والهندسة والديكور وتركيب المطابخ والدهان والبلاط.",
+     "meta_description": "مقياس مسافة ليزري INGCO HLDD05086 حتى 55 متراً بدقة 2 مم، شاشة مضيئة واستقلالية حوالي 5000 قياس.",
+     "meta_keywords": "مقياس ليزر, INGCO, HLDD05086, قياس مسافة, مساحة, حجم",
+     "meta_title": "مقياس مسافة ليزري INGCO HLDD05086 – حتى 55 متراً",
+     "name": "مقياس مسافة ليزري INGCO HLDD05086 – حتى 55 متراً",
+     "short_description": "مقياس مسافة ليزري INGCO HLDD05086 يقيس من 0.05 إلى 55 متراً بدقة 2 مم، مع حساب المساحة والحجم وفيثاغورس وشاشة LCD مضيئة."
+    },
+    "en": {
+     "description": "INGCO HLDD05086 laser distance meter measuring 0.05 to 55 m with an accuracy of plus or minus 2 mm, with a Class 2 laser at 635 nm. It calculates area, volume and heights using single and double Pythagoras functions, with continuous and indirect measurement modes, and a backlit LCD screen for reading in dimly lit places. Powered by two AAA batteries included, autonomy of about 5000 measurements according to the source, with units in metres, feet and inches. Compact design for one-handed use, ideal for construction, architecture, decoration, kitchen installation, painting and tiling.",
+     "meta_description": "INGCO HLDD05086 laser distance meter up to 55 m, 2 mm accuracy, backlit screen, about 5000 measurements autonomy.",
+     "meta_keywords": "laser meter, INGCO, HLDD05086, distance measurement, area, volume",
+     "meta_title": "INGCO HLDD05086 Laser Distance Meter – Up to 55 m",
+     "name": "INGCO HLDD05086 Laser Distance Meter – Up to 55 m",
+     "short_description": "INGCO HLDD05086 laser distance meter, measuring 0.05 to 55 m with 2 mm accuracy, with area and volume calculation, Pythagoras functions and backlit LCD screen."
+    },
+    "fr": {
+     "description": "Télémètre laser INGCO HLDD05086 mesurant de 0,05 à 55 m avec une précision de plus ou moins 2 mm, avec un laser de classe 2 à 635 nm. Il calcule les surfaces, les volumes et les hauteurs grâce aux fonctions Pythagore simple et double, avec des modes de mesure continue et indirecte, et un écran LCD rétroéclairé pour une lecture dans les endroits peu éclairés. Alimenté par 2 piles AAA incluses, autonomie d’environ 5 000 mesures selon la source, avec des unités en mètres, pieds et pouces. Design compact pour une utilisation d’une seule main, idéal pour la construction, l’architecture, la décoration, l’installation de cuisines, la peinture et le carrelage.",
+     "meta_description": "Télémètre laser INGCO HLDD05086 jusqu’à 55 m, précision de 2 mm, écran rétroéclairé, autonomie d’environ 5 000 mesures.",
+     "meta_keywords": "télémètre laser, INGCO, HLDD05086, mesure de distance, surface, volume",
+     "meta_title": "Télémètre laser INGCO HLDD05086 – jusqu’à 55 m",
+     "name": "Télémètre laser INGCO HLDD05086",
+     "short_description": "Télémètre laser INGCO HLDD05086 mesurant de 0,05 à 55 m avec une précision de 2 mm, avec calcul de surface et de volume, fonctions Pythagore et écran LCD rétroéclairé."
+    }
+   },
+   "sku": "bricolya-164477"
+  },
+  {
+   "bricolya_id": 164482,
+   "locales": {
+    "ar": {
+     "description": "مقياس مسافة ليزري احترافي INGCO HLDD10089 يقيس من 0.05 إلى 110 أمتار بدقة زائد أو ناقص 2 مم، بليزر فئة 2 بطول موجي 635 نانومتر. مناسب للمباني الصناعية والمستودعات والواجهات والقاعات الكبيرة. يحسب المساحة والحجم والارتفاعات عبر فيثاغورس البسيط والمزدوج، مع الجمع والطرح والقياس المستمر، وشاشة LCD واضحة. يعمل ببطاريتين AA مرفقتين، واستقلالية تتجاوز 5000 قياس حسب المصدر. مثالي للمهندسين المعماريين والمقاولين والنجارين والكهربائيين والسباكين ومصممي الديكور.",
+     "meta_description": "مقياس مسافة ليزري INGCO HLDD10089 حتى 110 أمتار بدقة 2 مم، مع الجمع والطرح وفيثاغورس واستقلالية كبيرة.",
+     "meta_keywords": "مقياس ليزر, INGCO, HLDD10089, قياس مسافة, 110 متر, مساحة",
+     "meta_title": "مقياس مسافة ليزري INGCO HLDD10089 – حتى 110 أمتار",
+     "name": "مقياس مسافة ليزري INGCO HLDD10089 – حتى 110 أمتار",
+     "short_description": "مقياس مسافة ليزري INGCO HLDD10089 يقيس من 0.05 إلى 110 أمتار بدقة 2 مم، مع حساب المساحة والحجم والجمع والطرح وفيثاغورس."
+    },
+    "en": {
+     "description": "INGCO HLDD10089 professional laser distance meter measuring 0.05 to 110 m with an accuracy of plus or minus 2 mm, with a Class 2 laser at 635 nm. Suitable for industrial buildings, warehouses, facades and large rooms. It calculates area, volume and heights using single and double Pythagoras functions, with addition, subtraction and continuous measurement, and a clear LCD screen. Powered by two AA batteries included, autonomy exceeding 5000 measurements according to the source. Ideal for architects, contractors, carpenters, electricians, plumbers and interior designers.",
+     "meta_description": "INGCO HLDD10089 laser distance meter up to 110 m, 2 mm accuracy, addition and subtraction, Pythagoras and long autonomy.",
+     "meta_keywords": "laser meter, INGCO, HLDD10089, distance measurement, 110 m, area",
+     "meta_title": "INGCO HLDD10089 Laser Distance Meter – Up to 110 m",
+     "name": "INGCO HLDD10089 Laser Distance Meter – Up to 110 m",
+     "short_description": "INGCO HLDD10089 laser distance meter, measuring 0.05 to 110 m with 2 mm accuracy, with area and volume calculation, addition and subtraction and Pythagoras functions."
+    },
+    "fr": {
+     "description": "Télémètre laser professionnel INGCO HLDD10089 mesurant de 0,05 à 110 m avec une précision de plus ou moins 2 mm, avec un laser de classe 2 à 635 nm. Adapté aux bâtiments industriels, entrepôts, façades et grandes pièces. Il calcule les surfaces, les volumes et les hauteurs grâce aux fonctions Pythagore simple et double, avec addition, soustraction et mesure continue, et un écran LCD clair. Alimenté par 2 piles AA incluses, autonomie dépassant 5 000 mesures selon la source. Idéal pour les architectes, entrepreneurs, menuisiers, électriciens, plombiers et décorateurs.",
+     "meta_description": "Télémètre laser INGCO HLDD10089 jusqu’à 110 m, précision de 2 mm, addition et soustraction, Pythagore et longue autonomie.",
+     "meta_keywords": "télémètre laser, INGCO, HLDD10089, mesure de distance, 110 m, surface",
+     "meta_title": "Télémètre laser INGCO HLDD10089 – jusqu’à 110 m",
+     "name": "Télémètre laser INGCO HLDD10089",
+     "short_description": "Télémètre laser INGCO HLDD10089 mesurant de 0,05 à 110 m avec une précision de 2 mm, avec calcul de surface et de volume, addition et soustraction et fonctions Pythagore."
+    }
+   },
+   "sku": "bricolya-164482"
+  },
+  {
+   "bricolya_id": 164499,
+   "locales": {
+    "ar": {
+     "description": "مستوى ليزر ذاتي التسوية INGCO HLL156601 بليزر أخضر عالي الوضوح بطول موجي 520 نانومتر، ومدى عمل حتى 35 متراً. يسوي نفسه تلقائياً في أقل من 3 ثوانٍ، بدقة زائد أو ناقص 1.5 مم على 7 أمتار، ويومض الليزر عند الميلان أكثر من 4 درجات للتنبيه. يعرض خطاً أفقياً وخطاً عمودياً في نفس الوقت لتشكيل صليب ليزر، مع وضع يدوي بقفل البندول للخطوط المائلة. يأتي مع دعم مغناطيسي، ويعمل بثلاث بطاريات AA، مع خيط تركيب 1/4 بوصة للترايبود وحقيبة نقل.",
+     "meta_description": "مستوى ليزر ذاتي التسوية INGCO HLL156601 بليزر أخضر، مدى 35 متراً ودقة 1.5 مم على 7 أمتار.",
+     "meta_keywords": "مستوى ليزر, INGCO, HLL156601, ليزر أخضر, تسوية تلقائية, خطوط متقاطعة",
+     "meta_title": "مستوى ليزر ذاتي التسوية INGCO HLL156601 – ليزر أخضر، 35 متراً",
+     "name": "مستوى ليزر ذاتي التسوية INGCO HLL156601 – ليزر أخضر، 35 متراً",
+     "short_description": "مستوى ليزر ذاتي التسوية INGCO HLL156601 بليزر أخضر ومدى 35 متراً، تسوية تلقائية في أقل من 3 ثوانٍ ودقة 1.5 مم على 7 أمتار."
+    },
+    "en": {
+     "description": "INGCO HLL156601 self-levelling laser level with a high-visibility green laser at 520 nm and a working range of up to 35 m. It levels itself automatically in under 3 seconds, with an accuracy of plus or minus 1.5 mm at 7 m, and the laser flashes when tilted beyond 4 degrees to warn the user. It projects a horizontal and a vertical line at the same time to form a laser cross, with a manual mode locking the pendulum for inclined lines. Supplied with a magnetic support, powered by 3 AA batteries, with a 1/4 inch tripod thread and a carrying case.",
+     "meta_description": "INGCO HLL156601 self-levelling laser level, green laser, 35 m range, 1.5 mm accuracy at 7 m.",
+     "meta_keywords": "laser level, INGCO, HLL156601, green laser, self-levelling, cross lines",
+     "meta_title": "INGCO HLL156601 Self-Levelling Laser Level – Green Laser, 35 m",
+     "name": "INGCO HLL156601 Self-Levelling Laser Level – Green Laser, 35 m",
+     "short_description": "INGCO HLL156601 self-levelling laser level with green laser and 35 m range, automatic levelling in under 3 seconds and 1.5 mm accuracy at 7 m."
+    },
+    "fr": {
+     "description": "Niveau laser autonivelant INGCO HLL156601 avec laser vert haute visibilité à 520 nm et une portée de travail jusqu’à 35 m. Il se met à niveau automatiquement en moins de 3 secondes, avec une précision de plus ou moins 1,5 mm à 7 m, et le laser clignote en cas d’inclinaison au-delà de 4 degrés pour avertir l’utilisateur. Il projette simultanément une ligne horizontale et une ligne verticale pour former une croix laser, avec un mode manuel verrouillant le pendule pour les lignes inclinées. Livré avec un support magnétique, alimenté par 3 piles AA, avec un filetage trépied de 1/4 de pouce et une housse de transport.",
+     "meta_description": "Niveau laser autonivelant INGCO HLL156601, laser vert, portée 35 m, précision 1,5 mm à 7 m.",
+     "meta_keywords": "niveau laser, INGCO, HLL156601, laser vert, autonivelant, lignes croisées",
+     "meta_title": "Niveau laser autonivelant INGCO HLL156601 – laser vert, 35 m",
+     "name": "Niveau laser autonivelant INGCO HLL156601",
+     "short_description": "Niveau laser autonivelant INGCO HLL156601 avec laser vert et portée de 35 m, autonivellement en moins de 3 secondes et précision de 1,5 mm à 7 m."
+    }
+   },
+   "sku": "bricolya-164499"
+  },
+  {
+   "bricolya_id": 164626,
+   "locales": {
+    "ar": {
+     "description": "لوح شمسي Jinko ثنائي الوجه بقدرة 585 واط، بتقنية N-Type TOPCon وتصميم زجاج مزدوج، للتركيبات السكنية والتجارية والصناعية. يلتقط الضوء المنعكس على وجهه الخلفي أيضاً، ما يزيد الإنتاج دون مساحة إضافية، وكفاءته حتى 22.65 في المئة حسب المصدر. خلايا N-Type تقاوم التدهور الناتج عن الضوء وتحافظ على الأداء على المدى الطويل، والزجاج المزدوج يحمي الخلايا من الرطوبة والأشعة فوق البنفسجية والتآكل والإجهاد الميكانيكي، مع مقاومة جيدة للرياح والثلج. معامل حراري منخفض يحافظ على إنتاج مرتفع حتى في الحرارة الشديدة، وضمان قدرة 30 سنة حسب المصدر.",
+     "meta_description": "لوح شمسي Jinko ثنائي الوجه 585 واط بتقنية N-Type TOPCon وزجاج مزدوج، كفاءة حتى 22.65 في المئة.",
+     "meta_keywords": "لوح شمسي, Jinko, 585 واط, ثنائي الوجه, N-Type, TOPCon",
+     "meta_title": "لوح شمسي Jinko ثنائي الوجه – 585 واط",
+     "name": "لوح شمسي Jinko ثنائي الوجه – 585 واط",
+     "short_description": "لوح شمسي Jinko ثنائي الوجه بقدرة 585 واط، بتقنية N-Type TOPCon وزجاج مزدوج، وكفاءة حتى 22.65 في المئة."
+    },
+    "en": {
+     "description": "Jinko 585 W bifacial solar panel with N-Type TOPCon technology and double-glass design, for residential, commercial and industrial installations. It also captures light reflected on its rear face, increasing production without extra space, with efficiency up to 22.65 per cent according to the source. N-Type cells resist light-induced degradation and maintain performance over the long term, and the double glass protects the cells from humidity, UV, corrosion and mechanical stress, with good resistance to wind and snow. A low temperature coefficient keeps production high even in strong heat, and a 30-year power warranty according to the source.",
+     "meta_description": "Jinko 585 W bifacial solar panel, N-Type TOPCon, double glass, efficiency up to 22.65 per cent.",
+     "meta_keywords": "solar panel, Jinko, 585 W, bifacial, N-Type, TOPCon",
+     "meta_title": "Jinko Bifacial Solar Panel – 585 W",
+     "name": "Jinko Bifacial Solar Panel – 585 W",
+     "short_description": "Jinko 585 W bifacial solar panel, N-Type TOPCon technology and double-glass design, efficiency up to 22.65 per cent."
+    },
+    "fr": {
+     "description": "Panneau solaire Jinko bifacial de 585 W, avec technologie N-Type TOPCon et conception double verre, pour les installations résidentielles, commerciales et industrielles. Il capte aussi la lumière réfléchie sur sa face arrière, ce qui augmente la production sans espace supplémentaire, avec un rendement jusqu’à 22,65 pour cent selon la source. Les cellules N-Type résistent à la dégradation induite par la lumière et maintiennent leurs performances sur le long terme, et le double verre protège les cellules contre l’humidité, les UV, la corrosion et les contraintes mécaniques, avec une bonne résistance au vent et à la neige. Un faible coefficient thermique maintient une production élevée même par forte chaleur, et une garantie de puissance de 30 ans selon la source.",
+     "meta_description": "Panneau solaire Jinko bifacial 585 W, N-Type TOPCon, double verre, rendement jusqu’à 22,65 pour cent.",
+     "meta_keywords": "panneau solaire, Jinko, 585 W, bifacial, N-Type, TOPCon",
+     "meta_title": "Panneau solaire Jinko bifacial – 585 W",
+     "name": "Panneau solaire PV Jinko bifacial 585 W",
+     "short_description": "Panneau solaire Jinko bifacial de 585 W, technologie N-Type TOPCon et double verre, rendement jusqu’à 22,65 pour cent."
+    }
+   },
+   "sku": "bricolya-164626"
+  },
+  {
+   "bricolya_id": 164778,
+   "locales": {
+    "ar": {
+     "description": "خرطوم هواء JADEVER JDQG1915 بطول 15 متراً، لتغذية الأدوات الهوائية في الورشات والمرائب ومواقع البناء. مصنوع من البولي إيثيلين (PE) عالي المقاومة، مرن ومقاوم للتآكل والانثناء والاهتراء اليومي. قطر داخلي 5 مم وقطر خارجي 8 مم، مع وصلات ملولبة مثبتة تضمن اتصالاً محكماً وتدفق هواء ثابتاً. مناسب لمفاتيح الصدمات والمنفاخات والمسامير وبنادق الدهان وأجهزة النفخ وغيرها من الأدوات التي تعمل بالهواء المضغوط.",
+     "meta_description": "خرطوم هواء JADEVER JDQG1915 بطول 15 متراً، بولي إيثيلين، قطر 5/8 مم ووصلات ملولبة.",
+     "meta_keywords": "خرطوم هواء, JADEVER, JDQG1915, هواء مضغوط, أدوات هوائية, 15 متر",
+     "meta_title": "خرطوم هواء JADEVER JDQG1915 – 15 متراً",
+     "name": "خرطوم هواء JADEVER JDQG1915 – 15 متراً",
+     "short_description": "خرطوم هواء JADEVER JDQG1915 بطول 15 متراً من البولي إيثيلين، قطر داخلي 5 مم وخارجي 8 مم، مع وصلات ملولبة للأدوات الهوائية."
+    },
+    "en": {
+     "description": "JADEVER JDQG1915 air hose, 15 m long, for supplying pneumatic tools in workshops, garages and construction sites. Made from high-resistance polyethylene (PE), flexible and resistant to abrasion, kinking and daily wear. Inner diameter 5 mm and outer diameter 8 mm, with fitted threaded connectors ensuring a tight connection and a steady air flow. Suitable for impact wrenches, blowers, nailers, paint guns, inflators and other compressed-air tools.",
+     "meta_description": "JADEVER JDQG1915 air hose, 15 m, polyethylene, 5/8 mm diameter, threaded connectors.",
+     "meta_keywords": "air hose, JADEVER, JDQG1915, compressed air, pneumatic tools, 15 m",
+     "meta_title": "JADEVER JDQG1915 Air Hose – 15 m",
+     "name": "JADEVER JDQG1915 Air Hose – 15 m",
+     "short_description": "JADEVER JDQG1915 air hose, 15 m of polyethylene, 5 mm inner and 8 mm outer diameter, with threaded connectors for pneumatic tools."
+    },
+    "fr": {
+     "description": "Tuyau d’air JADEVER JDQG1915 de 15 m, pour alimenter les outils pneumatiques dans les ateliers, garages et chantiers. Fabriqué en polyéthylène (PE) haute résistance, flexible et résistant à l’abrasion, aux pliures et à l’usure quotidienne. Diamètre intérieur de 5 mm et diamètre extérieur de 8 mm, avec des raccords filetés montés assurant une connexion étanche et un débit d’air constant. Convient aux clés à chocs, souffleurs, cloueuses, pistolets de peinture, gonfleurs et autres outils alimentés par air comprimé.",
+     "meta_description": "Tuyau d’air JADEVER JDQG1915, 15 m, polyéthylène, diamètres 5/8 mm, raccords filetés.",
+     "meta_keywords": "tuyau d’air, JADEVER, JDQG1915, air comprimé, outils pneumatiques, 15 m",
+     "meta_title": "Tuyau d’air JADEVER JDQG1915 – 15 m",
+     "name": "Tuyau d’air JADEVER JDQG1915",
+     "short_description": "Tuyau d’air JADEVER JDQG1915 de 15 m en polyéthylène, diamètre intérieur de 5 mm et extérieur de 8 mm, avec raccords filetés pour outils pneumatiques."
+    }
+   },
+   "sku": "bricolya-164778"
+  },
+  {
+   "bricolya_id": 164782,
+   "locales": {
+    "ar": {
+     "description": "كماشة ملتيميتر رقمية INGCO DCM66002 بتقنية True RMS، للكهربائيين وفنيي الصيانة والمركبين. تقيس التيار المتردد والمستمر حتى 600 أمبير دون قطع الدائرة، إضافة إلى الجهد والمقاومة والسعة والتردد ودرجة الحرارة. شاشة كبيرة 6000 نقطة بإضاءة خلفية، وكشف الجهد دون تماس NCV، ووظائف Inrush وLowZ وLPF. وظيفة LowZ تلغي الجهود الوهمية، وLPF يعطي قياسات موثوقة على محولات التردد، وInrush يقيس تيار بدء المحركات، مع اختبار الديود وتثبيت القراءة والإيقاف التلقائي. مناسبة للتشخيص المنزلي والصناعي والأنظمة الشمسية وخزائن الكهرباء وأنظمة HVAC.",
+     "meta_description": "كماشة ملتيميتر INGCO DCM66002 بتقنية True RMS، قياس تيار حتى 600 أمبير دون قطع الدائرة، مع NCV وInrush وLPF.",
+     "meta_keywords": "كماشة أمبير, INGCO, DCM66002, ملتيميتر, True RMS, كهرباء",
+     "meta_title": "كماشة أمبير INGCO DCM66002 – True RMS، تيار حتى 600 أمبير",
+     "name": "كماشة أمبير INGCO DCM66002 – تيار متردد/مستمر حتى 600 أمبير",
+     "short_description": "كماشة ملتيميتر رقمية INGCO DCM66002 بتقنية True RMS، تقيس التيار المتردد والمستمر حتى 600 أمبير دون قطع الدائرة، مع شاشة 6000 نقطة وNCV."
+    },
+    "en": {
+     "description": "INGCO DCM66002 digital clamp multimeter with True RMS technology, for electricians, maintenance technicians and installers. It measures AC and DC current up to 600 A without interrupting the circuit, plus voltage, resistance, capacitance, frequency and temperature. Large 6000-count backlit screen, non-contact voltage detection (NCV), and Inrush, LowZ and LPF functions. LowZ eliminates ghost voltages, LPF gives reliable measurements on variable frequency drives, Inrush measures motor start-up current, with diode test, data hold and auto power-off. Suitable for domestic and industrial diagnostics, photovoltaic systems, electrical cabinets and HVAC systems.",
+     "meta_description": "INGCO DCM66002 clamp multimeter, True RMS, current up to 600 A without breaking the circuit, with NCV, Inrush and LPF.",
+     "meta_keywords": "clamp meter, INGCO, DCM66002, multimeter, True RMS, electricity",
+     "meta_title": "INGCO DCM66002 Clamp Meter – True RMS, Current up to 600 A",
+     "name": "INGCO DCM66002 Clamp Meter – AC/DC up to 600 A",
+     "short_description": "INGCO DCM66002 digital clamp multimeter, True RMS, measuring AC/DC current up to 600 A without breaking the circuit, with 6000-count screen and NCV."
+    },
+    "fr": {
+     "description": "Pince multimètre numérique INGCO DCM66002 avec technologie True RMS, pour les électriciens, techniciens de maintenance et installateurs. Elle mesure les courants AC et DC jusqu’à 600 A sans interrompre le circuit, ainsi que les tensions, résistances, capacités, fréquences et températures. Grand écran de 6 000 points rétroéclairé, détection de tension sans contact (NCV), et fonctions Inrush, LowZ et LPF. LowZ élimine les tensions fantômes, LPF donne des mesures fiables sur les variateurs de fréquence, Inrush mesure le courant de démarrage des moteurs, avec test diode, maintien de mesure et arrêt automatique. Adaptée au diagnostic domestique et industriel, aux installations photovoltaïques, aux armoires électriques et aux systèmes HVAC.",
+     "meta_description": "Pince multimètre INGCO DCM66002, True RMS, courant jusqu’à 600 A sans couper le circuit, avec NCV, Inrush et LPF.",
+     "meta_keywords": "pince ampèremétrique, INGCO, DCM66002, multimètre, True RMS, électricité",
+     "meta_title": "Pince ampèremétrique INGCO DCM66002 – True RMS, courant jusqu’à 600 A",
+     "name": "Pince ampèremétrique DC/AC INGCO DCM66002",
+     "short_description": "Pince multimètre numérique INGCO DCM66002, True RMS, mesurant les courants AC/DC jusqu’à 600 A sans couper le circuit, avec écran 6 000 points et NCV."
+    }
+   },
+   "sku": "bricolya-164782"
+  },
+  {
+   "bricolya_id": 164820,
+   "locales": {
+    "ar": {
+     "description": "مضخة ضغط عالٍ احترافية COMET MTP ZW-K 4030 للتنظيف الصناعي المكثف. محرك كهربائي ثلاثي الأطوار 400 فولط، يعطي حتى 200 بار ضغط تشغيل وتدفق 15 لتراً في الدقيقة، بسرعة منخفضة 1450 دورة في الدقيقة تقلل التآكل والاهتزاز. مضخة بمكابس سيراميك، ورأس أسطوانة من النحاس المطروق، وصمامات من الفولاذ المقاوم للصدأ، وذراعات برونزية، مع حماية حرارية للمحرك ضد الحمل الزائد. تزيل الطين والشحوم والزيوت والطحالب والغبار المترسب وبقايا الصناعة، ومناسبة لمحطات الغسيل والمرائب والصناعات وتنظيف الشاحنات والآلات الزراعية والواجهات والأرضيات الخرسانية.",
+     "meta_description": "مضخة ضغط عالٍ COMET MTP ZW-K 4030 بقدرة 200 بار وتدفق 15 لتراً في الدقيقة، محرك ثلاثي الأطوار 400 فولط.",
+     "meta_keywords": "مضخة ضغط عال, COMET, MTP ZW-K 4030, تنظيف صناعي, 200 بار",
+     "meta_title": "مضخة ضغط عالٍ COMET MTP ZW-K 4030 – 200 بار، 15 لتر/دقيقة",
+     "name": "مضخة ضغط عالٍ احترافية COMET MTP ZW-K 4030 – 200 بار",
+     "short_description": "مضخة ضغط عالٍ احترافية COMET MTP ZW-K 4030 بقدرة 200 بار وتدفق 15 لتراً في الدقيقة، بمحرك ثلاثي الأطوار 400 فولط ومكابس سيراميك."
+    },
+    "en": {
+     "description": "COMET MTP ZW-K 4030 professional high-pressure pump for intensive industrial cleaning. Three-phase 400 V electric motor, delivering up to 200 bar working pressure and a flow of 15 litres per minute, at a low speed of 1450 rpm that reduces wear and vibration. Pump with ceramic pistons, forged brass cylinder head, stainless steel valves and bronze connecting rods, with thermal motor protection against overload. It removes mud, grease, oils, foam, ingrained dust and industrial residues, and is suitable for washing stations, garages, industry, and cleaning trucks, agricultural machinery, facades and concrete floors.",
+     "meta_description": "COMET MTP ZW-K 4030 high-pressure pump, 200 bar, 15 litres per minute flow, three-phase 400 V motor.",
+     "meta_keywords": "high-pressure pump, COMET, MTP ZW-K 4030, industrial cleaning, 200 bar",
+     "meta_title": "COMET MTP ZW-K 4030 High-Pressure Pump – 200 bar, 15 L/min",
+     "name": "COMET MTP ZW-K 4030 Professional High-Pressure Pump – 200 bar",
+     "short_description": "COMET MTP ZW-K 4030 professional high-pressure pump, 200 bar and 15 litres per minute flow, three-phase 400 V motor and ceramic pistons."
+    },
+    "fr": {
+     "description": "Pompe haute pression professionnelle COMET MTP ZW-K 4030 pour le nettoyage industriel intensif. Moteur électrique triphasé 400 V, délivrant jusqu’à 200 bar de pression de service avec un débit de 15 litres par minute, à basse vitesse de 1 450 tr/min qui réduit l’usure et les vibrations. Pompe à pistons en céramique, culasse en laiton forgé, clapets en acier inoxydable et bielles en bronze, avec protection thermique du moteur contre les surcharges. Elle élimine la boue, les graisses, les huiles, la mousse, les poussières incrustées et les résidus industriels, et convient aux stations de lavage, garages, industries, et au nettoyage des poids lourds, engins agricoles, façades et sols béton.",
+     "meta_description": "Pompe haute pression COMET MTP ZW-K 4030, 200 bar, débit 15 L/min, moteur triphasé 400 V.",
+     "meta_keywords": "pompe haute pression, COMET, MTP ZW-K 4030, nettoyage industriel, 200 bar",
+     "meta_title": "Pompe haute pression COMET MTP ZW-K 4030 – 200 bar, 15 L/min",
+     "name": "Pompe haute pression professionnelle COMET MTP ZW-K 4030 – 200 bar",
+     "short_description": "Pompe haute pression professionnelle COMET MTP ZW-K 4030, 200 bar et débit de 15 L/min, moteur triphasé 400 V et pistons en céramique."
+    }
+   },
+   "sku": "bricolya-164820"
+  },
+  {
+   "bricolya_id": 164892,
+   "locales": {
+    "ar": {
+     "description": "منجلة لاسلكية Bosch Professional GFR 18V-23 بقدرة 18 فولط، لمحترفي صيانة المساحات الخضراء. محرك Brushless عالي الأداء بسرعة قابلة للتعديل وتنظيم إلكتروني يحافظ على سرعة القطع ثابتة حتى في الأعشاب الكثيفة. تأتي مع شفرة معدنية بثلاثة أسنان للأعشاب السميكة والشجيرات، ورأس خيط Pro-Tap EasyWind للتشطيب والحواف، مع تبديل سريع بينهما. نظام مضاد للالتفاف يكتشف التفاف الأعشاب الطويلة حول عمود المحرك ويعكس الدوران تلقائياً لتحريره. وزن 3.6 كغ فقط دون البطارية، مع مقبض D مريح وحزام كتف وقوس حماية للأشجار والأسوار. متوافقة مع نظام Bosch Professional 18V وتحالف AMPShare.",
+     "meta_description": "منجلة لاسلكية Bosch GFR 18V-23 بمحرك Brushless 18 فولط، شفرة 3 أسنان ورأس خيط Pro-Tap، وزن 3.6 كغ.",
+     "meta_keywords": "منجلة, Bosch, GFR 18V-23, لاسلكي, Brushless, حديقة",
+     "meta_title": "منجلة لاسلكية Bosch GFR 18V-23 – 18 فولط، Brushless",
+     "name": "منجلة لاسلكية Bosch Professional GFR 18V-23",
+     "short_description": "منجلة لاسلكية Bosch GFR 18V-23 بمحرك Brushless 18 فولط، مع شفرة 3 أسنان ورأس خيط Pro-Tap ونظام مضاد للالتفاف، وزن 3.6 كغ."
+    },
+    "en": {
+     "description": "Bosch Professional GFR 18V-23 cordless brushcutter, 18 V, for green space maintenance professionals. High-performance brushless motor with adjustable speed and electronic regulation keeping cutting speed constant even in dense brush. Supplied with a 3-tooth metal blade for thick grass and brush, and a Pro-Tap EasyWind line head for finishing and edges, with quick switching between the two. An anti-tangle system detects long grass wrapping around the motor shaft and automatically reverses rotation to free it. Only 3.6 kg without battery, with an ergonomic D-handle, shoulder strap and protective guard for trees and fences. Compatible with the Bosch Professional 18 V System and the AMPShare alliance.",
+     "meta_description": "Bosch GFR 18V-23 cordless brushcutter, brushless 18 V motor, 3-tooth blade and Pro-Tap line head, 3.6 kg.",
+     "meta_keywords": "brushcutter, Bosch, GFR 18V-23, cordless, brushless, garden",
+     "meta_title": "Bosch GFR 18V-23 Cordless Brushcutter – 18 V, Brushless",
+     "name": "Bosch Professional GFR 18V-23 Cordless Brushcutter",
+     "short_description": "Bosch GFR 18V-23 cordless brushcutter, brushless 18 V motor, with 3-tooth blade and Pro-Tap line head and anti-tangle system, 3.6 kg."
+    },
+    "fr": {
+     "description": "Débroussailleuse sans fil Bosch Professional GFR 18V-23, 18 V, pour les professionnels de l’entretien des espaces verts. Moteur Brushless haute performance à vitesse réglable, avec régulation électronique maintenant la vitesse de coupe constante même dans les broussailles épaisses. Livrée avec une lame métallique à 3 dents pour les herbes épaisses et les broussailles, et une tête à fil Pro-Tap EasyWind pour la finition et les bordures, avec un changement rapide entre les deux. Un système anti-enchevêtrement détecte l’enroulement des longues herbes autour de l’arbre moteur et inverse automatiquement la rotation pour le libérer. Seulement 3,6 kg hors batterie, avec une poignée en D ergonomique, une bandoulière et un étrier de protection pour les arbres et les clôtures. Compatible avec le Professional 18V System de Bosch et l’alliance AMPShare.",
+     "meta_description": "Débroussailleuse sans fil Bosch GFR 18V-23, moteur Brushless 18 V, lame 3 dents et tête à fil Pro-Tap, 3,6 kg.",
+     "meta_keywords": "débroussailleuse, Bosch, GFR 18V-23, sans fil, Brushless, jardin",
+     "meta_title": "Débroussailleuse sans fil Bosch GFR 18V-23 – 18 V, Brushless",
+     "name": "Débroussailleuse sans fil Bosch Professional GFR 18V-23",
+     "short_description": "Débroussailleuse sans fil Bosch GFR 18V-23, moteur Brushless 18 V, avec lame 3 dents et tête à fil Pro-Tap et système anti-enchevêtrement, 3,6 kg."
+    }
+   },
+   "sku": "bricolya-164892"
+  },
+  {
+   "bricolya_id": 165329,
+   "locales": {
+    "ar": {
+     "description": "سلم مزدوج Jormax من 8 درجات، بارتفاع 2.41 متر في وضع السلم الحر وطول 4.11 أمتار عند الفتح الكامل مقابل الجدار. من الألمنيوم المبثوق عالي المقاومة، يجمع بين المتانة والخفة والأمان، مع درجات مانعة للانزلاق وأحذية مطاطية وحمولة قصوى 150 كغ، ومطابق للمعيار EN131. يستعمل في وضعين: سلم حر دون دعم، أو مفتوحاً للوصول إلى ارتفاعات أكبر. مناسب لأعمال الدهان والتركيب الكهربائي والصيانة وتنظيف الواجهات والوصول إلى الأسطح والرفوف العالية.",
+     "meta_description": "سلم مزدوج Jormax من 8 درجات، 2.41 متر / 4.11 أمتار، ألمنيوم، حمولة 150 كغ، مطابق EN131.",
+     "meta_keywords": "سلم مزدوج, Jormax, سلم ألمنيوم, 8 درجات, EN131, 150 كغ",
+     "meta_title": "سلم مزدوج Jormax – 8 درجات، 2.41 م / 4.11 م",
+     "name": "سلم مزدوج Jormax – 8 درجات، 2.41 م × 4.11 م",
+     "short_description": "سلم مزدوج Jormax من 8 درجات، 2.41 متر في وضع السلم الحر و4.11 أمتار مفتوحاً، ألمنيوم بحمولة 150 كغ ومطابق EN131."
+    },
+    "en": {
+     "description": "Jormax double ladder with 8 steps, 2.41 m high in free-standing position and 4.11 m long when fully extended against a wall. Made from high-resistance extruded aluminium, combining strength, lightness and safety, with non-slip steps, rubber feet and a maximum load of 150 kg, compliant with the EN131 standard. It is used in two ways: free-standing without support, or extended to reach greater heights. Suitable for painting, electrical installation, maintenance, facade cleaning and access to roofs and high shelves.",
+     "meta_description": "Jormax double ladder, 8 steps, 2.41 m / 4.11 m, aluminium, 150 kg load, EN131 compliant.",
+     "meta_keywords": "double ladder, Jormax, aluminium ladder, 8 steps, EN131, 150 kg",
+     "meta_title": "Jormax Double Ladder – 8 Steps, 2.41 m / 4.11 m",
+     "name": "Jormax Double Ladder – 8 Steps, 2.41 m x 4.11 m",
+     "short_description": "Jormax double ladder with 8 steps, 2.41 m free-standing and 4.11 m extended, aluminium with 150 kg load, EN131 compliant."
+    },
+    "fr": {
+     "description": "Échelle double JORMAX de 8 marches, avec une hauteur de 2,41 m en position autoportante et une longueur de 4,11 m une fois déployée contre un mur. Fabriquée en aluminium extrudé haute résistance, elle combine robustesse, légèreté et sécurité, avec des marches antidérapantes, des patins en caoutchouc et une capacité de charge de 150 kg, conforme à la norme EN131. Elle s’utilise de deux façons : en position autoportante sans appui, ou déployée pour atteindre de plus grandes hauteurs. Adaptée aux travaux de peinture, d’installation électrique, de maintenance, de nettoyage de façades et d’accès aux toitures et aux rayonnages élevés.",
+     "meta_description": "Échelle double JORMAX 8 marches, 2,41 m / 4,11 m, aluminium, charge 150 kg, conforme EN131.",
+     "meta_keywords": "échelle double, Jormax, échelle aluminium, 8 marches, EN131, 150 kg",
+     "meta_title": "Échelle double Jormax – 8 marches, 2,41 m / 4,11 m",
+     "name": "Échelle double Jormax – 8 marches, 2,41 m x 4,11 m",
+     "short_description": "Échelle double JORMAX de 8 marches, 2,41 m en position escabeau et 4,11 m déployée, aluminium avec charge de 150 kg, conforme EN131."
+    }
+   },
+   "sku": "bricolya-165329"
+  },
+  {
+   "bricolya_id": 165332,
+   "locales": {
+    "ar": {
+     "description": "سلم مزدوج قابل للتحويل Jormax من 12 درجة، بارتفاع 3.53 أمتار في وضع السلم الحر وطول 5.79 أمتار عند الفتح الكامل مقابل الجدار. من الألمنيوم المبثوق المضلع، مع نظام قفل تلقائي وقاعدة مثبتة ودرجات مانعة للانزلاق وأحذية مطاطية وحمولة قصوى 150 كغ، ومطابق للمعيار الأوروبي EN131. يستعمل سلماً حراً دون نقطة دعم أو مفتوحاً للوصول إلى ارتفاعات كبيرة، مع حزام مضاد للفتح ووصلات فولاذية معالجة ضد التآكل. مثالي لأعمال الأسقف والدهان وصيانة الواجهات والتركيب الكهربائي والصيانة الصناعية وتقليم الأشجار والوصول إلى الرفوف العالية.",
+     "meta_description": "سلم مزدوج Jormax من 12 درجة، 3.53 أمتار / 5.79 أمتار، ألمنيوم، حمولة 150 كغ، مطابق EN131.",
+     "meta_keywords": "سلم مزدوج, Jormax, سلم ألمنيوم, 12 درجة, EN131, 150 كغ",
+     "meta_title": "سلم مزدوج Jormax – 12 درجة، 3.53 م / 5.79 م",
+     "name": "سلم مزدوج Jormax – 12 درجة، 3.53 م × 5.79 م",
+     "short_description": "سلم مزدوج Jormax من 12 درجة، 3.53 أمتار في وضع السلم الحر و5.79 أمتار مفتوحاً، ألمنيوم بحمولة 150 كغ ومطابق EN131."
+    },
+    "en": {
+     "description": "Jormax transformable double ladder with 12 steps, 3.53 m high in free-standing position and 5.79 m long when fully extended against a wall. Made from ribbed extruded aluminium, with an automatic locking system, stabiliser base, non-slip steps, rubber feet and a maximum load of 150 kg, compliant with the European EN131 standard. It is used as a free-standing ladder without a support point, or extended to reach great heights, with an anti-opening strap and corrosion-treated steel joints. Ideal for roofing, painting, facade maintenance, electrical installation, industrial maintenance, tree trimming and access to high shelves.",
+     "meta_description": "Jormax double ladder, 12 steps, 3.53 m / 5.79 m, aluminium, 150 kg load, EN131 compliant.",
+     "meta_keywords": "double ladder, Jormax, aluminium ladder, 12 steps, EN131, 150 kg",
+     "meta_title": "Jormax Double Ladder – 12 Steps, 3.53 m / 5.79 m",
+     "name": "Jormax Double Ladder – 12 Steps, 3.53 m x 5.79 m",
+     "short_description": "Jormax double ladder with 12 steps, 3.53 m free-standing and 5.79 m extended, aluminium with 150 kg load, EN131 compliant."
+    },
+    "fr": {
+     "description": "Échelle double transformable JORMAX de 12 marches, avec une hauteur de 3,53 m en position autoportante et une longueur de 5,79 m une fois déployée contre un mur. Fabriquée en aluminium extrudé nervuré, elle bénéficie d’un système de verrouillage automatique, d’une base stabilisatrice, de marches antidérapantes, de patins en caoutchouc et d’une capacité de charge de 150 kg, conforme à la norme européenne EN131. Elle s’utilise en position escabeau sans point d’appui ou déployée pour atteindre de grandes hauteurs, avec une sangle anti-ouverture et des raccords en acier traités anticorrosion. Idéale pour les travaux de toiture, de peinture, d’entretien de façades, d’installation électrique, de maintenance industrielle, de taille d’arbres et d’accès aux rayonnages de grande hauteur.",
+     "meta_description": "Échelle double JORMAX 12 marches, 3,53 m / 5,79 m, aluminium, charge 150 kg, conforme EN131.",
+     "meta_keywords": "échelle double, Jormax, échelle aluminium, 12 marches, EN131, 150 kg",
+     "meta_title": "Échelle double Jormax – 12 marches, 3,53 m / 5,79 m",
+     "name": "Échelle double Jormax – 12 marches, 3,53 m x 5,79 m",
+     "short_description": "Échelle double JORMAX de 12 marches, 3,53 m en position escabeau et 5,79 m déployée, aluminium avec charge de 150 kg, conforme EN131."
+    }
+   },
+   "sku": "bricolya-165332"
+  },
+  {
+   "bricolya_id": 167196,
+   "locales": {
+    "ar": {
+     "description": "طقم لاسلكي INGCO COSLI250511 يجمع ثلاثة أدوات 20 فولط مكملة: مثقاب طرقي بعزم 76 نيوتن متر ومحرك بدون فحمات، ومستوى ليزر ذاتي التسوية، ومقياس مسافة ليزري حتى 70 متراً. المثقاب بسرعتين 0–500 و0–2000 دورة في الدقيقة وتردد طرق حتى 30000 ضربة في الدقيقة، وظرف معدني 13 مم و22+1+1 وضعية عزم وقفل مغزل وإضاءة LED. مستوى الليزر الأخضر بمدى 0–35 متراً ودقة زائد أو ناقص 1.5 مم على 7 أمتار وتسوية تلقائية في أقل من 3 ثوانٍ. المقياس الليزري يقيس من 0.05 إلى 70 متراً بدقة زائد أو ناقص 2.0 مم، مع قياس المساحة والحجم وفيثاغورس، ويعمل ببطاريتين AAA. المصدر لا يذكر البطاريات والشاحن في محتوى هذا الطقم، فلم أضف شيئاً عنهما.",
+     "meta_description": "طقم لاسلكي INGCO COSLI250511: مثقاب طرقي 76 نيوتن متر ومستوى ليزر 35 متراً ومقياس ليزر 70 متراً.",
+     "meta_keywords": "طقم لاسلكي, INGCO, COSLI250511, مثقاب طرقي, مستوى ليزر, مقياس ليزر",
+     "meta_title": "طقم لاسلكي INGCO COSLI250511 – مثقاب 76 نيوتن متر + ليزر + مقياس",
+     "name": "طقم لاسلكي INGCO COSLI250511 – 3 قطع 20 فولط (مثقاب طرقي + مستوى ليزر + مقياس)",
+     "short_description": "طقم لاسلكي INGCO COSLI250511 بثلاث أدوات 20 فولط: مثقاب طرقي 76 نيوتن متر، ومستوى ليزر ذاتي التسوية حتى 35 متراً، ومقياس ليزر حتى 70 متراً."
+    },
+    "en": {
+     "description": "INGCO COSLI250511 cordless combo kit combining three complementary 20 V tools: a 76 Nm brushless percussion drill, a self-levelling laser level, and a laser distance meter up to 70 m. The drill runs at two speeds, 0 to 500 and 0 to 2000 rpm, with an impact rate up to 30000 blows per minute, a 13 mm metal chuck, 22 plus 1 plus 1 torque settings, spindle lock and LED light. The green laser level works over 0 to 35 m with an accuracy of plus or minus 1.5 mm at 7 m and self-levelling in under 3 seconds. The laser meter measures 0.05 to 70 m with an accuracy of plus or minus 2.0 mm, with area, volume and Pythagoras functions, powered by 2 AAA batteries. The source does not state batteries and charger in this kit's contents, so nothing about them was added.",
+     "meta_description": "INGCO COSLI250511 cordless combo kit: 76 Nm percussion drill, 35 m laser level and 70 m laser meter.",
+     "meta_keywords": "cordless combo kit, INGCO, COSLI250511, percussion drill, laser level, laser meter",
+     "meta_title": "INGCO COSLI250511 Cordless Combo Kit – 76 Nm Drill + Laser + Meter",
+     "name": "INGCO COSLI250511 Cordless Combo Kit – 3 Pieces 20 V (Percussion Drill + Laser Level + Distance Meter)",
+     "short_description": "INGCO COSLI250511 cordless combo kit with three 20 V tools: 76 Nm percussion drill, self-levelling laser level up to 35 m, and laser meter up to 70 m."
+    },
+    "fr": {
+     "description": "Kit combiné sans fil INGCO COSLI250511 associant trois outils 20 V complémentaires : une perceuse à percussion de 76 Nm à moteur sans balais, un niveau laser autonivelant et un télémètre laser jusqu’à 70 m. La perceuse fonctionne à 2 vitesses, 0 à 500 et 0 à 2 000 tr/min, avec une fréquence de frappe jusqu’à 30 000 coups par minute, un mandrin métallique de 13 mm, 22+1+1 réglages de couple, un verrouillage de broche et un éclairage LED. Le niveau laser vert couvre 0 à 35 m avec une précision de plus ou moins 1,5 mm à 7 m et un autonivellement en moins de 3 secondes. Le télémètre mesure de 0,05 à 70 m avec une précision de plus ou moins 2,0 mm, avec des fonctions de surface, de volume et de Pythagore, alimenté par 2 piles AAA. La source ne précise pas les batteries et le chargeur dans le contenu de ce kit, donc rien n’a été ajouté à ce sujet.",
+     "meta_description": "Kit combiné sans fil INGCO COSLI250511 : perceuse à percussion 76 Nm, niveau laser 35 m et télémètre 70 m.",
+     "meta_keywords": "kit combiné, INGCO, COSLI250511, perceuse à percussion, niveau laser, télémètre",
+     "meta_title": "Kit combiné sans fil INGCO COSLI250511 – perceuse 76 Nm + laser + télémètre",
+     "name": "Kit combiné sans fil INGCO COSLI250511 – 3 pièces 20 V (perceuse à percussion + niveau laser + télémètre)",
+     "short_description": "Kit combiné sans fil INGCO COSLI250511 avec 3 outils 20 V : perceuse à percussion de 76 Nm, niveau laser autonivelant jusqu’à 35 m et télémètre jusqu’à 70 m."
+    }
+   },
+   "sku": "bricolya-167196"
+  },
+  {
+   "bricolya_id": 167198,
+   "locales": {
+    "ar": {
+     "description": "طقم لاسلكي INGCO CKLI20277 يجمع أداتين 20 فولط بمحرك بدون فحمات: مثقاب طرقي بعزم 66 نيوتن متر ومفك صدمات بعزم 285 نيوتن متر. المثقاب بسرعتين 0–500 و0–2000 دورة في الدقيقة وتردد طرق حتى 30000 ضربة في الدقيقة، وظرف معدني 13 مم و22+1+1 وضعية عزم وقفل مغزل وإضاءة LED. مفك الصدمات برأس سداسي 6.35 مم وثلاث سرعات 0–1600 و0–1900 و0–2600 دورة في الدقيقة وتردد طرق حتى 2900 ضربة في الدقيقة، مثالي للبراغي الطويلة والمسامير الكبيرة. يأتي مع بطاريتين 2.0 أمبير ساعة وشاحن و47 ملحقاً في حقيبة نقل، جاهزاً للاستعمال في الثقب والبراغي في الخشب والمعدن والبناء وأعمال النجارة والتجديد.",
+     "meta_description": "طقم لاسلكي INGCO CKLI20277: مثقاب طرقي 66 نيوتن متر ومفك صدمات 285 نيوتن متر، مع بطاريتين و47 ملحقاً.",
+     "meta_keywords": "طقم لاسلكي, INGCO, CKLI20277, مثقاب طرقي, مفك صدمات, 20 فولط",
+     "meta_title": "طقم لاسلكي INGCO CKLI20277 – مثقاب 66 نيوتن متر + مفك صدمات 285 نيوتن متر",
+     "name": "طقم لاسلكي INGCO CKLI20277 – قطعتان 20 فولط (مثقاب طرقي + مفك صدمات)",
+     "short_description": "طقم لاسلكي INGCO CKLI20277 بأداتين 20 فولط: مثقاب طرقي 66 نيوتن متر ومفك صدمات 285 نيوتن متر، مع بطاريتين 2.0 أمبير ساعة و47 ملحقاً."
+    },
+    "en": {
+     "description": "INGCO CKLI20277 cordless combo kit combining two brushless 20 V tools: a 66 Nm percussion drill and a 285 Nm impact driver. The drill runs at two speeds, 0 to 500 and 0 to 2000 rpm, with an impact rate up to 30000 blows per minute, a 13 mm metal chuck, 22 plus 1 plus 1 torque settings, spindle lock and LED light. The impact driver has a 6.35 mm hexagonal bit holder and three speeds, 0 to 1600, 0 to 1900 and 0 to 2600 rpm, with an impact rate up to 2900 blows per minute, ideal for long screws and large bolts. Supplied with two 2.0 Ah batteries, a charger and 47 accessories in a carrying case, ready to use for drilling and screwing in wood, metal and masonry and for carpentry and renovation work.",
+     "meta_description": "INGCO CKLI20277 cordless combo kit: 66 Nm percussion drill and 285 Nm impact driver, with two batteries and 47 accessories.",
+     "meta_keywords": "cordless combo kit, INGCO, CKLI20277, percussion drill, impact driver, 20 V",
+     "meta_title": "INGCO CKLI20277 Cordless Combo Kit – 66 Nm Drill + 285 Nm Impact Driver",
+     "name": "INGCO CKLI20277 Cordless Combo Kit – 2 Pieces 20 V (Percussion Drill + Impact Driver)",
+     "short_description": "INGCO CKLI20277 cordless combo kit with two 20 V tools: 66 Nm percussion drill and 285 Nm impact driver, with two 2.0 Ah batteries and 47 accessories."
+    },
+    "fr": {
+     "description": "Kit combiné sans fil INGCO CKLI20277 associant deux outils 20 V à moteur sans balais : une perceuse à percussion de 66 Nm et une visseuse à chocs de 285 Nm. La perceuse fonctionne à 2 vitesses, 0 à 500 et 0 à 2 000 tr/min, avec une fréquence de frappe jusqu’à 30 000 coups par minute, un mandrin métallique de 13 mm, 22+1+1 réglages de couple, un verrouillage de broche et un éclairage LED. La visseuse à chocs dispose d’un embout hexagonal de 6,35 mm et de 3 vitesses, 0 à 1 600, 0 à 1 900 et 0 à 2 600 tr/min, avec une fréquence de frappe jusqu’à 2 900 coups par minute, idéale pour visser rapidement de longues vis et de gros boulons. Livré avec 2 batteries de 2,0 Ah, un chargeur et 47 accessoires dans une valise de transport, prêt à l’emploi pour le perçage et le vissage dans le bois, le métal et la maçonnerie, ainsi que pour la menuiserie et la rénovation.",
+     "meta_description": "Kit combiné sans fil INGCO CKLI20277 : perceuse à percussion 66 Nm et visseuse à chocs 285 Nm, avec 2 batteries et 47 accessoires.",
+     "meta_keywords": "kit combiné, INGCO, CKLI20277, perceuse à percussion, visseuse à chocs, 20 V",
+     "meta_title": "Kit combiné sans fil INGCO CKLI20277 – perceuse 66 Nm + visseuse 285 Nm",
+     "name": "Kit combiné sans fil INGCO CKLI20277 – 2 pièces 20 V (perceuse à percussion + visseuse à chocs)",
+     "short_description": "Kit combiné sans fil INGCO CKLI20277 avec 2 outils 20 V : perceuse à percussion de 66 Nm et visseuse à chocs de 285 Nm, avec 2 batteries de 2,0 Ah et 47 accessoires."
+    }
+   },
+   "sku": "bricolya-167198"
+  },
+  {
+   "bricolya_id": 167200,
+   "locales": {
+    "ar": {
+     "description": "طقم لاسلكي INGCO COSLI250183 يجمع ثلاثة أدوات 20 فولط بمحرك بدون فحمات: مطرقة ثاقبة SDS Plus، وجلاخة زاوية 115 مم، ومصباح LED. المطرقة الثاقبة CRHLI20268 بسرعة 0–1100 دورة في الدقيقة وتردد طرق 0–5000 ضربة في الدقيقة وطاقة ضرب 2.5 جول، وسعة خرسانة 26 مم وفولاذ 13 مم وخشب 30 مم. الجلاخة CAGLI27153 بقرص 115 مم وخيط M14 وثلاث سرعات 3000 و6000 و9000 دورة في الدقيقة، وقدرتها مذكورة في المصدر 1000 واط. المصباح CWLI2088 بقدرة LED 22.5 واط وسطوع 2000 لومن ورأس قابل للتوجيه 130 درجة. يأتي مع بطاريتين 4.0 أمبير ساعة وشاحن و3 ريش SDS Plus وأزميل و10 أقراص كاشطة 115 مم في حقيبة نقل.",
+     "meta_description": "طقم لاسلكي INGCO COSLI250183: مطرقة ثاقبة SDS Plus 2.5 جول وجلاخة 115 مم ومصباح LED، مع بطاريتين 4.0 أمبير ساعة.",
+     "meta_keywords": "طقم لاسلكي, INGCO, COSLI250183, مطرقة ثاقبة, جلاخة, مصباح LED",
+     "meta_title": "طقم لاسلكي INGCO COSLI250183 – مطرقة ثاقبة + جلاخة + مصباح LED",
+     "name": "طقم لاسلكي INGCO COSLI250183 – 3 قطع 20 فولط (مطرقة ثاقبة + جلاخة + مصباح)",
+     "short_description": "طقم لاسلكي INGCO COSLI250183 بثلاث أدوات 20 فولط: مطرقة ثاقبة SDS Plus 2.5 جول، وجلاخة زاوية 115 مم، ومصباح LED، مع بطاريتين 4.0 أمبير ساعة."
+    },
+    "en": {
+     "description": "INGCO COSLI250183 cordless combo kit combining three brushless 20 V tools: an SDS Plus rotary hammer, a 115 mm angle grinder, and an LED lamp. The CRHLI20268 rotary hammer runs at 0 to 1100 rpm with an impact rate of 0 to 5000 blows per minute and 2.5 J impact energy, with concrete capacity 26 mm, steel 13 mm and wood 30 mm. The CAGLI27153 grinder has a 115 mm disc, M14 thread and three speeds of 3000, 6000 and 9000 rpm, with power stated in the source as 1000 W. The CWLI2088 lamp has 22.5 W LED power, 2000 lumens brightness and a 130-degree adjustable head. Supplied with two 4.0 Ah batteries and a charger, 3 SDS Plus bits, a chisel and 10 abrasive discs of 115 mm in a carrying case.",
+     "meta_description": "INGCO COSLI250183 cordless combo kit: 2.5 J SDS Plus rotary hammer, 115 mm grinder and LED lamp, with two 4.0 Ah batteries.",
+     "meta_keywords": "cordless combo kit, INGCO, COSLI250183, rotary hammer, grinder, LED lamp",
+     "meta_title": "INGCO COSLI250183 Cordless Combo Kit – Rotary Hammer + Grinder + LED Lamp",
+     "name": "INGCO COSLI250183 Cordless Combo Kit – 3 Pieces 20 V (Rotary Hammer + Angle Grinder + Lamp)",
+     "short_description": "INGCO COSLI250183 cordless combo kit with three 20 V tools: 2.5 J SDS Plus rotary hammer, 115 mm angle grinder and LED lamp, with two 4.0 Ah batteries."
+    },
+    "fr": {
+     "description": "Kit combiné sans fil INGCO COSLI250183 associant trois outils 20 V à moteur sans balais : un marteau perforateur SDS Plus, une meuleuse d’angle de 115 mm et une lampe LED. Le perforateur CRHLI20268 fonctionne à 0 à 1 100 tr/min avec une fréquence de frappe de 0 à 5 000 coups par minute et une énergie d’impact de 2,5 J, avec une capacité béton de 26 mm, acier de 13 mm et bois de 30 mm. La meuleuse CAGLI27153 a un disque de 115 mm, un filetage M14 et trois vitesses de 3 000, 6 000 et 9 000 tr/min, avec une puissance indiquée dans la source de 1 000 W. La lampe CWLI2088 a une puissance LED de 22,5 W, une luminosité de 2 000 lumens et une tête orientable à 130 degrés. Livré avec 2 batteries de 4,0 Ah et un chargeur, 3 mèches SDS Plus, un burin et 10 disques abrasifs de 115 mm dans un coffret de transport.",
+     "meta_description": "Kit combiné sans fil INGCO COSLI250183 : perforateur SDS Plus 2,5 J, meuleuse 115 mm et lampe LED, avec 2 batteries 4,0 Ah.",
+     "meta_keywords": "kit combiné, INGCO, COSLI250183, perforateur, meuleuse, lampe LED",
+     "meta_title": "Kit combiné sans fil INGCO COSLI250183 – perforateur + meuleuse + lampe LED",
+     "name": "Kit combiné sans fil INGCO COSLI250183 – 3 pièces 20 V (marteau perforateur + meuleuse d’angle + lampe)",
+     "short_description": "Kit combiné sans fil INGCO COSLI250183 avec 3 outils 20 V : perforateur SDS Plus 2,5 J, meuleuse d’angle 115 mm et lampe LED, avec 2 batteries 4,0 Ah."
+    }
+   },
+   "sku": "bricolya-167200"
+  },
+  {
+   "bricolya_id": 167202,
+   "locales": {
+    "ar": {
+     "description": "حقيبة أدوات INGCO HKTHP41482 من 148 قطعة حول مثقاب لاسلكي 12 فولط، تغطي معظم احتياجات الأعمال اليدوية اليومية: البراغي والثقب والقياس والأدوات اليدوية الصغيرة، في حقيبة تخزين. المثقاب CDLI12456 بسرعة 0–750 دورة في الدقيقة وعزم أقصى 20 نيوتن متر وظرف بلاستيكي 0.8–10 مم و15+1 وضعية عزم، وبطارية 1.5 أمبير ساعة تشحن عبر USB-C. تشمل الحقيبة مفاتيح وكماشة ومطرقة ومتراً وسكيناً ومفاتيح ألن وريش خشب ومعدن ورؤوس براغي متنوعة ومقابس Cr-V وبراغي وخوابير متنوعة، لتركيب الأثاث والإصلاحات الصغيرة والصيانة العامة في المنزل أو المكتب.",
+     "meta_description": "حقيبة أدوات INGCO HKTHP41482 من 148 قطعة مع مثقاب لاسلكي 12 فولط وعزم 20 نيوتن متر وشحن USB-C.",
+     "meta_keywords": "حقيبة أدوات, INGCO, HKTHP41482, 148 قطعة, مثقاب 12 فولط, أدوات يدوية",
+     "meta_title": "حقيبة أدوات INGCO HKTHP41482 – 148 قطعة مع مثقاب لاسلكي 12 فولط",
+     "name": "حقيبة أدوات INGCO HKTHP41482 – 148 قطعة مع مثقاب لاسلكي 12 فولط",
+     "short_description": "حقيبة أدوات INGCO HKTHP41482 من 148 قطعة مع مثقاب لاسلكي 12 فولط بعزم 20 نيوتن متر وبطارية 1.5 أمبير ساعة تشحن عبر USB-C."
+    },
+    "en": {
+     "description": "INGCO HKTHP41482 tool kit of 148 pieces built around a 12 V cordless drill, covering most everyday DIY needs: screwing, drilling, measuring and small hand tools, in a storage case. The CDLI12456 drill runs at 0 to 750 rpm with a maximum torque of 20 Nm, a 0.8 to 10 mm plastic chuck and 15 plus 1 torque settings, with a 1.5 Ah battery charging via USB-C. The kit includes wrenches, pliers, a hammer, a tape measure, a knife, Allen keys, wood and metal drill bits, varied screwdriver bits, Cr-V sockets, and assorted screws and wall plugs, for furniture assembly, small repairs and general maintenance at home or in the office.",
+     "meta_description": "INGCO HKTHP41482 tool kit, 148 pieces, with 12 V cordless drill, 20 Nm torque, USB-C charging.",
+     "meta_keywords": "tool kit, INGCO, HKTHP41482, 148 pieces, 12 V drill, hand tools",
+     "meta_title": "INGCO HKTHP41482 Tool Kit – 148 Pieces with 12 V Cordless Drill",
+     "name": "INGCO HKTHP41482 Tool Kit – 148 Pieces with 12 V Cordless Drill",
+     "short_description": "INGCO HKTHP41482 tool kit of 148 pieces with a 12 V cordless drill, 20 Nm torque and 1.5 Ah battery charging via USB-C."
+    },
+    "fr": {
+     "description": "Coffret d’outils INGCO HKTHP41482 de 148 pièces autour d’une perceuse sans fil 12 V, couvrant la quasi-totalité des besoins de bricolage courant : vissage, perçage, mesure et petit outillage à main, dans une valise de rangement. La perceuse CDLI12456 fonctionne à 0 à 750 tr/min avec un couple maximal de 20 Nm, un mandrin plastique de 0,8 à 10 mm et 15+1 réglages de couple, avec une batterie de 1,5 Ah se rechargeant via USB-C. Le coffret comprend des clés, une pince, un marteau, un mètre, un couteau, des jeux de clés Allen, des forets à bois et métal, des embouts de vissage variés, des douilles Cr-V, ainsi que des vis et chevilles assorties, pour le montage de meubles, les petites réparations et la maintenance générale à la maison ou au bureau.",
+     "meta_description": "Coffret d’outils INGCO HKTHP41482, 148 pièces, avec perceuse sans fil 12 V, couple 20 Nm, charge USB-C.",
+     "meta_keywords": "coffret d’outils, INGCO, HKTHP41482, 148 pièces, perceuse 12 V, outils à main",
+     "meta_title": "Coffret d’outils INGCO HKTHP41482 – 148 pièces avec perceuse sans fil 12 V",
+     "name": "Coffret de 148 outils INGCO avec perceuse sans fil 12 V [HKTHP41482]",
+     "short_description": "Coffret d’outils INGCO HKTHP41482 de 148 pièces avec perceuse sans fil 12 V, couple de 20 Nm et batterie de 1,5 Ah à charge USB-C."
+    }
+   },
+   "sku": "bricolya-167202"
+  },
+  {
+   "bricolya_id": 167204,
+   "locales": {
+    "ar": {
+     "description": "مثقاب طرقي لاسلكي احترافي INGCO CIDLI429982 بمحرك بدون فحمات 42 فولط وعزم أقصى 99 نيوتن متر وتردد طرق حتى 30000 ضربة في الدقيقة، للثقب والبراغي المكثفة في الخشب والمعدن والبناء. سرعتان ميكانيكيتان 0–500 و0–2000 دورة في الدقيقة، وظرف معدني 13 مم و22+1+1 وضعية عزم وقفل مغزل وإضاءة LED ومؤشر شحن البطارية. يأتي مع بطاريتين 2.0 أمبير ساعة وشاحن ومجموعة ملحقات كاملة: ريش خشب مسطحة وريش بناء وريش HSS ورؤوس براغي صدمات ومقابس مغناطيسية، في حقيبة نقل.",
+     "meta_description": "مثقاب طرقي لاسلكي INGCO CIDLI429982 بمحرك بدون فحمات 42 فولط وعزم 99 نيوتن متر، مع بطاريتين 2.0 أمبير ساعة.",
+     "meta_keywords": "مثقاب طرقي, INGCO, CIDLI429982, Brushless, 42 فولط, 99 نيوتن متر",
+     "meta_title": "مثقاب طرقي لاسلكي INGCO CIDLI429982 – Brushless 42 فولط، 99 نيوتن متر",
+     "name": "مثقاب طرقي لاسلكي INGCO CIDLI429982 – Brushless 42 فولط، 99 نيوتن متر",
+     "short_description": "مثقاب طرقي لاسلكي INGCO CIDLI429982 بمحرك بدون فحمات 42 فولط وعزم 99 نيوتن متر، مع بطاريتين 2.0 أمبير ساعة وشاحن وملحقات."
+    },
+    "en": {
+     "description": "INGCO CIDLI429982 professional cordless percussion drill with a brushless 42 V motor, maximum torque of 99 Nm and impact rate up to 30000 blows per minute, for intensive drilling and screwing in wood, metal and masonry. Two mechanical speeds, 0 to 500 and 0 to 2000 rpm, 13 mm metal chuck, 22 plus 1 plus 1 torque settings, spindle lock, LED light and battery charge indicator. Supplied with two 2.0 Ah batteries, a charger and a complete accessory set: flat wood bits, masonry bits, HSS bits, impact screwdriver bits and magnetic sockets, in a carrying case.",
+     "meta_description": "INGCO CIDLI429982 cordless percussion drill, brushless 42 V, 99 Nm torque, with two 2.0 Ah batteries.",
+     "meta_keywords": "percussion drill, INGCO, CIDLI429982, brushless, 42 V, 99 Nm",
+     "meta_title": "INGCO CIDLI429982 Cordless Percussion Drill – Brushless 42 V, 99 Nm",
+     "name": "INGCO CIDLI429982 Cordless Percussion Drill – Brushless 42 V, 99 Nm",
+     "short_description": "INGCO CIDLI429982 cordless percussion drill, brushless 42 V motor, 99 Nm torque, with two 2.0 Ah batteries, charger and accessories."
+    },
+    "fr": {
+     "description": "Perceuse à percussion sans fil professionnelle INGCO CIDLI429982 avec moteur sans balais 42 V, couple maximal de 99 Nm et fréquence de frappe jusqu’à 30 000 coups par minute, pour le perçage et le vissage intensifs dans le bois, le métal et la maçonnerie. Deux vitesses mécaniques, 0 à 500 et 0 à 2 000 tr/min, mandrin métallique de 13 mm, 22+1+1 réglages de couple, verrouillage de broche, éclairage LED et indicateur de charge de batterie. Livrée avec 2 batteries de 2,0 Ah, un chargeur et un jeu complet d’accessoires : forets plats à bois, forets à maçonnerie, forets HSS, embouts de vissage à chocs et douilles magnétiques, dans un coffret de transport.",
+     "meta_description": "Perceuse à percussion sans fil INGCO CIDLI429982, sans balais 42 V, couple 99 Nm, avec 2 batteries 2,0 Ah.",
+     "meta_keywords": "perceuse à percussion, INGCO, CIDLI429982, sans balais, 42 V, 99 Nm",
+     "meta_title": "Perceuse à percussion sans fil INGCO CIDLI429982 – sans balais 42 V, 99 Nm",
+     "name": "Perceuse à percussion sans fil brushless INGCO 42V 99Nm [CIDLI429982]",
+     "short_description": "Perceuse à percussion sans fil INGCO CIDLI429982, moteur sans balais 42 V, couple de 99 Nm, avec 2 batteries de 2,0 Ah, chargeur et accessoires."
+    }
+   },
+   "sku": "bricolya-167204"
+  },
+  {
+   "bricolya_id": 167206,
+   "locales": {
+    "ar": {
+     "description": "مفتاح صدمات لاسلكي احترافي INGCO CIWLI42602 بمحرك بدون فحمات 42 فولط، بعزم شد 600 نيوتن متر وعزم فك 750 نيوتن متر، لميكانيكا السيارات وأعمال التثبيت الثقيلة. ثلاث سرعات 0–1700 و0–2100 و0–2300 دورة في الدقيقة، وتردد طرق حتى 3300 ضربة في الدقيقة، على رأس مربع 1/2 بوصة. إضاءة عمل LED، و7 مقابس مرفقة من 14 إلى 24 مم، ومحول مربع 1/2 بوصة إلى سداسي 1/4 بوصة، ورأسان للبراغي، ومشبك حزام. يأتي مع بطاريتين 2.0 أمبير ساعة وشاحن وحقيبة نقل.",
+     "meta_description": "مفتاح صدمات لاسلكي INGCO CIWLI42602 بمحرك بدون فحمات 42 فولط، عزم شد 600 نيوتن متر وفك 750 نيوتن متر.",
+     "meta_keywords": "مفتاح صدمات, INGCO, CIWLI42602, 42 فولط, 600 نيوتن متر, ميكانيكا",
+     "meta_title": "مفتاح صدمات لاسلكي INGCO CIWLI42602 – 42 فولط، 600 نيوتن متر",
+     "name": "مفتاح صدمات لاسلكي INGCO CIWLI42602 – Brushless 42 فولط، 600 نيوتن متر",
+     "short_description": "مفتاح صدمات لاسلكي INGCO CIWLI42602 بمحرك بدون فحمات 42 فولط، عزم شد 600 نيوتن متر وفك 750 نيوتن متر، مع بطاريتين و7 مقابس."
+    },
+    "en": {
+     "description": "INGCO CIWLI42602 professional cordless impact wrench with a brushless 42 V motor, 600 Nm tightening torque and 750 Nm loosening torque, for automotive mechanics and heavy fastening work. Three speeds, 0 to 1700, 0 to 2100 and 0 to 2300 rpm, impact rate up to 3300 blows per minute, on a 1/2 inch square drive. LED work light, 7 sockets supplied from 14 to 24 mm, a 1/2 inch square to 1/4 inch hexagonal adapter, two screwdriver bits and a belt clip. Supplied with two 2.0 Ah batteries, a charger and a carrying case.",
+     "meta_description": "INGCO CIWLI42602 cordless impact wrench, brushless 42 V, 600 Nm tightening and 750 Nm loosening torque.",
+     "meta_keywords": "impact wrench, INGCO, CIWLI42602, 42 V, 600 Nm, mechanics",
+     "meta_title": "INGCO CIWLI42602 Cordless Impact Wrench – 42 V, 600 Nm",
+     "name": "INGCO CIWLI42602 Cordless Impact Wrench – Brushless 42 V, 600 Nm",
+     "short_description": "INGCO CIWLI42602 cordless impact wrench, brushless 42 V motor, 600 Nm tightening and 750 Nm loosening torque, with two batteries and 7 sockets."
+    },
+    "fr": {
+     "description": "Clé à chocs sans fil professionnelle INGCO CIWLI42602 avec moteur sans balais 42 V, couple de serrage de 600 Nm et couple de desserrage de 750 Nm, pour la mécanique automobile et les travaux de fixation lourde. Trois vitesses, 0 à 1 700, 0 à 2 100 et 0 à 2 300 tr/min, fréquence de frappe jusqu’à 3 300 coups par minute, sur un carré de 1/2 pouce. Éclairage de travail LED, 7 douilles fournies de 14 à 24 mm, adaptateur carré 1/2 pouce vers hexagonal 1/4 de pouce, 2 embouts de vissage et clip de ceinture. Livrée avec 2 batteries de 2,0 Ah, un chargeur et une valise de transport.",
+     "meta_description": "Clé à chocs sans fil INGCO CIWLI42602, sans balais 42 V, couple de serrage 600 Nm et de desserrage 750 Nm.",
+     "meta_keywords": "clé à chocs, INGCO, CIWLI42602, 42 V, 600 Nm, mécanique",
+     "meta_title": "Clé à chocs sans fil INGCO CIWLI42602 – 42 V, 600 Nm",
+     "name": "Clé à chocs sans fil brushless INGCO 42V 600Nm [CIWLI42602]",
+     "short_description": "Clé à chocs sans fil INGCO CIWLI42602, moteur sans balais 42 V, couple de serrage de 600 Nm et de desserrage de 750 Nm, avec 2 batteries et 7 douilles."
+    }
+   },
+   "sku": "bricolya-167206"
+  },
+  {
+   "bricolya_id": 167208,
+   "locales": {
+    "ar": {
+     "description": "مطرقة ثاقبة لاسلكية احترافية INGCO CRHLI422482 بمحرك بدون فحمات 42 فولط وظرف SDS Plus، لثقب الخرسانة والفولاذ والخشب والتكسير الخفيف. سعة الخرسانة حتى 26 مم، والفولاذ 13 مم، والخشب 30 مم، مع تغيير سريع للملحقات. إضاءة عمل LED تحسن الرؤية في الأماكن المظلمة، وبطاريات ليثيوم-أيون 42 فولط توفر استقلالية مناسبة للورشات الاحترافية. تشمل المجموعة ريش SDS Plus وأزاميل وبطاريات وشاحن 42 فولط وحقيبة نقل، حسب المصدر دون تحديد العدد.",
+     "meta_description": "مطرقة ثاقبة لاسلكية INGCO CRHLI422482 بمحرك بدون فحمات 42 فولط وظرف SDS Plus، للخرسانة حتى 26 مم.",
+     "meta_keywords": "مطرقة ثاقبة, INGCO, CRHLI422482, Brushless, 42 فولط, SDS Plus",
+     "meta_title": "مطرقة ثاقبة لاسلكية INGCO CRHLI422482 – Brushless 42 فولط، SDS Plus",
+     "name": "مطرقة ثاقبة لاسلكية INGCO CRHLI422482 – Brushless 42 فولط، SDS Plus",
+     "short_description": "مطرقة ثاقبة لاسلكية INGCO CRHLI422482 بمحرك بدون فحمات 42 فولط وظرف SDS Plus، للخرسانة حتى 26 مم والفولاذ 13 مم والخشب 30 مم."
+    },
+    "en": {
+     "description": "INGCO CRHLI422482 professional cordless rotary hammer with a brushless 42 V motor and SDS Plus chuck, for drilling concrete, steel and wood and for light chiselling. Concrete capacity up to 26 mm, steel 13 mm and wood 30 mm, with quick accessory change. Built-in LED work light improves visibility in dark areas, and 42 V lithium-ion batteries provide autonomy suited to professional sites. The kit includes SDS Plus bits and chisels, 42 V batteries and charger and a carrying case, with no quantities stated in the source.",
+     "meta_description": "INGCO CRHLI422482 cordless rotary hammer, brushless 42 V, SDS Plus chuck, concrete up to 26 mm.",
+     "meta_keywords": "rotary hammer, INGCO, CRHLI422482, brushless, 42 V, SDS Plus",
+     "meta_title": "INGCO CRHLI422482 Cordless Rotary Hammer – Brushless 42 V, SDS Plus",
+     "name": "INGCO CRHLI422482 Cordless Rotary Hammer – Brushless 42 V, SDS Plus",
+     "short_description": "INGCO CRHLI422482 cordless rotary hammer, brushless 42 V motor and SDS Plus chuck, for concrete up to 26 mm, steel 13 mm and wood 30 mm."
+    },
+    "fr": {
+     "description": "Marteau perforateur sans fil professionnel INGCO CRHLI422482 avec moteur sans balais 42 V et mandrin SDS Plus, pour le perçage du béton, de l’acier et du bois ainsi que pour le burinage léger. Capacité béton jusqu’à 26 mm, acier de 13 mm et bois de 30 mm, avec un changement rapide des accessoires. L’éclairage de travail LED intégré améliore la visibilité dans les zones sombres, et les batteries lithium-ion 42 V assurent une autonomie adaptée aux chantiers professionnels. Le coffret comprend des mèches SDS Plus et des burins, des batteries et un chargeur 42 V et une valise de transport, sans quantités précisées dans la source.",
+     "meta_description": "Marteau perforateur sans fil INGCO CRHLI422482, sans balais 42 V, mandrin SDS Plus, béton jusqu’à 26 mm.",
+     "meta_keywords": "marteau perforateur, INGCO, CRHLI422482, sans balais, 42 V, SDS Plus",
+     "meta_title": "Marteau perforateur sans fil INGCO CRHLI422482 – sans balais 42 V, SDS Plus",
+     "name": "Marteau perforateur sans fil brushless INGCO 42V SDS-Plus [CRHLI422482]",
+     "short_description": "Marteau perforateur sans fil INGCO CRHLI422482, moteur sans balais 42 V et mandrin SDS Plus, pour le béton jusqu’à 26 mm, l’acier 13 mm et le bois 30 mm."
+    }
+   },
+   "sku": "bricolya-167208"
+  },
+  {
+   "bricolya_id": 167210,
+   "locales": {
+    "ar": {
+     "description": "جلاخة زاوية لاسلكية احترافية INGCO CAGLI4128112 بمحرك بدون فحمات 42 فولط وقدرة ممتصة 1280 واط، لأقراص 115 مم، للقطع والجلخ المكثف للمعدن. ثلاث سرعات 3000 و6500 و10000 دورة في الدقيقة، وخيط مغزل M14، مناسبة للقطع وإزالة النتوءات والصنفرة. تأتي مع بطاريتين 2.5 أمبير ساعة وشاحن ومجموعة أقراص كبيرة: 25 قرص قطع معدني و3 أقراص لاميلا بدرجات P40 وP60 وP80 وقرص ألماس فائق النحافة، في حقيبة نقل. مناسبة لأعمال البناء والحدادة وتجهيز الأسطح قبل الدهان أو اللحام.",
+     "meta_description": "جلاخة زاوية لاسلكية INGCO CAGLI4128112 بمحرك بدون فحمات 42 فولط وقدرة 1280 واط، قرص 115 مم، مع بطاريتين.",
+     "meta_keywords": "جلاخة زاوية, INGCO, CAGLI4128112, Brushless, 42 فولط, 115 مم",
+     "meta_title": "جلاخة زاوية لاسلكية INGCO CAGLI4128112 – Brushless 42 فولط، 1280 واط، 115 مم",
+     "name": "جلاخة زاوية لاسلكية INGCO CAGLI4128112 – Brushless 42 فولط، 1280 واط، 115 مم",
+     "short_description": "جلاخة زاوية لاسلكية INGCO CAGLI4128112 بمحرك بدون فحمات 42 فولط وقدرة 1280 واط، لأقراص 115 مم، مع بطاريتين 2.5 أمبير ساعة وأقراص."
+    },
+    "en": {
+     "description": "INGCO CAGLI4128112 professional cordless angle grinder with a brushless 42 V motor and 1280 W absorbed power, for 115 mm discs, for intensive metal cutting and grinding. Three speeds, 3000, 6500 and 10000 rpm, M14 spindle thread, suitable for cutting, deburring and sanding. Supplied with two 2.5 Ah batteries, a charger and a large disc set: 25 metal cutting discs, 3 flap discs in P40, P60 and P80 grits and one ultra-thin diamond disc, in a carrying case. Suitable for construction and metalwork and for preparing surfaces before painting or welding.",
+     "meta_description": "INGCO CAGLI4128112 cordless angle grinder, brushless 42 V, 1280 W, 115 mm disc, with two batteries.",
+     "meta_keywords": "angle grinder, INGCO, CAGLI4128112, brushless, 42 V, 115 mm",
+     "meta_title": "INGCO CAGLI4128112 Cordless Angle Grinder – Brushless 42 V, 1280 W, 115 mm",
+     "name": "INGCO CAGLI4128112 Cordless Angle Grinder – Brushless 42 V, 1280 W, 115 mm",
+     "short_description": "INGCO CAGLI4128112 cordless angle grinder, brushless 42 V motor, 1280 W, for 115 mm discs, with two 2.5 Ah batteries and discs."
+    },
+    "fr": {
+     "description": "Meuleuse d’angle sans fil professionnelle INGCO CAGLI4128112 avec moteur sans balais 42 V et puissance absorbée de 1 280 W, pour des disques de 115 mm, pour la découpe et le meulage intensifs du métal. Trois vitesses, 3 000, 6 500 et 10 000 tr/min, filetage de broche M14, adaptée à la découpe, à l’ébavurage et au ponçage. Livrée avec 2 batteries de 2,5 Ah, un chargeur et un large assortiment de disques : 25 disques abrasifs de découpe métal, 3 disques à lamelles en grains P40, P60 et P80 et un disque diamant ultrafin, dans un coffret de transport. Adaptée aux travaux de construction et de métallerie et à la préparation des surfaces avant peinture ou soudure.",
+     "meta_description": "Meuleuse d’angle sans fil INGCO CAGLI4128112, sans balais 42 V, 1 280 W, disque 115 mm, avec 2 batteries.",
+     "meta_keywords": "meuleuse d’angle, INGCO, CAGLI4128112, sans balais, 42 V, 115 mm",
+     "meta_title": "Meuleuse d’angle sans fil INGCO CAGLI4128112 – sans balais 42 V, 1 280 W, 115 mm",
+     "name": "Meuleuse d’angle sans fil brushless INGCO 42V 1280W 115mm [CAGLI4128112]",
+     "short_description": "Meuleuse d’angle sans fil INGCO CAGLI4128112, moteur sans balais 42 V, puissance de 1 280 W, pour disques de 115 mm, avec 2 batteries de 2,5 Ah et disques."
+    }
+   },
+   "sku": "bricolya-167210"
+  },
+  {
+   "bricolya_id": 167212,
+   "locales": {
+    "ar": {
+     "description": "ملمعة لاسلكية احترافية INGCO APLI42181 بمحرك بدون فحمات 42 فولط وصحن 180 مم وخيط M14، لتلميع الأسطح المعدنية والخشب وهياكل السيارات. سرعة متغيرة من 400 إلى 2500 دورة في الدقيقة تناسب مستويات التشطيب المختلفة، مع مقبض D قابل للإزالة لثبات أفضل في الأعمال الطويلة. تشمل المجموعة صحناً ذاتي اللصق وصحنَين إسفنجيين وصحناً من الصوف، للانتقال من الكشط إلى التلميع النهائي حسب السطح. تأتي مع بطارية واحدة 2.0 أمبير ساعة وشاحن وحقيبة نقل.",
+     "meta_description": "ملمعة لاسلكية INGCO APLI42181 بمحرك بدون فحمات 42 فولط وصحن 180 مم وسرعة متغيرة 400–2500 دورة في الدقيقة.",
+     "meta_keywords": "ملمعة, INGCO, APLI42181, Brushless, 42 فولط, تلميع سيارات",
+     "meta_title": "ملمعة لاسلكية INGCO APLI42181 – Brushless 42 فولط، 180 مم",
+     "name": "ملمعة لاسلكية INGCO APLI42181 – Brushless 42 فولط، 180 مم",
+     "short_description": "ملمعة لاسلكية INGCO APLI42181 بمحرك بدون فحمات 42 فولط وصحن 180 مم وسرعة متغيرة من 400 إلى 2500 دورة في الدقيقة."
+    },
+    "en": {
+     "description": "INGCO APLI42181 professional cordless polisher with a brushless 42 V motor, 180 mm pad and M14 thread, for polishing metal surfaces, wood and car bodywork. Variable speed from 400 to 2500 rpm to suit different finishing levels, with a removable D-handle for better hold during long work. The kit includes a self-grip pad, two sponge pads and a wool pad, for moving from stripping to final polishing depending on the surface. Supplied with one 2.0 Ah battery, a charger and a carrying bag.",
+     "meta_description": "INGCO APLI42181 cordless polisher, brushless 42 V, 180 mm pad, variable speed 400 to 2500 rpm.",
+     "meta_keywords": "polisher, INGCO, APLI42181, brushless, 42 V, car polishing",
+     "meta_title": "INGCO APLI42181 Cordless Polisher – Brushless 42 V, 180 mm",
+     "name": "INGCO APLI42181 Cordless Polisher – Brushless 42 V, 180 mm",
+     "short_description": "INGCO APLI42181 cordless polisher, brushless 42 V motor, 180 mm pad and variable speed from 400 to 2500 rpm."
+    },
+    "fr": {
+     "description": "Polisseuse sans fil professionnelle INGCO APLI42181 avec moteur sans balais 42 V, plateau de 180 mm et filetage M14, pour le polissage des surfaces métalliques, du bois et de la carrosserie automobile. Vitesse variable de 400 à 2 500 tr/min, adaptée aux différents niveaux de finition, avec une poignée D amovible pour un meilleur maintien lors des travaux prolongés. Le kit comprend un plateau auto-agrippant, deux plateaux en éponge et un plateau en laine, permettant de passer du décapage au lustrage final selon la surface traitée. Livrée avec une batterie de 2,0 Ah, un chargeur et un sac de transport.",
+     "meta_description": "Polisseuse sans fil INGCO APLI42181, sans balais 42 V, plateau 180 mm, vitesse variable 400 à 2 500 tr/min.",
+     "meta_keywords": "polisseuse, INGCO, APLI42181, sans balais, 42 V, polissage carrosserie",
+     "meta_title": "Polisseuse sans fil INGCO APLI42181 – sans balais 42 V, 180 mm",
+     "name": "Polisseuse sans fil brushless INGCO 42V 180mm [APLI42181]",
+     "short_description": "Polisseuse sans fil INGCO APLI42181, moteur sans balais 42 V, plateau de 180 mm et vitesse variable de 400 à 2 500 tr/min."
+    }
+   },
+   "sku": "bricolya-167212"
+  },
+  {
+   "bricolya_id": 167214,
+   "locales": {
+    "ar": {
+     "description": "طقم بطاريات وشاحن INGCO FBCPM25221 يشمل بطاريتين ليثيوم-أيون 42 فولط بسعة 2.5 أمبير ساعة لكل منهما وشاحناً واحداً، متوافق مع جميع أدوات منصة INGCO اللاسلكية P42M. مثالي لتمديد الاستقلالية أو تجديد بطاريات أدوات 42 فولط، مع تناوب البطاريات لعدم توقف العمل. كل بطارية مزودة بمؤشر LED للشحن. الشاحن FCLI42021 يعمل بدخل 220–240 فولط 50/60 هرتز وخرج 42 فولط و2 أمبير، لشحن فعال لبطاريات المجموعة.",
+     "meta_description": "طقم بطاريات وشاحن INGCO FBCPM25221: بطاريتان 42 فولط 2.5 أمبير ساعة وشاحن، متوافق مع منصة P42M.",
+     "meta_keywords": "بطارية, شاحن, INGCO, FBCPM25221, 42 فولط, 2.5 أمبير ساعة",
+     "meta_title": "طقم بطاريات وشاحن INGCO FBCPM25221 – 42 فولط، 2×2.5 أمبير ساعة",
+     "name": "طقم بطاريات وشاحن INGCO FBCPM25221 – 42 فولط (2×2.5 أمبير ساعة + شاحن)",
+     "short_description": "طقم بطاريات وشاحن INGCO FBCPM25221: بطاريتان ليثيوم-أيون 42 فولط 2.5 أمبير ساعة وشاحن، متوافق مع منصة P42M."
+    },
+    "en": {
+     "description": "INGCO FBCPM25221 battery and charger kit including two 42 V lithium-ion batteries of 2.5 Ah each and one charger, compatible with all tools on the INGCO P42M cordless platform. Ideal for extending autonomy or renewing the batteries of your 42 V tools, with batteries alternated so work never stops. Each battery has an LED charge indicator. The FCLI42021 charger runs on 220 to 240 V input at 50/60 Hz with a 42 V, 2 A output, for efficient charging of the range's batteries.",
+     "meta_description": "INGCO FBCPM25221 battery and charger kit: two 42 V 2.5 Ah batteries and charger, compatible with the P42M platform.",
+     "meta_keywords": "battery, charger, INGCO, FBCPM25221, 42 V, 2.5 Ah",
+     "meta_title": "INGCO FBCPM25221 Battery and Charger Kit – 42 V, 2 x 2.5 Ah",
+     "name": "INGCO FBCPM25221 Battery and Charger Kit – 42 V (2 x 2.5 Ah + Charger)",
+     "short_description": "INGCO FBCPM25221 battery and charger kit: two 42 V lithium-ion 2.5 Ah batteries and a charger, compatible with the P42M platform."
+    },
+    "fr": {
+     "description": "Kit batterie et chargeur INGCO FBCPM25221 comprenant 2 batteries lithium-ion 42 V de 2,5 Ah chacune et 1 chargeur, compatibles avec tous les outils de la plateforme sans fil P42M d’INGCO. Idéal pour prolonger l’autonomie ou renouveler les batteries de vos outils 42 V, en alternant les batteries pour ne jamais interrompre le travail. Chaque batterie est équipée d’un indicateur LED de charge. Le chargeur FCLI42021 fonctionne sur une tension d’entrée de 220 à 240 V à 50/60 Hz pour une sortie de 42 V, 2 A, assurant une recharge efficace des batteries de la gamme.",
+     "meta_description": "Kit batterie et chargeur INGCO FBCPM25221 : 2 batteries 42 V 2,5 Ah et chargeur, compatible avec la plateforme P42M.",
+     "meta_keywords": "batterie, chargeur, INGCO, FBCPM25221, 42 V, 2,5 Ah",
+     "meta_title": "Kit batterie et chargeur INGCO FBCPM25221 – 42 V, 2 x 2,5 Ah",
+     "name": "Kit batterie et chargeur sans fil INGCO 42V (2×2.5Ah + chargeur) [FBCPM25221]",
+     "short_description": "Kit batterie et chargeur INGCO FBCPM25221 : 2 batteries lithium-ion 42 V de 2,5 Ah et un chargeur, compatibles avec la plateforme P42M."
+    }
+   },
+   "sku": "bricolya-167214"
+  },
+  {
+   "bricolya_id": 167216,
+   "locales": {
+    "ar": {
+     "description": "مثقاب طرقي لاسلكي احترافي INGCO CIDLI201668 بمحرك بدون فحمات 20 فولط وعزم أقصى 166 نيوتن متر وتردد طرق حتى 31500 ضربة في الدقيقة، لأصعب أعمال الثقب والبراغي. سرعتان ميكانيكيتان 0–550 و0–2100 دورة في الدقيقة، وظرف معدني Jacobs 13 مم و23+1+1 وضعية عزم وقفل مغزل وإضاءة LED. بطاريتان 5.0 أمبير ساعة توفران استقلالية طويلة لأيام العمل المكثفة. يأتي مع ريش خشب مسطحة وريش بناء وريش HSS ورأسَي براغي صدمات ومقبض مساعد وحقيبة نقل، للثقب في الخشب والمعدن والبناء وأعمال البناء والنجارة.",
+     "meta_description": "مثقاب طرقي لاسلكي INGCO CIDLI201668 بمحرك بدون فحمات 20 فولط وعزم 166 نيوتن متر، مع بطاريتين 5.0 أمبير ساعة.",
+     "meta_keywords": "مثقاب طرقي, INGCO, CIDLI201668, Brushless, 20 فولط, 166 نيوتن متر",
+     "meta_title": "مثقاب طرقي لاسلكي INGCO CIDLI201668 – Brushless 20 فولط، 166 نيوتن متر",
+     "name": "مثقاب طرقي لاسلكي INGCO CIDLI201668 – Brushless 20 فولط، 166 نيوتن متر",
+     "short_description": "مثقاب طرقي لاسلكي INGCO CIDLI201668 بمحرك بدون فحمات 20 فولط وعزم 166 نيوتن متر، مع بطاريتين 5.0 أمبير ساعة وشاحن وملحقات."
+    },
+    "en": {
+     "description": "INGCO CIDLI201668 professional cordless percussion drill with a brushless 20 V motor, maximum torque of 166 Nm and impact rate up to 31500 blows per minute, for the most demanding drilling and screwing work. Two mechanical speeds, 0 to 550 and 0 to 2100 rpm, 13 mm metal Jacobs chuck, 23 plus 1 plus 1 torque settings, spindle lock and LED light. Two 5.0 Ah batteries provide long autonomy for intensive working days. Supplied with flat wood bits, masonry bits, HSS bits, two impact screwdriver bits, an auxiliary handle and a carrying case, for drilling wood, metal and masonry and for construction and carpentry work.",
+     "meta_description": "INGCO CIDLI201668 cordless percussion drill, brushless 20 V, 166 Nm torque, with two 5.0 Ah batteries.",
+     "meta_keywords": "percussion drill, INGCO, CIDLI201668, brushless, 20 V, 166 Nm",
+     "meta_title": "INGCO CIDLI201668 Cordless Percussion Drill – Brushless 20 V, 166 Nm",
+     "name": "INGCO CIDLI201668 Cordless Percussion Drill – Brushless 20 V, 166 Nm",
+     "short_description": "INGCO CIDLI201668 cordless percussion drill, brushless 20 V motor, 166 Nm torque, with two 5.0 Ah batteries, charger and accessories."
+    },
+    "fr": {
+     "description": "Perceuse à percussion sans fil professionnelle INGCO CIDLI201668 avec moteur sans balais 20 V, couple maximal de 166 Nm et fréquence de frappe jusqu’à 31 500 coups par minute, pour les travaux de perçage et de vissage les plus exigeants. Deux vitesses mécaniques, 0 à 550 et 0 à 2 100 tr/min, mandrin Jacobs métallique de 13 mm, 23+1+1 réglages de couple, verrouillage de broche et éclairage LED. Les 2 batteries de 5,0 Ah fournies garantissent une longue autonomie pour les journées de travail intensives. Livrée avec des forets plats à bois, des forets à maçonnerie, des forets HSS, 2 embouts de vissage à chocs, une poignée auxiliaire et un coffret de transport, pour percer le bois, le métal et la maçonnerie et pour les travaux de construction et de charpente.",
+     "meta_description": "Perceuse à percussion sans fil INGCO CIDLI201668, sans balais 20 V, couple 166 Nm, avec 2 batteries 5,0 Ah.",
+     "meta_keywords": "perceuse à percussion, INGCO, CIDLI201668, sans balais, 20 V, 166 Nm",
+     "meta_title": "Perceuse à percussion sans fil INGCO CIDLI201668 – sans balais 20 V, 166 Nm",
+     "name": "Perceuse à percussion sans fil brushless INGCO 20V 166Nm [CIDLI201668]",
+     "short_description": "Perceuse à percussion sans fil INGCO CIDLI201668, moteur sans balais 20 V, couple de 166 Nm, avec 2 batteries de 5,0 Ah, chargeur et accessoires."
+    }
+   },
+   "sku": "bricolya-167216"
+  },
+  {
+   "bricolya_id": 167218,
+   "locales": {
+    "ar": {
+     "description": "مثقاب طرقي لاسلكي احترافي INGCO CIDLI208687 بمحرك بدون فحمات 20 فولط وعزم أقصى 86 نيوتن متر وتردد طرق حتى 30000 ضربة في الدقيقة، توازن جيد بين القوة والدقة. سرعتان ميكانيكيتان 0–500 و0–2000 دورة في الدقيقة، وظرف معدني 13 مم و22+1+1 وضعية عزم وقفل مغزل وإضاءة LED. يأتي مع بطاريتين 2.0 أمبير ساعة وشاحن و47 ملحقاً تشمل ريش بناء ورؤوس براغي، جاهزاً لمعظم أعمال الثقب والبراغي في الخشب والمعدن والبناء وأعمال البناء والتجديد.",
+     "meta_description": "مثقاب طرقي لاسلكي INGCO CIDLI208687 بمحرك بدون فحمات 20 فولط وعزم 86 نيوتن متر، مع بطاريتين و47 ملحقاً.",
+     "meta_keywords": "مثقاب طرقي, INGCO, CIDLI208687, Brushless, 20 فولط, 86 نيوتن متر",
+     "meta_title": "مثقاب طرقي لاسلكي INGCO CIDLI208687 – Brushless 20 فولط، 86 نيوتن متر",
+     "name": "مثقاب طرقي لاسلكي INGCO CIDLI208687 – Brushless 20 فولط، 86 نيوتن متر",
+     "short_description": "مثقاب طرقي لاسلكي INGCO CIDLI208687 بمحرك بدون فحمات 20 فولط وعزم 86 نيوتن متر، مع بطاريتين 2.0 أمبير ساعة و47 ملحقاً."
+    },
+    "en": {
+     "description": "INGCO CIDLI208687 professional cordless percussion drill with a brushless 20 V motor, maximum torque of 86 Nm and impact rate up to 30000 blows per minute, a good balance of power and precision. Two mechanical speeds, 0 to 500 and 0 to 2000 rpm, 13 mm metal chuck, 22 plus 1 plus 1 torque settings, spindle lock and LED light. Supplied with two 2.0 Ah batteries, a charger and 47 accessories including masonry bits and screwdriver bits, ready for most drilling and screwing work in wood, metal and masonry and for construction and renovation.",
+     "meta_description": "INGCO CIDLI208687 cordless percussion drill, brushless 20 V, 86 Nm torque, with two batteries and 47 accessories.",
+     "meta_keywords": "percussion drill, INGCO, CIDLI208687, brushless, 20 V, 86 Nm",
+     "meta_title": "INGCO CIDLI208687 Cordless Percussion Drill – Brushless 20 V, 86 Nm",
+     "name": "INGCO CIDLI208687 Cordless Percussion Drill – Brushless 20 V, 86 Nm",
+     "short_description": "INGCO CIDLI208687 cordless percussion drill, brushless 20 V motor, 86 Nm torque, with two 2.0 Ah batteries and 47 accessories."
+    },
+    "fr": {
+     "description": "Perceuse à percussion sans fil professionnelle INGCO CIDLI208687 avec moteur sans balais 20 V, couple maximal de 86 Nm et fréquence de frappe jusqu’à 30 000 coups par minute, un bon équilibre entre puissance et précision. Deux vitesses mécaniques, 0 à 500 et 0 à 2 000 tr/min, mandrin métallique de 13 mm, 22+1+1 réglages de couple, verrouillage de broche et éclairage LED. Livrée avec 2 batteries de 2,0 Ah, un chargeur et 47 accessoires incluant des forets à maçonnerie et des embouts, prête pour la plupart des travaux de perçage et de vissage dans le bois, le métal et la maçonnerie et pour la construction et la rénovation.",
+     "meta_description": "Perceuse à percussion sans fil INGCO CIDLI208687, sans balais 20 V, couple 86 Nm, avec 2 batteries et 47 accessoires.",
+     "meta_keywords": "perceuse à percussion, INGCO, CIDLI208687, sans balais, 20 V, 86 Nm",
+     "meta_title": "Perceuse à percussion sans fil INGCO CIDLI208687 – sans balais 20 V, 86 Nm",
+     "name": "Perceuse à percussion sans fil brushless INGCO 20V 86Nm [CIDLI208687]",
+     "short_description": "Perceuse à percussion sans fil INGCO CIDLI208687, moteur sans balais 20 V, couple de 86 Nm, avec 2 batteries de 2,0 Ah et 47 accessoires."
+    }
+   },
+   "sku": "bricolya-167218"
+  },
+  {
+   "bricolya_id": 167220,
+   "locales": {
+    "ar": {
+     "description": "مفك صدمات زاوية لاسلكي INGCO CAIRLI208 مدمج بمحرك بدون فحمات 20 فولط وعزم أقصى 80 نيوتن متر، للبراغي في الأماكن الضيقة. تصميم بزاوية قائمة ورأس سداسي 6.35 مم يصل إلى البراغي والصواميل التي يصعب الوصول إليها، مثالي لميكانيكا السيارات والصيانة. ثلاث سرعات 0–1500 و0–2000 و0–2200 دورة في الدقيقة، وتردد طرق حتى 3400 ضربة في الدقيقة. يأتي مع 3 مقابس (6 و8 و10 مم) ورأسَي براغي وبطاريتين 2.0 أمبير ساعة وشاحن، جاهزاً للاستعمال فوراً.",
+     "meta_description": "مفك صدمات زاوية لاسلكي INGCO CAIRLI208 بمحرك بدون فحمات 20 فولط وعزم 80 نيوتن متر، للأماكن الضيقة.",
+     "meta_keywords": "مفك صدمات زاوية, INGCO, CAIRLI208, Brushless, 20 فولط, 80 نيوتن متر",
+     "meta_title": "مفك صدمات زاوية لاسلكي INGCO CAIRLI208 – Brushless 20 فولط، 80 نيوتن متر",
+     "name": "مفك صدمات زاوية لاسلكي INGCO CAIRLI208 – Brushless 20 فولط، 80 نيوتن متر",
+     "short_description": "مفك صدمات زاوية لاسلكي INGCO CAIRLI208 بمحرك بدون فحمات 20 فولط وعزم 80 نيوتن متر، بتصميم زاوية قائمة للأماكن الضيقة."
+    },
+    "en": {
+     "description": "INGCO CAIRLI208 compact cordless angle impact driver with a brushless 20 V motor and maximum torque of 80 Nm, for screwing in confined spaces. Right-angle design and 6.35 mm hexagonal bit holder reach screws and nuts that are hard to access, ideal for automotive mechanics and maintenance. Three speeds, 0 to 1500, 0 to 2000 and 0 to 2200 rpm, and impact rate up to 3400 blows per minute. Supplied with 3 sockets (6, 8 and 10 mm), two screwdriver bits, two 2.0 Ah batteries and a charger, ready to use immediately.",
+     "meta_description": "INGCO CAIRLI208 cordless angle impact driver, brushless 20 V, 80 Nm torque, for confined spaces.",
+     "meta_keywords": "angle impact driver, INGCO, CAIRLI208, brushless, 20 V, 80 Nm",
+     "meta_title": "INGCO CAIRLI208 Cordless Angle Impact Driver – Brushless 20 V, 80 Nm",
+     "name": "INGCO CAIRLI208 Cordless Angle Impact Driver – Brushless 20 V, 80 Nm",
+     "short_description": "INGCO CAIRLI208 compact cordless angle impact driver, brushless 20 V motor, 80 Nm torque, right-angle design for confined spaces."
+    },
+    "fr": {
+     "description": "Visseuse à chocs d’angle sans fil INGCO CAIRLI208, compacte, avec moteur sans balais 20 V et couple maximal de 80 Nm, pour le vissage dans les espaces restreints. Sa conception à angle droit et son embout hexagonal de 6,35 mm atteignent des vis et écrous difficilement accessibles, idéale pour la mécanique automobile et la maintenance. Trois vitesses, 0 à 1 500, 0 à 2 000 et 0 à 2 200 tr/min, et une fréquence de frappe jusqu’à 3 400 coups par minute. Livrée avec 3 douilles (6, 8 et 10 mm), 2 embouts de vissage, 2 batteries de 2,0 Ah et un chargeur, prête à l’emploi immédiatement.",
+     "meta_description": "Visseuse à chocs d’angle sans fil INGCO CAIRLI208, sans balais 20 V, couple 80 Nm, pour les espaces restreints.",
+     "meta_keywords": "visseuse à chocs d’angle, INGCO, CAIRLI208, sans balais, 20 V, 80 Nm",
+     "meta_title": "Visseuse à chocs d’angle sans fil INGCO CAIRLI208 – sans balais 20 V, 80 Nm",
+     "name": "Visseuse à chocs d’angle sans fil brushless INGCO 20V 80Nm [CAIRLI208]",
+     "short_description": "Visseuse à chocs d’angle sans fil INGCO CAIRLI208, moteur sans balais 20 V, couple de 80 Nm, conception à angle droit pour les espaces restreints."
+    }
+   },
+   "sku": "bricolya-167220"
+  },
+  {
+   "bricolya_id": 167222,
+   "locales": {
+    "ar": {
+     "description": "جلاخة زاوية لاسلكية احترافية INGCO CAGLI212025 بمحرك بدون فحمات 20 فولط وقدرة ممتصة 1200 واط، لأقراص 115 مم، للقطع والجلخ المكثف للمعدن. ثلاث سرعات 3000 و6000 و9000 دورة في الدقيقة، وخيط مغزل M14، مناسبة للقطع وإزالة النتوءات والصنفرة. مقبض مساعد مضاد للاهتزاز يقلل التعب في الأعمال الطويلة ويحسن التحكم أثناء القطع. تنبيه: القرص والبطارية والشاحن يباعون بشكل منفصل حسب المصدر. مناسبة لأعمال البناء والحدادة وتجهيز الأسطح قبل الدهان أو اللحام.",
+     "meta_description": "جلاخة زاوية لاسلكية INGCO CAGLI212025 بمحرك بدون فحمات 20 فولط وقدرة 1200 واط، قرص 115 مم، بدون بطارية.",
+     "meta_keywords": "جلاخة زاوية, INGCO, CAGLI212025, Brushless, 20 فولط, 115 مم",
+     "meta_title": "جلاخة زاوية لاسلكية INGCO CAGLI212025 – Brushless 20 فولط، 1200 واط، 115 مم",
+     "name": "جلاخة زاوية لاسلكية INGCO CAGLI212025 – Brushless 20 فولط، 1200 واط، 115 مم",
+     "short_description": "جلاخة زاوية لاسلكية INGCO CAGLI212025 بمحرك بدون فحمات 20 فولط وقدرة 1200 واط، لأقراص 115 مم، مع مقبض مضاد للاهتزاز."
+    },
+    "en": {
+     "description": "INGCO CAGLI212025 professional cordless angle grinder with a brushless 20 V motor and 1200 W absorbed power, for 115 mm discs, for intensive metal cutting and grinding. Three speeds, 3000, 6000 and 9000 rpm, M14 spindle thread, suitable for cutting, deburring and sanding. Anti-vibration auxiliary handle reduces fatigue during long work and improves control while cutting. Note: disc, battery and charger are sold separately according to the source. Suitable for construction and metalwork and for preparing surfaces before painting or welding.",
+     "meta_description": "INGCO CAGLI212025 cordless angle grinder, brushless 20 V, 1200 W, 115 mm disc, battery not included.",
+     "meta_keywords": "angle grinder, INGCO, CAGLI212025, brushless, 20 V, 115 mm",
+     "meta_title": "INGCO CAGLI212025 Cordless Angle Grinder – Brushless 20 V, 1200 W, 115 mm",
+     "name": "INGCO CAGLI212025 Cordless Angle Grinder – Brushless 20 V, 1200 W, 115 mm",
+     "short_description": "INGCO CAGLI212025 cordless angle grinder, brushless 20 V motor, 1200 W, for 115 mm discs, with anti-vibration handle."
+    },
+    "fr": {
+     "description": "Meuleuse d’angle sans fil professionnelle INGCO CAGLI212025 avec moteur sans balais 20 V et puissance absorbée de 1 200 W, pour des disques de 115 mm, pour la découpe et le meulage intensifs du métal. Trois vitesses, 3 000, 6 000 et 9 000 tr/min, filetage de broche M14, adaptée à la découpe, à l’ébavurage et au ponçage. La poignée auxiliaire anti-vibration réduit la fatigue lors des travaux prolongés et améliore le contrôle de l’outil pendant la découpe. Note : disque, batterie et chargeur vendus séparément selon la source. Adaptée aux travaux de construction et de métallerie et à la préparation des surfaces avant peinture ou soudure.",
+     "meta_description": "Meuleuse d’angle sans fil INGCO CAGLI212025, sans balais 20 V, 1 200 W, disque 115 mm, sans batterie.",
+     "meta_keywords": "meuleuse d’angle, INGCO, CAGLI212025, sans balais, 20 V, 115 mm",
+     "meta_title": "Meuleuse d’angle sans fil INGCO CAGLI212025 – sans balais 20 V, 1 200 W, 115 mm",
+     "name": "Meuleuse d’angle sans fil brushless INGCO 20V 1200W 115mm [CAGLI212025]",
+     "short_description": "Meuleuse d’angle sans fil INGCO CAGLI212025, moteur sans balais 20 V, puissance de 1 200 W, pour disques de 115 mm, avec poignée anti-vibration."
+    }
+   },
+   "sku": "bricolya-167222"
+  },
+  {
+   "bricolya_id": 167224,
+   "locales": {
+    "ar": {
+     "description": "مطرقة ثاقبة لاسلكية احترافية INGCO CRHLI212282 بمحرك بدون فحمات 20 فولط وظرف SDS Plus وطاقة ضرب 2.0 جول، مدمجة وخفيفة لثقب الخرسانة والبناء اليومي. سرعة 0–1100 دورة في الدقيقة وتردد طرق 0–5400 ضربة في الدقيقة، وسعة خرسانة 22 مم وفولاذ 13 مم وخشب 28 مم. إضاءة عمل LED، وتأتي مع 3 ريش SDS Plus (6 و8 و10 مم) وأزميل وبطاريتين 4.0 أمبير ساعة وشاحن وحقيبة نقل، جاهزة للعمل فوراً في التجديد والتركيب والصيانة والتكسير الخفيف.",
+     "meta_description": "مطرقة ثاقبة لاسلكية INGCO CRHLI212282 بمحرك بدون فحمات 20 فولط وطاقة ضرب 2.0 جول، للخرسانة حتى 22 مم.",
+     "meta_keywords": "مطرقة ثاقبة, INGCO, CRHLI212282, Brushless, 20 فولط, SDS Plus",
+     "meta_title": "مطرقة ثاقبة لاسلكية INGCO CRHLI212282 – Brushless 20 فولط، 2.0 جول، 22 مم",
+     "name": "مطرقة ثاقبة لاسلكية INGCO CRHLI212282 – Brushless 20 فولط، 22 مم، 2.0 جول",
+     "short_description": "مطرقة ثاقبة لاسلكية INGCO CRHLI212282 بمحرك بدون فحمات 20 فولط وطاقة ضرب 2.0 جول وظرف SDS Plus، للخرسانة حتى 22 مم."
+    },
+    "en": {
+     "description": "INGCO CRHLI212282 professional cordless rotary hammer with a brushless 20 V motor, SDS Plus chuck and 2.0 J impact energy, compact and light for everyday concrete and masonry drilling. Speed 0 to 1100 rpm and impact rate 0 to 5400 blows per minute, with concrete capacity 22 mm, steel 13 mm and wood 28 mm. LED work light, supplied with 3 SDS Plus bits (6, 8 and 10 mm), a chisel, two 4.0 Ah batteries, a charger and a carrying case, ready to work immediately for renovation, installation, maintenance and light chiselling.",
+     "meta_description": "INGCO CRHLI212282 cordless rotary hammer, brushless 20 V, 2.0 J impact energy, concrete up to 22 mm.",
+     "meta_keywords": "rotary hammer, INGCO, CRHLI212282, brushless, 20 V, SDS Plus",
+     "meta_title": "INGCO CRHLI212282 Cordless Rotary Hammer – Brushless 20 V, 2.0 J, 22 mm",
+     "name": "INGCO CRHLI212282 Cordless Rotary Hammer – Brushless 20 V, 22 mm, 2.0 J",
+     "short_description": "INGCO CRHLI212282 cordless rotary hammer, brushless 20 V motor, 2.0 J impact energy and SDS Plus chuck, for concrete up to 22 mm."
+    },
+    "fr": {
+     "description": "Marteau perforateur sans fil professionnel INGCO CRHLI212282 avec moteur sans balais 20 V, mandrin SDS Plus et énergie d’impact de 2,0 J, compact et léger pour le perçage courant du béton et de la maçonnerie. Vitesse de 0 à 1 100 tr/min et fréquence de frappe de 0 à 5 400 coups par minute, avec une capacité béton de 22 mm, acier de 13 mm et bois de 28 mm. Éclairage LED, livré avec 3 forets SDS Plus (6, 8 et 10 mm), un burin, 2 batteries de 4,0 Ah, un chargeur et un coffret de transport, immédiatement opérationnel pour la rénovation, l’installation, la maintenance et le burinage léger.",
+     "meta_description": "Marteau perforateur sans fil INGCO CRHLI212282, sans balais 20 V, énergie d’impact 2,0 J, béton jusqu’à 22 mm.",
+     "meta_keywords": "marteau perforateur, INGCO, CRHLI212282, sans balais, 20 V, SDS Plus",
+     "meta_title": "Marteau perforateur sans fil INGCO CRHLI212282 – sans balais 20 V, 2,0 J, 22 mm",
+     "name": "Marteau perforateur sans fil brushless INGCO 20V 22mm 2.0J [CRHLI212282]",
+     "short_description": "Marteau perforateur sans fil INGCO CRHLI212282, moteur sans balais 20 V, énergie d’impact de 2,0 J et mandrin SDS Plus, pour le béton jusqu’à 22 mm."
+    }
+   },
+   "sku": "bricolya-167224"
+  },
+  {
+   "bricolya_id": 167226,
+   "locales": {
+    "ar": {
+     "description": "مطرقة ثاقبة لاسلكية احترافية INGCO CRHLI20268 بمحرك بدون فحمات 20 فولط وظرف SDS Plus وطاقة ضرب 2.5 جول، بأربع وظائف: الثقب والثقب الطرقي والتكسير والبراغي. سرعة 0–1100 دورة في الدقيقة وتردد طرق 0–5000 ضربة في الدقيقة، وسعة خرسانة 26 مم وفولاذ 13 مم وخشب 30 مم. إضاءة عمل LED، وتأتي مع 3 ريش SDS Plus وأزميل. البطارية والشاحن يباعان بشكل منفصل حسب المصدر. مناسبة لثقب الخرسانة والبناء والتكسير الخفيف وأعمال البناء والتجديد والتركيب والصيانة.",
+     "meta_description": "مطرقة ثاقبة لاسلكية INGCO CRHLI20268 بمحرك بدون فحمات 20 فولط وطاقة ضرب 2.5 جول، 4 وظائف، بدون بطارية.",
+     "meta_keywords": "مطرقة ثاقبة, INGCO, CRHLI20268, Brushless, 20 فولط, SDS Plus",
+     "meta_title": "مطرقة ثاقبة لاسلكية INGCO CRHLI20268 – Brushless 20 فولط، 2.5 جول، 26 مم",
+     "name": "مطرقة ثاقبة لاسلكية INGCO CRHLI20268 – Brushless 20 فولط، 26 مم، 2.5 جول",
+     "short_description": "مطرقة ثاقبة لاسلكية INGCO CRHLI20268 بمحرك بدون فحمات 20 فولط وطاقة ضرب 2.5 جول وظرف SDS Plus، بأربع وظائف، للخرسانة حتى 26 مم."
+    },
+    "en": {
+     "description": "INGCO CRHLI20268 professional cordless rotary hammer with a brushless 20 V motor, SDS Plus chuck and 2.5 J impact energy, with four functions: drilling, percussion drilling, chiselling and screwing. Speed 0 to 1100 rpm and impact rate 0 to 5000 blows per minute, with concrete capacity 26 mm, steel 13 mm and wood 30 mm. LED work light, supplied with 3 SDS Plus bits and a chisel. Battery and charger sold separately according to the source. Suitable for drilling concrete and masonry, light chiselling, and construction, renovation, installation and maintenance work.",
+     "meta_description": "INGCO CRHLI20268 cordless rotary hammer, brushless 20 V, 2.5 J impact energy, 4 functions, battery not included.",
+     "meta_keywords": "rotary hammer, INGCO, CRHLI20268, brushless, 20 V, SDS Plus",
+     "meta_title": "INGCO CRHLI20268 Cordless Rotary Hammer – Brushless 20 V, 2.5 J, 26 mm",
+     "name": "INGCO CRHLI20268 Cordless Rotary Hammer – Brushless 20 V, 26 mm, 2.5 J",
+     "short_description": "INGCO CRHLI20268 cordless rotary hammer, brushless 20 V motor, 2.5 J impact energy and SDS Plus chuck, four functions, for concrete up to 26 mm."
+    },
+    "fr": {
+     "description": "Marteau perforateur sans fil professionnel INGCO CRHLI20268 avec moteur sans balais 20 V, mandrin SDS Plus et énergie d’impact de 2,5 J, avec 4 fonctions : perçage, perçage à percussion, burinage et vissage. Vitesse de 0 à 1 100 tr/min et fréquence de frappe de 0 à 5 000 coups par minute, avec une capacité béton de 26 mm, acier de 13 mm et bois de 30 mm. Éclairage LED, livré avec 3 forets SDS Plus et un burin. Batterie et chargeur vendus séparément selon la source. Adapté au perçage du béton et de la maçonnerie, au burinage léger et aux travaux de construction, de rénovation, d’installation et de maintenance.",
+     "meta_description": "Marteau perforateur sans fil INGCO CRHLI20268, sans balais 20 V, énergie d’impact 2,5 J, 4 fonctions, sans batterie.",
+     "meta_keywords": "marteau perforateur, INGCO, CRHLI20268, sans balais, 20 V, SDS Plus",
+     "meta_title": "Marteau perforateur sans fil INGCO CRHLI20268 – sans balais 20 V, 2,5 J, 26 mm",
+     "name": "Marteau perforateur sans fil brushless INGCO 20V 26mm 2.5J [CRHLI20268]",
+     "short_description": "Marteau perforateur sans fil INGCO CRHLI20268, moteur sans balais 20 V, énergie d’impact de 2,5 J et mandrin SDS Plus, 4 fonctions, pour le béton jusqu’à 26 mm."
+    }
+   },
+   "sku": "bricolya-167226"
+  },
+  {
+   "bricolya_id": 167228,
+   "locales": {
+    "ar": {
+     "description": "مطرقة ثاقبة لاسلكية احترافية INGCO CRHLI202689 بمحرك بدون فحمات 20 فولط وظرف SDS Plus وطاقة ضرب 2.5 جول، بأربع وظائف: الثقب والثقب الطرقي والتكسير والبراغي. سرعة 0–1100 دورة في الدقيقة وتردد طرق 0–5000 ضربة في الدقيقة، وسعة خرسانة 26 مم وفولاذ 13 مم وخشب 30 مم. إضاءة عمل LED، وتأتي مع 3 ريش SDS Plus وأزميل. البطارية والشاحن يباعان بشكل منفصل حسب المصدر. مناسبة لثقب الخرسانة والبناء والتكسير الخفيف وأعمال البناء والتجديد والتركيب والصيانة.",
+     "meta_description": "مطرقة ثاقبة لاسلكية INGCO CRHLI202689 بمحرك بدون فحمات 20 فولط وطاقة ضرب 2.5 جول، 4 وظائف، بدون بطارية.",
+     "meta_keywords": "مطرقة ثاقبة, INGCO, CRHLI202689, Brushless, 20 فولط, SDS Plus",
+     "meta_title": "مطرقة ثاقبة لاسلكية INGCO CRHLI202689 – Brushless 20 فولط، 2.5 جول، 26 مم",
+     "name": "مطرقة ثاقبة لاسلكية INGCO CRHLI202689 – Brushless 20 فولط، 26 مم، 2.5 جول",
+     "short_description": "مطرقة ثاقبة لاسلكية INGCO CRHLI202689 بمحرك بدون فحمات 20 فولط وطاقة ضرب 2.5 جول وظرف SDS Plus، بأربع وظائف، للخرسانة حتى 26 مم."
+    },
+    "en": {
+     "description": "INGCO CRHLI202689 professional cordless rotary hammer with a brushless 20 V motor, SDS Plus chuck and 2.5 J impact energy, with four functions: drilling, percussion drilling, chiselling and screwing. Speed 0 to 1100 rpm and impact rate 0 to 5000 blows per minute, with concrete capacity 26 mm, steel 13 mm and wood 30 mm. LED work light, supplied with 3 SDS Plus bits and a chisel. Battery and charger sold separately according to the source. Suitable for drilling concrete and masonry, light chiselling, and construction, renovation, installation and maintenance work.",
+     "meta_description": "INGCO CRHLI202689 cordless rotary hammer, brushless 20 V, 2.5 J impact energy, 4 functions, battery not included.",
+     "meta_keywords": "rotary hammer, INGCO, CRHLI202689, brushless, 20 V, SDS Plus",
+     "meta_title": "INGCO CRHLI202689 Cordless Rotary Hammer – Brushless 20 V, 2.5 J, 26 mm",
+     "name": "INGCO CRHLI202689 Cordless Rotary Hammer – Brushless 20 V, 26 mm, 2.5 J",
+     "short_description": "INGCO CRHLI202689 cordless rotary hammer, brushless 20 V motor, 2.5 J impact energy and SDS Plus chuck, four functions, for concrete up to 26 mm."
+    },
+    "fr": {
+     "description": "Marteau perforateur sans fil professionnel INGCO CRHLI202689 avec moteur sans balais 20 V, mandrin SDS Plus et énergie d’impact de 2,5 J, avec 4 fonctions : perçage, perçage à percussion, burinage et vissage. Vitesse de 0 à 1 100 tr/min et fréquence de frappe de 0 à 5 000 coups par minute, avec une capacité béton de 26 mm, acier de 13 mm et bois de 30 mm. Éclairage LED, livré avec 3 forets SDS Plus et un burin. Batterie et chargeur vendus séparément selon la source. Adapté au perçage du béton et de la maçonnerie, au burinage léger et aux travaux de construction, de rénovation, d’installation et de maintenance.",
+     "meta_description": "Marteau perforateur sans fil INGCO CRHLI202689, sans balais 20 V, énergie d’impact 2,5 J, 4 fonctions, sans batterie.",
+     "meta_keywords": "marteau perforateur, INGCO, CRHLI202689, sans balais, 20 V, SDS Plus",
+     "meta_title": "Marteau perforateur sans fil INGCO CRHLI202689 – sans balais 20 V, 2,5 J, 26 mm",
+     "name": "Marteau perforateur sans fil brushless INGCO 20V 26mm 2.5J [CRHLI202689]",
+     "short_description": "Marteau perforateur sans fil INGCO CRHLI202689, moteur sans balais 20 V, énergie d’impact de 2,5 J et mandrin SDS Plus, 4 fonctions, pour le béton jusqu’à 26 mm."
+    }
+   },
+   "sku": "bricolya-167228"
+  },
+  {
+   "bricolya_id": 167230,
+   "locales": {
+    "ar": {
+     "description": "مطرقة ثاقبة لاسلكية احترافية INGCO CRHLI262085 بمحرك بدون فحمات 20 فولط وظرف SDS Plus وطاقة ضرب 2.5 جول، بأربع وظائف: الثقب والثقب الطرقي والتكسير والبراغي. سرعة 0–1100 دورة في الدقيقة وتردد طرق 0–5000 ضربة في الدقيقة، وسعة خرسانة 26 مم وفولاذ 13 مم وخشب 30 مم. إضاءة عمل LED، وتأتي مع 3 ريش SDS Plus وأزميل. البطارية والشاحن يباعان بشكل منفصل حسب المصدر. مناسبة لثقب الخرسانة والبناء والتكسير الخفيف وأعمال البناء والتجديد والتركيب والصيانة.",
+     "meta_description": "مطرقة ثاقبة لاسلكية INGCO CRHLI262085 بمحرك بدون فحمات 20 فولط وطاقة ضرب 2.5 جول، 4 وظائف، بدون بطارية.",
+     "meta_keywords": "مطرقة ثاقبة, INGCO, CRHLI262085, Brushless, 20 فولط, SDS Plus",
+     "meta_title": "مطرقة ثاقبة لاسلكية INGCO CRHLI262085 – Brushless 20 فولط، 2.5 جول، 26 مم",
+     "name": "مطرقة ثاقبة لاسلكية INGCO CRHLI262085 – Brushless 20 فولط، 26 مم، 2.5 جول",
+     "short_description": "مطرقة ثاقبة لاسلكية INGCO CRHLI262085 بمحرك بدون فحمات 20 فولط وطاقة ضرب 2.5 جول وظرف SDS Plus، بأربع وظائف، للخرسانة حتى 26 مم."
+    },
+    "en": {
+     "description": "INGCO CRHLI262085 professional cordless rotary hammer with a brushless 20 V motor, SDS Plus chuck and 2.5 J impact energy, with four functions: drilling, percussion drilling, chiselling and screwing. Speed 0 to 1100 rpm and impact rate 0 to 5000 blows per minute, with concrete capacity 26 mm, steel 13 mm and wood 30 mm. LED work light, supplied with 3 SDS Plus bits and a chisel. Battery and charger sold separately according to the source. Suitable for drilling concrete and masonry, light chiselling, and construction, renovation, installation and maintenance work.",
+     "meta_description": "INGCO CRHLI262085 cordless rotary hammer, brushless 20 V, 2.5 J impact energy, 4 functions, battery not included.",
+     "meta_keywords": "rotary hammer, INGCO, CRHLI262085, brushless, 20 V, SDS Plus",
+     "meta_title": "INGCO CRHLI262085 Cordless Rotary Hammer – Brushless 20 V, 2.5 J, 26 mm",
+     "name": "INGCO CRHLI262085 Cordless Rotary Hammer – Brushless 20 V, 26 mm, 2.5 J",
+     "short_description": "INGCO CRHLI262085 cordless rotary hammer, brushless 20 V motor, 2.5 J impact energy and SDS Plus chuck, four functions, for concrete up to 26 mm."
+    },
+    "fr": {
+     "description": "Marteau perforateur sans fil professionnel INGCO CRHLI262085 avec moteur sans balais 20 V, mandrin SDS Plus et énergie d’impact de 2,5 J, avec 4 fonctions : perçage, perçage à percussion, burinage et vissage. Vitesse de 0 à 1 100 tr/min et fréquence de frappe de 0 à 5 000 coups par minute, avec une capacité béton de 26 mm, acier de 13 mm et bois de 30 mm. Éclairage LED, livré avec 3 forets SDS Plus et un burin. Batterie et chargeur vendus séparément selon la source. Adapté au perçage du béton et de la maçonnerie, au burinage léger et aux travaux de construction, de rénovation, d’installation et de maintenance.",
+     "meta_description": "Marteau perforateur sans fil INGCO CRHLI262085, sans balais 20 V, énergie d’impact 2,5 J, 4 fonctions, sans batterie.",
+     "meta_keywords": "marteau perforateur, INGCO, CRHLI262085, sans balais, 20 V, SDS Plus",
+     "meta_title": "Marteau perforateur sans fil INGCO CRHLI262085 – sans balais 20 V, 2,5 J, 26 mm",
+     "name": "Marteau perforateur sans fil brushless INGCO 20V 26mm 2.5J [CRHLI262085]",
+     "short_description": "Marteau perforateur sans fil INGCO CRHLI262085, moteur sans balais 20 V, énergie d’impact de 2,5 J et mandrin SDS Plus, 4 fonctions, pour le béton jusqu’à 26 mm."
+    }
+   },
+   "sku": "bricolya-167230"
+  },
+  {
+   "bricolya_id": 167232,
+   "locales": {
+    "ar": {
+     "description": "مطرقة ثاقبة لاسلكية احترافية INGCO CRHLI202862 بمحرك بدون فحمات 20 فولط وظرف SDS Plus وطاقة ضرب عالية 4.5 جول، لثقب الخرسانة المكثف وأعمال الهدم الخفيف. سرعة 0–930 دورة في الدقيقة وتردد طرق 0–4400 ضربة في الدقيقة، وسعة خرسانة 28 مم وفولاذ 13 مم وخشب 40 مم. إضاءة عمل LED، وتأتي مع 3 ريش SDS Plus وأزميل. البطارية والشاحن يباعان بشكل منفصل أو حسب الطقم، كما ورد في المصدر. مناسبة للثقب المكثف في الخرسانة والبناء وأعمال البناء الكبرى والتجديد الاحترافي.",
+     "meta_description": "مطرقة ثاقبة لاسلكية INGCO CRHLI202862 بمحرك بدون فحمات 20 فولط وطاقة ضرب 4.5 جول، للخرسانة حتى 28 مم.",
+     "meta_keywords": "مطرقة ثاقبة, INGCO, CRHLI202862, Brushless, 20 فولط, SDS Plus",
+     "meta_title": "مطرقة ثاقبة لاسلكية INGCO CRHLI202862 – Brushless 20 فولط، 4.5 جول، 28 مم",
+     "name": "مطرقة ثاقبة لاسلكية INGCO CRHLI202862 – Brushless 20 فولط، 28 مم",
+     "short_description": "مطرقة ثاقبة لاسلكية INGCO CRHLI202862 بمحرك بدون فحمات 20 فولط وطاقة ضرب 4.5 جول وظرف SDS Plus، للخرسانة حتى 28 مم."
+    },
+    "en": {
+     "description": "INGCO CRHLI202862 professional cordless rotary hammer with a brushless 20 V motor, SDS Plus chuck and high 4.5 J impact energy, for intensive concrete drilling and light demolition work. Speed 0 to 930 rpm and impact rate 0 to 4400 blows per minute, with concrete capacity 28 mm, steel 13 mm and wood 40 mm. LED work light, supplied with 3 SDS Plus bits and a chisel. Battery and charger sold separately or according to the kit, as stated in the source. Suitable for intensive drilling in concrete and masonry, heavy construction and professional renovation.",
+     "meta_description": "INGCO CRHLI202862 cordless rotary hammer, brushless 20 V, 4.5 J impact energy, concrete up to 28 mm.",
+     "meta_keywords": "rotary hammer, INGCO, CRHLI202862, brushless, 20 V, SDS Plus",
+     "meta_title": "INGCO CRHLI202862 Cordless Rotary Hammer – Brushless 20 V, 4.5 J, 28 mm",
+     "name": "INGCO CRHLI202862 Cordless Rotary Hammer – Brushless 20 V, 28 mm",
+     "short_description": "INGCO CRHLI202862 cordless rotary hammer, brushless 20 V motor, 4.5 J impact energy and SDS Plus chuck, for concrete up to 28 mm."
+    },
+    "fr": {
+     "description": "Marteau perforateur sans fil professionnel INGCO CRHLI202862 avec moteur sans balais 20 V, mandrin SDS Plus et énergie d’impact élevée de 4,5 J, pour le perçage intensif du béton et les travaux de démolition légère. Vitesse de 0 à 930 tr/min et fréquence de frappe de 0 à 4 400 coups par minute, avec une capacité béton de 28 mm, acier de 13 mm et bois de 40 mm. Éclairage LED, livré avec 3 forets SDS Plus et un burin. Batterie et chargeur vendus séparément ou selon le kit, comme indiqué dans la source. Adapté au perçage intensif du béton et de la maçonnerie, aux travaux de gros œuvre et à la rénovation professionnelle.",
+     "meta_description": "Marteau perforateur sans fil INGCO CRHLI202862, sans balais 20 V, énergie d’impact 4,5 J, béton jusqu’à 28 mm.",
+     "meta_keywords": "marteau perforateur, INGCO, CRHLI202862, sans balais, 20 V, SDS Plus",
+     "meta_title": "Marteau perforateur sans fil INGCO CRHLI202862 – sans balais 20 V, 4,5 J, 28 mm",
+     "name": "Marteau perforateur sans fil brushless INGCO 20V 28mm [CRHLI202862]",
+     "short_description": "Marteau perforateur sans fil INGCO CRHLI202862, moteur sans balais 20 V, énergie d’impact de 4,5 J et mandrin SDS Plus, pour le béton jusqu’à 28 mm."
+    }
+   },
+   "sku": "bricolya-167232"
+  },
+  {
+   "bricolya_id": 167240,
+   "locales": {
+    "ar": {
+     "description": "منشار سلسلة لاسلكي احترافي INGCO CGSLI201262 بمحرك بدون فحمات 20 فولط وشفرة 12 بوصة (30 سم) وسرعة سلسلة 7.9 متر في الثانية، لقطع حطب التدفئة وصيانة الحديقة. تزييت تلقائي يقلل اهتراء السلسلة، وفرامل سلسلة سريعة تحسن الأمان في حالات الطوارئ، مع توازن جيد بين قدرة القطع وسهولة المناورة. يأتي مع بطاريتين 4.0 أمبير ساعة وشاحن سريع وسلسلة وشفرة 12 بوصة. مناسب لتقليم الأغصان وتجهيز الحطب وصيانة المساحات الخضراء والأعمال الحرجية الخفيفة.",
+     "meta_description": "منشار سلسلة لاسلكي INGCO CGSLI201262 بمحرك بدون فحمات 20 فولط وشفرة 12 بوصة، مع بطاريتين 4.0 أمبير ساعة.",
+     "meta_keywords": "منشار سلسلة, INGCO, CGSLI201262, Brushless, 20 فولط, 12 بوصة",
+     "meta_title": "منشار سلسلة لاسلكي INGCO CGSLI201262 – Brushless 20 فولط، 12 بوصة",
+     "name": "منشار سلسلة لاسلكي INGCO CGSLI201262 – Brushless 20 فولط، 12 بوصة",
+     "short_description": "منشار سلسلة لاسلكي INGCO CGSLI201262 بمحرك بدون فحمات 20 فولط وشفرة 12 بوصة وسرعة سلسلة 7.9 متر/ثانية، مع بطاريتين 4.0 أمبير ساعة."
+    },
+    "en": {
+     "description": "INGCO CGSLI201262 professional cordless chainsaw with a brushless 20 V motor, 12 inch (30 cm) bar and chain speed of 7.9 metres per second, for cutting firewood and garden maintenance. Automatic lubrication reduces chain wear, and a fast chain brake improves safety in emergencies, with a good balance between cutting capacity and handling. Supplied with two 4.0 Ah batteries and a fast charger, plus chain and 12 inch bar. Suitable for pruning branches, preparing firewood, maintaining green spaces and light forestry work.",
+     "meta_description": "INGCO CGSLI201262 cordless chainsaw, brushless 20 V, 12 inch bar, with two 4.0 Ah batteries.",
+     "meta_keywords": "chainsaw, INGCO, CGSLI201262, brushless, 20 V, 12 inch",
+     "meta_title": "INGCO CGSLI201262 Cordless Chainsaw – Brushless 20 V, 12 Inch",
+     "name": "INGCO CGSLI201262 Cordless Chainsaw – Brushless 20 V, 12 Inch",
+     "short_description": "INGCO CGSLI201262 cordless chainsaw, brushless 20 V motor, 12 inch bar and 7.9 m/s chain speed, with two 4.0 Ah batteries."
+    },
+    "fr": {
+     "description": "Tronçonneuse sans fil professionnelle INGCO CGSLI201262 avec moteur sans balais 20 V, lame de 12 pouces (30 cm) et vitesse de chaîne de 7,9 m/s, pour la coupe de bois de chauffage et l’entretien du jardin. La lubrification automatique réduit l’usure de la chaîne, et le frein de chaîne rapide améliore la sécurité en cas d’urgence, avec un bon équilibre entre capacité de coupe et maniabilité. Livrée avec 2 batteries de 4,0 Ah et un chargeur rapide, ainsi qu’une chaîne et une lame de 12 pouces. Adaptée à l’élagage, à la préparation du bois de chauffage, à l’entretien des espaces verts et aux travaux forestiers légers.",
+     "meta_description": "Tronçonneuse sans fil INGCO CGSLI201262, sans balais 20 V, lame 12 pouces, avec 2 batteries 4,0 Ah.",
+     "meta_keywords": "tronçonneuse, INGCO, CGSLI201262, sans balais, 20 V, 12 pouces",
+     "meta_title": "Tronçonneuse sans fil INGCO CGSLI201262 – sans balais 20 V, 12 pouces",
+     "name": "Tronçonneuse sans fil brushless INGCO 20V 12″ [CGSLI201262]",
+     "short_description": "Tronçonneuse sans fil INGCO CGSLI201262, moteur sans balais 20 V, lame de 12 pouces et vitesse de chaîne de 7,9 m/s, avec 2 batteries de 4,0 Ah."
+    }
+   },
+   "sku": "bricolya-167240"
+  },
+  {
+   "bricolya_id": 167242,
+   "locales": {
+    "ar": {
+     "description": "منشار سلسلة لاسلكي مدمج INGCO PSLI20281 بقدرة 20 فولط وشفرة 8 بوصات (20 سم) وسرعة سلسلة تصل إلى 7.5 متر في الثانية، خفيف وسهل المناورة لقطع الأغصان وأعمال التقليم اليومية. تصميمه الخفيف يقلل التعب أثناء الاستعمال الطويل، وهو مثالي لقطع الخشب صغير المقطع وصيانة الحديقة والاستعمال المنزلي وشبه الاحترافي. تشمل المجموعة مفتاح خدمة وقارورة زيت فارغة. البطارية والشاحن حسب التكوين، كما ورد في المصدر، فلم أضف تفاصيل عنهما.",
+     "meta_description": "منشار سلسلة لاسلكي INGCO PSLI20281 بقدرة 20 فولط وشفرة 8 بوصات وسرعة سلسلة 7.5 متر/ثانية.",
+     "meta_keywords": "منشار سلسلة, INGCO, PSLI20281, لاسلكي, 20 فولط, 8 بوصات",
+     "meta_title": "منشار سلسلة لاسلكي INGCO PSLI20281 – 20 فولط، 8 بوصات",
+     "name": "منشار سلسلة لاسلكي INGCO PSLI20281 – 20 فولط، 8 بوصات",
+     "short_description": "منشار سلسلة لاسلكي مدمج INGCO PSLI20281 بقدرة 20 فولط وشفرة 8 بوصات وسرعة سلسلة حتى 7.5 متر/ثانية، لقطع الأغصان."
+    },
+    "en": {
+     "description": "INGCO PSLI20281 compact cordless chainsaw, 20 V, with an 8 inch (20 cm) bar and chain speed up to 7.5 metres per second, light and easy to handle for cutting branches and everyday pruning work. Its light design reduces fatigue during long use, and it is ideal for cutting small-section wood, garden maintenance and domestic or semi-professional use. The kit includes a service key and an empty oil bottle. Battery and charger depend on the configuration, as stated in the source, so no details about them were added.",
+     "meta_description": "INGCO PSLI20281 cordless chainsaw, 20 V, 8 inch bar, chain speed 7.5 m/s.",
+     "meta_keywords": "chainsaw, INGCO, PSLI20281, cordless, 20 V, 8 inch",
+     "meta_title": "INGCO PSLI20281 Cordless Chainsaw – 20 V, 8 Inch",
+     "name": "INGCO PSLI20281 Cordless Chainsaw – 20 V, 8 Inch",
+     "short_description": "INGCO PSLI20281 compact cordless chainsaw, 20 V, 8 inch bar and chain speed up to 7.5 m/s, for cutting branches."
+    },
+    "fr": {
+     "description": "Tronçonneuse sans fil compacte INGCO PSLI20281, 20 V, avec une lame de 8 pouces (20 cm) et une vitesse de chaîne pouvant atteindre 7,5 m/s, légère et facile à manier pour la coupe de branches et les travaux d’élagage courants. Sa conception légère réduit la fatigue lors d’une utilisation prolongée, et elle est idéale pour la coupe de bois de petite section, l’entretien du jardin et l’utilisation domestique et semi-professionnelle. Le coffret comprend une clé de service et un flacon d’huile vide. Batterie et chargeur selon la configuration, comme indiqué dans la source, donc aucun détail n’a été ajouté à ce sujet.",
+     "meta_description": "Tronçonneuse sans fil INGCO PSLI20281, 20 V, lame 8 pouces, vitesse de chaîne 7,5 m/s.",
+     "meta_keywords": "tronçonneuse, INGCO, PSLI20281, sans fil, 20 V, 8 pouces",
+     "meta_title": "Tronçonneuse sans fil INGCO PSLI20281 – 20 V, 8 pouces",
+     "name": "Tronçonneuse sans fil INGCO 20V 8″ [PSLI20281]",
+     "short_description": "Tronçonneuse sans fil compacte INGCO PSLI20281, 20 V, lame de 8 pouces et vitesse de chaîne jusqu’à 7,5 m/s, pour la coupe de branches."
+    }
+   },
+   "sku": "bricolya-167242"
+  },
+  {
+   "bricolya_id": 167244,
+   "locales": {
+    "ar": {
+     "description": "منفاخ لاسلكي INGCO CABLI20781 بقدرة 20 فولط وتدفق هواء حتى 2.7 متر مكعب في الدقيقة وسرعة تصل إلى 18000 دورة في الدقيقة، خفيف وسهل المناورة لتنظيف الأوراق والغبار والحطام حول المنزل والمرآب والورشة. تصميم مريح يسمح بالاستعمال الطويل دون تعب مفرط، وكافٍ لنقل الأوراق والغبار والحطام الخفيف بفعالية. يأتي مع بطارية واحدة 2.0 أمبير ساعة وشاحن. مناسب لتنظيف أوراق الحديقة وإزالة غبار الورشات والمرائب وصيانة الشرفات والممرات.",
+     "meta_description": "منفاخ لاسلكي INGCO CABLI20781 بقدرة 20 فولط وتدفق هواء 2.7 متر مكعب/دقيقة، مع بطارية 2.0 أمبير ساعة.",
+     "meta_keywords": "منفاخ, INGCO, CABLI20781, لاسلكي, 20 فولط, تنظيف",
+     "meta_title": "منفاخ لاسلكي INGCO CABLI20781 – 20 فولط",
+     "name": "منفاخ لاسلكي INGCO CABLI20781 – 20 فولط",
+     "short_description": "منفاخ لاسلكي INGCO CABLI20781 بقدرة 20 فولط وتدفق هواء 2.7 متر مكعب في الدقيقة، مع بطارية 2.0 أمبير ساعة وشاحن."
+    },
+    "en": {
+     "description": "INGCO CABLI20781 cordless blower, 20 V, with an air flow of up to 2.7 cubic metres per minute and a speed of up to 18000 rpm, light and easy to handle for cleaning leaves, dust and debris around the house, garage or workshop. Ergonomic design allows long use without excessive fatigue, and it is enough to move leaves, dust and light debris effectively. Supplied with one 2.0 Ah battery and a charger. Suitable for cleaning garden leaves, dusting workshops and garages, and maintaining terraces and paths.",
+     "meta_description": "INGCO CABLI20781 cordless blower, 20 V, air flow 2.7 cubic metres per minute, with 2.0 Ah battery.",
+     "meta_keywords": "blower, INGCO, CABLI20781, cordless, 20 V, cleaning",
+     "meta_title": "INGCO CABLI20781 Cordless Blower – 20 V",
+     "name": "INGCO CABLI20781 Cordless Blower – 20 V",
+     "short_description": "INGCO CABLI20781 cordless blower, 20 V, air flow up to 2.7 cubic metres per minute, with 2.0 Ah battery and charger."
+    },
+    "fr": {
+     "description": "Souffleur sans fil INGCO CABLI20781, 20 V, avec un débit d’air jusqu’à 2,7 m³/min et une vitesse pouvant atteindre 18 000 tr/min, léger et maniable pour nettoyer feuilles, poussière et débris autour de la maison, du garage ou de l’atelier. Sa conception ergonomique permet une utilisation prolongée sans fatigue excessive, et il suffit à déplacer efficacement feuilles, poussière et débris légers. Livré avec une batterie de 2,0 Ah et un chargeur. Adapté au nettoyage des feuilles de jardin, au dépoussiérage des ateliers et garages, et à l’entretien des terrasses et allées.",
+     "meta_description": "Souffleur sans fil INGCO CABLI20781, 20 V, débit d’air 2,7 m³/min, avec batterie 2,0 Ah.",
+     "meta_keywords": "souffleur, INGCO, CABLI20781, sans fil, 20 V, nettoyage",
+     "meta_title": "Souffleur sans fil INGCO CABLI20781 – 20 V",
+     "name": "Souffleur électrique sans fil INGCO 20V [CABLI20781]",
+     "short_description": "Souffleur sans fil INGCO CABLI20781, 20 V, débit d’air de 2,7 m³/min, avec batterie de 2,0 Ah et chargeur."
+    }
+   },
+   "sku": "bricolya-167244"
+  },
+  {
+   "bricolya_id": 167248,
+   "locales": {
+    "ar": {
+     "description": "خلاط لاسلكي احترافي INGCO MXLI20162 بمحرك بدون فحمات 20 فولط وعلبة سرعات ألمنيوم بسرعتين قابلتين للتعديل، لخلط الدهانات والغراء والطلاء والملاط الخفيف دون قيد الكابل. سرعة قابلة للتعديل على مستويين 0–520 و0–800 دورة في الدقيقة، مع تبديد حراري أفضل بفضل علبة الألمنيوم. خيط M14 يستقبل أقراص خلط قياسية للدهانات والغراء والطلاء أو الملاط الخفيف. يأتي مع قرص خلط واحد وبطاريتين 4.0 أمبير ساعة وشاحن. مناسب لأعمال الدهان والديكور وتحضير الطلاء والملاط الخفيف.",
+     "meta_description": "خلاط لاسلكي INGCO MXLI20162 بمحرك بدون فحمات 20 فولط وسرعتين، خيط M14، مع بطاريتين 4.0 أمبير ساعة.",
+     "meta_keywords": "خلاط, INGCO, MXLI20162, Brushless, 20 فولط, دهان",
+     "meta_title": "خلاط لاسلكي INGCO MXLI20162 – Brushless 20 فولط",
+     "name": "خلاط لاسلكي INGCO MXLI20162 – Brushless 20 فولط (مثقاب خلط)",
+     "short_description": "خلاط لاسلكي INGCO MXLI20162 بمحرك بدون فحمات 20 فولط وسرعتين 0–520 و0–800 دورة في الدقيقة، خيط M14، مع بطاريتين 4.0 أمبير ساعة."
+    },
+    "en": {
+     "description": "INGCO MXLI20162 professional cordless mixer with a brushless 20 V motor and a two-speed adjustable aluminium gearbox, for mixing paints, glues, coatings and light mortars without the constraint of a cable. Adjustable speed on two levels, 0 to 520 and 0 to 800 rpm, with better heat dissipation thanks to the aluminium gearbox. M14 thread accepts standard mixing discs for paints, glues, coatings or light mortars. Supplied with one mixing disc, two 4.0 Ah batteries and a charger. Suitable for painting and decoration work and preparing coatings and light mortars.",
+     "meta_description": "INGCO MXLI20162 cordless mixer, brushless 20 V, two speeds, M14 thread, with two 4.0 Ah batteries.",
+     "meta_keywords": "mixer, INGCO, MXLI20162, brushless, 20 V, paint",
+     "meta_title": "INGCO MXLI20162 Cordless Mixer – Brushless 20 V",
+     "name": "INGCO MXLI20162 Cordless Mixer – Brushless 20 V",
+     "short_description": "INGCO MXLI20162 cordless mixer, brushless 20 V motor, two speeds 0 to 520 and 0 to 800 rpm, M14 thread, with two 4.0 Ah batteries."
+    },
+    "fr": {
+     "description": "Mélangeur sans fil professionnel INGCO MXLI20162 avec moteur sans balais 20 V et boîte de vitesses en aluminium à 2 vitesses réglables, pour le mélange de peintures, colles, enduits et mortiers légers, sans contrainte de câble. Vitesse réglable sur 2 paliers, 0 à 520 et 0 à 800 tr/min, avec une meilleure dissipation thermique grâce à la boîte en aluminium. Son filetage M14 accueille les disques de mélange standards pour peintures, colles, enduits ou mortiers légers. Livré avec un disque de mélange, 2 batteries de 4,0 Ah et un chargeur. Adapté aux travaux de peinture et de décoration et à la préparation d’enduits et de mortiers légers.",
+     "meta_description": "Mélangeur sans fil INGCO MXLI20162, sans balais 20 V, 2 vitesses, filetage M14, avec 2 batteries 4,0 Ah.",
+     "meta_keywords": "mélangeur, INGCO, MXLI20162, sans balais, 20 V, peinture",
+     "meta_title": "Mélangeur sans fil INGCO MXLI20162 – sans balais 20 V",
+     "name": "Mélangeur (agitateur/mixeur) sans fil brushless INGCO 20V [MXLI20162]",
+     "short_description": "Mélangeur sans fil INGCO MXLI20162, moteur sans balais 20 V, 2 vitesses de 0 à 520 et de 0 à 800 tr/min, filetage M14, avec 2 batteries de 4,0 Ah."
+    }
+   },
+   "sku": "bricolya-167248"
+  },
+  {
+   "bricolya_id": 167250,
+   "locales": {
+    "ar": {
+     "description": "منشار دائري لاسلكي احترافي INGCO CSLI14023 بمحرك بدون فحمات 20 فولط وشفرة 140 مم وسرعة 6300 دورة في الدقيقة، لقطع الخشب بدقة في الورشة. عمق القطع 50 مم بزاوية 90 درجة و33 مم بزاوية 45 درجة، مع عمق وزاوية ميل قابلة للتعديل لتناسب كل مشروع. يأتي مع شفرة 140 مم وبطارية واحدة 4.0 أمبير ساعة وشاحن. مناسب لقطع الألواح والألواح الخشبية وأعمال النجارة والهياكل والقطع المستقيمة والمائلة.",
+     "meta_description": "منشار دائري لاسلكي INGCO CSLI14023 بمحرك بدون فحمات 20 فولط وشفرة 140 مم وسرعة 6300 دورة في الدقيقة.",
+     "meta_keywords": "منشار دائري, INGCO, CSLI14023, Brushless, 20 فولط, 140 مم",
+     "meta_title": "منشار دائري لاسلكي INGCO CSLI14023 – Brushless 20 فولط، 140 مم",
+     "name": "منشار دائري لاسلكي INGCO CSLI14023 – Brushless 20 فولط، 140 مم",
+     "short_description": "منشار دائري لاسلكي INGCO CSLI14023 بمحرك بدون فحمات 20 فولط وشفرة 140 مم وسرعة 6300 دورة في الدقيقة، مع عمق وزاوية قطع قابلين للتعديل."
+    },
+    "en": {
+     "description": "INGCO CSLI14023 professional cordless circular saw with a brushless 20 V motor, 140 mm blade and 6300 rpm speed, for precise wood cutting on site. Cutting depth 50 mm at 90 degrees and 33 mm at 45 degrees, with adjustable cutting depth and bevel angle to suit each project. Supplied with a 140 mm blade, one 4.0 Ah battery and a charger. Suitable for cutting panels and wooden boards, carpentry and framing work, and straight and bevel cuts.",
+     "meta_description": "INGCO CSLI14023 cordless circular saw, brushless 20 V, 140 mm blade, 6300 rpm.",
+     "meta_keywords": "circular saw, INGCO, CSLI14023, brushless, 20 V, 140 mm",
+     "meta_title": "INGCO CSLI14023 Cordless Circular Saw – Brushless 20 V, 140 mm",
+     "name": "INGCO CSLI14023 Cordless Circular Saw – Brushless 20 V, 140 mm",
+     "short_description": "INGCO CSLI14023 cordless circular saw, brushless 20 V motor, 140 mm blade and 6300 rpm, with adjustable cutting depth and bevel angle."
+    },
+    "fr": {
+     "description": "Scie circulaire sans fil professionnelle INGCO CSLI14023 avec moteur sans balais 20 V, lame de 140 mm et vitesse de 6 300 tr/min, pour la découpe précise du bois sur chantier. Profondeur de coupe de 50 mm à 90 degrés et de 33 mm à 45 degrés, avec une profondeur de coupe et un angle de biseau réglables pour s’adapter à chaque projet. Livrée avec une lame de 140 mm, une batterie de 4,0 Ah et un chargeur. Adaptée à la découpe de panneaux et de planches de bois, aux travaux de menuiserie et de charpente, et aux coupes droites et en biseau.",
+     "meta_description": "Scie circulaire sans fil INGCO CSLI14023, sans balais 20 V, lame 140 mm, 6 300 tr/min.",
+     "meta_keywords": "scie circulaire, INGCO, CSLI14023, sans balais, 20 V, 140 mm",
+     "meta_title": "Scie circulaire sans fil INGCO CSLI14023 – sans balais 20 V, 140 mm",
+     "name": "Scie circulaire sans fil brushless INGCO 20V 140mm [CSLI14023]",
+     "short_description": "Scie circulaire sans fil INGCO CSLI14023, moteur sans balais 20 V, lame de 140 mm et 6 300 tr/min, avec profondeur et angle de coupe réglables."
+    }
+   },
+   "sku": "bricolya-167250"
+  },
+  {
+   "bricolya_id": 167252,
+   "locales": {
+    "ar": {
+     "description": "أداة متعددة الوظائف متذبذبة لاسلكية INGCO CMLI20228 بقدرة 20 فولط، بسرعة قابلة للتعديل على 6 مستويات من 5000 إلى 20000 دورة في الدقيقة وزاوية تذبذب 3.2 درجات، للقطع والصنفرة والكشط والتلميع على الخشب والمعدن والبلاستيك والجبس. تأتي مع 8 ملحقات: مكشطة مرنة وشفرة منشار خشب وشفرة منشار مقسمة ومفتاح سداسي وقاعدة صنفرة و3 أوراق كاشطة، جاهزة للعمل فوراً. يأتي مع بطارية واحدة 2.0 أمبير ساعة وشاحن وحقيبة نقل. مناسبة للقطع والتعديل الدقيق والصنفرة وكشط الدهان والغراء والفواصل وأعمال التجديد المتنوعة.",
+     "meta_description": "أداة متعددة الوظائف متذبذبة INGCO CMLI20228 بقدرة 20 فولط، سرعة 5000–20000 دورة في الدقيقة، مع 8 ملحقات.",
+     "meta_keywords": "أداة متعددة, INGCO, CMLI20228, متذبذبة, 20 فولط, تجديد",
+     "meta_title": "أداة متعددة الوظائف متذبذبة INGCO CMLI20228 – 20 فولط",
+     "name": "أداة متعددة الوظائف متذبذبة لاسلكية INGCO CMLI20228 – 20 فولط",
+     "short_description": "أداة متعددة الوظائف متذبذبة لاسلكية INGCO CMLI20228 بقدرة 20 فولط، سرعة 5000–20000 دورة في الدقيقة وزاوية 3.2 درجات، مع 8 ملحقات."
+    },
+    "en": {
+     "description": "INGCO CMLI20228 cordless oscillating multi-tool, 20 V, with adjustable speed on 6 levels from 5000 to 20000 rpm and an oscillation angle of 3.2 degrees, for cutting, sanding, scraping and polishing wood, metal, plastic and plaster. Supplied with 8 accessories: a flexible scraper, a wood saw blade, a segmented saw blade, a hex key, a sanding base and 3 abrasive papers, ready to work immediately. Supplied with one 2.0 Ah battery, a charger and a carrying case. Suitable for precise cutting and adjustment, sanding, scraping paint, glue or joints, and varied renovation work.",
+     "meta_description": "INGCO CMLI20228 cordless oscillating multi-tool, 20 V, speed 5000 to 20000 rpm, with 8 accessories.",
+     "meta_keywords": "multi-tool, INGCO, CMLI20228, oscillating, 20 V, renovation",
+     "meta_title": "INGCO CMLI20228 Cordless Oscillating Multi-Tool – 20 V",
+     "name": "INGCO CMLI20228 Cordless Oscillating Multi-Tool – 20 V",
+     "short_description": "INGCO CMLI20228 cordless oscillating multi-tool, 20 V, speed 5000 to 20000 rpm and 3.2 degree angle, with 8 accessories."
+    },
+    "fr": {
+     "description": "Outil multifonction oscillant sans fil INGCO CMLI20228, 20 V, avec une vitesse réglable sur 6 paliers de 5 000 à 20 000 tr/min et un angle d’oscillation de 3,2 degrés, pour couper, poncer, gratter et polir le bois, le métal, le plastique et le plâtre. Livré avec 8 accessoires : un grattoir flexible, une lame de scie à bois, une lame de scie segmentée, une clé hexagonale, une base de ponçage et 3 papiers abrasifs, immédiatement prêt à travailler. Livré avec une batterie de 2,0 Ah, un chargeur et un coffret de transport. Adapté à la découpe et à l’ajustement précis, au ponçage, au grattage de peinture, colle ou joint, et aux travaux de rénovation variés.",
+     "meta_description": "Outil multifonction oscillant sans fil INGCO CMLI20228, 20 V, vitesse 5 000 à 20 000 tr/min, avec 8 accessoires.",
+     "meta_keywords": "outil multifonction, INGCO, CMLI20228, oscillant, 20 V, rénovation",
+     "meta_title": "Outil multifonction oscillant sans fil INGCO CMLI20228 – 20 V",
+     "name": "Outil multifonction oscillant sans fil INGCO 20V [CMLI20228]",
+     "short_description": "Outil multifonction oscillant sans fil INGCO CMLI20228, 20 V, vitesse de 5 000 à 20 000 tr/min et angle de 3,2 degrés, avec 8 accessoires."
+    }
+   },
+   "sku": "bricolya-167252"
+  }
+ ]
+}

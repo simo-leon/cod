@@ -1,0 +1,1483 @@
+{
+  "chunk": 3,
+  "source_batches": [
+    "bulk-11",
+    "bulk-12",
+    "bulk-13",
+    "bulk-14",
+    "bulk-15"
+  ],
+  "count": 50,
+  "products": [
+    {
+      "bricolya_id": 42261,
+      "locales": {
+        "ar": {
+          "description": "تحمي قفازات الميكانيكي هذه اليدين من الجروح والخدوش والحروق ورشات السوائل. راحة اليد من الألياف الدقيقة تمنحك مهارة التعامل مع الأدوات، بينما يضمن السطح المضاد للانزلاق قبضة ثابتة حتى على الأسطح المبللة أو الدهنية. التقوية الجلدية على الأصابع وراحة اليد تقاوم التآكل، والقصّة المريحة تتبع شكل اليد لراحة تدوم أثناء العمل الطويل. مقاس XL.",
+          "meta_description": "قفازات ميكانيكي INGCO مقاس XL: راحة يد من الألياف الدقيقة وتقوية جلدية وقبضة مضادة للانزلاق لأعمال الميكانيك.",
+          "meta_keywords": "قفازات ميكانيكي, قفازات عمل, قفازات حماية, قفازات XL, INGCO",
+          "meta_title": "قفازات ميكانيكي HGMG01-XL INGCO",
+          "name": "قفازات ميكانيكي HGMG01-XL",
+          "short_description": "قفازات ميكانيكي مقاس XL براحة يد من الألياف الدقيقة وتقوية جلدية لقبضة آمنة وراحة تدوم طويلا."
+        },
+        "en": {
+          "description": "These mechanic gloves protect your hands from cuts, scratches, burns and liquid splashes. The microfibre palm gives you the dexterity to handle tools, while the non-slip surface keeps a firm grip even on wet or oily surfaces. Leather reinforcements on the fingers and palms resist wear, and the ergonomic fit follows the shape of the hand for comfortable extended use. Size XL.",
+          "meta_description": "INGCO XL mechanic gloves: microfibre palm, leather reinforcements and non-slip grip for garage and workshop work.",
+          "meta_keywords": "mechanic gloves, work gloves, protective gloves, XL gloves, INGCO",
+          "meta_title": "Mechanic Gloves HGMG01-XL INGCO",
+          "name": "Mechanic Gloves HGMG01-XL",
+          "short_description": "XL mechanic gloves with a microfibre palm and leather reinforcements for a safe grip and lasting comfort."
+        },
+        "fr": {
+          "description": "Ces gants de mécanicien protègent les mains contre les coupures, les éraflures, les brûlures et les éclaboussures de liquides. La paume en microfibre offre la dextérité nécessaire pour utiliser les outils, tandis que la surface antidérapante assure une prise sûre, même sur des surfaces humides ou huileuses. Les renforts en cuir au niveau des doigts et des paumes résistent à l’usure, et la coupe ergonomique épouse la forme de la main pour un confort durable. Taille XL.",
+          "meta_description": "Gants de mécanicien INGCO taille XL : paume en microfibre, renforts en cuir et prise antidérapante pour les travaux de mécanique.",
+          "meta_keywords": "gants mécanicien, gants de travail, gants protection, gants XL, INGCO",
+          "meta_title": "Gants de mécanicien HGMG01-XL INGCO",
+          "name": "Gants de mécanicien HGMG01-XL",
+          "short_description": "Gants de mécanicien taille XL, paume en microfibre et renforts en cuir pour une prise sûre et un travail confortable."
+        }
+      },
+      "sku": "bricolya-42261"
+    },
+    {
+      "bricolya_id": 42316,
+      "locales": {
+        "ar": {
+          "description": "نظارات لحام أساسية لكل لحّام محترف أو هاوٍ، ترشّح الأشعة فوق البنفسجية والأشعة تحت الحمراء المنبعثة أثناء اللحام مع رؤية واضحة لمنطقة العمل. العدسات الملونة تقلل الوهج وتحمي العينين من الشرر وتطاير المعدن المنصهر والجزيئات المتطايرة. الهيكل من PVC مرن بتصميم تهوية غير مباشرة، مع تصميم قابل للقلب ووضعية قفل مفتوح ومغلق لاستخدام سهل. العدسات الداخلية شفافة والعدسات الخارجية من زجاج غير عضوي ملون، درجة التعتيم 5.",
+          "meta_description": "نظارات لحام بهيكل PVC مرن وعدسات ملونة درجة 5 لحماية العينين من الأشعة والشرر أثناء اللحام.",
+          "meta_keywords": "نظارات لحام, نظارات حماية, نظارات لحام INGCO, حماية العينين, معدات لحام",
+          "meta_title": "نظارات لحام INGCO",
+          "name": "نظارات لحام",
+          "short_description": "نظارات لحام بهيكل من PVC مرن وعدسات داخلية شفافة وعدسات خارجية ملونة، درجة التعتيم 5."
+        },
+        "en": {
+          "description": "Welding goggles every professional or amateur welder needs, filtering the ultraviolet and infrared rays given off during welding while keeping a clear view of the work area. The tinted lenses cut glare and protect the eyes from sparks, molten metal spatter and flying particles. The flexible PVC body has an indirect ventilation design, with a flip-up design and open-closed locking position for easy use. The inner lenses are clear and the outer lenses are coloured inorganic glass, dark shade 5.",
+          "meta_description": "Welding goggles with a flexible PVC body and shade 5 tinted lenses to protect the eyes from rays and sparks while welding.",
+          "meta_keywords": "welding goggles, safety goggles, INGCO welding goggles, eye protection, welding equipment",
+          "meta_title": "Welding Goggles INGCO",
+          "name": "Welding Goggles",
+          "short_description": "Welding goggles with a flexible PVC body, clear inner lenses and tinted outer lenses, shade 5."
+        },
+        "fr": {
+          "description": "Ces lunettes de soudure sont un équipement essentiel pour tout soudeur professionnel ou amateur. Elles filtrent les rayons ultraviolets et infrarouges émis pendant le soudage tout en laissant une vision claire de la zone de travail. Les verres teintés réduisent l’éblouissement et protègent les yeux des étincelles, des projections de métal en fusion et des particules volantes. Le corps en PVC flexible offre une ventilation indirecte, avec une conception à rabat et un verrouillage en position ouverte ou fermée pour un usage facile. Les verres intérieurs sont clairs, les verres extérieurs sont en verre inorganique coloré, teinte foncée 5.",
+          "meta_description": "Lunettes de soudure à corps en PVC flexible et verres teintés de teinte 5 pour protéger les yeux des rayons et des étincelles.",
+          "meta_keywords": "lunettes de soudure, lunettes de sécurité, lunettes de soudure INGCO, protection des yeux, équipement de soudage",
+          "meta_title": "Lunettes de soudure INGCO",
+          "name": "Lunettes de soudure",
+          "short_description": "Lunettes de soudure à corps en PVC flexible, verres intérieurs clairs et verres extérieurs teintés, teinte 5."
+        }
+      },
+      "sku": "bricolya-42316"
+    },
+    {
+      "bricolya_id": 42333,
+      "locales": {
+        "ar": {
+          "description": "مقص تقليم عالي الجودة لتقليم دقيق وفعّال للنباتات والشجيرات والأشجار. بطول 205 مم، هو صغير الحجم وسهل التحكم، مثالي لأعمال الحديقة التي تتطلب دقة كبيرة. الشفرات الحادة من الفولاذ المقاوم للصدأ تقاوم الصدأ وتبقى حادة بعد استخدامات كثيرة، ومعالجة حراريا لعمر أطول. آلية القفل تثبّت الشفرات في وضع مغلق لتخزين آمن، والمقبض المريح من الألمنيوم المغطى بالمطاط مضاد للانزلاق ويقلل إجهاد اليدين والمعصمين. قدرة القطع 15 مم.",
+          "meta_description": "مقص تقليم INGCO بطول 205 مم: شفرات فولاذ مقاوم للصدأ وقدرة قطع 15 مم ومقبض مريح مضاد للانزلاق.",
+          "meta_keywords": "مقص تقليم, مقص حديقة, مقص نباتات, أدوات حديقة, INGCO",
+          "meta_title": "مقص تقليم 205 مم HPS0308 INGCO",
+          "name": "مقص تقليم 205 مم HPS0308",
+          "short_description": "مقص تقليم بطول 205 مم بشفرات من الفولاذ المقاوم للصدأ وقدرة قطع 15 مم ومقبض ألمنيوم مضاد للانزلاق."
+        },
+        "en": {
+          "description": "High-quality pruning shears for precise, effective trimming of plants, shrubs and trees. At 205 mm long they are compact and easy to handle, perfect for garden work that needs great precision. The sharp stainless steel blades resist rust and stay sharp after many uses, and they are heat-treated for a longer life. The locking mechanism secures the blades closed for safe storage, and the ergonomic aluminium handle with a rubber coating is non-slip and reduces hand and wrist fatigue. Cutting capacity 15 mm.",
+          "meta_description": "INGCO 205 mm pruning shears: stainless steel blades, 15 mm cutting capacity and a comfortable non-slip handle.",
+          "meta_keywords": "pruning shears, garden shears, plant shears, garden tools, INGCO",
+          "meta_title": "Pruning Shears 205 mm HPS0308 INGCO",
+          "name": "Pruning Shears 205 mm HPS0308",
+          "short_description": "205 mm pruning shears with stainless steel blades, 15 mm cutting capacity and a non-slip aluminium handle."
+        },
+        "fr": {
+          "description": "Ce sécateur de haute qualité est conçu pour la taille précise et efficace des plantes, des arbustes et des arbres. Avec une longueur de 205 mm, il est compact et facile à manipuler, parfait pour les tâches de jardinage qui demandent une grande précision. Les lames tranchantes en acier inoxydable résistent à la rouille et restent aiguisées même après de nombreuses utilisations, et elles ont reçu un traitement thermique pour une plus longue durée de vie. Le mécanisme de verrouillage sécurise les lames en position fermée pour un rangement sûr, et la poignée ergonomique en aluminium recouverte de caoutchouc est antidérapante et réduit la fatigue des mains et des poignets. Coupe de 15 mm.",
+          "meta_description": "Sécateur INGCO de 205 mm : lames en acier inoxydable, coupe de 15 mm et poignée confortable antidérapante.",
+          "meta_keywords": "sécateur, sécateur de jardin, taille des plantes, outils de jardin, INGCO",
+          "meta_title": "Sécateur 205 mm HPS0308 INGCO",
+          "name": "Sécateur 205 mm HPS0308",
+          "short_description": "Sécateur de 205 mm à lames en acier inoxydable, coupe de 15 mm, poignée en aluminium antidérapante."
+        }
+      },
+      "sku": "bricolya-42333"
+    },
+    {
+      "bricolya_id": 42338,
+      "locales": {
+        "ar": {
+          "description": "مالج بناء أساسي لكل محترف أو هاوٍ يبحث عن نتائج دقيقة في أعمال البناء. بطول إجمالي 340 مم وعمق 85 مم، يوفر سطح عمل واسعا لمعالجة الملاط والجص ومواد البناء الأخرى. الشفرة المسطحة من الفولاذ المقاوم للصدأ مصممة لفرد المواد وتنعيمها بسهولة، لتشطيبات ناعمة ومتساوية على الجدران والأسطح. المقبض المريح يمنح تحكما مثاليا أثناء الاستخدام، والبنية المتينة تقاوم متطلبات أعمال البناء اليومية. مناسب للتجصيص وسد الفواصل وتركيب البلاط وغيرها. سماكة الشفرة 1.5 مم.",
+          "meta_description": "مالج بناء INGCO بطول 340 مم وعمق 85 مم وشفرة فولاذ مقاوم للصدأ 1.5 مم لفرد الملاط والجص.",
+          "meta_keywords": "مالج, مالج بناء, أدوات بناء, تجصيص, INGCO",
+          "meta_title": "مالج 340 مم عمق 85 مم INGCO",
+          "name": "مالج 340 مم، عمق 85 مم",
+          "short_description": "مالج بناء بطول إجمالي 340 مم وعمق 85 مم وسماكة شفرة 1.5 مم لفرد الملاط والجص وتنعيمهما."
+        },
+        "en": {
+          "description": "An essential masonry trowel for any professional or DIYer looking for precise, effective results in construction work. At 340 mm overall length and 85 mm deep, it gives a generous working surface for handling mortar, plaster and other building materials. The flat stainless steel blade is made to spread and smooth materials with ease, for smooth, even finishes on walls and other surfaces. The ergonomic handle gives a comfortable, secure grip and the best control in use, and the solid build stands up to the demands of daily masonry work. Suited to plastering, pointing, tiling and more. Blade thickness 1.5 mm.",
+          "meta_description": "INGCO masonry trowel, 340 mm long and 85 mm deep, with a 1.5 mm stainless steel blade for mortar and plaster.",
+          "meta_keywords": "trowel, masonry trowel, building tools, plastering, INGCO",
+          "meta_title": "Trowel 340 mm Depth 85 mm INGCO",
+          "name": "Trowel 340 mm, Depth 85 mm",
+          "short_description": "Masonry trowel, 340 mm overall length and 85 mm deep, with a 1.5 mm blade for spreading and smoothing mortar."
+        },
+        "fr": {
+          "description": "Cette truelle est un outil de maçonnerie essentiel pour tout professionnel ou bricoleur qui cherche des résultats précis et efficaces dans ses travaux de construction. Avec une longueur totale de 340 mm et une profondeur de 85 mm, elle offre une surface de travail généreuse pour manipuler le mortier, le plâtre et les autres matériaux de construction. Sa lame plate en acier inoxydable est conçue pour étaler et lisser les matériaux avec facilité, pour des finitions lisses et uniformes sur les surfaces murales et autres. Le manche ergonomique offre une prise en main confortable et sécurisée, pour un contrôle optimal pendant l’utilisation. Sa construction solide garantit une durabilité exceptionnelle face aux rigueurs des travaux de maçonnerie quotidiens. Adaptée au plâtrage, au jointoiement, à la pose de carrelage et bien plus encore. Épaisseur de la lame : 1,5 mm.",
+          "meta_description": "Truelle de maçon INGCO de 340 mm et 85 mm de profondeur, lame en acier inoxydable de 1,5 mm pour le mortier et le plâtre.",
+          "meta_keywords": "truelle, truelle de maçon, outils de construction, plâtrage, INGCO",
+          "meta_title": "Truelle 340 mm profondeur 85 mm INGCO",
+          "name": "Truelle 340 mm, profondeur 85 mm",
+          "short_description": "Truelle de maçon de 340 mm de long et 85 mm de profondeur, lame de 1,5 mm pour étaler et lisser le mortier."
+        }
+      },
+      "sku": "bricolya-42338"
+    },
+    {
+      "bricolya_id": 42341,
+      "locales": {
+        "ar": {
+          "description": "مشط حديقة لا غنى عنه لكل بستاني، محترف أو هاوٍ. الرأس من الفولاذ المقسّى بأسنان قوية، مثالي لتسوية التربة وإزالة الحطام والحجارة وتجهيز الأرض للبذر أو الزراعة. المقبض الخشبي المريح يمنح قبضة ممتازة وثباتا كبيرا أثناء الاستخدام. بطول 290 مم، يصل إلى المناطق صعبة الوصول ويبقى صغيرا بما يكفي لتخزين سهل. العمق 75 مم.",
+          "meta_description": "مشط حديقة INGCO بطول 290 مم: رأس فولاذ مقسّى ومقبض خشبي لتسوية التربة وتجهيزها.",
+          "meta_keywords": "مشط حديقة, أدوات حديقة, تسوية التربة, INGCO",
+          "meta_title": "مشط حديقة 290 مم HGT979K INGCO",
+          "name": "مشط حديقة 290 مم HGT979K",
+          "short_description": "مشط حديقة بطول 290 مم برأس من الفولاذ المقسّى ومقبض خشبي مريح، عمق 75 مم."
+        },
+        "en": {
+          "description": "An essential garden rake for every gardener, professional or keen amateur. The hardened steel head with sturdy teeth is perfect for levelling and smoothing the soil, clearing debris and stones, and preparing the ground for sowing or planting. The comfortable wooden handle gives an excellent grip and great stability in use. At 290 mm long it reaches hard-to-access areas while staying compact enough to store easily. Depth 75 mm.",
+          "meta_description": "INGCO 290 mm garden rake: hardened steel head and wooden handle for levelling soil and preparing beds.",
+          "meta_keywords": "garden rake, garden tools, soil levelling, INGCO",
+          "meta_title": "Garden Rake 290 mm HGT979K INGCO",
+          "name": "Garden Rake 290 mm HGT979K",
+          "short_description": "290 mm garden rake with a hardened steel head and a comfortable wooden handle, depth 75 mm."
+        },
+        "fr": {
+          "description": "Ce râteau de jardin est un outil indispensable pour tout jardinier, professionnel ou amateur passionné. Avec sa tête en acier trempé et ses dents robustes, il est parfait pour égaliser et niveler le sol, enlever les débris et les pierres et préparer le terrain pour les semis ou les plantations. La poignée en bois confortable offre une excellente prise en main et une grande stabilité pendant l’utilisation. Avec une longueur de 290 mm, ce râteau atteint les zones difficiles d’accès tout en restant assez compact pour être rangé facilement. Profondeur : 75 mm.",
+          "meta_description": "Râteau de jardin INGCO de 290 mm : tête en acier trempé et poignée en bois pour égaliser le sol et le préparer.",
+          "meta_keywords": "râteau de jardin, outils de jardin, nivellement du sol, INGCO",
+          "meta_title": "Râteau de jardin 290 mm HGT979K INGCO",
+          "name": "Râteau de jardin 290 mm HGT979K",
+          "short_description": "Râteau de jardin de 290 mm à tête en acier trempé et poignée en bois confortable, profondeur 75 mm."
+        }
+      },
+      "sku": "bricolya-42341"
+    },
+    {
+      "bricolya_id": 42344,
+      "locales": {
+        "ar": {
+          "description": "مسدس سقي متعدد الاستخدامات وفعّال للبستانيين الهواة والمحترفين. الجسم الرئيسي من سبائك الزنك عالية الجودة يضمن مقاومة ممتازة للتآكل والاهتراء، والمقبض المريح مغطى بمطاط TPR مضاد للانزلاق لقبضة مريحة حتى أثناء الاستخدام الطويل. الوصلات من النحاس الصلب توفر إحكاما تاما وتوافقا عاما مع معظم الخراطيم القياسية بمقاس 1/2 بوصة و 3/4 بوصة. أنماط رش قابلة للتعديل عبر محدد دوّار على الرأس: رذاذ مطر ناعم للري الدقيق، وضباب لترطيب الأوراق، ورش مركز لتنظيف الأسطح الصلبة، ورش مخروطي لتغطية واسعة، ورش مسطح لري الأحواض أو غسل النوافذ. عجلة خلفية لضبط تدفق الماء باستمرار، وحلقة مانعة للتسرب عند كل وصلة، ونظام مضاد للتقطير، وقفل يحافظ على الرش مفتوحا دون الضغط المستمر على الزناد.",
+          "meta_description": "مسدس سقي INGCO بجسم من سبائك الزنك وأنواع رش قابلة للتعديل ووصلات نحاسية لخراطيم 1/2 و 3/4 بوصة.",
+          "meta_keywords": "مسدس سقي, رشاش حديقة, سقي الحديقة, أدوات حديقة, INGCO",
+          "meta_title": "مسدس سقي INGCO",
+          "name": "مسدس سقي",
+          "short_description": "مسدس سقي بجسم من سبائك الزنك ومقبض مطاطي TPR ووصلات نحاسية، متوافق مع خراطيم 1/2 و 3/4 بوصة."
+        },
+        "en": {
+          "description": "A versatile, high-performing watering spray gun for amateur and professional gardeners. The main body is made from high-quality zinc alloy for excellent resistance to corrosion and wear, and the ergonomic handle has a non-slip TPR rubber coating for a comfortable grip even during long use. The solid brass fittings give a perfect seal and universal compatibility with most standard hoses in 1/2 inch and 3/4 inch. Adjustable spray patterns from a rotary selector on the head: fine rain for delicate watering, mist for dampening leaves, concentrated jet for cleaning hard surfaces, cone spray for wide coverage, and flat spray for watering beds or washing windows. A rear wheel adjusts the water flow continuously, a reinforced O-ring at each connection keeps it watertight, the anti-drip system prevents water loss, and a lock holds the spray open without holding the trigger.",
+          "meta_description": "INGCO watering spray gun with a zinc alloy body, adjustable spray patterns and brass fittings for 1/2 and 3/4 inch hoses.",
+          "meta_keywords": "watering spray gun, garden sprayer, garden watering, garden tools, INGCO",
+          "meta_title": "Watering Spray Gun INGCO",
+          "name": "Watering Spray Gun",
+          "short_description": "Watering spray gun with a zinc alloy body, TPR rubber handle and solid brass fittings, fits 1/2 and 3/4 inch hoses."
+        },
+        "fr": {
+          "description": "Ce pistolet d’arrosage polyvalent et performant répond aux besoins des jardiniers amateurs et professionnels. Le corps principal en alliage de zinc de haute qualité garantit une excellente résistance à la corrosion et à l’usure, et la poignée ergonomique en caoutchouc thermoplastique (TPR) antidérapant offre une prise en main confortable, même pendant de longues périodes. Les raccords en laiton massif assurent une étanchéité parfaite et une compatibilité universelle avec la plupart des tuyaux standards de 1/2 pouce et 3/4 pouce. Plusieurs jets réglables grâce à un sélecteur rotatif sur la tête : jet pluie fine pour l’arrosage délicat, jet en brume pour humidifier les feuilles, jet concentré pour le nettoyage des surfaces dures, jet conique pour un arrosage large et jet plat pour arroser les plates-bandes ou laver les vitres. Une molette à l’arrière règle le débit d’eau en continu, un joint torique renforcé à chaque connexion garantit l’étanchéité, le système anti-goutte évite les pertes d’eau, et un verrouillage maintient le jet en position ouverte sans appuyer constamment sur la gâchette.",
+          "meta_description": "Pistolet d’arrosage INGCO en alliage de zinc, jets réglables et raccords en laiton pour tuyaux de 1/2 et 3/4 pouce.",
+          "meta_keywords": "pistolet d’arrosage, arroseur de jardin, arrosage du jardin, outils de jardin, INGCO",
+          "meta_title": "Pistolet d’arrosage INGCO",
+          "name": "Pistolet d’arrosage",
+          "short_description": "Pistolet d’arrosage en alliage de zinc, poignée en caoutchouc TPR et raccords en laiton, compatible avec les tuyaux de 1/2 et 3/4 pouce."
+        }
+      },
+      "sku": "bricolya-42344"
+    },
+    {
+      "bricolya_id": 42345,
+      "locales": {
+        "ar": {
+          "description": "مسدس سقي برأس دش أساسي لري النباتات وغسل السيارات والتنظيف عموما. آلية زناد سهلة الاستخدام تتيح ضبط ضغط الماء وتدفقه حسب الحاجة، ورأس الدش القابل للتعديل ينتقل من رش مركز إلى رش مروحي لاستخدام متعدد. مصنوع من بلاستيك عالي الجودة، مقاوم للاهتراء ومتين وسهل الصيانة، مع وصلة عامة تناسب معظم خراطيم السقي القياسية. مقبض مريح من المطاط للاستخدام الطويل، وزناد مضاد للانزلاق بلمسة مطاطية متينة. انتقل بسهولة بين 9 أنماط رش للتنقل في الساحة. مثالي لري العشب والحديقة والحيوانات الأليفة والمنزل وغسل السيارة. جسم من بلاستيك ABS مقاوم للصدمات مع TPR، وذراع من النايلون، ومهايئ 3/4 بوصة.",
+          "meta_description": "مسدس سقي برأس دش INGCO بـ 9 أنماط رش وجسم ABS ومقبض TPR لري الحديقة وغسل السيارة.",
+          "meta_keywords": "مسدس سقي, رشاش دش, سقي الحديقة, غسل السيارة, INGCO",
+          "meta_title": "مسدس سقي برأس دش HWSG092 INGCO",
+          "name": "مسدس سقي برأس دش HWSG092",
+          "short_description": "مسدس سقي برأس دش بـ 9 أنماط رش قابلة للتعديل وجسم بلاستيك ABS ومقبض مريح من TPR."
+        },
+        "en": {
+          "description": "A shower spray gun that is essential for watering plants, washing cars and general cleaning. Its easy-to-use trigger mechanism adjusts water pressure and flow as needed, and the adjustable shower head switches from a concentrated jet to a fan spray for versatile use. Made from high-quality plastic, it resists wear, lasts well and is easy to maintain, with a universal fitting for most standard garden hoses. The ergonomic rubber handle stays comfortable during long use, and the non-slip trigger has a tough rubber finish. Switch easily between 9 spray patterns as you move around the yard. Ideal for watering lawns and gardens, pets, the house and car washing. Shock-resistant ABS plastic body with TPR, nylon lever, and a 3/4 inch tool adapter.",
+          "meta_description": "INGCO HWSG092 shower spray gun with 9 spray patterns, ABS body and TPR handle for watering and car washing.",
+          "meta_keywords": "shower spray gun, garden sprayer, garden watering, car washing, INGCO",
+          "meta_title": "Shower Spray Gun HWSG092 INGCO",
+          "name": "Shower Spray Gun HWSG092",
+          "short_description": "Shower spray gun with 9 adjustable spray patterns, a shock-resistant ABS plastic body and a comfortable TPR handle."
+        },
+        "fr": {
+          "description": "Ce pistolet d’arrosage douchette est un outil essentiel pour l’arrosage des plantes, le lavage des voitures et le nettoyage en général. Son mécanisme de déclenchement facile à utiliser permet de régler la pression et le débit de l’eau selon les besoins, et la douchette à jet réglable passe d’un jet concentré à un jet en éventail pour une utilisation polyvalente. Fabriqué en plastique de haute qualité, il est résistant à l’usure, durable et facile à entretenir, avec un raccord universel qui convient à la plupart des tuyaux d’arrosage standards. La poignée de confort ergonomique en caoutchouc reste agréable pendant longtemps, et la gâchette antidérapante a une finition en caoutchouc robuste. Basculez facilement entre 9 modèles de pulvérisation pour vous déplacer dans la cour. Idéal pour arroser la pelouse et le jardin, les chiens et les animaux domestiques, la maison et le lavage de voiture. Corps en plastique ABS résistant aux chocs avec TPR, levier en nylon et adaptateur d’outil 3/4 pouce.",
+          "meta_description": "Pistolet d’arrosage douchette INGCO HWSG092 à 9 jets, corps ABS et poignée TPR pour le jardin et le lavage auto.",
+          "meta_keywords": "pistolet d’arrosage, douchette de jardin, arrosage du jardin, lavage de voiture, INGCO",
+          "meta_title": "Pistolet d’arrosage douchette HWSG092 INGCO",
+          "name": "Pistolet d’arrosage douchette HWSG092",
+          "short_description": "Pistolet d’arrosage douchette à 9 jets réglables, corps en plastique ABS et poignée confortable en TPR."
+        }
+      },
+      "sku": "bricolya-42345"
+    },
+    {
+      "bricolya_id": 42353,
+      "locales": {
+        "ar": {
+          "description": "البرشام عنصر تثبيت ميكانيكي يتكون من جزأين: ساق أسطوانية هي جسم البرشام، ورأس يثبّت معا بالضغط على الساق. يستخدم البرشام لتجميع المواد مثل الصفائح المعدنية التي لا يمكن ربطها بالبراغي أو الصواميل. علبة البرشام 3.2 × 10 مم HWRT3201011 تحتوي على 300 قطعة برشام بقطر 3.2 مم وطول 10 مم، مصممة لتثبيت المواد الرقيقة.",
+          "meta_description": "علبة 300 برشامة INGCO بقطر 3.2 مم وطول 10 مم لتثبيت الصفائح المعدنية والمواد الرقيقة.",
+          "meta_keywords": "برشام, برشام معدني, تثبيت, علبة برشام, INGCO",
+          "meta_title": "برشام 3.2 × 10 مم علبة 300 قطعة HWRT3201011 INGCO",
+          "name": "برشام 3.2 × 10 مم — علبة 300 قطعة HWRT3201011",
+          "short_description": "علبة 300 برشامة بقطر 3.2 مم وطول 10 مم لتثبيت المواد الرقيقة."
+        },
+        "en": {
+          "description": "A rivet is a mechanical fastener made of two parts: a cylindrical shank, the body of the rivet, and a head that locks together by pressing the shank. Rivets join materials such as metal sheets that cannot be connected with screws, bolts or nuts. This box of 3.2 x 10 mm rivets HWRT3201011 holds 300 rivets with a diameter of 3.2 mm and a length of 10 mm, made for fastening thin materials.",
+          "meta_description": "Box of 300 INGCO rivets, 3.2 mm diameter and 10 mm long, for fastening metal sheets and thin materials.",
+          "meta_keywords": "rivets, metal rivets, fasteners, rivet box, INGCO",
+          "meta_title": "Rivets 3.2 x 10 mm Box of 300 Pieces HWRT3201011 INGCO",
+          "name": "Rivets 3.2 x 10 mm — Box of 300 Pieces HWRT3201011",
+          "short_description": "Box of 300 rivets, 3.2 mm in diameter and 10 mm long, for fastening thin materials."
+        },
+        "fr": {
+          "description": "Un rivet est un élément de fixation mécanique composé de deux parties : une tige cylindrique, le corps du rivet, et une tête qui vient se fixer en pressant la tige. Les rivets servent à assembler des matériaux, comme des plaques de métal, qui ne peuvent pas être reliés par des vis, des boulons ou des écrous. La boîte de rivets 3,2 x 10 mm HWRT3201011 contient 300 rivets d’un diamètre de 3,2 mm et d’une longueur de 10 mm, conçus pour fixer des matériaux minces.",
+          "meta_description": "Boîte de 300 rivets INGCO de 3,2 mm de diamètre et 10 mm de long pour fixer les plaques de métal et les matériaux fins.",
+          "meta_keywords": "rivets, rivets métal, fixation, boîte de rivets, INGCO",
+          "meta_title": "Rivets 3,2 x 10 mm Boîte de 300 pièces HWRT3201011 INGCO",
+          "name": "Rivets 3,2 x 10 mm — Boîte de 300 pièces HWRT3201011",
+          "short_description": "Boîte de 300 rivets de 3,2 mm de diamètre et 10 mm de long pour fixer les matériaux fins."
+        }
+      },
+      "sku": "bricolya-42353"
+    },
+    {
+      "bricolya_id": 42358,
+      "locales": {
+        "ar": {
+          "description": "حامل إلكترود مصمم ليتحمل تيارات عالية حتى 500 أمبير، ما يجعله مناسبا للحام المعادن السميكة والأعمال التي تتطلب طاقة عالية. مصنوع من مواد عالية الجودة مثل الفولاذ المقسّى، ما يضمن متانة ومقاومة للحرارة. المقبض المعزول يمنح قبضة مريحة وحماية من الصدمات الكهربائية. متوافق مع معظم أنواع إلكترودات اللحام، سواء كانت من الفولاذ الطري أو الفولاذ المقاوم للصدأ أو الحديد الزهر أو النحاس أو الألمنيوم. ملحق أساسي للحام بالقوس، يتيح اتصالا ثابتا وآمنا بين الإلكترود ومصدر التيار. للاستخدام مع آلة لحام INGCO أقل من 500 أمبير.",
+          "meta_description": "حامل إلكترود INGCO بقدرة 500 أمبير ومقبض معزول للحام بالقوس والمعادن السميكة.",
+          "meta_keywords": "حامل إلكترود, لحام قوس, معدات لحام, إلكترود لحام, INGCO",
+          "meta_title": "حامل إلكترود 500 أمبير WAH5008 INGCO",
+          "name": "حامل إلكترود 500 أمبير WAH5008",
+          "short_description": "حامل إلكترود 500 أمبير بمقبض معزول، متوافق مع إلكترودات الفولاذ والفولاذ المقاوم للصدأ والحديد الزهر والنحاس والألمنيوم."
+        },
+        "en": {
+          "description": "An electrode holder made to withstand high currents up to 500 amps, making it suited to welding thick metals or work that needs high power. It is made from quality materials such as hardened steel, for durability and heat resistance. The insulated handle gives a comfortable grip and protection from electric shocks. It works with most types of welding electrodes, whether mild steel, stainless steel, cast iron, copper or aluminium. An essential accessory for arc welding, it gives a stable, safe connection between the electrode and the power source. For use with an INGCO welder under 500 A.",
+          "meta_description": "INGCO 500 A electrode holder with an insulated handle for arc welding and thick metals.",
+          "meta_keywords": "electrode holder, arc welding, welding equipment, welding electrode, INGCO",
+          "meta_title": "Electrode Holder 500 A WAH5008 INGCO",
+          "name": "Electrode Holder 500 A WAH5008",
+          "short_description": "500 A electrode holder with an insulated handle, compatible with mild steel, stainless steel, cast iron, copper and aluminium electrodes."
+        },
+        "fr": {
+          "description": "Ce porte-électrode est conçu pour résister à des courants élevés jusqu’à 500 ampères, ce qui en fait un outil adapté pour le soudage de métaux épais ou les travaux qui nécessitent une puissance élevée. Il est fabriqué à partir de matériaux de qualité, tels que l’acier trempé, qui assurent une durabilité et une résistance à la chaleur. Sa poignée isolée offre une prise en main confortable et une protection contre les chocs électriques. Il est compatible avec la plupart des types d’électrodes de soudage, en acier doux, en acier inoxydable, en fonte, en cuivre ou en aluminium. C’est un accessoire essentiel pour le soudage à l’arc, qui permet une connexion stable et sûre entre l’électrode et la source de courant. Pour soudeuse INGCO inférieure à 500 A.",
+          "meta_description": "Porte-électrode INGCO 500 A à poignée isolée pour le soudage à l’arc et les métaux épais.",
+          "meta_keywords": "porte-électrode, soudage à l’arc, équipement de soudage, électrode de soudage, INGCO",
+          "meta_title": "Porte-électrode 500 A WAH5008 INGCO",
+          "name": "Porte-électrode 500 A WAH5008",
+          "short_description": "Porte-électrode 500 A à poignée isolée, compatible avec les électrodes en acier, en inox, en fonte, en cuivre et en aluminium."
+        }
+      },
+      "sku": "bricolya-42358"
+    },
+    {
+      "bricolya_id": 42367,
+      "locales": {
+        "ar": {
+          "description": "مثقاب خرسانة متخصص لثقب المواد الصلبة مثل الخرسانة والطوب والحجر والطوب المجوف. بقطر 6 مم وطول إجمالي 100 مم، مثالي لعمل ثقوب متوسطة الحجم لمختلف الاستخدامات. التصميم الحلزوني يتيح إخلاء فعّالا للحطام أثناء الثقب، ما يقلل خطر الانسداد ويضمن نتائج دقيقة ونظيفة. مناسب لمشاريع البناء والتجديد والأعمال اليدوية، ومتوافق مع مجموعة من المثاقب الكهربائية والمطارق المثقبة. مثقاب بناء، الطول المفيد 58 مم.",
+          "meta_description": "مثقاب خرسانة INGCO بقطر 6 مم وطول 100 مم لثقب الخرسانة والطوب والحجر.",
+          "meta_keywords": "مثقاب خرسانة, مثقاب بناء, مثقاب, أدوات ثقب, INGCO",
+          "meta_title": "مثقاب خرسانة 6 × 100 مم INGCO",
+          "name": "مثقاب خرسانة 6 × 100 مم",
+          "short_description": "مثقاب خرسانة بقطر 6 مم وطول إجمالي 100 مم لثقب الخرسانة والطوب والحجر والطوب المجوف."
+        },
+        "en": {
+          "description": "A specialised concrete drill bit for drilling holes in hard building materials such as concrete, brick, stone and breeze block. With a diameter of 6 mm and a total length of 100 mm, it is ideal for medium-sized holes in a wide range of jobs. Its spiral design clears debris effectively while drilling, reducing the risk of jamming and giving precise, clean results. Suited to construction, renovation and DIY projects, and compatible with a range of electric drills and hammer drills. Masonry drill bit, useful length 58 mm.",
+          "meta_description": "INGCO concrete drill bit, 6 mm diameter and 100 mm long, for drilling concrete, brick and stone.",
+          "meta_keywords": "concrete drill bit, masonry drill bit, drill bit, drilling tools, INGCO",
+          "meta_title": "Concrete Drill Bit 6 x 100 mm INGCO",
+          "name": "Concrete Drill Bit 6 x 100 mm",
+          "short_description": "Concrete drill bit, 6 mm diameter and 100 mm total length, for drilling concrete, brick, stone and breeze block."
+        },
+        "fr": {
+          "description": "Ce foret à béton est un outil spécialisé conçu pour percer des trous dans des matériaux de construction durs tels que le béton, la brique, la pierre et le parpaing. Avec son diamètre de 6 mm et une longueur totale de 100 mm, il est idéal pour réaliser des trous de taille moyenne pour diverses applications. Sa conception à hélice permet une évacuation efficace des débris lors du perçage, réduisant ainsi les risques de blocage et assurant des résultats précis et nets. Pour les projets de construction, de rénovation ou de bricolage, il est compatible avec une gamme de perceuses électriques et de marteaux perforateurs. Foret à maçonnerie, longueur utile de 58 mm.",
+          "meta_description": "Foret à béton INGCO de 6 mm de diamètre et 100 mm de long pour percer le béton, la brique et la pierre.",
+          "meta_keywords": "foret à béton, foret à maçonnerie, foret, outils de perçage, INGCO",
+          "meta_title": "Foret à béton 6 x 100 mm INGCO",
+          "name": "Foret à béton 6 x 100 mm",
+          "short_description": "Foret à béton de 6 mm de diamètre et 100 mm de long pour percer le béton, la brique, la pierre et le parpaing."
+        }
+      },
+      "sku": "bricolya-42367"
+    },
+    {
+      "bricolya_id": 42369,
+      "locales": {
+        "ar": {
+          "description": "مثقاب خرسانة أساسي لأعمال البناء والتجديد في المواد الصلبة مثل الخرسانة والبناء. بقطر 10 مم وطول 150 مم، يوفر حجما مثاليا لثقب ثقوب متوسطة القطر بدقة. مصنوع من فولاذ مقسّى عالي الكربون، قوي ومتين ويقاوم ظروف الثقب الصعبة. طرفه من كربيد التنجستن يتيح اختراقا فعّالا في الخرسانة دون تكسر أو تآكل مبكر. التصميم المقاوم للكسر يمنح ثباتا مثاليا أثناء الثقب، والأخاديد الحلزونية الكبيرة تخلّي غبار الثقب بكفاءة، مع اهتزاز منخفض لعمل مريح ودقيق. عمق العمل 90 مم. يستخدم مع مثقاب الطرق لثقب الجرانيت والخرسانة والبناء والحجر الجيري والحجر الطبيعي والصناعي. الموديل DBM111102.",
+          "meta_description": "مثقاب خرسانة INGCO بقطر 10 مم وطول 150 مم وطرف كربيد تنجستن لثقب الخرسانة والبناء.",
+          "meta_keywords": "مثقاب خرسانة, مثقاب بناء, مثقاب, أدوات ثقب, INGCO",
+          "meta_title": "مثقاب خرسانة 10 × 150 مم INGCO",
+          "name": "مثقاب خرسانة 10 × 150 مم",
+          "short_description": "مثقاب خرسانة INGCO بقطر 10 مم وطول 150 مم وطرف كربيد تنجستن، مقاوم للصدمات والانحناء."
+        },
+        "en": {
+          "description": "An essential concrete drill bit for construction and renovation work in hard materials such as concrete and masonry. At 10 mm in diameter and 150 mm long, it is the ideal size for drilling medium-diameter holes with precision. Made from hardened high-carbon steel, it is strong and durable and stands up to tough drilling conditions. Its tungsten carbide tip cuts into concrete effectively without chipping or dulling early. The anti-break design gives the best stability while drilling, the large-capacity spiral flutes clear drilling dust efficiently, and low vibration makes for comfortable, precise work. Working depth 90 mm. Use it with a percussion drill for granite, concrete, masonry, limestone, natural stone and artificial stone. Model DBM111102.",
+          "meta_description": "INGCO concrete drill bit, 10 mm diameter and 150 mm long, with a tungsten carbide tip for concrete and masonry.",
+          "meta_keywords": "concrete drill bit, masonry drill bit, drill bit, drilling tools, INGCO",
+          "meta_title": "Concrete Drill Bit 10 x 150 mm INGCO",
+          "name": "Concrete Drill Bit 10 x 150 mm",
+          "short_description": "INGCO concrete drill bit, 10 x 150 mm, with a tungsten carbide tip, shock and flex resistant."
+        },
+        "fr": {
+          "description": "Ce foret à béton est un outil essentiel pour les travaux de construction et de rénovation dans des matériaux durs tels que le béton et la maçonnerie. Avec 10 mm de diamètre et 150 mm de longueur, il offre une taille idéale pour percer des trous de diamètre moyen avec précision. Fabriqué en acier durci à haute teneur en carbone, il est robuste et durable et résiste aux conditions de perçage difficiles. Sa pointe en carbure de tungstène permet une pénétration efficace dans le béton sans s’ébrécher ou s’émousser prématurément. Sa conception anti-rupture assure une stabilité optimale lors du perçage, ses rainures hélicoïdales de grande capacité évacuent efficacement la poussière de perçage, et sa faible vibration rend le travail confortable et précis. Profondeur de travail : 90 mm. À utiliser avec une perceuse à percussion pour percer le granit, le béton, la maçonnerie, le calcaire, la pierre naturelle et artificielle. Modèle DBM111102.",
+          "meta_description": "Foret à béton INGCO de 10 mm de diamètre et 150 mm de long, pointe en carbure de tungstène pour le béton et la maçonnerie.",
+          "meta_keywords": "foret à béton, foret à maçonnerie, foret, outils de perçage, INGCO",
+          "meta_title": "Foret à béton 10 x 150 mm INGCO",
+          "name": "Foret à béton 10 x 150 mm",
+          "short_description": "Foret à béton INGCO de 10 x 150 mm, pointe en carbure de tungstène, résistant aux chocs et à la flexion."
+        }
+      },
+      "sku": "bricolya-42369"
+    },
+    {
+      "bricolya_id": 42370,
+      "locales": {
+        "ar": {
+          "description": "مثقاب خرسانة متخصص لثقب ثقوب دقيقة وفعّالة في الخرسانة والبناء والحجر وغيرها من المواد الصلبة. بقطر 12 مم وطول 200 مم، يوفر قدرة ثقب مناسبة لمجموعة متنوعة من مشاريع البناء والتجديد والأعمال اليدوية. مصنوع من كربيد تنجستن عالي الجودة، شديد الصلابة ومقاوم للاهتراء، ما يضمن عمرا طويلا حتى مع الاستخدام المكثف. طرف كربيد التنجستن يضمن قطعا دقيقا وسريعا عبر الخرسانة لنتائج احترافية في كل استخدام. نظام التثبيت الآمن يتيح تركيبا سهلا وسريعا في مثقاب الطرق، والتصميم الحلزوني يضمن إخلاء فعّالا للحطام أثناء الثقب، ما يقلل خطر الانسداد ويضمن تقدما سلسا. مثالي لتركيب الأوتاد ومد الأنابيب وتثبيت الهياكل في الخرسانة. عمود أسطواني.",
+          "meta_description": "مثقاب خرسانة INGCO بقطر 12 مم وطول 200 مم وكربيد تنجستن لثقب الخرسانة والبناء والحجر.",
+          "meta_keywords": "مثقاب خرسانة, مثقاب بناء, مثقاب, أدوات ثقب, INGCO",
+          "meta_title": "مثقاب خرسانة 12 × 200 مم INGCO",
+          "name": "مثقاب خرسانة 12 × 200 مم",
+          "short_description": "مثقاب خرسانة بقطر 12 مم وطول 200 مم من كربيد التنجستن وعمود أسطواني لمثقاب الطرق."
+        },
+        "en": {
+          "description": "A specialised concrete drill bit for drilling precise, effective holes in concrete, masonry, stone and other hard materials. With a diameter of 12 mm and a length of 200 mm, it offers drilling capacity suited to a variety of construction, renovation and DIY projects. Made from high-quality tungsten carbide, it is extremely strong and wear-resistant, for a long life even in intensive use. The tungsten carbide tip cuts precisely and quickly through concrete, for professional results every time. The secure fixing system allows fast, easy fitting in a percussion drill or rotary percussion drill, and the spiral design clears debris effectively while drilling, reducing the risk of jamming and keeping the work flowing smoothly. Ideal for fitting wall plugs, laying pipes, fixing structures in concrete and more. Cylindrical shank.",
+          "meta_description": "INGCO concrete drill bit, 12 mm diameter and 200 mm long, in tungsten carbide for concrete, masonry and stone.",
+          "meta_keywords": "concrete drill bit, masonry drill bit, drill bit, drilling tools, INGCO",
+          "meta_title": "Concrete Drill Bit 12 x 200 mm INGCO",
+          "name": "Concrete Drill Bit 12 x 200 mm",
+          "short_description": "Concrete drill bit, 12 mm diameter and 200 mm long, in tungsten carbide with a cylindrical shank."
+        },
+        "fr": {
+          "description": "Ce foret à béton est un outil spécialisé conçu pour percer des trous précis et efficaces dans le béton, la maçonnerie, la pierre et d’autres matériaux durs. Avec son diamètre de 12 mm et sa longueur de 200 mm, il offre une capacité de perforation adaptée à une variété de projets de construction, de rénovation et de bricolage. Fabriqué en carbure de tungstène de haute qualité, il est extrêmement robuste et résistant à l’usure, assurant une longue durée de vie même lors d’une utilisation intensive. Sa pointe en carbure de tungstène assure une coupe précise et rapide à travers le béton, pour des résultats professionnels à chaque utilisation. Son système de fixation sécurisé permet une installation facile et rapide dans une perceuse à percussion ou une perceuse à percussion rotative, et son design à spirale garantit une évacuation efficace des débris pendant le perçage, réduisant ainsi le risque de blocage et assurant une progression fluide du travail. Idéal pour l’installation de chevilles, la pose de tuyaux, la fixation de structures en béton et bien plus encore. Emmanchement cylindrique.",
+          "meta_description": "Foret à béton INGCO de 12 mm de diamètre et 200 mm de long, en carbure de tungstène pour le béton et la maçonnerie.",
+          "meta_keywords": "foret à béton, foret à maçonnerie, foret, outils de perçage, INGCO",
+          "meta_title": "Foret à béton 12 x 200 mm INGCO",
+          "name": "Foret à béton 12 x 200 mm",
+          "short_description": "Foret à béton de 12 mm de diamètre et 200 mm de long, en carbure de tungstène, emmanchement cylindrique."
+        }
+      },
+      "sku": "bricolya-42370"
+    },
+    {
+      "bricolya_id": 42383,
+      "locales": {
+        "ar": {
+          "description": "طقم مثاقب ورؤوس من 16 قطعة لأعمال الثقب والربط في مختلف أعمال الأشغال اليدوية والبناء والإصلاح. يشمل مجموعة متنوعة من المثاقب ورؤوس الربط بأحجام وأشكال مختلفة. يحتوي الطقم على 6 مثاقب حلزونية HSS بمقاسات 2 و 3 و 3.5 و 4 و 5 و 6 مم لثقب الخشب والمعدن والبلاستيك، و 4 مثاقب بناء بمقاسات 4 و 5 و 6 و 8 مم، و 6 رؤوس مفك بطول 25 مم: SL4.5 و SL5.5 و PH1 و PH2 و PZ1 و PZ2 للبراغي المسطحة والصليبية وغيرها. مصنوعة من مواد عالية الجودة مثل الفولاذ عالي الكربون أو الفولاذ السريع، لمقاومة كبيرة وعمر طويل. تخزن في علبة عملية لسهولة النقل والتخزين.",
+          "meta_description": "طقم مثاقب ورؤوس INGCO من 16 قطعة: مثاقب HSS ومثاقب بناء ورؤوس مفك 25 مم.",
+          "meta_keywords": "طقم مثاقب, رؤوس مفك, مثقاب, أدوات ثقب, INGCO",
+          "meta_title": "طقم مثاقب ورؤوس 16 قطعة AKSDB9165 INGCO",
+          "name": "طقم مثاقب ورؤوس 16 قطعة AKSDB9165",
+          "short_description": "طقم مثاقب ورؤوس من 16 قطعة: 6 مثاقب HSS و 4 مثاقب بناء و 6 رؤوس مفك."
+        },
+        "en": {
+          "description": "A 16-piece set of drill bits and screwdriver bits for drilling and screwing in all kinds of DIY, construction and repair work. The set includes a variety of drill bits and screwdriver bits in different sizes and shapes. It holds 6 HSS twist drill bits in sizes 2, 3, 3.5, 4, 5 and 6 mm for drilling wood, metal and plastic, 4 masonry drill bits in sizes 4, 5, 6 and 8 mm, and 6 screwdriver bits of 25 mm: SL4.5, SL5.5, PH1, PH2, PZ1 and PZ2 for flat-head, cross-head and other common screws. Made from high-quality materials such as high-carbon steel or high-speed steel, for great strength and a long life. The bits store in a handy case for easy transport and storage.",
+          "meta_description": "INGCO 16-piece drill and screwdriver bit set: HSS bits, masonry bits and 25 mm screwdriver bits.",
+          "meta_keywords": "drill bit set, screwdriver bits, drill bits, drilling tools, INGCO",
+          "meta_title": "Drill and Screwdriver Bit Set 16 Pieces AKSDB9165 INGCO",
+          "name": "Drill and Screwdriver Bit Set 16 Pieces AKSDB9165",
+          "short_description": "16-piece drill and screwdriver bit set: 6 HSS bits, 4 masonry bits and 6 screwdriver bits."
+        },
+        "fr": {
+          "description": "Ce set de 16 pièces est un ensemble d’outils de perçage et de vissage conçu pour divers travaux de bricolage, de construction et de réparation. Il comprend une variété de forets et d’embouts de vissage de différentes tailles et formes. Le set contient 6 forets hélicoïdaux HSS de tailles 2, 3, 3,5, 4, 5 et 6 mm pour percer le bois, le métal et le plastique, 4 forets à maçonnerie de tailles 4, 5, 6 et 8 mm, et 6 embouts de vissage de 25 mm : SL4,5, SL5,5, PH1, PH2, PZ1 et PZ2 pour les vis cruciformes, les vis à tête plate et les autres types de vis courants. Fabriqué à partir de matériaux de haute qualité tels que l’acier à haute teneur en carbone ou l’acier rapide, il offre une grande résistance et une longue durée de vie. Les forets et les embouts se rangent dans un boîtier pratique pour faciliter le transport et le rangement.",
+          "meta_description": "Set de forets et embouts INGCO de 16 pièces : forets HSS, forets à maçonnerie et embouts de vissage 25 mm.",
+          "meta_keywords": "set de forets, embouts de vissage, forets, outils de perçage, INGCO",
+          "meta_title": "Set de forets et embouts 16 pièces AKSDB9165 INGCO",
+          "name": "Set de forets et embouts 16 pièces AKSDB9165",
+          "short_description": "Set de forets et embouts de 16 pièces : 6 forets HSS, 4 forets à maçonnerie et 6 embouts de vissage."
+        }
+      },
+      "sku": "bricolya-42383"
+    },
+    {
+      "bricolya_id": 42438,
+      "locales": {
+        "ar": {
+          "description": "قرص قطع ألمنيوم بقطر 254 مم (10 بوصة) و 80 سنّا وفتحة تثبيت 30 مم. مصمم لقطع الألمنيوم، ويمنح قطعا نظيفا ودقيقا في أعمال الورشة والبناء.",
+          "meta_description": "قرص قطع ألمنيوم INGCO بقطر 254 مم و 80 سنّا وفتحة 30 مم.",
+          "meta_keywords": "قرص قطع, قرص ألمنيوم, قطع ألمنيوم, أقراص قطع, INGCO",
+          "meta_title": "قرص قطع ألمنيوم 254 مم 80 سنّا INGCO",
+          "name": "قرص قطع ألمنيوم 254 مم 80 سنّا",
+          "short_description": "قرص قطع ألمنيوم بقطر 254 مم و 80 سنّا وفتحة تثبيت 30 مم."
+        },
+        "en": {
+          "description": "An aluminium cutting disc, 254 mm (10 inch) in diameter with 80 teeth and a 30 mm arbor. Made for cutting aluminium, it gives clean, precise cuts in workshop and construction work.",
+          "meta_description": "INGCO aluminium cutting disc, 254 mm diameter, 80 teeth and 30 mm arbor.",
+          "meta_keywords": "cutting disc, aluminium cutting disc, aluminium cutting, cutting discs, INGCO",
+          "meta_title": "Aluminium Cutting Disc 254 mm 80 Teeth INGCO",
+          "name": "Aluminium Cutting Disc 254 mm 80 Teeth",
+          "short_description": "Aluminium cutting disc, 254 mm diameter, 80 teeth and a 30 mm arbor."
+        },
+        "fr": {
+          "description": "Disque de coupure pour aluminium de 254 mm (10 pouces) de diamètre, avec 80 dents et un alésage de 30 mm. Conçu pour couper l’aluminium, il offre des coupes nettes et précises pour les travaux d’atelier et de construction.",
+          "meta_description": "Disque de coupure aluminium INGCO de 254 mm, 80 dents et alésage de 30 mm.",
+          "meta_keywords": "disque de coupure, disque aluminium, coupe aluminium, disques de coupe, INGCO",
+          "meta_title": "Disque de coupure aluminium 254 mm 80 dents INGCO",
+          "name": "Disque de coupure aluminium 254 mm 80 dents",
+          "short_description": "Disque de coupure aluminium de 254 mm, 80 dents et alésage de 30 mm."
+        }
+      },
+      "sku": "bricolya-42438"
+    },
+    {
+      "bricolya_id": 42454,
+      "locales": {
+        "ar": {
+          "description": "قفل 30 مم شديد التحمل مصمم لقفل الأبواب والصناديق وصناديق الأدوات وغيرها. الجسم من الفولاذ المقسّى يوفر حماية ضد الكسر والتخريب، وآلية القفل بالقرص تتيح فتحا وإغلاقا سهلين مع مقاومة كبيرة للتآكل والاهتراء. القفل الفولاذي المقسّى مصمم لتحمّل قوة شد كبيرة. المفتاح الدقيق ذو 5 دبابيس يتيح قفلا وفتحا سريعين وسهلين. مثالي للتطبيقات التجارية والصناعية التي تتطلب أمانا معززا. الجسم من النحاس، الوزن 0.84 كغ، ويأتي مع 3 مفاتيح نحاسية.",
+          "meta_description": "قفل INGCO شديد التحمل 30 مم بجسم فولاذ مقسّى ومفتاح 5 دبابيس و 3 مفاتيح نحاسية.",
+          "meta_keywords": "قفل, قفل شديد التحمل, قفل نحاسي, أمان, INGCO",
+          "meta_title": "قفل 30 مم شديد التحمل DBPL0302 INGCO",
+          "name": "قفل 30 مم شديد التحمل DBPL0302",
+          "short_description": "قفل 30 مم شديد التحمل بجسم من الفولاذ المقسّى ومفتاح دقيق ذي 5 دبابيس و 3 مفاتيح نحاسية."
+        },
+        "en": {
+          "description": "A 30 mm heavy duty padlock made to secure doors, cases, tool boxes and more. Its hardened steel body protects against forcing and picking, and the disc locking mechanism opens and closes easily while giving great resistance to corrosion and wear. The hardened steel shackle is made to withstand a high pulling force. The precision 5-pin key locks and unlocks quickly and easily. Ideal for commercial and industrial uses that need extra security. Brass body, weight 0.84 kg, supplied with 3 brass keys.",
+          "meta_description": "INGCO 30 mm heavy duty padlock with a hardened steel body, 5-pin key and 3 brass keys.",
+          "meta_keywords": "padlock, heavy duty padlock, brass padlock, security, INGCO",
+          "meta_title": "Heavy Duty Padlock 30 mm DBPL0302 INGCO",
+          "name": "Heavy Duty Padlock 30 mm DBPL0302",
+          "short_description": "30 mm heavy duty padlock with a hardened steel body, a precision 5-pin key and 3 brass keys."
+        },
+        "fr": {
+          "description": "Ce cadenas de 30 mm Heavy duty est un dispositif de sécurité conçu pour verrouiller des portes, des caisses, des boîtes à outils et bien d’autres applications. Avec son corps en acier trempé, il offre une protection contre le forçage et le crochetage. Son mécanisme de verrouillage à disque permet une ouverture et une fermeture faciles, tout en offrant une grande résistance à la corrosion et à l’usure. Le loquet en acier trempé est conçu pour résister à une force de traction importante. La clé de précision à 5 broches permet un verrouillage et un déverrouillage rapide et facile. Idéal pour les applications commerciales et industrielles qui demandent une sécurité accrue. Corps en laiton, poids de 0,84 kg, livré avec 3 clés en laiton.",
+          "meta_description": "Cadenas INGCO 30 mm Heavy duty, corps en acier trempé, clé à 5 broches et 3 clés en laiton.",
+          "meta_keywords": "cadenas, cadenas heavy duty, cadenas en laiton, sécurité, INGCO",
+          "meta_title": "Cadenas 30 mm Heavy duty DBPL0302 INGCO",
+          "name": "Cadenas 30 mm Heavy duty DBPL0302",
+          "short_description": "Cadenas 30 mm Heavy duty à corps en acier trempé, clé de précision à 5 broches et 3 clés en laiton."
+        }
+      },
+      "sku": "bricolya-42454"
+    },
+    {
+      "bricolya_id": 42455,
+      "locales": {
+        "ar": {
+          "description": "قفل أمان قوي 40 مم مقاوم للعوامل الجوية، مصمم لحماية الممتلكات الثمينة من السرقة. مزود بجسم من الفولاذ المقسّى مقاوم للتآكل وآلية قفل بمفتاح ذي 6 دبابيس لأمان معزز. قطر قوس الفولاذ المقسّى 8 مم يضمن مقاومة مثالية ضد هجمات قواطع البراغي. مثالي لتأمين أبواب المرآب والخزائن والمستودعات وحاويات التخزين. الوزن 142 غرام، ويأتي مع 3 مفاتيح برونزية.",
+          "meta_description": "قفل INGCO شديد التحمل 40 مم بقوس فولاذ مقسّى 8 مم ومفتاح 6 دبابيس و 3 مفاتيح برونزية.",
+          "meta_keywords": "قفل, قفل شديد التحمل, قفل أمان, أمان, INGCO",
+          "meta_title": "قفل 40 مم شديد التحمل DBPL0402 INGCO",
+          "name": "قفل 40 مم شديد التحمل DBPL0402",
+          "short_description": "قفل 40 مم شديد التحمل بجسم من الفولاذ المقسّى وقوس 8 مم ومفتاح 6 دبابيس و 3 مفاتيح برونزية."
+        },
+        "en": {
+          "description": "A robust, weather-resistant 40 mm heavy duty security padlock, made to protect valuable property from theft. It has a hardened steel case that resists corrosion and a 6-pin key locking mechanism for extra security. The hardened steel shackle is 8 mm in diameter, giving the best resistance against bolt-cutter attacks. Ideal for securing garage doors, lockers, sheds and storage containers. Weight 142 g, supplied with 3 bronze keys.",
+          "meta_description": "INGCO 40 mm heavy duty padlock with an 8 mm hardened steel shackle, 6-pin key and 3 bronze keys.",
+          "meta_keywords": "padlock, heavy duty padlock, security padlock, security, INGCO",
+          "meta_title": "Heavy Duty Padlock 40 mm DBPL0402 INGCO",
+          "name": "Heavy Duty Padlock 40 mm DBPL0402",
+          "short_description": "40 mm heavy duty padlock with a hardened steel body, 8 mm shackle, 6-pin key and 3 bronze keys."
+        },
+        "fr": {
+          "description": "Ce cadenas de 40 mm Heavy duty est un cadenas de sécurité robuste et résistant aux intempéries, conçu pour protéger les biens de valeur contre le vol. Il est équipé d’un boîtier en acier trempé résistant à la corrosion et d’un mécanisme de verrouillage à clé à six broches pour une sécurité accrue. Le diamètre de l’anse en acier trempé de 8 mm assure une résistance optimale contre les attaques par coupe-boulons. Ce cadenas est idéal pour sécuriser les portes de garage, les casiers, les remises et les conteneurs de stockage. Poids de 142 g, livré avec 3 clés en bronze.",
+          "meta_description": "Cadenas INGCO 40 mm Heavy duty, anse en acier trempé de 8 mm, clé à 6 broches et 3 clés en bronze.",
+          "meta_keywords": "cadenas, cadenas heavy duty, cadenas de sécurité, sécurité, INGCO",
+          "meta_title": "Cadenas 40 mm Heavy duty DBPL0402 INGCO",
+          "name": "Cadenas 40 mm Heavy duty DBPL0402",
+          "short_description": "Cadenas 40 mm Heavy duty à boîtier en acier trempé, anse de 8 mm, clé à 6 broches et 3 clés en bronze."
+        }
+      },
+      "sku": "bricolya-42455"
+    },
+    {
+      "bricolya_id": 42456,
+      "locales": {
+        "ar": {
+          "description": "قفل نحاسي قوي 50 مم ووزنه 270 غرام، جهاز أمان عالي الجودة لحماية أثمن ممتلكاتك. مصنوع من نحاس عالي الجودة، شديد الصلابة ومقاوم للتآكل، ما يجعله مثاليا للاستخدام الخارجي. بحجم 50 مم، يوفر فتحة كبيرة، ووزنه 270 غرام يمنح إحساسا بالمتانة والصلابة عند الإمساك به. مزود بآلية قفل بأسطوانة عالية الأمان توفر حماية قصوى ضد التخريب والكسر، وسهل الاستخدام بمفتاح واحد يضمن فتحا وإغلاقا سريعين وسهلين. مناسب للمناطق الرطبة، ويأتي مع 3 مفاتيح.",
+          "meta_description": "قفل نحاسي قوي INGCO 50 مم و 270 غرام بأسطوانة عالية الأمان و 3 مفاتيح للاستخدام الخارجي.",
+          "meta_keywords": "قفل نحاسي, قفل, قفل أمان, أمان, INGCO",
+          "meta_title": "قفل نحاسي قوي 50 مم 270 غرام DBPL0502 INGCO",
+          "name": "قفل نحاسي قوي 50 مم 270 غرام DBPL0502",
+          "short_description": "قفل نحاسي قوي 50 مم و 270 غرام بآلية قفل عالية الأمان و 3 مفاتيح، مناسب للمناطق الرطبة."
+        },
+        "en": {
+          "description": "A strong 50 mm brass padlock weighing 270 g, a high-end security device made to protect your most valuable property. Made from top-quality brass, it is extremely solid and corrosion-resistant, perfect for outdoor use. At 50 mm it offers a wide opening, and its 270 g weight gives a feeling of sturdiness and solidity in the hand. It has a high-security cylinder locking mechanism that gives maximum protection against picking and forcing, and it is easy to use with a single key for quick, easy opening and closing. Suited to damp areas, supplied with 3 keys.",
+          "meta_description": "INGCO strong brass padlock, 50 mm and 270 g, with a high-security cylinder and 3 keys for outdoor use.",
+          "meta_keywords": "brass padlock, padlock, security padlock, security, INGCO",
+          "meta_title": "Strong Brass Padlock 50 mm 270 g DBPL0502 INGCO",
+          "name": "Strong Brass Padlock 50 mm 270 g DBPL0502",
+          "short_description": "Strong brass padlock, 50 mm and 270 g, with a high-security locking mechanism and 3 keys, suited to damp areas."
+        },
+        "fr": {
+          "description": "Ce cadenas en laiton robuste de 50 mm et de 270 g est un dispositif de sécurité haut de gamme conçu pour protéger vos biens les plus précieux. Fabriqué à partir de laiton de qualité supérieure, il est extrêmement solide et résistant à la corrosion, ce qui le rend parfait pour une utilisation en extérieur. Avec une taille de 50 mm, le cadenas offre une grande ouverture, et son poids de 270 g lui donne une sensation de robustesse et de solidité lorsqu’on le prend en main. Il est équipé d’un mécanisme de verrouillage à cylindre de haute sécurité qui offre une protection maximale contre le crochetage et le forçage. Facile à utiliser, il se manœuvre avec une clé unique qui assure une ouverture et une fermeture rapides et faciles. Il convient aux zones humides et il est livré avec 3 clés.",
+          "meta_description": "Cadenas en laiton robuste INGCO de 50 mm et 270 g, cylindre de haute sécurité et 3 clés pour l’extérieur.",
+          "meta_keywords": "cadenas en laiton, cadenas, cadenas de sécurité, sécurité, INGCO",
+          "meta_title": "Cadenas en laiton robuste 50 mm 270 g DBPL0502 INGCO",
+          "name": "Cadenas en laiton robuste 50 mm 270 g DBPL0502",
+          "short_description": "Cadenas en laiton robuste de 50 mm et 270 g, mécanisme de verrouillage haute sécurité et 3 clés, pour zones humides."
+        }
+      },
+      "sku": "bricolya-42456"
+    },
+    {
+      "bricolya_id": 42466,
+      "locales": {
+        "ar": {
+          "description": "كأس شفط 50 كغ أداة متعددة الاستخدامات للتطبيقات الصناعية والبناء ومناولة المواد ونقل الأجسام الثقيلة. مصممة لتوفر التصاقا قويا وموثوقا، ما يتيح رفع المواد الثقيلة وتثبيتها بأمان. قدرة الرفع تصل إلى 50 كغ (110 رطل)، حل قوي لنقل الأجسام الثقيلة مثل ألواح الزجاج وألواح الخشب وألواح الرخام والصفائح المعدنية وغيرها من مواد البناء. آلية التفريغ القوية تخلق التصاقا متينا بين الكأس وسطح الجسم، فيبقى ثابتا بأمان أثناء النقل. المقبض المريح يمنح قبضة مريحة وآمنة وتحكما دقيقا. يكفي وضع الكأس على سطح الجسم وتفعيل آلية التفريغ ثم رفع الجسم بأمان. مقبض من ABS وقطر الكأس 115 مم.",
+          "meta_description": "كأس شفط INGCO بقدرة رفع 50 كغ وقطر كأس 115 مم لنقل الزجاج والألواح والمواد الثقيلة.",
+          "meta_keywords": "كأس شفط, شفاط زجاج, رفع زجاج, مناولة مواد, INGCO",
+          "meta_title": "كأس شفط 50 كغ HSU025001 INGCO",
+          "name": "كأس شفط 50 كغ HSU025001",
+          "short_description": "كأس شفط بقدرة رفع 50 كغ وقطر كأس 115 مم ومقبض ABS لرفع الزجاج والألواح الثقيلة."
+        },
+        "en": {
+          "description": "A 50 kg suction cup, a versatile tool for industrial, construction, material-handling and heavy-object moving uses. It is made to give a powerful, reliable grip, letting you lift and hold heavy materials safely in place. Its lifting capacity reaches 50 kg (110 lb), a robust solution for moving heavy objects such as glass panels, wooden boards, marble slabs, metal plates and many other building materials. The powerful vacuum mechanism creates a solid bond between the cup and the surface of the object, so the object stays securely in place while it is moved. The ergonomic handle gives a comfortable, secure grip and precise control. Just place the cup on the surface of the object, create suction with the vacuum mechanism, then lift the object safely. ABS handle, cup diameter 115 mm.",
+          "meta_description": "INGCO 50 kg suction cup with a 115 mm cup diameter for moving glass, panels and heavy materials.",
+          "meta_keywords": "suction cup, glass suction cup, glass lifting, material handling, INGCO",
+          "meta_title": "Suction Cup 50 kg HSU025001 INGCO",
+          "name": "Suction Cup 50 kg HSU025001",
+          "short_description": "50 kg suction cup with a 115 mm cup diameter and an ABS handle for lifting glass and heavy panels."
+        },
+        "fr": {
+          "description": "Cette ventouse de 50 kg est un outil polyvalent conçu pour diverses applications industrielles, de construction, de manipulation de matériaux et de déplacement d’objets lourds. Elle est spécialement conçue pour offrir une adhérence puissante et fiable, permettant de soulever et de maintenir en place des matériaux de poids considérable en toute sécurité. Sa capacité de levage atteint 50 kg (110 lb), une solution robuste pour déplacer des objets lourds tels que des plaques de verre, des panneaux de bois, des dalles de marbre, des plaques métalliques et bien d’autres matériaux de construction. Son mécanisme de dépression puissant crée une adhérence solide entre la ventouse et la surface de l’objet à soulever, ce qui garantit que l’objet reste en place de manière sécurisée pendant le déplacement. La poignée ergonomique offre une prise en main confortable et sécurisée et un contrôle précis. Il suffit de positionner la ventouse sur la surface de l’objet, de créer une aspiration en actionnant le mécanisme de dépression, puis de soulever l’objet en toute sécurité. Matériau du manche : ABS, diamètre de la tasse : 115 mm.",
+          "meta_description": "Ventouse INGCO de 50 kg, diamètre de tasse 115 mm, pour déplacer le verre, les panneaux et les matériaux lourds.",
+          "meta_keywords": "ventouse, ventouse à verre, levage de verre, manipulation de matériaux, INGCO",
+          "meta_title": "Ventouse 50 kg HSU025001 INGCO",
+          "name": "Ventouse 50 kg HSU025001",
+          "short_description": "Ventouse de 50 kg, diamètre de tasse 115 mm et manche en ABS pour soulever le verre et les panneaux lourds."
+        }
+      },
+      "sku": "bricolya-42466"
+    },
+    {
+      "bricolya_id": 42467,
+      "locales": {
+        "ar": {
+          "description": "كأس شفط 25 كغ أداة تتيح رفع ونقل الأجسام الثقيلة والمسطحة مثل البلاط والزجاج وألواح الخشب. مزودة برأس مطاطي يثبت على سطح الجسم ومقبض يتيح للمستخدم خلق ضغط فراغ للحفاظ على القبضة ورفع الجسم. قدرة التحميل 25 كغ تجعلها مثالية لمهام الرفع الخفيفة إلى المتوسطة. تسهل عمليات الرفع والنقل بقبضة جيدة ووضعية أفضل للمستخدم، دون خوف من انزلاق الحمل. تشمل كأسي شفط، لون برتقالي، جسم من البلاستيك، وقطر الكوب 115 مم.",
+          "meta_description": "كأس شفط INGCO بقدرة 25 كغ وكأسي شفط وقطر 115 مم لرفع البلاط والزجاج والألواح.",
+          "meta_keywords": "كأس شفط, شفاط زجاج, رفع زجاج, مناولة مواد, INGCO",
+          "meta_title": "كأس شفط 25 كغ HSU012501 INGCO",
+          "name": "كأس شفط 25 كغ HSU012501",
+          "short_description": "كأس شفط 25 كغ بكأسي شفط وقطر كوب 115 مم لرفع البلاط والزجاج وألواح الخشب."
+        },
+        "en": {
+          "description": "A 25 kg suction cup, a tool for lifting and moving heavy, flat objects such as tiles, glass or wooden panels. It has a rubber head that fixes to the surface of the object and a handle that lets the user create vacuum pressure to keep the grip and lift the object. Its 25 kg load capacity makes it ideal for light to medium lifting tasks. It makes lifting and carrying easier with a good grip and better posture for the user, without fear of the load slipping. Two suction cups included, orange colour, plastic body, cup diameter 115 mm.",
+          "meta_description": "INGCO 25 kg suction cup with two cups and a 115 mm cup diameter for lifting tiles, glass and panels.",
+          "meta_keywords": "suction cup, glass suction cup, glass lifting, material handling, INGCO",
+          "meta_title": "Suction Cup 25 kg HSU012501 INGCO",
+          "name": "Suction Cup 25 kg HSU012501",
+          "short_description": "25 kg suction cup with two suction cups and a 115 mm cup diameter for lifting tiles, glass and wooden panels."
+        },
+        "fr": {
+          "description": "Cette ventouse de 25 kg est un outil qui permet de soulever et de déplacer des objets lourds et plats, tels que des carreaux, des vitres ou des panneaux de bois. Elle est équipée d’une tête en caoutchouc qui se fixe à la surface de l’objet, et d’une poignée qui permet à l’utilisateur de créer une pression de vide, afin de maintenir la prise et de soulever l’objet. La capacité de charge de 25 kg la rend idéale pour les tâches de levage léger à moyen. La ventouse facilite les opérations de levage et de transport en favorisant une bonne prise pour l’utilisateur et une meilleure posture, sans crainte que la charge ne lui échappe. Deux ventouses incluses, couleur orange, corps en plastique, diamètre de la coupe : 115 mm.",
+          "meta_description": "Ventouse INGCO de 25 kg, deux ventouses et coupe de 115 mm pour soulever les carreaux, le verre et les panneaux.",
+          "meta_keywords": "ventouse, ventouse à verre, levage de verre, manipulation de matériaux, INGCO",
+          "meta_title": "Ventouse 25 kg HSU012501 INGCO",
+          "name": "Ventouse 25 kg HSU012501",
+          "short_description": "Ventouse de 25 kg à deux ventouses et coupe de 115 mm pour soulever les carreaux, le verre et les panneaux de bois."
+        }
+      },
+      "sku": "bricolya-42467"
+    },
+    {
+      "bricolya_id": 42480,
+      "locales": {
+        "ar": {
+          "description": "كماشة متعددة الوظائف قابلة للطي بـ 15 وظيفة، الأداة المتعددة المثالية لمجموعة متنوعة من الاحتياجات، في المنزل أو في الهواء الطلق أو في المواقف المهنية. الوظائف الـ 15 تشمل كماشة ذات أنف مدبب لقبضة دقيقة، وقاطع أسلاك لقطع الأسلاك والكابلات بسهولة، وسكينا حادا لمهام القطع، ومنشارا للحالات التي تتطلب قطعا أدق، وفاتحة علب لمغامرات الهواء الطلق وغيرها. آلية طي ذكية تتيح طيها بشكل صغير لتخزين سهل وآمن. المقبض المريح يوفر قبضة مريحة وآمنة ويقلل الإجهاد أثناء الاستخدام الطويل. مقبض من الفولاذ المقاوم للصدأ مع قبضة مطاطية ناعمة، ومكونات من الفولاذ المقاوم للصدأ، وتشمل جراب حزام من النايلون. الحجم الإجمالي 155 مم.",
+          "meta_description": "كماشة متعددة الوظائف INGCO قابلة للطي بـ 15 وظيفة وحجم 155 مم مع جراب حزام نايلون.",
+          "meta_keywords": "كماشة متعددة الوظائف, كماشة قابلة للطي, أداة متعددة, كماشة, INGCO",
+          "meta_title": "كماشة متعددة الوظائف قابلة للطي 15 وظيفة HFMFT0115 INGCO",
+          "name": "كماشة متعددة الوظائف قابلة للطي (15 وظيفة) HFMFT0115",
+          "short_description": "كماشة متعددة الوظائف قابلة للطي بـ 15 وظيفة وحجم إجمالي 155 مم مع جراب حزام من النايلون."
+        },
+        "en": {
+          "description": "A folding multi-function pliers with 15 functions, the ultimate versatile tool for a variety of needs, at home, outdoors or in professional situations. The 15 built-in functions include needle-nose pliers for a precise grip, a wire cutter for cutting wires and cables easily, a sharp knife for cutting tasks, a saw for situations that need a more precise cut, a can opener for outdoor adventures and much more. A clever folding mechanism lets it fold compactly for easy, safe storage. The ergonomic handle gives a comfortable, secure grip and reduces fatigue during extended use. Stainless steel handle with a soft rubber grip, stainless steel components, and it includes a nylon belt pouch. Overall size 155 mm.",
+          "meta_description": "INGCO folding multi-function pliers with 15 functions and a 155 mm size, with a nylon belt pouch.",
+          "meta_keywords": "multi-function pliers, folding pliers, multi-tool, pliers, INGCO",
+          "meta_title": "Folding Multi-Function Pliers 15 Functions HFMFT0115 INGCO",
+          "name": "Folding Multi-Function Pliers (15 Functions) HFMFT0115",
+          "short_description": "Folding multi-function pliers with 15 functions and a 155 mm overall size, with a nylon belt pouch."
+        },
+        "fr": {
+          "description": "Cette pince multifonctions pliable à 15 fonctions est l’outil polyvalent ultime conçu pour répondre à une variété de besoins, que ce soit à la maison, en plein air ou dans des situations professionnelles. Les 15 fonctions intégrées incluent une pince à bec effilé pour une prise précise, un coupe-fil pour couper facilement les fils et les câbles, un couteau tranchant pour les tâches de découpe, une scie pour les situations qui demandent une coupe plus précise, un ouvre-boîte pour les aventures en plein air et bien plus encore. Un mécanisme de pliage ingénieux permet de la plier de manière compacte pour un rangement facile et sûr. La poignée ergonomique offre une prise en main confortable et sécurisée, réduisant la fatigue lors d’une utilisation prolongée. Manche en acier inoxydable avec poignée en caoutchouc souple, composants en acier inoxydable, et elle comprend une pochette de ceinture en nylon. Taille hors tout : 155 mm.",
+          "meta_description": "Pince multifonctions pliable INGCO à 15 fonctions, taille 155 mm, avec pochette de ceinture en nylon.",
+          "meta_keywords": "pince multifonctions, pince pliable, outil multifonctions, pince, INGCO",
+          "meta_title": "Pince multifonctions pliable 15 fonctions HFMFT0115 INGCO",
+          "name": "Pince multifonctions pliable (15 fonctions) HFMFT0115",
+          "short_description": "Pince multifonctions pliable à 15 fonctions, taille hors tout 155 mm, avec pochette de ceinture en nylon."
+        }
+      },
+      "sku": "bricolya-42480"
+    },
+    {
+      "bricolya_id": 42481,
+      "locales": {
+        "ar": {
+          "description": "مقص بطول 215 مم (8.5 بوصة) من الفولاذ المقاوم للصدأ، بسماكة شفرة 2.5 مم ومقبض بتصميم فريد. أداة قطع متينة ومريحة للاستخدام اليومي في الورشة والمنزل.",
+          "meta_description": "مقص INGCO بطول 215 مم من الفولاذ المقاوم للصدأ وسماكة شفرة 2.5 مم.",
+          "meta_keywords": "مقص, مقص فولاذ, أدوات قطع, INGCO",
+          "meta_title": "مقص 215 مم INGCO",
+          "name": "مقص 215 مم (8.5 بوصة)",
+          "short_description": "مقص بطول 215 مم من الفولاذ المقاوم للصدأ وسماكة شفرة 2.5 مم ومقبض بتصميم فريد."
+        },
+        "en": {
+          "description": "Scissors 215 mm (8.5 inch) long, made from stainless steel, with a blade thickness of 2.5 mm and a unique-design handle. A sturdy, comfortable cutting tool for everyday use in the workshop and at home.",
+          "meta_description": "INGCO 215 mm scissors in stainless steel with a 2.5 mm blade thickness.",
+          "meta_keywords": "scissors, steel scissors, cutting tools, INGCO",
+          "meta_title": "Scissors 215 mm INGCO",
+          "name": "Scissors 215 mm (8.5 inch)",
+          "short_description": "215 mm scissors in stainless steel, 2.5 mm blade thickness and a unique-design handle."
+        },
+        "fr": {
+          "description": "Ciseaux de 215 mm (8,5 pouces) en acier inoxydable, avec une épaisseur de lame de 2,5 mm et une poignée de conception unique. Un outil de coupe robuste et confortable pour un usage quotidien à l’atelier et à la maison.",
+          "meta_description": "Ciseaux INGCO de 215 mm en acier inoxydable, épaisseur de lame 2,5 mm.",
+          "meta_keywords": "ciseaux, ciseaux en acier, outils de coupe, INGCO",
+          "meta_title": "Ciseaux 215 mm INGCO",
+          "name": "Ciseaux 215 mm (8,5 pouces)",
+          "short_description": "Ciseaux de 215 mm en acier inoxydable, épaisseur de lame 2,5 mm et poignée de conception unique."
+        }
+      },
+      "sku": "bricolya-42481"
+    },
+    {
+      "bricolya_id": 52356,
+      "locales": {
+        "ar": {
+          "description": "كماشة ذات أنف معقوف بطول 160 مم (6 بوصة)، مصممة للوصول إلى الأماكن الضيقة والإمساك بالأجسام الصغيرة بدقة. أداة عملية للكهرباء والإلكترونيات والأعمال اليدوية الدقيقة.",
+          "meta_description": "كماشة ذات أنف معقوف INGCO بطول 160 مم للوصول إلى الأماكن الضيقة والأعمال الدقيقة.",
+          "meta_keywords": "كماشة أنف معقوف, كماشة, أدوات دقيقة, INGCO",
+          "meta_title": "كماشة ذات أنف معقوف 160 مم INGCO",
+          "name": "كماشة ذات أنف معقوف 160 مم",
+          "short_description": "كماشة ذات أنف معقوف بطول 160 مم للوصول إلى الأماكن الضيقة والإمساك الدقيق."
+        },
+        "en": {
+          "description": "Bent nose pliers, 160 mm (6 inch) long, made to reach tight spaces and grip small objects with precision. A practical tool for electrical work, electronics and fine DIY jobs.",
+          "meta_description": "INGCO 160 mm bent nose pliers for reaching tight spaces and precise work.",
+          "meta_keywords": "bent nose pliers, pliers, precision tools, INGCO",
+          "meta_title": "Bent Nose Pliers 160 mm INGCO",
+          "name": "Bent Nose Pliers 160 mm",
+          "short_description": "160 mm bent nose pliers for reaching tight spaces and gripping small objects precisely."
+        },
+        "fr": {
+          "description": "Pince à bec coudé de 160 mm (6 pouces), conçue pour atteindre les zones difficiles d’accès et saisir les petits objets avec précision. Un outil pratique pour les travaux d’électricité, d’électronique et les travaux de précision.",
+          "meta_description": "Pince à bec coudé INGCO de 160 mm pour atteindre les espaces restreints et les travaux de précision.",
+          "meta_keywords": "pince à bec coudé, pince, outils de précision, INGCO",
+          "meta_title": "Pince à bec coudé 160 mm INGCO",
+          "name": "Pince à bec coudé 160 mm",
+          "short_description": "Pince à bec coudé de 160 mm pour atteindre les espaces restreints et saisir les petits objets avec précision."
+        }
+      },
+      "sku": "bricolya-52356"
+    },
+    {
+      "bricolya_id": 52370,
+      "locales": {
+        "ar": {
+          "description": "مطرقة هدم قوية 16 كغ و 1700 واط لتكسير الهياكل الضخمة، من أفضل مطارق الثقب للخرسانة. حركة الطرق القوية والدوران يتيحان للمستخدم الثقب عبر أي مادة بناء أو خرسانة بسرعة أكبر. تقطع مجموعة متنوعة من المواد بما فيها الجدران الخشبية والأرضيات الخرسانية. بسيطة الاستخدام رغم قوتها، وتستخدم على نطاق واسع في أعمال البناء. التوتر 220-240 فولط بتردد 50/60 هرتز، وقوة الصدم 45 جول، ومعدل الصدم 1400 ضربة في الدقيقة، ونظام ظرف سداسي HEX، وتأتي مع إزميلين ومعبأة في صندوق BMC.",
+          "meta_description": "مطرقة هدم INGCO بقدرة 1700 واط ووزن 16 كغ وقوة صدم 45 جول مع إزميلين.",
+          "meta_keywords": "مطرقة هدم, مطرقة تكسير, أدوات هدم, INGCO",
+          "meta_title": "مطرقة هدم 16 كغ 1700 واط + إزميلان PDB17008 INGCO",
+          "name": "مطرقة هدم 16 كغ 1700 واط + إزميلان PDB17008",
+          "short_description": "مطرقة هدم 16 كغ بقدرة 1700 واط وقوة صدم 45 جول مع إزميلين."
+        },
+        "en": {
+          "description": "A powerful 16 kg, 1700 W demolition hammer for breaking down massive structures, one of the best rotary hammers for concrete. Its strong hammering action and rotation let the user drill through any masonry or concrete material much faster. It cuts through a variety of materials, including wooden walls and concrete floors. Simple to use despite its power, it is widely used in construction work. Voltage 220-240 V at 50/60 Hz, impact force 45 J, impact rate 1400 bpm, HEX chuck system, supplied with 2 chisels and packed in a BMC case.",
+          "meta_description": "INGCO 16 kg demolition hammer, 1700 W, 45 J impact force, supplied with 2 chisels.",
+          "meta_keywords": "demolition hammer, breaker hammer, demolition tools, INGCO",
+          "meta_title": "Demolition Hammer 16 kg 1700 W + 2 Chisels PDB17008 INGCO",
+          "name": "Demolition Hammer 16 kg 1700 W + 2 Chisels PDB17008",
+          "short_description": "16 kg demolition hammer, 1700 W, 45 J impact force, supplied with 2 chisels."
+        },
+        "fr": {
+          "description": "Ce marteau piqueur puissant de 16 kg et 1700 W sert à démolir des structures massives, c’est l’un des meilleurs marteaux perforateurs pour le béton. Sa forte action de martèlement et sa rotation permettent à l’utilisateur de percer à travers n’importe quel matériau de maçonnerie ou de béton beaucoup plus rapidement. Il peut couper à travers une variété de matériaux, y compris les murs en bois et les sols en béton. Simple à utiliser malgré sa puissance, il est largement utilisé dans les activités de construction. Tension de 220-240 V à 50/60 Hz, force d’impact de 45 J, taux d’impact de 1400 coups par minute, système de mandrin HEX, livré avec 2 burins et emballé en coffret BMC.",
+          "meta_description": "Marteau piqueur INGCO de 16 kg, 1700 W, force d’impact 45 J, livré avec 2 burins.",
+          "meta_keywords": "marteau piqueur, marteau de démolition, outils de démolition, INGCO",
+          "meta_title": "Marteau piqueur 16 kg 1700 W + 2 burins PDB17008 INGCO",
+          "name": "Marteau piqueur 16 kg 1700 W + 2 burins PDB17008",
+          "short_description": "Marteau piqueur de 16 kg, 1700 W, force d’impact 45 J, livré avec 2 burins."
+        }
+      },
+      "sku": "bricolya-52370"
+    },
+    {
+      "bricolya_id": 52374,
+      "locales": {
+        "ar": {
+          "description": "مولد بنزين INGCO GE30005 يتيح تشغيل أجهزة مثل التلفاز والثلاجة والحاسوب ومضخة الماء. يعمل بالبنزين وخزانه يتسع حتى 15 لترا من الوقود، ويمكنه العمل باستمرار نحو 9 ساعات. مزود بمحرك OHV يستهلك في المتوسط نحو 1.1 لتر من الوقود في الساعة ومولد بملف ألمنيوم. تصل قدرته القصوى إلى 2.8 كيلوواط وقدرته الاسمية 2.5 كيلوواط، ومستوى الضجيج 69 ديسيبل، ومع إمكانية ضبط السرعة والتوتر يمكنك تكييف عمله حسب احتياجاتك. كما يتوفر على حماية ضد قصر الدارة لاستخدام آمن و 2 منافذ بتوتر 230 فولط. التوتر الاسمي 220 إلى 240 فولط، التردد الاسمي 50 هرتز، السرعة الاسمية 3000 دورة في الدقيقة، محرك OHV رباعي الأشواط، الإزاحة 210 سم مكعب، تبريد بالهواء، إشعال T.C.I، تشغيل بالسحب، الوزن 42 كغ، مقياس فولط ومقياس وقود، ودرجة الحماية IP23M، ونظام AVR وضبط تلقائي للسرعة والتوتر.",
+          "meta_description": "مولد بنزين INGCO بقدرة 3KVA وخزان 15 لترا وقدرة قصوى 2.8 كيلوواط وتشغيل 9 ساعات.",
+          "meta_keywords": "مولد بنزين, مولد كهربائي, مولد, INGCO",
+          "meta_title": "مولد بنزين 3KVA خزان 15 لتر INGCO GE30005",
+          "name": "مولد بنزين 3KVA خزان 15 لتر INGCO GE30005",
+          "short_description": "مولد بنزين 3KVA بخزان 15 لترا وقدرة قصوى 2.8 كيلوواط وتشغيل حتى 9 ساعات و 2 منافذ 230 فولط."
+        },
+        "en": {
+          "description": "The INGCO GE30005 petrol generator powers appliances such as a television, a refrigerator, a computer or a water pump. It runs on petrol and its tank holds up to 15 litres of fuel, and it can run continuously for about 9 hours. It has an OHV engine that uses on average about 1.1 litres of fuel per hour and an aluminium-wound alternator. Its maximum power reaches 2.8 kW and its rated power is 2.5 kW, its noise level is 69 dB, and with speed and voltage adjustment you can adapt its operation to your own needs. It also has short-circuit protection for safe use and 2 sockets at 230 V. Rated voltage 220 to 240 V, rated frequency 50 Hz, rated speed 3000 rpm, OHV 4-stroke engine, displacement 210 cm3, air cooling, T.C.I ignition, recoil start, weight 42 kg, voltmeter and fuel gauge, protection rating IP23M, AVR and automatic speed and voltage adjustment.",
+          "meta_description": "INGCO 3KVA petrol generator with a 15 litre tank, 2.8 kW maximum power and 9 hours of runtime.",
+          "meta_keywords": "petrol generator, generator, power generator, INGCO",
+          "meta_title": "Petrol Generator 3KVA 15 L INGCO GE30005",
+          "name": "Petrol Generator 3KVA 15 L INGCO GE30005",
+          "short_description": "3KVA petrol generator with a 15 litre tank, 2.8 kW maximum power, up to 9 hours of runtime and 2 sockets at 230 V."
+        },
+        "fr": {
+          "description": "Ce générateur à essence INGCO GE30005 vous permettra d’alimenter des appareils tels que la télévision, le réfrigérateur, l’ordinateur ou la pompe à eau. Il fonctionne à l’essence et son réservoir peut contenir jusqu’à 15 litres de carburant, et il peut fonctionner en continu pendant environ 9 heures. Il est équipé d’un moteur OHV qui consomme en moyenne environ 1,1 litre de carburant par heure et d’un alternateur à serpentin en aluminium. Sa puissance maximale atteint 2,8 kW et sa puissance nominale est de 2,5 kW, son niveau sonore est de 69 dB, et grâce à la possibilité de régler la vitesse et la tension, vous adapterez son fonctionnement à vos propres besoins. Il dispose aussi d’une protection contre les courts-circuits pour une utilisation en toute sécurité et de 2 prises avec une tension de 230 V. Tension nominale de 220 à 240 V, fréquence nominale de 50 Hz, vitesse nominale de 3000 tr/min, moteur OHV 4 temps, déplacement de 210 cm3, refroidissement par air, allumage T.C.I, démarrage par recul, poids de 42 kg, voltmètre et jauge de carburant, degré d’étanchéité IP23M, AVR et ajustement automatique de la vitesse et de la tension.",
+          "meta_description": "Générateur à essence INGCO 3KVA, réservoir de 15 litres, puissance max de 2,8 kW et 9 heures de fonctionnement.",
+          "meta_keywords": "générateur à essence, groupe électrogène, générateur, INGCO",
+          "meta_title": "Générateur à essence 3KVA 15 L INGCO GE30005",
+          "name": "Générateur à essence 3KVA 15 L INGCO GE30005",
+          "short_description": "Générateur à essence 3KVA, réservoir de 15 litres, puissance max de 2,8 kW, jusqu’à 9 heures de fonctionnement et 2 prises de 230 V."
+        }
+      },
+      "sku": "bricolya-52374"
+    },
+    {
+      "bricolya_id": 52398,
+      "locales": {
+        "ar": {
+          "description": "جلاخة زاوية INGCO AG75028 أداة قوية لمشاريع القطع والطحن. قطرها 115 مم ومزودة بمحرك 750 واط لقوة قطع عالية. مزودة بمفتاح أمان لتفادي التشغيل العرضي، ومنظم سرعة لتحكم مثالي في سرعة القطع. المقبض المريح مصمم لراحة الاستخدام الطويل، والهيكل من الألمنيوم المصبوب تحت الضغط متين ومقاوم للصدمات. مثالية لمشاريع قطع وطحن المعدن والخرسانة. التوتر 220-240 فولط بتردد 50/60 هرتز، والسرعة بدون حمل 12000 دورة في الدقيقة، وربط عمود M14، وتأتي مع مقبض مساعد واحد.",
+          "meta_description": "جلاخة زاوية INGCO بقطر 115 مم وقدرة 750 واط وسرعة 12000 دورة في الدقيقة لقطع المعدن والخرسانة.",
+          "meta_keywords": "جلاخة زاوية, جلاخة, قطع معدن, أدوات كهربائية, INGCO",
+          "meta_title": "جلاخة زاوية 115 مم 750 واط INGCO AG75028",
+          "name": "جلاخة زاوية 115 مم 750 واط INGCO AG75028",
+          "short_description": "جلاخة زاوية بقطر 115 مم ومحرك 750 واط وسرعة 12000 دورة في الدقيقة لقطع المعدن والخرسانة."
+        },
+        "en": {
+          "description": "The INGCO AG75028 angle grinder is a powerful tool for cutting and grinding projects. It measures 115 mm in diameter and has a 750 W motor for high cutting power. It has a safety switch to prevent accidental starts and a speed regulator for the best control of cutting speed. The ergonomic handle is made for comfortable extended use, and the die-cast aluminium housing is durable and shock-resistant. An ideal tool for metal and concrete cutting and grinding projects. Voltage 220-240 V at 50/60 Hz, no-load speed 12000 rpm, spindle thread M14, supplied with 1 auxiliary handle.",
+          "meta_description": "INGCO 115 mm angle grinder, 750 W, 12000 rpm, for cutting and grinding metal and concrete.",
+          "meta_keywords": "angle grinder, grinder, metal cutting, power tools, INGCO",
+          "meta_title": "Angle Grinder 115 mm 750 W INGCO AG75028",
+          "name": "Angle Grinder 115 mm 750 W INGCO AG75028",
+          "short_description": "115 mm angle grinder with a 750 W motor and 12000 rpm for cutting and grinding metal and concrete."
+        },
+        "fr": {
+          "description": "La meuleuse d’angle INGCO AG75028 est un outil puissant pour les projets de coupe et de meulage. Elle mesure 115 mm de diamètre et est équipée d’un moteur de 750 W pour une puissance de coupe élevée. Elle est dotée d’un interrupteur de sécurité pour éviter les démarrages accidentels, ainsi que d’un régulateur de vitesse pour un contrôle optimal de la vitesse de coupe. La poignée ergonomique est conçue pour un confort d’utilisation prolongé, et le boîtier en aluminium moulé sous pression est durable et résistant aux chocs. C’est un outil idéal pour les projets de coupe et de meulage de métal et de béton. Tension de 220-240 V à 50/60 Hz, vitesse à vide de 12000 tr/min, filetage de la broche M14, livrée avec 1 poignée auxiliaire.",
+          "meta_description": "Meuleuse d’angle INGCO de 115 mm, 750 W, 12000 tr/min pour couper et meuler le métal et le béton.",
+          "meta_keywords": "meuleuse d’angle, meuleuse, coupe de métal, outils électriques, INGCO",
+          "meta_title": "Meuleuse 115 mm 750 W INGCO AG75028",
+          "name": "Meuleuse 115 mm 750 W INGCO AG75028",
+          "short_description": "Meuleuse d’angle de 115 mm et 750 W, vitesse de 12000 tr/min pour la coupe et le meulage du métal et du béton."
+        }
+      },
+      "sku": "bricolya-52398"
+    },
+    {
+      "bricolya_id": 52403,
+      "locales": {
+        "ar": {
+          "description": "منشار رخام INGCO من الأدوات الكهربائية المحمولة المخصصة لمن لديهم خبرة، لأنه يوفر القوة المطلوبة لقطع الرخام السميك أو الكبير، سواء كان القطع مستقيما تماما أو مائلا. التوتر 220-240 فولط بتردد 50 هرتز، والقدرة 1400 واط، والسرعة 13000 دورة في الدقيقة، وقطر القرص 110 مم × 20 مم، وعمق القطع 34 مم، والوزن الصافي 3.4 كغ.",
+          "meta_description": "منشار رخام INGCO بقدرة 1400 واط وقرص 110 مم وعمق قطع 34 مم لقطع الرخام السميك.",
+          "meta_keywords": "منشار رخام, منشار, قطع رخام, أدوات كهربائية, INGCO",
+          "meta_title": "منشار رخام 1400 واط MC14008 INGCO",
+          "name": "منشار رخام 1400 واط MC14008",
+          "short_description": "منشار رخام بقدرة 1400 واط وقرص 110 مم وعمق قطع 34 مم ووزن 3.4 كغ."
+        },
+        "en": {
+          "description": "The INGCO marble saw is one of the power tools reserved for experienced DIYers, because it offers the power needed to cut thick or large marble, whether sawing perfectly straight or at an angle. Voltage 220-240 V at 50 Hz, power 1400 W, speed 13000 rpm, disc diameter 110 mm x 20 mm, cutting depth 34 mm, net weight 3.4 kg.",
+          "meta_description": "INGCO marble saw, 1400 W, 110 mm disc and 34 mm cutting depth for cutting thick marble.",
+          "meta_keywords": "marble saw, saw, marble cutting, power tools, INGCO",
+          "meta_title": "Marble Saw 1400 W MC14008 INGCO",
+          "name": "Marble Saw 1400 W MC14008",
+          "short_description": "Marble saw, 1400 W, 110 mm disc, 34 mm cutting depth and 3.4 kg net weight."
+        },
+        "fr": {
+          "description": "La scie à marbre INGCO fait partie des outils électroportatifs réservés aux bricoleurs déjà avertis car elle offre la puissance requise pour couper du marbre épais ou de grande taille, qu’il s’agisse de scier parfaitement droit ou en biseau. Tension de 220-240 V à 50 Hz, puissance de 1400 W, vitesse de 13000 tours/min, diamètre du disque de 110 mm x 20 mm, profondeur de coupe de 34 mm, poids net de 3,4 kg.",
+          "meta_description": "Scie à marbre INGCO de 1400 W, disque de 110 mm et profondeur de coupe de 34 mm pour le marbre épais.",
+          "meta_keywords": "scie à marbre, scie, coupe de marbre, outils électriques, INGCO",
+          "meta_title": "Scie à marbre 1400 W MC14008 INGCO",
+          "name": "Scie à marbre 1400 W MC14008",
+          "short_description": "Scie à marbre de 1400 W, disque de 110 mm, profondeur de coupe de 34 mm et poids net de 3,4 kg."
+        }
+      },
+      "sku": "bricolya-52403"
+    },
+    {
+      "bricolya_id": 52407,
+      "locales": {
+        "ar": {
+          "description": "منشار قطع معادن بقرص كاشط، الأداة المثالية للقطع الجاف في الفولاذ والألمنيوم والسبائك غير الحديدية. اخترنا هذا الموديل لقوته وعمق قطعه وتصميمه المريح. التوتر 220-240 فولط بتردد 50-60 هرتز، وقدرة الإدخال 2350 واط، وحجم الشفرة 355 × 25.4 × 3 مم، والسرعة بدون حمل 3800 دورة في الدقيقة. أقصى قدرة قطع: 100 مم في الأنبوب الدائري، و 100 × 100 مم في الفولاذ المربع، و 120 × 100 مم في المستطيل، وقضيب فولاذي بحد أقصى 30 مم. يأتي مع قرص قطع واحد 355 مم.",
+          "meta_description": "منشار قطع معادن INGCO بقدرة 2350 واط وشفرة 355 مم لقطع الفولاذ والألمنيوم الجاف.",
+          "meta_keywords": "منشار قطع معادن, منشار قطع, قطع فولاذ, أدوات كهربائية, INGCO",
+          "meta_title": "منشار قطع معادن 355 مم 2350 واط COS35538 INGCO",
+          "name": "منشار قطع معادن 355 مم 2350 واط COS35538",
+          "short_description": "منشار قطع معادن بقرص كاشط 355 مم وقدرة 2350 واط لقطع الفولاذ والألمنيوم والسبائك غير الحديدية."
+        },
+        "en": {
+          "description": "A metal cut-off saw with an abrasive disc, the ideal tool for dry cutting in steel, aluminium and non-ferrous alloys. This model was chosen for its power, its cutting depth and its ergonomics. Voltage 220-240 V at 50-60 Hz, input power 2350 W, blade size 355 x 25.4 x 3 mm, no-load speed 3800 rpm. Maximum cutting capacity: 100 mm in round tube, 100 x 100 mm in square steel, 120 x 100 mm in rectangular steel, and a 30 mm steel bar at most. Supplied with 1 cutting disc of 355 mm.",
+          "meta_description": "INGCO metal cut-off saw, 2350 W, 355 mm blade, for dry cutting steel and aluminium.",
+          "meta_keywords": "metal cut-off saw, cut-off saw, steel cutting, power tools, INGCO",
+          "meta_title": "Metal Cut-Off Saw 355 mm 2350 W COS35538 INGCO",
+          "name": "Metal Cut-Off Saw 355 mm 2350 W COS35538",
+          "short_description": "Metal cut-off saw with a 355 mm abrasive disc and 2350 W for dry cutting steel, aluminium and non-ferrous alloys."
+        },
+        "fr": {
+          "description": "Cette tronçonneuse à métaux à disque abrasif est l’outil idéal pour les coupes à sec dans l’acier, l’aluminium et les alliages non ferreux. Ce modèle a été choisi pour sa puissance, sa profondeur de coupe et son ergonomie. Tension de 220-240 V à 50-60 Hz, puissance d’entrée de 2350 W, taille de la lame de 355 x 25,4 x 3 mm, vitesse à vide de 3800 tr/min. Capacité de coupe maximale : 100 mm en tube rond, 100 x 100 mm en acier carré, 120 x 100 mm en rectangulaire, barre d’acier de coupe max de 30 mm. Livrée avec 1 disque de coupe de 355 mm.",
+          "meta_description": "Tronçonneuse à métaux INGCO de 2350 W, lame de 355 mm, pour les coupes à sec dans l’acier et l’aluminium.",
+          "meta_keywords": "tronçonneuse à métaux, tronçonneuse, coupe d’acier, outils électriques, INGCO",
+          "meta_title": "Tronçonneuse à métaux 355 mm 2350 W COS35538 INGCO",
+          "name": "Tronçonneuse à métaux 355 mm 2350 W COS35538",
+          "short_description": "Tronçonneuse à métaux à disque abrasif de 355 mm et 2350 W pour les coupes à sec dans l’acier, l’aluminium et les alliages non ferreux."
+        }
+      },
+      "sku": "bricolya-52407"
+    },
+    {
+      "bricolya_id": 52414,
+      "locales": {
+        "ar": {
+          "description": "رافعة زجاجة هيدروليكية قوية 30 طنا لا غنى عنها للميكانيكيين أثناء إصلاح السيارات وتغيير الإطارات. مزودة بصمام أمان. الارتفاع الأدنى 260 مم والارتفاع الأقصى 430 مم والوزن الصافي 15.9 كغ.",
+          "meta_description": "رافعة زجاجة هيدروليكية INGCO بقدرة 30 طنا وارتفاع 260 إلى 430 مم وصمام أمان.",
+          "meta_keywords": "رافعة زجاجة, رافعة هيدروليكية, رافعة سيارة, INGCO",
+          "meta_title": "رافعة زجاجة 30 طنا HBJ3002 INGCO",
+          "name": "رافعة زجاجة 30 طنا HBJ3002",
+          "short_description": "رافعة زجاجة هيدروليكية 30 طنا بارتفاع 260 إلى 430 مم وصمام أمان ووزن 15.9 كغ."
+        },
+        "en": {
+          "description": "A robust 30 tonne hydraulic bottle jack, indispensable for mechanics during car repairs and tyre changes. Fitted with a safety valve. Minimum height 260 mm, maximum height 430 mm, net weight 15.9 kg.",
+          "meta_description": "INGCO 30 tonne hydraulic bottle jack, 260 to 430 mm height, with a safety valve.",
+          "meta_keywords": "bottle jack, hydraulic jack, car jack, INGCO",
+          "meta_title": "Bottle Jack 30 Tonnes HBJ3002 INGCO",
+          "name": "Bottle Jack 30 Tonnes HBJ3002",
+          "short_description": "30 tonne hydraulic bottle jack, 260 to 430 mm height, safety valve and 15.9 kg net weight."
+        },
+        "fr": {
+          "description": "Ce cric bouteille à vérin hydraulique de 30 tonnes est robuste et indispensable pour les garagistes lors des réparations automobile et des remplacements de pneus. Il est équipé d’une soupape de sécurité. Hauteur minimale de 260 mm, hauteur maximale de 430 mm, poids net de 15,9 kg.",
+          "meta_description": "Cric bouteille hydraulique INGCO de 30 tonnes, hauteur de 260 à 430 mm, avec soupape de sécurité.",
+          "meta_keywords": "cric bouteille, cric hydraulique, cric de voiture, INGCO",
+          "meta_title": "Cric bouteille 30 tonnes HBJ3002 INGCO",
+          "name": "Cric bouteille 30 tonnes HBJ3002",
+          "short_description": "Cric bouteille hydraulique de 30 tonnes, hauteur de 260 à 430 mm, soupape de sécurité et poids net de 15,9 kg."
+        }
+      },
+      "sku": "bricolya-52414"
+    },
+    {
+      "bricolya_id": 52417,
+      "locales": {
+        "ar": {
+          "description": "رافعة متحركة هيدروليكية مزودة بوحدة هيدروليكية قوية وعجلتين ثابتتين وعجلتين دوّارتين من المعدن. عون قيّم في ورشتك: تتيح رفع السيارات وخفضها، بما فيها سيارات الدفع الرباعي والمركبات الزراعية. الصينية الكبيرة القابلة للدوران تجعل الرفع والخفض أسهل، والمقبض القابل للفصل عملي لنقل الرافعة بسهولة. الوسادة المطاطية المرفقة تحمي مركبتك أثناء الرفع وتحد من خطر الانزلاق. وزن الرفع 2 طن، وارتفاع الرفع الأدنى 140 مم والأقصى 340 مم، والوزن 8.70 كغ.",
+          "meta_description": "رافعة متحركة INGCO بقدرة 2 طن وارتفاع رفع 140 إلى 340 مم ووزن 8.70 كغ.",
+          "meta_keywords": "رافعة متحركة, رافعة هيدروليكية, رافعة سيارة, INGCO",
+          "meta_title": "رافعة متحركة 2 طن HFJ201 INGCO",
+          "name": "رافعة متحركة 2 طن HFJ201",
+          "short_description": "رافعة متحركة هيدروليكية 2 طن بارتفاع رفع 140 إلى 340 مم وعجلات معدنية ومقبض قابل للفصل."
+        },
+        "en": {
+          "description": "A trolley jack fitted with a robust hydraulic unit, 2 fixed wheels and 2 swivelling metal wheels. A valuable aid in your workshop: this hydraulic jack lifts and lowers vehicles, including SUVs and agricultural vehicles. The large pivoting saddle makes lifting and lowering easier, and the practical removable transport handle lets you carry the jack easily. The included rubber pad protects your vehicle during lifting and limits the risk of slipping. Lifting weight 2 tonnes, minimum lifting height 140 mm, maximum lifting height 340 mm, weight 8.70 kg.",
+          "meta_description": "INGCO 2 tonne trolley jack, 140 to 340 mm lifting height and 8.70 kg weight.",
+          "meta_keywords": "trolley jack, hydraulic jack, car jack, INGCO",
+          "meta_title": "Trolley Jack 2 Tonnes HFJ201 INGCO",
+          "name": "Trolley Jack 2 Tonnes HFJ201",
+          "short_description": "2 tonne hydraulic trolley jack, 140 to 340 mm lifting height, metal wheels and removable handle."
+        },
+        "fr": {
+          "description": "Ce cric rouleur est équipé d’une unité hydraulique robuste ainsi que de 2 roues fixes et 2 roues orientables en métal. Il est d’une aide précieuse dans votre atelier : ce cric hydraulique permet de soulever et d’abaisser des véhicules, y compris les SUV et les véhicules agricoles. Un grand plateau pivotant rend la montée et l’abaissement plus faciles, et avec la poignée de transport amovible et pratique, vous pouvez transporter le cric facilement. Le pad en caoutchouc inclus protège votre véhicule pendant la montée et limite les risques de glissement. Poids de levage de 2 tonnes, hauteur de levage minimale de 140 mm, hauteur de levage maximale de 340 mm, poids de 8,70 kg.",
+          "meta_description": "Cric rouleur INGCO de 2 tonnes, hauteur de levage de 140 à 340 mm et poids de 8,70 kg.",
+          "meta_keywords": "cric rouleur, cric hydraulique, cric de voiture, INGCO",
+          "meta_title": "Cric rouleur 2 tonnes HFJ201 INGCO",
+          "name": "Cric rouleur 2 tonnes HFJ201",
+          "short_description": "Cric rouleur hydraulique de 2 tonnes, hauteur de levage de 140 à 340 mm, roues en métal et poignée amovible."
+        }
+      },
+      "sku": "bricolya-52417"
+    },
+    {
+      "bricolya_id": 52426,
+      "locales": {
+        "ar": {
+          "description": "مطرقة نجار 450 غرام برأس مطروق، أداة لا غنى عنها لأعمال النجارة والبناء. الرأس المطروق مصنوع بعناية، ما يمنحه صلابة ومقاومة عالية ويضمن توزيعا متوازنا للوزن لضربات دقيقة وقوية. سواء كنت بحاجة إلى دق المسامير أو تثبيتها أو استخراجها، توفر هذه المطرقة تعدد الاستخدامات اللازم لإنجاز كل هذه المهام بسهولة. بوزن 450 غرام (16 أونصة)، توفر توازنا مثاليا بين القوة وسهولة التحكم: ثقيلة بما يكفي لضربات فعّالة وخفيفة بما يكفي لتفادي الإجهاد المفرط أثناء الاستخدام الطويل. المقبض المريح مصمم لقبضة مريحة، ويقلل الاهتزازات والصدمات لراحة مثالية. البنية القوية تمنح مقاومة عالية للصدمات والتأثيرات المتكررة. معالجة حرارية، فولاذ كربوني 45، ومقبض من الألياف الزجاجية بتصميم فريد.",
+          "meta_description": "مطرقة نجار INGCO بوزن 450 غرام ورأس مطروق من فولاذ كربوني 45 ومقبض من الألياف الزجاجية.",
+          "meta_keywords": "مطرقة نجار, مطرقة, أدوات نجارة, INGCO",
+          "meta_title": "مطرقة نجار 450 غرام رأس مطروق HCH80816 INGCO",
+          "name": "مطرقة نجار 450 غرام رأس مطروق HCH80816",
+          "short_description": "مطرقة نجار 450 غرام برأس مطروق من فولاذ كربوني 45 ومقبض من الألياف الزجاجية."
+        },
+        "en": {
+          "description": "A 450 g carpenter hammer with a forged head, an essential tool for carpentry and construction work. The forged head is made with care, giving it solidity and outstanding resistance and a balanced weight distribution for precise, powerful strikes. Whether you need to hammer, drive or pull nails, this hammer gives you the versatility to do all these jobs with ease. At 450 g (16 oz) it offers a perfect balance between power and handling: heavy enough for effective strikes, yet light enough to avoid excessive fatigue during extended use. The ergonomic handle is made for a comfortable grip, reducing vibrations and shocks for the best comfort in use. Its robust build gives it high resistance to shocks and repeated impacts. Heat-treated, carbon steel 45, fibreglass handle with a unique design.",
+          "meta_description": "INGCO 450 g carpenter hammer with a forged head in carbon steel 45 and a fibreglass handle.",
+          "meta_keywords": "carpenter hammer, hammer, carpentry tools, INGCO",
+          "meta_title": "Carpenter Hammer 450 g Forged Head HCH80816 INGCO",
+          "name": "Carpenter Hammer 450 g Forged Head HCH80816",
+          "short_description": "450 g carpenter hammer with a forged head in carbon steel 45 and a fibreglass handle."
+        },
+        "fr": {
+          "description": "Ce marteau de menuisier de 450 g à tête forgée est un outil indispensable pour les travaux de menuiserie et de construction. La tête forgée est réalisée avec soin, lui conférant une solidité et une résistance à toute épreuve, et elle garantit une distribution équilibrée du poids, ce qui permet d’obtenir des frappes précises et puissantes. Que vous ayez besoin de clouer, d’enfoncer ou d’extraire des clous, ce marteau vous offre la polyvalence nécessaire pour accomplir toutes ces tâches avec facilité. Avec son poids de 450 g (16 oz), il offre un équilibre parfait entre puissance et maniabilité : il est suffisamment lourd pour fournir des frappes efficaces, tout en restant assez léger pour éviter la fatigue excessive lors d’une utilisation prolongée. La poignée ergonomique est conçue pour offrir une prise en main confortable, réduisant les vibrations et les chocs pour assurer un confort optimal lors de l’utilisation. Sa construction robuste lui confère une résistance accrue aux chocs et aux impacts répétés. Traitement thermique, acier au carbone 45, manche en fibre de verre au design unique.",
+          "meta_description": "Marteau de menuisier INGCO de 450 g, tête forgée en acier au carbone 45 et manche en fibre de verre.",
+          "meta_keywords": "marteau de menuisier, marteau, outils de menuiserie, INGCO",
+          "meta_title": "Marteau de menuisier 450 g tête forgée HCH80816 INGCO",
+          "name": "Marteau de menuisier 450 g tête forgée HCH80816",
+          "short_description": "Marteau de menuisier de 450 g à tête forgée en acier au carbone 45 et manche en fibre de verre."
+        }
+      },
+      "sku": "bricolya-52426"
+    },
+    {
+      "bricolya_id": 52429,
+      "locales": {
+        "ar": {
+          "description": "مطرقة ميكانيكي INGCO HMH880200 بوزن 200 غرام هي أداة أساسية للميكانيكيين ومحترفي صناعة السيارات. برأس من فولاذ مقسى بوزن 200 غرام، مصممة لتقديم ضربة دقيقة وقوية مع متانة كبيرة. المقبض من الألياف الزجاجية يمنح قبضة مريحة ويمتص الاهتزازات أثناء الاستعمال، وشكله المريح يتيح استعمالا مطولا دون إجهاد زائد لليدين. مفيدة لمختلف المهام مثل تركيب المحامل وإصلاح الفرامل وتشكيل الصفائح وغيرها. يمكن استعمالها مع أدوات التثبيت والإزميل وغيرها من أدوات الضرب لاستعمال متعدد في الورشة. حجمها المدمج يجعلها سهلة الحمل في حقيبة الأدوات أو علبة الأدوات للاستعمال في الميدان. رأس مطروق مع معالجة حرارية من فولاذ الكربون 45.",
+          "meta_description": "مطرقة ميكانيكي INGCO 200 غرام HMH880200: رأس فولاذ مطروق ومقبض ألياف زجاجية، لضرب دقيق وقوي في الميكانيك.",
+          "meta_keywords": "مطرقة ميكانيكي, مطرقة 200 غرام, أدوات ميكانيك, INGCO, HMH880200",
+          "meta_title": "مطرقة ميكانيكي 200 غرام INGCO HMH880200",
+          "name": "مطرقة ميكانيكي 200 غرام INGCO HMH880200",
+          "short_description": "مطرقة ميكانيكي بوزن 200 غرام برأس من فولاذ مطروق ومقبض من الألياف الزجاجية، لضرب دقيق وقوي في أعمال الميكانيك."
+        },
+        "en": {
+          "description": "The INGCO HMH880200 mechanic hammer, 200 g, is an essential tool for mechanics and automotive industry professionals. With its 200 g tempered steel head, it is designed to deliver a precise, powerful strike with great durability. The fibreglass handle gives a comfortable grip and absorbs vibrations during use, and its ergonomic shape allows prolonged use without excess hand fatigue. The mechanic hammer is useful for a variety of tasks such as installing bearings, repairing brakes, shaping sheet metal and much more. It can be used with pin punches, chisels and other striking tools for versatile use in the workshop. Its compact size also makes it easy to carry in a tool bag or toolbox for use in the field. Forged hammer head with heat treatment in 45 carbon steel.",
+          "meta_description": "INGCO 200 g mechanic hammer HMH880200: forged steel head and fibreglass handle, for precise, powerful strikes in mechanics.",
+          "meta_keywords": "mechanic hammer, 200 g hammer, mechanic tools, INGCO, HMH880200",
+          "meta_title": "INGCO Mechanic Hammer 200 g HMH880200",
+          "name": "INGCO Mechanic Hammer 200 g HMH880200",
+          "short_description": "Mechanic hammer, 200 g, with a forged steel head and fibreglass handle, for precise, powerful strikes in mechanical work."
+        },
+        "fr": {
+          "description": "Le marteau de mécanicien INGCO HMH880200 de 200 g est un outil essentiel pour les mécaniciens et les professionnels de l’industrie automobile. Avec sa tête en acier trempé de 200 g, il est conçu pour fournir une frappe précise et puissante tout en offrant une grande durabilité. La poignée en fibre de verre offre une prise en main confortable et absorbe les vibrations lors de l’utilisation, et sa forme ergonomique permet une utilisation prolongée sans fatigue excessive des mains. Le marteau de mécanicien est utile pour une variété de tâches telles que l’installation de roulements, la réparation de freins, le façonnage de tôles et bien plus encore. Il peut être utilisé avec des chasse-goupilles, des burins et d’autres outils de frappe pour une utilisation polyvalente en atelier. Sa taille compacte le rend également facile à transporter dans un sac à outils ou une boîte à outils pour une utilisation sur le terrain. Tête de marteau forgée avec traitement thermique, en acier au carbone 45.",
+          "meta_description": "Marteau de mécanicien INGCO 200 g HMH880200 : tête en acier forgé et manche en fibre de verre, pour une frappe précise et puissante en mécanique.",
+          "meta_keywords": "marteau mécanicien, marteau 200 g, outils mécanique, INGCO, HMH880200",
+          "meta_title": "Marteau de mécanicien 200 g INGCO HMH880200",
+          "name": "Marteau de mécanicien 200 g INGCO HMH880200",
+          "short_description": "Marteau de mécanicien de 200 g avec une tête en acier forgé et un manche en fibre de verre, pour une frappe précise et puissante en mécanique."
+        }
+      },
+      "sku": "bricolya-52429"
+    },
+    {
+      "bricolya_id": 52436,
+      "locales": {
+        "ar": {
+          "description": "مطرقة ميكانيكي INGCO بوزن 300 غرام هي أداة أساسية للميكانيكيين ومحترفي صناعة السيارات. برأس من فولاذ مطروق بوزن 300 غرام، مصممة لتقديم ضربة دقيقة وقوية مع متانة كبيرة. المقبض من الألياف الزجاجية يمنح قبضة مريحة ويمتص الاهتزازات أثناء الاستعمال. مفيدة لمختلف المهام مثل تركيب المحامل وإصلاح الفرامل وتشكيل الصفائح وغيرها. يمكن استعمالها مع أدوات التثبيت والإزميل وغيرها من أدوات الضرب لاستعمال متعدد في الورشة. حجمها المدمج يجعلها سهلة الحمل في حقيبة الأدوات للاستعمال في الميدان. رأس مطروق مع معالجة حرارية من فولاذ الكربون 45.",
+          "meta_description": "مطرقة ميكانيكي INGCO 300 غرام: رأس فولاذ مطروق ومقبض ألياف زجاجية، لضرب دقيق وقوي في الميكانيك.",
+          "meta_keywords": "مطرقة ميكانيكي, مطرقة 300 غرام, أدوات ميكانيك, INGCO, مطرقة",
+          "meta_title": "مطرقة ميكانيكي 300 غرام INGCO",
+          "name": "مطرقة ميكانيكي 300 غرام INGCO",
+          "short_description": "مطرقة ميكانيكي بوزن 300 غرام برأس من فولاذ مطروق ومقبض من الألياف الزجاجية، لضرب دقيق وقوي في أعمال الميكانيك."
+        },
+        "en": {
+          "description": "The INGCO 300 g mechanic hammer is an essential tool for mechanics and automotive industry professionals. With its 300 g forged steel head, it is designed to deliver a precise, powerful strike with great durability. The fibreglass handle gives a comfortable grip and absorbs vibrations during use. It is useful for a variety of tasks such as installing bearings, repairing brakes, shaping sheet metal and much more. It can be used with pin punches, chisels and other striking tools for versatile use in the workshop. Its compact size makes it easy to carry in a tool bag for use in the field. Forged hammer head with heat treatment in 45 carbon steel.",
+          "meta_description": "INGCO 300 g mechanic hammer: forged steel head and fibreglass handle, for precise, powerful strikes in mechanics.",
+          "meta_keywords": "mechanic hammer, 300 g hammer, mechanic tools, INGCO, hammer",
+          "meta_title": "INGCO Mechanic Hammer 300 g",
+          "name": "INGCO Mechanic Hammer 300 g",
+          "short_description": "Mechanic hammer, 300 g, with a forged steel head and fibreglass handle, for precise, powerful strikes in mechanical work."
+        },
+        "fr": {
+          "description": "Le marteau de mécanicien INGCO de 300 g est un outil essentiel pour les mécaniciens et les professionnels de l’industrie automobile. Avec sa tête en acier forgé de 300 g, il est conçu pour fournir une frappe précise et puissante tout en offrant une grande durabilité. Le manche en fibre de verre offre une prise en main confortable et absorbe les vibrations lors de l’utilisation. Il est utile pour une variété de tâches telles que l’installation de roulements, la réparation de freins, le façonnage de tôles et bien plus encore. Il peut être utilisé avec des chasse-goupilles, des burins et d’autres outils de frappe pour une utilisation polyvalente en atelier. Sa taille compacte le rend facile à transporter dans un sac à outils pour une utilisation sur le terrain. Tête de marteau forgée avec traitement thermique, en acier au carbone 45.",
+          "meta_description": "Marteau de mécanicien INGCO 300 g : tête en acier forgé et manche en fibre de verre, pour une frappe précise et puissante en mécanique.",
+          "meta_keywords": "marteau mécanicien, marteau 300 g, outils mécanique, INGCO, marteau",
+          "meta_title": "Marteau de mécanicien 300 g INGCO",
+          "name": "Marteau de mécanicien 300 g INGCO",
+          "short_description": "Marteau de mécanicien de 300 g avec une tête en acier forgé et un manche en fibre de verre, pour une frappe précise et puissante en mécanique."
+        }
+      },
+      "sku": "bricolya-52436"
+    },
+    {
+      "bricolya_id": 52498,
+      "locales": {
+        "ar": {
+          "description": "مطرقة ميكانيكي INGCO HMH880500 بوزن 500 غرام هي الأداة المثالية للمحترفين وهواة الميكانيك الذين يطلبون الدقة والقوة والمتانة في أعمالهم. برأس من فولاذ مطروق عالي الجودة، توفر مقاومة استثنائية للصدمات المتكررة وأصعب الضغوط. وزن 500 غرام يضمن توازنا مثاليا بين القوة اللازمة لإنجاز أصعب المهام وسهولة المناولة للاستعمال المطول دون إجهاد زائد. المقبض المريح من المطاط المضاد للانزلاق يضمن قبضة مريحة وآمنة، ويقلل مخاطر الانزلاق حتى في الظروف الرطبة أو الدهنية، ويمتص الاهتزازات لراحة أفضل وحماية للمفاصل. متعددة الاستعمالات: للتفكيك والتعديل والمحاذاة وغيرها، للحصول على نتائج دقيقة في كل ضربة. رأس مطروق مع معالجة حرارية من فولاذ الكربون 45 ومقبض من الألياف الزجاجية. مناسبة لمحترفي ميكانيك السيارات والهواة الشغوفين.",
+          "meta_description": "مطرقة ميكانيكي INGCO 500 غرام HMH880500: رأس فولاذ مطروق ومقبض مطاطي مضاد للانزلاق، لضرب دقيق وقوي في الميكانيك.",
+          "meta_keywords": "مطرقة ميكانيكي, مطرقة 500 غرام, أدوات ميكانيك, INGCO, HMH880500",
+          "meta_title": "مطرقة ميكانيكي 500 غرام INGCO HMH880500",
+          "name": "مطرقة ميكانيكي 500 غرام INGCO HMH880500",
+          "short_description": "مطرقة ميكانيكي بوزن 500 غرام برأس من فولاذ مطروق ومقبض مطاطي مضاد للانزلاق يمتص الاهتزازات، لضرب دقيق وقوي."
+        },
+        "en": {
+          "description": "The INGCO HMH880500 mechanic hammer, 500 g, is the perfect tool for professionals and mechanics enthusiasts who demand precision, power and durability in their work. With a high-quality forged steel head, it offers exceptional resistance to repeated shocks and the most demanding stresses. Its 500 g weight ensures an optimal balance between the force needed for the hardest tasks and the handling ease for prolonged use without excess fatigue. The ergonomic non-slip rubber handle ensures a comfortable, secure grip, reducing the risk of slipping even in wet or oily conditions, and absorbs vibrations for better comfort and to protect the user's joints. Versatile: for disassembly, adjustment, alignment and more, for precise results with every strike. Forged head with heat treatment in 45 carbon steel and a fibreglass handle. Suitable for automotive mechanics professionals and passionate DIY users.",
+          "meta_description": "INGCO 500 g mechanic hammer HMH880500: forged steel head and non-slip rubber handle, for precise, powerful strikes in mechanics.",
+          "meta_keywords": "mechanic hammer, 500 g hammer, mechanic tools, INGCO, HMH880500",
+          "meta_title": "INGCO Mechanic Hammer 500 g HMH880500",
+          "name": "INGCO Mechanic Hammer 500 g HMH880500",
+          "short_description": "Mechanic hammer, 500 g, with a forged steel head and a non-slip rubber handle that absorbs vibrations, for precise, powerful strikes."
+        },
+        "fr": {
+          "description": "Le marteau de mécanicien INGCO HMH880500 de 500 g est l’outil parfait pour les professionnels et les passionnés de mécanique qui exigent précision, puissance et durabilité dans leurs travaux. Doté d’une tête en acier forgé de haute qualité, il offre une résistance exceptionnelle aux chocs répétés et aux contraintes les plus exigeantes. Son poids de 500 g garantit un équilibre optimal entre la force nécessaire pour accomplir les tâches les plus difficiles et la maniabilité pour une utilisation prolongée sans fatigue excessive. La poignée ergonomique en caoutchouc anti-dérapant assure une prise en main confortable et sécurisée, réduisant les risques de glissement même dans des conditions humides ou huileuses, et absorbe les vibrations pour un meilleur confort d’utilisation et pour préserver les articulations de l’utilisateur. Polyvalent : pour le démontage, l’ajustement, l’alignement et bien plus, pour des résultats précis à chaque coup. Tête forgée avec traitement thermique en acier au carbone 45 et manche en fibre de verre. Il convient aux professionnels de la mécanique automobile et aux bricoleurs passionnés.",
+          "meta_description": "Marteau de mécanicien INGCO 500 g HMH880500 : tête en acier forgé et poignée en caoutchouc anti-dérapante, pour une frappe précise et puissante en mécanique.",
+          "meta_keywords": "marteau mécanicien, marteau 500 g, outils mécanique, INGCO, HMH880500",
+          "meta_title": "Marteau de mécanicien 500 g INGCO HMH880500",
+          "name": "Marteau de mécanicien 500 g INGCO HMH880500",
+          "short_description": "Marteau de mécanicien de 500 g avec une tête en acier forgé et une poignée en caoutchouc anti-dérapante qui absorbe les vibrations, pour une frappe précise et puissante."
+        }
+      },
+      "sku": "bricolya-52498"
+    },
+    {
+      "bricolya_id": 52504,
+      "locales": {
+        "ar": {
+          "description": "مطرقة ميكانيكي INGCO HMH881000 بوزن 1000 غرام هي أداة قوية ومتعددة الاستعمالات لأعمال الميكانيك الصعبة. برأس من فولاذ مقسى عالي الجودة، توفر مقاومة كبيرة للتآكل وعمرا طويلا. المقبض من الألياف الزجاجية المقواة يمنح قبضة مريحة ومضادة للانزلاق، مع تقليل الاهتزازات لاستعمال أكثر راحة. وزن 1000 غرام يجعلها خيارا مثاليا لأعمال الضرب الأثقل، مع بقائها سهلة المناولة بما يكفي لأعمال الدقة. شكل رأسها مصمم خصيصا لتقديم ضربة دقيقة وموجهة، سواء لإزالة القطع المتآكلة أو تعديل العناصر الميكانيكية. مثالية لمحترفي ميكانيك السيارات أو الصيانة الصناعية، وكذلك للهواة المتمرسين الباحثين عن أداة جودة لأعمالهم المنزلية. رأس مطروق مع معالجة حرارية من فولاذ الكربون 45 ومقبض من الألياف الزجاجية بتصميم فريد.",
+          "meta_description": "مطرقة ميكانيكي INGCO 1000 غرام HMH881000: رأس فولاذ مقسى ومقبض ألياف زجاجية، لضرب قوي ودقيق في الميكانيك الثقيلة.",
+          "meta_keywords": "مطرقة ميكانيكي, مطرقة 1000 غرام, أدوات ميكانيك, INGCO, HMH881000",
+          "meta_title": "مطرقة ميكانيكي 1000 غرام INGCO HMH881000",
+          "name": "مطرقة ميكانيكي 1000 غرام INGCO HMH881000",
+          "short_description": "مطرقة ميكانيكي بوزن 1000 غرام برأس من فولاذ مقسى ومقبض من الألياف الزجاجية، لضرب قوي ودقيق في أعمال الميكانيك الصعبة."
+        },
+        "en": {
+          "description": "The INGCO HMH881000 mechanic hammer, 1000 g, is a robust, versatile tool for demanding mechanical work. With a high-quality tempered steel head, it offers great wear resistance and long life. The reinforced fibreglass handle gives a comfortable, non-slip grip, while reducing vibrations for more comfortable use. Its 1000 g weight makes it an ideal choice for heavier striking work, while remaining manageable enough for precision work. The shape of its head is specially designed to deliver a precise, targeted strike, whether to remove corroded parts or adjust mechanical elements. Perfect for automotive mechanics or industrial maintenance professionals, as well as for knowledgeable DIY users looking for a quality tool for their home work. Forged head with heat treatment in 45 carbon steel and a fibreglass handle with a unique design.",
+          "meta_description": "INGCO 1000 g mechanic hammer HMH881000: tempered steel head and fibreglass handle, for strong, precise strikes in heavy mechanics.",
+          "meta_keywords": "mechanic hammer, 1000 g hammer, mechanic tools, INGCO, HMH881000",
+          "meta_title": "INGCO Mechanic Hammer 1000 g HMH881000",
+          "name": "INGCO Mechanic Hammer 1000 g HMH881000",
+          "short_description": "Mechanic hammer, 1000 g, with a tempered steel head and fibreglass handle, for strong, precise strikes in demanding mechanical work."
+        },
+        "fr": {
+          "description": "Le marteau de mécanicien INGCO HMH881000 de 1000 g est un outil robuste et polyvalent pour les travaux de mécanique exigeants. Doté d’une tête en acier trempé de haute qualité, il offre une grande résistance à l’usure et une longue durée de vie. Le manche en fibre de verre renforcé offre une prise en main confortable et antidérapante, tout en réduisant les vibrations pour une utilisation plus confortable. Le poids de 1000 g en fait un choix idéal pour les travaux de frappe plus lourds, tout en restant suffisamment maniable pour les travaux de précision. La forme de sa tête est spécialement conçue pour fournir une frappe précise et ciblée, que ce soit pour enlever des pièces corrodées ou ajuster des éléments mécaniques. Il est parfait pour les professionnels de la mécanique automobile ou de la maintenance industrielle, ainsi que pour les bricoleurs avertis à la recherche d’un outil de qualité pour leurs travaux à domicile. Tête de marteau forgée avec traitement thermique, en acier au carbone 45, et poignée en fibre de verre au design unique.",
+          "meta_description": "Marteau de mécanicien INGCO 1000 g HMH881000 : tête en acier trempé et manche en fibre de verre, pour une frappe forte et précise en mécanique exigeante.",
+          "meta_keywords": "marteau mécanicien, marteau 1000 g, outils mécanique, INGCO, HMH881000",
+          "meta_title": "Marteau de mécanicien 1000 g INGCO HMH881000",
+          "name": "Marteau de mécanicien 1000 g INGCO HMH881000",
+          "short_description": "Marteau de mécanicien de 1000 g avec une tête en acier trempé et un manche en fibre de verre, pour une frappe forte et précise dans les travaux de mécanique exigeants."
+        }
+      },
+      "sku": "bricolya-52504"
+    },
+    {
+      "bricolya_id": 52698,
+      "locales": {
+        "ar": {
+          "description": "مطرقة ثقيلة INGCO HSTH8803 بوزن 1500 غرام هي أداة أساسية لكل محترفي البناء والحرفيين والهواة الباحثين عن حل متين وفعال لأعمال البناء والتشييد والتعديل الدقيق. بوزن 1500 غرام توفر توازنا مثاليا بين القوة وسهولة المناولة: ثقيلة بما يكفي لتقديم قوة ضرب كبيرة، وخفيفة بما يكفي للاستعمال المريح لفترات طويلة. رأسها من فولاذ مطروق عالي الجودة يمنح متانة استثنائية ويقاوم الصدمات المتكررة، ما يقلل التآكل ويضمن عمرا طويلا للأداة. مقبضها المريح من المطاط أو البلاستيك المقاوم يمنح قبضة مريحة ويقلل إجهاد المستخدم أثناء المهام المطولة، مع امتصاص أفضل للاهتزازات لتحسين الراحة والسلامة. متعددة الاستعمالات: لتعديل الطوب وتركيب الأحجار والهدم الخفيف وغيرها من تطبيقات البناء. مصنوعة من فولاذ الكربون، وقطر المطرقة 40 مم، ومقبض من الألياف الزجاجية.",
+          "meta_description": "مطرقة ثقيلة INGCO 1500 غرام HSTH8803: رأس فولاذ مطروق بقطر 40 مم ومقبض ألياف زجاجية، لأعمال البناء والتشييد.",
+          "meta_keywords": "مطرقة ثقيلة, مطرقة 1500 غرام, أدوات بناء, INGCO, HSTH8803",
+          "meta_title": "مطرقة ثقيلة 1500 غرام INGCO HSTH8803",
+          "name": "مطرقة ثقيلة 1500 غرام INGCO HSTH8803",
+          "short_description": "مطرقة ثقيلة بوزن 1500 غرام برأس من فولاذ مطروق بقطر 40 مم ومقبض من الألياف الزجاجية، لأعمال البناء والتشييد والتعديل."
+        },
+        "en": {
+          "description": "The INGCO HSTH8803 club hammer, 1500 g, is an essential tool for all building professionals, craftsmen and DIY users looking for a robust, effective solution for masonry, construction and precise adjustment work. At 1500 g it offers a perfect balance between power and handling: heavy enough to deliver significant striking force, and light enough to be used comfortably over long periods of work. Its forged steel head gives exceptional durability and resists repeated impacts, minimising wear and ensuring a long tool life. Its ergonomic rubber or resistant plastic handle gives a comfortable grip, reducing user fatigue during prolonged tasks, and ensures better vibration absorption, improving comfort and safety. Versatile: for adjusting bricks, laying paving stones, light demolition and many other masonry and construction applications. Made from carbon steel, hammer diameter 40 mm, fibreglass handle.",
+          "meta_description": "INGCO 1500 g club hammer HSTH8803: forged steel head 40 mm in diameter and fibreglass handle, for masonry and construction work.",
+          "meta_keywords": "club hammer, 1500 g hammer, masonry tools, INGCO, HSTH8803",
+          "meta_title": "INGCO Club Hammer 1500 g HSTH8803",
+          "name": "INGCO Club Hammer 1500 g HSTH8803",
+          "short_description": "Club hammer, 1500 g, with a forged steel head 40 mm in diameter and a fibreglass handle, for masonry, construction and adjustment work."
+        },
+        "fr": {
+          "description": "La massette INGCO HSTH8803 de 1500 g est un outil essentiel pour tous les professionnels du bâtiment, les artisans et les bricoleurs à la recherche d’une solution robuste et efficace pour leurs travaux de maçonnerie, de construction et d’ajustement précis. Avec un poids de 1500 grammes, elle offre un équilibre parfait entre puissance et maniabilité : suffisamment lourde pour fournir une force de frappe significative, et assez légère pour être utilisée confortablement sur de longues périodes de travail. Sa tête en acier forgé de haute qualité lui confère une durabilité exceptionnelle et résiste aux impacts répétés, minimisant ainsi l’usure et garantissant une longue durée de vie de l’outil. Sa poignée ergonomique en caoutchouc ou en plastique résistant offre une prise en main confortable, réduisant la fatigue de l’utilisateur lors de tâches prolongées, et assure une meilleure absorption des vibrations, améliorant ainsi le confort et la sécurité. Polyvalente : pour l’ajustement de briques, la pose de pavés, la démolition légère et bien d’autres applications liées à la maçonnerie et à la construction. En acier au carbone, diamètre du marteau 40 mm, poignée en fibre de verre.",
+          "meta_description": "Massette INGCO 1500 g HSTH8803 : tête en acier forgé de 40 mm de diamètre et poignée en fibre de verre, pour les travaux de maçonnerie et de construction.",
+          "meta_keywords": "massette, massette 1500 g, outils maçonnerie, INGCO, HSTH8803",
+          "meta_title": "Massette 1500 g INGCO HSTH8803",
+          "name": "Massette 1500 g INGCO HSTH8803",
+          "short_description": "Massette de 1500 g avec une tête en acier forgé de 40 mm de diamètre et une poignée en fibre de verre, pour les travaux de maçonnerie, de construction et d’ajustement."
+        }
+      },
+      "sku": "bricolya-52698"
+    },
+    {
+      "bricolya_id": 52714,
+      "locales": {
+        "ar": {
+          "description": "ملقط INGCO HRP02200 بطول 200 مم هو أداة أساسية في علبة أدوات كل هاو أو محترف. مصنوع من فولاذ مقسى لمتانة ومقاومة أكبر، مع مقابض مريحة من PVC لراحة مثالية أثناء الاستعمال. رأس الملقط مصمم لتقديم قبضة صلبة وآمنة، وفكه مسنن لتماسك أفضل على المواد الصلبة والمقاومة. يمكن للمستخدمين أيضا تعديل شد الملقط حسب المهمة المراد إنجازها. سواء كنت تعمل على مشروع منزلي أو تحتاج ملقطا للاستعمال المهني، فهو خيار آمن وموثوق. الحجم 8 بوصات / 200 مم، من فولاذ الكروم فاناديوم بتشطيب أسود ومصقول، مع مقبض بلاستيكي.",
+          "meta_description": "ملقط INGCO 200 مم HRP02200: فولاذ كروم فاناديوم مقسى وفك مسنن ومقبض بلاستيكي مريح، لقبضة صلبة وآمنة.",
+          "meta_keywords": "ملقط, ملقط 200 مم, أدوات يدوية, INGCO, HRP02200",
+          "meta_title": "ملقط 200 مم INGCO HRP02200",
+          "name": "ملقط 200 مم INGCO HRP02200",
+          "short_description": "ملقط بطول 200 مم من فولاذ الكروم فاناديوم المقسى مع فك مسنن ومقبض بلاستيكي مريح، لقبضة صلبة وآمنة على المواد الصلبة."
+        },
+        "en": {
+          "description": "The INGCO HRP02200 pincers, 200 mm, are an essential tool in every DIY user's or professional's toolbox. Made from tempered steel for greater durability and resistance, with ergonomic PVC handles for optimal comfort during use. The head of the pincers is designed to give a solid, secure grip, while the jaw is toothed for better hold on hard, resistant materials. Users can also adjust the tension of the pincers according to the task to be done. Whether you are working on a DIY project or need pincers for professional use, they are a safe, reliable choice. Size 8 inches / 200 mm, chrome vanadium steel with a black and polished finish, with a plastic handle.",
+          "meta_description": "INGCO 200 mm pincers HRP02200: tempered chrome vanadium steel, toothed jaw and comfortable plastic handle, for a solid, secure grip.",
+          "meta_keywords": "pincers, 200 mm pincers, hand tools, INGCO, HRP02200",
+          "meta_title": "INGCO Pincers 200 mm HRP02200",
+          "name": "INGCO Pincers 200 mm HRP02200",
+          "short_description": "Pincers, 200 mm long, in tempered chrome vanadium steel with a toothed jaw and comfortable plastic handle, for a solid, secure grip on hard materials."
+        },
+        "fr": {
+          "description": "La tenaille INGCO HRP02200 de 200 mm est un outil essentiel dans la boîte à outils de tout bricoleur ou professionnel. Fabriquée en acier trempé pour une durabilité et une résistance accrues, avec des poignées ergonomiques en PVC pour un confort d’utilisation optimal. La tête de la tenaille est conçue pour fournir une prise solide et sécurisée, tandis que la mâchoire est dentelée pour une meilleure adhérence sur les matériaux durs et résistants. Les utilisateurs peuvent également ajuster la tension de la tenaille en fonction de la tâche à accomplir. Que vous travailliez sur un projet de bricolage ou que vous ayez besoin d’une tenaille pour une utilisation professionnelle, c’est un choix sûr et fiable. Taille 8 pouces / 200 mm, en acier chrome-vanadium, finition noire et polie, avec poignée en plastique.",
+          "meta_description": "Tenaille INGCO 200 mm HRP02200 : acier chrome-vanadium trempé, mâchoire dentelée et poignée en plastique confortable, pour une prise solide et sécurisée.",
+          "meta_keywords": "tenaille, tenaille 200 mm, outils à main, INGCO, HRP02200",
+          "meta_title": "Tenaille 200 mm INGCO HRP02200",
+          "name": "Tenaille 200 mm INGCO HRP02200",
+          "short_description": "Tenaille de 200 mm en acier chrome-vanadium trempé avec une mâchoire dentelée et une poignée en plastique confortable, pour une prise solide et sécurisée sur les matériaux durs."
+        }
+      },
+      "sku": "bricolya-52714"
+    },
+    {
+      "bricolya_id": 52800,
+      "locales": {
+        "ar": {
+          "description": "كماشة الأنف الطويل INGCO HLNP28168 بطول 160 مم هي أداة إمساك يدوية تستعمل لإمساك الأشياء في الأماكن صعبة الوصول، بفضل فكيها الضيقين والممتدين. موصى بها لدقة كبيرة وقوة إمساك كبيرة. مصنوعة من فولاذ عالي الجودة لمقاومة كبيرة ومتانة طويلة الأمد. مزودة أيضا بمقابض مضادة للانزلاق لقبضة مريحة وثابتة، حتى عند استعمالها لفترات طويلة. تستعمل غالبا لإمساك الأشياء الصغيرة مثل الأسلاك والكابلات والبراغي والصواميل والمسامير، في الأماكن الضيقة أو صعبة الوصول. مفيدة أيضا للف الأسلاك أو لتثبيت القطع في مكانها أثناء أعمال البستنة المنزلية أو الإصلاح أو التركيب. الحجم 160 مم، من فولاذ الكروم فاناديوم بتشطيب أسود مصقول، مع مقبض TPR ثنائي اللون.",
+          "meta_description": "كماشة أنف طويل INGCO 160 مم HLNP28168: فولاذ كروم فاناديوم وفكان ضيقان ومقبض مضاد للانزلاق، لإمساك الأشياء الصغيرة في الأماكن الضيقة.",
+          "meta_keywords": "كماشة أنف طويل, كماشة 160 مم, كماشة دقيقة, INGCO, HLNP28168",
+          "meta_title": "كماشة أنف طويل 160 مم INGCO HLNP28168",
+          "name": "كماشة أنف طويل 160 مم INGCO HLNP28168",
+          "short_description": "كماشة أنف طويل بطول 160 مم من فولاذ الكروم فاناديوم مع فكين ضيقين ومقبض مضاد للانزلاق، لإمساك الأشياء الصغيرة في الأماكن الضيقة."
+        },
+        "en": {
+          "description": "The INGCO HLNP28168 long nose pliers, 160 mm, are a manual gripping tool used to pick up objects in hard-to-reach places, thanks to their narrow, elongated jaws. They are recommended for great precision and great gripping force. Made from high-quality steel for great resistance and long-term durability. They are also fitted with non-slip handles for a comfortable, firm grip, even when used for long periods. They are often used to pick up small objects such as wires, cables, screws, nuts and rivets in tight or hard-to-reach spaces. They are also useful for twisting wires or holding parts in place during DIY, repair or installation work. Size 160 mm, chrome vanadium steel with a black polished finish, with a two-colour TPR handle.",
+          "meta_description": "INGCO 160 mm long nose pliers HLNP28168: chrome vanadium steel, narrow jaws and non-slip handle, to pick up small objects in tight spaces.",
+          "meta_keywords": "long nose pliers, 160 mm pliers, precision pliers, INGCO, HLNP28168",
+          "meta_title": "INGCO Long Nose Pliers 160 mm HLNP28168",
+          "name": "INGCO Long Nose Pliers 160 mm HLNP28168",
+          "short_description": "Long nose pliers, 160 mm long, in chrome vanadium steel with narrow jaws and a non-slip handle, to pick up small objects in tight spaces."
+        },
+        "fr": {
+          "description": "La pince à bec long INGCO HLNP28168 de 160 mm est un outil de serrage manuel utilisé pour saisir des objets dans des endroits difficiles d’accès, grâce à ses mâchoires étroites et allongées. Elle est recommandée pour offrir une grande précision et une grande force de serrage. Fabriquée à partir d’un acier de haute qualité pour offrir une grande résistance et une durabilité à long terme. Elle est également équipée de poignées antidérapantes pour offrir une prise en main confortable et ferme, même lorsqu’elle est utilisée pendant de longues périodes. Elle est souvent utilisée pour saisir de petits objets, comme des fils, des câbles, des vis, des écrous et des rivets, dans des espaces restreints ou difficilement accessibles. Elle est également utile pour tordre des fils ou pour maintenir des pièces en place pendant les travaux de bricolage, de réparation ou d’installation. Taille 160 mm, en acier chrome-vanadium, finition noire vernie, avec poignée TPR bicolore.",
+          "meta_description": "Pince à bec long INGCO 160 mm HLNP28168 : acier chrome-vanadium, mâchoires étroites et poignée antidérapante, pour saisir les petits objets dans les espaces restreints.",
+          "meta_keywords": "pince à bec long, pince 160 mm, pince précision, INGCO, HLNP28168",
+          "meta_title": "Pince à bec long 160 mm INGCO HLNP28168",
+          "name": "Pince à bec long 160 mm INGCO HLNP28168",
+          "short_description": "Pince à bec long de 160 mm en acier chrome-vanadium avec des mâchoires étroites et une poignée antidérapante, pour saisir les petits objets dans les espaces restreints."
+        }
+      },
+      "sku": "bricolya-52800"
+    },
+    {
+      "bricolya_id": 58085,
+      "locales": {
+        "ar": {
+          "description": "مفتاح الصدم الهوائي INGCO AIW341301 بمقاس 3/4 بوصة (19 مم) هو أداة شد وفك تستعمل على نطاق واسع من المحترفين وهواة البستنة المنزلية على حد سواء. يعمل بالهواء المضغوط من ضاغط، وهو مفيد جدا للميكانيكيين لشد بعزم قوي. يستعمل لربط وفك الصواميل والبراغي بفضل آلية الطرق. السرعة 7000 دورة في الدقيقة، والاستهلاك 9.5 قدم مكعب في الدقيقة (269 لترا في الدقيقة)، والعزم الأقصى 1000 قدم-رطل (1355 نيوتن متر)، والضغط 90 رطل في البوصة المربعة (6.2 بار)، والطول 8.2 بوصات (208 مم)، والوزن 3.0 كغ، والمدخل 3/8 بوصة والخرطوم 1/2 بوصة. أداة قوية وموثوقة لشد وفك الصواميل الكبيرة في الورشات ومرائب السيارات.",
+          "meta_description": "مفتاح صدم هوائي INGCO 3/4 بوصة AIW341301: عزم أقصى 1355 نيوتن متر وسرعة 7000 دورة، لشد وفك الصواميل الكبيرة بقوة.",
+          "meta_keywords": "مفتاح صدم هوائي, بولونوز هوائي, مفتاح 3/4 بوصة, INGCO, AIW341301",
+          "meta_title": "مفتاح صدم هوائي 3/4 بوصة INGCO AIW341301",
+          "name": "مفتاح صدم هوائي 3/4 بوصة INGCO AIW341301",
+          "short_description": "مفتاح صدم هوائي بمقاس 3/4 بوصة وعزم أقصى 1355 نيوتن متر وسرعة 7000 دورة في الدقيقة، لشد وفك الصواميل الكبيرة بقوة."
+        },
+        "en": {
+          "description": "The INGCO AIW341301 pneumatic impact wrench, 3/4 inch (19 mm), is a tightening and loosening tool widely used by both professionals and DIY enthusiasts. It runs on compressed air from a compressor, and is very useful to mechanics for high-torque tightening. It is used to screw and unscrew nuts and bolts thanks to its hammering mechanism. Speed 7000 rpm, air consumption 9.5 cfm (269 litres per minute), maximum torque 1000 ft-lb (1355 Nm), pressure 90 psi (6.2 bar), length 8.2 inches (208 mm), weight 3.0 kg, inlet 3/8 inch and hose 1/2 inch. A strong, reliable tool for tightening and loosening large nuts in workshops and garages.",
+          "meta_description": "INGCO 3/4 inch pneumatic impact wrench AIW341301: 1355 Nm maximum torque and 7000 rpm, to tighten and loosen large nuts with power.",
+          "meta_keywords": "pneumatic impact wrench, air impact wrench, 3/4 inch wrench, INGCO, AIW341301",
+          "meta_title": "INGCO Pneumatic Impact Wrench 3/4 Inch AIW341301",
+          "name": "INGCO Pneumatic Impact Wrench 3/4 Inch AIW341301",
+          "short_description": "Pneumatic impact wrench, 3/4 inch, with a maximum torque of 1355 Nm and a speed of 7000 rpm, to tighten and loosen large nuts with power."
+        },
+        "fr": {
+          "description": "La boulonneuse pneumatique INGCO AIW341301 de 3/4 pouce (19 mm) est un outil de serrage et de desserrage largement utilisé tant par les professionnels que par les bricoleurs. Elle fonctionne grâce à un apport d’air comprimé fourni par un compresseur, et elle est très utile aux mécaniciens pour des serrages de fort couple. Elle est utilisée pour visser et dévisser écrous et vis grâce à un mécanisme de frappe. Vitesse 7000 tours par minute, consommation 9,5 pieds cubes par minute (269 litres par minute), couple maximal 1000 pieds-livres (1355 Nm), pression 90 psi (6,2 bars), longueur 8,2 pouces (208 mm), poids 3,0 kg, entrée 3/8 pouce et tuyau 1/2 pouce. Outil puissant et fiable pour serrer et desserrer les gros écrous dans les ateliers et les garages.",
+          "meta_description": "Boulonneuse pneumatique INGCO 3/4 pouce AIW341301 : couple maximal 1355 Nm et vitesse 7000 tours par minute, pour serrer et desserrer les gros écrous avec puissance.",
+          "meta_keywords": "boulonneuse pneumatique, clé à choc pneumatique, clé 3/4 pouce, INGCO, AIW341301",
+          "meta_title": "Boulonneuse pneumatique 3/4 pouce INGCO AIW341301",
+          "name": "Boulonneuse pneumatique 3/4 pouce INGCO AIW341301",
+          "short_description": "Boulonneuse pneumatique de 3/4 pouce avec un couple maximal de 1355 Nm et une vitesse de 7000 tours par minute, pour serrer et desserrer les gros écrous avec puissance."
+        }
+      },
+      "sku": "bricolya-58085"
+    },
+    {
+      "bricolya_id": 58122,
+      "locales": {
+        "ar": {
+          "description": "جلاخة زاوية INGCO AG30008 بقرص 230 مم وقدرة 3000 واط هي أداة قوية لقطع المعادن والمواد الصلبة مثل الخرسانة والحجر والبلاط. تستعمل لقطع حديد التسليح أو لإزالة فواصل مواد البناء الكبيرة مثل الطوب والطابوق. الجهد 220-240 فولط و50/60 هرتز، والقدرة الداخلة 3000 واط، والسرعة دون حمل 6300 دورة في الدقيقة، وقطر القرص 230 مم، ولولب المغزل M14. تأتي مع مقبض مساعد واحد ومجموعة واحدة من فحمات الكربون. مناسبة للمحترفين وهواة البستنة المنزلية الذين يحتاجون إلى قطع قوي وموثوق في أعمال البناء والتجديد.",
+          "meta_description": "جلاخة زاوية INGCO 230 مم 3000 واط AG30008: سرعة 6300 دورة وقرص 230 مم، لقطع المعادن والخرسانة والحجر.",
+          "meta_keywords": "جلاخة زاوية, جلاخة 230 مم, جلاخة 3000 واط, INGCO, AG30008",
+          "meta_title": "جلاخة زاوية 230 مم 3000 واط INGCO AG30008",
+          "name": "جلاخة زاوية 230 مم 3000 واط INGCO AG30008",
+          "short_description": "جلاخة زاوية بقرص 230 مم وقدرة 3000 واط وسرعة 6300 دورة في الدقيقة، مع مقبض مساعد، لقطع المعادن والخرسانة والحجر."
+        },
+        "en": {
+          "description": "The INGCO AG30008 angle grinder, 230 mm disc and 3000 W, is a powerful tool for cutting metals and hard materials such as concrete, stone and tile. The 230 mm angle grinder can be used to cut reinforcing bars or to remove joints from heavy building materials such as breeze blocks and bricks. Voltage 220-240 V, 50/60 Hz, input power 3000 W, no-load speed 6300 rpm, disc diameter 230 mm, spindle thread M14. It comes with one auxiliary handle and one set of carbon brushes. Suitable for professionals and DIY users who need strong, reliable cutting in construction and renovation work.",
+          "meta_description": "INGCO 230 mm angle grinder 3000 W AG30008: 6300 rpm and 230 mm disc, to cut metal, concrete and stone.",
+          "meta_keywords": "angle grinder, 230 mm grinder, 3000 W grinder, INGCO, AG30008",
+          "meta_title": "INGCO Angle Grinder 230 mm 3000 W AG30008",
+          "name": "INGCO Angle Grinder 230 mm 3000 W AG30008",
+          "short_description": "Angle grinder with a 230 mm disc and 3000 W power, 6300 rpm, with an auxiliary handle, to cut metal, concrete and stone."
+        },
+        "fr": {
+          "description": "La meuleuse INGCO AG30008 de 230 mm et 3000 W est un outil puissant pour découper des métaux et des matériaux durs tels que le béton, la pierre et la tuile. La disqueuse d’angle de 230 mm peut être utilisée pour découper des fers à béton ou pour enlever les joints de matériaux de gros œuvre comme les parpaings ou les briques. Tension 220-240 V, 50/60 Hz, puissance d’entrée 3000 W, vitesse à vide 6300 tours par minute, diamètre du disque 230 mm, filetage de broche M14. Livrée avec une poignée auxiliaire et un ensemble de balais de charbon. Elle convient aux professionnels et aux bricoleurs qui ont besoin d’une découpe puissante et fiable dans les travaux de construction et de rénovation.",
+          "meta_description": "Meuleuse INGCO 230 mm 3000 W AG30008 : vitesse 6300 tours par minute et disque 230 mm, pour découper le métal, le béton et la pierre.",
+          "meta_keywords": "meuleuse, meuleuse 230 mm, meuleuse 3000 W, INGCO, AG30008",
+          "meta_title": "Meuleuse 230 mm 3000 W INGCO AG30008",
+          "name": "Meuleuse 230 mm 3000 W INGCO AG30008",
+          "short_description": "Meuleuse d’angle avec un disque de 230 mm et une puissance de 3000 W, vitesse 6300 tours par minute, avec une poignée auxiliaire, pour découper le métal, le béton et la pierre."
+        }
+      },
+      "sku": "bricolya-58122"
+    },
+    {
+      "bricolya_id": 58126,
+      "locales": {
+        "ar": {
+          "description": "جلاخة زاوية INGCO AG26008 بقرص 230 مم وقدرة 2600 واط هي أداة قوية مصممة للاستعمال المهني. محرك قوي بقدرة 2600 واط، وقطر القرص 180/230 مم، والسرعة دون حمل 6200 دورة في الدقيقة. نظام قفل المغزل (SPINDLELOCK) يثبت العمود لتغيير سهل وسريع للملحقات. الجهد 220-240 فولط و50/60 هرتز، والقدرة الداخلة 2600 واط، وقطر القرص 230 مم، ولولب المغزل M14. تأتي مع مقبض مساعد واحد ومجموعة واحدة من فحمات الكربون، في علبة ملونة. مناسبة لقطع المعادن والمواد الصلبة مثل الخرسانة والحجر، في أعمال البناء والتجديد.",
+          "meta_description": "جلاخة زاوية INGCO 230 مم 2600 واط AG26008: سرعة 6200 دورة وقرص 230 مم مع قفل مغزل، لقطع المعادن والخرسانة.",
+          "meta_keywords": "جلاخة زاوية, جلاخة 230 مم, جلاخة 2600 واط, INGCO, AG26008",
+          "meta_title": "جلاخة زاوية 230 مم 2600 واط INGCO AG26008",
+          "name": "جلاخة زاوية 230 مم 2600 واط INGCO AG26008",
+          "short_description": "جلاخة زاوية بقرص 230 مم وقدرة 2600 واط وسرعة 6200 دورة في الدقيقة، مع قفل مغزل لتغيير سريع للملحقات ومقبض مساعد."
+        },
+        "en": {
+          "description": "The INGCO AG26008 angle grinder, 230 mm disc and 2600 W, is a powerful tool designed for professional use. A powerful 2600 W motor, disc diameter 180/230 mm, and no-load speed 6200 rpm. The spindle lock holds the shaft for easy, fast accessory changes. Voltage 220-240 V, 50/60 Hz, input power 2600 W, disc diameter 230 mm, spindle thread M14. It comes with one auxiliary handle and one set of carbon brushes, packed in a colour box. Suitable for cutting metals and hard materials such as concrete and stone, in construction and renovation work.",
+          "meta_description": "INGCO 230 mm angle grinder 2600 W AG26008: 6200 rpm and 230 mm disc with spindle lock, to cut metal and concrete.",
+          "meta_keywords": "angle grinder, 230 mm grinder, 2600 W grinder, INGCO, AG26008",
+          "meta_title": "INGCO Angle Grinder 230 mm 2600 W AG26008",
+          "name": "INGCO Angle Grinder 230 mm 2600 W AG26008",
+          "short_description": "Angle grinder with a 230 mm disc and 2600 W power, 6200 rpm, with a spindle lock for fast accessory changes and an auxiliary handle."
+        },
+        "fr": {
+          "description": "La meuleuse d’angle INGCO AG26008 de 230 mm et 2600 W est un outil puissant conçu pour une utilisation professionnelle. Moteur puissant de 2600 W, diamètre du disque 180/230 mm, vitesse à vide 6200 tours par minute. Le blocage de l’arbre (SPINDLELOCK) bloque l’arbre pour un changement d’accessoires facile et rapide. Tension 220-240 V, 50/60 Hz, puissance d’entrée 2600 W, diamètre du disque 230 mm, filetage de broche M14. Livrée avec une poignée auxiliaire et un jeu de balais de charbon, emballée par boîte de couleur. Elle convient à la découpe des métaux et des matériaux durs tels que le béton et la pierre, dans les travaux de construction et de rénovation.",
+          "meta_description": "Meuleuse INGCO 230 mm 2600 W AG26008 : vitesse 6200 tours par minute et disque 230 mm avec blocage de l’arbre, pour découper le métal et le béton.",
+          "meta_keywords": "meuleuse, meuleuse 230 mm, meuleuse 2600 W, INGCO, AG26008",
+          "meta_title": "Meuleuse 230 mm 2600 W INGCO AG26008",
+          "name": "Meuleuse 230 mm 2600 W INGCO AG26008",
+          "short_description": "Meuleuse d’angle avec un disque de 230 mm et une puissance de 2600 W, vitesse 6200 tours par minute, avec blocage de l’arbre pour un changement rapide des accessoires et une poignée auxiliaire."
+        }
+      },
+      "sku": "bricolya-58126"
+    },
+    {
+      "bricolya_id": 58137,
+      "locales": {
+        "ar": {
+          "description": "مفك براغي لاسلكي INGCO CDLI12415 ببطارية ليثيوم 12 فولط وسعة 1.5 أمبير ساعة وعزم 20 نيوتن متر هو أداة بستنة مدمجة وخفيفة مع بطارية 1.5 أمبير ساعة. يوفر قوة شد 20 نيوتن متر لمهام الربط والفك الشائعة. بتصميمه المريح وبطاريته طويلة الأمد، مثالي للأعمال المنزلية ولهواة البستنة أثناء التنقل. الجهد 12 فولط، والسرعة دون حمل 0-600 دورة في الدقيقة، والعزم الأقصى 20 نيوتن متر، وسعة الظرف 0.8-10 مم، وإعدادات العزم 15+1، وجهد الشحن 220-240 فولط و50/60 هرتز. مزود بمصباح عمل مدمج، ويأتي مع بطارية واحدة 1.5 أمبير ساعة وشاحن واحد وقطعة بت واحدة من فولاذ الكروم فاناديوم بطول 65 مم.",
+          "meta_description": "مفك براغي لاسلكي INGCO 12 فولط CDLI12415: بطارية ليثيوم 1.5 أمبير ساعة وعزم 20 نيوتن متر مع مصباح عمل، لربط وفك البراغي في المنزل.",
+          "meta_keywords": "مفك لاسلكي, مثقاب لاسلكي, مفك 12 فولط, INGCO, CDLI12415",
+          "meta_title": "مفك براغي لاسلكي ليثيوم 12 فولط 20 نيوتن متر INGCO CDLI12415",
+          "name": "مفك براغي لاسلكي ليثيوم 12 فولط 20 نيوتن متر INGCO CDLI12415",
+          "short_description": "مفك براغي لاسلكي مدمج وخفيف ببطارية ليثيوم 12 فولط 1.5 أمبير ساعة وعزم 20 نيوتن متر، مع مصباح عمل وشاحن مرفق."
+        },
+        "en": {
+          "description": "The INGCO CDLI12415 cordless screwdriver with a 12 V lithium battery, 1.5 Ah capacity and 20 Nm torque is a compact, light DIY tool with a 1.5 Ah battery. It offers 20 Nm of tightening power for common screwing and unscrewing tasks. With its ergonomic design and long-lasting battery, it is ideal for work at home and for DIY users on the move. Voltage 12 V, no-load speed 0-600 rpm, maximum torque 20 Nm, chuck capacity 0.8-10 mm, torque settings 15+1, charging voltage 220-240 V, 50/60 Hz. Fitted with a built-in work lamp, it comes with one 1.5 Ah battery, one charger and one 65 mm chrome vanadium bit.",
+          "meta_description": "INGCO 12 V cordless screwdriver CDLI12415: 1.5 Ah lithium battery and 20 Nm torque with work lamp, to screw and unscrew at home.",
+          "meta_keywords": "cordless screwdriver, cordless drill driver, 12 V screwdriver, INGCO, CDLI12415",
+          "meta_title": "INGCO Cordless Screwdriver Lithium 12 V 20 Nm CDLI12415",
+          "name": "INGCO Cordless Screwdriver Lithium 12 V 20 Nm CDLI12415",
+          "short_description": "Compact, light cordless screwdriver with a 12 V 1.5 Ah lithium battery and 20 Nm torque, with a built-in work lamp and charger included."
+        },
+        "fr": {
+          "description": "La visseuse INGCO CDLI12415 au lithium 12 V, batterie 1,5 Ah et couple 20 Nm, est un outil de bricolage compact et léger avec une batterie de 1,5 Ah. Elle offre une puissance de serrage de 20 Nm pour les tâches de vissage et dévissage courantes. Avec son design ergonomique et sa batterie longue durée, elle est idéale pour les travaux à la maison et pour les bricoleurs en déplacement. Tension 12 V, vitesse à vide 0-600 tours par minute, couple maximal 20 Nm, capacité du mandrin 0,8-10 mm, paramètres de couple 15+1, tension de charge 220-240 V, 50/60 Hz. Dotée d’une lampe de travail intégrée, elle est livrée avec une batterie 1,5 Ah, un chargeur et un embout en acier chrome-vanadium de 65 mm.",
+          "meta_description": "Visseuse INGCO 12 V CDLI12415 : batterie lithium 1,5 Ah et couple 20 Nm avec lampe de travail, pour visser et dévisser à la maison.",
+          "meta_keywords": "visseuse, visseuse sans fil, visseuse 12 V, INGCO, CDLI12415",
+          "meta_title": "Visseuse lithium 12 V 20 Nm INGCO CDLI12415",
+          "name": "Visseuse lithium 12 V 20 Nm INGCO CDLI12415",
+          "short_description": "Visseuse sans fil compacte et légère avec une batterie lithium 12 V 1,5 Ah et un couple de 20 Nm, avec lampe de travail et chargeur inclus."
+        }
+      },
+      "sku": "bricolya-58137"
+    },
+    {
+      "bricolya_id": 58186,
+      "locales": {
+        "ar": {
+          "description": "طقم مثاقب خرسانة INGCO من 5 قطع هو عدة عملية للحفر في الخرسانة والبناء. يشمل 5 مثاقب بمقاسات 4 × 75 و5 × 85 و6 × 100 و8 × 120 و10 × 120 مم، لتغطية مختلف أقطار وأعماق الحفر الشائعة. مصممة للحفر بأداء عال مع تآكل أقل، لثقوب نظيفة ودقيقة في الخرسانة والطوب والحجر. تأتي في تغليف مزدوج عملي للتخزين والنقل. مناسبة لأعمال التركيب والتثبيت في المنزل والورشة، من تعليق الرفوف إلى تثبيت الأجهزة والتركيبات.",
+          "meta_description": "طقم 5 مثاقب خرسانة INGCO: مقاسات 4 إلى 10 مم بأطوال 75 إلى 120 مم، للحفر الدقيق في الخرسانة والطوب والحجر.",
+          "meta_keywords": "مثاقب خرسانة, مثاقب بناء, طقم مثاقب, INGCO, مثقاب خرسانة",
+          "meta_title": "طقم 5 مثاقب خرسانة INGCO",
+          "name": "طقم 5 مثاقب خرسانة INGCO",
+          "short_description": "طقم من 5 مثاقب خرسانة بمقاسات 4 × 75 و5 × 85 و6 × 100 و8 × 120 و10 × 120 مم، للحفر الدقيق في الخرسانة والطوب والحجر."
+        },
+        "en": {
+          "description": "The INGCO set of 5 concrete drill bits is a practical set for drilling into concrete and masonry. It includes 5 bits in sizes 4 x 75, 5 x 85, 6 x 100, 8 x 120 and 10 x 120 mm, covering the most common drilling diameters and depths. Designed for high-performance drilling with less wear, for clean, precise holes in concrete, brick and stone. Packed in a practical double blister for storage and transport. Suitable for fixing and installation work at home and in the workshop, from hanging shelves to fixing appliances and fittings.",
+          "meta_description": "INGCO set of 5 concrete drill bits: sizes 4 to 10 mm in lengths 75 to 120 mm, for precise drilling in concrete, brick and stone.",
+          "meta_keywords": "concrete drill bits, masonry drill bits, drill bit set, INGCO, concrete bits",
+          "meta_title": "INGCO Concrete Drill Bit Set 5 Pieces",
+          "name": "INGCO Concrete Drill Bit Set 5 Pieces",
+          "short_description": "Set of 5 concrete drill bits in sizes 4 x 75, 5 x 85, 6 x 100, 8 x 120 and 10 x 120 mm, for precise drilling in concrete, brick and stone."
+        },
+        "fr": {
+          "description": "Le set de 5 forets à béton INGCO est un ensemble pratique pour percer le béton et la maçonnerie. Il comprend 5 forets de tailles 4 × 75, 5 × 85, 6 × 100, 8 × 120 et 10 × 120 mm, couvrant les diamètres et les profondeurs de perçage les plus courants. Conçus pour un perçage haute performance avec moins d’usure, pour des trous propres et précis dans le béton, la brique et la pierre. Emballé sous double blister pratique pour le stockage et le transport. Il convient aux travaux de fixation et d’installation à la maison et à l’atelier, de la pose d’étagères à la fixation d’appareils et d’accessoires.",
+          "meta_description": "Set de 5 forets à béton INGCO : tailles 4 à 10 mm en longueurs 75 à 120 mm, pour percer le béton, la brique et la pierre avec précision.",
+          "meta_keywords": "forets à béton, forets maçonnerie, set de forets, INGCO, foret béton",
+          "meta_title": "Set de 5 forets à béton INGCO",
+          "name": "Set de 5 forets à béton INGCO",
+          "short_description": "Set de 5 forets à béton de tailles 4 × 75, 5 × 85, 6 × 100, 8 × 120 et 10 × 120 mm, pour percer le béton, la brique et la pierre avec précision."
+        }
+      },
+      "sku": "bricolya-58186"
+    },
+    {
+      "bricolya_id": 58278,
+      "locales": {
+        "ar": {
+          "description": "حزمة 3 كماشات INGCO تجمع الأدوات الأساسية للإمساك والقطع في حزمة واحدة عملية. تشمل كماشة عالمية معزولة 7 بوصات / 180 مم، وكماشة عالمية معزولة 8 بوصات / 200 مم، وكماشة قاطعة قطرية قوية ومعزولة 7 بوصات / 180 مم. الكماشات المعزولة تحمي أثناء العمل حول المكونات الكهربائية، بمقابض مريحة لقبضة آمنة وتحكم جيد. مناسبة للإمساك واللف والقطع والمناولة في أعمال الكهرباء والميكانيك والبستنة المنزلية والإصلاحات اليومية. حزمة عملية توفر الأدوات الثلاث الأكثر استعمالا في علبة واحدة.",
+          "meta_description": "حزمة 3 كماشات عالمية INGCO: كماشتان عالميتان معزولتان 180 و200 مم وكماشة قاطعة قطرية 180 مم، للإمساك والقطع.",
+          "meta_keywords": "حزمة كماشات, كماشة عالمية, كماشة قاطعة, INGCO, 3 كماشات",
+          "meta_title": "حزمة 3 كماشات عالمية INGCO",
+          "name": "حزمة 3 كماشات عالمية INGCO",
+          "short_description": "حزمة من 3 كماشات: كماشتان عالميتان معزولتان 180 و200 مم وكماشة قاطعة قطرية معزولة 180 مم، للإمساك والقطع في الكهرباء والميكانيك."
+        },
+        "en": {
+          "description": "The INGCO pack of 3 pliers brings together the essential gripping and cutting tools in one practical pack. It includes an insulated combination pliers 7 inches / 180 mm, an insulated combination pliers 8 inches / 200 mm, and a robust insulated diagonal cutting pliers 7 inches / 180 mm. The insulated pliers protect you while working around electrical components, with comfortable handles for a secure grip and good control. Suitable for gripping, twisting, cutting and handling in electrical, mechanical, DIY and everyday repair work. A practical pack that gives you the three most-used pliers in one set.",
+          "meta_description": "INGCO pack of 3 combination pliers: two insulated combination pliers 180 and 200 mm and one diagonal cutter 180 mm, for gripping and cutting.",
+          "meta_keywords": "pliers pack, combination pliers, diagonal cutter, INGCO, 3 pliers",
+          "meta_title": "INGCO Pack of 3 Combination Pliers",
+          "name": "INGCO Pack of 3 Combination Pliers",
+          "short_description": "Pack of 3 pliers: two insulated combination pliers 180 and 200 mm and one insulated diagonal cutting pliers 180 mm, for gripping and cutting in electrical and mechanical work."
+        },
+        "fr": {
+          "description": "Le pack de 3 pinces INGCO réunit les outils essentiels de préhension et de coupe dans un seul pack pratique. Il comprend une pince universelle isolée de 7 pouces / 180 mm, une pince universelle isolée de 8 pouces / 200 mm, et une pince coupante diagonale robuste et isolée de 7 pouces / 180 mm. Les pinces isolées protègent lors du travail autour des composants électriques, avec des poignées confortables pour une prise sûre et un bon contrôle. Elles conviennent à la préhension, au torsadage, à la coupe et à la manipulation dans les travaux d’électricité, de mécanique, de bricolage et de réparation quotidienne. Un pack pratique qui offre les trois pinces les plus utilisées en un seul ensemble.",
+          "meta_description": "Pack de 3 pinces universelles INGCO : deux pinces universelles isolées 180 et 200 mm et une pince coupante diagonale 180 mm, pour saisir et couper.",
+          "meta_keywords": "pack pinces, pince universelle, pince coupante, INGCO, 3 pinces",
+          "meta_title": "Pack de 3 pinces universelles INGCO",
+          "name": "Pack de 3 pinces universelles INGCO",
+          "short_description": "Pack de 3 pinces : deux pinces universelles isolées de 180 et 200 mm et une pince coupante diagonale isolée de 180 mm, pour saisir et couper en électricité et en mécanique."
+        }
+      },
+      "sku": "bricolya-58278"
+    },
+    {
+      "bricolya_id": 58290,
+      "locales": {
+        "ar": {
+          "description": "طقم 3 كماشات INGCO — عالمية وقاطعة قطرية وأنف طويل (موديلات HICP وHIDCP وHILNP) — هو مجموعة أدوات الدقة المثالية لمختلف مهام العمل على المعدن والإلكترونيات وغيرها. مصممة للجمع بين المتانة والتعدد والاستعمال والأداء. الكماشة العالمية (HICP): متعددة الاستعمالات بقبضة مريحة وقوة إمساك مثالية، للمناولة والإمساك واللف بسهولة. الكماشة القاطعة القطرية (HIDCP): بفكين قاطعين دقيقين ومتينين، مثالية لقطع الأسلاك والكابلات والقضبان بدقة. كماشة الأنف الطويل (HILNP): بشكلها المدبب وفكيها الطويلين، مصممة للوصول إلى الأماكن الضيقة وأداء أعمال الدقة. كل كماشة معزولة حتى 1000 فولط، ومختبرة بضغط عال 10000 فولط، بسطح ساتان ومقبض معزول. المقاسات: عالمية معزولة 200 مم (8 بوصات)، وقاطعة قطرية معزولة 160 مم (6 بوصات)، وأنف طويل معزول 200 مم (8 بوصات). المقابض المريحة توفر راحة أكبر أثناء الاستعمال وتقلل الإجهاد وتحسن الدقة. مناسبة للكهربائيين والميكانيكيين والحرفيين والهواة الشغوفين.",
+          "meta_description": "طقم 3 كماشات INGCO معزولة 1000 فولط: عالمية 200 مم وقاطعة قطرية 160 مم وأنف طويل 200 مم، لأعمال الدقة على المعدن والإلكترونيات.",
+          "meta_keywords": "طقم كماشات, كماشة عالمية, كماشة قاطعة, كماشة أنف طويل, INGCO",
+          "meta_title": "طقم 3 كماشات معزولة 1000 فولط INGCO HICP HIDCP HILNP",
+          "name": "طقم 3 كماشات: عالمية وقاطعة قطرية وأنف طويل INGCO",
+          "short_description": "طقم من 3 كماشات معزولة حتى 1000 فولط: عالمية 200 مم وقاطعة قطرية 160 مم وأنف طويل 200 مم، لأعمال الدقة على المعدن والإلكترونيات."
+        },
+        "en": {
+          "description": "The INGCO set of 3 pliers — combination, diagonal cutting and long nose (models HICP, HIDCP and HILNP) — is the ultimate precision tool set for a variety of metalwork, electronics and other jobs. Designed to combine durability, versatility and performance. Combination pliers (HICP): versatile with a comfortable grip and optimal gripping force, to handle, grip and twist different materials with ease. Diagonal cutting pliers (HIDCP): with precise, robust cutting jaws, ideal for cutting wires, cables and rods precisely. Long nose pliers (HILNP): with their tapered shape and long-nose jaws, designed to reach tight spaces and do precision work. Each pliers is insulated up to 1000 V and high-pressure tested at 10000 V, with a satin finish and an insulated handle grip. Sizes: insulated combination pliers 200 mm (8 inches), insulated diagonal cutting pliers 160 mm (6 inches), insulated long nose pliers 200 mm (8 inches). The ergonomic handles give greater comfort during use, reducing fatigue and improving precision. Suitable for electricians, mechanics, craftsmen and passionate DIY users.",
+          "meta_description": "INGCO set of 3 pliers insulated to 1000 V: combination 200 mm, diagonal cutter 160 mm and long nose 200 mm, for precision metalwork and electronics.",
+          "meta_keywords": "pliers set, combination pliers, diagonal cutter, long nose pliers, INGCO",
+          "meta_title": "INGCO Set of 3 Pliers Insulated 1000 V HICP HIDCP HILNP",
+          "name": "INGCO Set of 3 Pliers: Combination, Diagonal Cutter, Long Nose",
+          "short_description": "Set of 3 pliers insulated up to 1000 V: combination 200 mm, diagonal cutter 160 mm and long nose 200 mm, for precision metalwork and electronics."
+        },
+        "fr": {
+          "description": "Le set de 3 pinces INGCO — universelle, coupante diagonale et à nez long (modèles HICP, HIDCP et HILNP) — représente l’ensemble ultime d’outils de précision pour une variété de tâches de travail du métal, de l’électronique et bien plus encore. Conçues pour allier durabilité, polyvalence et performance. Pince universelle (HICP) : polyvalente avec une prise confortable et une force de préhension optimale, pour manipuler, saisir et tordre différents matériaux avec facilité. Pince coupante diagonale (HIDCP) : dotée de mâchoires coupantes précises et robustes, idéale pour couper des fils, des câbles et des tiges avec précision. Pince à nez long (HILNP) : avec sa forme effilée et ses mâchoires à nez long, conçue pour accéder aux espaces restreints et effectuer des travaux de précision. Chaque pince est isolée jusqu’à 1000 V et testée haute pression à 10000 V, avec une finition satinée et un support de poignée isolé. Tailles : pince universelle isolée 200 mm (8 pouces), pince coupante diagonale isolée 160 mm (6 pouces), pince à long nez isolée 200 mm (8 pouces). Les poignées ergonomiques offrent un confort accru lors de l’utilisation, réduisant la fatigue et améliorant la précision. Il convient aux électriciens, aux mécaniciens, aux artisans et aux bricoleurs passionnés.",
+          "meta_description": "Set de 3 pinces INGCO isolées 1000 V : universelle 200 mm, coupante diagonale 160 mm et à nez long 200 mm, pour le travail de précision du métal et de l’électronique.",
+          "meta_keywords": "set de pinces, pince universelle, pince coupante, pince à nez long, INGCO",
+          "meta_title": "Set de 3 pinces isolées 1000 V INGCO HICP HIDCP HILNP",
+          "name": "Set de 3 pinces : universelle, coupante diagonale, à nez long INGCO",
+          "short_description": "Set de 3 pinces isolées jusqu’à 1000 V : universelle 200 mm, coupante diagonale 160 mm et à nez long 200 mm, pour le travail de précision du métal et de l’électronique."
+        }
+      },
+      "sku": "bricolya-58290"
+    },
+    {
+      "bricolya_id": 58337,
+      "locales": {
+        "ar": {
+          "description": "ملقط INGCO HRP02250 بطول 250 مم هو أداة قطع وشد يدوية تستعمل في مختلف التطبيقات الصناعية والمنزلية. ببنية متينة من فولاذ عالي الجودة لمتانة ومقاومة أكبر للتآكل. فكا الملقط مصممان لقبضة ثابتة على المواد، ما يتيح قطع ومناولة الأسلاك والكابلات والمسامير والبراغي وغيرها من العناصر المشابهة بسهولة. مزود أيضا بمقابض مريحة مغطاة بالمطاط لراحة أكبر أثناء الاستعمال وقبضة ثابتة. أداة متعددة الاستعمالات ولا غنى عنها للمحترفين وهواة البستنة المنزلية. خفيف وسهل الحمل، عملي ومتين، وسهل الاستعمال. الحجم 10 بوصات / 250 مم، من فولاذ الكروم فاناديوم بتشطيب أسود ومصقول، مع مقبض بلاستيكي.",
+          "meta_description": "ملقط INGCO 250 مم HRP02250: فولاذ كروم فاناديوم ومقابض مطاطية مريحة، لقطع ومناولة الأسلاك والكابلات والمسامير.",
+          "meta_keywords": "ملقط, ملقط 250 مم, أدوات يدوية, INGCO, HRP02250",
+          "meta_title": "ملقط 250 مم INGCO HRP02250",
+          "name": "ملقط 250 مم INGCO HRP02250",
+          "short_description": "ملقط بطول 250 مم من فولاذ الكروم فاناديوم مع مقابض مريحة مغطاة بالمطاط، لقطع ومناولة الأسلاك والكابلات والمسامير بسهولة."
+        },
+        "en": {
+          "description": "The INGCO HRP02250 pincers, 250 mm, are a manual cutting and gripping tool used in various industrial and DIY applications. With a robust build in high-quality steel for greater durability and wear resistance. The jaws of the pincers are designed for a firm grip on materials, making it easy to cut and handle wires, cables, nails, screws and other similar items. They also have ergonomic handles covered in rubber for greater comfort in use and a firm grip. A versatile, essential tool for professionals and DIY enthusiasts. Light and easy to carry, practical and durable, easy to use. Size 10 inches / 250 mm, chrome vanadium steel with a black and polished finish, with a plastic handle.",
+          "meta_description": "INGCO 250 mm pincers HRP02250: chrome vanadium steel and comfortable rubber handles, to cut and handle wires, cables and nails.",
+          "meta_keywords": "pincers, 250 mm pincers, hand tools, INGCO, HRP02250",
+          "meta_title": "INGCO Pincers 250 mm HRP02250",
+          "name": "INGCO Pincers 250 mm HRP02250",
+          "short_description": "Pincers, 250 mm long, in chrome vanadium steel with comfortable rubber-covered handles, to cut and handle wires, cables and nails easily."
+        },
+        "fr": {
+          "description": "La tenaille INGCO HRP02250 de 250 mm est un outil de coupe et de serrage manuel utilisé dans diverses applications industrielles et de bricolage. Dotée d’une construction robuste en acier de haute qualité pour une durabilité et une résistance à l’usure accrue. Les mâchoires de la tenaille sont conçues pour une prise ferme sur les matériaux, ce qui permet de couper et de manipuler facilement des fils, des câbles, des clous, des vis et d’autres éléments similaires. Elle est également dotée de poignées ergonomiques recouvertes de caoutchouc pour un confort d’utilisation accru et une prise en main ferme. Outil polyvalent et indispensable pour les professionnels et les amateurs de bricolage. Légère et facile à transporter, pratique et durable, facile à utiliser. Taille 10 pouces / 250 mm, en acier chrome-vanadium, finition noire et polie, avec poignée en plastique.",
+          "meta_description": "Tenaille INGCO 250 mm HRP02250 : acier chrome-vanadium et poignées en caoutchouc confortables, pour couper et manipuler fils, câbles et clous.",
+          "meta_keywords": "tenaille, tenaille 250 mm, outils à main, INGCO, HRP02250",
+          "meta_title": "Tenaille 250 mm INGCO HRP02250",
+          "name": "Tenaille 250 mm INGCO HRP02250",
+          "short_description": "Tenaille de 250 mm en acier chrome-vanadium avec des poignées ergonomiques recouvertes de caoutchouc, pour couper et manipuler fils, câbles et clous facilement."
+        }
+      },
+      "sku": "bricolya-58337"
+    },
+    {
+      "bricolya_id": 58344,
+      "locales": {
+        "ar": {
+          "description": "كماشة الوصلات المضادة للانزلاق INGCO HSPJP02250 بطول 250 مم هي أداة شد متعددة الاستعمالات تستعمل في مختلف التطبيقات الصناعية والمنزلية. مزودة بفكين مسننين بأسنان على شكل حرف V للإمساك بقطع بأشكال وأحجام مختلفة، ما يوفر قبضة مضادة للانزلاق وقدرة شد كبيرة. البنية من فولاذ عالي الجودة تضمن مقاومة كبيرة وعمرا طويلا للأداة، حتى أثناء الاستعمال المكثف. المقبض المريح يمنح قبضة آمنة ويقلل الإجهاد. الحجم 250 مم، من فولاذ الكروم فاناديوم بتشطيب أسود ومصقول. مناسبة لأعمال السباكة والميكانيك والتجميع والبستنة المنزلية، حيث تحتاج إلى إمساك قوي وموثوق للأنابيب والصواميل والقطع المختلفة.",
+          "meta_description": "كماشة وصلات مضادة للانزلاق INGCO 250 مم HSPJP02250: فكان مسننان على شكل V وفولاذ كروم فاناديوم، لقبضة قوية وموثوقة.",
+          "meta_keywords": "كماشة وصلات, كماشة أنابيب, كماشة 250 مم, INGCO, HSPJP02250",
+          "meta_title": "كماشة وصلات مضادة للانزلاق 250 مم INGCO HSPJP02250",
+          "name": "كماشة وصلات مضادة للانزلاق 250 مم INGCO HSPJP02250",
+          "short_description": "كماشة وصلات مضادة للانزلاق بطول 250 مم بفكين مسننين على شكل V وفولاذ كروم فاناديوم، لقبضة قوية على الأنابيب والصواميل والقطع."
+        },
+        "en": {
+          "description": "The INGCO HSPJP02250 slip-joint pliers, 250 mm, are a versatile gripping tool used in various industrial and domestic applications. They are fitted with toothed jaws with V-shaped teeth to hold pieces of different shapes and sizes, giving a non-slip grip and great gripping capacity. The high-quality steel construction ensures great strength and a long tool life, even during intensive use. The ergonomic handle gives a secure grip and reduces fatigue. Size 250 mm, chrome vanadium steel with a black and polished finish. Suitable for plumbing, mechanical, assembly and DIY work, where you need a strong, reliable grip on pipes, nuts and different parts.",
+          "meta_description": "INGCO 250 mm slip-joint pliers HSPJP02250: V-shaped toothed jaws and chrome vanadium steel, for a strong, reliable grip.",
+          "meta_keywords": "slip-joint pliers, water pump pliers, 250 mm pliers, INGCO, HSPJP02250",
+          "meta_title": "INGCO Slip-Joint Pliers 250 mm HSPJP02250",
+          "name": "INGCO Slip-Joint Pliers 250 mm HSPJP02250",
+          "short_description": "Slip-joint pliers, 250 mm long, with V-shaped toothed jaws in chrome vanadium steel, for a strong grip on pipes, nuts and parts."
+        },
+        "fr": {
+          "description": "La pince à joint antidérapant INGCO HSPJP02250 de 250 mm est un outil de serrage polyvalent utilisé dans diverses applications industrielles et domestiques. Elle est équipée de mâchoires dentées avec des dents en forme de V pour maintenir des pièces de différentes formes et tailles, offrant une prise antidérapante et une grande capacité de serrage. La construction en acier de qualité supérieure assure une grande résistance et une longue durée de vie de l’outil, même lors d’une utilisation intensive. La poignée ergonomique offre une prise sûre et réduit la fatigue. Taille 250 mm, en acier chrome-vanadium, finition noire et polie. Elle convient aux travaux de plomberie, de mécanique, d’assemblage et de bricolage, où il faut une prise forte et fiable sur les tuyaux, les écrous et les pièces diverses.",
+          "meta_description": "Pince à joint antidérapant INGCO 250 mm HSPJP02250 : mâchoires dentées en V et acier chrome-vanadium, pour une prise forte et fiable.",
+          "meta_keywords": "pince à joint, pince multiprise, pince 250 mm, INGCO, HSPJP02250",
+          "meta_title": "Pince à joint antidérapant 250 mm INGCO HSPJP02250",
+          "name": "Pince à joint antidérapant 250 mm INGCO HSPJP02250",
+          "short_description": "Pince à joint antidérapant de 250 mm avec des mâchoires dentées en forme de V en acier chrome-vanadium, pour une prise forte sur les tuyaux, les écrous et les pièces."
+        }
+      },
+      "sku": "bricolya-58344"
+    },
+    {
+      "bricolya_id": 58476,
+      "locales": {
+        "ar": {
+          "description": "مكنسة كهربائية صناعية INGCO VC24751 بمحركين 1200 واط وسعة 75 لترا هي أداة مثالية لكل أنواع الأعمال، حتى على الأرضيات الجافة، بفضل خزانها من الفولاذ المقاوم للصدأ المقاوم للغاية والعملي وسهل التنظيف. القدرة الداخلة 2400 واط، وتدفق الهواء 3 أمتار مكعبة في الدقيقة، وضغط الفراغ 16-17 كيلو باسكال، وسعة الغبار 75 لترا. الجهد 220-240 فولط و50 هرتز، وكابل الطاقة بطول 5.5 أمتار. تشمل الملحقات: خرطوما واحدا وفرشاة أرضية واحدة وأنبوبا معدنيا من جزأين وفلترا قماشيا واحدا ومقبضا معدنيا واحدا. مناسبة للورشات والمصانع والمستودعات والمساحات الكبيرة التي تحتاج تنظيفا قويا وموثوقا. الضمان 6 أشهر حسب المصدر.",
+          "meta_description": "مكنسة كهربائية صناعية INGCO 2 × 1200 واط 75 لترا VC24751: خزان فولاذ مقاوم للصدأ وتدفق هواء 3 م3/دقيقة، لتنظيف قوي في الورشات.",
+          "meta_keywords": "مكنسة كهربائية صناعية, مكنسة 75 لترا, مكنسة 2400 واط, INGCO, VC24751",
+          "meta_title": "مكنسة كهربائية صناعية 2 × 1200 واط 75 لترا INGCO VC24751",
+          "name": "مكنسة كهربائية صناعية 2 × 1200 واط 75 لترا INGCO VC24751",
+          "short_description": "مكنسة كهربائية صناعية بمحركين 1200 واط وسعة 75 لترا وخزان من الفولاذ المقاوم للصدأ، مع خرطوم وفرشاة أرضية وفلتر قماشي."
+        },
+        "en": {
+          "description": "The INGCO VC24751 industrial vacuum cleaner with two 1200 W motors and a 75 L capacity is ideal for all types of work, even on dry floors, thanks to its highly resistant stainless steel tank that is practical and easy to clean. Input power 2400 W, air flow 3 cubic metres per minute, vacuum pressure 16-17 kPa, dust capacity 75 L. Voltage 220-240 V, 50 Hz, power cable 5.5 m long. Accessories included: one flexible hose, one floor brush, one two-part metal tube, one fabric filter and one metal handle. Suitable for workshops, factories, warehouses and large spaces needing strong, reliable cleaning. Warranty 6 months as stated in the source.",
+          "meta_description": "INGCO industrial vacuum cleaner 2 x 1200 W 75 L VC24751: stainless steel tank and 3 cubic metres per minute air flow, for powerful cleaning in workshops.",
+          "meta_keywords": "industrial vacuum cleaner, 75 L vacuum, 2400 W vacuum, INGCO, VC24751",
+          "meta_title": "INGCO Industrial Vacuum Cleaner 2 x 1200 W 75 L VC24751",
+          "name": "INGCO Industrial Vacuum Cleaner 2 x 1200 W 75 L VC24751",
+          "short_description": "Industrial vacuum cleaner with two 1200 W motors and a 75 L stainless steel tank, with a hose, floor brush and fabric filter."
+        },
+        "fr": {
+          "description": "L’aspirateur industriel INGCO VC24751 à deux moteurs de 1200 W et d’une capacité de 75 L est idéal pour tout type de travaux, même sur des sols à sec, grâce à sa cuve en acier inoxydable très résistante, pratique et facile à nettoyer. Puissance d’entrée 2400 W, débit d’air 3 mètres cubes par minute, pression du vide 16-17 kPa, capacité poussière 75 L. Tension 220-240 V, 50 Hz, câble d’alimentation de 5,5 m. Accessoires inclus : un flexible, une brosse à plancher, un tube métallique en deux parties, un filtre en tissu et une poignée en métal. Il convient aux ateliers, aux usines, aux entrepôts et aux grands espaces qui ont besoin d’un nettoyage puissant et fiable. Garantie 6 mois selon la source.",
+          "meta_description": "Aspirateur industriel INGCO 2 × 1200 W 75 L VC24751 : cuve en acier inoxydable et débit d’air 3 mètres cubes par minute, pour un nettoyage puissant en atelier.",
+          "meta_keywords": "aspirateur industriel, aspirateur 75 L, aspirateur 2400 W, INGCO, VC24751",
+          "meta_title": "Aspirateur industriel 2 × 1200 W 75 L INGCO VC24751",
+          "name": "Aspirateur industriel 2 × 1200 W 75 L INGCO VC24751",
+          "short_description": "Aspirateur industriel avec deux moteurs de 1200 W et une cuve en acier inoxydable de 75 L, avec flexible, brosse à plancher et filtre en tissu."
+        }
+      },
+      "sku": "bricolya-58476"
+    },
+    {
+      "bricolya_id": 58496,
+      "locales": {
+        "ar": {
+          "description": "بطارية INGCO 20 فولط 2.0 أمبير ساعة توفر مصدر طاقة محمولا وموثوقا لمختلف الأدوات الكهربائية، لأداء مستمر في موقع العمل أو الورشة أو المنزل. بجهد 20 فولط وسعة 2.0 أمبير ساعة، توفر طاقة كافية لتشغيل مجموعة من الأدوات الكهربائية، من المثاقب إلى المناشير الدائرية والمفكات. شكلها المدمج والخفيف يجعلها خيارا مثاليا للتطبيقات التي تكون فيها قابلية الحمل أساسية. بتقنية خلايا الليثيوم أيون المتقدمة، توفر أداء موثوقا وثابتا لاستعمال متواصل لأدواتك الكهربائية دون انقطاع. تصميمها المتين يقاوم الصدمات والاهتزازات في موقع العمل، ما يضمن متانة استثنائية حتى في الظروف الصعبة. مؤشر مستوى الشحن LED المدمج يتيح مراقبة مستوى الشحن المتبقي بسهولة، لتجنب الانقطاعات غير المتوقعة أثناء العمل. البطارية مناسبة لجميع أدوات P20S. مثالية لمحترفي البناء وهواة البستنة الشغوفين وفنيي الصيانة.",
+          "meta_description": "بطارية INGCO 20 فولط 2.0 أمبير ساعة ليثيوم أيون: مؤشر LED للشحن ومناسبة لجميع أدوات P20S، لطاقة محمولة وموثوقة.",
+          "meta_keywords": "بطارية 20 فولط, بطارية ليثيوم, بطارية أدوات, INGCO, P20S",
+          "meta_title": "بطارية 20 فولط 2.0 أمبير ساعة INGCO",
+          "name": "بطارية 20 فولط 2.0 أمبير ساعة INGCO",
+          "short_description": "بطارية ليثيوم أيون 20 فولط 2.0 أمبير ساعة مع مؤشر LED لمستوى الشحن، مناسبة لجميع أدوات P20S."
+        },
+        "en": {
+          "description": "The INGCO 20 V 2.0 Ah battery offers a portable, reliable power source for a variety of power tools, giving continuous performance on site, in the workshop or at home. With a voltage of 20 volts and a capacity of 2.0 amp-hours, this battery gives enough power to run a range of power tools, from drills to circular saws and screwdrivers. Its compact, light format makes it an ideal choice for applications where portability is essential. With advanced lithium-ion cell technology, this battery gives reliable, constant performance, ensuring uninterrupted use of your power tools. Its robust design resists shocks and vibrations on site, guaranteeing exceptional durability even in difficult conditions. Its built-in charge level LED indicator lets you easily monitor the remaining charge level, avoiding unexpected interruptions during work. The battery fits all P20S tools. Ideal for building professionals, passionate DIY users and maintenance technicians.",
+          "meta_description": "INGCO 20 V 2.0 Ah lithium-ion battery: LED charge indicator and fits all P20S tools, for portable, reliable power.",
+          "meta_keywords": "20 V battery, lithium battery, tool battery, INGCO, P20S",
+          "meta_title": "INGCO Battery 20 V 2.0 Ah",
+          "name": "INGCO Battery 20 V 2.0 Ah",
+          "short_description": "20 V 2.0 Ah lithium-ion battery with a built-in LED charge indicator, fits all P20S tools."
+        },
+        "fr": {
+          "description": "La batterie INGCO 20 V 2,0 Ah offre une source d’alimentation portable et fiable pour une variété d’outils électriques, avec une performance continue sur le chantier, dans l’atelier ou à domicile. Avec une tension de 20 volts et une capacité de 2,0 ampères-heures, cette batterie offre une puissance suffisante pour alimenter une gamme d’outils électriques, des perceuses aux scies circulaires en passant par les visseuses. Son format compact et léger en fait un choix idéal pour les applications où la portabilité est essentielle. Dotée d’une technologie avancée de cellules lithium-ion, cette batterie offre une performance fiable et constante, assurant ainsi une utilisation sans interruption de vos outils électriques. Sa conception robuste résiste aux chocs et aux vibrations sur le chantier, garantissant ainsi une durabilité exceptionnelle même dans des conditions difficiles. Son indicateur de niveau de charge LED intégré permet de surveiller facilement le niveau de charge restant, évitant ainsi les interruptions imprévues pendant le travail. La batterie convient à tous les outils P20S. Idéale pour les professionnels du bâtiment, les bricoleurs passionnés et les techniciens de maintenance.",
+          "meta_description": "Batterie INGCO 20 V 2,0 Ah lithium-ion : indicateur LED de charge et compatible avec tous les outils P20S, pour une alimentation portable et fiable.",
+          "meta_keywords": "batterie 20 V, batterie lithium, batterie outils, INGCO, P20S",
+          "meta_title": "Batterie 20 V 2,0 Ah INGCO",
+          "name": "Batterie 20 V 2,0 Ah INGCO",
+          "short_description": "Batterie lithium-ion 20 V 2,0 Ah avec un indicateur LED de niveau de charge intégré, compatible avec tous les outils P20S."
+        }
+      },
+      "sku": "bricolya-58496"
+    },
+    {
+      "bricolya_id": 59067,
+      "locales": {
+        "ar": {
+          "description": "مفك براغي مسطح INGCO HS684100 بطرف 4 مم وطول شفرة 100 مم هو أداة متعددة الاستعمالات لشد أو فك البراغي برؤوس مسطحة متوسطة الحجم. طرفه المسطح يتيح تماسكا مثاليا في شق البرغي، ما يسهل التحكم والمناولة أثناء الاستعمال. بطول شفرة 100 مم يوفر توازنا مثاليا بين الدقة والقوة، ما يتيح الوصول إلى البراغي الموجودة في الأماكن قليلة الوصول مع توفير رافعة جيدة لممارسة القوة اللازمة للربط أو الفك. مصنوع من مواد عالية الجودة مثل فولاذ الكروم فاناديوم، متين ومقاوم للتآكل، ما يضمن عمرا طويلا حتى مع الاستعمال المنتظم. المقبض المريح يمنح قبضة مريحة ويقلل الإجهاد ويسمح بعمل مطول دون إزعاج. طرف مغناطيسي، وشفرة دائرية بقطر 4 مم وطول 100 مم. أداة لا غنى عنها في كل علبة أدوات، لأعمال البستنة المنزلية وإصلاحات السيارات والمشاريع المهنية.",
+          "meta_description": "مفك براغي مسطح INGCO 4 × 100 مم HS684100: طرف مغناطيسي وفولاذ كروم فاناديوم ومقبض مريح، لشد وفك البراغي المسطحة.",
+          "meta_keywords": "مفك مسطح, مفك 4 مم, مفك 100 مم, INGCO, HS684100",
+          "meta_title": "مفك براغي مسطح 4 × 100 مم INGCO HS684100",
+          "name": "مفك براغي مسطح 4 × 100 مم INGCO HS684100",
+          "short_description": "مفك براغي مسطح بطرف مغناطيسي 4 مم وطول شفرة 100 مم من فولاذ الكروم فاناديوم، بمقبض مريح، لشد وفك البراغي المسطحة."
+        },
+        "en": {
+          "description": "The INGCO HS684100 flat screwdriver with a 4 mm tip and 100 mm blade length is a versatile tool for tightening or loosening medium-sized slotted screws. Its flat tip gives optimal hold in the screw slot, making control and handling easier during use. With a 100 mm blade length it offers an optimal balance between precision and force, reaching screws in hard-to-access places while giving good leverage to apply the force needed for screwing or unscrewing. Made from high-quality materials such as chrome vanadium steel, it is durable and wear-resistant, ensuring a long service life even with regular use. The ergonomic handle gives a comfortable grip, reducing fatigue and allowing prolonged work without discomfort. Magnetic tip, round shank 4 mm in diameter and 100 mm long. An essential tool in every toolbox, for home DIY, car repairs and professional projects.",
+          "meta_description": "INGCO 4 x 100 mm flat screwdriver HS684100: magnetic tip, chrome vanadium steel and comfortable handle, to tighten and loosen slotted screws.",
+          "meta_keywords": "flat screwdriver, 4 mm screwdriver, 100 mm screwdriver, INGCO, HS684100",
+          "meta_title": "INGCO Flat Screwdriver 4 x 100 mm HS684100",
+          "name": "INGCO Flat Screwdriver 4 x 100 mm HS684100",
+          "short_description": "Flat screwdriver with a magnetic 4 mm tip and 100 mm blade in chrome vanadium steel, with a comfortable handle, to tighten and loosen slotted screws."
+        },
+        "fr": {
+          "description": "Le tournevis à fente INGCO HS684100 avec un embout de 4 mm de diamètre et une longueur de lame de 100 mm est un outil polyvalent pour serrer ou desserrer les vis à tête fendue de taille moyenne. Sa pointe plate permet une adhérence optimale dans la rainure de la vis, ce qui facilite le contrôle et la manipulation lors de l’utilisation. Avec une longueur de lame de 100 mm, il offre un équilibre optimal entre précision et force, permettant d’accéder aux vis situées dans des endroits peu accessibles tout en offrant un bon levier pour exercer la force nécessaire au vissage ou au dévissage. Fabriqué à partir de matériaux de haute qualité tels que l’acier au chrome-vanadium, il est durable et résistant à l’usure, assurant une longue durée de vie même lors d’une utilisation régulière. La poignée ergonomique offre une prise en main confortable, réduisant la fatigue et permettant un travail prolongé sans inconfort. Pointe magnétique, tige ronde de 4 mm de diamètre et de 100 mm de longueur. Outil indispensable dans toute boîte à outils, pour les travaux de bricolage à domicile, les réparations automobiles ou les projets professionnels.",
+          "meta_description": "Tournevis à fente INGCO 4 × 100 mm HS684100 : pointe magnétique, acier chrome-vanadium et poignée ergonomique, pour serrer et desserrer les vis à fente.",
+          "meta_keywords": "tournevis plat, tournevis 4 mm, tournevis 100 mm, INGCO, HS684100",
+          "meta_title": "Tournevis à fente 4 × 100 mm INGCO HS684100",
+          "name": "Tournevis à fente 4 × 100 mm INGCO HS684100",
+          "short_description": "Tournevis à fente avec une pointe magnétique de 4 mm et une lame de 100 mm en acier chrome-vanadium, poignée ergonomique, pour serrer et desserrer les vis à fente."
+        }
+      },
+      "sku": "bricolya-59067"
+    }
+  ]
+}

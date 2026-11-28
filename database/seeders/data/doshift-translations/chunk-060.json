@@ -1,0 +1,1513 @@
+{
+  "chunk": 60,
+  "source_batches": [
+    "bulk-296.json",
+    "bulk-297.json",
+    "bulk-298.json",
+    "bulk-299.json",
+    "bulk-300.json"
+  ],
+  "count": 50,
+  "products": [
+    {
+      "doshift_id": 43764,
+      "locales": {
+        "ar": {
+          "description": "وسادة المقعد الدائرية مصنوعة من PVC ناعم ومتين، غير سام وبدون رائحة. سطحها المصنوع من الجلد المدبوغ مصمم لتبديد الحرارة والسماح بالتهوية. تتحمل حتى 100 كغ (220 رطل). الوسادة القابلة للنفخ على شكل حلقة توزع وزن الجسم بالتساوي، وتنقل الضغط عن أسفل الظهر والوركين لراحة أكبر. تنفخ بسهولة بفضل المضخة المرفقة، ويمكن تفريغها من الهواء وتخزينها بسهولة. يمكن استخدامها على الكراسي والكراسي المتحركة والأسرة والمكاتب، وفي الطائرات والقطارات، وفي المنزل. مناسبة للأشخاص الذين يجلسون لفترات طويلة، وفي حالة البواسير، وبعد الولادة، وفي حالة آلام عظم العصعص، وأثناء الحمل، ولكبار السن، وبعد العمليات الجراحية. متوفرة باللونين الأزرق والأحمر، وتزن 0.3 كغ. مصنوعة من PVC.",
+          "meta_description": "وسادة مقعد قابلة للنفخ على شكل حلقة من PVC ناعم ومتين، توزع وزن الجسم بالتساوي وتتحمل حتى 100 كغ وتُنفخ بسهولة بالمضخة المرفقة.",
+          "meta_keywords": "وسادة قابلة للنفخ, وسادة حلقة, وسادة مقعد, وسادة مريحة, PVC",
+          "meta_title": "طقم وسادتين قابلتين للنفخ على شكل حلقة للمقعد",
+          "name": "طقم وسادتين قابلتين للنفخ على شكل حلقة لمقعد مريح",
+          "short_description": "وسادة مقعد دائرية قابلة للنفخ من PVC ناعم ومتين، غير سامة وبدون رائحة، توزع وزن الجسم بالتساوي لراحة أكبر عند الجلوس."
+        },
+        "en": {
+          "description": "The round seat cushion is made of soft, durable, non-toxic and odourless PVC. Its suede surface is designed to disperse heat and let air through. It can support up to 100 kg (220 lbs). The inflatable ring cushion spreads body weight evenly, shifting pressure away from the lower back and hips for greater comfort. It inflates easily with the included pump, and can be deflated and stored away easily. The inflatable seat cushion can be used on chairs, wheelchairs, beds and desks, and on planes, trains and at home. It is suitable for people who sit for long periods, including in cases of haemorrhoids, after childbirth, with tailbone pain, during pregnancy, for older people and after surgery. It comes in blue and red and weighs 0.3 kg. Made of PVC.",
+          "meta_description": "Soft, durable PVC inflatable ring seat cushion that spreads body weight evenly, supports up to 100 kg and inflates easily with the included pump.",
+          "meta_keywords": "inflatable seat cushion, ring cushion, donut cushion, PVC cushion, sitting comfort",
+          "meta_title": "Set of 2 Inflatable Ring Seat Cushions",
+          "name": "Set of 2 Inflatable Ring Seat Cushions for Comfortable Sitting",
+          "short_description": "Round inflatable seat cushion in soft, durable, non-toxic and odourless PVC that spreads body weight evenly for greater sitting comfort."
+        },
+        "fr": {
+          "description": "Le coussin de siège rond est fait de PVC doux et durable, non toxique et sans odeur. Sa surface en daim est conçue pour dissiper la chaleur et laisser respirer. Il peut supporter jusqu’à 100 kg (220 lbs). Le coussin gonflable en anneau répartit le poids du corps de manière uniforme et déplace la pression du bas du dos et des hanches pour un confort accru. Il se gonfle facilement grâce à la pompe incluse, et il peut être dégonflé et rangé facilement. Le coussin de siège gonflable peut être utilisé sur les chaises, les fauteuils roulants, les lits et les bureaux, ainsi que dans les avions, les trains et à la maison. Il convient aux personnes sédentaires, en cas d’hémorroïdes, après un accouchement, en cas de douleurs au coccyx, pendant la grossesse, pour les personnes âgées ou après une opération. Le coussin est disponible en bleu et en rouge et pèse 0,3 kg. Il est fait de PVC.",
+          "meta_description": "Coussin de siège gonflable en anneau en PVC doux et durable. Il répartit le poids du corps, supporte jusqu’à 100 kg et se gonfle avec la pompe incluse.",
+          "meta_keywords": "coussin gonflable, coussin en anneau, coussin de siège, coussin confort, PVC",
+          "meta_title": "Lot de 2 coussins gonflables en anneau pour siège confortable",
+          "name": "Lot de 2 coussins gonflables en anneau pour un siège confortable",
+          "short_description": "Coussin de siège rond en PVC doux et durable, non toxique et sans odeur, qui répartit le poids du corps pour un meilleur confort d’assise."
+        }
+      },
+      "sku": "doshift-43764"
+    },
+    {
+      "doshift_id": 43721,
+      "locales": {
+        "ar": {
+          "description": "تصميم أصلي: أداة إزالة الشعر تزيل الشعر غير المرغوب فيه بدون شفرة، وتترك البشرة ناعمة وملساء. قابلة لإعادة الاستخدام حتى 5 سنوات، مما يوفر المال ويحترم البيئة. مثالية للساقين، وتترك البشرة ملساء. مصنوعة من مواد طبيعية بدون مواد كيميائية، مما يساعد على تجنب ردود الفعل التحسسية. تقنية الزجاج النانوي تزيل خلايا الجلد الميتة والشعر طبقة بعد طبقة، وتقلل من خطر نمو الشعر تحت الجلد وتحد من إعادة النمو. المادة: بلاستيك. اللون: حسب الصورة. المقاس: 11 × 7 × 2.5 سم. ملاحظة: قد يكون هناك خطأ من 2 إلى 3 سم في بيانات الأبعاد بسبب القياس اليدوي. قد يكون هناك اختلاف طفيف في اللون بسبب اختلاف الإضاءة والشاشة. محتويات العبوة: أداة إزالة شعر واحدة.",
+          "meta_description": "أداة إزالة شعر قابلة لإعادة الاستخدام حتى 5 سنوات، تزيل الشعر بدون شفرة وتترك البشرة ناعمة وملساء. مواد طبيعية وتقنية الزجاج النانوي.",
+          "meta_keywords": "أداة إزالة شعر, إزالة شعر بدون شفرة, زجاج نانوي, بشرة ناعمة, أداة قابلة لإعادة الاستخدام",
+          "meta_title": "أداة إزالة شعر قابلة لإعادة الاستخدام بدون شفرة",
+          "name": "أداة إزالة شعر قابلة لإعادة الاستخدام لبشرة ناعمة وملساء",
+          "short_description": "أداة إزالة شعر بدون شفرة تزيل الشعر غير المرغوب فيه وتترك البشرة ناعمة وملساء، مثالية للساقين."
+        },
+        "en": {
+          "description": "Original design: the hair remover removes unwanted hair without a razor, leaving skin soft and smooth. Reusable for up to 5 years, saving money and kinder to the environment. Ideal for legs, it leaves skin smooth. It is made of natural materials with no chemicals, helping to avoid allergic reactions. The nano glass technology removes dead skin cells and hair layer by layer, minimising the risk of ingrown hairs and reducing regrowth. Material: plastic. Colour: as shown. Size: 11 x 7 x 2.5 cm. Note: there may be a 2 to 3 cm error in the size data due to manual measurement. There may be a slight colour difference due to different lighting and monitor effects. Package includes: 1 hair remover.",
+          "meta_description": "Reusable hair remover for up to 5 years that removes hair without a razor and leaves skin soft and smooth. Natural materials, nano glass technology.",
+          "meta_keywords": "hair remover, razor-free hair removal, nano glass, soft skin, reusable hair remover",
+          "meta_title": "Reusable Nano Glass Hair Remover, Razor-Free",
+          "name": "Reusable Physical Hair Remover for Soft, Smooth Skin",
+          "short_description": "Razor-free hair remover that removes unwanted hair and leaves skin soft and smooth — ideal for legs."
+        },
+        "fr": {
+          "description": "Design original : l’épilateur élimine les poils indésirables sans rasoir et laisse la peau douce et lisse. Réutilisable : l’épilateur est réutilisable jusqu’à 5 ans, ce qui permet de faire des économies tout en respectant l’environnement. Idéal pour les jambes, il permet de supprimer les poils indésirables et de laisser la peau lisse. Matériau : l’épilateur est composé de matériaux naturels, sans produits chimiques, ce qui aide à éviter les réactions allergiques. La technologie nano-verre élimine les cellules mortes et les poils couche par couche, en réduisant les risques de poils incarnés et la repousse, pour une peau d'une douceur durable. Matériau : plastique. Couleur : comme sur la photo. Taille : 11 × 7 × 2,5 cm. Note : il peut y avoir une erreur de 2 à 3 cm sur les dimensions en raison de la mesure manuelle. Il peut y avoir une légère différence de couleur selon la lumière et l’écran. Le forfait comprend : 1 épilateur.",
+          "meta_description": "Épilateur réutilisable jusqu’à 5 ans qui élimine les poils sans rasoir et laisse la peau douce et lisse. Matériaux naturels, technologie nano-verre.",
+          "meta_keywords": "épilateur, épilation sans rasoir, nano-verre, peau douce, épilateur réutilisable",
+          "meta_title": "Épilateur réutilisable en nano-verre, sans rasoir",
+          "name": "L'épilateur physique réutilisable, doux pour la peau, sans rasoir",
+          "short_description": "L'épilateur sans rasoir élimine les poils indésirables et laisse la peau douce et lisse, idéal pour les jambes."
+        }
+      },
+      "sku": "doshift-43721"
+    },
+    {
+      "doshift_id": 45291,
+      "locales": {
+        "ar": {
+          "description": "حضّر قهوتك أو حليبك أو الشوكولاتة الساخنة بسهولة مع إبريق القهوة العملي والأنيق من الستانلس ستيل. تصميمه المدمج ومقبضه المريح يمنحانك قبضة مريحة للاستخدام اليومي في المطبخ. المادة: ستانلس ستيل. المقبض: مريح. لون المقبض: أحمر عنابي. الاستخدام: قهوة، حليب، شاي، شوكولاتة. العناية: سهل الغسل. السعة: 550 مل.",
+          "meta_description": "إبريق قهوة من الستانلس ستيل بسعة 550 مل ومقبض مريح باللون الأحمر العنابي. مثالي للقهوة والحليب والشاي والشوكولاتة الساخنة.",
+          "meta_keywords": "إبريق قهوة, إبريق ستانلس ستيل, إبريق حليب, مقبض مريح, 550 مل",
+          "meta_title": "إبريق قهوة ستانلس ستيل 550 مل بمقبض مريح",
+          "name": "إبريق قهوة من الستانلس ستيل بمقبض مريح، 550 مل",
+          "short_description": "إبريق قهوة عملي وأنيق من الستانلس ستيل لتحضير القهوة أو الحليب أو الشوكولاتة الساخنة بسهولة."
+        },
+        "en": {
+          "description": "Easily prepare your coffee, milk or hot chocolate with this practical and elegant stainless steel coffee pot. Its compact design and ergonomic handle offer a comfortable grip for everyday use in the kitchen. Material: stainless steel. Handle: ergonomic. Handle colour: burgundy red. Use: coffee, milk, tea, chocolate. Care: easy to wash. Capacity: 550 ml.",
+          "meta_description": "550 ml stainless steel coffee pot with an ergonomic burgundy red handle. Ideal for coffee, milk, tea and hot chocolate.",
+          "meta_keywords": "coffee pot, stainless steel pot, milk pot, ergonomic handle, 550 ml",
+          "meta_title": "Stainless Steel Coffee Pot 550 ml, Ergonomic Handle",
+          "name": "Stainless Steel Coffee Pot with Ergonomic Handle, 550 ml",
+          "short_description": "Practical and elegant stainless steel coffee pot for easily preparing coffee, milk or hot chocolate."
+        },
+        "fr": {
+          "description": "Préparez facilement votre café, votre lait ou votre chocolat chaud avec ce pot à café en inox pratique et élégant. Son design compact et sa poignée ergonomique offrent une prise en main confortable pour une utilisation quotidienne en cuisine. Matière : acier inoxydable. Poignée : ergonomique. Couleur du manche : rouge bordeaux. Utilisation : café, lait, thé, chocolat. Entretien : lavage facile. Capacité : 550 ml.",
+          "meta_description": "Pot à café en acier inoxydable de 550 ml avec manche ergonomique rouge bordeaux. Idéal pour le café, le lait, le thé et le chocolat chaud.",
+          "meta_keywords": "pot à café, pot en inox, pot à lait, manche ergonomique, 550 ml",
+          "meta_title": "Pot à café en inox 550 ml, manche ergonomique",
+          "name": "Pot à café en inox avec manche ergonomique, 550 ml",
+          "short_description": "Pot à café en inox pratique et élégant pour préparer facilement le café, le lait ou le chocolat chaud."
+        }
+      },
+      "sku": "doshift-45291"
+    },
+    {
+      "doshift_id": 43708,
+      "locales": {
+        "ar": {
+          "description": "احمِ أوانيك وزجاجك داخل الأدراج والخزائن. توفر هذه الورقة سطحًا مبطنًا وتحمي من الصدمات والكسر. سهلة القص بالمقص لتناسب الأدراج والرفوف بمقاسات مخصصة. تمسح بسهولة لإزالة الزيت وبقع الصلصة والأوساخ والغبار عن سطحها، وتبقى نظيفة وقابلة لإعادة الاستخدام. المقاس: 45 × 200 سم.",
+          "meta_description": "لفة ورق حماية من الألمنيوم الفضي بمقاس 45 × 200 سم للأدراج والخزائن. سهلة القص والمسح وقابلة لإعادة الاستخدام.",
+          "meta_keywords": "ورق ألمنيوم, حماية الأدراج, لفة ألمنيوم, بطانة خزانة, ورق حماية",
+          "meta_title": "ورق ألمنيوم فضي للأدراج، لفة 45 × 200 سم",
+          "name": "لفة ورق ألمنيوم فضي لحماية الأدراج، 45 × 200 سم",
+          "short_description": "ورق حماية من الألمنيوم للأدراج والخزائن يحمي الأواني والزجاج من الصدمات والكسر."
+        },
+        "en": {
+          "description": "Protect your dishes and glassware inside drawers and cupboards. It provides a cushioned surface and protects against knocks and breakage. Easy to cut with scissors for custom-sized drawers and shelves. Oil, sauce stains, dirt and dust wipe easily off its surface, and it stays clean and reusable. Size: 45 x 200 cm.",
+          "meta_description": "45 x 200 cm silver aluminium protective liner roll for drawers and cupboards. Easy to cut, easy to wipe and reusable.",
+          "meta_keywords": "aluminium sheet, drawer liner, aluminium roll, cupboard liner, protective sheet",
+          "meta_title": "Silver Aluminium Drawer Liner Roll, 45 x 200 cm",
+          "name": "Silver Aluminium Drawer Liner Roll, 45 x 200 cm",
+          "short_description": "Aluminium protective sheet for drawers and cupboards that protects dishes and glassware from knocks and breakage."
+        },
+        "fr": {
+          "description": "Protégez votre vaisselle et votre verrerie dans les tiroirs et les placards. Cette feuille fournit une surface rembourrée et protège des coups et des bris. Facile à couper avec des ciseaux, elle s’adapte aux tiroirs et aux étagères sur mesure. Elle s’essuie facilement : l’huile, les taches de sauce, la saleté et la poussière partent de sa surface, et elle reste propre et réutilisable. Dimensions : 45 × 200 cm.",
+          "meta_description": "Rouleau de feuille de protection en aluminium argenté de 45 × 200 cm pour tiroirs et placards. Facile à couper, à essuyer et réutilisable.",
+          "meta_keywords": "feuille aluminium, protection tiroir, rouleau aluminium, doublure placard, feuille de protection",
+          "meta_title": "Feuille aluminium argenté pour tiroir, 45 × 200 cm",
+          "name": "Feuille de protection en aluminium argenté pour tiroir, rouleau de 45 × 200 cm",
+          "short_description": "Feuille de protection en aluminium pour tiroirs et placards, qui protège la vaisselle et la verrerie des coups et des bris."
+        }
+      },
+      "sku": "doshift-43708"
+    },
+    {
+      "doshift_id": 45224,
+      "locales": {
+        "ar": {
+          "description": "صانعة قهوة إيطالية من الستانلس ستيل. متعددة الاستخدامات للاستعمال المنزلي. تتيح تحضير 6 أكواب من القهوة. يمكن استخدامها على موقد غاز أو كهربائي. مصنوعة في الصين. وزنها 0.9 كغ. مصنوعة من الستانلس ستيل.",
+          "meta_description": "صانعة قهوة إيطالية من الستانلس ستيل لتحضير 6 أكواب من القهوة. تعمل على مواقد الغاز والكهرباء، محمولة وسهلة الاستخدام.",
+          "meta_keywords": "صانعة قهوة إيطالية, صانعة إسبريسو, صانعة قهوة ستانلس ستيل, 6 أكواب, صانعة قهوة محمولة",
+          "meta_title": "صانعة قهوة إسبريسو إيطالية ستانلس ستيل، 6 أكواب",
+          "name": "صانعة قهوة إسبريسو إيطالية من الستانلس ستيل، 6 أكواب",
+          "short_description": "صانعة قهوة إيطالية من الستانلس ستيل لتحضير 6 أكواب من القهوة، في المنزل أو أثناء التنقل."
+        },
+        "en": {
+          "description": "Italian coffee maker in stainless steel. Multi-purpose for home use. It brews 6 cups of coffee. It can be used on a gas or electric hob. Made in China. Weighs 0.9 kg. Made of stainless steel.",
+          "meta_description": "Italian stainless steel coffee maker for 6 cups of coffee. Works on gas and electric hobs, portable and easy to use.",
+          "meta_keywords": "Italian coffee maker, espresso maker, stainless steel coffee maker, 6 cups, portable coffee maker",
+          "meta_title": "Italian Stainless Steel Espresso Coffee Maker, 6 Cups",
+          "name": "Stainless Steel Italian Espresso Coffee Maker, 6 Cups",
+          "short_description": "Italian stainless steel coffee maker for brewing 6 cups of coffee, at home or on the go."
+        },
+        "fr": {
+          "description": "Cafetière italienne en acier inoxydable. Multifonction, pour une utilisation domestique. Elle permet de préparer 6 tasses de café. Elle peut être utilisée sur une cuisinière à gaz ou électrique. Fabriquée en Chine. Poids de 0,9 kg. En acier inoxydable.",
+          "meta_description": "Cafetière italienne en acier inoxydable pour 6 tasses de café. Compatible avec les cuisinières à gaz et électriques, portable et facile à utiliser.",
+          "meta_keywords": "cafetière italienne, cafetière espresso, cafetière inox, 6 tasses, cafetière portable",
+          "meta_title": "Cafetière espresso italienne inox, 6 tasses",
+          "name": "Cafetière espresso italienne en acier inoxydable, 6 tasses",
+          "short_description": "Cafetière italienne en acier inoxydable pour préparer 6 tasses de café, à la maison ou en déplacement."
+        }
+      },
+      "sku": "doshift-45224"
+    },
+    {
+      "doshift_id": 43632,
+      "locales": {
+        "ar": {
+          "description": "مضخة الحليب اليدوية هذه سهلة الاستخدام. خالية من مادة BPA. سعتها 120 مل. مصنوعة من مادة PP. متوفرة بعدة ألوان. تأتي مع دليل استخدام. مصممة للرضع. مثالية للأمهات المرضعات. سهلة التنظيف والعناية.",
+          "meta_description": "مضخة حليب يدوية خالية من مادة BPA بسعة 120 مل، من مادة PP، سهلة الاستخدام والتنظيف والعناية. مثالية للأمهات المرضعات.",
+          "meta_keywords": "مضخة حليب يدوية, مضخة حليب بدون BPA, مضخة حليب للرضع, الرضاعة الطبيعية, 120 مل",
+          "meta_title": "طقم مضخة حليب يدوية بدون BPA، 120 مل",
+          "name": "طقم مضخة حليب يدوية للرضع",
+          "short_description": "مضخة حليب يدوية سهلة الاستخدام، خالية من مادة BPA، بسعة 120 مل، مثالية للأمهات المرضعات."
+        },
+        "en": {
+          "description": "This manual breast pump is easy to use. It is BPA-free. It has a 120 ml capacity. It is made of PP. It comes in several colours. It is supplied with a user manual. It is designed for babies. It is ideal for breastfeeding mothers. It is easy to clean and maintain.",
+          "meta_description": "BPA-free manual breast pump with a 120 ml capacity, made of PP, easy to use, clean and maintain. Ideal for breastfeeding mothers.",
+          "meta_keywords": "manual breast pump, BPA-free breast pump, baby breast pump, breastfeeding, 120 ml",
+          "meta_title": "Manual Breast Pump Kit, BPA-Free, 120 ml",
+          "name": "Manual Breast Pump Kit for Babies",
+          "short_description": "Easy-to-use manual breast pump, BPA-free, with a 120 ml capacity, ideal for breastfeeding mothers."
+        },
+        "fr": {
+          "description": "Ce tire-lait manuel est facile à utiliser. Il est sans BPA. Il a une capacité de 120 ml. Il est fait de PP. Il est disponible en plusieurs couleurs. Il est livré avec un manuel d’utilisation. Il est conçu pour les bébés et idéal pour les mères qui allaitent, pour un allaitement simple au quotidien. Il est facile à nettoyer et à entretenir.",
+          "meta_description": "Tire-lait manuel sans BPA d’une capacité de 120 ml, en PP, facile à utiliser, à nettoyer et à entretenir. Idéal pour les mères qui allaitent.",
+          "meta_keywords": "tire-lait manuel, tire-lait sans BPA, tire-lait bébé, allaitement, 120 ml",
+          "meta_title": "Kit tire-lait manuel sans BPA, 120 ml",
+          "name": "Kit tire-lait manuel pour bébé",
+          "short_description": "Tire-lait manuel facile à utiliser, sans BPA, avec une capacité de 120 ml, idéal pour les mères qui allaitent."
+        }
+      },
+      "sku": "doshift-43632"
+    },
+    {
+      "doshift_id": 45211,
+      "locales": {
+        "ar": {
+          "description": "فرشاة أسنان لطيفة: تصميم على شكل حرف U، بشكل وحجم مريحين، يناسب فم الأطفال الصغار جيدًا ويساعد على تنظيف الأسنان في جميع الاتجاهات. عناية آمنة: تنظف الأسنان بفعالية دون إلحاق الضرر باللثة، وتحمي المينا وتحافظ على صحة الفم واللثة. يمكنها التنظيف حول كل سن دون القلق من وجود مكان لم يصل إليه التنظيف. خطوات بسيطة لتنظيف الأسنان: رجّ معجون الأسنان قبل وضعه حول الفرشاة، ثم ضعها في فم طفلك وحرّكها من اليسار إلى اليمين، ثم اشطفها بعد الاستخدام. الأمر سهل جدًا حتى إن أطفالك يمكنهم تعلم القيام به بأنفسهم. لن يكره الأطفال تنظيف أسنانهم بعد الآن، فهذه الفرشاة تساعدهم على تعلم تنظيف أسنانهم بشكل صحيح والحصول على فم صحي. تنظيف بزاوية 360 درجة برأس فرشاة على شكل حرف U يناسب الأسنان واللثة تمامًا من ثلاثة جوانب، مع شعيرات متعددة الطبقات لحماية كاملة للأسنان.",
+          "meta_description": "فرشاة أسنان سيليكون للأطفال على شكل حرف U مع تنظيف بزاوية 360 درجة من ثلاثة جوانب. لطيفة على اللثة وتجعل تنظيف الأسنان سهلًا.",
+          "meta_keywords": "فرشاة أسنان للأطفال, فرشاة على شكل U, فرشاة سيليكون, فرشاة أسنان 360 درجة, نظافة الفم",
+          "meta_title": "فرشاة أسنان سيليكون للأطفال على شكل U، 360 درجة",
+          "name": "فرشاة أسنان سيليكون على شكل حرف U للأطفال، تنظيف 360 درجة",
+          "short_description": "فرشاة أسنان لطيفة على شكل حرف U، مريحة وتناسب فم الأطفال الصغار جيدًا، وتساعد على تنظيف الأسنان في جميع الاتجاهات."
+        },
+        "en": {
+          "description": "Cute toothbrush: U-shaped design, ergonomic shape and size, fits toddlers' and children's mouths well and helps clean teeth in all directions. Safe care: it cleans teeth effectively without harming gums, protects enamel and keeps mouth and gums healthy. It can clean around each tooth without worrying about a missed spot on your child's tooth. Simple steps for brushing teeth: shake the toothpaste before squeezing it around the brush, then put it in your child's mouth and move it from left to right. Rinse after use. It is so easy that your children can also learn to do it themselves. Children will no longer hate brushing their teeth, as this product helps them learn to brush properly and have a healthy mouth. 360-degree cleaning with its U-shaped brush head, fitting teeth and gums perfectly on three sides to help clean teeth effectively. Multi-layer bristles for complete tooth protection.",
+          "meta_description": "Silicone U-shaped toothbrush for kids with 360-degree cleaning on three sides. Gentle on gums and makes brushing easy.",
+          "meta_keywords": "kids toothbrush, U-shaped toothbrush, silicone toothbrush, 360-degree toothbrush, oral hygiene",
+          "meta_title": "Silicone U-Shaped Kids Toothbrush, 360 Degrees",
+          "name": "Silicone U-Shaped Toothbrush for Kids, 360-Degree Cleaning",
+          "short_description": "Cute U-shaped toothbrush, ergonomic in shape and size, that fits toddlers' and children's mouths well and helps clean teeth in every direction."
+        },
+        "fr": {
+          "description": "Brosse à dents mignonne : design en forme de U, forme et taille ergonomiques, qui s’adapte bien à la bouche des tout-petits et des enfants et aide à nettoyer les dents dans toutes les directions. Soin de sécurité : elle nettoie efficacement les dents sans endommager les gencives, la brosse à dents protège l’émail et garde la bouche et les gencives saines. Elle peut nettoyer autour d’une dent sans vous soucier s’il reste un endroit oublié sur la dent de votre enfant. Étapes simples pour brosser les dents : secouez le dentifrice avant de le presser autour de la brosse, puis mettez-la dans la bouche de votre enfant et bougez de gauche à droite. Rincez après utilisation. C’est si facile que vos enfants peuvent aussi apprendre à le faire eux-mêmes. Les enfants ne détesteront plus se brosser les dents : cette brosse les aide à apprendre à se brosser les dents correctement et à avoir une bouche saine. Méthode de nettoyage à 360 degrés avec sa tête de brosse en forme de U, pour un ajustement parfait des dents et des gencives sur trois côtés, avec des poils multicouches pour une protection complète des dents.",
+          "meta_description": "Brosse à dents en silicone en forme de U pour enfants, avec nettoyage à 360 degrés sur trois côtés. Douce pour les gencives, elle rend le brossage facile.",
+          "meta_keywords": "brosse à dents enfant, brosse en U, brosse silicone, brosse à dents 360 degrés, hygiène bucco-dentaire",
+          "meta_title": "Brosse à dents en silicone en U pour enfants, 360 degrés",
+          "name": "Brosse à dents en silicone en forme de U pour enfants, nettoyage à 360 degrés",
+          "short_description": "Brosse à dents mignonne en forme de U, ergonomique, qui s’adapte bien à la bouche des tout-petits et aide à nettoyer les dents dans toutes les directions."
+        }
+      },
+      "sku": "doshift-45211"
+    },
+    {
+      "doshift_id": 45191,
+      "locales": {
+        "ar": {
+          "description": "حقيبة الغداء مزودة بعزل حراري فعال يحافظ على درجة حرارة الوجبات لفترة طويلة. مصنوعة من مواد عالية الجودة، متينة وسهلة التنظيف. الحقيبة محمولة وخفيفة، مثالية للتنقل. تتميز بتصميم رسوم متحركة لطيف وسعة تخزين كبيرة. السحابات المتينة تضمن إغلاقًا آمنًا. الحقيبة مقاومة للماء ومصنوعة من القماش. تزن 0.3 كغ ومتوفرة باللون البرتقالي.",
+          "meta_description": "حقيبة غداء حرارية من البوليستر تحافظ على وجبات الأطفال طازجة لفترة أطول. خفيفة ومقاومة للماء مع سحابات متينة.",
+          "meta_keywords": "حقيبة حرارية, حقيبة غداء, حقيبة مدرسية حرارية, حقيبة وجبات للأطفال, بوليستر",
+          "meta_title": "حقيبة طعام حرارية مدرسية من البوليستر لوجبات طازجة",
+          "name": "حقيبة طعام حرارية مدرسية من البوليستر للحفاظ على وجبات الأطفال طازجة",
+          "short_description": "حقيبة غداء بعزل حراري فعال يحافظ على درجة حرارة الوجبات لفترة طويلة، مثالية للمدرسة."
+        },
+        "en": {
+          "description": "The lunch bag has effective thermal insulation that keeps meals at temperature for a long period. It is made of high-quality materials, durable and easy to clean. The bag is portable and lightweight, ideal for carrying around. It has a cute cartoon design and a large storage capacity. Sturdy zips ensure a secure closure. The bag is waterproof and made of fabric. It weighs 0.3 kg and comes in orange.",
+          "meta_description": "Polyester insulated lunch bag that keeps kids' meals fresh for longer. Lightweight, waterproof, with sturdy zips.",
+          "meta_keywords": "thermal bag, lunch bag, thermal school bag, kids lunch bag, polyester",
+          "meta_title": "Polyester Thermal School Lunch Bag for Fresh Meals",
+          "name": "Polyester Thermal School Lunch Bag to Keep Kids' Meals Fresh",
+          "short_description": "Insulated lunch bag with effective thermal insulation that keeps meals at temperature for a long time — ideal for school."
+        },
+        "fr": {
+          "description": "Le sac à déjeuner est doté d’une isolation thermique efficace qui maintient la température des repas pendant une période prolongée. Il est fabriqué à partir de matériaux de haute qualité, durables et faciles à nettoyer. Le sac est portable et léger, idéal pour les déplacements. Il a un joli design de dessin animé et une grande capacité de rangement. Les fermetures éclair robustes assurent une fermeture sécurisée. Le sac est imperméable et fabriqué en tissu. Il pèse 0,3 kg et est disponible en orange.",
+          "meta_description": "Sac à déjeuner isotherme en polyester pour garder les repas des enfants frais plus longtemps. Léger, imperméable, avec fermetures éclair robustes.",
+          "meta_keywords": "sac thermique, sac à déjeuner, sac isotherme scolaire, sac repas enfant, polyester",
+          "meta_title": "Sac thermique scolaire en polyester pour repas frais",
+          "name": "Sac thermique scolaire en polyester pour repas frais des enfants",
+          "short_description": "Sac à déjeuner isotherme qui maintient la température des repas pendant une période prolongée, idéal pour l’école."
+        }
+      },
+      "sku": "doshift-45191"
+    },
+    {
+      "doshift_id": 43590,
+      "locales": {
+        "ar": {
+          "description": "حزام السحب مصنوع من النايلون المتين والمسامي لارتداء مريح. قابل للتعديل ليناسب مختلف المقاسات، ويمكن تعديل مقود الجري إلى الطول المثالي. يوفر تحكمًا أفضل في حركات الحيوان مع الحفاظ على حريته. مزود بمشابك وأقفال قوية من المعدن المقاوم. مقود الجري مزود بمقبض مريح. المقود قابل للسحب، مصنوع من البوليستر وبلاستيك ABS، بطول 5 أمتار، باللون الأحمر. يزن 0.3 كغ.",
+          "meta_description": "مقود كلب قابل للسحب من النايلون المتين والمسامي، بطول 5 أمتار، مع مقبض مريح ومشابك معدنية مقاومة.",
+          "meta_keywords": "مقود قابل للسحب, مقود كلب, مقود نايلون, مقود 5 أمتار, إكسسوارات الكلاب",
+          "meta_title": "مقود كلب قابل للسحب من النايلون، 5 أمتار",
+          "name": "مقود كلب قابل للسحب تلقائيًا من النايلون، 5 أمتار",
+          "short_description": "مقود قابل للسحب من النايلون المتين والمسامي، قابل للتعديل، مع مقبض مريح للتحكم الجيد في كلبك."
+        },
+        "en": {
+          "description": "The traction belt is made of durable, breathable nylon for comfortable wear. It is adjustable to fit different belt sizes, and the running leash can be adjusted to the ideal length. It gives superior control over the animal's movements while preserving its freedom. It has strong, resistant metal clips and clasps. The running leash has a comfortable handle. The leash is retractable, made of polyester and ABS plastic, 5 metres long, red. It weighs 0.3 kg.",
+          "meta_description": "Retractable nylon dog leash, durable and breathable, 5 metres long, with a comfortable handle and resistant metal clasps.",
+          "meta_keywords": "retractable leash, dog leash, nylon leash, 5 metre leash, dog accessories",
+          "meta_title": "Retractable Nylon Dog Leash, 5 Metres",
+          "name": "Automatic Retractable Nylon Dog Leash, 5 Metres",
+          "short_description": "Retractable leash in durable, breathable nylon, adjustable, with a comfortable handle for good control of your dog."
+        },
+        "fr": {
+          "description": "La ceinture de traction est faite de nylon durable et respirant pour un port confortable. Elle est réglable pour s’adapter à différentes tailles de ceinture, et la laisse de course peut être ajustée à la longueur idéale. Elle offre un contrôle supérieur sur les mouvements de l’animal tout en préservant sa liberté. Elle est dotée d’attaches et de fermoirs solides en métal résistant. La laisse de course est équipée d’une poignée confortable. La laisse est rétractable, faite de polyester et de plastique ABS, de 5 mètres de long, rouge. Elle pèse 0,3 kg.",
+          "meta_description": "Laisse rétractable pour chien en nylon durable et respirant, de 5 mètres, avec poignée confortable et fermoirs en métal résistant.",
+          "meta_keywords": "laisse rétractable, laisse pour chien, laisse nylon, laisse 5 mètres, accessoire chien",
+          "meta_title": "Laisse rétractable pour chien en nylon, 5 mètres",
+          "name": "Laisse rétractable automatique pour chien en nylon, 5 mètres",
+          "short_description": "Laisse rétractable en nylon durable et respirant, réglable, avec une poignée confortable pour garder l'animal sous contrôle."
+        }
+      },
+      "sku": "doshift-43590"
+    },
+    {
+      "doshift_id": 45166,
+      "locales": {
+        "ar": {
+          "description": "خفيف: مصباح رأس فائق الخفة بتصميم منحني يناسب شكل رأسك أكثر، ومريح عند الارتداء. تصميم بتحكم مزدوج: استشعار ذكي بالموجات وزر تشغيل تقليدي، سهل الاستخدام. مستشعرات الحركة تكتشف حركاتك بحساسية، مع تحكم دون لمس الأزرار. سهل الاستخدام: إضاءة واسعة بضوء ناعم دون مناطق مظلمة. شحن سريع خلال 2.5 ساعة، وسهل الشحن. مؤشر مقاومة الماء IPX4، مع غطاء مطاطي ناعم كامل، والمصباح مصمم ليكون مقاومًا للماء. الهيكل المقاوم للماء يحمي المصباح من الغبار والجليد والثلج والماء، ويمكن استخدامه في الداخل والخارج. مصابيح متعددة الاستخدامات: مصابيح LED القابلة لإعادة الشحن مثالية للبالغين والأطفال، ومناسبة للجري، وتمشية الكلب، والقراءة ليلًا، والصيد، والقنص، والتخييم، والمشي لمسافات طويلة، واستكشاف الكهوف، والتسلق، وحالات الطوارئ، والأنشطة الخارجية، وغيرها.",
+          "meta_description": "مصباح رأس LED قابل لإعادة الشحن عبر USB مع كشف الحركة، وشحن سريع خلال 2.5 ساعة ومقاومة ماء IPX4. للاستخدام الخارجي واليومي.",
+          "meta_keywords": "مصباح رأس, مصباح بكشف الحركة, مصباح USB, مصباح LED قابل لإعادة الشحن, IPX4",
+          "meta_title": "مصباح رأس بكشف الحركة، شحن USB، IPX4",
+          "name": "مصباح رأس بكشف الحركة للاستخدام الخارجي، شحن USB",
+          "short_description": "مصباح رأس فائق الخفة بتصميم منحني يناسب شكل الرأس، مريح عند الارتداء، مع كشف الحركة وشحن USB."
+        },
+        "en": {
+          "description": "Lightweight: ultra-light headlamp, the curved design fits the shape of your head better and is more comfortable to wear. Dual-control design: smart wave induction and a conventional push-button switch, easy to use. The motion sensors detect your movements sensitively, with control without touching the buttons. Easy to use: large-scale flood lighting, soft light with no dark spots. 2.5 hours of fast charging, easy to charge. IPX4 waterproof rating, full soft rubber cover, the headlamp is designed to be waterproof. The waterproof housing protects the lamp from dust, ice, snow and water, and it can be used indoors and outdoors. Multi-purpose headlamps: the rechargeable LED headlamps are perfect for adults and children, ideal for jogging, dog walking, night reading, fishing, hunting, camping, hiking, caving, climbing, emergencies, outdoor leisure and more.",
+          "meta_description": "Rechargeable LED headlamp with USB charging, motion detection, 2.5-hour fast charging and IPX4 waterproofing. For outdoor and everyday use.",
+          "meta_keywords": "headlamp, motion-sensor lamp, USB lamp, rechargeable LED lamp, IPX4",
+          "meta_title": "Motion-Sensor Headlamp, USB Charging, IPX4",
+          "name": "Motion-Sensor Headlamp for Outdoors, USB Charging",
+          "short_description": "Ultra-light headlamp with a curved design that fits the shape of your head, comfortable to wear, with motion detection and USB charging."
+        },
+        "fr": {
+          "description": "Légère : lampe frontale ultra légère, au design incurvé qui s’adapte mieux à la forme de votre tête, et plus confortable à porter. Conception à double commande : induction d’ondes intelligentes et interrupteur à bouton classique, facile à utiliser. Les capteurs de mouvement détectent vos mouvements avec sensibilité, avec un contrôle sans toucher aux boutons. Facile à utiliser : l’éclairage à grande échelle offre une lumière douce sans impasses. Charge rapide de 2,5 heures, facile à charger. Indice d’étanchéité IPX4, couvercle en caoutchouc souple complet, la lampe est conçue pour être imperméable. Le boîtier étanche protège la lampe de la poussière, de la glace, de la neige et de l’eau, et elle peut être utilisée à l’intérieur comme à l’extérieur. Lampes multifonctions : les lampes LED rechargeables sont parfaites pour les adultes et les enfants, idéales pour le jogging, la promenade du chien, la lecture de nuit, la pêche, la chasse, le camping, la randonnée, la spéléologie, l’escalade, les urgences, les loisirs de plein air, et bien plus encore.",
+          "meta_description": "Lampe frontale LED rechargeable par USB avec détection de mouvement, charge rapide de 2,5 heures et étanchéité IPX4. Pour l’extérieur et le quotidien.",
+          "meta_keywords": "lampe frontale, lampe à détection de mouvement, lampe USB, lampe LED rechargeable, IPX4",
+          "meta_title": "Lampe frontale à détection de mouvement, USB, IPX4",
+          "name": "Lampe frontale à détection de mouvement pour extérieur, chargement USB",
+          "short_description": "Lampe frontale ultra légère au design incurvé qui s'adapte à la forme de la tête, confortable à porter, avec détection de mouvement et chargement USB."
+        }
+      },
+      "sku": "doshift-45166"
+    },
+    {
+      "doshift_id": 43563,
+      "locales": {
+        "ar": {
+          "description": "مصباح مكتب LED بدون وميض، مثالي للقراءة الليلية. عنقه مرن ويتعدل حسب الزاوية التي تريدها ليضيء بالضبط حيث تحتاجه. اقتصادي في الطاقة ومتين، يوفر من 6 إلى 8 ساعات من الاستعمال المتواصل بعد شحنة كاملة. مصنوع من مادة ABS، ويزن 0.4 كغ. متوفر بعدة ألوان، واللون المُرسَل يعتمد على التوفر.",
+          "meta_description": "مصباح مكتب LED بدون وميض للقراءة الليلية، بعنق مرن، يعمل من 6 إلى 8 ساعات بعد شحنة كاملة.",
+          "meta_keywords": "مصباح قراءة LED, مصباح مكتب, مصباح للطلاب, قراءة ليلية, مصباح حيوان كرتوني",
+          "meta_title": "مصباح قراءة LED على شكل حيوان كرتوني للطلاب",
+          "name": "مصباح قراءة LED على شكل حيوان كرتوني للطلاب (اللون حسب التوفر)",
+          "short_description": "مصباح مكتب LED بدون وميض، مثالي للقراءة ليلاً."
+        },
+        "en": {
+          "description": "This flicker-free LED desk lamp is ideal for reading at night. Its flexible neck adjusts to the angle you want, so the light falls exactly where you need it. Energy-saving and durable, it gives 6 to 8 hours of continuous use after a full charge. Made from ABS, it weighs 0.4 kg. Available in several colours; the colour supplied depends on availability.",
+          "meta_description": "Flicker-free LED desk lamp for night reading, with a flexible neck and 6 to 8 hours of use after a full charge.",
+          "meta_keywords": "LED reading lamp, desk lamp, student lamp, cartoon animal lamp, night reading",
+          "meta_title": "LED Cartoon Animal Reading Lamp for Students",
+          "name": "LED Cartoon Animal Reading Lamp for Students (Colour as Available)",
+          "short_description": "Flicker-free LED desk lamp, ideal for reading at night."
+        },
+        "fr": {
+          "description": "Cette lampe de bureau LED sans scintillement est idéale pour la lecture nocturne. Son cou flexible s’ajuste à l’angle souhaité pour éclairer exactement là où vous en avez besoin. Économe en énergie et durable, elle offre de 6 à 8 heures d’utilisation continue après une charge complète. Fabriquée en ABS, elle pèse 0,4 kg. Disponible en plusieurs couleurs, la couleur livrée dépend des disponibilités.",
+          "meta_description": "Lampe de bureau LED sans scintillement pour la lecture nocturne, cou flexible, 6 à 8 heures d’autonomie après une charge complète.",
+          "meta_keywords": "lampe de lecture LED, lampe de bureau, lampe étudiant, lampe animaux, lecture nocturne",
+          "meta_title": "Lampe de lecture LED animaux de bande dessinée pour étudiants",
+          "name": "Lampe de lecture LED animaux de bande dessinée pour étudiants (couleur selon disponibilité)",
+          "short_description": "Lampe de bureau LED sans scintillement, idéale pour lire le soir."
+        }
+      },
+      "sku": "doshift-43563"
+    },
+    {
+      "doshift_id": 43555,
+      "locales": {
+        "ar": {
+          "description": "هذه الأغطية مصممة لمنع الأطفال من الوصول إلى المقابس الكهربائية. مصنوعة من بلاستيك عالي الجودة، مقاوم للصدمات والتآكل. تُركَّب بسهولة وبدون جهد في جميع المقابس القياسية، وتصميمها الخفي يندمج بتناسق مع ديكور منزلك. متوافقة مع معظم المقابس الكهربائية المنزلية، ويمكن للبالغين إزالتها بسهولة بدون أدوات. لونها أبيض، مصنوعة من البلاستيك، ووزنها 0.3 كغ. المجموعة تضم 4 أغطية.",
+          "meta_description": "أغطية مقابس بيضاء من بلاستيك مقاوم، سهلة التركيب والإزالة من طرف البالغين، لحماية الأطفال من المقابس الكهربائية.",
+          "meta_keywords": "غطاء مقبس, حماية الأطفال, مقبس كهربائي, أمان المنزل, مجموعة 4",
+          "meta_title": "مجموعة 4 أغطية حماية للمقابس الكهربائية للأطفال",
+          "name": "مجموعة من 4 أغطية حماية للمقابس الكهربائية للأطفال",
+          "short_description": "أغطية مقابس كهربائية مصممة لمنع الأطفال من الوصول إلى المقابس الكهربائية."
+        },
+        "en": {
+          "description": "These outlet covers are designed to keep children from reaching electrical sockets. Made from high-quality plastic, they are shock- and wear-resistant. They fit easily and effortlessly into all standard sockets, and their discreet design blends harmoniously with your home décor. Compatible with most domestic electrical sockets, they can be easily removed by adults without tools. White in colour, made of plastic, weight 0.3 kg. Set of 4 covers.",
+          "meta_description": "White plastic outlet covers, shock-resistant and easy to fit and remove by adults, to keep children safe from electrical sockets.",
+          "meta_keywords": "outlet cover, child safety, electrical socket, socket protection, set of 4",
+          "meta_title": "Set of 4 Child-Safe Electrical Outlet Covers",
+          "name": "Set of 4 Child-Safe Electrical Outlet Covers",
+          "short_description": "Outlet covers designed to keep children away from electrical sockets."
+        },
+        "fr": {
+          "description": "Ces cache-prises sont conçus pour empêcher les enfants d’accéder aux prises électriques. Fabriqués en plastique de haute qualité, ils résistent aux chocs et à l’usure. Ils s’installent facilement et sans effort dans toutes les prises standard, et leur design discret s’intègre harmonieusement à votre intérieur. Compatibles avec la plupart des prises électriques domestiques, ils peuvent être facilement retirés par les adultes sans outils. Couleur blanche, en plastique, poids de 0,3 kg. Lot de 4 cache-prises.",
+          "meta_description": "Cache-prises blancs en plastique résistant, faciles à installer et à retirer par les adultes, pour sécuriser les prises électriques.",
+          "meta_keywords": "cache-prise, sécurité enfant, prise électrique, protection prise, lot de 4",
+          "meta_title": "Ensemble de 4 cache-prises de sécurité pour enfants",
+          "name": "Ensemble de 4 cache-prises de sécurité pour enfants",
+          "short_description": "Cache-prises conçus pour empêcher les enfants d’accéder aux prises électriques."
+        }
+      },
+      "sku": "doshift-43555"
+    },
+    {
+      "doshift_id": 43540,
+      "locales": {
+        "ar": {
+          "description": "هذا القلم المبتكر بقاعدة الشفط هو قلم حبر جاف أزرق بطول 14.5 سم. مزود بقاعدة شفط مدمجة لتثبيت قوي على مختلف الأسطح. مصنوع من البلاستيك ويزن 0.3 كغ. يُباع منفرداً، قلم واحد فقط. حبره أزرق وسلس، لكتابة واضحة ومقروءة. القلم مريح وسهل الإمساك به.",
+          "meta_description": "قلم حبر جاف أزرق بطول 14.5 سم مع قاعدة شفط مدمجة، حبر أزرق سلس ومسكة مريحة.",
+          "meta_keywords": "قلم شفط, قلم حبر أزرق, قلم مبتكر, قلم جاف, قلم 14.5 سم",
+          "meta_title": "قلم مبتكر بقاعدة شفط وحبر أزرق",
+          "name": "قلم مبتكر بقاعدة شفط وحبر أزرق (اللون حسب التوفر)",
+          "short_description": "قلم حبر جاف أزرق بطول 14.5 سم مع قاعدة شفط مدمجة لتثبيت قوي."
+        },
+        "en": {
+          "description": "This creative suction cup pen is a blue ballpoint pen, 14.5 cm long. It has a built-in suction cup for a firm hold on different surfaces. Made of plastic, it weighs 0.3 kg. Sold singly, with one pen. The ink is blue and smooth, for clear, legible writing. The pen is ergonomic and comfortable to hold.",
+          "meta_description": "Blue ballpoint pen, 14.5 cm long, with a built-in suction cup, smooth blue ink and an ergonomic grip.",
+          "meta_keywords": "suction cup pen, blue ballpoint pen, creative pen, blue ink pen, 14.5 cm pen",
+          "meta_title": "Creative Suction Cup Pen with Blue Ink",
+          "name": "Creative Suction Cup Pen with Blue Ink (Colour as Available)",
+          "short_description": "Blue ballpoint pen, 14.5 cm long, with a built-in suction cup for a firm hold."
+        },
+        "fr": {
+          "description": "Ce stylo créatif à ventouse est un stylo à bille bleu de 14,5 cm de long. Il est doté d’une ventouse intégrée pour une fixation solide sur différentes surfaces. Composé de plastique, il pèse 0,3 kg. Il est vendu à l’unité, avec un seul stylo. L’encre est bleue et fluide, pour une écriture nette et lisible. Le stylo est ergonomique et confortable à tenir.",
+          "meta_description": "Stylo à bille bleu de 14,5 cm avec ventouse intégrée, encre bleue fluide et prise ergonomique.",
+          "meta_keywords": "stylo à ventouse, stylo bille bleu, stylo créatif, encre bleue, stylo 14,5 cm",
+          "meta_title": "Stylo à ventouse créatif à encre bleue",
+          "name": "Stylo à ventouse créatif à encre bleue (couleur selon disponibilité)",
+          "short_description": "Stylo à bille bleu de 14,5 cm avec ventouse intégrée pour une fixation solide."
+        }
+      },
+      "sku": "doshift-43540"
+    },
+    {
+      "doshift_id": 45109,
+      "locales": {
+        "ar": {
+          "description": "هذه الحقيبة الحرارية العازلة هي الحل المثالي لنقل وجباتك مع الحفاظ على حرارتها. مصنوعة من قماش أوكسفورد مقاوم للماء وعالي الجودة، توفر عزلاً حرارياً ممتازاً، وهي مقاومة وخفيفة وسهلة العناية. بسعة حوالي 6 لترات، تحافظ على طعامك بارداً حتى 8 ساعات أو ساخناً حتى 4 ساعات، ما يجعلها مثالية للعمل والمدرسة والنزهات والسفر والخرجات اليومية. تصميمها المدمج والمقاوم للماء يحمي وجباتك بفعالية من الرطوبة والرشات. أبعادها: 19 × 23 سم. سهلة التنظيف ولا تتجعّد.",
+          "meta_description": "حقيبة حرارية من قماش أوكسفورد مقاوم للماء، سعة 6 لترات: تحافظ على البرودة حتى 8 ساعات أو الحرارة حتى 4 ساعات.",
+          "meta_keywords": "حقيبة حرارية, حقيبة تبريد, حقيبة غداء, حقيبة عازلة, حقيبة طعام",
+          "meta_title": "حقيبة حرارية عازلة 6 لتر (19 × 23 سم) – حقيبة غداء",
+          "name": "حقيبة حرارية عازلة مقاومة للماء – حقيبة تبريد محمولة 6 لتر (19 × 23 سم) – حقيبة غداء عملية",
+          "short_description": "حقيبة حرارية مثالية لنقل وجباتك مع الحفاظ على حرارتها."
+        },
+        "en": {
+          "description": "This thermal insulated bag is the ideal solution for carrying your meals while keeping their temperature. Made from high-quality waterproof Oxford fabric, it provides excellent thermal insulation while staying strong, lightweight and easy to look after. With a capacity of about 6 litres, it keeps food cool for up to 8 hours or warm for up to 4 hours — perfect for work, school, picnics, travel or everyday outings. Its compact, waterproof design protects your meals effectively against moisture and splashes. Dimensions: 19 × 23 cm. Easy to clean and crease-resistant.",
+          "meta_description": "Waterproof Oxford fabric insulated bag, 6 litres: keeps food cool for up to 8 hours or warm for up to 4 hours.",
+          "meta_keywords": "insulated bag, portable cooler, lunch bag, thermal bag, food bag",
+          "meta_title": "Waterproof Thermal Insulated Bag 6L (19 × 23 cm) – Lunch Bag",
+          "name": "Waterproof Thermal Insulated Bag – Portable 6L Cooler (19 × 23 cm) – Practical Lunch Bag",
+          "short_description": "Thermal insulated bag, ideal for carrying your meals while keeping their temperature."
+        },
+        "fr": {
+          "description": "Ce sac isotherme est la solution idéale pour transporter vos repas tout en conservant leur température. Fabriqué en tissu Oxford imperméable de haute qualité, il assure une excellente isolation thermique tout en étant résistant, léger et facile à entretenir. D’une capacité d’environ 6 litres, il garde vos aliments au frais jusqu’à 8 heures ou au chaud jusqu’à 4 heures : parfait pour le travail, l’école, les pique-niques, les voyages ou les sorties quotidiennes. Son design compact et étanche protège efficacement vos repas contre l’humidité et les éclaboussures. Dimensions : 19 × 23 cm. Facile à nettoyer, il ne se froisse pas et s’entretient sans effort.",
+          "meta_description": "Sac isotherme en tissu Oxford imperméable, 6 litres : garde au frais jusqu’à 8 h ou au chaud jusqu’à 4 h.",
+          "meta_keywords": "sac isotherme, glacière portable, sac à déjeuner, sac thermique, lunch bag",
+          "meta_title": "Sac isotherme étanche 6 L (19 × 23 cm) – sac à déjeuner",
+          "name": "Sac isotherme étanche – glacière portable 6 L (19 × 23 cm) – sac à déjeuner pratique",
+          "short_description": "Sac isotherme idéal pour transporter vos repas en gardant leur température."
+        }
+      },
+      "sku": "doshift-45109"
+    },
+    {
+      "doshift_id": 45098,
+      "locales": {
+        "ar": {
+          "description": "نظّف وقشّر ودلّك بشرتك بكل سهولة مع فرشاة الاستحمام الظهرية المصنوعة من السيليكون بمقاس 60 × 11.5 سم، المصممة للوصول بسهولة إلى الظهر والكتفين والرقبة. بفضل مقابضها المدمجة، توفر قبضة مريحة واستعمالاً عملياً تحت الدش أو في الحمام. متوفرة بالوردي والأزرق، وهي مزودة بسطح مزدوج الملمس يساعد على تنظيف البشرة بفعالية مع تدليك لطيف وممتع. مادة السيليكون مرنة ومقاومة وصحية، سهلة الشطف وتجف بسرعة بعد الاستعمال. مقاسها 60 × 11.5 سم يغطي منطقة واسعة من الجسم لتنظيف يومي أكثر عملية. إكسسوار مثالي لاستكمال روتين الاستحمام والحصول على بشرة نظيفة وناعمة ومنتعشة.",
+          "meta_description": "فرشاة استحمام ظهرية من السيليكون بسطح مزدوج الملمس ومقابض، لتنظيف الظهر وتدليكه تحت الدش.",
+          "meta_keywords": "فرشاة استحمام, فرشاة ظهر, فرشاة سيليكون, تقشير البشرة, إكسسوار حمام",
+          "meta_title": "فرشاة استحمام ظهر من السيليكون 60 × 11.5 سم – وردي / أزرق",
+          "name": "فرشاة استحمام ظهر من السيليكون 60 × 11.5 سم – وردي / أزرق",
+          "short_description": "فرشاة استحمام من السيليكون لتنظيف الظهر وتقشيره وتدليكه بكل سهولة."
+        },
+        "en": {
+          "description": "Clean, exfoliate and massage your skin with ease using this silicone back bath brush, 60 x 11.5 cm, designed to reach your back, shoulders and neck easily. With its built-in handles, it offers a comfortable grip and practical use in the shower or bath. Available in pink and blue, it has a double texture that helps clean the skin effectively while giving a gentle, pleasant massage. Its silicone material is soft, hard-wearing, hygienic, easy to rinse and quick to dry after use. At 60 x 11.5 cm, it covers a wide area of the body for more practical daily cleaning. An ideal accessory to complete your bath routine and leave skin clean, soft and refreshed.",
+          "meta_description": "Silicone back bath brush with double texture and handles, to clean and massage your back in the shower.",
+          "meta_keywords": "bath brush, back brush, silicone brush, exfoliating brush, bath accessory",
+          "meta_title": "Silicone Back Bath Brush 60 x 11.5 cm – Pink / Blue",
+          "name": "Silicone Back Bath Brush 60 x 11.5 cm – Pink / Blue",
+          "short_description": "Silicone bath brush to clean, exfoliate and massage your back with ease."
+        },
+        "fr": {
+          "description": "Nettoyez, exfoliez et massez votre peau en toute simplicité avec cette brosse de bain dorsale en silicone de 60 x 11,5 cm, conçue pour atteindre facilement le dos, les épaules et la nuque. Grâce à ses poignées intégrées, elle offre une prise en main confortable et une utilisation pratique sous la douche ou dans le bain. Disponible en rose et bleu, elle est dotée d’une double texture qui aide à nettoyer efficacement la peau tout en procurant un massage doux et agréable. Sa matière en silicone est souple, résistante, hygiénique, facile à rincer et sèche rapidement après usage. Son format de 60 x 11,5 cm couvre une large zone du corps pour un nettoyage plus pratique au quotidien. Un accessoire idéal pour compléter votre routine de bain et laisser la peau propre, douce et rafraîchie.",
+          "meta_description": "Brosse de bain dorsale en silicone, double texture, avec poignées, pour nettoyer et masser le dos sous la douche.",
+          "meta_keywords": "brosse de bain, brosse dorsale, brosse silicone, exfoliation, accessoire bain",
+          "meta_title": "Brosse de bain dorsale en silicone 60 x 11,5 cm – Rose / Bleu",
+          "name": "Brosse de bain dorsale en silicone 60 x 11,5 cm – Rose / Bleu",
+          "short_description": "Brosse de bain en silicone pour nettoyer, exfolier et masser le dos en toute simplicité."
+        }
+      },
+      "sku": "doshift-45098"
+    },
+    {
+      "doshift_id": 43501,
+      "locales": {
+        "ar": {
+          "description": "علبة تخزين البيض هذه من طابقين توفر المساحة في مطبخك. سهلة التركيب والتنظيف، ويمكن أن تتسع من 11 إلى 15 بيضة. مصنوعة من مادة غذائية متينة، وتناسب جميع أنواع الثلاجات. مثالية للحفاظ على بيضك مرتباً وفي متناول يدك.",
+          "meta_description": "علبة تخزين بيض من طابقين، قابلة للفك وسهلة التركيب، تتسع من 11 إلى 15 بيضة.",
+          "meta_keywords": "علبة بيض, تخزين البيض, علبة مطبخ, تخزين الثلاجة, طابقان",
+          "meta_title": "علبة تخزين البيض – طابقان – 11 إلى 15 بيضة",
+          "name": "علبة تخزين البيض – طابقان – قابلة للفك – سهلة التركيب – للمطبخ",
+          "short_description": "علبة تخزين بيض من طابقين توفر المساحة في مطبخك."
+        },
+        "en": {
+          "description": "This 2-tier egg storage box makes the most of the space in your kitchen. Easy to install and clean, it can hold from 11 to 15 eggs. Made from durable food-grade material, it fits all types of refrigerators. Ideal for keeping your eggs tidy and within easy reach.",
+          "meta_description": "2-tier removable egg storage box, easy to install, holding from 11 to 15 eggs.",
+          "meta_keywords": "egg storage box, egg holder, kitchen storage, fridge storage, 2 tier",
+          "meta_title": "Egg Storage Box – 2 Tiers – Holds 11 to 15 Eggs",
+          "name": "Egg Storage Box – 2 Tiers – Removable – Easy to Install – Kitchen",
+          "short_description": "2-tier egg storage box that makes the most of the space in your kitchen."
+        },
+        "fr": {
+          "description": "Cette boîte de rangement d’œufs à 2 étages optimise l’espace dans votre cuisine. Facile à installer et à nettoyer, elle peut contenir de 11 à 15 œufs. Fabriquée en matériau alimentaire durable, elle s’adapte à tous types de réfrigérateurs. Idéale pour garder vos œufs en ordre et à portée de main.",
+          "meta_description": "Boîte de rangement d’œufs à 2 étages, amovible et facile à installer, pour 11 à 15 œufs.",
+          "meta_keywords": "boîte à œufs, rangement œufs, boîte cuisine, rangement frigo, 2 étages",
+          "meta_title": "Boîte de rangement d’œufs – 2 étages – 11 à 15 œufs",
+          "name": "Boîte de rangement d’œufs – 2 étages – amovible – facile à installer – cuisine",
+          "short_description": "Boîte de rangement d’œufs à 2 étages qui optimise l’espace dans votre cuisine."
+        }
+      },
+      "sku": "doshift-43501"
+    },
+    {
+      "doshift_id": 43493,
+      "locales": {
+        "ar": {
+          "description": "عصابة المكياج هذه مثالية لتثبيت شعرك أثناء تنظيف الوجه أو الاستحمام أو وضع المكياج. قابلة للتعديل بفضل شريط لاصق، وتناسب الاستعمال الشخصي والمهني في مراكز التجميل. إكسسوار عملي لجميع النساء.",
+          "meta_description": "عصابة مكياج قابلة للتعديل لتثبيت الشعر أثناء تنظيف الوجه أو الاستحمام أو وضع المكياج.",
+          "meta_keywords": "عصابة مكياج, عمامة قابلة للتعديل, إكسسوار تجميل, عصابة شعر, العناية بالوجه",
+          "meta_title": "عصابة مكياج – عمامة قابلة للتعديل – لتثبيت الشعر",
+          "name": "عصابة مكياج – عمامة قابلة للتعديل – لتثبيت الشعر – إكسسوار تجميل للنساء",
+          "short_description": "عصابة مكياج مثالية لتثبيت شعرك أثناء تنظيف الوجه أو الاستحمام أو وضع المكياج."
+        },
+        "en": {
+          "description": "This makeup headband is ideal for keeping your hair in place while cleansing your face, showering or applying makeup. Adjustable with a hook-and-loop strap, it suits both personal use and professional use in spas. A practical accessory for all women.",
+          "meta_description": "Adjustable makeup headband to keep hair in place while cleansing your face, showering or applying makeup.",
+          "meta_keywords": "makeup headband, adjustable turban, beauty accessory, hair band, face care",
+          "meta_title": "Makeup Headband – Adjustable Turban – Keeps Hair in Place",
+          "name": "Makeup Headband – Adjustable Turban – Keeps Hair in Place – Women's Beauty Accessory",
+          "short_description": "Makeup headband, ideal for keeping your hair in place while cleansing your face, showering or applying makeup."
+        },
+        "fr": {
+          "description": "Ce bandeau de maquillage est idéal pour maintenir vos cheveux en place lors du nettoyage du visage, de la douche ou du maquillage. Réglable grâce à un ruban magique, il convient aussi bien pour un usage personnel que professionnel dans les spas. Un accessoire pratique pour toutes les femmes.",
+          "meta_description": "Bandeau de maquillage ajustable pour maintenir les cheveux pendant le soin du visage, la douche ou le maquillage.",
+          "meta_keywords": "bandeau maquillage, turban ajustable, accessoire beauté, bandeau cheveux, soin visage",
+          "meta_title": "Bandeau de maquillage – turban ajustable – maintien des cheveux",
+          "name": "Bandeau de maquillage – turban ajustable – maintien des cheveux – accessoire de beauté femme",
+          "short_description": "Bandeau de maquillage idéal pour maintenir vos cheveux en place pendant le soin du visage, la douche ou le maquillage."
+        }
+      },
+      "sku": "doshift-43493"
+    },
+    {
+      "doshift_id": 43485,
+      "locales": {
+        "ar": {
+          "description": "عملية وخفيفة وسهلة الحمل، هذه العصا-الكرسي القابلة للطي 2 في 1 مصممة لتوفير دعم أثناء المشي ومقعد إضافي في أي وقت. مثالية للانتظار في الطوابير والخرجات والسفر والفعاليات الخارجية، وتتحول بسرعة إلى كرسي صغير ثابت ومريح. هيكلها المعدني المتين يضمن صلابة جيدة في الاستعمال اليومي، بينما يوفر مقعدها المبطن راحة أفضل. المقبض المريح يسهل الإمساك بها، وأطرافها المضادة للانزلاق توفر ثباتاً أكبر على مختلف الأسطح. صغيرة الحجم عند طيها، تُخزَّن وتُحمَل بسهولة. إكسسوار ذكي يجمع بين التنقل والراحة والعملية في الحياة اليومية.",
+          "meta_description": "عصا-كرسي قابلة للطي 2 في 1، خفيفة وصغيرة الحجم، بمقعد مبطن وأطراف مضادة للانزلاق.",
+          "meta_keywords": "عصا كرسي, عصا قابلة للطي, كرسي محمول, دعم المشي, عصا 2 في 1",
+          "meta_title": "عصا-كرسي قابلة للطي 2 في 1 – دعم للمشي وكرسي محمول",
+          "name": "عصا-كرسي قابلة للطي 2 في 1 – دعم للمشي وكرسي محمول",
+          "short_description": "عصا-كرسي قابلة للطي 2 في 1، عملية وخفيفة، لدعم المشي ومقعد إضافي في أي وقت."
+        },
+        "en": {
+          "description": "Practical, lightweight and easy to carry, this folding cane seat 2 in 1 is designed to give walking support as well as a spare seat at any moment. Ideal for queues, outings, travel or outdoor events, it quickly turns into a small, stable and comfortable seat. Its sturdy metal frame gives good everyday strength, while its padded seat offers better comfort in use. The ergonomic handle makes it easy to hold, and the non-slip tips give more stability on different surfaces. Compact when folded, it stores and carries easily. A clever accessory combining mobility, comfort and practicality in everyday life.",
+          "meta_description": "Lightweight, compact folding cane seat 2 in 1, with a padded seat and non-slip tips.",
+          "meta_keywords": "cane seat, folding cane, portable seat, walking support, cane 2 in 1",
+          "meta_title": "Folding Cane Seat 2 in 1 – Walking Support and Portable Seat",
+          "name": "Folding Cane Seat 2 in 1 – Walking Support and Portable Seat",
+          "short_description": "Practical, lightweight folding cane seat 2 in 1, for walking support and a spare seat at any time."
+        },
+        "fr": {
+          "description": "Pratique, légère et facile à transporter, cette canne-siège pliante 2 en 1 est conçue pour offrir un soutien à la marche ainsi qu’une assise d’appoint à tout moment. Idéale pour les files d’attente, les sorties, les voyages ou les événements d’extérieur, elle se transforme rapidement en petit siège stable et confortable. Sa structure en métal robuste assure une bonne solidité au quotidien, tandis que l’assise rembourrée offre un meilleur confort d’utilisation. La poignée ergonomique facilite la prise en main, et les embouts antidérapants apportent plus de stabilité sur différentes surfaces. Compacte une fois repliée, elle s’utilise partout, se range et se transporte facilement. Un accessoire ingénieux pour allier mobilité, confort et praticité dans la vie de tous les jours.",
+          "meta_description": "Canne-siège pliante 2 en 1, légère et compacte, avec assise rembourrée et embouts antidérapants.",
+          "meta_keywords": "canne-siège, canne pliable, siège portable, appui marche, canne 2 en 1",
+          "meta_title": "Canne-siège pliable 2 en 1 – appui de marche et siège portable",
+          "name": "Canne-siège pliable 2 en 1 – appui de marche et siège portable",
+          "short_description": "Canne-siège pliante 2 en 1, pratique et légère, pour un appui à la marche et une assise d’appoint à tout moment."
+        }
+      },
+      "sku": "doshift-43485"
+    },
+    {
+      "doshift_id": 43475,
+      "locales": {
+        "ar": {
+          "description": "حسّن راحتك اليومية مع هذا الصنبور الدوار بزاوية 360 درجة المزود بفوهة قابلة للتمديد مضادة للرش وفلتر مدمج. مصمم للمطبخ والحمام على حد سواء، يوفر دوراناً سلساً وتدفق ماء متحكماً فيه وحماية فعالة ضد التسرب. بفضل موصله الشامل وتصميمه المتين من الفولاذ المقاوم للصدأ وABS، يُركَّب هذا الرشاش بسهولة على معظم الصنابير ويضمن استعمالاً طويل الأمد، حتى في المناطق ذات الماء العسر. دوران 360° قابل للتعديل، فلتر مضاد للشوائب، وحلقة إحكام مدمجة لحماية 100% ضد التسرب، تركيب بسيط بدون أدوات، تشطيب لامع، اللون أخضر.",
+          "meta_description": "صنبور دوار بزاوية 360 درجة، فوهة قابلة للتمديد مضادة للرش، فلتر مدمج وحماية 100% ضد التسرب.",
+          "meta_keywords": "صنبور دوار, فوهة قابلة للتمديد, مضاد للرش, فلتر صنبور, 360 درجة",
+          "meta_title": "صنبور دوار 360° مع فلتر مضاد للرش – فوهة قابلة للتمديد",
+          "name": "صنبور دوار 360° مع فلتر مضاد للرش – فوهة قابلة للتمديد وقابلة للتعديل",
+          "short_description": "صنبور دوار بزاوية 360 درجة مع فوهة قابلة للتمديد مضادة للرش وفلتر مدمج."
+        },
+        "en": {
+          "description": "Improve your everyday comfort with this 360-degree rotating faucet, fitted with an extendable anti-splash nozzle and a built-in filter. Made for the kitchen as well as the bathroom, it gives smooth rotation, a controlled water flow and effective leak protection. Thanks to its universal connector and sturdy stainless steel and ABS build, this sprayer fits easily onto most taps and lasts, even in hard-water areas. Adjustable 360° rotation, anti-impurity filtration, built-in sealing ring for 100% leak protection, simple tool-free installation, shiny finish, green colour.",
+          "meta_description": "360-degree rotating faucet with an extendable anti-splash nozzle, built-in filter and 100% leak protection.",
+          "meta_keywords": "rotating faucet, extender nozzle, anti-splash, faucet filter, 360 degree",
+          "meta_title": "360° Rotating Faucet with Anti-Splash Filter – Extender Nozzle",
+          "name": "360° Rotating Faucet with Anti-Splash Filter – Adjustable Extender Nozzle",
+          "short_description": "360-degree rotating faucet with an extendable anti-splash nozzle and built-in filter."
+        },
+        "fr": {
+          "description": "Optimisez votre confort au quotidien avec ce robinet rotatif à 360 degrés doté d’une buse extensible anti-éclaboussures et d’un filtre intégré. Conçu pour la cuisine comme pour la salle de bain, il offre une rotation fluide, un débit d’eau maîtrisé et une protection anti-fuite efficace. Grâce à son connecteur universel et à sa conception robuste en acier inoxydable et ABS, ce pulvérisateur s’installe facilement sur la majorité des robinets et garantit une utilisation durable, même en zones d’eau dure. Rotation à 360° réglable, filtration anti-impuretés, joint d’étanchéité intégré pour une protection 100 % anti-fuite, installation simple sans outils, l’entretien est facile, finition brillante, couleur vert.",
+          "meta_description": "Robinet rotatif à 360 degrés, buse extensible anti-éclaboussures, filtre intégré et protection 100 % anti-fuite.",
+          "meta_keywords": "robinet rotatif, buse extensible, anti-éclaboussures, filtre robinet, 360 degrés",
+          "meta_title": "Robinet rotatif 360° avec filtre anti-éclaboussures – buse extensible",
+          "name": "Robinet rotatif 360° avec filtre anti-éclaboussures – buse extensible réglable",
+          "short_description": "Robinet rotatif à 360 degrés doté d’une buse extensible anti-éclaboussures et d’un filtre intégré."
+        }
+      },
+      "sku": "doshift-43475"
+    },
+    {
+      "doshift_id": 43471,
+      "locales": {
+        "ar": {
+          "description": "حضّر ونظّم وقدّم طعامك بسهولة مع هذه الصينية المصنوعة من الفولاذ المقاوم للصدأ، صغيرة وعملية. تصميمها المتين يسمح بالاستعمال اليومي في المطبخ، سواء للتحضير أو التخزين المؤقت أو العرض أو التقديم. سهلة التنظيف، وتوفر سطحاً أملساً وصحياً، مثالية للاستعمال المنزلي أو المهني. أبعادها: 27 × 17 × 6 سم. مقاومة وصحية وقابلة لإعادة الاستعمال.",
+          "meta_description": "صينية طعام من الفولاذ المقاوم للصدأ، 27 × 17 × 6 سم، مقاومة وصحية وسهلة التنظيف.",
+          "meta_keywords": "صينية إينوكس, صينية طعام, فولاذ مقاوم للصدأ, صينية مطبخ, صينية تقديم",
+          "meta_title": "صينية من الفولاذ المقاوم للصدأ 27 × 17 × 6 سم",
+          "name": "صينية من الفولاذ المقاوم للصدأ 27 × 17 × 6 سم",
+          "short_description": "صينية من الفولاذ المقاوم للصدأ صغيرة وعملية لتحضير طعامك وتنظيمه وتقديمه."
+        },
+        "en": {
+          "description": "Prepare, organise and serve your food easily with this compact, practical stainless steel tray. Its hard-wearing build allows daily use in the kitchen, whether for preparation, temporary storage, presentation or serving. Easy to clean, it offers a smooth, hygienic surface, ideal for home or professional use. Dimensions: 27 × 17 × 6 cm. Hard-wearing, hygienic and reusable.",
+          "meta_description": "Stainless steel food tray, 27 × 17 × 6 cm, hard-wearing, hygienic and easy to clean.",
+          "meta_keywords": "stainless steel tray, food tray, steel tray, kitchen tray, serving tray",
+          "meta_title": "Stainless Steel Tray 27 × 17 × 6 cm",
+          "name": "Stainless Steel Tray 27 × 17 × 6 cm",
+          "short_description": "Compact, practical stainless steel tray for preparing, organising and serving your food."
+        },
+        "fr": {
+          "description": "Préparez, organisez et servez vos aliments facilement avec ce bac en acier inoxydable compact et pratique. Sa conception résistante permet une utilisation quotidienne en cuisine, que ce soit pour la préparation, le stockage temporaire, la présentation ou le service. Facile à nettoyer, il offre une surface lisse et hygiénique, idéale pour un usage domestique ou professionnel. Dimensions : 27 × 17 × 6 cm. Résistant, hygiénique et réutilisable.",
+          "meta_description": "Bac alimentaire en acier inoxydable, 27 × 17 × 6 cm, résistant, hygiénique et facile à nettoyer.",
+          "meta_keywords": "bac inox, bac alimentaire, acier inoxydable, bac cuisine, plateau inox",
+          "meta_title": "Bac en acier inoxydable 27 × 17 × 6 cm",
+          "name": "Bac en acier inoxydable 27 × 17 × 6 cm",
+          "short_description": "Bac en acier inoxydable compact et pratique pour préparer, organiser et servir vos aliments."
+        }
+      },
+      "sku": "doshift-43471"
+    },
+    {
+      "doshift_id": 43463,
+      "locales": {
+        "ar": {
+          "description": "قارورة ماء عملية بمؤشرات للوقت مطبوعة على جسمها، تساعدك على تتبع كمية الماء التي تشربها طوال اليوم.\n\nمحكمة الإغلاق بغطاء مانع للتسرب، فلا تقلق من تسرب الماء في حقيبتك.\n\nمزودة بمقبض مريح مدمج يسهل حملها أينما ذهبت.\n\nخفيفة وسهلة الحمل، مثالية للسفر والمشي في الطبيعة والتمارين الرياضية.\n\nمتوفرة بألوان ونقوش مختلفة تضيف لمسة من الأناقة إلى معداتك الرياضية.\n\nمناسبة للياقة البدنية والرياضة والتخييم والمشي والاستعمال اليومي.\n\nمصنوعة من البلاستيك بدون مادة BPA، لتشرب ماء نظيفا بلا مواد كيميائية ضارة.\n\nلونها أسود، ومصنوعة من البلاستيك، ووزنها 0.3 كغ.",
+          "meta_description": "قارورة ماء رياضية بمؤشرات للوقت، محكمة الإغلاق، بمقبض مريح، خفيفة وبدون BPA، مثالية للسفر والتخييم والرياضة.",
+          "meta_keywords": "قارورة رياضية, قارورة ماء, مؤشر وقت, تخييم, رياضة, بدون BPA",
+          "meta_title": "قارورة رياضية بلاستيكية مع مؤشر للوقت | جملة أونلاين",
+          "name": "قارورة رياضية بلاستيكية مع مؤشر للوقت للسفر والتخييم — اللون حسب التوفر",
+          "short_description": "قارورة ماء بمؤشرات للوقت مطبوعة عليها لتتبع استهلاك الماء طوال اليوم."
+        },
+        "en": {
+          "description": "A practical water bottle with time markers printed on the body to help you track how much water you drink throughout the day.\n\nLeak-proof with an airtight cap, so you never have to worry about spills in your bag.\n\nIt has an integrated ergonomic handle that makes it easy to carry wherever you go.\n\nLightweight and easy to carry, perfect for travel, hiking and workouts.\n\nAvailable in different colours and patterns to add a touch of style to your fitness gear.\n\nSuitable for fitness, sport, camping, hiking and everyday use.\n\nMade without BPA, so the water you drink stays free of harmful chemicals.\n\nIt is black, made of plastic, and weighs 0.3 kg.",
+          "meta_description": "Sports water bottle with time markers, leak-proof cap, ergonomic handle, lightweight and BPA-free, ideal for travel, camping and sport.",
+          "meta_keywords": "sports bottle, water bottle, time marker, camping, fitness, BPA-free",
+          "meta_title": "Plastic Sports Bottle with Time Markers | Jemla En Ligne",
+          "name": "Plastic Sports Bottle with Time Markers for Travel and Camping — Colour Subject to Availability",
+          "short_description": "Water bottle with time markers printed on it to track your water intake throughout the day."
+        },
+        "fr": {
+          "description": "Une bouteille d’eau pratique dotée d’indicateurs horaires imprimés sur le corps de la bouteille, pour suivre facilement votre consommation d’eau tout au long de la journée.\n\nElle est étanche grâce à un bouchon hermétique qui évite les fuites dans votre sac.\n\nElle possède une poignée ergonomique intégrée qui facilite son transport partout où vous allez.\n\nLégère et facile à transporter, elle est idéale pour les voyages, les randonnées et les séances d’entraînement.\n\nDisponible en différentes couleurs et motifs, elle ajoute une touche de style à votre équipement de fitness.\n\nElle convient au fitness, au sport, au camping, à la randonnée et à un usage quotidien.\n\nFabriquée sans BPA, elle garantit une eau sans produits chimiques nocifs.\n\nElle est noire, faite de plastique, et elle pèse 0,3 kg.",
+          "meta_description": "Bouteille d’eau de sport avec indicateurs horaires, bouchon hermétique, poignée ergonomique, légère et sans BPA, idéale pour le voyage, le camping et le sport.",
+          "meta_keywords": "bouteille de sport, bouteille d’eau, marqueur horaire, camping, fitness, sans BPA",
+          "meta_title": "Bouteille de sport en plastique avec marqueur horaire | Jemla En Ligne",
+          "name": "Bouteille de sport en plastique avec marqueur horaire pour voyage et camping — couleur selon disponibilité",
+          "short_description": "Bouteille d’eau avec indicateurs horaires imprimés pour suivre votre consommation d’eau tout au long de la journée."
+        }
+      },
+      "sku": "doshift-43463"
+    },
+    {
+      "doshift_id": 43458,
+      "locales": {
+        "ar": {
+          "description": "مفتاح سداسي قابل للتعديل يتكيف بسهولة مع عدة مقاسات من البراغي، ليغنيك عن حمل عدة مفاتيح.\n\nمصنوع من الفولاذ الكربوني عالي الجودة، صلب ومقاوم للتآكل ومتين للاستعمال الطويل.\n\nمقبضه المريح يمنح قبضة مريحة ويسهل الاستعمال.\n\nخفيف ومحمول، يسهل حمله في حقيبة الأدوات.\n\nأداة إصلاح مثالية للمصلحين والورش وغيرهم.\n\nأبعاده 120 مم × 200 مم، ووزنه 0.1 كغ.\n\nمتوفر بالنظام المتري (12، 13، 14، 15، 16، 17، 18، 19، 20 مم) وبالنظام الإمبراطوري (1/2، 9/16، 5/8، 11/16، 3/4 بوصة).\n\nمصنوع من الفولاذ عالي الكربون.",
+          "meta_description": "مفتاح سداسي قابل للتعديل من الفولاذ الكربوني، بمقبض مريح، 120 × 200 مم، للمقاسات المترية والإمبراطورية، مثالي للسباكة والصيانة.",
+          "meta_keywords": "مفتاح قابل للتعديل, مفتاح عالمي, أداة سباكة, فولاذ كربوني, صيانة",
+          "meta_title": "مفتاح قابل للتعديل متعدد الاستخدامات | جملة أونلاين",
+          "name": "مفتاح كبير قابل للتعديل متعدد الاستخدامات — أداة سباكة وصيانة منزلية",
+          "short_description": "مفتاح سداسي قابل للتعديل يتكيف بسهولة مع عدة مقاسات من البراغي."
+        },
+        "en": {
+          "description": "An adjustable hex wrench that easily adapts to several screw sizes, so you do not need to carry many wrenches.\n\nMade from premium carbon steel, it is hard, wear-resistant and durable for long-term use.\n\nThe ergonomic handle offers a comfortable grip and makes it easy to use.\n\nLightweight and portable, it fits easily in a tool bag.\n\nA perfect repair tool for repairers, workshops and more.\n\nIt measures 120 mm x 200 mm and weighs 0.1 kg.\n\nAvailable in metric sizes (12, 13, 14, 15, 16, 17, 18, 19, 20 mm) and imperial sizes (1/2, 9/16, 5/8, 11/16, 3/4 in).\n\nMade from high-carbon steel.",
+          "meta_description": "Adjustable hex wrench in carbon steel with ergonomic handle, 120 x 200 mm, metric and imperial sizes, ideal for plumbing and maintenance.",
+          "meta_keywords": "adjustable wrench, universal wrench, plumbing tool, carbon steel, maintenance",
+          "meta_title": "Large Adjustable Multi-Purpose Universal Wrench | Jemla En Ligne",
+          "name": "Large Adjustable Multi-Purpose Universal Wrench — Plumbing and Household Maintenance Tool, Snap’n Grip",
+          "short_description": "Adjustable hex wrench that easily adapts to several screw sizes."
+        },
+        "fr": {
+          "description": "Une clé hexagonale réglable qui s’adapte facilement à plusieurs tailles de vis, pour ne plus avoir besoin de transporter plusieurs clés.\n\nFabriquée en acier au carbone de première qualité, elle est dure, résistante à l’usure et durable dans le temps.\n\nSa poignée ergonomique offre une prise en main confortable et facilite son utilisation.\n\nLégère et portable, elle se transporte facilement dans un sac à outils.\n\nC’est un outil de réparation parfait pour les réparateurs, les ateliers, et bien plus.\n\nElle mesure 120 mm x 200 mm et pèse 0,1 kg.\n\nElle est disponible en système métrique (12, 13, 14, 15, 16, 17, 18, 19, 20 mm) et en système impérial (1/2, 9/16, 5/8, 11/16, 3/4 po).\n\nElle est fabriquée en acier à haute teneur en carbone.",
+          "meta_description": "Clé hexagonale réglable en acier au carbone, poignée ergonomique, 120 x 200 mm, tailles métriques et impériales, idéale pour la plomberie et l’entretien.",
+          "meta_keywords": "clé réglable, clé universelle, outil plombier, acier au carbone, entretien",
+          "meta_title": "Grande clé réglable multifonction universelle | Jemla En Ligne",
+          "name": "Grande clé réglable multifonction universelle — outil de plomberie et d’entretien, Snap’n Grip",
+          "short_description": "Clé hexagonale réglable qui s’adapte facilement à plusieurs tailles de vis."
+        }
+      },
+      "sku": "doshift-43458"
+    },
+    {
+      "doshift_id": 43442,
+      "locales": {
+        "ar": {
+          "description": "مريلة مقاومة للماء من مادة EVA بتصميم رسوم كرتونية، بلا أكمام وبجيب كبير، مثالية لوجبات الطعام والأنشطة الإبداعية، سهلة التنظيف وتوفر حماية ممتازة ضد تناثر الطعام.\n\nمادة EVA مقاومة للماء لحماية قصوى.\n\nتصميم برسوم كرتونية يجذب انتباه الأطفال.\n\nجيب كبير عملي يلتقط الفتات وتناثر الطعام.\n\nبلا أكمام لمزيد من الراحة وحرية الحركة.\n\nسهلة التنظيف والصيانة، ومقاومة للبقع.",
+          "meta_description": "مريلة أطفال مقاومة للماء من EVA بتصميم كرتوني وجيب كبير، بلا أكمام، سهلة التنظيف، مثالية للأكل واللعب.",
+          "meta_keywords": "مريلة أطفال, مريلة EVA, مريلة بجيب, أكل الأطفال, حماية من البقع",
+          "meta_title": "مريلة أطفال بجيب كبير | جملة أونلاين",
+          "name": "مريلة أطفال بجيب كبير، مثالية لوقت الأكل واللعب — اللون حسب التوفر",
+          "short_description": "مريلة مقاومة للماء من مادة EVA بتصميم رسوم كرتونية، بلا أكمام وبجيب كبير، مثالية للأكل والأنشطة الإبداعية."
+        },
+        "en": {
+          "description": "Waterproof EVA bib with a cartoon design, sleeveless and with a large pocket, ideal for meals and creative activities, easy to clean and offering great protection against splashes.\n\nWaterproof EVA material for maximum protection.\n\nCartoon design to catch children’s attention.\n\nLarge practical pocket to catch crumbs and splashes.\n\nSleeveless for extra comfort and freedom of movement.\n\nEasy to clean and maintain, and stain resistant.",
+          "meta_description": "Waterproof EVA baby bib with cartoon design and large pocket, sleeveless, easy to clean, ideal for meals and play.",
+          "meta_keywords": "baby bib, EVA bib, bib with pocket, baby mealtime, stain resistant",
+          "meta_title": "Baby Bib with Large Pocket | Jemla En Ligne",
+          "name": "Baby Bib with Large Pocket, Ideal for Mealtimes and Play — Colour Subject to Availability",
+          "short_description": "Waterproof EVA bib with a cartoon design, sleeveless and with a large pocket, ideal for meals and creative activities."
+        },
+        "fr": {
+          "description": "Bavoir imperméable en EVA avec un design de dessin animé, sans manches et doté d’une grande poche, idéal pour les repas et les activités créatives, facile à nettoyer et offrant une protection optimale contre les éclaboussures.\n\nMatériau EVA imperméable pour une protection maximale.\n\nDesign avec dessins animés pour attirer l’attention des enfants.\n\nGrande poche pratique pour attraper les miettes et les éclaboussures.\n\nSans manches pour plus de confort et de liberté de mouvement.\n\nFacile à nettoyer et à entretenir, résistant aux taches.",
+          "meta_description": "Bavoir bébé imperméable en EVA avec design de dessin animé et grande poche, sans manches, facile à nettoyer, idéal pour le repas et le jeu.",
+          "meta_keywords": "bavoir bébé, bavoir EVA, bavoir grande poche, repas bébé, résistant aux taches",
+          "meta_title": "Bavoir bébé avec grande poche | Jemla En Ligne",
+          "name": "Bavoir bébé avec grande poche, idéal pour le repas et le jeu — couleur selon disponibilité",
+          "short_description": "Bavoir imperméable en EVA avec un design de dessin animé, sans manches et doté d’une grande poche, idéal pour les repas et les activités créatives."
+        }
+      },
+      "sku": "doshift-43442"
+    },
+    {
+      "doshift_id": 43424,
+      "locales": {
+        "ar": {
+          "description": "طقم رشاش شطاف محمول يمنح تجربة حمام صحية.\n\nالرشاش اليدوي مريح وسهل الاستعمال، ويسمح بتحكم دقيق في تدفق الماء.\n\nمثالي كبديل صحي لورق المرحاض، ويمكن استعماله أيضا لتنظيف الأطفال والحيوانات الأليفة.\n\nتركيبه بسيط وبدون أدوات، ويتصل بمدخل ماء المرحاض.\n\nيشمل الطقم حاملا جداريا وخرطوما مرنا، ويسمح بضبط ضغط الماء.\n\nالرشاش مصنوع من البلاستيك، لونه أبيض، ووزنه 0.3 كغ.",
+          "meta_description": "طقم رشاش شطاف محمول برشاش يدوي مريح، تركيب بسيط بدون أدوات، مع حامل جداري وخرطوم مرن وضبط للضغط.",
+          "meta_keywords": "شطاف محمول, رشاش حمام, رشاش يدوي, نظافة الحمام, تركيب بدون أدوات",
+          "meta_title": "صنبور شطاف محمول، رشاش يدوي للحمام | جملة أونلاين",
+          "name": "صنبور شطاف محمول، رشاش يدوي للحمام — اللون حسب التوفر",
+          "short_description": "طقم رشاش شطاف محمول يمنح تجربة حمام صحية."
+        },
+        "en": {
+          "description": "The portable bidet spray kit offers a hygienic bathroom experience.\n\nThe handheld sprayer is ergonomic and easy to use, allowing precise control of the water flow.\n\nIdeal as a hygienic alternative to toilet paper, it can also be used to clean babies and pets.\n\nInstallation is simple, tool-free, and connects to the toilet water inlet.\n\nThe kit includes a wall mount, a flexible hose, and lets you adjust the water pressure.\n\nThe sprayer is made of plastic, white, and weighs 0.3 kg.",
+          "meta_description": "Portable bidet spray kit with ergonomic handheld sprayer, tool-free installation, wall mount, flexible hose and adjustable pressure.",
+          "meta_keywords": "portable bidet, handheld sprayer, bathroom hygiene, tool-free installation, bidet kit",
+          "meta_title": "Portable Bidet Tap, Handheld Sprayer | Jemla En Ligne",
+          "name": "Portable Bidet Tap, Handheld Sprayer for the Bathroom — Colour Subject to Availability",
+          "short_description": "Portable bidet spray kit for a hygienic bathroom experience."
+        },
+        "fr": {
+          "description": "Le kit de pulvérisation pour bidet portable offre une expérience de salle de bains hygiénique.\n\nLe pulvérisateur à main est ergonomique et facile à utiliser, permettant un contrôle précis du débit d’eau.\n\nIdéal pour une alternative hygiénique au papier toilette, il peut aussi servir à nettoyer les bébés et les animaux domestiques.\n\nL’installation est simple, sans outils, et se connecte à l’arrivée d’eau de la toilette.\n\nLe kit inclut un support mural, un tuyau flexible et permet de régler la pression de l’eau.\n\nLe pulvérisateur est en plastique, blanc, et pèse 0,3 kg.",
+          "meta_description": "Kit de pulvérisation pour bidet portable avec pulvérisateur ergonomique, installation simple sans outils, support mural, tuyau flexible et pression réglable.",
+          "meta_keywords": "bidet portable, pulvérisateur salle de bains, pulvérisateur à main, hygiène, installation sans outils",
+          "meta_title": "Robinet de bidet portable, pulvérisateur à main | Jemla En Ligne",
+          "name": "Robinet de bidet portable, pulvérisateur à main pour salle de bains — couleur selon disponibilité",
+          "short_description": "Le kit de pulvérisation pour bidet portable offre une expérience de salle de bains hygiénique."
+        }
+      },
+      "sku": "doshift-43424"
+    },
+    {
+      "doshift_id": 45008,
+      "locales": {
+        "ar": {
+          "description": "أعيدي الحياة لسكاكين مطبخك مع أداة شحذ صغيرة وفعالة. صممت لاستعادة حدة الشفرات بسرعة، فتمنحك قطعا نظيفا ودقيقا بلا جهد. مقبضها المريح يضمن قبضة مريحة، وقاعدتها المانعة للانزلاق تضمن استعمالا ثابتا وآمنا.\n\nمصنوعة من الفولاذ المقاوم للصدأ المتين، وتوفر متانة ممتازة وأداء ثابتا مع الوقت. خفيفة وصغيرة الحجم، يمكن تخزينها بسهولة أو تعليقها بفضل ثقب التعليق المدمج، مثالية للحفاظ على مطبخ منظم. إكسسوار لا غنى عنه للاستعمال اليومي، للطهاة الهواة والمحترفين على حد سواء.\n\nنوع المنتج: مبراة سكاكين مطبخ. المادة: فولاذ مقاوم للصدأ متين. الاستعمال: شحذ سريع لسكاكين المطبخ. التصميم: صغير وخفيف ومحمول. القبضة: مقبض مريح. الأمان: قاعدة مانعة للانزلاق لثبات مثالي. الأداء: يستعيد حدة الشفرات بسرعة. التخزين: ثقب تعليق مدمج. الصيانة: سهل التنظيف. الاستعمال الموصى به: مطبخ منزلي، استعمال يومي.",
+          "meta_description": "مبراة سكاكين مطبخ من الفولاذ المقاوم للصدأ، شحذ سريع، مقبض مريح، قاعدة مانعة للانزلاق وثقب تعليق، للاستعمال اليومي.",
+          "meta_keywords": "مبراة سكاكين, شحذ سكاكين, فولاذ مقاوم للصدأ, أدوات مطبخ, مبراة محمولة",
+          "meta_title": "مبراة سكاكين مطبخ من الفولاذ المقاوم للصدأ | جملة أونلاين",
+          "name": "مبراة سكاكين مطبخ من الفولاذ المقاوم للصدأ — شحذ سريع وآمن ومحمول",
+          "short_description": "أعيدي الحياة لسكاكين مطبخك مع أداة شحذ صغيرة وفعالة."
+        },
+        "en": {
+          "description": "Give your kitchen knives a second life with this compact and effective sharpening tool. Designed to restore blade sharpness quickly, it delivers clean, precise cuts without effort. Its ergonomic handle ensures a comfortable grip, while its non-slip base guarantees stable and safe use.\n\nMade from sturdy stainless steel, it offers excellent durability and consistent performance over time. Lightweight and compact, it can be easily stored or hung thanks to its integrated hanging hole, ideal for keeping a tidy kitchen. An essential accessory for everyday use, for amateur and experienced cooks alike.\n\nProduct type: kitchen knife sharpener. Material: durable stainless steel. Use: fast sharpening of kitchen knives. Design: compact, lightweight and portable. Grip: comfortable ergonomic handle. Safety: non-slip base for optimal stability. Performance: quickly restores blade sharpness. Storage: integrated hanging hole. Maintenance: easy to clean. Recommended use: home kitchen, everyday use.",
+          "meta_description": "Stainless steel kitchen knife sharpener, fast sharpening, ergonomic handle, non-slip base and hanging hole, for everyday use.",
+          "meta_keywords": "knife sharpener, kitchen sharpener, stainless steel, kitchen tools, portable sharpener",
+          "meta_title": "Stainless Steel Kitchen Knife Sharpener | Jemla En Ligne",
+          "name": "Stainless Steel Kitchen Knife Sharpener — Fast, Safe and Portable Sharpening",
+          "short_description": "Give your kitchen knives a second life with this compact and effective sharpening tool."
+        },
+        "fr": {
+          "description": "Redonnez une seconde vie à vos couteaux de cuisine grâce à cet outil d’affûtage compact et efficace. Conçu pour restaurer rapidement le tranchant des lames, cet aiguiseur permet d’obtenir des coupes nettes et précises sans effort. Sa poignée ergonomique assure une prise en main confortable, tandis que sa base antidérapante garantit une utilisation stable et sécurisée.\n\nFabriqué en acier inoxydable robuste, il offre une excellente durabilité et des performances constantes dans le temps. Léger et peu encombrant, il peut être facilement rangé ou suspendu grâce à son trou d’accroche intégré, idéal pour garder une cuisine organisée. Un accessoire indispensable pour un usage quotidien, aussi bien pour les cuisiniers amateurs que confirmés.\n\nType de produit : aiguiseur de couteaux de cuisine. Matériau : acier inoxydable résistant. Utilisation : affûtage rapide des couteaux de cuisine. Design : compact, léger et portable. Prise en main : poignée ergonomique confortable. Sécurité : base antidérapante pour une stabilité optimale. Performance : restaure rapidement le tranchant des lames. Rangement : trou de suspension intégré. Entretien : facile à nettoyer. Usage recommandé : cuisine domestique, usage quotidien.",
+          "meta_description": "Aiguiseur de couteaux de cuisine en acier inoxydable, affûtage rapide, poignée ergonomique, base antidérapante et trou de suspension, pour un usage quotidien.",
+          "meta_keywords": "aiguiseur de couteaux, affûtage, acier inoxydable, ustensiles de cuisine, aiguiseur portable",
+          "meta_title": "Aiguiseur de couteaux de cuisine en acier inoxydable | Jemla En Ligne",
+          "name": "Aiguiseur de couteaux de cuisine en acier inoxydable — affûtage rapide, sécurisé et portable",
+          "short_description": "Redonnez une seconde vie à vos couteaux de cuisine grâce à cet outil d’affûtage compact et efficace."
+        }
+      },
+      "sku": "doshift-45008"
+    },
+    {
+      "doshift_id": 45005,
+      "locales": {
+        "ar": {
+          "description": "اكتشف الحل الأمثل للتنظيف مع مجموعة من 3 فرش متعددة الوظائف. صممت لتلبية كل احتياجات التنظيف، وهي الرفيق المثالي للحفاظ على مساحتك نظيفة بلا جهد. تضم المجموعة ثلاث فرش متخصصة، لكل منها وظيفة خاصة تستهدف أسطحا ومناطق مختلفة.\n\nالفرشاة الأولى بشعيرات ناعمة لكن فعالة، مثالية للأسطح الحساسة مثل الزجاج والشاشات والأغراض الهشة، فتنظف بعمق دون خطر الخدش أو التلف.\n\nالفرشاة الثانية بشعيرات أقوى، مثالية لمهام التنظيف الأصعب. مناطق مثل حواف حوض الاستحمام وبلاط المطبخ والمناطق كثيرة الاستعمال تستفيد من عملها القوي الذي يزيل الأوساخ العالقة بسهولة.\n\nالفرشاة الثالثة برأس دوار بزاوية 360 درجة، مصممة خصيصا للوصول إلى الأماكن صعبة الوصول. المساحات الضيقة مثل الزوايا وفواصل البلاط والمنحنيات المعقدة لن تكون تحديا بعد الآن.\n\nكل فرشاة مصنوعة من مواد عالية الجودة لضمان متانة طويلة. الشعيرات المقاومة مثبتة بإحكام في قاعدتها، مما يضمن أداء ثابتا حتى بعد استعمالات عديدة. كما أن المقابض المريحة تمنح قبضة مريحة وتقلل التعب أثناء جلسات التنظيف الطويلة.",
+          "meta_description": "مجموعة من 3 فرش تنظيف متخصصة: شعيرات ناعمة للأسطح الحساسة، وشعيرات قوية للأوساخ العالقة، ورأس دوار 360 درجة للأماكن الضيقة.",
+          "meta_keywords": "فرش تنظيف, مجموعة فرش, تنظيف المنزل, رأس دوار, فرشاة متعددة الاستخدامات",
+          "meta_title": "مجموعة من 3 فرش تنظيف متعددة الاستخدامات | جملة أونلاين",
+          "name": "مجموعة من 3 فرش تنظيف متعددة الاستخدامات — اللون حسب التوفر",
+          "short_description": "اكتشف الحل الأمثل للتنظيف مع مجموعة من 3 فرش متعددة الوظائف."
+        },
+        "en": {
+          "description": "Discover the ultimate cleaning solution with this set of 3 multi-purpose brushes. Designed to meet all your cleaning needs, these brushes are the perfect companions to keep your space spotless without effort. Each set includes three specialised brushes, each with its own unique function to target different surfaces and areas.\n\nThe first brush, with soft yet effective bristles, is ideal for delicate surfaces such as glass, screens or fragile objects, so you can clean deeply without fear of scratching or damage.\n\nThe second brush has firmer bristles, perfect for tougher cleaning jobs. Areas such as bathtub edges, kitchen tiles and high-traffic zones benefit from its vigorous action, removing ingrained dirt with ease.\n\nFinally, the third brush has a 360-degree pivoting head, specially designed to reach hard-to-access places. Tight spaces such as narrow corners, tile joints and complex contours are no longer a challenge.\n\nEach brush is made from high-quality materials to ensure long-term durability. The tough bristles are firmly fixed to their base, guaranteeing consistent performance even after many uses. The ergonomic handles also offer a comfortable grip, reducing fatigue during long cleaning sessions.",
+          "meta_description": "Set of 3 specialised cleaning brushes: soft bristles for delicate surfaces, firm bristles for stubborn dirt, and a 360-degree pivoting head for tight spaces.",
+          "meta_keywords": "cleaning brushes, brush set, home cleaning, pivoting head, multi-purpose brush",
+          "meta_title": "Set of 3 Versatile Cleaning Brushes | Jemla En Ligne",
+          "name": "Set of 3 Versatile Cleaning Brushes — Colour Subject to Availability",
+          "short_description": "Discover the ultimate cleaning solution with this set of 3 multi-purpose brushes."
+        },
+        "fr": {
+          "description": "Découvrez l’ultime solution de nettoyage avec cet ensemble de 3 brosses multifonctionnelles. Conçues pour répondre à tous vos besoins de nettoyage, ces brosses sont les compagnes parfaites pour garder votre espace impeccable sans effort. Chaque ensemble comprend trois brosses spécialisées, chacune ayant sa propre fonction unique pour cibler différentes surfaces et zones.\n\nLa première brosse, dotée de poils doux mais efficaces, est idéale pour les surfaces délicates comme les vitres, les écrans ou les objets fragiles. Vous pourrez nettoyer en profondeur sans craindre de rayer ou d’endommager.\n\nLa deuxième brosse présente une conception à poils plus fermes, parfaite pour les tâches de nettoyage plus robustes. Des zones comme les rebords de baignoire, les carrelages de cuisine et les zones à fort trafic bénéficieront de son action vigoureuse, qui élimine la saleté incrustée avec facilité.\n\nEnfin, la troisième brosse est équipée d’une tête pivotante à 360 degrés, spécialement conçue pour accéder aux endroits difficiles d’accès. Les espaces restreints tels que les coins étroits, les joints de carrelage et les contours complexes ne seront plus un défi.\n\nChacune de ces brosses est conçue avec des matériaux de haute qualité pour assurer leur durabilité à long terme. Les poils résistants sont fixés solidement à leur base, garantissant une performance constante même après de multiples utilisations. De plus, les poignées ergonomiques offrent une prise en main confortable, réduisant la fatigue lors des sessions de nettoyage prolongées.",
+          "meta_description": "Ensemble de 3 brosses de nettoyage spécialisées : poils doux pour les surfaces délicates, poils fermes pour la saleté incrustée, tête pivotante à 360 degrés pour les endroits difficiles.",
+          "meta_keywords": "brosses de nettoyage, ensemble de brosses, nettoyage maison, tête pivotante, brosse polyvalente",
+          "meta_title": "Ensemble de 3 brosses de nettoyage polyvalentes | Jemla En Ligne",
+          "name": "Ensemble de 3 brosses de nettoyage polyvalentes — couleur selon disponibilité",
+          "short_description": "Découvrez l’ultime solution de nettoyage avec cet ensemble de 3 brosses multifonctionnelles."
+        }
+      },
+      "sku": "doshift-45005"
+    },
+    {
+      "doshift_id": 43379,
+      "locales": {
+        "ar": {
+          "description": "شفرة حلاق تستعمل للحلاقة وقص الشعر، أداة مثالية للحلاقين ومصففي الشعر.\n\nمصنوعة من مادة ABS والمعدن، مقاومة للصدأ ومتينة.\n\nصغيرة وعالية الجودة، لا تصدأ بسهولة وتدوم طويلا.\n\nتصميم الشفرة سهل التغيير لإطالة عمر الأداة.\n\nالتصميم القابل للطي يوفر مساحة أكبر في التخزين.\n\nمقبض مقوس سهل الحمل.\n\nمناسبة لصالونات الحلاقة وصالونات التجميل أو للاستعمال الشخصي.",
+          "meta_description": "شفرة حلاقة مستقيمة احترافية قابلة للطي من ABS والمعدن، مقاومة للصدأ، شفرة سهلة التغيير، للحلاقين والاستعمال الشخصي.",
+          "meta_keywords": "شفرة حلاقة, شفرة مستقيمة, حلاق, شفرة قابلة للطي, صالون حلاقة",
+          "meta_title": "شفرة حلاقة مستقيمة احترافية قابلة للطي | جملة أونلاين",
+          "name": "شفرة حلاقة مستقيمة احترافية قابلة للطي للحلاقين — اللون حسب التوفر",
+          "short_description": "شفرة حلاق تستعمل للحلاقة وقص الشعر، أداة مثالية للحلاقين ومصففي الشعر."
+        },
+        "en": {
+          "description": "Barber razor for shaving and hair cutting, the ideal tool for barbers and hairdressers.\n\nMade from ABS and metal, rustproof and durable.\n\nCompact and high quality, not easy to rust, built to last.\n\nEasy blade-change design to extend the life of the razor.\n\nFolding design saves more storage space.\n\nCurved handle design, easy to carry.\n\nSuitable for hair salons, barber shops or personal use.",
+          "meta_description": "Professional folding straight razor in ABS and metal, rustproof and durable, easy blade change, for barbers and personal use.",
+          "meta_keywords": "straight razor, barber razor, folding razor, barber shop, shaving",
+          "meta_title": "Professional Straight Razor, Folding Barber Razor | Jemla En Ligne",
+          "name": "Professional Straight Razor, Folding Barber Razor — Colour Subject to Availability",
+          "short_description": "Barber razor for shaving and hair cutting, the ideal tool for barbers and hairdressers."
+        },
+        "fr": {
+          "description": "Le rasoir de barbier utilisé pour le rasage et la coupe de cheveux, outil idéal pour les barbiers et les coiffeurs.\n\nFabriqué en matériau ABS et métal, antirouille et durable.\n\nCompact, de haute qualité, pas facile à rouiller, durable.\n\nConception de lame facile à changer pour prolonger la durée de vie.\n\nLa conception pliante économise plus d’espace de stockage.\n\nConception de poignée d’arc, facile à porter.\n\nConvient aux salons de coiffure, aux salons ou à un usage personnel.",
+          "meta_description": "Rasoir droit professionnel pliable en ABS et métal, antirouille et durable, lame facile à changer, pour barbiers et usage personnel.",
+          "meta_keywords": "rasoir droit, rasoir de barbier, rasoir pliable, salon de coiffure, rasage",
+          "meta_title": "Rasoir droit professionnel, rasoir de coiffeur pliable | Jemla En Ligne",
+          "name": "Rasoir droit professionnel, rasoir de coiffeur pliable — couleur selon disponibilité",
+          "short_description": "Le rasoir de barbier utilisé pour le rasage et la coupe de cheveux, outil idéal pour les barbiers et les coiffeurs."
+        }
+      },
+      "sku": "doshift-43379"
+    },
+    {
+      "doshift_id": 44972,
+      "locales": {
+        "ar": {
+          "description": "نظم مساحتك مع رف تخزين من 3 مستويات، عملي وصغير، مثالي للمطبخ والحمام وغرفة الغسيل أو المكتب. بفضل تصميمه العمودي، يتيح تخزين منتجاتك اليومية بسهولة مع شغل أقل مساحة ممكنة على الأرض.\n\nمصنوع من البلاستيك المتين، ويوفر ثباتا جيدا واستعمالا بسيطا كل يوم. الرف العلوي العميق يتيح وضع إكسسوارات متنوعة، بينما المستويان السفليان المثقبان يسمحان بالتهوية ويساعدان على إبقاء أغراضك نظيفة ومنظمة. تصميمه الرمادي البسيط يندمج بسهولة مع مختلف أنماط الديكور.\n\nسهل التركيب، خفيف النقل ومتعدد الاستعمالات، مثالي لتنظيم الزجاجات والمنتجات المنزلية وإكسسوارات الحمام والأواني أو اللوازم المتنوعة. حل تخزين عملي للحفاظ على كل مساحة نظيفة ومنظمة.\n\nنوع المنتج: رف تخزين. عدد المستويات: 3 مستويات. المادة: بلاستيك. اللون: رمادي. الأبعاد الكلية: 36 × 23 × 70 سم. عرض الرف العلوي: 32.5 سم. عمق الرف العلوي: 19 سم. ارتفاع حافة الرف العلوي: 6 سم. المسافة بين المستويات: 29.5 سم. الخصائص: أرفف مثقبة، تصميم صغير، سهل التركيب. الاستعمال: مطبخ، حمام، غرفة غسيل، مكتب.",
+          "meta_description": "رف تخزين بلاستيكي رمادي من 3 مستويات، 36 × 23 × 70 سم، أرفف مثقبة، سهل التركيب، للمطبخ والحمام والمكتب.",
+          "meta_keywords": "رف تخزين, رف 3 مستويات, رف بلاستيكي, تنظيم المطبخ, رف حمام",
+          "meta_title": "رف تخزين بلاستيكي رمادي من 3 مستويات 36 × 23 × 70 سم | جملة أونلاين",
+          "name": "رف تخزين بلاستيكي رمادي من 3 مستويات 36 × 23 × 70 سم",
+          "short_description": "نظم مساحتك مع رف تخزين عملي من 3 مستويات، مثالي للمطبخ والحمام وغرفة الغسيل أو المكتب."
+        },
+        "en": {
+          "description": "Optimise your space with this practical, compact 3-tier storage shelf, ideal for the kitchen, bathroom, laundry room or office. Thanks to its vertical format, it lets you store your everyday products easily while taking up minimal floor space.\n\nMade from sturdy plastic, this shelf offers good stability and simple everyday use. Its deep top shelf holds various accessories, while the two perforated lower tiers promote airflow and help keep your items clean and well organised. Its sober grey design fits easily into different interior styles.\n\nEasy to assemble, light to move and versatile, this shelf is perfect for organising bottles, household products, toiletries, utensils or various supplies. A functional storage solution to keep every space neat and well ordered.\n\nProduct type: storage shelf. Number of tiers: 3 tiers. Material: plastic. Colour: grey. Overall dimensions: 36 x 23 x 70 cm. Top shelf width: 32.5 cm. Top shelf depth: 19 cm. Top shelf rim height: 6 cm. Space between tiers: 29.5 cm. Features: perforated shelves, compact format, easy to assemble. Use: kitchen, bathroom, laundry room, office.",
+          "meta_description": "Grey plastic 3-tier storage shelf, 36 x 23 x 70 cm, perforated shelves, easy to assemble, for kitchen, bathroom and office.",
+          "meta_keywords": "storage shelf, 3-tier shelf, plastic shelf, kitchen organisation, bathroom shelf",
+          "meta_title": "3-Tier Grey Plastic Storage Shelf 36 x 23 x 70 cm | Jemla En Ligne",
+          "name": "3-Tier Grey Plastic Storage Shelf 36 x 23 x 70 cm",
+          "short_description": "Optimise your space with this practical, compact 3-tier storage shelf, ideal for the kitchen, bathroom, laundry room or office."
+        },
+        "fr": {
+          "description": "Optimisez votre espace avec cette étagère de rangement 3 niveaux, pratique et compacte, idéale pour la cuisine, la salle de bain, la buanderie ou le bureau. Grâce à son format vertical, elle permet de ranger facilement vos produits du quotidien tout en occupant un minimum de place au sol.\n\nConçue en plastique résistant, cette étagère offre une bonne stabilité et une utilisation simple au quotidien. Son plateau supérieur profond permet de poser divers accessoires, tandis que les deux niveaux inférieurs perforés favorisent l’aération et aident à garder vos articles propres et bien organisés. Son design sobre en gris s’intègre facilement dans différents styles d’intérieur.\n\nFacile à monter, légère à déplacer et polyvalente, cette étagère est parfaite pour organiser bouteilles, produits ménagers, accessoires de toilette, ustensiles ou fournitures diverses. Une solution de rangement fonctionnelle pour garder chaque espace net et bien ordonné.\n\nType de produit : étagère de rangement. Nombre de niveaux : 3 niveaux. Matière : plastique. Couleur : gris. Dimensions totales : 36 x 23 x 70 cm. Largeur du plateau supérieur : 32,5 cm. Profondeur du plateau supérieur : 19 cm. Hauteur du rebord supérieur : 6 cm. Espace entre les niveaux : 29,5 cm. Particularités : plateaux perforés, format compact, facile à monter. Utilisation : cuisine, salle de bain, buanderie, bureau.",
+          "meta_description": "Étagère de rangement 3 niveaux en plastique gris, 36 x 23 x 70 cm, plateaux perforés, facile à monter, pour cuisine, salle de bain et bureau.",
+          "meta_keywords": "étagère de rangement, étagère 3 niveaux, étagère plastique, organisation cuisine, étagère salle de bain",
+          "meta_title": "Étagère de rangement 3 niveaux en plastique gris 36 x 23 x 70 cm | Jemla En Ligne",
+          "name": "Étagère de rangement 3 niveaux en plastique gris 36 x 23 x 70 cm",
+          "short_description": "Optimisez votre espace avec cette étagère de rangement 3 niveaux, pratique et compacte, idéale pour la cuisine, la salle de bain, la buanderie ou le bureau."
+        }
+      },
+      "sku": "doshift-44972"
+    },
+    {
+      "doshift_id": 43372,
+      "locales": {
+        "ar": {
+          "description": "كوب من الفولاذ المقاوم للصدأ مطلي بالنحاس، مثالي للمشروبات الساخنة والباردة. سعته الكبيرة وتصميمه العصري يجعلانه خيارا مثاليا للاستعمال اليومي أو للمناسبات الخاصة. متين وأنيق، مثالي للشاي والقهوة والماء.",
+          "meta_description": "كوب من الفولاذ المقاوم للصدأ مطلي بالنحاس، سعة كبيرة، تصميم عصري، مقاوم للحرارة، مثالي للشاي والقهوة والماء.",
+          "meta_keywords": "كوب, كوب فولاذ, كوب نحاسي, مشروبات ساخنة, كوب أنيق",
+          "meta_title": "كوب من الفولاذ المقاوم للصدأ مطلي بالنحاس | جملة أونلاين",
+          "name": "كوب من الفولاذ المقاوم للصدأ مطلي بالنحاس — سعة كبيرة، مقاوم للحرارة، أنيق",
+          "short_description": "كوب من الفولاذ المقاوم للصدأ مطلي بالنحاس، مثالي للمشروبات الساخنة والباردة."
+        },
+        "en": {
+          "description": "Copper-plated stainless steel mug, ideal for hot and cold drinks. Its large capacity and modern design make it a perfect choice for everyday use or special occasions. Durable and elegant, it is perfect for tea, coffee and water.",
+          "meta_description": "Copper-plated stainless steel mug, large capacity, modern design, heat resistant, perfect for tea, coffee and water.",
+          "meta_keywords": "mug, stainless steel mug, copper mug, hot drinks, elegant mug",
+          "meta_title": "Copper-Plated Stainless Steel Mug | Jemla En Ligne",
+          "name": "Copper-Plated Stainless Steel Mug — Large Capacity, Heat Resistant, Elegant",
+          "short_description": "Copper-plated stainless steel mug, ideal for hot and cold drinks."
+        },
+        "fr": {
+          "description": "Mug en acier inoxydable plaqué cuivre, idéal pour les boissons chaudes et froides. Sa grande capacité et son design moderne en font un choix parfait pour un usage quotidien ou lors d’occasions spéciales. Durable et élégant, il est parfait pour le thé, le café et l’eau.",
+          "meta_description": "Mug en acier inoxydable plaqué cuivre, grande capacité, design moderne, résistant à la chaleur, parfait pour le thé, le café et l’eau.",
+          "meta_keywords": "mug, mug acier inoxydable, mug cuivré, boissons chaudes, mug élégant",
+          "meta_title": "Mug en acier inoxydable cuivré | Jemla En Ligne",
+          "name": "Mug en acier inoxydable cuivré — grande capacité, résistant à la chaleur, élégant",
+          "short_description": "Mug en acier inoxydable plaqué cuivre, idéal pour les boissons chaudes et froides."
+        }
+      },
+      "sku": "doshift-43372"
+    },
+    {
+      "doshift_id": 43366,
+      "locales": {
+        "ar": {
+          "description": "أضف لمسة من السحر القديم إلى مساحتك مع حامل الشموع ذي الطراز العتيق. مثالي لخلق أجواء دافئة في مقهى أو ركن للقراءة أو أي مساحة استرخاء، يجمع بين الأناقة الكلاسيكية والوظيفة العملية. حامل الشموع هذا مثالي لتجميل ديكورك بلطف وأصالة.\n\nتصميم عتيق: مستوحى من الطراز القديم للمسة أنيقة وحنينية.\n\nبنية ثابتة: قاعدة متينة تضمن ثبات الشموع جيدا.\n\nمواد عالية الجودة: صمم ليدوم بتشطيب متقن.\n\nاستعمال متعدد: مثالي للصالون وركن القراءة والمقهى والمناسبات.\n\nديكور دافئ: يخلق أجواء مريحة ومرحبة.",
+          "meta_description": "حامل شموع عتيق بتصميم كلاسيكي وقاعدة ثابتة، مثالي لصالون الشاي وركن القراءة والمناسبات، يخلق أجواء دافئة.",
+          "meta_keywords": "حامل شموع, ديكور عتيق, شموع, ديكور دافئ, صالون شاي",
+          "meta_title": "حامل شموع عتيق | جملة أونلاين",
+          "name": "حامل شموع عتيق — مثالي لصالون الشاي أو ركن الاسترخاء، اللون حسب التوفر",
+          "short_description": "أضف لمسة من السحر القديم إلى مساحتك مع حامل الشموع ذي الطراز العتيق."
+        },
+        "en": {
+          "description": "Add a touch of old-fashioned charm to your space with this retro-style candle holder. Ideal for creating a warm atmosphere in a coffee shop, a reading corner or any relaxation space, it combines classic elegance and functionality. This candle holder is perfect for enhancing your decor with softness and authenticity.\n\nVintage design: inspired by old style for an elegant, nostalgic touch.\n\nStable structure: solid base ensuring the candles hold well.\n\nQuality materials: built to last with a careful finish.\n\nVersatile use: ideal for the living room, reading corner, coffee shop or events.\n\nWarm decor: creates a cosy and welcoming atmosphere.",
+          "meta_description": "Vintage candle holder with classic design and stable base, ideal for a tea room, reading corner and events, for a warm atmosphere.",
+          "meta_keywords": "candle holder, vintage decor, candles, warm decor, tea room",
+          "meta_title": "Vintage Candle Holder | Jemla En Ligne",
+          "name": "Vintage Candle Holder — Ideal for a Tea Room or Relaxation Space, Colour Subject to Availability",
+          "short_description": "Add a touch of old-fashioned charm to your space with this retro-style candle holder."
+        },
+        "fr": {
+          "description": "Ajoutez une touche de charme ancien à votre espace avec ce support à bougies au style rétro. Idéal pour créer une ambiance chaleureuse dans un coffee shop, un coin lecture ou tout espace de détente, il allie élégance classique et fonctionnalité. Ce porte-bougies est parfait pour sublimer votre décoration avec douceur et authenticité.\n\nDesign vintage : inspiré du style ancien pour une touche élégante et nostalgique.\n\nStructure stable : base solide assurant une bonne tenue des bougies.\n\nMatériaux de qualité : conçu pour durer avec une finition soignée.\n\nUtilisation polyvalente : idéal pour le salon, le coin lecture, le coffee shop ou les événements.\n\nDécoration chaleureuse : crée une ambiance cosy et accueillante.",
+          "meta_description": "Porte-bougies vintage au design classique et à la base stable, idéal pour le salon de thé, le coin lecture et les événements, pour une ambiance chaleureuse.",
+          "meta_keywords": "porte-bougies, décoration vintage, bougies, décoration chaleureuse, salon de thé",
+          "meta_title": "Porte-bougies vintage | Jemla En Ligne",
+          "name": "Porte-bougies vintage — idéal pour salon de thé ou espace détente, couleur selon disponibilité",
+          "short_description": "Ajoutez une touche de charme ancien à votre espace avec ce support à bougies au style rétro."
+        }
+      },
+      "sku": "doshift-43366"
+    },
+    {
+      "doshift_id": 44962,
+      "locales": {
+        "ar": {
+          "description": "هذا الحزام بسقاطة بطول 10 أمتار مصنوع من مواد عالية الجودة لعمر طويل. يسمح لك بربط حمولتك وتثبيتها بإحكام على سقف السيارة أو المقطورة أو الشاحنة. عملي ومتين، يساعدك على نقل أغراضك بأمان، سواء لنقل الأثاث أو السفر أو الاستعمال اليومي.",
+          "meta_description": "حزام تثبيت بسقاطة بطول 10 أمتار من مواد عالية الجودة لتأمين حمولتك على السيارة أو سقف السيارة أو المقطورة.",
+          "meta_keywords": "حزام تثبيت, حزام بسقاطة, حزام 10 متر, تثبيت السيارة, حزام مقطورة, سقف السيارة",
+          "meta_title": "حزام تثبيت بسقاطة 10 متر للسيارة والمقطورة",
+          "name": "حزام تثبيت بسقاطة 10 متر للسيارة والمقطورة",
+          "short_description": "حزام تثبيت قوي بطول 10 أمتار مصنوع من مواد عالية الجودة، مصمم ليدوم طويلاً ويؤمّن حمولتك على السيارة أو سقف السيارة أو المقطورة."
+        },
+        "en": {
+          "description": "This 10 m ratchet tie-down strap is made from high-quality materials for a long service life. It lets you tie down and hold your loads firmly on the car roof rack, a trailer or a heavy goods vehicle. Practical and strong, it helps you transport your belongings safely, whether for moving, travelling or everyday use.",
+          "meta_description": "10 m ratchet tie-down strap in high-quality materials to secure your loads on a car, roof rack or trailer.",
+          "meta_keywords": "ratchet strap, tie-down strap, 10 m strap, car tie-down, trailer strap, roof rack strap",
+          "meta_title": "10 m Ratchet Tie-Down Strap for Car and Trailer",
+          "name": "10 m Ratchet Tie-Down Strap for Car and Trailer",
+          "short_description": "Heavy-duty 10 m ratchet tie-down strap made from high-quality materials, built to last and to keep your loads secure on the car, roof rack or trailer."
+        },
+        "fr": {
+          "description": "Cette sangle d’arrimage à cliquet de 10 m est fabriquée en matériaux de haute qualité pour une grande durée de vie. Elle permet d’attacher et de maintenir solidement vos chargements sur la galerie de toit de la voiture, sur une remorque ou sur un poids lourd. Pratique et résistante, elle vous aide à transporter vos affaires en toute sécurité, que ce soit pour un déménagement, un voyage ou un usage quotidien.",
+          "meta_description": "Sangle d’arrimage à cliquet de 10 m en matériaux de haute qualité pour sécuriser vos chargements sur voiture, galerie de toit ou remorque.",
+          "meta_keywords": "sangle d’arrimage, sangle à cliquet, sangle 10 m, attache voiture, sangle remorque, galerie de toit",
+          "meta_title": "Sangle d’arrimage à cliquet 10 m pour voiture et remorque",
+          "name": "Sangle d’arrimage à cliquet de 10 m pour voiture et remorque",
+          "short_description": "Sangle d’arrimage robuste de 10 m en matériaux de haute qualité, conçue pour durer et pour sécuriser vos chargements sur la voiture, la galerie de toit ou la remorque."
+        }
+      },
+      "sku": "doshift-44962"
+    },
+    {
+      "doshift_id": 43355,
+      "locales": {
+        "ar": {
+          "description": "عجلة البطن القوية مصممة من مواد متينة ومقاومة للاستعمال الطويل. دعم الكوع مبطن لراحة ودعم ثابت أثناء التمرين. نظام الارتداد التلقائي يسمح بعودة سلسة للعجلة بعد كل تمديد، لحركة انسيابية ومتحكم فيها. متعددة الاستعمالات، تستهدف بفعالية عضلات البطن العلوية والسفلية والجانبية. صغيرة الحجم ومحمولة، مثالية للاستعمال في المنزل أو أثناء التنقل. مصنوعة من مواد عالية الجودة: ABS وPVC والمطاط، وتوفر تجربة تمرين آمنة وفعالة. وزنها 0,3 كغ. متوفرة باللون البرتقالي، اللون حسب التوفر.",
+          "meta_description": "عجلة بطن قوية مع دعم مبطن للكوع وارتداد تلقائي، من ABS وPVC والمطاط، وزن 0,3 كغ.",
+          "meta_keywords": "عجلة البطن, تمارين البطن, عجلة تمارين, لياقة منزلية, تمرين البطن, دعم الكوع",
+          "meta_title": "عجلة تمارين البطن المحمولة مع دعم للكوع",
+          "name": "عجلة تمارين البطن المحمولة مع دعم للكوع (اللون حسب التوفر)",
+          "short_description": "عجلة بطن قوية من مواد متينة، مع دعم مبطن للكوع ونظام ارتداد تلقائي لتمرين مريح ومتحكم فيه."
+        },
+        "en": {
+          "description": "The sturdy ab wheel is designed with durable, hard-wearing materials for long-term use. The elbow support is padded for comfort and stable support during exercise. The automatic rebound system allows the wheel to return smoothly after each extension, for a fluid and controlled movement. Versatile, it effectively targets the upper, lower and oblique abdominal muscles. Compact and portable, it is ideal for use at home or on the go. Made from high-quality ABS, PVC and rubber, it offers a safe and effective training experience. It weighs 0.3 kg. It comes in orange, colour subject to availability.",
+          "meta_description": "Sturdy ab wheel with padded elbow support and automatic rebound, made from ABS, PVC and rubber, weight 0.3 kg.",
+          "meta_keywords": "ab wheel, abdominal exercise wheel, ab roller, home fitness, abdominal training, elbow support",
+          "meta_title": "Portable Abdominal Exercise Wheel with Elbow Support",
+          "name": "Portable Abdominal Exercise Wheel with Elbow Support (Colour Subject to Availability)",
+          "short_description": "Sturdy ab wheel made from durable materials, with a padded elbow support and an automatic rebound system for comfortable, controlled training."
+        },
+        "fr": {
+          "description": "La roue abdominale robuste est conçue avec des matériaux durables et résistants pour une utilisation à long terme. Le support de coude est rembourré pour un confort et un soutien stable pendant l’exercice. Le système de rebond automatique permet un retour en douceur de la roue après chaque extension, pour un mouvement fluide et contrôlé. Polyvalente, elle permet de cibler efficacement les muscles abdominaux supérieurs, inférieurs et obliques. Compacte et portable, elle est idéale pour une utilisation à domicile ou en déplacement. Fabriquée avec des matériaux de haute qualité en ABS, PVC et caoutchouc, elle offre une expérience d’entraînement sécurisée et efficace. Son poids est de 0,3 kg. Elle est proposée en orange, couleur selon disponibilité.",
+          "meta_description": "Roue abdominale robuste avec support de coude rembourré et rebond automatique, en ABS, PVC et caoutchouc, poids 0,3 kg.",
+          "meta_keywords": "roue abdominale, exercice abdos, roue d’exercice, fitness maison, entraînement abdominal, support de coude",
+          "meta_title": "Roue d’exercice abdominale portable avec support de coude",
+          "name": "Roue d’exercice abdominale portable avec support de coude (couleur selon disponibilité)",
+          "short_description": "Roue abdominale robuste en matériaux durables, avec un support de coude rembourré et un système de rebond automatique pour des séances d’entraînement confortables et contrôlées."
+        }
+      },
+      "sku": "doshift-43355"
+    },
+    {
+      "doshift_id": 43350,
+      "locales": {
+        "ar": {
+          "description": "حقيبة التخزين هذه من البوليستر المقاوم للماء تحمي حذاءك من الماء والرطوبة. خفيفة ومدمجة، سهلة الحمل، وتتوفر على منظم مدمج لكل زوج من الأحذية. مثالية للمشي في الطبيعة أو التخييم أو الشاطئ، ووزنها فقط 0,3 كغ.",
+          "meta_description": "حقيبة تخزين أحذية من البوليستر المقاوم للماء، خفيفة ومدمجة، مع منظم مدمج، وزن 0,3 كغ.",
+          "meta_keywords": "حقيبة تخزين الأحذية, حقيبة أحذية للسفر, حقيبة مقاومة للماء, منظم أحذية, حقيبة بوليستر, تخزين السفر",
+          "meta_title": "حقيبة تخزين الأحذية المقاومة للماء للسفر",
+          "name": "حقيبة تخزين الأحذية المقاومة للماء – خفيفة ومدمجة للسفر",
+          "short_description": "حقيبة تخزين من البوليستر المقاوم للماء تحمي حذاءك من الماء والرطوبة، خفيفة ومدمجة، مع منظم مدمج لكل زوج."
+        },
+        "en": {
+          "description": "This waterproof polyester storage bag protects your shoes from water and moisture. Lightweight and compact, it is easy to carry and has a built-in organiser for each pair. Ideal for hiking, camping or the beach, it weighs only 0.3 kg.",
+          "meta_description": "Waterproof polyester shoe storage bag, lightweight and compact, with built-in organiser, weight 0.3 kg.",
+          "meta_keywords": "shoe storage bag, travel shoe bag, waterproof bag, shoe organiser, polyester bag, travel storage",
+          "meta_title": "Waterproof Shoe Storage Bag for Travel",
+          "name": "Waterproof Shoe Storage Bag – Lightweight and Compact for Travel",
+          "short_description": "Waterproof polyester storage bag that protects your shoes from water and moisture, lightweight and compact, with a built-in organiser for each pair."
+        },
+        "fr": {
+          "description": "Ce sac de rangement en polyester imperméable protège vos chaussures de l’eau et de l’humidité. Léger et compact, il est facile à transporter et dispose d’un organisateur intégré pour chaque paire. Idéal pour la randonnée, le camping ou la plage, il pèse seulement 0,3 kg.",
+          "meta_description": "Sac de rangement en polyester imperméable pour chaussures, léger et compact, avec organisateur intégré, poids 0,3 kg.",
+          "meta_keywords": "sac de rangement chaussures, sac chaussures voyage, sac imperméable, organisateur chaussures, sac polyester, rangement voyage",
+          "meta_title": "Sac de rangement imperméable pour chaussures – Voyage",
+          "name": "Sac de rangement imperméable pour chaussures – Léger et compact pour le voyage",
+          "short_description": "Sac de rangement en polyester imperméable qui protège vos chaussures de l’eau et de l’humidité, léger et compact, avec un organisateur intégré pour chaque paire."
+        }
+      },
+      "sku": "doshift-43350"
+    },
+    {
+      "doshift_id": 44940,
+      "locales": {
+        "ar": {
+          "description": "اكتشف ماكينة الحلاقة الكهربائية Kemei KM-2026، المصممة لتوفير حلاقة دقيقة وسريعة ومريحة كل يوم. بفضل شبكتها المزدوجة العائمة، تتبع ملامح الوجه بشكل مثالي لنتيجة نظيفة بدون تهيج. صغيرة الحجم وأنيقة، مثالية للاستعمال في المنزل أو أثناء التنقل. تتوفر على مشذب قابل للسحب مدمج للتشطيبات، ومناسبة للوجه والشارب والسوالف. لونها أسود وفضي.",
+          "meta_description": "ماكينة حلاقة كهربائية قابلة للشحن Kemei KM-2026 بشبكة مزدوجة عائمة، مع مشذب قابل للسحب، أسود وفضي.",
+          "meta_keywords": "ماكينة حلاقة كهربائية, Kemei KM-2026, حلاقة قابلة للشحن, شفرة مزدوجة عائمة, مشذب قابل للسحب, حلاقة الوجه",
+          "meta_title": "ماكينة حلاقة كهربائية قابلة للشحن Kemei KM-2026",
+          "name": "ماكينة حلاقة كهربائية قابلة للشحن Kemei KM-2026 بشفرة مزدوجة عائمة",
+          "short_description": "ماكينة حلاقة كهربائية قابلة للشحن Kemei KM-2026، مصممة لحلاقة دقيقة وسريعة ومريحة كل يوم."
+        },
+        "en": {
+          "description": "Discover the Kemei KM-2026 electric shaver, designed to deliver a precise, fast and comfortable shave every day. Thanks to its double floating foil, it follows the contours of the face perfectly for a clean result without irritation. Compact and elegant, it is ideal for use at home or on the go. It features a built-in retractable trimmer for finishing touches, and is suitable for the face, moustache and sideburns. Its colour is black and silver.",
+          "meta_description": "Kemei KM-2026 rechargeable electric shaver with double floating foil and built-in retractable trimmer, black and silver.",
+          "meta_keywords": "electric shaver, Kemei KM-2026, rechargeable shaver, double floating blade, retractable trimmer, face shaving",
+          "meta_title": "Kemei KM-2026 Rechargeable Electric Shaver, Double Floating Blade",
+          "name": "Kemei KM-2026 Rechargeable Electric Shaver with Double Floating Blade",
+          "short_description": "Kemei KM-2026 rechargeable electric shaver, designed for a precise, fast and comfortable shave every day."
+        },
+        "fr": {
+          "description": "Découvrez le rasoir électrique Kemei KM-2026, conçu pour offrir un rasage précis, rapide et confortable au quotidien. Grâce à sa double grille flottante, il épouse parfaitement les contours du visage pour un résultat net sans irritation. Compact et élégant, il est idéal pour une utilisation à la maison ou en déplacement. Il dispose d’une tondeuse rétractable intégrée pour les finitions, et convient pour le visage, la moustache et les favoris. Sa couleur est noir et argent.",
+          "meta_description": "Rasoir électrique rechargeable Kemei KM-2026 à double grille flottante, avec tondeuse rétractable intégrée, noir et argent.",
+          "meta_keywords": "rasoir électrique, Kemei KM-2026, rasoir rechargeable, double lame flottante, tondeuse rétractable, rasage visage",
+          "meta_title": "Rasoir électrique rechargeable Kemei KM-2026 double lame flottante",
+          "name": "Rasoir électrique rechargeable Kemei KM-2026 à double lame flottante",
+          "short_description": "Rasoir électrique rechargeable Kemei KM-2026, conçu pour un rasage précis, rapide et confortable au quotidien."
+        }
+      },
+      "sku": "doshift-44940"
+    },
+    {
+      "doshift_id": 43342,
+      "locales": {
+        "ar": {
+          "description": "طقم التنظيف هذا للمطبخ والمنزل والحمام والدش مزود بفرشاة متعددة الاستعمالات للأرضية. هذا الطقم عالي الجودة مصمم لتلبية جميع احتياجات التنظيف والحفاظ على كل ركن من مساحة معيشتك في حالة ممتازة. يضم مجموعة من الأدوات المصممة خصيصاً لكل منطقة في منزلك: للمطبخ، إكسسوارات تزيل بسهولة البقايا العنيدة على الأسطح وألواح الطهي وغيرها؛ للأرضية، فرشاة فعالة ضد الأوساخ والغبار والبقع مع الحفاظ على الأرضيات الحساسة؛ للحمام، أدوات متخصصة للمرحاض والدش تحارب ترسبات الكلس وبقع الماء، لتترك أسطحك لامعة. الفرشاة متعددة الاستعمالات تتكيف مع مختلف المهام، من الزوايا صعبة الوصول إلى المناطق الأوسع، بشعيرات متينة وناعمة تنظف بفعالية دون خدش الأسطح الحساسة.",
+          "meta_description": "طقم تنظيف كامل للمطبخ والمنزل والحمام والدش والأرضية، مع فرشاة متعددة الاستعمالات بشعيرات متينة وناعمة.",
+          "meta_keywords": "طقم تنظيف, تنظيف المطبخ, فرشاة تنظيف, تنظيف الحمام, فرشاة الأرضية, تنظيف المنزل",
+          "meta_title": "طقم تنظيف للمطبخ والمنزل والحمام والدش مع فرشاة",
+          "name": "طقم تنظيف للمطبخ والمنزل والحمام والدش والأرضية مع فرشاة متعددة الاستعمالات (اللون حسب التوفر)",
+          "short_description": "طقم تنظيف كامل للمطبخ والمنزل والحمام والدش، مع فرشاة متعددة الاستعمالات للأرضية."
+        },
+        "en": {
+          "description": "Our cleaning set for the kitchen, home, toilet and shower comes with a multi-purpose brush for the floor. This high-quality kit is designed to meet all your cleaning needs and keep every corner of your living space spotless. It includes a range of tools specially designed for each area of your home: for the kitchen, accessories that easily remove stubborn residue from countertops, hobs and other surfaces; for the floor, a brush that works effectively against dirt, dust and stains while caring for delicate floors; for the bathroom, specialised tools for the toilet and shower that tackle limescale deposits and water stains, leaving your surfaces sparkling. The multi-purpose brush adapts to a variety of tasks, from hard-to-reach corners to larger areas, with durable yet soft bristles that clean effectively without scratching delicate surfaces.",
+          "meta_description": "Complete cleaning kit for kitchen, home, toilet, shower and floor, with a multi-purpose brush with durable, soft bristles.",
+          "meta_keywords": "cleaning kit, kitchen cleaning set, cleaning brush, bathroom cleaning, floor brush, home cleaning",
+          "meta_title": "Cleaning Set for Kitchen, Home, Toilet and Shower with Brush",
+          "name": "Cleaning Set for Kitchen, Home, Toilet, Shower and Floor with Multi-Purpose Brush (Colour Subject to Availability)",
+          "short_description": "Complete cleaning kit for the kitchen, home, toilet and shower, with a multi-purpose brush for the floor."
+        },
+        "fr": {
+          "description": "Notre ensemble de nettoyage pour cuisine, maison, toilette et douche est doté d’une brosse polyvalente pour le sol. Ce kit de haute qualité est conçu pour répondre à tous vos besoins de nettoyage et pour garder chaque coin de votre espace de vie impeccable. Il comprend une gamme d’outils spécialement conçus pour chaque zone de votre maison : pour la cuisine, des accessoires qui éliminent facilement les résidus tenaces sur les comptoirs, les plaques de cuisson et autres surfaces ; pour le sol, une brosse efficace contre la saleté, la poussière et les taches, tout en ménageant les sols fragiles ; pour la salle de bains, des outils spécialisés pour la toilette et la douche qui combattent les dépôts calcaires et les taches d’eau, pour des surfaces étincelantes. La brosse polyvalente s’adapte à une variété de tâches, des coins difficiles d’accès aux zones plus larges, avec des poils durables mais doux qui nettoient efficacement sans rayer les surfaces délicates.",
+          "meta_description": "Kit de nettoyage complet pour cuisine, maison, toilette, douche et sol, avec brosse polyvalente à poils durables et doux.",
+          "meta_keywords": "kit de nettoyage, ensemble nettoyage cuisine, brosse de nettoyage, nettoyage salle de bain, brosse pour sol, nettoyage maison",
+          "meta_title": "Ensemble de nettoyage cuisine, maison, toilette et douche avec brosse",
+          "name": "Ensemble de nettoyage pour cuisine, maison, toilette, douche et sol avec brosse polyvalente (couleur selon disponibilité)",
+          "short_description": "Kit de nettoyage complet pour la cuisine, la maison, la toilette et la douche, doté d’une brosse polyvalente pour le sol."
+        }
+      },
+      "sku": "doshift-43342"
+    },
+    {
+      "doshift_id": 43336,
+      "locales": {
+        "ar": {
+          "description": "محمول وقابل للطي: هذا الكرسي يطوى بسهولة للنقل والتخزين العملي. ينزلق بسهولة في حقيبة الظهر أو صندوق السيارة أو مساحة تخزين ضيقة. مواد عالية الجودة: المقعد مصنوع من قماش أوكسفورد المقاوم والهيكل من الفولاذ الأنبوبي المتين، لمتانة ممتازة ودعم موثوق. خفيف: رغم صلابته، يبقى هذا الكرسي خفيفاً، ما يجعله خياراً مثالياً للتنقل في الخارج. مريح: المقعد المريح ومسند الظهر يوفران دعماً مريحاً لظهرك، لتسترخي وتستمتع بوقتك في الخارج. متعدد الاستعمالات: مثالي للتخييم والصيد والنزهات والمهرجانات في الهواء الطلق أو ببساطة للاسترخاء في الحديقة. سهل التنظيف: القماش المقاوم ينظف بسهولة، وهو أمر عملي بعد يوم في الهواء الطلق. تركيب سريع: الكرسي ينفتح ويُركب في ثوانٍ معدودة، لتستقر بسرعة وتبدأ الاستمتاع بنشاطك.",
+          "meta_description": "كرسي خارجي محمول وقابل للطي من قماش أوكسفورد وهيكل فولاذ أنبوبي، خفيف ومريح وسهل التركيب.",
+          "meta_keywords": "كرسي خارجي, كرسي قابل للطي, كرسي محمول, كرسي تخييم, كرسي صيد, قماش أوكسفورد",
+          "meta_title": "كرسي خارجي محمول وقابل للطي للتخييم والهواء الطلق",
+          "name": "كرسي خارجي محمول لمغامرات الهواء الطلق (اللون حسب التوفر)",
+          "short_description": "كرسي محمول وقابل للطي من قماش أوكسفورد المقاوم مع هيكل من الفولاذ الأنبوبي، خفيف ومريح لخرجاتك في الهواء الطلق."
+        },
+        "en": {
+          "description": "Portable and foldable: this chair folds easily for convenient transport and storage. It slips easily into a backpack, a car boot or a tight storage space. Quality materials: the seat is made from durable Oxford fabric and the frame from sturdy tubular steel, for excellent durability and reliable support. Lightweight: despite its strength, this chair stays light, making it a perfect choice for outdoor trips. Comfortable: the ergonomic seat and backrest offer comfortable support for your back, so you can relax and fully enjoy your time outdoors. Versatile: ideal for camping, fishing, picnics, outdoor festivals or simply relaxing in the garden. Easy to clean: the durable fabric cleans easily, which is handy after a day spent outdoors. Quick to set up: the chair unfolds and assembles in seconds, so you can settle in quickly and start enjoying your activity.",
+          "meta_description": "Portable foldable outdoor chair in Oxford fabric with tubular steel frame, lightweight, comfortable and quick to set up.",
+          "meta_keywords": "outdoor chair, folding chair, portable chair, camping chair, fishing chair, Oxford fabric",
+          "meta_title": "Portable Foldable Outdoor Chair for Camping and Outdoors",
+          "name": "Portable Outdoor Chair for Open-Air Adventures (Colour Subject to Availability)",
+          "short_description": "Portable, foldable chair in durable Oxford fabric with a sturdy tubular steel frame, lightweight and comfortable for your outdoor outings."
+        },
+        "fr": {
+          "description": "Portable et pliable : cette chaise se plie facilement pour un transport et un rangement pratiques. Elle se glisse aisément dans un sac à dos, un coffre de voiture ou un espace de rangement restreint. Matériaux de qualité : le siège est fabriqué en tissu Oxford résistant et le cadre est en acier tubulaire robuste, pour une excellente durabilité et un soutien fiable. Légèreté : malgré sa solidité, cette chaise reste légère, ce qui en fait un choix parfait pour les déplacements en extérieur. Confortable : le siège ergonomique et le dossier offrent un soutien confortable pour votre dos, pour vous détendre et profiter pleinement de votre temps à l’extérieur. Polyvalence : idéale pour le camping, la pêche, les pique-niques, les festivals en plein air ou simplement pour se détendre dans le jardin. Facile à nettoyer : le tissu résistant se nettoie facilement, ce qui est pratique après une journée passée en plein air. Montage rapide : la chaise se déplie et se monte en quelques secondes, pour vous installer rapidement et commencer à profiter de votre activité.",
+          "meta_description": "Chaise d’extérieur portable et pliable en tissu Oxford et cadre en acier tubulaire, légère, confortable et facile à monter.",
+          "meta_keywords": "chaise d’extérieur, chaise pliable, chaise portable, chaise camping, chaise de pêche, tissu Oxford",
+          "meta_title": "Chaise d’extérieur portable et pliable pour camping et plein air",
+          "name": "Chaise d’extérieur portable pour aventures en plein air (couleur selon disponibilité)",
+          "short_description": "Chaise portable et pliable en tissu Oxford résistant avec cadre en acier tubulaire, légère et confortable pour vos sorties en plein air."
+        }
+      },
+      "sku": "doshift-43336"
+    },
+    {
+      "doshift_id": 43328,
+      "locales": {
+        "ar": {
+          "description": "قطعة أثاث التخزين العملية هذه بغطاء قماشي مصممة لتنظيم حذائك وملابسك. توفر مساحة محسّنة للحفاظ على أغراضك مرتبة في الممرات أو الغرف أو غرف الملابس. سهلة التركيب والنقل، خفيفة وفي نفس الوقت مقاومة بما يكفي للاستعمال اليومي. بفضل تصميمها المدمج، تتكيف مع جميع المساحات وتساعدك على إبقاء أغراضك في متناول اليد مع لمسة من البساطة في منزلك. غطاء قماشي متين وقابل للتنفس. تصميم مدمج وخفيف، مثالي للمساحات الصغيرة. سعة تخزين للأحذية والملابس. سهلة التجميع والنقل. تصميم أنيق وعملي، مناسب لجميع الغرف.",
+          "meta_description": "خزانة أحذية بغطاء قماشي متين وقابل للتنفس، مدمجة وخفيفة، للأحذية والملابس.",
+          "meta_keywords": "خزانة أحذية, تخزين الأحذية, غطاء قماشي, أثاث تخزين, تخزين الملابس, خزانة قماشية",
+          "meta_title": "خزانة أحذية بغطاء قماشي – تخزين عملي",
+          "name": "خزانة أحذية بغطاء قماشي – تخزين عملي للأحذية والملابس (اللون حسب التوفر)",
+          "short_description": "قطعة أثاث تخزين عملية بغطاء قماشي، مصممة لتنظيم حذائك وملابسك في الممرات أو الغرف أو غرف الملابس."
+        },
+        "en": {
+          "description": "This practical storage unit with a fabric cover is designed to organise your shoes and clothes. It offers optimised space to keep your items tidy in hallways, bedrooms or dressing rooms. Easy to install and move, it is lightweight yet sturdy enough for everyday use. Thanks to its compact design, it fits any space and helps keep your belongings within reach while adding a touch of simplicity to your home. Durable, breathable fabric cover. Compact, lightweight design, ideal for small spaces. Storage capacity for shoes and clothes. Easy to assemble and move. Elegant, practical design, suited to any room.",
+          "meta_description": "Shoe cabinet with durable, breathable fabric cover, compact and lightweight, for shoes and clothes.",
+          "meta_keywords": "shoe cabinet, shoe storage, fabric cover, storage unit, clothes storage, fabric cabinet",
+          "meta_title": "Shoe Cabinet with Fabric Cover – Practical Storage",
+          "name": "Shoe Cabinet with Fabric Cover – Practical Storage for Shoes and Clothes (Colour Subject to Availability)",
+          "short_description": "Practical storage unit with a fabric cover, designed to organise your shoes and clothes in hallways, bedrooms or dressing rooms."
+        },
+        "fr": {
+          "description": "Ce meuble de rangement pratique avec housse en tissu est conçu pour organiser vos chaussures et vêtements. Il offre un espace optimisé pour garder vos articles en ordre dans les couloirs, chambres ou vestiaires. Facile à installer et à déplacer, il est léger tout en étant suffisamment résistant pour un usage quotidien. Grâce à son design compact, il s’adapte à tous les espaces et aide à garder vos affaires à portée de main tout en apportant une touche de simplicité à votre intérieur. Housse en tissu durable et respirant. Conception compacte et légère, idéale pour les petits espaces. Capacité de rangement pour chaussures et vêtements. Facile à assembler et à déplacer. Design élégant et pratique, adapté à toutes les pièces.",
+          "meta_description": "Armoire à chaussures avec housse en tissu durable et respirant, compacte et légère, pour chaussures et vêtements.",
+          "meta_keywords": "armoire à chaussures, rangement chaussures, housse en tissu, meuble de rangement, rangement vêtements, armoire tissu",
+          "meta_title": "Armoire à chaussures avec couverture en tissu – Rangement pratique",
+          "name": "Armoire à chaussures avec couverture en tissu – Rangement pratique pour chaussures et vêtements (couleur selon disponibilité)",
+          "short_description": "Meuble de rangement pratique avec housse en tissu, conçu pour organiser vos chaussures et vêtements dans les couloirs, chambres ou vestiaires."
+        }
+      },
+      "sku": "doshift-43328"
+    },
+    {
+      "doshift_id": 43312,
+      "locales": {
+        "ar": {
+          "description": "حافظ على سطح عملك نظيفاً وجافاً مع حصيرة التصريف هذه من السيليكون الرمادي بمقاس 35,4 × 14,8 سم، المصممة لتوضع حول الصنبور. عملية ووظيفية، تجمع الرذاذ وتساعد على إعادة توجيه الماء مباشرة إلى الحوض، للحد من الرطوبة وآثار الماء حول منطقة الغسيل. مادة السيليكون المرنة توفر مقاومة جيدة للماء وتجفيفاً سريعاً وصيانة سهلة كل يوم. بفضل مقاسها 35,4 × 14,8 سم وقصتها المركزية، تتكيف هذه الحصيرة الرمادية بسهولة مع قاعدة الصنبور مع لمسة نهائية نظيفة وغير بارزة في مطبخك أو حمامك. سطح مخدد، تجفيف سريع وصيانة سهلة. مناسبة للمطبخ والحمام وغرفة الغسيل.",
+          "meta_description": "حصيرة تصريف من السيليكون الرمادي 35,4 × 14,8 سم للصنبور، تعيد توجيه الماء إلى الحوض، تجفيف سريع وصيانة سهلة.",
+          "meta_keywords": "حصيرة تصريف, حصيرة سيليكون, حصيرة صنبور, تصريف الحوض, حماية من الرذاذ, حصيرة مطبخ",
+          "meta_title": "حصيرة تصريف من السيليكون رمادية 35,4 × 14,8 سم لصنبور الحوض",
+          "name": "حصيرة تصريف من السيليكون رمادية 35,4 × 14,8 سم لصنبور الحوض",
+          "short_description": "حصيرة تصريف من السيليكون الرمادي بمقاس 35,4 × 14,8 سم، مصممة لتوضع حول الصنبور وتحافظ على سطح عملك نظيفاً وجافاً."
+        },
+        "en": {
+          "description": "Keep your worktop clean and dry with this grey silicone draining mat, 35.4 x 14.8 cm, designed to sit around the faucet. Practical and functional, it catches splashes and helps redirect water straight into the sink, limiting moisture and water marks around the washing area. Its soft silicone material offers good water resistance, fast drying and easy everyday care. Thanks to its 35.4 x 14.8 cm size and central cut-out, this grey mat fits easily around the base of the faucet while adding a clean, discreet finish to your kitchen or bathroom. Grooved surface, fast drying and easy care. Suitable for the kitchen, bathroom and laundry room.",
+          "meta_description": "Grey silicone draining mat 35.4 x 14.8 cm for faucet, redirects water to the sink, fast drying and easy care.",
+          "meta_keywords": "draining mat, silicone mat, faucet mat, sink draining mat, splash protection, kitchen mat",
+          "meta_title": "Grey Silicone Draining Mat 35.4 x 14.8 cm for Sink Faucet",
+          "name": "Grey Silicone Draining Mat 35.4 x 14.8 cm for Sink Faucet",
+          "short_description": "Grey silicone draining mat, 35.4 x 14.8 cm, designed to fit around the faucet and keep your worktop clean and dry."
+        },
+        "fr": {
+          "description": "Gardez votre plan de travail propre et sec avec ce tapis égouttoir en silicone gris de 35,4 x 14,8 cm, conçu pour se placer autour du robinet. Pratique et fonctionnel, il récupère les éclaboussures et aide à rediriger l’eau directement vers l’évier, afin de limiter l’humidité et les traces d’eau autour de la zone de lavage. Sa matière en silicone souple offre une bonne résistance à l’eau, un séchage rapide et un entretien facile au quotidien. Grâce à son format de 35,4 x 14,8 cm et à sa découpe centrale, ce tapis gris s’adapte facilement à la base du robinet de l’évier tout en apportant une finition propre et discrète à votre cuisine ou salle de bain. Surface rainurée, d’un séchage rapide et d’un entretien facile. Convient pour la cuisine, la salle de bain et la buanderie.",
+          "meta_description": "Tapis égouttoir en silicone gris 35,4 x 14,8 cm pour robinet, redirige l’eau vers l’évier, séchage rapide et entretien facile.",
+          "meta_keywords": "tapis égouttoir, tapis silicone, tapis robinet, égouttoir évier, protection éclaboussures, tapis cuisine",
+          "meta_title": "Tapis égouttoir en silicone gris 35,4 x 14,8 cm pour robinet d’évier",
+          "name": "Tapis égouttoir en silicone gris 35,4 x 14,8 cm pour robinet d’évier",
+          "short_description": "Tapis égouttoir en silicone gris de 35,4 x 14,8 cm, conçu pour se placer autour du robinet de l’évier et garder votre plan de travail propre et sec."
+        }
+      },
+      "sku": "doshift-43312"
+    },
+    {
+      "doshift_id": 43303,
+      "locales": {
+        "ar": {
+          "description": "حامل جداري لتلفاز بشاشة مسطحة HDTV. يتكيف مع معظم أجهزة التلفاز المسطحة من 14 إلى 42 بوصة. لون أسود، مصنوع من الفولاذ المطلي، مع تشطيب متين ومقاوم للخدوش. طقم كامل، سهل التركيب، عالي الجودة، باللون الأسود. المادة: SPCC، سماكة 1,2 مم. توافق VESA: 75 × 75 مم، 100 × 100 مم، 200 × 100 مم و200 × 200 مم. قدرة التحمل: 25 كغ. طول الملف من الجدار: 30 مم. الوزن: 0,3 كغ. المادة الرئيسية: معدن.",
+          "meta_description": "حامل جداري أسود لتلفاز من 14 إلى 42 بوصة، متوافق مع VESA من 75 × 75 إلى 200 × 200 مم، حمولة 25 كغ، فولاذ SPCC بسماكة 1,2 مم.",
+          "meta_keywords": "حامل تلفاز جداري, حامل تلفاز 14-42 بوصة, حامل VESA, حامل جداري أسود, تثبيت التلفاز, حامل شاشة مسطحة",
+          "meta_title": "حامل تلفاز جداري 14-42 بوصة – حمولة 25 كغ",
+          "name": "حامل تلفاز جداري 14-42 بوصة – حمولة 25 كغ",
+          "short_description": "حامل جداري لتلفاز بشاشة مسطحة HDTV، متوافق مع معظم أجهزة التلفاز من 14 إلى 42 بوصة."
+        },
+        "en": {
+          "description": "Wall mount for flat-screen HDTV. It fits most flat-screen TVs from 14 to 42 inches. Black colour, plated steel construction, with a durable, scratch-resistant finish. Complete kit, easy to install, very high quality, in black. Material: SPCC, thickness 1.2 mm. VESA compliance: 75 x 75 mm, 100 x 100 mm, 200 x 100 mm and 200 x 200 mm. Load capacity: 25 kg. Profile length from the wall: 30 mm. Weight: 0.3 kg. Main material: metal.",
+          "meta_description": "Black wall mount for TVs from 14 to 42 inches, VESA 75 x 75 to 200 x 200 mm, 25 kg load, SPCC steel 1.2 mm.",
+          "meta_keywords": "TV wall mount, TV bracket 14-42 inches, VESA mount, black wall mount, TV fixing, flat screen mount",
+          "meta_title": "Wall Mount TV Bracket 14-42 Inches – 25 kg Load",
+          "name": "Wall Mount TV Bracket 14-42 Inches – 25 kg Load Capacity",
+          "short_description": "Wall mount for flat-screen HDTV, fits most flat-screen TVs from 14 to 42 inches."
+        },
+        "fr": {
+          "description": "Support mural pour TV à écran plat HDTV. Il s’adapte à la plupart des téléviseurs à écran plat de 14 à 42 pouces. Couleur noire, construction en acier plaqué, avec une finition durable et résistante aux rayures. Kit complet, facile à installer et d’une très haute qualité, en noir. Matériau : SPCC, épaisseur 1,2 mm. Conformité VESA : 75 x 75 mm, 100 x 100 mm, 200 x 100 mm et 200 x 200 mm. Capacité de charge : 25 kg. Longueur du profil à partir du mur : 30 mm. Poids : 0,3 kg. Matière principale : métal.",
+          "meta_description": "Support mural noir pour TV de 14 à 42 pouces, compatible VESA 75 x 75 à 200 x 200 mm, charge 25 kg, acier SPCC 1,2 mm.",
+          "meta_keywords": "support TV mural, support TV 14-42 pouces, support VESA, support mural noir, fixation TV, support écran plat",
+          "meta_title": "Support TV mural 14-42 pouces – Charge 25 kg",
+          "name": "Support TV mural 14-42 pouces – Charge 25 kg",
+          "short_description": "Support mural pour TV à écran plat HDTV, compatible avec la plupart des téléviseurs de 14 à 42 pouces."
+        }
+      },
+      "sku": "doshift-43303"
+    },
+    {
+      "doshift_id": 44902,
+      "locales": {
+        "ar": {
+          "description": "عصارة الحمضيات اليدوية من سبيكة الألمنيوم. لونها فضي ومقاسها 229 × 114 × 102 مم. مدمجة وأنيقة. سهلة الاستعمال والتنظيف. لها مقبض سهل الضغط ومقابض طويلة سهلة الاستعمال. قابلة للغسل في غسالة الأطباق. مثالية للمطبخ أو البار. وزنها 0,3 كغ.",
+          "meta_description": "عصارة حمضيات يدوية من سبيكة الألمنيوم، لون فضي، 229 × 114 × 102 مم، قابلة للغسل في غسالة الأطباق، وزن 0,3 كغ.",
+          "meta_keywords": "عصارة حمضيات, عصارة يدوية, عصارة ألمنيوم, عصارة ليمون, أدوات المطبخ, عصارة البار",
+          "meta_title": "عصارة حمضيات يدوية من الألمنيوم",
+          "name": "عصارة حمضيات يدوية من الألمنيوم",
+          "short_description": "عصارة حمضيات يدوية من سبيكة الألمنيوم، مدمجة وأنيقة، سهلة الاستعمال والتنظيف."
+        },
+        "en": {
+          "description": "The manual citrus juicer is made from aluminium alloy. It is silver in colour and measures 229 x 114 x 102 mm. It is compact and elegant. It is easy to use and clean. It has an easy-squeeze handle and long, easy-to-use handles. It is dishwasher safe. It is ideal for the kitchen or the bar. It weighs 0.3 kg.",
+          "meta_description": "Manual citrus juicer in aluminium alloy, silver, 229 x 114 x 102 mm, dishwasher safe, weight 0.3 kg.",
+          "meta_keywords": "citrus juicer, manual juicer, aluminium juicer, lemon squeezer, kitchen utensil, bar juicer",
+          "meta_title": "Manual Aluminium Citrus Juicer",
+          "name": "Manual Aluminium Citrus Juicer",
+          "short_description": "Manual citrus juicer in aluminium alloy, compact and elegant, easy to use and clean."
+        },
+        "fr": {
+          "description": "Le presse-agrumes manuel est en alliage d’aluminium. Il est de couleur argent et mesure 229 x 114 x 102 mm. Il est compact et élégant. Il est facile à utiliser et à nettoyer. Il a une poignée facile à presser et de longues poignées faciles à utiliser. Il est lavable au lave-vaisselle. Il est idéal pour la cuisine ou le bar. Il pèse 0,3 kg.",
+          "meta_description": "Presse-agrumes manuel en alliage d’aluminium, couleur argent, 229 x 114 x 102 mm, lavable au lave-vaisselle, poids 0,3 kg.",
+          "meta_keywords": "presse-agrumes, presse-agrumes manuel, presse-agrumes aluminium, presse citron, ustensile cuisine, presse-agrumes bar",
+          "meta_title": "Presse-agrumes manuel en aluminium",
+          "name": "Presse-agrumes manuel en aluminium",
+          "short_description": "Presse-agrumes manuel en alliage d’aluminium, compact et élégant, facile à utiliser et à nettoyer."
+        }
+      },
+      "sku": "doshift-44902"
+    },
+    {
+      "doshift_id": 43298,
+      "locales": {
+        "ar": {
+          "description": "رأس صنبور مطبخ مضاد للرذاذ، يتيح التحكم في تدفق الماء ويدور 360 درجة.\n\nمزود بحجر ترشيح يساعد على تقليل الكلور والمعادن الثقيلة والمواد العضوية في الماء.\n\nيوفر المنظم تدفقا ناعما ومريحا مع تقليل استهلاك الماء.\n\nمتوافق مع معظم صنابير المغاسل الطويلة والمستديرة، بقطر مخرج من 22 مم إلى 24 مم.\n\nمصنوع من مادة PP الغذائية، ومتوفر باللون الأبيض.\n\nيزن 0.3 كغ، بتصميم عصري بسيط.",
+          "meta_description": "رأس صنبور مطبخ بفلتر ماء، مضاد للرذاذ، يدور 360 درجة، بتدفق قابل للتعديل، من مادة PP الغذائية.",
+          "meta_keywords": "فلتر ماء, صنبور مطبخ, رأس صنبور, مضاد للرذاذ, تدفق قابل للتعديل",
+          "meta_title": "فلتر ماء لصنبور المطبخ قابل للسحب 360 درجة",
+          "name": "فلتر ماء لصنبور المطبخ قابل للسحب وقابل للتعديل — دوران 360 درجة (اللون حسب التوفر)",
+          "short_description": "رأس صنبور مطبخ مضاد للرذاذ، بتدفق قابل للتعديل ودوران 360 درجة."
+        },
+        "en": {
+          "description": "Splash-proof kitchen faucet head that lets you control the water flow and rotates 360°.\n\nIt is fitted with a filter stone that helps reduce chlorine, heavy metals and organic substances in the water.\n\nIts regulator gives a soft, comfortable jet while limiting water flow.\n\nCompatible with most long and round basin faucets, with an applicable outlet diameter of 22 mm to 24 mm.\n\nMade of PP, a food-grade material, and available in white.\n\nIt weighs 0.3 kg and has a modern minimalist style.",
+          "meta_description": "Splash-proof faucet filter head with 360° rotation, adjustable flow, made of food-grade PP.",
+          "meta_keywords": "faucet water filter, kitchen faucet head, splash-proof, adjustable flow, 360 rotation",
+          "meta_title": "Retractable Faucet Water Filter 360°",
+          "name": "Retractable Adjustable Faucet Water Filter — 360° (Colour as Available)",
+          "short_description": "Splash-proof kitchen faucet head with adjustable flow and 360° rotation."
+        },
+        "fr": {
+          "description": "Tête de robinet de cuisine anti-éclaboussures, à débit réglable et rotative à 360°, pour l'évier.\n\nElle est équipée d'une pierre filtrante qui aide à réduire le chlore, les métaux lourds et les substances organiques dans l'eau.\n\nSon régulateur offre un jet doux et confortable, tout en limitant le débit d'eau.\n\nCompatible avec la plupart des robinets de lavabo longs et ronds, avec un diamètre de sortie de 22 mm à 24 mm.\n\nFabriquée en PP, un matériau de qualité alimentaire, elle est disponible en blanc.\n\nElle pèse 0,3 kg et son style est minimaliste et moderne.",
+          "meta_description": "Tête de robinet filtrante anti-éclaboussures, rotative à 360°, à débit réglable, en PP de qualité alimentaire.",
+          "meta_keywords": "filtre à eau robinet, tête de robinet, robinet cuisine, anti-éclaboussures, débit réglable",
+          "meta_title": "Filtre à eau pour robinet rétractable 360°",
+          "name": "Filtre à eau pour robinet rétractable et réglable — 360° (couleur selon disponibilité)",
+          "short_description": "Tête de robinet de cuisine anti-éclaboussures, à débit réglable et rotative à 360°, pour l'évier."
+        }
+      },
+      "sku": "doshift-43298"
+    },
+    {
+      "doshift_id": 43284,
+      "locales": {
+        "ar": {
+          "description": "رأس خلاط مرن من الفولاذ المقاوم للصدأ برأس دوار.\n\nمتوافق مع جميع الصنابير القياسية.\n\nيوفر تدفق ماء مضغوطا أو على شكل نافورة.\n\nحل أساسي لأحواض المطبخ.\n\nيدور رأسه بسهولة في جميع الاتجاهات لتسهيل العمل في المطبخ.\n\nالموديل 304، باللون الفضي، من الفولاذ المقاوم للصدأ المرن.\n\nيزن 0.1 كغ.",
+          "meta_description": "رأس صنبور مطبخ مرن من الفولاذ المقاوم للصدأ، يدور 360 درجة، موديل 304، باللون الفضي.",
+          "meta_keywords": "رأس صنبور, صنبور مطبخ, فولاذ مقاوم للصدأ, رأس دوار, دوران 360",
+          "meta_title": "رأس صنبور مطبخ دوار من الفولاذ المقاوم للصدأ 360 درجة",
+          "name": "رأس صنبور مطبخ دوار من الفولاذ المقاوم للصدأ — 360 درجة",
+          "short_description": "رأس خلاط مرن من الفولاذ المقاوم للصدأ، برأس دوار يدور 360 درجة."
+        },
+        "en": {
+          "description": "Flexible stainless steel mixer head with a pivoting head.\n\nCompatible with all standard faucets.\n\nIt delivers a pressurised water jet or a fountain spray.\n\nAn essential faucet solution for kitchen sinks.\n\nIts rotating head turns easily in every direction to make kitchen work easier.\n\nModel 304, silver colour, flexible stainless steel.\n\nIt weighs 0.1 kg.",
+          "meta_description": "Flexible stainless steel kitchen faucet head, rotating 360°, model 304, silver colour.",
+          "meta_keywords": "faucet head, kitchen faucet, stainless steel, pivoting head, 360 rotation",
+          "meta_title": "Rotating Stainless Steel Kitchen Faucet Head 360°",
+          "name": "Rotating Stainless Steel Kitchen Faucet Head — 360°",
+          "short_description": "Flexible stainless steel mixer head with a pivoting head that rotates 360°."
+        },
+        "fr": {
+          "description": "Tête de mélangeur flexible en acier inoxydable, à tête pivotante.\n\nCompatible avec tous les robinets standard.\n\nElle offre un jet d'eau sous pression ou en fontaine.\n\nC'est une solution indispensable pour les éviers de cuisine.\n\nSa tête rotative se tourne facilement dans tous les sens pour faciliter le travail dans la cuisine.\n\nModèle 304, couleur argent, en acier inoxydable flexible.\n\nElle pèse 0,1 kg.",
+          "meta_description": "Tête de robinet de cuisine flexible en acier inoxydable, rotative à 360°, modèle 304, couleur argent.",
+          "meta_keywords": "tête de robinet, robinet cuisine, acier inoxydable, tête pivotante, rotative 360",
+          "meta_title": "Tête de robinet rotative en acier inoxydable 360°",
+          "name": "Tête de robinet de cuisine rotative en acier inoxydable — 360°",
+          "short_description": "Tête de mélangeur flexible en acier inoxydable, à tête pivotante et rotative à 360°, pour l'évier de cuisine."
+        }
+      },
+      "sku": "doshift-43284"
+    },
+    {
+      "doshift_id": 43274,
+      "locales": {
+        "ar": {
+          "description": "اعتني بيديك وقدميك وأظافرك مع طقم المانيكير والباديكير هذا من 16 قطعة، المصمم للعناية الكاملة في المنزل أو أثناء التنقل.\n\nصغير وعملي، يجمع هذا الطقم جميع الأدوات الأساسية لقص الأظافر وبردها وتنظيفها والعناية بها بدقة.\n\nيشمل مقصات أظافر، ومقصا، وملقطا للزوائد الجلدية، ومبردا، وملاقط، وأداة لدفع الزوائد الجلدية، وأدوات متخصصة أخرى لعناية احترافية.\n\nمصنوعة من الفولاذ المقاوم للصدأ عالي الجودة، توفر الأدوات مقاومة ممتازة للتآكل ومتانة طويلة وقصا دقيقا.\n\nمتين ودقيق ومقاوم للصدأ، يناسب هذا الطقم الرجال والنساء، بحجم صغير وسهل الحمل.",
+          "meta_description": "طقم كامل للعناية بالأظافر من 16 قطعة من الفولاذ المقاوم للصدأ، صغير وسهل الحمل، للرجال والنساء.",
+          "meta_keywords": "طقم مانيكير, طقم باديكير, العناية بالأظافر, فولاذ مقاوم للصدأ, مقص أظافر",
+          "meta_title": "طقم مانيكير وباديكير احترافي 16 قطعة",
+          "name": "طقم مانيكير وباديكير احترافي — 16 قطعة",
+          "short_description": "طقم مانيكير وباديكير من 16 قطعة للعناية باليدين والقدمين والأظافر، في المنزل أو أثناء التنقل."
+        },
+        "en": {
+          "description": "Take care of your hands, feet and nails with this 16-piece manicure and pedicure kit, designed for complete care at home or on the go.\n\nCompact and practical, this set brings together all the essential tools to cut, file, clean and care for nails with precision.\n\nIt includes nail clippers, scissors, a cuticle nipper, a file, tweezers, a cuticle pusher and other specialist tools for professional care.\n\nMade of high-quality stainless steel, the accessories offer excellent corrosion resistance, long durability and a clean cut.\n\nDurable, precise and rust-resistant, this kit suits men and women, in a compact and portable format.",
+          "meta_description": "Complete 16-piece nail care set in stainless steel, compact and portable, for men and women.",
+          "meta_keywords": "manicure kit, pedicure kit, nail care, stainless steel, nail clippers",
+          "meta_title": "Professional Manicure and Pedicure Kit 16 Pieces",
+          "name": "Professional Manicure and Pedicure Kit — 16 Pieces",
+          "short_description": "16-piece manicure and pedicure kit for complete hand, foot and nail care at home or on the go."
+        },
+        "fr": {
+          "description": "Prenez soin de vos mains, de vos pieds et de vos ongles avec ce kit de manucure et pédicure de 16 pièces, conçu pour l'entretien complet des ongles à domicile ou en déplacement.\n\nCompact et pratique, cet ensemble réunit tous les outils essentiels pour couper, limer, nettoyer et entretenir les ongles avec précision.\n\nIl comprend des coupe-ongles, des ciseaux, une pince à cuticules, une lime, des pinces, un repousse-cuticules et d'autres outils spécialisés pour un soin professionnel.\n\nFabriqués en acier inoxydable de haute qualité, les accessoires offrent une excellente résistance à la corrosion, une longue durabilité et une coupe nette.\n\nDurable, précis et résistant à la rouille, ce kit convient aux hommes comme aux femmes, dans un format compact et portable.",
+          "meta_description": "Ensemble complet de soin des ongles de 16 pièces en acier inoxydable, compact et portable, pour hommes et femmes.",
+          "meta_keywords": "kit manucure, kit pédicure, soin des ongles, acier inoxydable, coupe-ongles",
+          "meta_title": "Kit de manucure et pédicure professionnel 16 pièces",
+          "name": "Kit de manucure et pédicure professionnel — 16 pièces",
+          "short_description": "Kit complet de 16 pièces pour l'entretien des mains, des pieds et des ongles, à la maison ou en déplacement."
+        }
+      },
+      "sku": "doshift-43274"
+    },
+    {
+      "doshift_id": 44859,
+      "locales": {
+        "ar": {
+          "description": "رأس خلاط مرن من السيليكون برأس دوار.\n\nمتوافق مع جميع الصنابير القياسية.\n\nيوفر تدفق ماء مضغوطا أو على شكل نافورة.\n\nحل أساسي لأحواض المطبخ.\n\nيدور رأسه بسهولة في جميع الاتجاهات ويوفر مرونة وعملية لجميع عمليات الغسل.\n\nمن السيليكون والفولاذ المقاوم للصدأ، مرن 360 درجة، موديل للمطبخ.\n\nيزن 0.2 كغ ومتوفر بالأصفر أو الأسود أو الأحمر أو الأزرق.",
+          "meta_description": "رأس صنبور مرن من السيليكون والفولاذ المقاوم للصدأ، يدور 360 درجة، لحوض المطبخ.",
+          "meta_keywords": "رأس صنبور, صنبور مطبخ, سيليكون, فولاذ مقاوم للصدأ, دوران 360",
+          "meta_title": "رأس صنبور دوار مرن 360 درجة",
+          "name": "رأس صنبور دوار موفر للماء — مرن 360 درجة من السيليكون والفولاذ المقاوم للصدأ (اللون حسب التوفر)",
+          "short_description": "رأس خلاط مرن برأس دوار يدور 360 درجة، لتسهيل العمل في المطبخ."
+        },
+        "en": {
+          "description": "Flexible silicone mixer head with a pivoting head.\n\nCompatible with all standard faucets.\n\nIt delivers a pressurised water jet or a fountain spray.\n\nAn essential faucet solution for kitchen sinks.\n\nIts rotating head turns easily in every direction and offers flexibility and practicality for all kinds of washing.\n\nMade of silicone and stainless steel, flex 360°, kitchen model.\n\nIt weighs 0.2 kg and is available in yellow, black, red or blue.",
+          "meta_description": "Flexible silicone and stainless steel faucet head, rotating 360°, for the kitchen sink.",
+          "meta_keywords": "faucet head, kitchen faucet, silicone, stainless steel, 360 rotation",
+          "meta_title": "Rotating Flexible Faucet Head 360°",
+          "name": "Rotating Water-Saving Faucet Head — Flexible 360° Silicone and Stainless Steel (Colour as Available)",
+          "short_description": "Flexible mixer head with a pivoting head that rotates 360°, to make kitchen work easier."
+        },
+        "fr": {
+          "description": "Tête de mélangeur flexible en silicone, à tête pivotante.\n\nCompatible avec tous les robinets standard.\n\nElle offre un jet d'eau sous pression ou en fontaine.\n\nC'est une solution indispensable pour les éviers de cuisine.\n\nSa tête rotative se tourne facilement dans tous les sens et offre flexibilité et praticité pour tous les lavages.\n\nEn silicone et acier inoxydable, flex 360°, modèle cuisine.\n\nElle pèse 0,2 kg et est disponible en jaune, noir, rouge ou bleu.",
+          "meta_description": "Tête de robinet flexible en silicone et acier inoxydable, rotative à 360°, pour l'évier de cuisine.",
+          "meta_keywords": "tête de robinet, robinet cuisine, silicone, acier inoxydable, rotative 360",
+          "meta_title": "Tête de robinet rotative flexible 360°",
+          "name": "Tête de robinet rotative économiseuse d'eau — flex 360° en silicone et acier inoxydable (couleur selon disponibilité)",
+          "short_description": "Tête de mélangeur flexible à tête pivotante, rotative à 360°, pour faciliter le travail dans la cuisine."
+        }
+      },
+      "sku": "doshift-44859"
+    },
+    {
+      "doshift_id": 44855,
+      "locales": {
+        "ar": {
+          "description": "هذه الدباسة مصممة لتدبيس حتى 25 ورقة.\n\nصغيرة الحجم، مثالية للتدبيس اليومي.\n\nتحتوي على مؤشر لانخفاض مستوى الدبابيس، وتتضمن مزيل دبابيس لسحبها بسهولة.\n\nمتوفرة بألوان زاهية وعصرية.\n\nتستخدم دبابيس من نوع 24/6 و26/6، وتعبأ من الأعلى بسعة 100 دبوس.\n\nبتصميم صغير ومتكامل، تعمل يدويا.\n\nتزن 0.3 كغ، بلون أسود، ومصنوعة من المعدن وABS.",
+          "meta_description": "دباسة صغيرة تدبس حتى 25 ورقة، مع مزيل دبابيس مدمج، بسعة 100 دبوس، من المعدن وABS.",
+          "meta_keywords": "دباسة, دباسة كماشة, دبابيس, مكتب, معدن",
+          "meta_title": "دباسة كماشة صغيرة 10 سم",
+          "name": "دباسة كماشة صغيرة 10 سم (اللون حسب التوفر)",
+          "short_description": "دباسة صغيرة مصممة لتدبيس حتى 25 ورقة، مثالية للتدبيس اليومي."
+        },
+        "en": {
+          "description": "This stapler is designed to staple up to 25 sheets.\n\nCompact, it is ideal for everyday stapling.\n\nIt has a low-staple indicator and a built-in staple remover for easy staple removal.\n\nIt is available in bright, trendy colours.\n\nIt uses 24/6 and 26/6 staples, loads from the top and holds 100 staples.\n\nWith a compact, integrated style, it works manually.\n\nIt weighs 0.3 kg, is black in colour and is made of metal and ABS.",
+          "meta_description": "Compact stapler for up to 25 sheets, with built-in staple remover, 100-staple capacity, metal and ABS.",
+          "meta_keywords": "stapler, plier stapler, staples, office, metal ABS",
+          "meta_title": "Compact Plier Stapler 10 cm",
+          "name": "Compact Plier Stapler 10 cm (Colour as Available)",
+          "short_description": "Compact stapler designed to staple up to 25 sheets, ideal for everyday stapling."
+        },
+        "fr": {
+          "description": "Cette agrafeuse est conçue pour agrafer jusqu'à 25 feuilles.\n\nCompacte, elle est idéale pour l'agrafage quotidien.\n\nElle dispose d'un indicateur de faible niveau d'agrafes et intègre une dégrafeuse pour retirer les agrafes facilement.\n\nElle est disponible en couleurs vives et tendance.\n\nElle utilise des agrafes de type 24/6 et 26/6, se recharge par le haut et a une capacité de 100 agrafes.\n\nDe style compact et intégré, elle fonctionne manuellement.\n\nElle pèse 0,3 kg, est de couleur noire et est faite de métal et d'ABS.",
+          "meta_description": "Agrafeuse compacte qui agrafe jusqu'à 25 feuilles, avec dégrafeuse intégrée, capacité de 100 agrafes, en métal et ABS.",
+          "meta_keywords": "agrafeuse, agrafeuse pince, agrafes, bureau, métal ABS",
+          "meta_title": "Agrafeuse pince compacte 10 cm",
+          "name": "Agrafeuse pince compacte 10 cm (couleur selon disponibilité)",
+          "short_description": "Agrafeuse compacte conçue pour agrafer jusqu'à 25 feuilles, idéale pour l'agrafage quotidien."
+        }
+      },
+      "sku": "doshift-44855"
+    },
+    {
+      "doshift_id": 44842,
+      "locales": {
+        "ar": {
+          "description": "موزع شريط لاصق للمكتب من مادة ABS عالية الجودة ومتينة، مع وسائد مانعة للانزلاق لاستخدام سهل بيد واحدة.\n\nإكسسوار عملي يمكن وضعه في أي مكان.\n\nيمكن استخدامه لإغلاق الأظرف أو لتزيين المكتب بتثبيت مختلف عناصر الزينة بسهولة.\n\nيمكن قص الأشرطة بالطول المطلوب بسرعة وسهولة.\n\nعمره طويل ويقطع الشريط بنظافة وفورا.",
+          "meta_description": "موزع شريط لاصق للمكتب من ABS، مانع للانزلاق، بيد واحدة، يقطع الشريط بنظافة.",
+          "meta_keywords": "موزع شريط لاصق, شريط لاصق, مكتب, ABS, موزع",
+          "meta_title": "موزع شريط لاصق صغير للمكتب 814",
+          "name": "موزع شريط لاصق صغير للمكتب — موديل 814 (اللون حسب التوفر)",
+          "short_description": "موزع شريط لاصق من ABS متين، بوسائد مانعة للانزلاق، سهل الاستخدام بيد واحدة."
+        },
+        "en": {
+          "description": "Desktop tape dispenser made of high-quality, durable ABS, with non-slip pads for easy one-hand use.\n\nIt is a practical accessory to place anywhere.\n\nIt can be used to seal envelopes or to decorate a desk by easily attaching various decorative items.\n\nTapes of the required length can be cut quickly and easily.\n\nIt has a long service life and cuts tape cleanly and instantly.",
+          "meta_description": "Desktop adhesive tape dispenser in ABS, non-slip, one-hand use, cuts tape cleanly.",
+          "meta_keywords": "tape dispenser, adhesive tape, desk, ABS, dispenser",
+          "meta_title": "Mini Desktop Adhesive Tape Dispenser 814",
+          "name": "Mini Desktop Adhesive Tape Dispenser — Model 814 (Colour as Available)",
+          "short_description": "Durable ABS tape dispenser with non-slip pads, easy to use with one hand."
+        },
+        "fr": {
+          "description": "Distributeur de ruban adhésif de table en ABS de haute qualité et durable, avec des coussinets antidérapants pour une utilisation facile à une main.\n\nC'est un accessoire pratique à poser n'importe où.\n\nIl peut servir à sceller des enveloppes ou à décorer un bureau en y fixant facilement divers articles de décoration.\n\nLes rubans de la longueur souhaitée se coupent rapidement et facilement.\n\nIl a une longue durée de vie et coupe le ruban proprement et immédiatement.",
+          "meta_description": "Distributeur de ruban adhésif de table en ABS, antidérapant, à une main, qui coupe le ruban proprement.",
+          "meta_keywords": "distributeur ruban adhésif, ruban adhésif, bureau, ABS, dévidoir",
+          "meta_title": "Mini distributeur de ruban adhésif de table 814",
+          "name": "Mini distributeur de ruban adhésif de table — modèle 814 (couleur selon disponibilité)",
+          "short_description": "Distributeur de ruban adhésif en ABS durable, à coussinets antidérapants, facile à utiliser d'une seule main."
+        }
+      },
+      "sku": "doshift-44842"
+    },
+    {
+      "doshift_id": 44829,
+      "locales": {
+        "ar": {
+          "description": "كأس شفط كهربائي قوي 8 بوصة، بشفط تلقائي بضغطة زر واحدة، مع صمام هواء، سهل الاستخدام.\n\nكأس الشفط المطاطي يوفر قوة شفط عالية.\n\nمتين، يتحمل حمولة تصل إلى 200 كغ، وعملي في الاستخدام.\n\nيأتي في علبة بلاستيكية تحميه أثناء النقل.\n\nيمكن استخدامه لنقل الأشياء المسطحة مثل الزجاج وبلاط السيراميك والحجر.\n\nجلد الشفط المطاطي يوفر قوة شفط عالية وعملية كبيرة.",
+          "meta_description": "كأس شفط كهربائي 8 بوصة، شفط تلقائي بضغطة زر، حمولة حتى 200 كغ، للزجاج والبلاط.",
+          "meta_keywords": "كأس شفط, شفط كهربائي, نقل الزجاج, بلاط, أدوات",
+          "meta_title": "كأس شفط كهربائي قوي 8 بوصة",
+          "name": "كأس شفط كهربائي قوي 8 بوصة لنقل الزجاج والبلاط والأرضيات (اللون حسب التوفر)",
+          "short_description": "كأس شفط كهربائي قوي 8 بوصة، بشفط تلقائي بضغطة زر واحدة، مع صمام هواء."
+        },
+        "en": {
+          "description": "Powerful 8-inch electric vacuum suction cup with one-button automatic suction and an air valve, easy to use.\n\nIts rubber suction cup provides strong suction.\n\nTough and practical, it can carry a load of up to 200 kg.\n\nIt comes in a plastic box that protects it during transport.\n\nIt can be used to carry flat objects such as glass, ceramic tiles and stone.\n\nIts rubber suction skin offers strong suction and great practicality.",
+          "meta_description": "8-inch electric vacuum suction cup, one-button automatic suction, load up to 200 kg, for glass and tiles.",
+          "meta_keywords": "suction cup, vacuum suction cup, glass handling, tiles, lifting",
+          "meta_title": "Heavy-Duty Electric Vacuum Suction Cup 8 Inches",
+          "name": "Heavy-Duty Electric Vacuum Suction Cup 8 Inches for Glass, Tiles and Floors (Colour as Available)",
+          "short_description": "Powerful 8-inch electric vacuum suction cup with one-button automatic suction and an air valve."
+        },
+        "fr": {
+          "description": "Ventouse puissante à vide électrique de 8 pouces, à aspiration automatique d'un seul bouton, avec une valve d'air, facile d'utilisation.\n\nSa ventouse en caoutchouc offre une forte aspiration.\n\nRobuste, elle supporte une charge qui peut atteindre 200 kg, et son utilisation est pratique.\n\nElle est livrée dans une boîte en plastique qui la protège pendant le transport.\n\nElle peut servir à transporter des objets plats tels que le verre, les carreaux de céramique et la pierre.\n\nSa peau d'aspiration en caoutchouc offre une forte aspiration et une grande praticité.",
+          "meta_description": "Ventouse à vide électrique de 8 pouces, aspiration automatique à un bouton, charge jusqu'à 200 kg, pour verre et carrelage.",
+          "meta_keywords": "ventouse, ventouse à vide, manutention, verre, carrelage",
+          "meta_title": "Ventouse à vide électrique robuste 8 pouces",
+          "name": "Ventouse à vide électrique robuste 8 pouces pour vitres, carrelages et sols (couleur selon disponibilité)",
+          "short_description": "Ventouse puissante à vide électrique de 8 pouces, à aspiration automatique à un bouton, avec valve à air."
+        }
+      },
+      "sku": "doshift-44829"
+    },
+    {
+      "doshift_id": 43217,
+      "locales": {
+        "ar": {
+          "description": "جهاز الكروك مسيو متعدد الاستخدامات ويسمح بتحضير أنواع مختلفة من الوجبات الخفيفة اللذيذة.\n\nسيكون أفضل حليف لك لتحضير ساندويتش كروك مسيو بالجبن الذهبي لوجبة الغداء.\n\nتصميمه الأنيق يجمع بين الأسود والفولاذ المقاوم للصدأ المصقول.\n\nألواح الساندويتش الأعمق تتسع لمزيد من المكونات.\n\nيقطع الساندويتشات المحمصة إلى قسمين بحواف مغلقة بإحكام.\n\nألواحه غير لاصقة.\n\nالموديل: آلة ساندويتش. الوزن: 1 كغ. اللون: أسود. المادة الرئيسية: فولاذ مقاوم للصدأ وABS.",
+          "meta_description": "جهاز كروك مسيو متعدد الاستخدامات ماندين، بألواح غير لاصقة عميقة، بتصميم أسود وفولاذ مصقول.",
+          "meta_keywords": "جهاز بانيني, كروك مسيو, آلة ساندويتش, ماندين, ألواح غير لاصقة",
+          "meta_title": "جهاز بانيني وكروك مسيو كهربائي ماندين",
+          "name": "جهاز بانيني وساندويتش كروك مسيو كهربائي ماندين",
+          "short_description": "جهاز كروك مسيو متعدد الاستخدامات لتحضير أنواع مختلفة من الوجبات الخفيفة اللذيذة."
+        },
+        "en": {
+          "description": "The croque-monsieur maker is versatile, letting you prepare different kinds of delicious snacks.\n\nIt will be your best ally for making a golden cheese croque-monsieur for lunch.\n\nIts elegant design combines black and brushed stainless steel.\n\nIts deeper sandwich plates hold more ingredients.\n\nIt cuts grilled sandwiches into two, with well-sealed edges.\n\nIts plates are non-stick.\n\nModel: sandwich machine. Weight: 1 kg. Colour: black. Main material: stainless steel and ABS.",
+          "meta_description": "Versatile Mandine croque-monsieur maker, deep non-stick plates, black and brushed steel design.",
+          "meta_keywords": "panini maker, croque-monsieur, sandwich machine, Mandine, non-stick plates",
+          "meta_title": "Mandine Electric Panini and Croque-Monsieur Maker",
+          "name": "Mandine Electric Panini and Croque-Monsieur Maker",
+          "short_description": "Versatile croque-monsieur maker for preparing different kinds of delicious snacks."
+        },
+        "fr": {
+          "description": "L'appareil à croque-monsieur est polyvalent et permet de préparer différents types d'en-cas délicieux.\n\nIl sera votre meilleur allié pour préparer un croque-monsieur au fromage doré pour votre repas de midi.\n\nSon design élégant allie le noir et l'inox brossé.\n\nSes plaques à sandwichs plus profondes contiennent plus d'ingrédients.\n\nIl coupe en deux sandwichs grillés aux bords bien refermés.\n\nSes plaques sont antiadhésives.\n\nModèle : machine à sandwich. Poids : 1 kg. Couleur : noir. Matière principale : acier inoxydable et ABS.",
+          "meta_description": "Appareil à croque-monsieur polyvalent Mandine, plaques antiadhésives profondes, design noir et inox brossé.",
+          "meta_keywords": "appareil à panini, croque-monsieur, machine à sandwich, Mandine, plaques antiadhésives",
+          "meta_title": "Appareil à panini et croque-monsieur électrique Mandine",
+          "name": "Appareil à panini et croque-monsieur électrique Mandine",
+          "short_description": "Appareil à croque-monsieur polyvalent pour préparer différents types d'en-cas délicieux."
+        }
+      },
+      "sku": "doshift-43217"
+    },
+    {
+      "doshift_id": 43212,
+      "locales": {
+        "ar": {
+          "description": "احم داخل سيارتك من الشمس والحرارة مع واقي الشمس القابل للسحب هذا، العملي وسهل التركيب.\n\nبفضل نظامه القابل للتعديل، يثبت بسرعة على النافذة وينفتح حسب الحاجة لراحة أكبر للركاب.\n\nقماشه الشبكي يقلل الوهج مع الحفاظ على رؤية جيدة نحو الخارج.\n\nمثالي للرحلات اليومية والسفر والأطفال في الخلف، وللحفاظ على مقصورة أكثر راحة في الصيف.\n\nالأبعاد: 58 × 128 سم. الاستخدام: النافذة الجانبية والحماية من الشمس. النظام: قابل للسحب وقابل للتعديل. التركيب: تثبيت بسيط بأكواب شفط. المادة: شبكة متينة.\n\nيحمي من الأشعة فوق البنفسجية، ويحسن الراحة، ويسهل تخزينه. يناسب السيارات وسيارات الدفع الرباعي والفانات.",
+          "meta_description": "واقي شمس قابل للسحب للسيارة 58 × 128 سم، من شبكة متينة، بتثبيت بأكواب شفط، حماية من الأشعة فوق البنفسجية.",
+          "meta_keywords": "واقي شمس سيارة, واقي شمس قابل للسحب, حماية من الشمس, نافذة سيارة, مضاد للأشعة فوق البنفسجية",
+          "meta_title": "واقي شمس قابل للسحب للسيارة 58 × 128 سم",
+          "name": "واقي شمس قابل للسحب للسيارة — 58 × 128 سم",
+          "short_description": "واقي شمس قابل للسحب عملي وسهل التركيب، لحماية داخل السيارة من الشمس والحرارة."
+        },
+        "en": {
+          "description": "Protect your car's interior from sun and heat with this practical, easy-to-install retractable sunshade.\n\nThanks to its adjustable system, it fixes quickly onto the window and extends as needed for more passenger comfort.\n\nIts mesh fabric reduces glare while keeping good visibility to the outside.\n\nIdeal for daily trips, travel, children in the back, or keeping the cabin more pleasant in summer.\n\nDimensions: 58 x 128 cm. Use: side window and sun protection. System: retractable and adjustable. Installation: simple fixing with suction cups. Material: resistant mesh.\n\nIt protects against UV rays, improves comfort and stores easily. It suits cars, SUVs and vans.",
+          "meta_description": "Retractable car sunshade 58 x 128 cm, resistant mesh, suction-cup fixing, UV protection.",
+          "meta_keywords": "car sunshade, retractable sunshade, sun protection, car window, UV protection",
+          "meta_title": "Retractable Car Sunshade 58 x 128 cm",
+          "name": "Retractable Car Sunshade — 58 x 128 cm",
+          "short_description": "Practical, easy-to-install retractable sunshade to protect your car's interior from sun and heat."
+        },
+        "fr": {
+          "description": "Protégez l'intérieur de votre voiture contre le soleil et la chaleur avec ce pare-soleil rétractable pratique et facile à installer.\n\nGrâce à son système ajustable, il se fixe rapidement sur la vitre et se déploie selon vos besoins pour offrir plus de confort aux passagers.\n\nSon tissu maillé permet de réduire l'éblouissement tout en gardant une bonne visibilité vers l'extérieur.\n\nIdéal pour les trajets quotidiens, les voyages, les enfants à l'arrière ou pour garder l'habitacle plus agréable en été.\n\nDimensions : 58 x 128 cm. Utilisation : vitre latérale et protection solaire. Système : rétractable et ajustable. Installation : fixation simple avec ventouses. Matière : maille résistante.\n\nIl protège des rayons UV, améliore le confort et se range facilement. Il convient aux voitures, aux SUV et aux vans.",
+          "meta_description": "Pare-soleil rétractable pour voiture de 58 x 128 cm, en maille résistante, fixation par ventouses, protection UV.",
+          "meta_keywords": "pare-soleil voiture, pare-soleil rétractable, protection solaire, vitre voiture, anti-UV",
+          "meta_title": "Pare-soleil rétractable pour voiture 58 x 128 cm",
+          "name": "Pare-soleil rétractable pour voiture — 58 x 128 cm",
+          "short_description": "Pare-soleil rétractable pratique et facile à installer, pour protéger l'intérieur de la voiture du soleil et de la chaleur."
+        }
+      },
+      "sku": "doshift-43212"
+    },
+    {
+      "doshift_id": 44787,
+      "locales": {
+        "ar": {
+          "description": "مصحح إصبع قدم مريح مصمم لدعم إبهام القدم، بثبات جيد وراحة عند ارتدائه يوميا أو أثناء الراحة.\n\nمزود بأشرطة قابلة للتعديل وهيكل مفصلي مرن، يتيح تعديلا مخصصا ليناسب مختلف أشكال القدم.\n\nوسادته الجل الناعمة تحمي المنطقة الحساسة وتساعد على تقليل الاحتكاك والضغط داخل الحذاء.\n\nتصميمه الخفيف والمسامي يوفر دعما فعالا دون إعاقة حركات القدم الطبيعية.\n\nالاستخدام: نهارا أو ليلا. المادة: قماش مسامي وبلاستيك طبي. المقاس: قابل للتعديل، يناسب معظم الأقدام.",
+          "meta_description": "دعامة تقويمية لإبهام القدم، بمفصلة مرنة، أشرطة قابلة للتعديل، وسادة جل، للاستخدام نهارا أو ليلا.",
+          "meta_keywords": "مصحح إبهام القدم, دعامة إصبع, إبهام القدم, تقويمي, مفصلة مرنة",
+          "meta_title": "مصحح إبهام القدم الأروح القابل للتعديل — دعامة تقويمية",
+          "name": "مصحح إبهام القدم الأروح القابل للتعديل — دعامة تقويمية لإبهام القدم بمفصلة مرنة",
+          "short_description": "دعامة تقويمية مريحة لإبهام القدم، بأشرطة قابلة للتعديل ومفصلة مرنة."
+        },
+        "en": {
+          "description": "Ergonomic toe corrector designed to support the big toe, with stable support and comfortable wear every day or during rest.\n\nFitted with adjustable straps and a flexible hinged structure, it allows a personalised fit for different foot shapes.\n\nIts soft gel cushion protects the sensitive area and helps reduce friction and pressure inside shoes.\n\nIts light, breathable design provides effective support without restricting the foot's natural movements.\n\nUse: day or night. Material: breathable fabric and medical plastic. Size: adjustable, fits most feet.",
+          "meta_description": "Orthopaedic big toe splint with flexible hinge, adjustable straps, gel cushion, for day or night use.",
+          "meta_keywords": "bunion corrector, toe splint, big toe, orthopaedic, flexible hinge",
+          "meta_title": "Adjustable Bunion Corrector — Orthopaedic Toe Splint",
+          "name": "Adjustable Bunion Corrector — Orthopaedic Big Toe Splint with Flexible Hinge",
+          "short_description": "Ergonomic orthopaedic splint for the big toe, with adjustable straps and a flexible hinge."
+        },
+        "fr": {
+          "description": "Correcteur d'orteil ergonomique conçu pour maintenir le gros orteil, avec un soutien stable et un port confortable au quotidien ou pendant le repos.\n\nDoté de sangles réglables et d'une structure articulée flexible, il permet d'ajuster le maintien selon la morphologie du pied et d'offrir un ajustement personnalisé.\n\nSon coussinet en gel, d'une grande douceur, protège la zone sensible de l'oignon et aide à réduire les frottements et la pression à l'intérieur des chaussures.\n\nSa conception légère et respirante assure un maintien efficace sans gêner les mouvements naturels du pied.\n\nUtilisation : jour ou nuit. Matériau : tissu respirant et plastique médical. Taille : ajustable, convient à la plupart des pieds.",
+          "meta_description": "Attelle orthopédique pour gros orteil, à charnière flexible, sangles réglables, coussinet en gel, utilisation jour ou nuit.",
+          "meta_keywords": "correcteur hallux valgus, attelle orteil, gros orteil, orthopédique, charnière flexible",
+          "meta_title": "Correcteur d'hallux valgus réglable — attelle orthopédique",
+          "name": "Correcteur d'hallux valgus réglable — attelle orthopédique pour gros orteil à charnière flexible",
+          "short_description": "Attelle orthopédique ergonomique pour le gros orteil, avec des sangles réglables et une charnière flexible, d'un port confortable au quotidien ou pendant le repos."
+        }
+      },
+      "sku": "doshift-44787"
+    }
+  ]
+}
