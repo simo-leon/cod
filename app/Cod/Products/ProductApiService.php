@@ -695,7 +695,15 @@ class ProductApiService
     protected function saveLocales(Product $product, array $locales, array $extra = [], bool $generateUrlKeys = false): array
     {
         $written = [];
-        $attributes = $this->editableAttributes();
+        // Only attributes actually provided may be written. On update
+        // $extra is empty, so `status` must NOT be in the list:
+        // saveValues() normalises a missing boolean to false, which
+        // silently deactivated every product on every update. On create
+        // $extra carries price + status, so they stay included there.
+        $attributes = $this->attributes->findWhereIn(
+            'code',
+            array_merge(self::LOCALE_FIELDS, array_keys($extra))
+        );
         $channel = $this->defaultChannelCode();
         $defaultLocale = $this->defaultLocaleCode();
 
