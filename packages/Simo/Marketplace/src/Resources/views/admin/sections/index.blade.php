@@ -14,9 +14,20 @@
             </p>
         </div>
 
-        <a href="{{ $homepageSettingsUrl }}" class="primary-button whitespace-nowrap">
-            @lang('simo-marketplace::app.sections.homepage-settings')
-        </a>
+        <div class="flex flex-wrap items-center gap-2.5">
+            <v-create-theme-form>
+                <button
+                    type="button"
+                    class="primary-button whitespace-nowrap"
+                >
+                    @lang('admin::app.settings.themes.index.create-btn')
+                </button>
+            </v-create-theme-form>
+
+            <a href="{{ $homepageSettingsUrl }}" class="primary-button whitespace-nowrap">
+                @lang('simo-marketplace::app.sections.homepage-settings')
+            </a>
+        </div>
     </div>
 
     <div class="mt-6 rounded-lg border border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-900">
@@ -66,4 +77,6 @@
             </div>
         @endif
     </div>
+
+    @include('admin::settings.themes.create-form')
 </x-admin::layouts>
