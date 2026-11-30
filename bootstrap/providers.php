@@ -2,6 +2,7 @@
 
 use App\Providers\AppServiceProvider;
 use App\Providers\CodServiceProvider;
+use Simo\Marketplace\Providers\MarketplaceServiceProvider;
 use Webkul\Admin\Providers\AdminServiceProvider;
 use Webkul\Attribute\Providers\AttributeServiceProvider;
 use Webkul\BookingProduct\Providers\BookingProductServiceProvider;
@@ -54,6 +55,11 @@ return [
      * COD System service provider.
      */
     CodServiceProvider::class,
+
+    /**
+     * Simo Marketplace service provider (plan 3 — flat admin sidebar).
+     */
+    MarketplaceServiceProvider::class,
 
     /**
      * Webkul's service providers.
