@@ -149,7 +149,7 @@ $gridTabletColumns = min(3, $gridDesktopColumns);
                                 </template>
 
                                 <!-- Empty Products Container -->
-                                <template v-else>
+                                <template v-else-if="! loadFailed">
                                     <div class="m-auto grid w-full place-content-center items-center justify-items-center py-32 text-center">
                                         <img
                                             class="max-sm:h-[100px] max-sm:w-[100px]"
@@ -192,7 +192,7 @@ $gridTabletColumns = min(3, $gridDesktopColumns);
                                 </template>
 
                                 <!-- Empty Products Container -->
-                                <template v-else>
+                                <template v-else-if="! loadFailed">
                                     <div class="m-auto grid w-full place-content-center items-center justify-items-center py-32 text-center">
                                         <img
                                             class="max-sm:h-[100px] max-sm:w-[100px]"
@@ -211,6 +211,29 @@ $gridTabletColumns = min(3, $gridDesktopColumns);
                                     </div>
                                 </template>
                             </template>
+                        </div>
+
+                        <!--
+                            Jemla: never spin forever — if the request
+                            stalls (slow 4G) and the retries are
+                            exhausted, offer a retry instead of an
+                            endless skeleton.
+                        -->
+                        <div
+                            v-if="! isLoading && loadFailed && ! products.length"
+                            class="m-auto grid w-full place-content-center items-center justify-items-center gap-3 py-32 text-center"
+                        >
+                            <p class="text-xl font-semibold text-gray-700 max-sm:text-sm">
+                                @lang('shop::app.components.products.grid.load-failed')
+                            </p>
+
+                            <button
+                                type="button"
+                                @click="retryLoad"
+                                class="rounded-2xl bg-emerald-700 px-8 py-3 text-sm font-bold text-white shadow-md transition hover:bg-emerald-800 active:scale-[0.98]"
+                            >
+                                @lang('shop::app.components.products.grid.retry')
+                            </button>
                         </div>
 
                         <!-- Load More Button -->
@@ -247,6 +270,13 @@ $gridTabletColumns = min(3, $gridDesktopColumns);
                         isMobile: window.innerWidth <= 767,
 
                         isLoading: true,
+
+                        /*
+                            Jemla: the product request failed after all
+                            retries — show the retry button instead of
+                            spinning the skeleton forever.
+                        */
+                        loadFailed: false,
 
                         isDrawerActive: {
                             toolbar: false,
@@ -331,6 +361,30 @@ $gridTabletColumns = min(3, $gridDesktopColumns);
                         return Math.min(limit, 48);
                     },
 
+                    /*
+                        Jemla: retry a stalled/failed request up to 2
+                        more times (1s apart) before giving up — on a
+                        weak connection a single attempt can hang
+                        (axios timeout is 15s) and the section would
+                        otherwise spin its skeleton forever.
+                    */
+                    fetchWithRetry(url, config = {}, attempts = 3) {
+                        return this.$axios.get(url, config).catch(error => {
+                            if (attempts > 1) {
+                                return new Promise(resolve => setTimeout(resolve, 1000))
+                                    .then(() => this.fetchWithRetry(url, config, attempts - 1));
+                            }
+
+                            throw error;
+                        });
+                    },
+
+                    retryLoad() {
+                        this.loadFailed = false;
+
+                        this.getProducts();
+                    },
+
                     getProducts() {
                         this.isDrawerActive = {
                             toolbar: false,
@@ -362,7 +416,7 @@ $gridTabletColumns = min(3, $gridDesktopColumns);
                             on phones (measured 2026-11-26: a cold
                             listing request takes ~3s on live).
                         */
-                        this.$axios.get(("{{ route('shop.api.products.index') }}"), {
+                        this.fetchWithRetry(("{{ route('shop.api.products.index') }}"), {
                             params: { ...this.queryParams, limit: this.batchTarget() }
                         })
                             .then(response => {
@@ -378,6 +432,14 @@ $gridTabletColumns = min(3, $gridDesktopColumns);
 
                                 this.loader = false;
                             }).catch(error => {
+                                if (requestId !== this.listingRequestId) {
+                                    return;
+                                }
+
+                                this.isLoading = false;
+
+                                this.loadFailed = true;
+
                                 console.log(error);
                             });
                     },
@@ -396,7 +458,7 @@ $gridTabletColumns = min(3, $gridDesktopColumns);
 
                         const requestId = this.listingRequestId;
 
-                        this.$axios.get(this.links.next).then(response => {
+                        this.fetchWithRetry(this.links.next).then(response => {
                             if (requestId !== this.listingRequestId) {
                                 return;
                             }

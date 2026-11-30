@@ -235,6 +235,28 @@
             </div>
         </div>
 
+        <!-- Jemla: never spin forever — if the request stalls (slow 4G)
+             and the retries are exhausted, offer a retry instead of an
+             endless skeleton. -->
+        <div
+            v-if="! isLoading && loadFailed && ! products.length"
+            class="container mt-20 max-lg:px-8 max-md:mt-8 max-sm:mt-7 max-sm:!px-4"
+        >
+            <div class="flex flex-col items-center justify-center gap-3 py-10 text-center">
+                <p class="text-sm font-semibold text-gray-700">
+                    @lang('shop::app.components.products.grid.load-failed')
+                </p>
+
+                <button
+                    type="button"
+                    @click="retryLoad"
+                    class="rounded-2xl bg-emerald-700 px-8 py-3 text-sm font-bold text-white shadow-md transition hover:bg-emerald-800 active:scale-[0.98]"
+                >
+                    @lang('shop::app.components.products.grid.retry')
+                </button>
+            </div>
+        </div>
+
         <!-- Initial Shimmer loader -->
         <template v-if="isLoading">
             <div class="container mt-20 max-lg:px-8 max-md:mt-8 max-sm:mt-7 max-sm:!px-4">
@@ -262,6 +284,7 @@
                 return {
                     isLoading: true,
                     isLoadingMore: false,
+                    loadFailed: false,
                     products: [],
                     links: null,
                     observer: null,
@@ -411,6 +434,36 @@
                     this.loadObserver.observe(this.$refs.loadTrigger);
                 },
 
+                /*
+                    Jemla: a stalled request on a weak connection (slow
+                    4G) used to hang forever — axios had no timeout and
+                    a single failed fetch left the section on its
+                    skeleton. Retry up to 3 attempts with a 1s pause
+                    between tries; the caller decides what to show
+                    when every attempt fails.
+                */
+                fetchWithRetry(url, attempts = 3) {
+                    const attempt = (remaining) => {
+                        return this.$axios.get(url).catch(error => {
+                            if (remaining <= 1) {
+                                throw error;
+                            }
+
+                            return new Promise(resolve => setTimeout(resolve, 1000)).then(() => attempt(remaining - 1));
+                        });
+                    };
+
+                    return attempt(attempts);
+                },
+
+                retryLoad() {
+                    this.loadFailed = false;
+                    this.hasLoaded = false;
+                    this.isLoading = true;
+
+                    this.getProducts();
+                },
+
                 getProducts() {
                     if (this.hasLoaded) {
                         return;
@@ -428,7 +481,7 @@
                     const seen = window.__jemlaShownProductIds || (window.__jemlaShownProductIds = new Set());
 
                     if (this.infiniteScroll) {
-                        this.$axios.get(this.src)
+                        this.fetchWithRetry(this.src)
                             .then(response => {
                                 this.isLoading = false;
 
@@ -450,6 +503,7 @@
                             })
                             .catch(error => {
                                 this.isLoading = false;
+                                this.loadFailed = true;
                                 console.error(error);
                             });
 
@@ -481,7 +535,7 @@
                         }
                     } catch (e) {}
 
-                    this.$axios.get(this.src)
+                    this.fetchWithRetry(this.src)
                         .then(response => {
                             const fresh = (response.data.data || []).filter(product => ! seen.has(product.id));
                             const kept = fresh.slice(0, desired);
@@ -494,6 +548,7 @@
                         })
                         .catch(error => {
                             this.isLoading = false;
+                            this.loadFailed = true;
                             console.error(error);
                         });
                 },
@@ -540,7 +595,7 @@
 
                     this.isLoadingMore = true;
 
-                    this.$axios.get(this.links.next)
+                    this.fetchWithRetry(this.links.next)
                         .then(response => {
                             this.isLoadingMore = false;
 

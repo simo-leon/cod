@@ -737,6 +737,8 @@ return [
                 'whatsapp-order' => 'Order via WhatsApp',
                 'view-details' => 'Product Details',
                 'loading-more' => 'Loading more products...',
+                'load-failed' => 'Products could not be loaded. Please try again.',
+                'retry' => 'Try again',
                 'load-more' => 'Load More Products',
                 'whatsapp-default-msg' => 'Hello, I would like to order / inquire about this product:',
             ],

@@ -737,6 +737,8 @@ return [
                 'whatsapp-order' => 'Commander via WhatsApp',
                 'view-details' => 'Détails du produit',
                 'loading-more' => 'Chargement de plus de produits...',
+                'load-failed' => 'Les produits n\'ont pas pu être chargés. Veuillez réessayer.',
+                'retry' => 'Réessayer',
                 'load-more' => 'Voir plus de produits',
                 'whatsapp-default-msg' => 'Bonjour, je voudrais commander / me renseigner sur ce produit :',
             ],
