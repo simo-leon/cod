@@ -42,6 +42,21 @@ use Webkul\User\Models\Role;
  * Test admins use the same password pattern as the default admin
  * (admin@example.com / admin123). These are local test accounts only.
  *
+ * Plan 3 (flat sidebar, 2026-11-30) added one flat ACL key per
+ * sidebar item: cod-orders, cod-dispatch, cod-companies, cod-cash,
+ * pos, sellers, products, payouts, coupons, customers-loyalty,
+ * sections, shops, reports, settings. The menu shows an item only
+ * when the role has its flat key; the page itself is guarded by the
+ * same key. The old dotted keys (cod.orders, cod.confirmation, ...)
+ * stay: the COD controllers still guard on them, so roles keep both
+ * keys where a page needs them. New roles: Accountant (cash +
+ * payouts only) and Cashier (POS + cash handovers only).
+ *
+ * The souk board has no sidebar item in the flat 15: it is reached
+ * from the dispatch page (a card links to it when pending souk
+ * tasks exist) and from the orders page, so the Souk Buyer and
+ * Warehouse Controller keep their `cod.souk` permission.
+ *
  * Idempotent: safe to run repeatedly, never touches the existing
  * administrator role or the admin@example.com account.
  */
@@ -70,6 +85,20 @@ class CodRolesSeeder extends Seeder
                     'cod.analytics',
                     'cod.conversations',
                     'cod.souk',
+                    'cod-orders',
+                    'cod-dispatch',
+                    'cod-companies',
+                    'cod-cash',
+                    'pos',
+                    'sellers',
+                    'products',
+                    'payouts',
+                    'coupons',
+                    'customers-loyalty',
+                    'sections',
+                    'shops',
+                    'reports',
+                    'settings',
                 ],
                 'admins' => [
                     [
@@ -87,6 +116,7 @@ class CodRolesSeeder extends Seeder
                     'cod.orders',
                     'cod.confirmation',
                     'cod.analytics',
+                    'cod-orders',
                 ],
                 'admins' => [
                     [
@@ -103,6 +133,9 @@ class CodRolesSeeder extends Seeder
                     'cod',
                     'cod.orders',
                     'sales.orders.view',
+                    'cod-orders',
+                    'cod-dispatch',
+                    'cod-companies',
                 ],
                 'admins' => [
                     [
@@ -134,11 +167,43 @@ class CodRolesSeeder extends Seeder
                     'cod',
                     'cod.orders',
                     'cod.souk',
+                    'cod-orders',
                 ],
                 'admins' => [
                     [
                         'name' => 'Warehouse Controller',
                         'email' => 'warehouse-controller@example.com',
+                    ],
+                ],
+            ],
+            [
+                'name' => 'Accountant',
+                'description' => 'محاسب — cash settlement and seller payouts only.',
+                'permissions' => [
+                    'dashboard',
+                    'cod-cash',
+                    'payouts',
+                    'reports',
+                ],
+                'admins' => [
+                    [
+                        'name' => 'Accountant',
+                        'email' => 'accountant@example.com',
+                    ],
+                ],
+            ],
+            [
+                'name' => 'Cashier',
+                'description' => 'كاشير — POS sales and cash handovers only.',
+                'permissions' => [
+                    'dashboard',
+                    'pos',
+                    'cod-cash',
+                ],
+                'admins' => [
+                    [
+                        'name' => 'Cashier',
+                        'email' => 'cashier@example.com',
                     ],
                 ],
             ],
