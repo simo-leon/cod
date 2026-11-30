@@ -59,7 +59,16 @@ class MarketplaceServiceProvider extends ServiceProvider
 
         $this->loadViewsFrom(__DIR__.'/../Resources/views', 'simo-marketplace');
 
-        $this->loadMigrationsFrom(__DIR__.'/../Database/Migrations');
+        /*
+         * NOTE: the package migrations live in database/migrations/ (the
+         * app default path, same as every other COD migration in this
+         * repo) — NOT in this package. They used to be registered here
+         * via loadMigrationsFrom(), but that depends on this provider
+         * booting before the migrator runs; on the squidlux deploy a
+         * plain `php artisan migrate` silently skipped them. The default
+         * path is always scanned by plain migrate, so it cannot be
+         * skipped again.
+         */
 
         /*
          * Plan 3, flat sidebar: the whole admin menu becomes the 15
