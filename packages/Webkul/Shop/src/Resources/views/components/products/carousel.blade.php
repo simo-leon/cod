@@ -69,10 +69,10 @@
 
             <div
                 ref="swiperContainer"
-                class="flex gap-8 pb-2.5 [&>*]:flex-[0] mt-10 overflow-auto scroll-smooth scrollbar-hide max-md:gap-7 max-md:mt-5 max-sm:gap-4 max-md:pb-0 max-md:whitespace-nowrap"
+                class="flex gap-8 pb-2.5 [&>*]:flex-[0] mt-10 overflow-auto scroll-smooth scrollbar-hide snap-x snap-mandatory max-md:gap-7 max-md:mt-5 max-sm:gap-4 max-md:pb-0"
             >
                 <x-shop::products.card
-                    class="min-w-[291px] max-md:h-fit max-md:min-w-56 max-sm:min-w-[192px]"
+                    class="min-w-[291px] snap-start max-md:h-fit max-md:min-w-56 max-sm:min-w-[192px]"
                     v-for="product in products"
                 />
 
@@ -82,7 +82,7 @@
                 <a
                     :href="navigationLink"
                     v-if="navigationLink"
-                    class="flex min-w-[291px] max-md:min-w-56 max-sm:min-w-[192px] flex-col items-center justify-center gap-3 self-stretch whitespace-normal rounded-2xl border border-gray-200 bg-gray-50 px-6 py-8 text-center transition hover:bg-gray-100"
+                    class="flex min-w-[291px] snap-start max-md:min-w-56 max-sm:min-w-[192px] flex-col items-center justify-center gap-3 self-stretch whitespace-normal rounded-2xl border border-gray-200 bg-gray-50 px-6 py-8 text-center transition hover:bg-gray-100"
                 >
                     <span class="text-lg font-bold text-gray-900">
                         @lang('shop::app.components.products.carousel.view-all')
