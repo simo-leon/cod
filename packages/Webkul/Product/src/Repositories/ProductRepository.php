@@ -516,7 +516,18 @@ class ProductRepository extends Repository
                     $qb->orderBy('products.created_at', $sortOptions['order']);
                 }
             } else {
-                return $qb->inRandomOrder();
+                /*
+                    Jemla: stable shuffle — one pseudo-random order per
+                    product per day. inRandomOrder() re-shuffled on every
+                    page, so pages overlapped and the listing stalled
+                    instead of ever reaching the whole pool (same lesson
+                    as the related-products grid). MD5(seed + id) is a
+                    fixed pseudo-random order, so pagination is disjoint
+                    within a day and the order changes the next day.
+                */
+                $seed = now()->format('Y-m-d');
+
+                return $qb->orderByRaw('MD5(CONCAT(?, products.id))', [$seed]);
             }
 
             return $qb->groupBy('products.id');

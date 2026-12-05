@@ -5476,6 +5476,7 @@ return [
                         'latest-first' => 'En Yeni İlk',
                         'list' => 'Liste',
                         'oldest-first' => 'En Eski İlk',
+                        'random' => 'Rastgele',
                         'products-per-page' => 'Sayfa Başına Ürün',
                         'sort-by' => 'Sırala',
                         'title' => 'Mağaza ön yüzü',

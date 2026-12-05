@@ -33,6 +33,7 @@ return [
             'from-z-a' => 'De Z a A',
             'latest-first' => 'Mais recentes primeiro',
             'oldest-first' => 'Mais antigos primeiro',
+            'random' => 'Aleatório',
         ],
     ],
 

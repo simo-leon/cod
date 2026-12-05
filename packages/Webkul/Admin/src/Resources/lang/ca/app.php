@@ -5476,6 +5476,7 @@ return [
                         'latest-first' => 'Més recent primer',
                         'list' => 'Llista',
                         'oldest-first' => 'Més antic primer',
+                        'random' => 'Aleatori',
                         'products-per-page' => 'Productes per pàgina',
                         'sort-by' => 'Ordenar per',
                         'title' => 'Botiga en línia',

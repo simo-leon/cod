@@ -5476,6 +5476,7 @@ return [
                         'latest-first' => '新着順',
                         'list' => 'リスト',
                         'oldest-first' => '最古順',
+                        'random' => 'ランダム',
                         'products-per-page' => 'ページごとの製品数',
                         'sort-by' => '並び替え',
                         'title' => 'ストアフロント',

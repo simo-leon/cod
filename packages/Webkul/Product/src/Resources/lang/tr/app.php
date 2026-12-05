@@ -33,6 +33,7 @@ return [
             'from-z-a' => 'Z\'den A\'ya',
             'latest-first' => 'En yeni önce',
             'oldest-first' => 'En eski önce',
+            'random' => 'Rastgele',
         ],
     ],
 

@@ -5476,6 +5476,7 @@ return [
                         'latest-first' => 'החדש ביותר תחילה',
                         'list' => 'רשימה',
                         'oldest-first' => 'הישן ביותר תחילה',
+                        'random' => 'אקראי',
                         'products-per-page' => 'מוצרים לעמוד',
                         'sort-by' => 'מיין לפי',
                         'title' => 'חנות חזית',

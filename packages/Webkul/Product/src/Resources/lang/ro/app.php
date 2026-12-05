@@ -33,6 +33,7 @@ return [
             'from-z-a' => 'De la Z la A',
             'latest-first' => 'Cele mai noi mai întâi',
             'oldest-first' => 'Cele mai vechi mai întâi',
+            'random' => 'Aleatoriu',
         ],
     ],
 

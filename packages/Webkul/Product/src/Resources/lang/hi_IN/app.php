@@ -33,6 +33,7 @@ return [
             'from-z-a' => 'Z से A तक',
             'latest-first' => 'नवीनतम पहले',
             'oldest-first' => 'सबसे पुराना पहले',
+            'random' => 'रैंडम',
         ],
     ],
 

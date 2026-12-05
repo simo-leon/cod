@@ -33,6 +33,7 @@ return [
             'from-z-a' => 'از Z تا A',
             'latest-first' => 'جدیدترین اول',
             'oldest-first' => 'قدیمی‌ترین اول',
+            'random' => 'تصادفی',
         ],
     ],
 

@@ -5476,6 +5476,7 @@ return [
                         'latest-first' => 'නවතම පළමුව',
                         'list' => 'ලැයිස්තුව',
                         'oldest-first' => 'පැරණිම පළමුව',
+                        'random' => 'අහඹු',
                         'products-per-page' => 'පිටුවකට නිෂ්පාදන',
                         'sort-by' => 'අනුව සැකසීම',
                         'title' => 'වෙළඳසැල් ඉදිරිපස',

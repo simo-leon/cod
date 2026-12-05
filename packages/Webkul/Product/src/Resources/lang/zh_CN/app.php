@@ -33,6 +33,7 @@ return [
             'from-z-a' => '从Z到A',
             'latest-first' => '最新的先',
             'oldest-first' => '最旧的先',
+            'random' => '随机',
         ],
     ],
 

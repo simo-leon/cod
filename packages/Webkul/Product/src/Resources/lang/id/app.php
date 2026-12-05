@@ -33,6 +33,7 @@ return [
             'from-z-a' => 'Dari Z ke A',
             'latest-first' => 'Terbaru dulu',
             'oldest-first' => 'Terlama dulu',
+            'random' => 'Acak',
         ],
     ],
 
