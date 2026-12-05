@@ -54,6 +54,13 @@ class Toolbar
                 'order' => 'desc',
                 'position' => 6,
             ],
+            [
+                'title' => trans('product::app.sort-by.options.random'),
+                'value' => 'random-rand',
+                'sort' => 'random',
+                'order' => 'rand',
+                'position' => 7,
+            ],
         ]);
     }
 

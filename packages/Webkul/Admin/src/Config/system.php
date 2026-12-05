@@ -2340,6 +2340,9 @@ return [
                     ], [
                         'title' => 'admin::app.configuration.index.catalog.products.storefront.expensive-first',
                         'value' => 'price-desc',
+                    ], [
+                        'title' => 'admin::app.configuration.index.catalog.products.storefront.random',
+                        'value' => 'random-rand',
                     ],
                 ],
                 'channel_based' => true,

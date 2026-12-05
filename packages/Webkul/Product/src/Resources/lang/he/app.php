@@ -33,6 +33,7 @@ return [
             'from-z-a' => 'מ Z ל A',
             'latest-first' => 'החדש ביותר קודם',
             'oldest-first' => 'הוותיק ביותר קודם',
+            'random' => 'אקראי',
         ],
     ],
 

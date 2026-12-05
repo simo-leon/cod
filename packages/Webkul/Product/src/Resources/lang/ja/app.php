@@ -33,6 +33,7 @@ return [
             'from-z-a' => 'Z-A順',
             'latest-first' => '新着順',
             'oldest-first' => '古い順',
+            'random' => 'ランダム',
         ],
     ],
 

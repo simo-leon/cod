@@ -5476,6 +5476,7 @@ return [
                         'latest-first' => 'Nieuwste eerst',
                         'list' => 'Lijst',
                         'oldest-first' => 'Oudste eerst',
+                        'random' => 'Willekeurig',
                         'products-per-page' => 'Producten per pagina',
                         'sort-by' => 'Sorteren op',
                         'title' => 'Winkelvoorkant',

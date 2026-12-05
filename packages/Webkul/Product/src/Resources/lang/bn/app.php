@@ -33,6 +33,7 @@ return [
             'from-z-a' => 'Z-A থেকে',
             'latest-first' => 'নতুনতম প্রথম',
             'oldest-first' => 'প্রাচীনতম প্রথম',
+            'random' => 'এলোমেলো',
         ],
     ],
 

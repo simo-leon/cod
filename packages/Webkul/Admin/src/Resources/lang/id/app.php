@@ -5476,6 +5476,7 @@ return [
                         'latest-first' => 'Terbaru Terlebih Dahulu',
                         'list' => 'Daftar',
                         'oldest-first' => 'Tertua Terlebih Dahulu',
+                        'random' => 'Acak',
                         'products-per-page' => 'Produk Per Halaman',
                         'sort-by' => 'Urutkan Berdasarkan',
                         'title' => 'Toko Depan',

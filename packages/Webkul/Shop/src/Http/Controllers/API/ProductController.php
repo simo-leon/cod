@@ -79,7 +79,20 @@ class ProductController extends APIController
         }
 
         /** Listing/carousel responses (no search term) are cached per catalog version */
-        $data = $this->catalogApiCache->remember('products', request()->query(), function () use ($searchEngine) {
+        $cacheParams = request()->query();
+
+        /*
+            Jemla: a random listing must not freeze in the cache — the
+            cache key is the query, so without the date the first
+            random order of the day would be served until the catalog
+            version bumped. The date seed makes the key change daily,
+            matching the daily shuffle in the repository.
+        */
+        if (($cacheParams['sort'] ?? null) === 'random-rand') {
+            $cacheParams['jemla_random_seed'] = now()->format('Y-m-d');
+        }
+
+        $data = $this->catalogApiCache->remember('products', $cacheParams, function () use ($searchEngine) {
             return ProductCardResource::collection($this->getProducts($searchEngine, ''))
                 ->response()
                 ->getData(true);
@@ -138,7 +151,10 @@ class ProductController extends APIController
      * non-canceled orders (Jemla: Amazon "Best Sellers" /
      * AliExpress "Top Rankings" for the homepage best-sellers
      * topic). Only products that are currently visible in this
-     * channel/locale are returned, in best-seller order. An empty
+     * channel/locale are returned. The pool is the top sellers, but
+     * the display order is a daily shuffle (same stable-shuffle
+     * pattern as related products) so the carousel does not show
+     * the same products in the same order on every visit. An empty
      * store (no orders yet) returns an empty list — the section
      * simply does not render — rather than invented best sellers.
      */
@@ -175,7 +191,7 @@ class ProductController extends APIController
                     ->where('product_flat.status', 1);
             })
             ->get()
-            ->sortBy(fn ($product) => array_search($product->id, $bestSellerIds))
+            ->sortBy(fn ($product) => md5(now()->format('Y-m-d').$product->id))
             ->values();
 
         return ProductCardResource::collection($products);

@@ -5476,6 +5476,7 @@ return [
                         'latest-first' => 'الأحدث أولاً',
                         'list' => 'قائمة',
                         'oldest-first' => 'الأقدم أولاً',
+                        'random' => 'عشوائي',
                         'products-per-page' => 'عدد المنتجات في الصفحة',
                         'sort-by' => 'ترتيب حسب',
                         'title' => 'واجهة المتجر',

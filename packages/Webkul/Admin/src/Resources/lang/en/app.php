@@ -5476,6 +5476,7 @@ return [
                         'latest-first' => 'Newest First',
                         'list' => 'List',
                         'oldest-first' => 'Oldest First',
+                        'random' => 'Random',
                         'products-per-page' => 'Products Per Page',
                         'sort-by' => 'Sort By',
                         'title' => 'Storefront',

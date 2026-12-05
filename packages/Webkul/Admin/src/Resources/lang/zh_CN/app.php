@@ -5476,6 +5476,7 @@ return [
                         'latest-first' => '最新的优先',
                         'list' => '列表',
                         'oldest-first' => '最旧的优先',
+                        'random' => '随机',
                         'products-per-page' => '每页产品数量',
                         'sort-by' => '排序方式',
                         'title' => '商店前端',
