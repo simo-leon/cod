@@ -86,6 +86,7 @@ return [
                 'type' => 'textarea',
                 'default' => 'السلام عليكم، أنا مهتم بهذا المنتج:',
                 'channel_based' => true,
+                'locale_based' => true,
             ], [
                 'name' => 'order_message',
                 'title' => 'admin::app.configuration.index.general.general.whatsapp.order-message',
@@ -93,6 +94,7 @@ return [
                 'type' => 'textarea',
                 'default' => 'السلام عليكم، أود تأكيد طلبي:',
                 'channel_based' => true,
+                'locale_based' => true,
             ], [
                 'name' => 'admin_confirmation_message',
                 'title' => 'admin::app.configuration.index.general.general.whatsapp.admin-confirmation-message',

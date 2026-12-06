@@ -18,6 +18,8 @@ window.app = createApp({
 
     mounted() {
         this.lazyImages();
+
+        this.flashCarousels();
     },
 
     methods: {
@@ -135,6 +137,80 @@ window.app = createApp({
 
             lazyImages.forEach(function(lazyImage) {
                 lazyImageObserver.observe(lazyImage);
+            });
+
+            /*
+                Jemla: the first scan runs once at mount — an `img.lazy`
+                added to the page later (a Vue component, injected
+                content) was never observed and stayed blank forever,
+                showing only its alt text. Watch for new ones and
+                observe them too.
+            */
+            if (typeof MutationObserver !== 'undefined' && document.body) {
+                new MutationObserver(function(mutations) {
+                    mutations.forEach(function(mutation) {
+                        mutation.addedNodes.forEach(function(node) {
+                            if (node.nodeType !== 1) {
+                                return;
+                            }
+
+                            if (node.matches && node.matches('img.lazy')) {
+                                lazyImageObserver.observe(node);
+                            }
+
+                            if (node.querySelectorAll) {
+                                node.querySelectorAll('img.lazy').forEach(function(img) {
+                                    lazyImageObserver.observe(img);
+                                });
+                            }
+                        });
+                    });
+                }).observe(document.body, { childList: true, subtree: true });
+            }
+        },
+
+        flashCarousels() {
+            /*
+                Jemla: the Flash Sales strip is custom static HTML from
+                the admin — its ❮ ❯ buttons had no click handler
+                anywhere (the static-content sanitizer strips <script>,
+                and the Shop bundle never knew about them), so the
+                arrows did nothing. Wire them here: scroll the strip's
+                own viewport by one card, flipping the direction in RTL
+                (Arabic) like the other carousels. Native touch swipe
+                already works — the viewport is overflow-x: auto.
+            */
+            document.addEventListener('click', (event) => {
+                const button = event.target.closest('.f-btn-prev, .f-btn-next');
+
+                if (! button) {
+                    return;
+                }
+
+                const wrapper = button.closest('.flash-sale-wrapper-clean')
+                    || button.closest('section')
+                    || document;
+
+                const viewport = wrapper.querySelector('.f-carousel-viewport')
+                    || document.getElementById('fViewport');
+
+                if (! viewport) {
+                    return;
+                }
+
+                const card = viewport.querySelector('.f-card');
+
+                const step = card
+                    ? card.offsetWidth + 16
+                    : Math.round(viewport.clientWidth * 0.8);
+
+                const isPrev = button.classList.contains('f-btn-prev');
+
+                const isRtl = window.getComputedStyle(viewport).direction === 'rtl';
+
+                const direction = (isPrev ? -1 : 1) * (isRtl ? -1 : 1);
+
+                viewport.scrollBy({ left: direction * step, behavior: 'smooth' });
             });
         },
     },
