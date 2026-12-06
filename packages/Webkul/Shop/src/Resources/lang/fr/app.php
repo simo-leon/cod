@@ -1308,7 +1308,7 @@ return [
         ],
 
         'index' => [
-            'best-sellers' => 'Best Sellers',
+            'best-sellers' => 'Meilleures ventes',
             'categories-carousel' => 'Carrousel de catégories',
             'customer-reviews' => 'Customer Reviews',
             'image-carousel' => 'Carrousel d\'images',
