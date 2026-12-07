@@ -35,6 +35,14 @@
     </IfModule>
 </FilesMatch>
 
+# Hide server / platform fingerprints (X-Powered-By from PHP, X-Built-With from Bagisto)
+<IfModule mod_headers.c>
+    Header unset X-Powered-By
+    Header always unset X-Powered-By
+    Header unset X-Built-With
+    Header always unset X-Built-With
+</IfModule>
+
 # Text Compression
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE application/json
