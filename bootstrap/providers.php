@@ -2,6 +2,7 @@
 
 use App\Providers\AppServiceProvider;
 use App\Providers\CodServiceProvider;
+use Simo\JemlaChat\Providers\JemlaChatServiceProvider;
 use Simo\Marketplace\Providers\MarketplaceServiceProvider;
 use Webkul\Admin\Providers\AdminServiceProvider;
 use Webkul\Attribute\Providers\AttributeServiceProvider;
@@ -60,6 +61,11 @@ return [
      * Simo Marketplace service provider (plan 3 — flat admin sidebar).
      */
     MarketplaceServiceProvider::class,
+
+    /**
+     * Simo JemlaChat service provider (customer chatbot widget).
+     */
+    JemlaChatServiceProvider::class,
 
     /**
      * Webkul's service providers.
