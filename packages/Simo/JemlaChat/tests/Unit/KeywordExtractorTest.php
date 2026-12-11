@@ -41,3 +41,42 @@ it('extracts a keyword from a buy intent', function () {
     expect(JemlaChatService::extractKeyword('بغيت نشري lampe solaire'))
         ->toBe('lampe solaire');
 });
+
+it('transliterates Latin Darija "bghit sa3a" to watch search words', function () {
+    expect(JemlaChatService::extractKeyword('bghit sa3a'))
+        ->toBe('ساعة montre watch');
+});
+
+it('transliterates a bare Latin Darija "sa3a"', function () {
+    expect(JemlaChatService::extractKeyword('sa3a'))
+        ->toBe('ساعة montre watch');
+});
+
+it('transliterates "saâa" with an accent to watch search words', function () {
+    expect(JemlaChatService::extractKeyword('saâa'))
+        ->toBe('ساعة montre watch');
+});
+
+it('extracts "ساعة montre watch" from Arabic "بغيت ساعة"', function () {
+    expect(JemlaChatService::extractKeyword('بغيت ساعة'))
+        ->toBe('ساعة montre watch');
+});
+
+it('does not expand "ساعة" when the query names a wall clock', function () {
+    expect(JemlaChatService::extractKeyword('بغيت ساعة حائط'))
+        ->toBe('ساعة حائط');
+});
+
+it('passes the English word "watch" through unchanged', function () {
+    expect(JemlaChatService::extractKeyword('watch'))
+        ->toBe('watch');
+});
+
+it('transliterates other Latin Darija product words', function () {
+    expect(JemlaChatService::extractKeyword('bghit tilifoun'))
+        ->toBe('هاتف téléphone phone');
+    expect(JemlaChatService::extractKeyword('bghit sam3a'))
+        ->toBe('سماعة casque écouteur');
+    expect(JemlaChatService::extractKeyword('bghit chahen'))
+        ->toBe('شاحن chargeur charger');
+});

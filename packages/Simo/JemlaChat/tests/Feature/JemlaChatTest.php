@@ -31,6 +31,63 @@ function fakeGeminiReply(string $text): array
     ];
 }
 
+function fakeWatchStorefront(): array
+{
+    return [
+        'data' => [
+            [
+                'id' => 100,
+                'sku' => 'WATCH-TEST',
+                'name' => 'Montre Connectée Ultra 2 Big avec Bracelet Supplémentaire (Beige et Orange)',
+                'url_key' => 'montre-connectee-ultra-2-big-avec-bracelet-supplementaire-biege-et-orange',
+                'min_price' => '169.00DH',
+                'is_saleable' => true,
+                'base_image' => [
+                    'medium_image_url' => 'https://jemlaenligne.com/cache/medium/product/100/test.webp',
+                ],
+            ],
+            [
+                'id' => 101,
+                'sku' => 'WATCH-TEST-2',
+                'name' => 'Montre connectée W18 avec écran 1,92 pouce',
+                'url_key' => 'montre-connectee-w18-avec-ecran-192-pouce',
+                'min_price' => '125.00DH',
+                'is_saleable' => true,
+                'base_image' => [
+                    'medium_image_url' => 'https://jemlaenligne.com/cache/medium/product/101/test.webp',
+                ],
+            ],
+        ],
+    ];
+}
+
+it('answers "bghit sa3a" with the real smartwatches instead of the WhatsApp fallback', function () {
+    config(['jemla-chat.gemini_api_key' => null]);
+
+    // Only real watch words hit; the literal Latin "sa3a" and the
+    // full expanded phrase must not. This proves the transliteration
+    // plus the per-word retry is what finds the watches.
+    Http::fake([
+        'jemlaenligne.com/*' => function ($request) {
+            parse_str((string) parse_url($request->url(), PHP_URL_QUERY), $params);
+
+            return in_array($params['query'] ?? '', ['ساعة', 'montre', 'watch'], true)
+                ? Http::response(fakeWatchStorefront(), 200)
+                : Http::response(['data' => []], 200);
+        },
+    ]);
+
+    $response = $this->postJson('/api/jemla-chat', ['message' => 'bghit sa3a']);
+
+    $response->assertOk();
+    $response->assertJsonPath('ai_available', false);
+    $response->assertJsonPath('products.0.price', '169.00DH');
+    $response->assertJsonPath('products.0.url', 'https://jemlaenligne.com/montre-connectee-ultra-2-big-avec-bracelet-supplementaire-biege-et-orange');
+    $response->assertJsonPath('products.1.price', '125.00DH');
+    expect($response->json('reply'))->toContain('169');
+    expect($response->json('reply'))->not->toContain('ما لقيتش');
+});
+
 it('answers the Baofeng question with the verified price and link', function () {
     config(['jemla-chat.gemini_api_key' => 'test-key']);
 
@@ -177,6 +234,16 @@ it('renders the chat widget on the shop homepage', function () {
     $response->assertOk();
     $response->assertSee('jemla-chat-widget', false);
     $response->assertSee('مساعد جملة', false);
+});
+
+it('renders the shop homepage without the floating WhatsApp widget', function () {
+    $response = $this->get('/');
+
+    $response->assertOk();
+    $response->assertSee('jemla-chat-widget', false);
+    $response->assertDontSee('wa-floating-widget', false);
+    $response->assertDontSee('wa-popup', false);
+    $response->assertDontSee('sendWaWidgetMessage', false);
 });
 
 it('renders the widget blade with the chat button, panel and WhatsApp fallback', function () {

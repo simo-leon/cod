@@ -44,6 +44,97 @@ class JemlaChatService
     ];
 
     /**
+     * Latin Darija / French question words that carry no product
+     * meaning. "bghit sa3a" (I want a watch) must become a watch
+     * lookup, not a lookup for "bghit".
+     */
+    protected const LATIN_STOPWORDS = [
+        'bghit', 'bghiti', 'brit', 'briti', 'khasni', 'khasna', 'khassek',
+        '7taj', 'htaj', '3tini', 'kan9lb', 'kan9leb', 'kanqleb', 'kanqaleb',
+        'nbghi', 'bgha', 'bghaw', 'chhal', 'ch7al', 'shhal', 'taman',
+        'kifach', 'kifache', 'wach', 'kayen', 'kayin', '3andkom', '3andek',
+        '3endi', 'salam', 'marhba', 'afak', '3afak', 'merci', 'svp',
+        'bonjour', 'salut', 'prix', 'combien', 'coute', 'commander',
+        'acheter', 'veux', 'livraison', 'paiement', 'disponible', 'stock',
+        'delai', 'dyal', 'dial', 'f', 'fi', 'mn', 'men', 'li', 'la', '3la',
+        'wla', 'ila', 'hta', 'hadi', 'hada', 'haja', 'chi', 'chno', 'chnu',
+        'fin', '3lach', 'kif', 'ach', 'mnin', 'm3a', 'bla', 'ghi', 'ghir',
+        'bzaf', 'chwiya', 'daba', 'lyom', 'ghada', 'safi', 'wakha', 'ah',
+        'ih', 'oui', 'non', 'ahlan', 'saha', 'khouya', 'khti',
+    ];
+
+    /**
+     * Latin Darija product words, transliterated to the words the
+     * storefront actually indexes (Arabic / French / English).
+     * The storefront does phrase matching and has no Latin-Darija
+     * index: query=sa3a returns nothing, while query=ساعة,
+     * query=montre and query=watch all return the smartwatches.
+     * Only Darija spellings are keys here: French and English
+     * words (montre, watch, lampe) already search fine and pass
+     * through unchanged.
+     *
+     * Keyed by the accent-stripped lowercase form, so "saâa"
+     * normalizes to "saaa" and matches.
+     */
+    protected const LATIN_PRODUCT_WORDS = [
+        'sa3a' => ['ساعة', 'montre', 'watch'],
+        'sa3at' => ['ساعة', 'montre', 'watch'],
+        'saaa' => ['ساعة', 'montre', 'watch'],
+        'smartwatch' => ['ساعة', 'montre', 'watch'],
+        'tilifoun' => ['هاتف', 'téléphone', 'phone'],
+        'telefon' => ['هاتف', 'téléphone', 'phone'],
+        'tilifon' => ['هاتف', 'téléphone', 'phone'],
+        'sam3a' => ['سماعة', 'casque', 'écouteur'],
+        'sama3a' => ['سماعة', 'casque', 'écouteur'],
+        'sama3at' => ['سماعة', 'casque', 'écouteur'],
+        'kask' => ['سماعة', 'casque', 'écouteur'],
+        'ecouteur' => ['سماعة', 'écouteur'],
+        'chahen' => ['شاحن', 'chargeur', 'charger'],
+        'batri' => ['بطارية', 'batterie', 'battery'],
+        'bateria' => ['بطارية', 'batterie', 'battery'],
+        'lamba' => ['مصباح', 'lampe', 'lamp'],
+        'misbah' => ['مصباح', 'lampe', 'lamp'],
+        'kamira' => ['كاميرا', 'caméra', 'camera'],
+        'klavi' => ['clavier', 'keyboard'],
+        'televizyon' => ['تلفاز', 'télévision', 'tv'],
+        'tlaja' => ['ثلاجة', 'réfrigérateur', 'fridge'],
+        'makina' => ['machine'],
+        '3atr' => ['عطر', 'parfum', 'perfume'],
+        'sbat' => ['حذاء', 'chaussure', 'shoes'],
+        'sak' => ['حقيبة', 'sac', 'bag'],
+        'ndader' => ['نظارة', 'lunettes', 'glasses'],
+        'tomobil' => ['سيارة', 'voiture', 'car'],
+        '7alaka' => ['حلاقة', 'rasoir'],
+        'kahwa' => ['قهوة', 'cafetière', 'coffee'],
+        'khallat' => ['خلاط', 'mixeur', 'blender'],
+        'mro7a' => ['مروحة', 'ventilateur', 'fan'],
+        'pc' => ['حاسوب', 'ordinateur', 'laptop'],
+        'tab' => ['tablette', 'tablet'],
+        'la3ba' => ['لعبة', 'jouet', 'toy'],
+        'reveil' => ['منبه', 'réveil', 'alarm'],
+        'baf' => ['مكبر', 'enceinte', 'speaker'],
+        'clim' => ['مكيف', 'climatiseur'],
+        'mikro' => ['ميكروويف', 'micro-onde', 'microwave'],
+        'velo' => ['دراجة', 'vélo', 'bike'],
+    ];
+
+    /**
+     * Strip Latin accents for lookup ("saâa" -> "saaa"). Arabic
+     * text passes through untouched.
+     */
+    protected static function normalizeLatin(string $token): string
+    {
+        return (string) strtr($token, [
+            'à' => 'a', 'á' => 'a', 'â' => 'a', 'ä' => 'a', 'ã' => 'a',
+            'è' => 'e', 'é' => 'e', 'ê' => 'e', 'ë' => 'e',
+            'ì' => 'i', 'í' => 'i', 'î' => 'i', 'ï' => 'i',
+            'ò' => 'o', 'ó' => 'o', 'ô' => 'o', 'ö' => 'o',
+            'ù' => 'u', 'ú' => 'u', 'û' => 'u', 'ü' => 'u',
+            'ç' => 'c', 'ÿ' => 'y', 'ñ' => 'n',
+        ]);
+    }
+
+    /**
      * Answer one visitor message.
      *
      * @return array{reply: string, products: array<int, array{name: string, price: string, url: string, image: string, available: bool}>, ai_available: bool}
@@ -97,6 +188,26 @@ class JemlaChatService
                 continue;
             }
 
+            // Latin Darija first: strip want/question words ("bghit")
+            // and transliterate product words ("sa3a" -> ساعة / montre
+            // / watch) before any length check, so short words like
+            // "pc" and "sak" still expand instead of being dropped.
+            $latin = self::normalizeLatin($token);
+
+            if (in_array($latin, self::LATIN_STOPWORDS, true)) {
+                continue;
+            }
+
+            if (isset(self::LATIN_PRODUCT_WORDS[$latin])) {
+                foreach (self::LATIN_PRODUCT_WORDS[$latin] as $word) {
+                    if (! in_array($word, $tokens, true)) {
+                        $tokens[] = $word;
+                    }
+                }
+
+                continue;
+            }
+
             // Strip the Arabic definite article: "المنتج" -> "منتج".
             if (mb_strlen($token, 'UTF-8') > 4 && str_starts_with($token, 'ال')) {
                 $token = mb_substr($token, 2, null, 'UTF-8');
@@ -127,6 +238,17 @@ class JemlaChatService
 
         if ($tokens === []) {
             return null;
+        }
+
+        // A bare "ساعة" is ambiguous (wall clock vs wristwatch), and
+        // the storefront ranks the LED wall clock first for it. In a
+        // shop chat a bare "ساعة" almost always means a wristwatch,
+        // so expand it like Latin "sa3a": the per-word retry then
+        // tries "montre" first and the watches headline. Only when
+        // "ساعة" is the whole query — "ساعة حائط" keeps its own
+        // meaning and must not expand.
+        if ($tokens === ['ساعة'] || $tokens === ['ساعات']) {
+            return 'ساعة montre watch';
         }
 
         return implode(' ', array_slice($tokens, 0, 4));

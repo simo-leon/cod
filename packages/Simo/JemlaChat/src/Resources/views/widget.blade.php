@@ -16,7 +16,7 @@
     <!-- Chat panel -->
     <div
         id="jemla-chat-panel"
-        style="display:none;position:absolute;bottom:72px;{{ $chatSide }}:0;width:360px;max-width:calc(100vw - 32px);height:520px;max-height:calc(100vh - 120px);background:#fff;border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,0.18);overflow:hidden;flex-direction:column;"
+        style="display:none;position:absolute;bottom:72px;{{ $chatSide }}:0;width:360px;max-width:calc(100vw - 48px);height:520px;max-height:calc(100vh - 120px);background:#fff;border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,0.18);overflow:hidden;flex-direction:column;box-sizing:border-box;"
     >
         <div style="background:#0f2a43;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;flex:none;">
             <div>
@@ -34,16 +34,24 @@
             <button type="button" class="jemla-chat-chip" style="border:1px solid #dbe4ee;background:#fff;border-radius:999px;padding:6px 12px;font-size:12px;cursor:pointer;font-family:inherit;">كيفاش نطلب؟</button>
         </div>
 
-        <form id="jemla-chat-form" style="display:flex;gap:8px;padding:10px 12px;background:#fff;border-top:1px solid #eef2f7;">
+        {{--
+            Jemla (2026-12-11 fix): the input must have min-width:0.
+            A flex item defaults to min-width:auto, so the text input
+            refused to shrink below its ~20-character intrinsic width
+            and, in this RTL row, pushed the send button out of the
+            panel's left edge (Simo's screenshot: "صيفط" cut off).
+            The button is flex:none so it never shrinks or wraps.
+        --}}
+        <form id="jemla-chat-form" style="display:flex;gap:8px;padding:10px 12px;background:#fff;border-top:1px solid #eef2f7;box-sizing:border-box;">
             <input
                 id="jemla-chat-input"
                 type="text"
                 maxlength="500"
                 placeholder="كتب سؤالك هنا..."
                 autocomplete="off"
-                style="flex:1;border:1px solid #dbe4ee;border-radius:10px;padding:10px 12px;font-size:14px;outline:none;font-family:inherit;box-sizing:border-box;"
+                style="flex:1;min-width:0;border:1px solid #dbe4ee;border-radius:10px;padding:10px 12px;font-size:14px;outline:none;font-family:inherit;box-sizing:border-box;"
             >
-            <button type="submit" style="background:#0f2a43;color:#fff;border:none;border-radius:10px;padding:0 16px;font-weight:700;font-size:14px;cursor:pointer;font-family:inherit;">صيفط</button>
+            <button type="submit" style="flex:none;white-space:nowrap;background:#0f2a43;color:#fff;border:none;border-radius:10px;padding:0 16px;font-weight:700;font-size:14px;cursor:pointer;font-family:inherit;">صيفط</button>
         </form>
 
         <div style="padding:0 12px 10px 12px;background:#fff;text-align:center;">
