@@ -57,6 +57,27 @@ spl_autoload_register(function (string $class): void {
     }
 });
 
+/*
+ * JemlaSitemap package autoload — same reason as Marketplace above:
+ * the live host carries a locally-modified composer.json, so the
+ * package is not registered there. Runtime registration keeps
+ * `git pull` on the host unblocked.
+ */
+spl_autoload_register(function (string $class): void {
+    $prefix = 'Simo\\JemlaSitemap\\';
+
+    if (! str_starts_with($class, $prefix)) {
+        return;
+    }
+
+    $relative = str_replace('\\', '/', substr($class, strlen($prefix)));
+    $file = __DIR__.'/../packages/Simo/JemlaSitemap/src/'.$relative.'.php';
+
+    if (is_file($file)) {
+        require $file;
+    }
+});
+
 return Application::configure(basePath: dirname(__DIR__))
     ->withRouting(
         web: __DIR__.'/../routes/web.php',

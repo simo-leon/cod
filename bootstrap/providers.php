@@ -3,6 +3,7 @@
 use App\Providers\AppServiceProvider;
 use App\Providers\CodServiceProvider;
 use Simo\JemlaChat\Providers\JemlaChatServiceProvider;
+use Simo\JemlaSitemap\Providers\JemlaSitemapServiceProvider;
 use Simo\Marketplace\Providers\MarketplaceServiceProvider;
 use Webkul\Admin\Providers\AdminServiceProvider;
 use Webkul\Attribute\Providers\AttributeServiceProvider;
@@ -111,4 +112,13 @@ return [
     TaxServiceProvider::class,
     ThemeServiceProvider::class,
     UserServiceProvider::class,
+
+    /**
+     * Simo JemlaSitemap service provider (dynamic XML sitemap).
+     * Must stay AFTER the Webkul Shop provider: Laravel overwrites a
+     * route registered for the same method+URI, so booting last makes
+     * /sitemap.xml here replace the core route that 404s on the missing
+     * generated file (verified locally — booting first loses).
+     */
+    JemlaSitemapServiceProvider::class,
 ];
