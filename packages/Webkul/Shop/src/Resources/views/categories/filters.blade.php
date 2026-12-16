@@ -1,22 +1,31 @@
 {!! view_render_event('bagisto.shop.categories.view.filters.before') !!}
 
-<!-- Desktop Filters Navigation -->
-<div v-if="! isMobile">
-    <!-- Filters Vue Component -->
-    <v-filters
-        @filter-applied="setFilters('filter', $event)"
-        @filter-clear="clearFilters('filter', $event)"
-    >
-        <!-- Category Filter Shimmer Effect -->
-        <x-shop::shimmer.categories.filters />
-    </v-filters>
-</div>
+{{--
+    Jemla: category pages pass hideFilters to drop the filter
+    sidebar + mobile filter drawer (Simo, 2026-12-16); the mobile
+    sort drawer below stays. Search results include this partial
+    without the flag and keep their filters.
+--}}
+@if (empty($hideFilters))
+    <!-- Desktop Filters Navigation -->
+    <div v-if="! isMobile">
+        <!-- Filters Vue Component -->
+        <v-filters
+            @filter-applied="setFilters('filter', $event)"
+            @filter-clear="clearFilters('filter', $event)"
+        >
+            <!-- Category Filter Shimmer Effect -->
+            <x-shop::shimmer.categories.filters />
+        </v-filters>
+    </div>
+@endif
 
 <!-- Mobile Filters Navigation -->
 <div
-    class="fixed bottom-0 z-10 grid w-full max-w-full grid-cols-[1fr_auto_1fr] items-center justify-items-center border-t border-zinc-200 bg-white px-5 ltr:left-0 rtl:right-0"
+    class="fixed bottom-0 z-10 grid w-full max-w-full {{ empty($hideFilters) ? 'grid-cols-[1fr_auto_1fr]' : 'grid-cols-1' }} items-center justify-items-center border-t border-zinc-200 bg-white px-5 ltr:left-0 rtl:right-0"
     v-if="isMobile"
 >
+    @if (empty($hideFilters))
     <!-- Filter Drawer -->
     <x-shop::drawer
         position="left"
@@ -66,6 +75,7 @@
 
     <!-- Separator -->
     <span class="h-5 w-0.5 bg-zinc-200"></span>
+    @endif
 
     <!-- Sort Drawer -->
     <x-shop::drawer

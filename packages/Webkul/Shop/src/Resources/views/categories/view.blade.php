@@ -90,7 +90,7 @@
         <!-- Category Vue Component -->
         <v-category>
             <!-- Category Shimmer Effect -->
-            <x-shop::shimmer.categories.view />
+            <x-shop::shimmer.categories.view :hide-filters="true" />
         </v-category>
     @endif
 
@@ -101,8 +101,14 @@
         >
             <div class="container px-[60px] max-lg:px-8 max-md:px-4">
                 <div class="flex items-start gap-10 max-lg:gap-5 md:mt-10">
-                    <!-- Product Listing Filters -->
-                    @include('shop::categories.filters')
+                    <!--
+                        Jemla: no filter sidebar on category pages
+                        (Simo, 2026-12-16) — the grid takes the full
+                        width. The mobile sort drawer inside the
+                        filters partial stays; search results keep
+                        their filters.
+                    -->
+                    @include('shop::categories.filters', ['hideFilters' => true])
 
                     <!-- Product Listing Container -->
                     <div class="flex-1">
