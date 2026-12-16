@@ -1,9 +1,13 @@
+@props(['hideFilters' => false])
+
 <div class="container px-[60px] max-lg:px-8 max-sm:px-4">
     <div class="flex items-start gap-10 max-lg:gap-5 md:mt-10">
-        <!-- Desktop Filter Shimmer Effect -->
-        <div class="max-md:hidden">
-            <x-shop::shimmer.categories.filters />
-        </div>
+        @if (! $hideFilters)
+            <!-- Desktop Filter Shimmer Effect -->
+            <div class="max-md:hidden">
+                <x-shop::shimmer.categories.filters />
+            </div>
+        @endif
 
         <div class="flex-1">
             <!-- Desktop Toolbar Shimmer Effect -->
