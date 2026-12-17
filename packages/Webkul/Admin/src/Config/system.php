@@ -116,6 +116,7 @@ return [
                 'info' => 'admin::app.configuration.index.general.general.contact-info.address-info',
                 'type' => 'textarea',
                 'channel_based' => true,
+                'locale_based' => true,
             ], [
                 'name' => 'email',
                 'title' => 'admin::app.configuration.index.general.general.contact-info.email',
