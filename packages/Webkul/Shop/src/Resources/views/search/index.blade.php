@@ -238,7 +238,7 @@ $gridTabletColumns = min(3, $gridDesktopColumns);
 
                         <!--
                             Jemla: infinite auto-load on scroll — no
-                            Load More button (same as the category
+                            button (same as the category
                             grid). The sentinel is watched by an
                             IntersectionObserver (see initAutoLoad).
                         -->
@@ -467,7 +467,7 @@ $gridTabletColumns = min(3, $gridDesktopColumns);
                         Jemla: infinite auto-load — watch the sentinel
                         at the end of the grid and load the next page
                         when the customer scrolls near it (400px
-                        ahead). No Load More button. Re-observing
+                        ahead). No button. Re-observing
                         after each page (see loadMoreProducts) keeps
                         loading while the sentinel is still in reach
                         on short pages; without IntersectionObserver
