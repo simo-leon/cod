@@ -59,9 +59,13 @@
                         </p>
                     </div>
 
-                    <p class="text-base max-md:text-zinc-500 max-sm:text-xs">
-                        {{ core()->getConfigData('sales.checkout.mini_cart.offer_info')}}
-                    </p>
+                    {{-- Jemla: no demo offer text — only render when Simo
+                         sets a real offer in the admin. --}}
+                    @if (trim((string) core()->getConfigData('sales.checkout.mini_cart.offer_info')) !== '')
+                        <p class="text-base max-md:text-zinc-500 max-sm:text-xs">
+                            {{ core()->getConfigData('sales.checkout.mini_cart.offer_info') }}
+                        </p>
+                    @endif
 
                     {!! view_render_event('bagisto.shop.checkout.mini-cart.drawer.header.after') !!}
 

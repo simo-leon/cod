@@ -231,20 +231,26 @@
                             </button>
                         </div>
 
-                        {!! view_render_event('bagisto.shop.categories.view.load_more_button.before') !!}
+                        {!!
+                            view_render_event('bagisto.shop.categories.view.load_more_button.before')
+                        !!}
 
-                        <!-- Load More Button -->
-                        <button
-                            class="secondary-button mx-auto mt-14 block w-max rounded-2xl px-11 py-3 text-center text-base max-md:rounded-lg max-sm:mt-6 max-sm:px-6 max-sm:py-1.5 max-sm:text-sm"
-                            @click="loadMoreProducts"
-                            v-if="links.next && ! loader"
-                        >
-                            @lang('shop::app.categories.view.load-more')
-                        </button>
+                        <!--
+                            Jemla: infinite auto-load on scroll — no
+                            Load More button. The sentinel below is
+                            watched by an IntersectionObserver (see
+                            initAutoLoad) and loads the next page as
+                            the customer approaches the end of the grid.
+                        -->
+                        <div
+                            ref="scrollSentinel"
+                            class="h-1 w-full"
+                            aria-hidden="true"
+                        ></div>
 
-                        <button
-                            v-else-if="links.next"
-                            class="secondary-button mx-auto mt-14 block w-max rounded-2xl px-[74.5px] py-3.5 text-center text-base max-md:rounded-lg max-md:py-3 max-sm:mt-6 max-sm:px-[50.8px] max-sm:py-1.5"
+                        <div
+                            v-if="loader"
+                            class="mx-auto mt-14 flex w-max justify-center max-sm:mt-6"
                         >
                             <!-- Spinner -->
                             <img
@@ -252,9 +258,11 @@
                                 src="{{ bagisto_asset('images/spinner.svg') }}"
                                 alt="Loading"
                             />
-                        </button>
+                        </div>
 
-                        {!! view_render_event('bagisto.shop.categories.view.grid.load_more_button.after') !!}
+                        {!!
+                            view_render_event('bagisto.shop.categories.view.grid.load_more_button.after')
+                        !!}
                     </div>
                 </div>
             </div>
@@ -304,6 +312,20 @@
                             superseded by a filter/sort/limit change.
                         */
                         listingRequestId: 0,
+
+                        /* Jemla: IntersectionObserver for infinite auto-load. */
+                        autoLoadObserver: null,
+                    }
+                },
+
+                mounted() {
+                    this.initAutoLoad();
+                },
+
+                beforeUnmount() {
+                    if (this.autoLoadObserver) {
+                        this.autoLoadObserver.disconnect();
+                        this.autoLoadObserver = null;
                     }
                 },
 
@@ -427,6 +449,8 @@
                                 this.links = response.data.links;
 
                                 this.loader = false;
+
+                                this.$nextTick(() => this.initAutoLoad());
                             }).catch(error => {
                                 if (requestId !== this.listingRequestId) {
                                     return;
@@ -441,9 +465,45 @@
                     },
 
                     /*
-                        Jemla: "see more" loads exactly one page (the
-                        next page of the same batch) — no streaming
-                        chain after the click.
+                        Jemla: infinite auto-load — watch the sentinel
+                        at the end of the grid and load the next page
+                        when the customer scrolls near it (400px
+                        ahead). No Load More button. Re-observing
+                        after each page (see loadMoreProducts) keeps
+                        loading while the sentinel is still in reach
+                        on short pages; without IntersectionObserver
+                        the next page loads as soon as it is known.
+                    */
+                    initAutoLoad() {
+                        if (typeof IntersectionObserver === 'undefined') {
+                            return;
+                        }
+
+                        if (this.autoLoadObserver) {
+                            this.autoLoadObserver.disconnect();
+                        }
+
+                        if (! this.$refs.scrollSentinel) {
+                            return;
+                        }
+
+                        this.autoLoadObserver = new IntersectionObserver((entries) => {
+                            const entry = entries[0];
+
+                            if (entry && entry.isIntersecting && this.links.next && ! this.loader && ! this.isLoading) {
+                                this.loadMoreProducts();
+                            }
+                        }, {
+                            rootMargin: '400px 0px',
+                            threshold: 0,
+                        });
+
+                        this.autoLoadObserver.observe(this.$refs.scrollSentinel);
+                    },
+
+                    /*
+                        Jemla: auto-load fetches exactly one page (the
+                        next page of the same batch) per trigger.
                     */
                     loadMoreProducts() {
                         if (! this.links.next || this.loader) {
@@ -465,6 +525,8 @@
                                 this.links = response.data.links;
 
                                 this.loader = false;
+
+                                this.$nextTick(() => this.initAutoLoad());
                             }).catch(error => {
                                 this.loader = false;
 
