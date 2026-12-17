@@ -386,6 +386,11 @@ it('renders the widget blade with the chat button, panel and WhatsApp fallback',
     expect($html)->toContain('conversation');
     expect($html)->toContain('history: history');
     expect($html)->toContain('فين وصلات الطلبية ديالي؟');
+    // Below drawer overlay (z-20) / drawer content (z-[1000]) so the
+    // floating button never covers the open categories drawer.
+    expect($html)->toContain('z-index:15');
+    expect($html)->not->toContain('z-index:9998');
+    expect($html)->toContain('syncWidgetVisibility');
     expect($html)->not->toContain('GEMINI_API_KEY');
     expect($html)->not->toContain('generativelanguage.googleapis.com');
 });
