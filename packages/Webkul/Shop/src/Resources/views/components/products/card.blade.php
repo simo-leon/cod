@@ -311,28 +311,26 @@
 
                 {!! view_render_event('bagisto.shop.components.products.card.average_ratings.before') !!}
 
-                <p class="text-sm text-zinc-500">
-                    <template  v-if="! product.ratings.total">
-                        <p class="text-sm text-zinc-500">
-                            @lang('shop::app.components.products.card.review-description')
-                        </p>
-                    </template>
-
-                    <template v-else>
-                        @if (core()->getConfigData('catalog.products.review.summary') == 'star_counts')
-                            <x-shop::products.ratings
-                                ::average="product.ratings.average"
-                                ::total="product.ratings.total"
-                                ::rating="false"
-                            />
-                        @else
-                            <x-shop::products.ratings
-                                ::average="product.ratings.average"
-                                ::total="product.reviews.total"
-                                ::rating="false"
-                            />
-                        @endif
-                    </template>
+                {{-- Jemla: hide empty ratings entirely (no stars, no
+                     "be the first to review" text) until the product
+                     has reviews. --}}
+                <p
+                    class="text-sm text-zinc-500"
+                    v-if="product.ratings.total || product.reviews.total"
+                >
+                    @if (core()->getConfigData('catalog.products.review.summary') == 'star_counts')
+                        <x-shop::products.ratings
+                            ::average="product.ratings.average"
+                            ::total="product.ratings.total"
+                            ::rating="false"
+                        />
+                    @else
+                        <x-shop::products.ratings
+                            ::average="product.ratings.average"
+                            ::total="product.reviews.total"
+                            ::rating="false"
+                        />
+                    @endif
                 </p>
 
                 {!! view_render_event('bagisto.shop.components.products.card.average_ratings.after') !!}

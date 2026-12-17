@@ -4,6 +4,13 @@
 @php
     $avgRatings = $reviewHelper->getAverageRating($product);
 
+    /*
+        Jemla: hide the whole reviews section (tab + accordion) while
+        the product has no reviews — no empty stars / empty state.
+        It reappears automatically with the first approved review.
+    */
+    $totalReviews = $reviewHelper->getTotalReviews($product);
+
     $percentageRatings = $reviewHelper->getPercentageRating($product);
 
     $customAttributeValues = $productViewHelper->getAdditionalData($product);
@@ -247,7 +254,7 @@
                 @endif
 
                 <!-- Reviews Tab -->
-                @if (app(\App\Services\StoreFeatures\StoreFeatureServiceInterface::class)->reviewsVisible($product))
+                @if ($totalReviews > 0 && app(\App\Services\StoreFeatures\StoreFeatureServiceInterface::class)->reviewsVisible($product))
                     <x-shop::tabs.item
                         id="review-tab"
                         class="container mt-[60px] !p-0"
@@ -354,7 +361,7 @@
         @endif
 
         <!-- Reviews Accordion -->
-        @if (app(\App\Services\StoreFeatures\StoreFeatureServiceInterface::class)->reviewsVisible($product))
+        @if ($totalReviews > 0 && app(\App\Services\StoreFeatures\StoreFeatureServiceInterface::class)->reviewsVisible($product))
             <x-shop::accordion
                 class="max-md:border-none"
                 :is-active="false"

@@ -38,6 +38,35 @@
         name="keywords"
         content="{{ $channel->home_seo['meta_keywords'] ?? '' }}"
     />
+
+    {{-- Jemla: Open Graph tags so shared homepage links (WhatsApp,
+         Facebook) show the store title, description and logo. --}}
+    <meta
+        property="og:title"
+        content="{{ $channel->home_seo['meta_title'] ?? '' }}"
+    />
+
+    <meta
+        property="og:description"
+        content="{{ $channel->home_seo['meta_description'] ?? '' }}"
+    />
+
+    <meta
+        property="og:type"
+        content="website"
+    />
+
+    <meta
+        property="og:url"
+        content="{{ url()->current() }}"
+    />
+
+    @if ($channel->logo_url)
+        <meta
+            property="og:image"
+            content="{{ url($channel->logo_url) }}"
+        />
+    @endif
 @endPush
 
 @push('scripts')

@@ -16,7 +16,9 @@
         type="text/x-template"
         id="v-product-ratings-template"
     >
-        <div>
+        {{-- Jemla: never show an empty rating — stars only when the
+             product actually has reviews/ratings. --}}
+        <div v-if="Number(total) > 0">
             <span class="text-sm font-medium text-black max-sm:text-xs">
                 @{{ average }}
             </span>
