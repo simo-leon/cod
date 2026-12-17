@@ -113,6 +113,13 @@
 
 {!! view_render_event('bagisto.shop.categories.view.filters.after') !!}
 
+{{--
+    Jemla: category pages (hideFilters) must not emit the filter
+    Vue templates or component registrations either — otherwise the
+    الفلاتر/Filtres sidebar markup still ships in the page HTML
+    (Simo, 2026-12-17). Search results keep them.
+--}}
+@if (empty($hideFilters))
 @pushOnce('scripts')
     <!-- Filters Vue template -->
     <script
@@ -618,3 +625,4 @@
         });
     </script>
 @endPushOnce
+@endif
