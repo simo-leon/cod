@@ -237,7 +237,7 @@
 
                         <!--
                             Jemla: infinite auto-load on scroll — no
-                            Load More button. The sentinel below is
+                            button. The sentinel below is
                             watched by an IntersectionObserver (see
                             initAutoLoad) and loads the next page as
                             the customer approaches the end of the grid.
@@ -468,7 +468,7 @@
                         Jemla: infinite auto-load — watch the sentinel
                         at the end of the grid and load the next page
                         when the customer scrolls near it (400px
-                        ahead). No Load More button. Re-observing
+                        ahead). No button. Re-observing
                         after each page (see loadMoreProducts) keeps
                         loading while the sentinel is still in reach
                         on short pages; without IntersectionObserver
