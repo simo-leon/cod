@@ -185,7 +185,7 @@
     free-delivery/gift module above is disabled.
 --}}
 <div
-    v-if="cart.buy2 && cart.buy2.enabled"
+    v-if="cart.buy2 && cart.buy2.enabled && cart.buy2.has_eligible_items"
     class="mt-4 rounded-xl border border-amber-300 bg-amber-50 p-4 shadow-sm"
 >
     <div class="flex flex-wrap items-center justify-between gap-2">
