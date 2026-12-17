@@ -198,7 +198,7 @@
 >
     <div class="flex flex-wrap items-center justify-between gap-2">
         <p class="text-sm font-semibold text-zinc-800">
-            {{ "@lang('shop::promotions.buy2_title')".replace(':percent', cart.buy2.discount_percent_display) }}
+            @{{ "@lang('shop::promotions.buy2_title')".replace(':percent', cart.buy2.discount_percent_display) }}
         </p>
 
         <p
@@ -235,6 +235,6 @@
         v-if="cart.buy2.applied"
         class="mt-1.5 text-xs text-zinc-500"
     >
-        {{ "@lang('shop::promotions.buy2_unlocked')".replace(':percent', cart.buy2.discount_percent_display) }}
+        @{{ "@lang('shop::promotions.buy2_unlocked')".replace(':percent', cart.buy2.discount_percent_display) }}
     </p>
 </div>
