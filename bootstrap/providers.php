@@ -3,6 +3,7 @@
 use App\Providers\AppServiceProvider;
 use App\Providers\CodServiceProvider;
 use Simo\JemlaChat\Providers\JemlaChatServiceProvider;
+use Simo\JemlaMerchantFeed\Providers\JemlaMerchantFeedServiceProvider;
 use Simo\JemlaSitemap\Providers\JemlaSitemapServiceProvider;
 use Simo\Marketplace\Providers\MarketplaceServiceProvider;
 use Webkul\Admin\Providers\AdminServiceProvider;
@@ -121,4 +122,10 @@ return [
      * generated file (verified locally — booting first loses).
      */
     JemlaSitemapServiceProvider::class,
+
+    /**
+     * Simo JemlaMerchantFeed service provider (Google Merchant
+     * Center product feed for free listings).
+     */
+    JemlaMerchantFeedServiceProvider::class,
 ];
