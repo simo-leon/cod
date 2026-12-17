@@ -1234,6 +1234,7 @@ class PromotionService implements PromotionServiceInterface
             'enabled' => $enabled,
             'group_size' => $groupSize,
             'discount_percent' => $this->buy2DiscountPercent(),
+            'discount_percent_display' => $this->buy2DiscountPercent() == (int) $this->buy2DiscountPercent() ? (int) $this->buy2DiscountPercent() : $this->buy2DiscountPercent(),
             'units' => $units,
             'units_needed' => $enabled ? $needed : 0,
             'progress' => $enabled && $groupSize > 0 ? (int) min(100, round($inGroup / $groupSize * 100)) : 0,
