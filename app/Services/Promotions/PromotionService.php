@@ -1232,6 +1232,12 @@ class PromotionService implements PromotionServiceInterface
 
         return [
             'enabled' => $enabled,
+
+            // The offer block only shows once the cart holds at
+            // least one unit that can actually join a buy-2 group
+            // (same eligibility the discount itself uses: product
+            // toggle + price ceiling, gifts excluded).
+            'has_eligible_items' => $enabled && $units > 0,
             'group_size' => $groupSize,
             'discount_percent' => $this->buy2DiscountPercent(),
             'discount_percent_display' => $this->buy2DiscountPercent() == (int) $this->buy2DiscountPercent() ? (int) $this->buy2DiscountPercent() : $this->buy2DiscountPercent(),
