@@ -12,6 +12,13 @@
     $whatsappIntl = str_starts_with($whatsappNumber, '0') ? '212'.substr($whatsappNumber, 1) : $whatsappNumber;
 @endphp
 
+<style>
+    #jemla-chat-widget .jemla-chat-dot { animation: jemla-chat-blink 1.2s infinite; }
+    #jemla-chat-widget .jemla-chat-dot:nth-child(3) { animation-delay: 0.2s; }
+    #jemla-chat-widget .jemla-chat-dot:nth-child(4) { animation-delay: 0.4s; }
+    @keyframes jemla-chat-blink { 0%, 80%, 100% { opacity: 0.25; } 40% { opacity: 1; } }
+</style>
+
 <div id="jemla-chat-widget" dir="rtl" lang="ar" style="position:fixed;bottom:24px;{{ $chatSide }}:24px;z-index:9998;font-family:inherit;">
     <!-- Chat panel -->
     <div
@@ -32,6 +39,7 @@
             <button type="button" class="jemla-chat-chip" style="border:1px solid #dbe4ee;background:#fff;border-radius:999px;padding:6px 12px;font-size:12px;cursor:pointer;font-family:inherit;">واش الدفع عند الاستلام؟</button>
             <button type="button" class="jemla-chat-chip" style="border:1px solid #dbe4ee;background:#fff;border-radius:999px;padding:6px 12px;font-size:12px;cursor:pointer;font-family:inherit;">شحال كتاخد التوصيل؟</button>
             <button type="button" class="jemla-chat-chip" style="border:1px solid #dbe4ee;background:#fff;border-radius:999px;padding:6px 12px;font-size:12px;cursor:pointer;font-family:inherit;">كيفاش نطلب؟</button>
+            <button type="button" class="jemla-chat-chip" style="border:1px solid #dbe4ee;background:#fff;border-radius:999px;padding:6px 12px;font-size:12px;cursor:pointer;font-family:inherit;">فين وصلات الطلبية ديالي؟</button>
         </div>
 
         {{--
@@ -88,6 +96,14 @@
     var input = document.getElementById('jemla-chat-input');
     var greeted = false;
     var busy = false;
+
+    /*
+     * Conversation memory: the last 6 turns are kept here, in the
+     * visitor's browser only, and sent with each request so
+     * follow-ups ("وشحال التوصيل ديالها؟") keep their context.
+     * Nothing is stored server-side.
+     */
+    var conversation = [];
 
     var whatsappFallback = 'ما قدرتش نجاوب دابا، تواصل معانا فواتساب {{ $whatsappNumber }} وغادي نعاونوك.';
 
@@ -156,6 +172,41 @@
 
     function addBotText(text) {
         bubble(text, false);
+    }
+
+    /*
+     * Thinking indicator: while the request is in flight the
+     * customer sees "مساعد جملة كيفكر..." with animated dots
+     * instead of an empty wait or an instant-looking answer.
+     */
+    function showThinking() {
+        var div = document.createElement('div');
+        div.id = 'jemla-chat-thinking';
+        div.style.maxWidth = '85%';
+        div.style.padding = '10px 12px';
+        div.style.borderRadius = '12px';
+        div.style.fontSize = '14px';
+        div.style.lineHeight = '1.6';
+        div.style.alignSelf = 'flex-end';
+        div.style.background = '#fff';
+        div.style.color = '#64748b';
+        div.style.boxShadow = '0 1px 3px rgba(0,0,0,0.08)';
+        div.style.textAlign = 'right';
+
+        var label = document.createElement('span');
+        label.textContent = 'مساعد جملة كيفكر';
+        div.appendChild(label);
+
+        for (var i = 0; i < 3; i++) {
+            var dot = document.createElement('span');
+            dot.className = 'jemla-chat-dot';
+            dot.textContent = '.';
+            div.appendChild(dot);
+        }
+
+        messages.appendChild(div);
+        messages.scrollTop = messages.scrollHeight;
+        return div;
     }
 
     function addProductCard(product) {
@@ -230,17 +281,22 @@
         input.value = '';
         busy = true;
 
-        var typing = bubble('...', false);
+        var thinking = showThinking();
+        var history = conversation.slice(-6);
 
         fetch('/api/jemla-chat', {
             method: 'POST',
             headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
-            body: JSON.stringify({message: text})
+            body: JSON.stringify({message: text, history: history})
         })
             .then(function (response) { return response.json(); })
             .then(function (data) {
-                typing.remove();
+                thinking.remove();
                 addBotText(data.reply || whatsappFallback);
+
+                conversation.push({role: 'user', text: text.slice(0, 1000)});
+                conversation.push({role: 'model', text: String(data.reply || whatsappFallback).slice(0, 1000)});
+                conversation = conversation.slice(-6);
 
                 (data.products || []).forEach(function (product) {
                     if (product.url && product.name) {
@@ -249,7 +305,7 @@
                 });
             })
             .catch(function () {
-                typing.remove();
+                thinking.remove();
                 addBotText(whatsappFallback);
             })
             .finally(function () {
