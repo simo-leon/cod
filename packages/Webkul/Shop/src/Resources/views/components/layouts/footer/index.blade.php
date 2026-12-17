@@ -99,6 +99,8 @@
             $footerEmail = trim((string) core()->getConfigData('general.general.contact-info.email'));
             $footerIce = trim((string) core()->getConfigData('general.general.contact-info.ice'));
             $footerShowIce = core()->getConfigData('general.general.contact-info.show_ice');
+            $footerFacebookUrl = trim((string) core()->getConfigData('general.general.contact-info.facebook_url'));
+            $footerInstagramUrl = trim((string) core()->getConfigData('general.general.contact-info.instagram_url'));
         @endphp
 
         <div class="grid content-start gap-2.5">
@@ -129,6 +131,77 @@
                 <p class="text-sm">
                     @lang('shop::app.components.layouts.footer.ice'): {{ $footerIce ?: trans('shop::app.components.layouts.footer.to-be-completed') }}
                 </p>
+            @endif
+
+            <!-- Social links: URLs come from the admin settings
+                 (Configuration > General > Contact Information); a link
+                 only shows when its URL is set. -->
+            @if ($footerFacebookUrl || $footerInstagramUrl)
+                <div class="mt-1.5 flex flex-wrap items-center gap-2.5">
+                    @if ($footerFacebookUrl)
+                        <a
+                            href="{{ $footerFacebookUrl }}"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Facebook"
+                            class="inline-flex items-center gap-1.5 rounded-full border border-[#e9decc] bg-[#F1EADF] px-3 py-1.5 text-sm font-medium hover:underline"
+                        >
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="h-4 w-4 shrink-0"
+                                aria-hidden="true"
+                            >
+                                <path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8Z" />
+                            </svg>
+                            Facebook
+                        </a>
+                    @endif
+
+                    @if ($footerInstagramUrl)
+                        <a
+                            href="{{ $footerInstagramUrl }}"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Instagram"
+                            class="inline-flex items-center gap-1.5 rounded-full border border-[#e9decc] bg-[#F1EADF] px-3 py-1.5 text-sm font-medium hover:underline"
+                        >
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="h-4 w-4 shrink-0"
+                                aria-hidden="true"
+                            >
+                                <rect
+                                    x="3"
+                                    y="3"
+                                    width="18"
+                                    height="18"
+                                    rx="5"
+                                />
+                                <circle
+                                    cx="12"
+                                    cy="12"
+                                    r="4"
+                                />
+                                <circle
+                                    cx="17.2"
+                                    cy="6.8"
+                                    r="0.6"
+                                    fill="currentColor"
+                                    stroke="none"
+                                />
+                            </svg>
+                            Instagram
+                        </a>
+                    @endif
+                </div>
             @endif
         </div>
 

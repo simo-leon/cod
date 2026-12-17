@@ -135,6 +135,18 @@ return [
                 'type' => 'boolean',
                 'default' => true,
                 'channel_based' => true,
+            ], [
+                'name' => 'facebook_url',
+                'title' => 'admin::app.configuration.index.general.general.contact-info.facebook-url',
+                'info' => 'admin::app.configuration.index.general.general.contact-info.facebook-url-info',
+                'type' => 'text',
+                'channel_based' => true,
+            ], [
+                'name' => 'instagram_url',
+                'title' => 'admin::app.configuration.index.general.general.contact-info.instagram-url',
+                'info' => 'admin::app.configuration.index.general.general.contact-info.instagram-url-info',
+                'type' => 'text',
+                'channel_based' => true,
             ],
         ],
     ], [
