@@ -98,13 +98,7 @@
         </p>
 
         <p class="mt-0.5 text-xs text-zinc-600">
-            <span v-if="cart.promotions.current_tier.gift_source === 'range'">
-                @{{ "@lang('shop::promotions.gift_price_range')".replace(':min', cart.promotions.current_tier.formatted_min_price).replace(':max', cart.promotions.current_tier.formatted_max_price) }}
-            </span>
-
-            <span v-else>
-                @{{ "@lang('shop::promotions.gift_max_price')".replace(':amount', cart.promotions.current_tier.formatted_max_price) }}
-            </span>
+            @lang('shop::promotions.gift_subtitle')
         </p>
 
         <div
@@ -131,9 +125,7 @@
                 </p>
 
                 <p class="text-xs">
-                    <s class="text-zinc-400">@{{ gift.formatted_price }}</s>
-
-                    <span class="ml-1 rounded bg-green-600 px-1.5 py-0.5 text-[10px] font-bold text-white">
+                    <span class="rounded bg-green-600 px-1.5 py-0.5 text-[10px] font-bold text-white">
                         @lang('shop::promotions.gift_free')
                     </span>
                 </p>
