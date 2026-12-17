@@ -273,10 +273,11 @@ class PromotionService implements PromotionServiceInterface
             ->map(fn ($id) => (int) $id)
             ->all();
 
-        // Branch 1 — Simo chose gifts: those products, and only
-        // those. No price floor here (a chosen 3 DH product is a
-        // valid gift); only the tier cap applies, as addGift
-        // enforces it. Ordered by final price, deterministic.
+        // Branch 1 — Simo chose gifts: those products first. No
+        // price floor here (a chosen 3 DH product is a valid
+        // gift); only the tier cap applies, as addGift enforces
+        // it. Ordered by final price, deterministic. If the
+        // chosen list yields nothing, Branch 2 takes over.
         $explicitIds = array_values(array_diff(
             $this->explicitGiftProductIds(),
             $giftedProductIds,
@@ -294,10 +295,94 @@ class PromotionService implements PromotionServiceInterface
         // while addGift checked the final price, so a gift could
         // appear in the picker and then fail to add with
         // 'over-cap'.)
-        if ($explicitIds) {
-            $this->lastGiftSource = 'explicit';
-            $this->lastGiftMinPrice = null;
+        $collect = function ($rows, string $source, ?float $floor) use ($cap, $channel, $giftedProductIds, $excludedIds, $limit) {
+            // A gift needs a URL: a product imported in one locale
+            // only (doshift products are fr-only) has url_key NULL
+            // in the other locales' flat rows, and route() throws
+            // UrlGenerationException on a null slug — which crashed
+            // the whole cart (500) as soon as the gift tier
+            // unlocked in Arabic. But skipping those rows emptied
+            // the picker in ar/en (only 5 of 197 products in the
+            // 40–49 DH band have an Arabic url_key), so fall back
+            // to another locale's slug for the link — the same
+            // default-locale slug the sitemap emits with ?locale=.
+            // Only a product with no slug in ANY locale is skipped.
+            $missingSlugIds = collect($rows)
+                ->filter(fn ($row) => empty($row->url_key))
+                ->pluck('product_id')
+                ->map(fn ($id) => (int) $id)
+                ->all();
 
+            $fallbackSlugs = $missingSlugIds
+                ? DB::table('product_flat')
+                    ->where('channel', $channel)
+                    ->whereIn('product_id', $missingSlugIds)
+                    ->whereNotNull('url_key')
+                    ->where('url_key', '!=', '')
+                    ->pluck('url_key', 'product_id')
+                    ->all()
+                : [];
+
+            $gifts = [];
+
+            foreach ($rows as $row) {
+                $productId = (int) $row->product_id;
+                $urlKey = $row->url_key ?: ($fallbackSlugs[$productId] ?? null);
+
+                if (
+                    in_array($productId, $giftedProductIds, true)
+                    || in_array($productId, $excludedIds, true)
+                    || empty($urlKey)
+                ) {
+                    continue;
+                }
+
+                $product = $this->productRepository->find($productId);
+
+                if (! $product) {
+                    continue;
+                }
+
+                $type = $product->getTypeInstance();
+
+                if (! $type->isSaleable() || ! $type->haveSufficientQuantity(1)) {
+                    continue;
+                }
+
+                // Final selling price decides: the fallback floor
+                // and the tier cap both apply to it, and it is the
+                // price shown struck-through in the picker.
+                $finalPrice = (float) $type->getFinalPrice();
+
+                if ($finalPrice <= 0 || $finalPrice > $cap) {
+                    continue;
+                }
+
+                if ($source === 'range' && $floor !== null && $finalPrice < $floor) {
+                    continue;
+                }
+
+                $name = $row->name ?: $this->flatName($productId, 'en');
+                $image = ProductImage::getProductBaseImage($product);
+
+                $gifts[] = [
+                    'id' => $productId,
+                    'name' => $name ?: $product->name,
+                    'price' => $finalPrice,
+                    'formatted_price' => core()->formatPrice($finalPrice),
+                    'image' => $image['medium_image_url'] ?? ($image['original_image_url'] ?? null),
+                    'url' => route('shop.product_or_category.index', $urlKey),
+                ];
+
+                if (count($gifts) >= $limit) {
+                    break;
+                }
+            }
+
+            return $gifts;
+        };
+
+        if ($explicitIds) {
             $rows = DB::table('product_flat')
                 ->where('channel', $channel)
                 ->where('locale', $locale)
@@ -311,101 +396,53 @@ class PromotionService implements PromotionServiceInterface
                 ->orderBy('price')
                 ->limit(40)
                 ->get(['product_id', 'name', 'url_key', 'price']);
-        } else {
-            // Branch 2 — nobody chose anything: products whose
-            // final price is between the 40 DH floor and the tier
-            // cap, in random order so every page load shows a
-            // different mix. The floor is clamped to the cap: when
-            // the admin cap is below 40 the range is simply "up to
-            // the cap".
-            $floor = min(self::GIFT_FALLBACK_MIN_PRICE, $cap);
-            $this->lastGiftSource = 'range';
-            $this->lastGiftMinPrice = $floor;
 
-            $rows = DB::table('product_flat')
-                ->where('channel', $channel)
-                ->where('locale', $locale)
-                ->where('status', 1)
-                ->where('type', 'simple')
-                ->where(function ($query) use ($floor, $cap) {
-                    $query->where(function ($query) use ($floor, $cap) {
-                        $query->where('price', '>=', $floor)
-                            ->where('price', '<=', $cap);
-                    })->orWhere(function ($query) use ($floor, $cap) {
-                        $query->where('special_price', '>=', $floor)
-                            ->where('special_price', '<=', $cap);
-                    });
-                })
-                ->inRandomOrder()
-                ->limit(60)
-                ->get(['product_id', 'name', 'url_key', 'price']);
+            $gifts = $collect($rows, 'explicit', null);
+
+            if ($gifts) {
+                $this->lastGiftSource = 'explicit';
+                $this->lastGiftMinPrice = null;
+
+                return $gifts;
+            }
+
+            // Simo's chosen gifts yield nothing for this tier/locale
+            // (all over the cap, out of stock, or slug-less): fall
+            // through to the range fallback instead of showing an
+            // empty picker ("no gift at this price") at a 4,170 DH
+            // cart. Chosen gifts still win whenever they produce
+            // at least one gift.
         }
 
-        $gifts = [];
+        // Branch 2 — nobody chose anything (or the chosen list came
+        // up empty): products whose final price is between the
+        // 40 DH floor and the tier cap, in random order so every
+        // page load shows a different mix. The floor is clamped to
+        // the cap: when the admin cap is below 40 the range is
+        // simply "up to the cap".
+        $floor = min(self::GIFT_FALLBACK_MIN_PRICE, $cap);
+        $this->lastGiftSource = 'range';
+        $this->lastGiftMinPrice = $floor;
 
-        foreach ($rows as $row) {
-            $productId = (int) $row->product_id;
+        $rows = DB::table('product_flat')
+            ->where('channel', $channel)
+            ->where('locale', $locale)
+            ->where('status', 1)
+            ->where('type', 'simple')
+            ->where(function ($query) use ($floor, $cap) {
+                $query->where(function ($query) use ($floor, $cap) {
+                    $query->where('price', '>=', $floor)
+                        ->where('price', '<=', $cap);
+                })->orWhere(function ($query) use ($floor, $cap) {
+                    $query->where('special_price', '>=', $floor)
+                        ->where('special_price', '<=', $cap);
+                });
+            })
+            ->inRandomOrder()
+            ->limit(60)
+            ->get(['product_id', 'name', 'url_key', 'price']);
 
-            // A gift without a URL cannot be shown or opened: a
-            // product imported in one locale only (doshift products
-            // are fr-only) has url_key NULL in the other locales'
-            // flat rows, and route() throws UrlGenerationException
-            // on a null slug — which crashed the whole cart (500)
-            // as soon as the gift tier unlocked (subtotal >= 400)
-            // in Arabic. The FBT and daily-deal lists already skip
-            // these rows the same way; eligibleGifts was the only
-            // one missing the guard.
-            if (
-                in_array($productId, $giftedProductIds, true)
-                || in_array($productId, $excludedIds, true)
-                || empty($row->url_key)
-            ) {
-                continue;
-            }
-
-            $product = $this->productRepository->find($productId);
-
-            if (! $product) {
-                continue;
-            }
-
-            $type = $product->getTypeInstance();
-
-            if (! $type->isSaleable() || ! $type->haveSufficientQuantity(1)) {
-                continue;
-            }
-
-            // Final selling price decides: the fallback floor and
-            // the tier cap both apply to it, and it is the price
-            // shown struck-through in the picker.
-            $finalPrice = (float) $type->getFinalPrice();
-
-            if ($finalPrice <= 0 || $finalPrice > $cap) {
-                continue;
-            }
-
-            if ($this->lastGiftSource === 'range' && $finalPrice < $this->lastGiftMinPrice) {
-                continue;
-            }
-
-            $name = $row->name ?: $this->flatName($productId, 'en');
-            $image = ProductImage::getProductBaseImage($product);
-
-            $gifts[] = [
-                'id' => $productId,
-                'name' => $name ?: $product->name,
-                'price' => $finalPrice,
-                'formatted_price' => core()->formatPrice($finalPrice),
-                'image' => $image['medium_image_url'] ?? ($image['original_image_url'] ?? null),
-                'url' => route('shop.product_or_category.index', $row->url_key),
-            ];
-
-            if (count($gifts) >= $limit) {
-                break;
-            }
-        }
-
-        return $gifts;
+        return $collect($rows, 'range', $floor);
     }
 
     /**
