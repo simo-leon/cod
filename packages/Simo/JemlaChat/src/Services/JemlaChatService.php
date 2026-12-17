@@ -944,6 +944,20 @@ class JemlaChatService
      */
     protected function geminiContents(array $history, string $message): array
     {
+        // The customer's phone number never leaves the server:
+        // Gemini phrases the answer, it does not need the number.
+        $mask = static fn (string $text): string => (string) preg_replace(
+            '/(?:\+|00)?212[\s.\-]?[67](?:[\s.\-]?\d){8}|(?<![\d+])0[67](?:[\s.\-]?\d){8}(?!\d)/',
+            '06••••••••',
+            $text
+        );
+
+        $message = $mask($message);
+        $history = array_map(
+            static fn (array $turn): array => ['role' => $turn['role'], 'text' => $mask($turn['text'])],
+            $history
+        );
+
         $contents = [];
 
         foreach ($history as $turn) {
