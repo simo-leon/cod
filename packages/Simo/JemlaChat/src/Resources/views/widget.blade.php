@@ -3,21 +3,26 @@
      * Jemla chatbot widget. Rendered on every shop page through the
      * `bagisto.shop.layout.body.after` render event.
      *
-     * The WhatsApp button sits bottom:24px on the locale's end side
-     * (RTL: left, LTR: right), so the chat button sits on the
-     * opposite side and the two never overlap.
+     * Position: always bottom-LEFT, in every locale (Simo,
+     * 2026-12-17 23:00: "لا يكون فليسر حسن"). The categories
+     * drawer opens from the right, so a left-side button never
+     * sits on top of it. The floating WhatsApp button was
+     * removed 2026-12-11, so nothing else lives bottom-left
+     * except the mobile filter/sort bar — the media query below
+     * lifts the widget above that bar on small screens.
      *
-     * Stacking: the widget must sit above the sticky header (z-10)
-     * but BELOW every drawer/modal layer — drawer overlay z-20,
-     * drawer content z-[1000], modal z-[999], flash z-[1001].
-     * It used to be z-index:9998, so the floating button covered
-     * the open categories drawer (Simo's screenshot 2026-12-17:
-     * "discution ia jat fo9 les category"). z-index:15 keeps the
-     * button and panel above page content, and any open drawer
-     * or modal covers them instead.
+     * Stacking: z-index:30 sits above the sticky header (z-10)
+     * and the drawer overlay (z-20), so the button stays visible
+     * and clickable while the categories drawer is open, but
+     * BELOW drawer content (z-[1000]), modals (z-[999]) and
+     * flash messages (z-[1001]) — a full-width mobile drawer or
+     * a modal still covers it instead of the other way round.
+     * It used to be z-index:9998 on the right, covering the open
+     * categories drawer (Simo's screenshot 2026-12-17:
+     * "discution ia jat fo9 les category").
      */
 
-    $chatSide = core()->getCurrentLocale()->direction === 'rtl' ? 'right' : 'left';
+    $chatSide = 'left';
     $whatsappNumber = preg_replace('/[^0-9]/', '', (string) config('jemla-chat.whatsapp_number', '0699659213'));
     $whatsappIntl = str_starts_with($whatsappNumber, '0') ? '212'.substr($whatsappNumber, 1) : $whatsappNumber;
 @endphp
@@ -27,9 +32,13 @@
     #jemla-chat-widget .jemla-chat-dot:nth-child(3) { animation-delay: 0.2s; }
     #jemla-chat-widget .jemla-chat-dot:nth-child(4) { animation-delay: 0.4s; }
     @keyframes jemla-chat-blink { 0%, 80%, 100% { opacity: 0.25; } 40% { opacity: 1; } }
+    /* Mobile: lift above the fixed filter/sort bottom bar (~50px). */
+    @media (max-width: 768px) {
+        #jemla-chat-widget { bottom: 76px !important; }
+    }
 </style>
 
-<div id="jemla-chat-widget" dir="rtl" lang="ar" style="position:fixed;bottom:24px;{{ $chatSide }}:24px;z-index:15;font-family:inherit;transition:opacity 0.2s,visibility 0.2s;">
+<div id="jemla-chat-widget" dir="rtl" lang="ar" style="position:fixed;bottom:24px;{{ $chatSide }}:24px;z-index:30;font-family:inherit;">
     <!-- Chat panel -->
     <div
         id="jemla-chat-panel"
@@ -106,31 +115,6 @@
     var input = document.getElementById('jemla-chat-input');
     var greeted = false;
     var busy = false;
-
-    /*
-     * Hide the widget while a drawer or modal is open (categories,
-     * cart, filters, search...). Bagisto's drawer/modal components
-     * set body overflow:hidden when they open and restore it on
-     * close, so watch that. The low z-index above already puts
-     * the button behind the drawer overlay; this also removes it
-     * from view and from clicks. Panel state is preserved: if the
-     * chat was open, it comes back as it was when the drawer
-     * closes.
-     */
-    function syncWidgetVisibility() {
-        var overlayOpen = document.body.style.overflow === 'hidden';
-        widget.style.opacity = overlayOpen ? '0' : '1';
-        widget.style.visibility = overlayOpen ? 'hidden' : 'visible';
-        widget.style.pointerEvents = overlayOpen ? 'none' : 'auto';
-    }
-
-    if (window.MutationObserver && document.body) {
-        new MutationObserver(syncWidgetVisibility).observe(document.body, {
-            attributes: true,
-            attributeFilter: ['style']
-        });
-        syncWidgetVisibility();
-    }
 
     /*
      * Conversation memory: the last 6 turns are kept here, in the
