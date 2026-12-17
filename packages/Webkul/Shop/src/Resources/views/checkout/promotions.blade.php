@@ -187,7 +187,7 @@
 </div>
 
 {{--
-    Buy-2-get-3rd-half: progress toward the next discounted item, or
+    Buy-2-get-3rd-discount: progress toward the next discounted item, or
     the applied discount. Bound to cart.buy2 from the cart API
     (CartResource). Its own enabled flag: it shows even when the
     free-delivery/gift module above is disabled.
@@ -198,14 +198,14 @@
 >
     <div class="flex flex-wrap items-center justify-between gap-2">
         <p class="text-sm font-semibold text-zinc-800">
-            @lang('shop::promotions.buy2_title')
+            {{ "@lang('shop::promotions.buy2_title')".replace(':percent', cart.buy2.discount_percent_display) }}
         </p>
 
         <p
             v-if="cart.buy2.applied"
             class="text-sm font-semibold text-green-600"
         >
-            @{{ "@lang('shop::promotions.buy2_applied')".replace(':amount', cart.buy2.formatted_discount_amount) }}
+            @{{ "@lang('shop::promotions.buy2_applied')".replace(':percent', cart.buy2.discount_percent_display).replace(':amount', cart.buy2.formatted_discount_amount) }}
         </p>
 
         <p
@@ -217,7 +217,7 @@
                 not "Add 1 more items". The count comes from the cart,
                 so the key is picked in JS, not in PHP.
             --}}
-            @{{ cart.buy2.units_needed == 1 ? "@lang('shop::promotions.buy2_remaining_one')" : "@lang('shop::promotions.buy2_remaining')".replace(':count', cart.buy2.units_needed) }}
+            @{{ (cart.buy2.units_needed == 1 ? "@lang('shop::promotions.buy2_remaining_one')" : "@lang('shop::promotions.buy2_remaining')".replace(':count', cart.buy2.units_needed)).replace(':percent', cart.buy2.discount_percent_display) }}
         </p>
     </div>
 
@@ -235,6 +235,6 @@
         v-if="cart.buy2.applied"
         class="mt-1.5 text-xs text-zinc-500"
     >
-        @lang('shop::promotions.buy2_unlocked')
+        {{ "@lang('shop::promotions.buy2_unlocked')".replace(':percent', cart.buy2.discount_percent_display) }}
     </p>
 </div>
