@@ -26,7 +26,7 @@
          footer stays balanced with the newsletter block switched off;
          the old flex justify-between pushed the contact block to the far
          edge and left a large empty gap in the middle. -->
-    <div class="grid grid-cols-3 gap-x-6 gap-y-8 p-[60px] max-1060:flex max-1060:flex-col-reverse max-md:gap-5 max-md:p-8 max-sm:px-4 max-sm:py-5">
+    <div class="grid grid-cols-3 gap-x-6 gap-y-8 p-[60px] max-1060:grid-cols-[1fr] max-md:gap-5 max-md:p-8 max-sm:px-4 max-sm:py-5">
         <!-- For Desktop View -->
         @if ($customization?->options)
             @foreach ($customization->options as $footerLinkSection)
@@ -50,44 +50,6 @@
                 </ul>
             @endforeach
         @endif
-
-        <!-- For Mobile view -->
-        <x-shop::accordion
-            :is-active="false"
-            class="hidden !w-full rounded-xl !border-2 !border-[#e9decc] max-1060:block max-sm:rounded-lg"
-        >
-            <x-slot:header class="rounded-t-lg bg-[#F1EADF] font-medium max-md:p-2.5 max-sm:px-3 max-sm:py-2 max-sm:text-sm">
-                @lang('shop::app.components.layouts.footer.footer-content')
-            </x-slot>
-
-            <x-slot:content class="flex justify-between !bg-transparent !p-4">
-                @if ($customization?->options)
-                    @foreach ($customization->options as $footerLinkSection)
-                        <ul
-                            class="grid gap-5 text-sm"
-                            v-pre
-                        >
-                            @php
-                                usort($footerLinkSection, function ($a, $b) {
-                                    return $a['sort_order'] - $b['sort_order'];
-                                });
-                            @endphp
-
-                            @foreach ($footerLinkSection as $link)
-                                <li>
-                                    <a
-                                        href="{{ $link['url'] }}"
-                                        class="text-sm font-medium max-sm:text-xs"
-                                    >
-                                        {{ $link['title'] }}
-                                    </a>
-                                </li>
-                            @endforeach
-                        </ul>
-                    @endforeach
-                @endif
-            </x-slot>
-        </x-shop::accordion>
 
         <!-- Contact info: WhatsApp, address, email and ICE all come from the
              admin settings (Configuration > General > WhatsApp / Contact
@@ -204,6 +166,45 @@
                 </div>
             @endif
         </div>
+
+        <!-- For Mobile view: quick links sit below the contact info
+             (under the Facebook/Instagram buttons), full width. -->
+        <x-shop::accordion
+            :is-active="false"
+            class="hidden !w-full rounded-xl !border-2 !border-[#e9decc] max-1060:block max-sm:rounded-lg"
+        >
+            <x-slot:header class="rounded-t-lg bg-[#F1EADF] font-medium max-md:p-2.5 max-sm:px-3 max-sm:py-2 max-sm:text-sm">
+                @lang('shop::app.components.layouts.footer.footer-content')
+            </x-slot>
+
+            <x-slot:content class="flex justify-between !bg-transparent !p-4">
+                @if ($customization?->options)
+                    @foreach ($customization->options as $footerLinkSection)
+                        <ul
+                            class="grid gap-5 text-sm"
+                            v-pre
+                        >
+                            @php
+                                usort($footerLinkSection, function ($a, $b) {
+                                    return $a['sort_order'] - $b['sort_order'];
+                                });
+                            @endphp
+
+                            @foreach ($footerLinkSection as $link)
+                                <li>
+                                    <a
+                                        href="{{ $link['url'] }}"
+                                        class="text-sm font-medium max-sm:text-xs"
+                                    >
+                                        {{ $link['title'] }}
+                                    </a>
+                                </li>
+                            @endforeach
+                        </ul>
+                    @endforeach
+                @endif
+            </x-slot>
+        </x-shop::accordion>
 
         {!! view_render_event('bagisto.shop.layout.footer.newsletter_subscription.before') !!}
 
