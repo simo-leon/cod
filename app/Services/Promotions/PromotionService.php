@@ -276,8 +276,8 @@ class PromotionService implements PromotionServiceInterface
         // Branch 1 — Simo chose gifts: those products first. No
         // price floor here (a chosen 3 DH product is a valid
         // gift); only the tier cap applies, as addGift enforces
-        // it. Ordered by final price, deterministic. If the
-        // chosen list yields nothing, Branch 2 takes over.
+        // it. Ordered by final price, deterministic. A short
+        // chosen list is topped up from Branch 2 below.
         $explicitIds = array_values(array_diff(
             $this->explicitGiftProductIds(),
             $giftedProductIds,
@@ -295,7 +295,8 @@ class PromotionService implements PromotionServiceInterface
         // while addGift checked the final price, so a gift could
         // appear in the picker and then fail to add with
         // 'over-cap'.)
-        $collect = function ($rows, string $source, ?float $floor) use ($cap, $channel, $giftedProductIds, $excludedIds, $limit) {
+        $collect = function ($rows, string $source, ?float $floor, array $extraExcludedIds = [], ?int $max = null) use ($cap, $channel, $giftedProductIds, $excludedIds, $limit) {
+            $max ??= $limit;
             // A gift needs a URL: a product imported in one locale
             // only (doshift products are fr-only) has url_key NULL
             // in the other locales' flat rows, and route() throws
@@ -332,6 +333,7 @@ class PromotionService implements PromotionServiceInterface
                 if (
                     in_array($productId, $giftedProductIds, true)
                     || in_array($productId, $excludedIds, true)
+                    || in_array($productId, $extraExcludedIds, true)
                     || empty($urlKey)
                 ) {
                     continue;
@@ -374,7 +376,7 @@ class PromotionService implements PromotionServiceInterface
                     'url' => route('shop.product_or_category.index', $urlKey),
                 ];
 
-                if (count($gifts) >= $limit) {
+                if (count($gifts) >= $max) {
                     break;
                 }
             }
@@ -397,32 +399,34 @@ class PromotionService implements PromotionServiceInterface
                 ->limit(40)
                 ->get(['product_id', 'name', 'url_key', 'price']);
 
-            $gifts = $collect($rows, 'explicit', null);
+            $explicitGifts = $collect($rows, 'explicit', null);
 
-            if ($gifts) {
+            if (count($explicitGifts) >= $limit) {
                 $this->lastGiftSource = 'explicit';
                 $this->lastGiftMinPrice = null;
 
-                return $gifts;
+                return $explicitGifts;
             }
 
-            // Simo's chosen gifts yield nothing for this tier/locale
-            // (all over the cap, out of stock, or slug-less): fall
-            // through to the range fallback instead of showing an
-            // empty picker ("no gift at this price") at a 4,170 DH
-            // cart. Chosen gifts still win whenever they produce
-            // at least one gift.
+            // Chosen gifts come first, but a short chosen list is
+            // topped up from the range fallback below: with a
+            // single chosen product the picker otherwise showed
+            // one 12 DH drill bit — or, when that product had no
+            // slug in the current locale, "no gift at this price"
+            // at a 4,170 DH cart.
+        } else {
+            $explicitGifts = [];
         }
 
-        // Branch 2 — nobody chose anything (or the chosen list came
-        // up empty): products whose final price is between the
-        // 40 DH floor and the tier cap, in random order so every
-        // page load shows a different mix. The floor is clamped to
-        // the cap: when the admin cap is below 40 the range is
-        // simply "up to the cap".
+        // Branch 2 — range fallback (also the top-up when the
+        // chosen list is short): products whose final price is
+        // between the 40 DH floor and the tier cap, in random
+        // order so every page load shows a different mix. The
+        // floor is clamped to the cap: when the admin cap is
+        // below 40 the range is simply "up to the cap".
         $floor = min(self::GIFT_FALLBACK_MIN_PRICE, $cap);
-        $this->lastGiftSource = 'range';
-        $this->lastGiftMinPrice = $floor;
+        $this->lastGiftSource = $explicitGifts ? 'explicit' : 'range';
+        $this->lastGiftMinPrice = $explicitGifts ? null : $floor;
 
         $rows = DB::table('product_flat')
             ->where('channel', $channel)
@@ -442,7 +446,15 @@ class PromotionService implements PromotionServiceInterface
             ->limit(60)
             ->get(['product_id', 'name', 'url_key', 'price']);
 
-        return $collect($rows, 'range', $floor);
+        $rangeGifts = $collect(
+            $rows,
+            'range',
+            $floor,
+            array_map(fn ($gift) => (int) $gift['id'], $explicitGifts),
+            $limit - count($explicitGifts),
+        );
+
+        return array_merge($explicitGifts, $rangeGifts);
     }
 
     /**
