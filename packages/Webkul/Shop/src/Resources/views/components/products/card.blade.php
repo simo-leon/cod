@@ -403,6 +403,7 @@
                         }
                 },
 
+                @if (core()->getConfigData('catalog.products.settings.compare_option'))
                 addToCompare(productId) {
                     /**
                      * This will handle for customers.
@@ -459,6 +460,8 @@
 
                     return JSON.parse(value);
                 },
+
+                @endif
 
                 addToCart() {
                     this.isAddingToCart = true;

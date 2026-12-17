@@ -667,21 +667,21 @@
                                 <div class="mt-10 flex gap-9 max-md:mt-4 max-md:flex-wrap max-sm:justify-center max-sm:gap-3">
                                     {!! view_render_event('bagisto.shop.products.view.compare.before', ['product' => $product]) !!}
 
-                                    <div
-                                        class="flex cursor-pointer items-center justify-center gap-2.5 max-sm:gap-1.5 max-sm:text-base"
-                                        role="button"
-                                        tabindex="0"
-                                        @click="is_buy_now=0; addToCompare({{ $product->id }})"
-                                    >
-                                        @if (core()->getConfigData('catalog.products.settings.compare_option'))
+                                    @if (core()->getConfigData('catalog.products.settings.compare_option'))
+                                        <div
+                                            class="flex cursor-pointer items-center justify-center gap-2.5 max-sm:gap-1.5 max-sm:text-base"
+                                            role="button"
+                                            tabindex="0"
+                                            @click="is_buy_now=0; addToCompare({{ $product->id }})"
+                                        >
                                             <span
                                                 class="icon-compare text-2xl"
                                                 role="presentation"
                                             ></span>
 
                                             @lang('shop::app.products.view.compare')
-                                        @endif
-                                    </div>
+                                        </div>
+                                    @endif
 
                                     {!! view_render_event('bagisto.shop.products.view.compare.after', ['product' => $product]) !!}
                                 </div>
@@ -897,6 +897,7 @@
                         }
                     },
 
+                    @if (core()->getConfigData('catalog.products.settings.compare_option'))
                     addToCompare(productId) {
                         /**
                          * This will handle for customers.
@@ -943,6 +944,8 @@
                         }
                     },
 
+                    @endif
+
                     updateQty(quantity, id) {
                         this.isLoading = true;
 
@@ -962,9 +965,12 @@
                             }).catch(error => this.isLoading = false);
                     },
 
+                    @if (core()->getConfigData('catalog.products.settings.compare_option'))
                     getCompareItemsStorageKey() {
                         return 'compare_items';
                     },
+
+                    @endif
 
                     setStorageValue(key, value) {
                         localStorage.setItem(key, JSON.stringify(value));

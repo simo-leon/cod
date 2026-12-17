@@ -55,12 +55,14 @@
 
                     <!-- Right Navigation Icons Shimmer -->
                     <div class="mt-1.5 flex gap-x-8 max-[1100px]:gap-x-6 max-lg:gap-x-8">
-                        <!-- Compare Icon Shimmer -->
-                        <span
-                            class="shimmer h-6 w-6 rounded"
-                            role="presentation"
-                        >
-                        </span>
+                        @if (core()->getConfigData('catalog.products.settings.compare_option'))
+                            <!-- Compare Icon Shimmer -->
+                            <span
+                                class="shimmer h-6 w-6 rounded"
+                                role="presentation"
+                            >
+                            </span>
+                        @endif
 
                         <!-- Cart Icon Shimmer -->
                         <span
@@ -102,12 +104,14 @@
 
                 <!-- Right Navigation Icons -->
                 <div class="flex items-center gap-x-5 max-md:gap-x-4">
-                    <!-- Compare Icon Shimmer -->
-                    <span 
-                        class="shimmer block h-6 w-6 rounded" 
-                        role="presentation"
-                    >
-                    </span>
+                    @if (core()->getConfigData('catalog.products.settings.compare_option'))
+                        <!-- Compare Icon Shimmer -->
+                        <span
+                            class="shimmer block h-6 w-6 rounded"
+                            role="presentation"
+                        >
+                        </span>
+                    @endif
                     
                     <!-- Cart Icon Shimmer -->
                     <span 
