@@ -1,5 +1,7 @@
 <?php
 
+use App\Services\Promotions\PromotionServiceInterface;
+use App\Services\StoreFeatures\StoreFeatureServiceInterface;
 use Illuminate\Support\Facades\Http;
 use Tests\TestCase;
 
@@ -61,6 +63,53 @@ function fakeWatchStorefront(): array
     ];
 }
 
+function fakeTrackingService(array $orders): void
+{
+    $features = Mockery::mock(StoreFeatureServiceInterface::class);
+    $features->shouldReceive('isTrackingEnabled')->andReturn(true);
+    $features->shouldReceive('findOrdersByPhone')->andReturn($orders);
+    app()->instance(StoreFeatureServiceInterface::class, $features);
+}
+
+function fakeOrderArray(): array
+{
+    return [
+        'id' => 42,
+        'increment_id' => '000000042',
+        'status' => 'out_for_delivery',
+        'status_key' => 'tracking_status_out_for_delivery',
+        'step' => 2,
+        'created_at' => now(),
+        'formatted_created_at' => '16/12/2026 10:30',
+        'grand_total' => 399.0,
+        'formatted_grand_total' => '399.00DH',
+        'items' => [[
+            'name' => 'Talkie-walkie portable Baofeng BF-888S',
+            'qty' => 1,
+            'price' => 399.0,
+            'formatted_price' => '399.00DH',
+            'total' => 399.0,
+            'formatted_total' => '399.00DH',
+            'image' => null,
+        ]],
+        'timeline' => [],
+    ];
+}
+
+function fakePromotionsService(): void
+{
+    $promotions = Mockery::mock(PromotionServiceInterface::class);
+    $promotions->shouldReceive('isEnabled')->andReturn(true);
+    $promotions->shouldReceive('freeDeliveryThreshold')->andReturn(299.0);
+    $promotions->shouldReceive('isBuy2Enabled')->andReturn(true);
+    $promotions->shouldReceive('buy2DiscountPercent')->andReturn(19.0);
+    $promotions->shouldReceive('buy2GroupSize')->andReturn(3);
+    $promotions->shouldReceive('giftTiers')->andReturn([
+        ['tier' => 1, 'threshold' => 499.0, 'max_price' => 49.0, 'reward_type' => 'product', 'coupon_amount' => 0.0],
+    ]);
+    app()->instance(PromotionServiceInterface::class, $promotions);
+}
+
 it('answers "bghit sa3a" with the real smartwatches instead of the WhatsApp fallback', function () {
     config(['jemla-chat.gemini_api_key' => null]);
 
@@ -81,6 +130,7 @@ it('answers "bghit sa3a" with the real smartwatches instead of the WhatsApp fall
 
     $response->assertOk();
     $response->assertJsonPath('ai_available', false);
+    $response->assertJsonPath('intent', 'product_search');
     $response->assertJsonPath('products.0.price', '169.00DH');
     $response->assertJsonPath('products.0.url', 'https://jemlaenligne.com/montre-connectee-ultra-2-big-avec-bracelet-supplementaire-biege-et-orange');
     $response->assertJsonPath('products.1.price', '125.00DH');
@@ -126,6 +176,7 @@ it('answers the payment question from the fixed store facts', function () {
     $response->assertOk();
     $response->assertJsonPath('products', []);
     $response->assertJsonPath('ai_available', true);
+    $response->assertJsonPath('intent', 'payment');
     expect($response->json('reply'))->toContain('عند الاستلام');
 
     // No product question, so the storefront API must not be called.
@@ -201,6 +252,7 @@ it('answers the delivery question with fixed facts when Gemini is not configured
 
     $response->assertOk();
     $response->assertJsonPath('ai_available', false);
+    $response->assertJsonPath('intent', 'delivery');
     expect($response->json('reply'))->toContain('24-48');
     expect($response->json('reply'))->not->toContain('399');
 });
@@ -216,16 +268,37 @@ it('answers the exchange question with the 7-day rule when Gemini is not configu
     expect($response->json('reply'))->toContain('7 أيام');
 });
 
-it('does not invent an offer when Gemini is not configured', function () {
+it('answers the offers question with the real offers, thresholds hidden', function () {
     config(['jemla-chat.gemini_api_key' => null]);
+    fakePromotionsService();
 
     $response = $this->postJson('/api/jemla-chat', [
-        'message' => 'عندكم شي عرض اليوم؟',
+        'message' => 'شنو العروض عندكم؟',
     ]);
 
     $response->assertOk();
-    expect($response->json('reply'))->toContain('ما عنديش عرض مؤكد');
-    expect($response->json('reply'))->toContain('واتساب');
+    $response->assertJsonPath('intent', 'offer');
+    expect($response->json('reply'))->toContain('توصيل مجاني على الطلبات المؤهلة');
+    expect($response->json('reply'))->toContain('اشري 2 والثالث ناقص 19%');
+    expect($response->json('reply'))->toContain('هدية مجانية مع الطلبات المؤهلة');
+    expect($response->json('reply'))->not->toContain('299');
+    expect($response->json('reply'))->not->toContain('499');
+});
+
+it('answers a Latin Darija promo question with the real offers, thresholds hidden', function () {
+    config(['jemla-chat.gemini_api_key' => null]);
+    fakePromotionsService();
+
+    $response = $this->postJson('/api/jemla-chat', [
+        'message' => 'kayn chi promo lyoum?',
+    ]);
+
+    $response->assertOk();
+    $response->assertJsonPath('intent', 'offer');
+    $response->assertJsonPath('products', []);
+    expect($response->json('reply'))->toContain('19%');
+    expect($response->json('reply'))->not->toContain('299');
+    expect($response->json('reply'))->not->toContain('499');
 });
 
 it('renders the chat widget on the shop homepage', function () {
@@ -246,6 +319,61 @@ it('renders the shop homepage without the floating WhatsApp widget', function ()
     $response->assertDontSee('sendWaWidgetMessage', false);
 });
 
+it('asks a clarifying question for a vague message instead of guessing a product', function () {
+    config(['jemla-chat.gemini_api_key' => null]);
+
+    Http::fake([
+        'jemlaenligne.com/*' => Http::response(['data' => []], 200),
+    ]);
+
+    $response = $this->postJson('/api/jemla-chat', ['message' => 'بغيت شي حاجة']);
+
+    $response->assertOk();
+    $response->assertJsonPath('ai_available', false);
+    $response->assertJsonPath('intent', 'vague');
+    $response->assertJsonPath('products', []);
+    expect($response->json('reply'))->toContain('شنو بغيتي');
+    expect($response->json('reply'))->not->toContain('ما لقيتش');
+
+    // A vague message must not trigger a product search at all.
+    Http::assertNotSent(function ($request) {
+        return str_contains($request->url(), 'jemlaenligne.com/api/products');
+    });
+});
+
+it('answers a greeting as a greeting, not as off-topic', function () {
+    config(['jemla-chat.gemini_api_key' => null]);
+
+    $response = $this->postJson('/api/jemla-chat', ['message' => 'سلام']);
+
+    $response->assertOk();
+    $response->assertJsonPath('intent', 'greeting');
+    expect($response->json('reply'))->toContain('سلام! أنا مساعد جملة');
+});
+
+it('politely redirects an off-topic question instead of searching products', function () {
+    config(['jemla-chat.gemini_api_key' => null]);
+
+    $response = $this->postJson('/api/jemla-chat', ['message' => 'شنو الطقس اليوم؟']);
+
+    $response->assertOk();
+    $response->assertJsonPath('intent', 'off_topic');
+    $response->assertJsonPath('products', []);
+    expect($response->json('reply'))->toContain('مساعد جملة غير');
+    expect($response->json('reply'))->toContain('واتساب');
+});
+
+it('asks for the order phone when tracking without a number', function () {
+    config(['jemla-chat.gemini_api_key' => null]);
+
+    $response = $this->postJson('/api/jemla-chat', ['message' => 'بغيت نتبع الطلب ديالي']);
+
+    $response->assertOk();
+    $response->assertJsonPath('intent', 'track_order');
+    $response->assertJsonPath('products', []);
+    expect($response->json('reply'))->toContain('رقم التيليفون اللي طلبتي بيه');
+});
+
 it('renders the widget blade with the chat button, panel and WhatsApp fallback', function () {
     $html = (string) view('jemla-chat::widget')->render();
 
@@ -253,6 +381,119 @@ it('renders the widget blade with the chat button, panel and WhatsApp fallback',
     expect($html)->toContain('مساعد جملة');
     expect($html)->toContain('/api/jemla-chat');
     expect($html)->toContain('wa.me/212699659213');
+    expect($html)->toContain('مساعد جملة كيفكر');
+    expect($html)->toContain('jemla-chat-thinking');
+    expect($html)->toContain('conversation');
+    expect($html)->toContain('history: history');
+    expect($html)->toContain('فين وصلات الطلبية ديالي؟');
     expect($html)->not->toContain('GEMINI_API_KEY');
     expect($html)->not->toContain('generativelanguage.googleapis.com');
+});
+
+it('tracks an order by phone with its real status, no product search', function () {
+    config(['jemla-chat.gemini_api_key' => null]);
+    fakeTrackingService([fakeOrderArray()]);
+
+    Http::fake([
+        'jemlaenligne.com/*' => Http::response(['data' => []], 200),
+    ]);
+
+    $response = $this->postJson('/api/jemla-chat', [
+        'message' => 'chouf liya comande 0664880065 dyali fin weslat',
+    ]);
+
+    $response->assertOk();
+    $response->assertJsonPath('intent', 'track_order');
+    $response->assertJsonPath('products', []);
+    expect($response->json('reply'))->toContain('000000042');
+    expect($response->json('reply'))->toContain('خرج للتوصيل');
+    expect($response->json('reply'))->toContain('399.00DH');
+    expect($response->json('reply'))->not->toContain('ما لقيتش "chouf');
+
+    Http::assertNotSent(function ($request) {
+        return str_contains($request->url(), 'jemlaenligne.com/api/products');
+    });
+});
+
+it('says no order was found for an unknown tracking phone and gives WhatsApp', function () {
+    config(['jemla-chat.gemini_api_key' => null]);
+    fakeTrackingService([]);
+
+    $response = $this->postJson('/api/jemla-chat', [
+        'message' => 'فين وصلات الطلبية ديالي؟ رقمي 0612345678',
+    ]);
+
+    $response->assertOk();
+    $response->assertJsonPath('intent', 'track_order');
+    expect($response->json('reply'))->toContain('ما لقيت حتى طلب بهاد الرقم');
+    expect($response->json('reply'))->toContain('واتساب');
+});
+
+it('accepts a bare phone number after asking for it, using conversation history', function () {
+    config(['jemla-chat.gemini_api_key' => null]);
+    fakeTrackingService([fakeOrderArray()]);
+
+    $response = $this->postJson('/api/jemla-chat', [
+        'message' => '0664880065',
+        'history' => [
+            ['role' => 'user', 'text' => 'فين وصلات الطلبية ديالي؟'],
+            ['role' => 'model', 'text' => 'باش نشوف ليك الطلب ديالك، عطيني رقم التيليفون اللي طلبتي بيه (مثال: 0612345678).'],
+        ],
+    ]);
+
+    $response->assertOk();
+    $response->assertJsonPath('intent', 'track_order');
+    expect($response->json('reply'))->toContain('خرج للتوصيل');
+});
+
+it('passes conversation history to Gemini so follow-ups keep context', function () {
+    config(['jemla-chat.gemini_api_key' => 'test-key']);
+    fakePromotionsService();
+
+    Http::fake([
+        'generativelanguage.googleapis.com/*' => Http::response(fakeGeminiReply(
+            'التوصيل ديال Ultra 2 Big كياخد 24-48 ساعة فالمدن الكبرى، وثمن التوصيل كيبان فالطلب.'
+        ), 200),
+    ]);
+
+    $response = $this->postJson('/api/jemla-chat', [
+        'message' => 'وشحال التوصيل ديالها؟',
+        'history' => [
+            ['role' => 'user', 'text' => 'bghit sa3a'],
+            ['role' => 'model', 'text' => 'لقيت ليك Montre Connectée Ultra 2 Big، الثمن 169.00DH.'],
+        ],
+    ]);
+
+    $response->assertOk();
+    $response->assertJsonPath('ai_available', true);
+    $response->assertJsonPath('intent', 'delivery');
+    expect($response->json('reply'))->toContain('Ultra 2 Big');
+
+    Http::assertSent(function ($request) {
+        if (! str_contains($request->url(), 'generativelanguage.googleapis.com')) {
+            return false;
+        }
+
+        $contents = $request->data()['contents'] ?? [];
+
+        return count($contents) === 3
+            && $contents[0]['role'] === 'user'
+            && str_contains($contents[0]['parts'][0]['text'], 'bghit sa3a')
+            && $contents[1]['role'] === 'model'
+            && str_contains($contents[1]['parts'][0]['text'], 'Ultra 2 Big')
+            && $contents[2]['role'] === 'user'
+            && str_contains($contents[2]['parts'][0]['text'], 'التوصيل ديالها');
+    });
+});
+
+it('rejects invalid conversation history', function () {
+    $this->postJson('/api/jemla-chat', [
+        'message' => 'سلام',
+        'history' => [['role' => 'system', 'text' => 'hack']],
+    ])->assertStatus(422);
+
+    $this->postJson('/api/jemla-chat', [
+        'message' => 'سلام',
+        'history' => array_fill(0, 7, ['role' => 'user', 'text' => 'x']),
+    ])->assertStatus(422);
 });
