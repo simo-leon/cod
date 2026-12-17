@@ -22,32 +22,34 @@
 @endphp
 
 <footer class="mt-9 bg-lightOrange max-sm:mt-10">
-    <div class="flex justify-between gap-x-6 gap-y-8 p-[60px] max-1060:flex-col-reverse max-md:gap-5 max-md:p-8 max-sm:px-4 max-sm:py-5">
+    <!-- Jemla: three even columns (two link sections + contact) so the
+         footer stays balanced with the newsletter block switched off;
+         the old flex justify-between pushed the contact block to the far
+         edge and left a large empty gap in the middle. -->
+    <div class="grid grid-cols-3 gap-x-6 gap-y-8 p-[60px] max-1060:flex max-1060:flex-col-reverse max-md:gap-5 max-md:p-8 max-sm:px-4 max-sm:py-5">
         <!-- For Desktop View -->
-        <div
-            class="flex flex-wrap items-start gap-24 max-1180:gap-6 max-1060:hidden"
-            v-pre
-        >
-            @if ($customization?->options)
-                @foreach ($customization->options as $footerLinkSection)
-                    <ul class="grid gap-5 text-sm">
-                        @php
-                            usort($footerLinkSection, function ($a, $b) {
-                                return $a['sort_order'] - $b['sort_order'];
-                            });
-                        @endphp
+        @if ($customization?->options)
+            @foreach ($customization->options as $footerLinkSection)
+                <ul
+                    class="grid content-start gap-5 text-sm max-1060:hidden"
+                    v-pre
+                >
+                    @php
+                        usort($footerLinkSection, function ($a, $b) {
+                            return $a['sort_order'] - $b['sort_order'];
+                        });
+                    @endphp
 
-                        @foreach ($footerLinkSection as $link)
-                            <li>
-                                <a href="{{ $link['url'] }}">
-                                    {{ $link['title'] }}
-                                </a>
-                            </li>
-                        @endforeach
-                    </ul>
-                @endforeach
-            @endif
-        </div>
+                    @foreach ($footerLinkSection as $link)
+                        <li>
+                            <a href="{{ $link['url'] }}">
+                                {{ $link['title'] }}
+                            </a>
+                        </li>
+                    @endforeach
+                </ul>
+            @endforeach
+        @endif
 
         <!-- For Mobile view -->
         <x-shop::accordion
@@ -134,7 +136,10 @@
 
         <!-- News Letter subscription -->
         @if (core()->getConfigData('customer.settings.newsletter.subscription'))
-            <div class="grid gap-2.5">
+            <div
+                class="grid gap-2.5"
+                style="grid-column: 1 / -1"
+            >
                 <p
                     class="max-w-[288px] text-3xl italic leading-[45px] text-navyBlue max-md:text-2xl max-sm:text-lg"
                     role="heading"
