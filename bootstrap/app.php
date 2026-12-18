@@ -117,6 +117,24 @@ spl_autoload_register(function (string $class): void {
     }
 });
 
+/*
+ * JemlaNeon package autoload — same reason as Marketplace above.
+ */
+spl_autoload_register(function (string $class): void {
+    $prefix = 'Simo\\JemlaNeon\\';
+
+    if (! str_starts_with($class, $prefix)) {
+        return;
+    }
+
+    $relative = str_replace('\\', '/', substr($class, strlen($prefix)));
+    $file = __DIR__.'/../packages/Simo/JemlaNeon/src/'.$relative.'.php';
+
+    if (is_file($file)) {
+        require $file;
+    }
+});
+
 return Application::configure(basePath: dirname(__DIR__))
     ->withRouting(
         web: __DIR__.'/../routes/web.php',
