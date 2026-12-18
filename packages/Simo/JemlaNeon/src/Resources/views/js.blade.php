@@ -17,10 +17,12 @@
       items = items.slice(0,8);
       if (items.length === 8) {
         var stage = document.createElement('div'); stage.className='jn-stage'; stage.setAttribute('aria-label','Produits en vedette');
-        stage.innerHTML = '<div class="jn-beam"></div><div class="jn-ring"></div><div class="jn-ring2"></div>';
+        stage.innerHTML = '<div class="jn-disc"></div><div class="jn-beam"></div><div class="jn-ring"></div><div class="jn-ring2"></div>';
+        var pills = Array.prototype.slice.call(document.querySelectorAll('.jemla-hero-pill')).map(function(x){return x.textContent.trim();}).filter(Boolean);
+        pills.slice(0,2).forEach(function(t,i){var c=document.createElement('span');c.className='jn-chip jn-chip-'+(i+1);c.textContent=t;stage.appendChild(c);});
         for (var p=0;p<14;p++){var d=document.createElement('span');d.className='jn-particle';d.style.left=(6+Math.random()*88)+'%';d.style.top=(8+Math.random()*70)+'%';d.style.animationDelay=(Math.random()*4)+'s';stage.appendChild(d);}
         var cyl = document.createElement('div'); cyl.className='jn-cyl';
-        var radius = window.innerWidth <= 768 ? 136 : 228;
+        var radius = window.innerWidth <= 768 ? 150 : 262;
         items.forEach(function(it,i){
           var a=document.createElement('a'); a.className='jn-card'; a.href=it.href;
           a.style.transform='rotateY('+(i*45)+'deg) translateZ('+radius+'px)';
@@ -48,6 +50,7 @@
     var targets = document.querySelectorAll('.jemla-needs,.jemla-deal,main section,main .container > div');
     var io = new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('jn-in');io.unobserve(e.target);}});},{threshold:.08});
     targets.forEach(function(t){ if(t.getBoundingClientRect().top > window.innerHeight*.9){t.classList.add('jn-reveal');io.observe(t);} });
+    setTimeout(function(){document.querySelectorAll('.jn-reveal:not(.jn-in)').forEach(function(t){var r=t.getBoundingClientRect();if(r.top<window.innerHeight*1.4)t.classList.add('jn-in');});},2600);
   }
 })();
 </script>
