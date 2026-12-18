@@ -22,7 +22,7 @@
         pills.slice(0,2).forEach(function(t,i){var c=document.createElement('span');c.className='jn-chip jn-chip-'+(i+1);c.textContent=t;stage.appendChild(c);});
         for (var p=0;p<14;p++){var d=document.createElement('span');d.className='jn-particle';d.style.left=(6+Math.random()*88)+'%';d.style.top=(8+Math.random()*70)+'%';d.style.animationDelay=(Math.random()*4)+'s';stage.appendChild(d);}
         var cyl = document.createElement('div'); cyl.className='jn-cyl';
-        var radius = window.innerWidth <= 900 ? 150 : 198;
+        var radius = window.innerWidth <= 900 ? 148 : 228;
         items.forEach(function(it,i){
           var a=document.createElement('a'); a.className='jn-card'; a.href=it.href;
           a.style.transform='rotateY('+(i*45)+'deg) translateZ('+radius+'px)';
