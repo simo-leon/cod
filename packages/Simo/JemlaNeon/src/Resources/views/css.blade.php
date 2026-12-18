@@ -414,11 +414,11 @@ header .icon-search{color:var(--jn-volt)}
 /* ===== v5 full-site tour (Simo: dour 3al site kaml 9ado) ===== */
 /* counter-rotating hologram rings: products spin one way, rings the other */
 .jn-ring,.jn-ring2{border-style:dashed!important;transform-origin:center;will-change:transform}
-.jn-ring{width:430px!important;height:430px!important;bottom:-118px!important;border-width:3px;animation:jn-ring-counter 24s linear infinite}
-.jn-ring2{width:330px!important;height:330px!important;bottom:-72px!important;animation:jn-ring-counter 16s linear infinite}
+.jn-ring{width:430px!important;height:430px!important;bottom:-100px!important;border-width:3px;animation:jn-ring-counter 24s linear infinite}
+.jn-ring2{width:330px!important;height:330px!important;bottom:-58px!important;animation:jn-ring-counter 16s linear infinite}
 @keyframes jn-ring-counter{from{transform:translateX(-50%) rotateX(72deg) rotateZ(360deg)}to{transform:translateX(-50%) rotateX(72deg) rotateZ(0deg)}}
 .jn-stage:hover .jn-ring,.jn-stage:hover .jn-ring2{animation-play-state:paused}
-@media(max-width:900px){.jn-ring{width:320px!important;height:320px!important;bottom:-84px!important}.jn-ring2{width:240px!important;height:240px!important;bottom:-48px!important}}
+@media(max-width:900px){.jn-ring{width:320px!important;height:320px!important;bottom:-70px!important}.jn-ring2{width:240px!important;height:240px!important;bottom:-38px!important}}
 @media(prefers-reduced-motion:reduce){.jn-ring,.jn-ring2{animation:none!important;transform:translateX(-50%) rotateX(72deg)}}
 /* every leftover palette utility -> neon/dark, all page types */
 [class*="text-emerald-"],[class*="text-green-"],[class*="text-teal-"],[class*="text-lime-"]{color:var(--jn-volt)!important}
