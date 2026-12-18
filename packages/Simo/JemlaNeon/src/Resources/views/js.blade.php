@@ -73,12 +73,28 @@
       }
     }
   }
-  /* Scroll reveal, light */
+  /* Scroll reveal — animation only, can NEVER leave a section invisible.
+     Tall sections never hit a ratio threshold, so threshold 0 + rootMargin,
+     in-view revealed on load, unconditional failsafe reveals everything. */
+  var revealAll = function(){document.querySelectorAll('.jn-reveal:not(.jn-in)').forEach(function(t){t.classList.add('jn-in');});};
   if (!reduce && 'IntersectionObserver' in window) {
     var targets = document.querySelectorAll('.jemla-needs,.jemla-deal,main section,main .container > div');
-    var io = new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('jn-in');io.unobserve(e.target);}});},{threshold:.08});
-    targets.forEach(function(t){ if(t.getBoundingClientRect().top > window.innerHeight*.9){t.classList.add('jn-reveal');io.observe(t);} });
-    setTimeout(function(){document.querySelectorAll('.jn-reveal:not(.jn-in)').forEach(function(t){var r=t.getBoundingClientRect();if(r.top<window.innerHeight*1.4)t.classList.add('jn-in');});},2600);
+    var io = new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('jn-in');io.unobserve(e.target);}});},{threshold:0,rootMargin:'0px 0px 12% 0px'});
+    targets.forEach(function(t){
+      var r = t.getBoundingClientRect();
+      if (r.top < window.innerHeight && r.bottom > 0) { t.classList.add('jn-reveal','jn-in'); }
+      else if (r.top >= window.innerHeight) { t.classList.add('jn-reveal'); io.observe(t); }
+    });
+    setTimeout(revealAll, 1500);
+    window.addEventListener('load', function(){setTimeout(revealAll, 400);});
+  } else {
+    revealAll();
   }
+  /* Light page feel: lazy + async-decode below-fold images lacking it */
+  document.querySelectorAll('main img:not([loading])').forEach(function(img){
+    if (img.getBoundingClientRect().top > window.innerHeight) {
+      img.loading = 'lazy'; img.decoding = 'async'; img.fetchPriority = 'low';
+    } else if (!img.decoding) { img.decoding = 'async'; }
+  });
 })();
 </script>
