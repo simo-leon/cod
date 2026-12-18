@@ -4,6 +4,7 @@ use App\Providers\AppServiceProvider;
 use App\Providers\CodServiceProvider;
 use Simo\JemlaChat\Providers\JemlaChatServiceProvider;
 use Simo\JemlaMerchantFeed\Providers\JemlaMerchantFeedServiceProvider;
+use Simo\JemlaSeo\Providers\JemlaSeoServiceProvider;
 use Simo\JemlaSitemap\Providers\JemlaSitemapServiceProvider;
 use Simo\Marketplace\Providers\MarketplaceServiceProvider;
 use Webkul\Admin\Providers\AdminServiceProvider;
@@ -128,4 +129,10 @@ return [
      * Center product feed for free listings).
      */
     JemlaMerchantFeedServiceProvider::class,
+
+    /**
+     * Simo JemlaSeo service provider (jemla/جملة keyword SEO:
+     * Organization/WebSite/FAQ schema + footer internal links).
+     */
+    JemlaSeoServiceProvider::class,
 ];
