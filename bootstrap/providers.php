@@ -4,6 +4,7 @@ use App\Providers\AppServiceProvider;
 use App\Providers\CodServiceProvider;
 use Simo\JemlaChat\Providers\JemlaChatServiceProvider;
 use Simo\JemlaMerchantFeed\Providers\JemlaMerchantFeedServiceProvider;
+use Simo\JemlaNeon\Providers\JemlaNeonServiceProvider;
 use Simo\JemlaSeo\Providers\JemlaSeoServiceProvider;
 use Simo\JemlaSitemap\Providers\JemlaSitemapServiceProvider;
 use Simo\Marketplace\Providers\MarketplaceServiceProvider;
@@ -135,4 +136,10 @@ return [
      * Organization/WebSite/FAQ schema + footer internal links).
      */
     JemlaSeoServiceProvider::class,
+
+    /**
+     * Simo JemlaNeon service provider (black + volt neon theme,
+     * hologram hero; CSS/JS injection only, no core files).
+     */
+    JemlaNeonServiceProvider::class,
 ];
