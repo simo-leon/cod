@@ -64,7 +64,8 @@ nav a,nav span{color:var(--jn-muted)}
 nav a:hover{color:var(--jn-volt)}
 /* ===== HERO (DB static content, jemla-hero-*) ===== */
 .jemla-hero{background:var(--jn-bg)!important;animation:none!important;border:1px solid var(--jn-border);box-shadow:0 0 40px rgba(204,255,0,.12)}
-.jemla-hero::before,.jemla-hero::after,.jemla-hero-offer::before,.jemla-hero-offer::after,.jemla-needs-tile::before,.jemla-needs-tile::after,.jemla-deal-card::before,.jemla-deal-card::after{display:none!important}
+.jemla-hero::before,.jemla-hero::after,.jemla-hero-offer::before,.jemla-hero-offer::after,.jemla-needs-tile::before,.jemla-needs-tile::after,.jemla-deal-card::before,.jemla-deal-card::after,.jemla-hero-btn::after,.jemla-deal-cta::after,.jemla-needs-shade::after,.jemla-needs-shade::before{display:none!important}
+.jemla-hero-offer:hover{background:var(--jn-panel2)!important}
 .jemla-hero-title *,.jemla-needs-title *,.jemla-deal-title *,.jemla-hero-offers-title *{background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;-webkit-text-fill-color:var(--jn-volt)!important;color:var(--jn-volt)!important}
 .jemla-hero-title{color:var(--jn-text)!important}
 .jemla-hero-title em,.jemla-hero-title strong,.jemla-hero-title span{color:var(--jn-volt)!important}
