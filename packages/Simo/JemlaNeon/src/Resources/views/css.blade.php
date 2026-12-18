@@ -126,8 +126,8 @@ nav a:hover{color:var(--jn-volt)}
 .jemla-suggest{background:var(--jn-panel)!important;border:1px solid var(--jn-border)}
 .jemla-suggest-name{color:var(--jn-text)!important}
 .jemla-suggest-price{color:var(--jn-volt)!important}
-/* scroll reveal */
-.jn-reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+/* scroll reveal — animation only, NEVER opacity-gated (Simo: sections invisible) */
+.jn-reveal{opacity:1;transform:translateY(14px);transition:transform .7s ease}
 .jn-reveal.jn-in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.jn-cyl,.jn-particle{animation:none!important}.jn-reveal{opacity:1;transform:none;transition:none}}
 /* ===== QUALITY PASS v2 (Simo: match next.casajemla bar) ===== */
@@ -474,4 +474,15 @@ input,select,textarea{font-size:16px}
 .jn-hero-split .jn-disc{width:356px;height:86px;bottom:58px}
 .jn-hero-split .jn-beam{bottom:96px;height:250px}
 }
+/* ===== v7 invisible sections + white steps (Simo full-page screenshot) ===== */
+/* belt & braces: reveal can never hide content, even stale cached JS */
+.jn-reveal,.jn-reveal:not(.jn-in){opacity:1!important;visibility:visible!important}
+/* Vue rewrites inline styles to rgb() — match those serialisations too.
+   Covers كيف تطلب steps (#f8fafc) + trust/static light blocks ar/fr/en. */
+[style*="rgb(248, 250, 252)"],[style*="rgb(255, 247, 237)"],[style*="rgb(230, 247, 255)"],[style*="rgb(248, 249, 250)"],[style*="rgb(255, 255, 255)"],[style*="background-color: #ffffff"],[style*="background-color:#ffffff"],[style*="background: #ffffff"],[style*="background:#ffffff"]{background:var(--jn-panel)!important;background-color:var(--jn-panel)!important;border-color:var(--jn-border)!important;color:var(--jn-muted2)!important;border-radius:16px}
+[style*="rgb(248, 250, 252)"] *,[style*="rgb(255, 255, 255)"] *{color:var(--jn-muted2)!important}
+[style*="rgb(248, 250, 252)"] h2,[style*="rgb(248, 250, 252)"] h3,[style*="rgb(15, 23, 42)"],[style*="rgb(17, 24, 39)"],[style*="rgb(31, 41, 55)"]{color:var(--jn-text)!important}
+[style*="rgb(71, 85, 105)"],[style*="rgb(85, 85, 85)"]{color:var(--jn-muted2)!important}
+[style*="rgb(255, 69, 0)"],[style*="rgb(220, 38, 38)"],[style*="rgb(22, 163, 74)"]{color:var(--jn-volt)!important}
+[style*="rgb(226, 232, 240)"],[style*="rgb(219, 228, 238)"]{border-color:var(--jn-border)!important}
 </style>

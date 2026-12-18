@@ -69,3 +69,19 @@ it('hides promo thresholds in ar/fr/en wording', function () {
         }
     }
 });
+
+it('never leaves sections invisible and darkens rgb-serialised light blocks', function () {
+    $css = file_get_contents(__DIR__.'/../../src/Resources/views/css.blade.php');
+    $js = file_get_contents(__DIR__.'/../../src/Resources/views/js.blade.php');
+
+    expect($css)
+        ->toContain('v7 invisible sections')
+        ->toContain('.jn-reveal:not(.jn-in){opacity:1!important')
+        ->toContain('rgb(248, 250, 252)')
+        ->not->toContain('.jn-reveal{opacity:0');
+
+    expect($js)
+        ->toContain('threshold:0')
+        ->toContain('setTimeout(revealAll, 1500)')
+        ->toContain("img.loading = 'lazy'");
+});
