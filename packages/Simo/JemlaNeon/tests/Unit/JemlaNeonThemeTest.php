@@ -29,3 +29,21 @@ it('builds the hologram from real hero products only', function () {
         ->not->toContain('299')
         ->not->toContain('499');
 });
+
+it('covers all page types and the Squidlux-style split hero', function () {
+    $css = file_get_contents(__DIR__.'/../../src/Resources/views/css.blade.php');
+    $js = file_get_contents(__DIR__.'/../../src/Resources/views/js.blade.php');
+
+    expect($css)
+        ->toContain('ALL PAGES v3')
+        ->toContain('--jn-container:1400px')
+        ->toContain('.jn-hero-split')
+        ->toContain('#jemla-chat-panel')
+        ->toContain('aside>div')
+        ->toContain('[role="tab"]');
+
+    expect($js)
+        ->toContain('jn-hero-split')
+        ->toContain('jn-cta-primary')
+        ->toContain('wa.me/');
+});
