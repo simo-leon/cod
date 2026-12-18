@@ -451,4 +451,27 @@ table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
 thead,tbody,tr{width:100%}
 input,select,textarea{font-size:16px}
 @media(max-width:768px){main h1{line-height:1.3!important}.jn-hero-ctas a{min-height:48px;display:flex;align-items:center;justify-content:center}}
+/* ===== v6 hero: bigger centered products, rings as layer under cards ===== */
+.jn-hero-split .jn-stage{height:600px}
+.jn-hero-split .jn-cyl{top:45%}
+.jn-hero-split .jn-card{left:-82px;top:-132px;width:164px;border-radius:20px}
+.jn-hero-split .jn-card img{height:148px}
+.jn-hero-split .jn-card .jn-name{font-size:14px;height:42px;padding-top:10px}
+.jn-hero-split .jn-card .jn-price{font-size:21px;padding-bottom:12px}
+.jn-hero-split .jn-ring{width:470px!important;height:470px!important;bottom:-68px!important}
+.jn-hero-split .jn-ring2{width:370px!important;height:370px!important;bottom:-18px!important}
+.jn-hero-split .jn-disc{width:480px;height:112px;bottom:72px}
+.jn-hero-split .jn-beam{bottom:120px;height:320px}
+@media(max-width:900px){
+.jn-hero-split .jn-stage{height:470px}
+.jn-hero-split .jn-cyl{top:44%}
+.jn-hero-split .jn-card{left:-56px;top:-98px;width:112px}
+.jn-hero-split .jn-card img{height:98px}
+.jn-hero-split .jn-card .jn-name{font-size:12px;height:36px}
+.jn-hero-split .jn-card .jn-price{font-size:17px}
+.jn-hero-split .jn-ring{width:350px!important;height:350px!important;bottom:-62px!important}
+.jn-hero-split .jn-ring2{width:272px!important;height:272px!important;bottom:-23px!important}
+.jn-hero-split .jn-disc{width:356px;height:86px;bottom:58px}
+.jn-hero-split .jn-beam{bottom:96px;height:250px}
+}
 </style>
