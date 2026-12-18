@@ -378,4 +378,77 @@ thead th,tbody td{padding:10px}
 .jn-hero-split .jn-ring{width:330px;height:78px}
 .jn-hero-split .jn-disc{width:330px;height:80px}
 }
+/* ===== v4 screenshot fixes (Simo 2026-12-18) ===== */
+/* 1 product title clipped at top */
+main h1{line-height:1.32!important;padding-top:.1em;overflow:visible}
+/* 2 WhatsApp = volt everywhere, never green (inline styles included) */
+main a[href*="api.whatsapp.com"],main a[href*="wa.me/"]{background-color:var(--jn-volt)!important;color:#0a0a0a!important;font-weight:800}
+main a[href*="api.whatsapp.com"] *,main a[href*="wa.me/"] *{color:#0a0a0a!important}
+main a[href*="api.whatsapp.com"] svg,main a[href*="wa.me/"] svg{fill:#0a0a0a!important}
+[style*="25D366"],[style*="37, 211, 102"],[style*="37,211,102"]{background-color:var(--jn-volt)!important;color:#0a0a0a!important}
+[class~="bg-[#25D366]"],[class~="hover:bg-[#1da851]"]:hover{background-color:var(--jn-volt)!important;color:#0a0a0a!important}
+#jemla-chat-panel a[href*="wa.me"]{background:transparent!important;color:var(--jn-volt)!important}
+/* 3 related/grid cards dark (Vue inline white bg) */
+.wa-products-grid-container>div{background:var(--jn-panel)!important;border-color:var(--jn-border)!important;color:var(--jn-text)}
+.wa-products-grid-container>div:hover{border-color:var(--jn-volt)!important;box-shadow:0 0 20px rgba(204,255,0,.25)}
+.wa-products-grid-container a{color:var(--jn-text)}
+.wa-products-grid-container a:hover{color:var(--jn-volt)}
+.wa-products-grid-container [v-html],.wa-products-grid-container .font-bold{color:var(--jn-volt)}
+v-product-card>div{background:var(--jn-panel)!important}
+v-product-card p{color:var(--jn-text)!important}
+/* 5 checkout trust block dark readable */
+.jn-trust,[class~="bg-emerald-50/70"]{background:var(--jn-panel)!important;border-color:var(--jn-border)!important;color:var(--jn-muted2)!important}
+.jn-trust p{color:var(--jn-muted2)!important}
+.jn-trust p.font-bold{color:var(--jn-text)!important}
+.jn-trust-icon,[class~="bg-emerald-100"]{background:var(--jn-panel2)!important;color:var(--jn-volt)!important;border:1px solid var(--jn-border)}
+[class~="border-emerald-100"]{border-color:var(--jn-border)!important}
+/* promotions progress bars volt, panels dark */
+[class~="bg-green-600"],[class~="bg-amber-500"]{background-color:var(--jn-volt)!important;color:#0a0a0a!important}
+[class~="bg-green-50"],[class~="bg-amber-50"]{background-color:var(--jn-panel)!important}
+[class~="border-green-200"],[class~="border-amber-300"]{border-color:var(--jn-border)!important}
+/* 6 logo white on black (channel logo only, not locale flags) */
+header a[aria-label] img.h-\[30px\],footer img{filter:brightness(0) invert(1) drop-shadow(0 0 6px rgba(204,255,0,.35))!important}
+/* 7 search icon clear of placeholder */
+header input[name="query"]{padding-inline-start:46px!important;padding-inline-end:44px!important}
+header .icon-search{color:var(--jn-volt)}
+/* ===== v5 full-site tour (Simo: dour 3al site kaml 9ado) ===== */
+/* counter-rotating hologram rings: products spin one way, rings the other */
+.jn-ring,.jn-ring2{border-style:dashed!important;transform-origin:center;will-change:transform}
+.jn-ring{width:430px!important;height:430px!important;bottom:-118px!important;border-width:3px;animation:jn-ring-counter 24s linear infinite}
+.jn-ring2{width:330px!important;height:330px!important;bottom:-72px!important;animation:jn-ring-counter 16s linear infinite}
+@keyframes jn-ring-counter{from{transform:translateX(-50%) rotateX(72deg) rotateZ(360deg)}to{transform:translateX(-50%) rotateX(72deg) rotateZ(0deg)}}
+.jn-stage:hover .jn-ring,.jn-stage:hover .jn-ring2{animation-play-state:paused}
+@media(max-width:900px){.jn-ring{width:320px!important;height:320px!important;bottom:-84px!important}.jn-ring2{width:240px!important;height:240px!important;bottom:-48px!important}}
+@media(prefers-reduced-motion:reduce){.jn-ring,.jn-ring2{animation:none!important;transform:translateX(-50%) rotateX(72deg)}}
+/* every leftover palette utility -> neon/dark, all page types */
+[class*="text-emerald-"],[class*="text-green-"],[class*="text-teal-"],[class*="text-lime-"]{color:var(--jn-volt)!important}
+[class*="text-blue-"],[class*="text-indigo-"],[class*="text-sky-"],[class*="text-purple-"],[class*="text-violet-"]{color:var(--jn-cyan)!important}
+[class*="text-amber-"],[class*="text-orange-"],[class*="text-yellow-"]{color:var(--jn-volt)!important}
+[class*="text-rose-"],[class*="text-red-"]{color:#ff7a7a!important}
+[class*="bg-emerald-"],[class*="bg-green-"],[class*="bg-teal-"],[class*="bg-lime-"]{background-color:var(--jn-panel2)!important}
+[class*="bg-blue-"],[class*="bg-indigo-"],[class*="bg-sky-"],[class*="bg-purple-"],[class*="bg-violet-"],[class*="bg-rose-"],[class*="bg-amber-"],[class*="bg-orange-"],[class*="bg-yellow-"],[class*="bg-red-"]{background-color:var(--jn-panel2)!important}
+[class*="border-emerald-"],[class*="border-green-"],[class*="border-blue-"],[class*="border-amber-"],[class*="border-orange-"],[class*="border-indigo-"],[class*="border-black"],[class*="border-gray-"],[class*="border-zinc-"],[class*="border-slate-"]{border-color:var(--jn-border)!important}
+[class*="hover:bg-emerald"]:hover,[class*="hover:bg-green"]:hover,[class*="hover:bg-blue"]:hover,[class*="hover:bg-gray"]:hover,[class*="hover:bg-zinc"]:hover,[class*="hover:bg-black"]:hover{background-color:var(--jn-panel2)!important;color:var(--jn-volt)!important}
+[class*="hover:text-emerald"]:hover,[class*="hover:text-blue"]:hover,[class*="hover:text-navyBlue"]:hover{color:var(--jn-volt)!important}
+[class*="focus:border-blue"]:focus,[class*="focus:border-gray"]:focus{border-color:var(--jn-volt)!important}
+[class*="placeholder:text-"]::placeholder{color:var(--jn-muted)!important}
+[class*="ring-blue"],[class*="ring-gray"]{--tw-ring-color:rgba(204,255,0,.35)!important}
+/* readable secondary text everywhere (zinc/gray 400-600 too dim on black) */
+[class~="text-zinc-500"],[class~="text-gray-500"],[class~="text-zinc-400"],[class~="text-gray-400"],[class~="text-slate-500"]{color:var(--jn-muted2)!important}
+[class~="max-md:text-zinc-500"],[class~="max-sm:text-zinc-500"]{color:var(--jn-muted2)!important}
+/* inline dark-on-black text leftovers (non-email templates) */
+[style*="color: #121A26"],[style*="color:#121A26"],[style*="color: #384860"],[style*="color:#384860"],[style*="color: #242424"],[style*="color: #4a5568"]{color:var(--jn-text)!important}
+[style*="color: #5E5E5E"],[style*="color:#5E5E5E"],[style*="color: #718096"]{color:var(--jn-muted2)!important}
+[style*="color: #2969FF"],[style*="color:#2969FF"]{color:var(--jn-cyan)!important}
+[style*="background: #060C3B"],[style*="background:#060C3B"]{background:var(--jn-volt)!important;color:#0a0a0a!important}
+/* clipping / overflow / spacing tour */
+html,body{overflow-x:hidden}
+main h1,main h2,main h3{overflow-wrap:break-word}
+main img{max-width:100%}
+.jemla-hero-title{line-height:1.18!important;padding-top:.06em}
+v-product-card p,.wa-products-grid-container a{overflow-wrap:anywhere}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+thead,tbody,tr{width:100%}
+input,select,textarea{font-size:16px}
+@media(max-width:768px){main h1{line-height:1.3!important}.jn-hero-ctas a{min-height:48px;display:flex;align-items:center;justify-content:center}}
 </style>
