@@ -120,7 +120,7 @@
             </div>
 
             <!-- Product Information Section -->
-            <div class="grid max-w-[291px] content-start gap-2.5 bg-white p-2.5 max-md:relative max-md:gap-0 max-md:px-0 max-md:py-1.5 max-sm:max-w-[192px]">
+            <div class="grid max-w-[291px] content-start gap-2.5 p-2.5" style="background:#141414" max-md:relative max-md:gap-0 max-md:px-0 max-md:py-1.5 max-sm:max-w-[192px]">
 
                 {!! view_render_event('bagisto.shop.components.products.card.name.before') !!}
 
@@ -194,7 +194,7 @@
                     v-if="waEnabled && waPhone"
                     :href="getWhatsAppUrl(product)"
                     target="_blank"
-                    class="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-green-600 p-2.5 text-sm font-medium text-white transition-colors hover:bg-green-700"
+                    class="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-lg p-2.5 text-sm font-bold text-black transition-opacity hover:opacity-90" style="background-color:#ccff00;color:#0a0a0a"
                     role="button"
                     aria-label="@lang('shop::app.components.products.card.whatsapp_order')"
                 >
@@ -356,7 +356,7 @@
                     v-if="waEnabled && waPhone"
                     :href="getWhatsAppUrl(product)"
                     target="_blank"
-                    class="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-green-600 p-2.5 text-sm font-medium text-white transition-colors hover:bg-green-700"
+                    class="inline-flex w-full items-center justify-center gap-2 rounded-lg p-2.5 text-sm font-bold text-black transition-opacity hover:opacity-90" style="background-color:#ccff00;color:#0a0a0a"
                     role="button"
                     aria-label="@lang('shop::app.components.products.card.whatsapp_order')"
                 >

@@ -6,10 +6,10 @@
 --}}
 <div class="mt-4">
     <!-- Moroccan E-Commerce Trust Badges -->
-    <div class="rounded-xl border border-emerald-100 bg-emerald-50/70 p-4 text-xs text-zinc-700">
+    <div class="jn-trust rounded-xl border p-4 text-xs">
         <div class="space-y-3">
             <div class="flex items-center gap-2.5">
-                <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-sm text-emerald-700">💵</span>
+                <span class="jn-trust-icon flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-sm">💵</span>
                 <div>
                     <p class="font-bold text-zinc-900">@lang('shop::app.checkout.onepage.summary.cod-title')</p>
                     <p class="text-[11px] text-zinc-500">@lang('shop::app.checkout.onepage.summary.cod-desc')</p>
@@ -17,7 +17,7 @@
             </div>
 
             <div class="flex items-center gap-2.5">
-                <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-sm text-emerald-700">🚚</span>
+                <span class="jn-trust-icon flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-sm">🚚</span>
                 <div>
                     <p class="font-bold text-zinc-900">@lang('shop::app.checkout.onepage.summary.delivery-title')</p>
                     <p class="text-[11px] text-zinc-500">@lang('shop::app.checkout.onepage.summary.delivery-desc')</p>
@@ -25,7 +25,7 @@
             </div>
 
             <div class="flex items-center gap-2.5">
-                <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-sm text-emerald-700">🔄</span>
+                <span class="jn-trust-icon flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-sm">🔄</span>
                 <div>
                     <p class="font-bold text-zinc-900">@lang('shop::app.checkout.onepage.summary.guarantee-title')</p>
                     <p class="text-[11px] text-zinc-500">@lang('shop::app.checkout.onepage.summary.guarantee-desc')</p>

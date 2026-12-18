@@ -47,3 +47,25 @@ it('covers all page types and the Squidlux-style split hero', function () {
         ->toContain('jn-cta-primary')
         ->toContain('wa.me/');
 });
+
+it('fixes screenshot issues: volt whatsapp, dark grid cards, counter-rotating rings', function () {
+    $css = file_get_contents(__DIR__.'/../../src/Resources/views/css.blade.php');
+
+    expect($css)
+        ->toContain('v4 screenshot fixes')
+        ->toContain('v5 full-site tour')
+        ->toContain('jn-ring-counter')
+        ->toContain('.wa-products-grid-container>div')
+        ->toContain('a[href*="api.whatsapp.com"]')
+        ->toContain('padding-inline-start:46px');
+});
+
+it('hides promo thresholds in ar/fr/en wording', function () {
+    foreach (['ar', 'fr', 'en'] as $locale) {
+        $lang = require __DIR__."/../../../../Webkul/Shop/src/Resources/lang/{$locale}/promotions.php";
+
+        foreach (['free_delivery_remaining', 'gift_remaining', 'next_tier', 'coupon_next', 'coupon_remaining'] as $key) {
+            expect($lang[$key])->not->toContain(':amount');
+        }
+    }
+});
