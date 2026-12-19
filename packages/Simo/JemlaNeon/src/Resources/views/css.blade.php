@@ -485,4 +485,41 @@ input,select,textarea{font-size:16px}
 [style*="rgb(71, 85, 105)"],[style*="rgb(85, 85, 85)"]{color:var(--jn-muted2)!important}
 [style*="rgb(255, 69, 0)"],[style*="rgb(220, 38, 38)"],[style*="rgb(22, 163, 74)"]{color:var(--jn-volt)!important}
 [style*="rgb(226, 232, 240)"],[style*="rgb(219, 228, 238)"]{border-color:var(--jn-border)!important}
+/* ===== v8 soft neon (Simo: neon mjhd bezaf, n9as mno chwiya — like Squidlux soft) ===== */
+/* glow halved: buttons, cards, hero, chat */
+.primary-button{box-shadow:0 0 9px rgba(204,255,0,.18)}
+.primary-button:hover{box-shadow:0 0 13px rgba(204,255,0,.28)}
+.jn-cta-primary{box-shadow:0 0 12px rgba(204,255,0,.22)}
+.jemla-hero-btn,.jemla-needs-cta{box-shadow:0 0 8px rgba(204,255,0,.2)}
+.jemla-hero{box-shadow:0 0 20px rgba(204,255,0,.06)}
+v-product-card>div:hover,.jemla-needs-tile:hover,.jemla-deal-card:hover,.wa-products-grid-container>div:hover{border-color:rgba(204,255,0,.55);box-shadow:0 0 10px rgba(204,255,0,.13)}
+.jemla-hero-card:hover,.jn-card:hover{border-color:rgba(204,255,0,.55);box-shadow:0 0 11px rgba(204,255,0,.18)}
+main h2::after{box-shadow:0 0 7px rgba(204,255,0,.28)}
+.jemla-deal-num{box-shadow:0 0 9px rgba(204,255,0,.13)}
+#jemla-chat-toggle{box-shadow:0 0 10px rgba(204,255,0,.18)}
+.peer:checked+label,.peer:checked~label{box-shadow:0 0 8px rgba(204,255,0,.13)}
+header input:focus{box-shadow:0 0 0 2px rgba(204,255,0,.15)}
+header a[aria-label] img.h-\[30px\],footer img{filter:brightness(0) invert(1) drop-shadow(0 0 3px rgba(204,255,0,.18))!important}
+/* rings thinner + dimmer, beam/disc calmer */
+.jn-ring{border-width:1px!important;border-color:rgba(204,255,0,.65);box-shadow:0 0 16px rgba(204,255,0,.22),inset 0 0 16px rgba(204,255,0,.12)}
+.jn-ring2{border-color:rgba(0,229,255,.5);opacity:.5}
+.jn-beam{width:1px;opacity:.22;box-shadow:0 0 9px rgba(204,255,0,.4)}
+.jn-disc{background:rgba(204,255,0,.05);box-shadow:0 0 30px rgba(204,255,0,.18)}
+.jn-particle{opacity:.45}
+/* marquee/ticker dark with volt text, slower */
+.jemla-hero-ticker{background:var(--jn-panel)!important;color:var(--jn-volt)!important;border:1px solid var(--jn-border)}
+.jemla-hero-ticker *{color:var(--jn-volt)!important;animation-duration:45s!important}
+/* badges = dark chips, volt text (discount stays readable, not a volt block) */
+.jemla-deal-badge,.jemla-hero-off,[class~="bg-red-600"],[class~="bg-red-500"]{background:var(--jn-panel2)!important;color:var(--jn-volt)!important;border:1px solid rgba(204,255,0,.45);font-weight:800}
+/* volt only buy CTA/prices/key headings: ordinary links white, hover soft volt */
+a:hover,header a:hover,footer a:hover,nav a:hover{color:#ffffff}
+.prose a{color:#ffffff!important;text-decoration:underline;text-decoration-color:rgba(204,255,0,.5)}
+.jn-cta-dark:hover{border-color:rgba(204,255,0,.55);color:#ffffff!important}
+.jn-cta-wa{color:#ffffff!important;border-color:rgba(204,255,0,.55)}
+[class*="hover:bg-emerald"]:hover,[class*="hover:bg-green"]:hover,[class*="hover:bg-blue"]:hover,[class*="hover:bg-gray"]:hover,[class*="hover:bg-zinc"]:hover,[class*="hover:bg-black"]:hover{color:#ffffff!important}
+[class*="hover:text-emerald"]:hover,[class*="hover:text-blue"]:hover,[class*="hover:text-navyBlue"]:hover{color:#ffffff!important}
+[class*="dropdown"] a:hover{color:#ffffff!important}
+div.fixed.bottom-0 a:hover,div.fixed.bottom-0 button:hover{color:#ffffff!important}
+.wa-products-grid-container a:hover{color:#ffffff}
+::-webkit-scrollbar-thumb:hover{background:var(--jn-border)}
 </style>

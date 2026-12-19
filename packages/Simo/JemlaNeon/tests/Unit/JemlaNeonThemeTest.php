@@ -85,3 +85,14 @@ it('never leaves sections invisible and darkens rgb-serialised light blocks', fu
         ->toContain('setTimeout(revealAll, 1500)')
         ->toContain("img.loading = 'lazy'");
 });
+
+it('softens neon like Squidlux soft version', function () {
+    $css = file_get_contents(__DIR__.'/../../src/Resources/views/css.blade.php');
+
+    expect($css)
+        ->toContain('v8 soft neon')
+        ->toContain('.jn-cta-primary{box-shadow:0 0 12px rgba(204,255,0,.22)}')
+        ->toContain('.jemla-hero-ticker{background:var(--jn-panel)!important')
+        ->toContain('animation-duration:45s!important')
+        ->toContain('.jn-ring{border-width:1px!important');
+});
