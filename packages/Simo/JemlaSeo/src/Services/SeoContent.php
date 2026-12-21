@@ -299,6 +299,55 @@ class SeoContent
         ];
     }
 
+    /**
+     * Canonical + hreflang alternates for an indexable shop page
+     * (home, product, category, CMS page, contact, categories list).
+     *
+     * URL forms match the sitemap exactly: the same path per locale
+     * with ?locale=ar|fr|en (product url_keys and category slugs come
+     * from the default locale and serve every locale), x-default =
+     * fr, the channel default. CMS pages may have a different
+     * url_key per locale; pass $cmsUrlKeys (locale => url_key) for
+     * those and only the locales that exist are emitted. Tracking,
+     * sort and filter query params are dropped from the canonical;
+     * a category ?page=N keeps its page so paginated listings stay
+     * self-canonical.
+     *
+     * @param  array<string, string>|null  $cmsUrlKeys
+     * @return array{canonical: string, alternates: array<string, string>}
+     */
+    public static function alternateLinks(string $baseUrl, string $path, string $currentLocale, ?array $cmsUrlKeys = null, int $page = 1): array
+    {
+        $baseUrl = rtrim($baseUrl, '/');
+        $suffix = $page > 1 ? '&page='.$page : '';
+
+        $alternates = [];
+
+        if (! empty($cmsUrlKeys)) {
+            foreach (self::LOCALES as $locale) {
+                if (! empty($cmsUrlKeys[$locale])) {
+                    $alternates[$locale] = $baseUrl.'/page/'.$cmsUrlKeys[$locale].'?locale='.$locale;
+                }
+            }
+        } else {
+            $path = trim($path, '/');
+
+            foreach (self::LOCALES as $locale) {
+                $alternates[$locale] = $baseUrl.($path === '' ? '/' : '/'.$path).'?locale='.$locale.$suffix;
+            }
+        }
+
+        $canonical = $alternates[$currentLocale]
+            ?? $alternates['fr']
+            ?? array_values($alternates)[0];
+
+        if (isset($alternates['fr'])) {
+            $alternates['x-default'] = $alternates['fr'];
+        }
+
+        return ['canonical' => $canonical, 'alternates' => $alternates];
+    }
+
     public static function faqSchema(string $slug, string $locale): ?array
     {
         $faqs = self::faqs()[$slug][$locale] ?? null;

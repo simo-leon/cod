@@ -36,3 +36,32 @@ test('category meta is unique per name and locale', function () {
     expect(SeoContent::categoryMeta('ar', 'المنزل')['meta_title'])->toContain('المنزل')
         ->and(SeoContent::categoryMeta('fr', 'Maison')['meta_title'])->toContain('Jemla En Ligne');
 });
+
+test('alternate links match sitemap url forms with fr x-default', function () {
+    $links = SeoContent::alternateLinks('https://jemlaenligne.com', 'maison', 'ar');
+
+    expect($links['canonical'])->toBe('https://jemlaenligne.com/maison?locale=ar')
+        ->and($links['alternates'])->toBe([
+            'ar' => 'https://jemlaenligne.com/maison?locale=ar',
+            'fr' => 'https://jemlaenligne.com/maison?locale=fr',
+            'en' => 'https://jemlaenligne.com/maison?locale=en',
+            'x-default' => 'https://jemlaenligne.com/maison?locale=fr',
+        ]);
+
+    $home = SeoContent::alternateLinks('https://jemlaenligne.com/', '/', 'fr');
+    expect($home['canonical'])->toBe('https://jemlaenligne.com/?locale=fr');
+
+    $paged = SeoContent::alternateLinks('https://jemlaenligne.com', 'maison', 'en', null, 3);
+    expect($paged['canonical'])->toBe('https://jemlaenligne.com/maison?locale=en&page=3');
+});
+
+test('cms alternate links use per-locale url keys and skip missing locales', function () {
+    $links = SeoContent::alternateLinks('https://jemlaenligne.com', 'page/faq', 'fr', [
+        'ar' => 'faq',
+        'fr' => 'faq',
+    ]);
+
+    expect($links['canonical'])->toBe('https://jemlaenligne.com/page/faq?locale=fr')
+        ->and($links['alternates'])->not->toHaveKey('en')
+        ->and($links['alternates']['x-default'])->toBe('https://jemlaenligne.com/page/faq?locale=fr');
+});
